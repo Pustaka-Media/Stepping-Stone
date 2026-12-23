@@ -2,1440 +2,1386 @@
 
 <h2>Daftar Bab Buku 02</h2>
 
-<p><strong>Batas Cakupan:</strong> Visualisasi rangkaian daya fluida menurut ISO 1219-1:2012 (+Amd 1:2016) untuk simbol grafis komponen dan ISO 1219-2:2012 untuk aturan penyusunan diagram rangkaian; identifikasi port pneumatik (ISO 5599-1:2001 dan ISO 11727: angka 1, 2, 3, 4, 5, 12, 14) serta konvensi port hidrolik (ISO 9461: huruf P, T, A, B, X, Y, L, S, M) dan penandaan operator katup; simbol pompa, kompresor, motor, silinder, katup arah (rasio n/m dan posisi tengah 4/3), katup tekanan, katup satu arah/logika, katup aliran, pengkondisi fluida (filter, pemisah air, cooler/heater, unit FRL), reservoir, akumulator, dan alat ukur; tata letak skema multi-halaman, referensi silang, serta latihan pembacaan dan rekonstruksi skema pneumatik dan hidrolik pabrik aktual. Buku ini TIDAK membahas perancangan rangkaian spesifik (milik Buku 08 dan Buku 10 pada rumpun yang sama), tidak membahas simbol kelistrikan IEC 60617 dan diagram tangga PLC (milik rumpun Teori Sistem Kendali serta rumpun PLC, SCADA, dan Otomasi Pabrik), dan tidak membahas gambar kerja mekanik serta toleransi dimensi (milik rumpun Gambar Teknik, CAD, dan Simulasi).</p>
+<p><strong>Batas Cakupan:</strong> Visualisasi rangkaian menurut ISO 1219-1:2012/Amd.1:2016 (simbol grafis), ISO 1219-2:2012 (aturan penyusunan diagram), dan ISO 1219-3:2016 (modul simbol terhubung); identifikasi port pneumatik (ISO 5599-1 dan ISO 11727), port hidrolik dan solenoid (ISO 9461:1992), serta penandaan operator; simbol pompa, kompresor, motor, aktuator ayun, silinder, katup arah/tekanan/aliran/logika, akumulator, penukar panas, filter, unit FRL, dan instrumentasi; pembacaan skema aktual pabrik dan dokumentasi multilembar; serta latihan rekonstruksi rangkaian dari simbol ke komponen fisik dan audit keselamatan. TIDAK membahas desain rangkaian spesifik baru (milik Buku 08 dan 10 pada cabang Kontrol Mekatronika dan Robotika), tidak membahas simbol kelistrikan dan pemrograman PLC (milik rumpun Teori Sistem Kendali serta rumpun PLC, SCADA, dan Otomasi Pabrik), dan tidak membahas gambar teknik potongan mekanik CAD (milik rumpun Gambar Teknik, CAD, dan Simulasi pada Konstruksi dan Perancangan Mekanikal).</p>
 
-<h2>Daftar Pustaka Utama</h2>
+<p><strong>Identitas &amp; Struktur:</strong> Bidang 02. TEKNIK MESIN | Cabang 02. Kontrol Mekatronika dan Robotika | Rumpun Hidrolik, Pneumatik, dan Daya Fluida | No. 83 | 19 bab, 98 subbab (variasi 5–6 subbab per bab). Seluruh notasi standar, port, dan contoh perhitungan numerik telah diverifikasi terhadap sumber primer [S1]–[S7].</p>
+
+<details>
+<summary><h2>Bab 1: Peta Standar ISO 1219 dan Tata Bahasa Visual Daya Fluida</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menempatkan keluarga standar ISO 1219 sebagai bahasa gambar teknik universal bagi rangkaian hidrolik dan pneumatik sebelum memasuki aturan geometri, penomoran port, dan pembacaan skema lapangan.</p>
+  <details>
+  <summary><h3>A. Evolusi Seri ISO 1219-1, 1219-2, dan 1219-3</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pembagian peran tiga bagian utama standar simbol daya fluida dan pembaruan edisi aktif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menguraikan fungsi masing-masing bagian seri ISO 1219 serta mengidentifikasi edisi aktif yang dirujuk pada gambar industri modern [S1][S2][S3].</p>
+  <h4>Poin bahasan</h4><p>Cakupan ISO 1219-1:2012 beserta Amendemen 1:2016 untuk simbol grafis; peran ISO 1219-2:2012 untuk aturan penyusunan diagram rangkaian; serta peran ISO 1219-3:2016 untuk modul simbol dan simbol terhubung dalam sistem CAD [S1][S2][S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO 1219-1 (simbol grafis konvensional dan aplikasi pemrosesan data), ISO 1219-2 (diagram rangkaian), ISO 1219-3 (modul simbol), dan kode status edisi (2012/Amd.1:2016 menggantikan edisi 2006) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi standar gambar: (1) periksa blok judul skema untuk tahun rujukan ISO 1219; (2) petakan apakah simbol mengikuti konvensi 2006 atau 2012/Amd.1:2016; (3) tandai simbol yang memakai modul gabungan ISO 1219-3; (4) catat perbedaan notasi lama versus mutakhir pada lembar legenda [S1][S2][S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel mesin press buatan Jerman tahun 2019, legenda tertulis ISO 1219-1:2012 dan ISO 1219-2:2012. Latihan: Periksa dua skema mesin berbeda tahun (misalnya pra-2010 dan pasca-2016) lalu daftarkan minimal tiga elemen yang menunjukkan pembaruan rujukan bagian standar [S1][S2].</p>
+  <h4>Batas Cakupan</h4><p>Membahas pembagian peran dan status edisi seri ISO 1219 secara konseptual; tidak membahas perancangan simbol kustom di perangkat lunak CAD atau prosedur sertifikasi pabrik [S1].</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembuka seluruh buku; prasyarat langsung untuk Bab 2 (aturan geometri dasar) dan Bab 15 (struktur diagram rangkaian ISO 1219-2) [S2].</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan ISO 1219-1 edisi 2006 dengan edisi 2012/Amd.1:2016 tanpa memeriksa revisi amendemen serta menganggap seluruh aturan tata letak diagram termuat di Bagian 1 [S1][S2].</p>
+  </details>
+  <details>
+  <summary><h3>B. Perbedaan Diagram Daya Fluida dengan Gambar Mekanik dan Skema Listrik</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan fungsi komunikatif diagram fungsional daya fluida dari gambar rakitan mekanik dan diagram tangga kelistrikan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan informasi yang wajib dan tidak wajib dicantumkan pada diagram rangkaian daya fluida ISO 1219 dibandingkan gambar potongan mekanik dan skema listrik [S2][S7].</p>
+  <h4>Poin bahasan</h4><p>Orientasi fungsional versus geometris; ketidaktergantungan posisi simbol terhadap lokasi fisik mesin; perbandingan simbol energi fluida (segitiga penuh hidrolik vs segitiga kosong pneumatik) terhadap simbol kontak listrik [S1][S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagram fungsional (representasi logika aliran energi), gambar rakitan (dimensi dan toleransi fisik), segitiga penuh hitam (fluida hidrolik cair), dan segitiga kosong putih (udara terkompresi pneumatik) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilahan dokumen kerja: (1) identifikasi tujuan dokumen (perakitan baut, pengkabelan PLC, atau alur tekanan); (2) pastikan informasi dimensi fisik hanya dicari di gambar mekanik; (3) baca alur tekanan dan arah katup hanya dari diagram ISO 1219; (4) hubungkan solenoid katup ke skema listrik melalui tag referensi silang [S2][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Katup arah 4/3 pada diagram ISO 1219 digambar sejajar di atas blok manifold padahal fisiknya terpasang miring 45 derajat di belakang rangka mesin. Latihan: Klasifikasikan delapan pernyataan teknis (tekanan kerja, torsi baut, ukuran O-ring, jalur aliran, alamat input PLC) ke tiga jenis dokumen teknik yang sesuai [S2][S7].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada perbandingan peran dokumen; tidak mengajarkan pembuatan gambar potongan mekanik CAD atau pembacaan ladder diagram PLC [S2].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan subbab 1A dan membatasi ekspektasi pembaca sebelum memasuki konvensi garis pada Bab 2 serta dokumentasi multilembar pada Bab 18 [S2].</p>
+  <h4>Kesalahan umum</h4><p>Mencari panjang selang atau koordinat baut dudukan pompa langsung dari diagram rangkaian ISO 1219 [S2].</p>
+  </details>
+  <details>
+  <summary><h3>C. Konvensi Simbol Segitiga Energi: Hidrolik versus Pneumatik</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pembeda visual utama antara komponen pemroses cairan bertekanan dan komponen pemroses gas bertekanan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi medium kerja setiap simbol sumber energi, aktuator, dan katup dari bentuk serta arsiran segitiga arah aliran energi [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Segitiga hitam penuh untuk hidrolik (fluida tak mampu mampat); segitiga kosong putih untuk pneumatik (fluida mampu mampat); orientasi segitiga keluar dari lingkaran untuk pompa/kompresor dan masuk ke lingkaran untuk motor [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Pola pengisian segitiga: terisi penuh (cairan/hidrolik), kosong/berongga (gas/pneumatik). Arah puncak segitiga menunjukkan arah transfer energi mekanik menjadi fluida atau sebaliknya [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan identifikasi cepat dalam tiga langkah: (1) periksa apakah terdapat arsiran hitam di dalam segitiga; (2) periksa posisi segitiga relatif terhadap keliling lingkaran atau kotak; (3) bedakan unit searah (satu segitiga) dari unit bolak-balik (dua segitiga berlawanan) [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah lingkaran dengan satu segitiga hitam mengarah ke luar melambangkan pompa hidrolik searah; lingkaran dengan dua segitiga kosong saling membelakangi melambangkan motor pneumatik dua arah. Latihan: Tentukan jenis medium dan arah konversi energi dari enam sketsa kombinasi lingkaran dan segitiga [S1].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada interpretasi simbol energi dasar; konstruksi internal pompa, kompresor, dan motor berada di buku komponen terpisah seperti Buku 03 dan Buku 06 [S1][S7].</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat visual langsung bagi Bab 5 (pompa/kompresor) dan Bab 6 (motor hidrolik/pneumatik) [S1].</p>
+  <h4>Kesalahan umum</h4><p>Mengira segitiga hitam berarti aliran balik oli ke tangki atau menyamakan simbol pompa satu arah dengan motor satu arah [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Simbol Dasar, Simbol Fungsional, dan Modul Komponen</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bagaimana simbol kompleks dirakit dari elemen grafis primitif secara sistematis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengurai simbol komponen majemuk menjadi unsur dasar persegi, lingkaran, panah, pegas, dan garis titik tanpa menghafal ratusan gambar secara terpisah [S1][S3].</p>
+  <h4>Poin bahasan</h4><p>Tingkatan simbol dasar (garis, kotak, lingkaran, setengah lingkaran); elemen fungsional (panah miring variabilitas, garis diagonal penggerak, pegas pengembali); serta modul terhubung untuk blok katup modular ISO 1219-3 [S1][S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kotak persegi (katup atau ruang fungsional), lingkaran besar (unit rotasi energi), lingkaran kecil (engsel/titik tumpu mekanis), belah ketupat (pengkondisian fluida), dan panah miring 45 derajat (parameter yang dapat disetel) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode dekomposisi simbol: (1) identifikasi bentuk wadah utama (kotak/lingkaran/belah ketupat); (2) catat modifikator internal (garis aliran, cekikan, segitiga); (3) baca modifikator eksternal (pegas, solenoid, pilot, drain); (4) rangkai deskripsi fungsi dalam satu kalimat baku [S1][S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Belah ketupat dengan garis putus-putus vertikal melambangkan filter; jika ditambah segitiga kecil pembuang di bagian bawah dan mangkuk penampung, simbol berubah menjadi filter dengan pemisah air. Latihan: Dekomposisi simbol pompa piston aksial variabel kompensator tekanan menjadi lima elemen penyusun [S1][S3].</p>
+  <h4>Batas Cakupan</h4><p>Menguraikan logika perakitan simbol grafis ISO 1219; tidak mencakup perancangan pustaka simbol parametrik di perangkat lunak CAD komersial [S3].</p>
+  <h4>Keterkaitan</h4><p>Mempermudah pembaca memahami Bab 7 hingga Bab 13 tanpa bergantung pada hafalan semata [S1][S3].</p>
+  <h4>Kesalahan umum</h4><p>Menghafal gambar katup kompleks secara utuh sehingga gagal membaca varian baru yang hanya mengubah satu panah miring atau jalur drain [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Legenda, Blok Judul, dan Konsistensi Rujukan Silang</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan peran informasi tepi lembar gambar sebagai kunci verifikasi sebelum membaca isi rangkaian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengekstrak metadata penting dari blok judul dan legenda simbol untuk menghindari salah tafsir satuan tekanan atau standar port [S2][S7].</p>
+  <h4>Poin bahasan</h4><p>Isi minimum blok judul (nomor skema, revisi, tanggal, rujukan ISO 1219, sistem satuan SI/bar/MPa); konvensi legenda simbol non-standar pabrikan; rujukan silang antarlembar untuk saluran panjang dan solenoid [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Blok judul (kotak identitas gambar di sudut kanan bawah), indeks revisi (huruf/angka perubahan resmi), dan penanda sambungan antarhalaman (panah label huruf/koordinat lembar) [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan inspeksi awal skema: (1) baca kode revisi terbaru; (2) periksa satuan tekanan (bar, MPa, atau psi); (3) identifikasi tabel legenda khusus pabrikan; (4) verifikasi status posisi awal katup pada catatan diagram (biasanya kondisi tanpa daya/istirahat) [S2][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Catatan tepi menyatakan tekanan operasi nominal 16 MPa dan semua katup solenoid digambar pada kondisi de-energized. Latihan: Audit satu lembar skema industri dan catat empat kolom metadata wajib serta tandai satu potensi ambiguitas bila satuan tekanan dihilangkan [S2].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada interpretasi metadata lembar gambar; tidak membahas tata kelola kontrol dokumen PLM/PDM perusahaan [S2].</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pengantar Bab 1 dan digunakan kembali pada Bab 15 serta Bab 18 saat membaca paket skema multilembar [S2].</p>
+  <h4>Kesalahan umum</h4><p>Langsung membaca jalur pipa utama tanpa memeriksa catatan kondisi awal katup atau sistem satuan pada blok judul [S2].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 2: Aturan Geometri Dasar, Skala Grid, dan Konvensi Garis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merinci aturan ukuran proporsional berbasis modul M, jenis dan ketebalan garis ISO 1219-1, serta simbol persilangan dan percabangan saluran agar tidak terjadi salah baca sambungan fluida.</p>
+  <details>
+  <summary><h3>A. Sistem Modul Grid dan Proporsi Dasar Simbol</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan peran modul dasar M dalam menjaga keterbacaan proporsional simbol pada cetak maupun layar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menerapkan prinsip skala modul M untuk mengenali ukuran relatif kotak katup, lingkaran pompa, dan ruang antarjalur pada skema standar [S1].</p>
+  <h4>Poin bahasan</h4><p>Definisi modul grid M = 2,5 mm pada kertas ISO standar; proporsi umum kotak katup persegi 4M × 4M; jarak minimum antarjalur paralel agar tanda titik percabangan tidak menyatu; penskalaan konsisten tanpa mendistorsi sudut panah [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Modul dasar M (2,5 mm sebagai kisi referensi gambar), rasio kotak katup (4M = 10,0 mm per sisi), dan rasio diameter lingkaran pompa/motor terhadap kotak katup [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhitungan proporsi dasar: L_kotak = 4 × M. Pada modul M = 2,5 mm diperoleh ukuran sisi kotak L_kotak = 4 × 2,5 = 10,0 mm. Bila skema diperkecil seragam 50%, seluruh elemen garis dan simbol ikut diskalakan secara proporsional [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada gambar cetak A3 dengan M = 2,5 mm, satu katup arah tiga posisi memiliki lebar 3 × 10,0 mm = 30,0 mm dan tinggi 10,0 mm. Latihan: Hitung lebar total kotak untuk katup 2 posisi dan 4 posisi bila pabrikan memakai kisi M = 2,5 mm dan pastikan jarak bersih antarjalur minimal 2M [S1].</p>
+  <h4>Batas Cakupan</h4><p>Membahas proporsi kisi grafis ISO 1219-1 untuk pembacaan dan sketsa teknis; tidak membahas pengaturan layer plotter CAD [S1].</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 1A dan menjadi acuan visual saat menilai keterbacaan diagram pada Bab 15 dan Bab 19 [S1][S2].</p>
+  <h4>Kesalahan umum</h4><p>Memperbesar sebagian simbol katup secara sepihak sehingga garis pilot tampak seperti saluran kerja utama [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Klasifikasi Jenis Garis: Kerja, Pilot, Drain, dan Enklosur</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan makna teknis setiap pola garis kontinu, putus-putus, dan titik-garis dalam rangkaian fluida.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi fungsi fungsional saluran utama, sinyal pilot, saluran kebocoran drain, dan batas perakitan komponen dari pola serta ketebalan garis [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Garis tebal kontinu (saluran kerja utama dan hisap/balik); garis putus-putus sedang (saluran pilot dan kontrol sinyal); garis putus-putus halus panjang-pendek atau titik-garis (batas enklosur blok manifold atau unit rakitan); garis tipis paralel (poros mekanik) [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis kontinu (tekanan kerja/aliran utama), garis putus-putus (pilot/drain/pembuangan bocor), garis rantai titik-garis (enklosur/batas rakitan unit), dan garis ganda tipis (hubungan poros/mekanik) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur klasifikasi jalur: (1) periksa apakah garis kontinu atau putus-putus; (2) bila putus-putus, telusuri apakah menuju ruang pegas/pilot katup (saluran kontrol) atau langsung ke tangki (saluran drain eksternal); (3) bila membentuk persegi besar membungkus beberapa simbol, perlakukan sebagai batas satu unit fisik manifold atau power pack [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Garis putus-putus yang keluar dari rumah pompa piston menuju tangki adalah drain selubung (case drain), bukan saluran balik aliran utama. Latihan: Kategorikan enam segmen garis pada satu diagram unit pompa variabel lengkap dengan relief valve dan manifold ke empat jenis fungsi garis ISO 1219-1 [S1].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada klasifikasi jenis garis fluida dan mekanik dasar; simbol pengkabelan listrik khusus di luar cakupan buku ini [S1].</p>
+  <h4>Keterkaitan</h4><p>Esensial sebelum memasuki Bab 4 (port X/Y/L hidrolik) dan Bab 8–10 (jalur pilot dan drain internal/eksternal) [S1][S6].</p>
+  <h4>Kesalahan umum</h4><p>Mengira garis putus-putus drain memiliki aliran besar seperti saluran balik kerja utama sehingga salah menafsirkan ukuran pipa [S1][S6].</p>
+  </details>
+  <details>
+  <summary><h3>C. Persilangan, Sambungan, dan Konvensi Titik Percabangan</h3></summary>
+  <p><strong>Catatan:</strong> Menghilangkan ambiguitas hubungan hidraulik ketika dua jalur pipa bertemu atau saling melintasi di atas kertas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan saluran yang benar-benar terhubung secara fluida dari saluran yang hanya bersilangan secara visual di gambar dua dimensi [S1][S2].</p>
+  <h4>Poin bahasan</h4><p>Tanda titik tebal penuh pada persimpangan berbentuk T atau + untuk sambungan fluida; metode lompatan setengah lingkaran versus garis lurus tanpa titik untuk persilangan tanpa sambungan; larangan membuat persimpangan silang (+) terhubung tanpa kehati-hatian [S1][S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik simpul (nodus hitam padat berdiameter sekitar 2–3 kali lebar garis kerja) menunjukkan koneksi fluida. Persilangan tanpa titik atau dengan jembatan busur menunjukkan jalur terpisah tanpa aliran silang [S1][S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah audit persimpangan: (1) tandai semua titik temu dua garis atau lebih; (2) pastikan apakah ada titik padat yang disengaja atau hanya artefak tinta cetak; (3) utamakan pola cabang T offset dibanding tanda +; (4) jika ragu pada gambar pindaian lama, verifikasi terhadap tekanan logis kedua jalur dan port fisik di manifold [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jalur menuju pressure gauge memotong saluran balik ke tangki tanpa titik tebal sehingga tidak terjadi pencampuran tekanan. Latihan: Diberikan sketsa lima persilangan garis tanpa label, tentukan mana yang merupakan percabangan aktif dan mana yang berpotensi menimbulkan kesalahan baca [S1][S2].</p>
+  <h4>Batas Cakupan</h4><p>Membahas aturan grafis koneksi saluran fluida; tidak membahas perhitungan kehilangan tekanan fitting tee [S2].</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar penting saat menelusuri diagram pabrik padat pada Bab 16 hingga Bab 19 [S2].</p>
+  <h4>Kesalahan umum</h4><p>Menganggap setiap garis yang berpotongan tegak lurus otomatis terhubung atau mengira noda tinta cetak adalah titik percabangan [S2].</p>
+  </details>
+  <details>
+  <summary><h3>D. Konvensi Saluran Pembuangan, Tangki, dan Exhaust Udara</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pembeda visual antara sistem sirkulasi tertutup hidrolik (kembali ke tangki) dan sistem terbuka pneumatik (dibuang ke atmosfer).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan simbol reservoir hidrolik bertekanan atmosfer, saluran terendam di bawah permukaan oli, serta simbol exhaust pneumatik bebas dan berperedam [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Simbol tangki terbuka U (kembali di atas permukaan vs terendam di bawah permukaan fluida untuk mencegah aerasi); segitiga kosong pada port exhaust pneumatik (terhubung langsung atau berulir untuk silencer/muffler); larangan menggambar exhaust pneumatik kembali ke kompresor [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tangki hidrolik (persegi terbuka di atas), ujung pipa terendam (garis menyentuh dasar simbol tangki), ujung pipa di atas level (berhenti di atas batas dasar), exhaust pneumatik (segitiga kosong menghadap keluar) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi ujung saluran: (1) periksa medium kerja; (2) pada hidrolik, pastikan apakah ujung saluran balik terendam (untuk mengurangi buih) atau di atas level (umumnya untuk drain khusus tanpa tekanan balik); (3) pada pneumatik, bedakan simbol exhaust tanpa peredam dari simbol yang dilengkapi blok silencer [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Drain case pompa piston pada sistem hidrolik masuk di atas permukaan oli tangki atau melalui jalur terpisah agar bebas tekanan balik. Latihan: Identifikasi empat ujung pembuangan berbeda dari potongan skema press hidrolik dan pick-and-place pneumatik [S1].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada simbol ujung pembuangan; desain internal baffle tangki dan ukuran reservoir dibahas di Buku 04 [S1].</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2B dengan Bab 3 (port exhaust 3/5) dan Bab 4 (port tank T dan drain L) [S4][S6].</p>
+  <h4>Kesalahan umum</h4><p>Menggambar atau membaca saluran balik drain sebagai saluran yang terhubung seri dengan tekanan kerja sebelum tangki [S1][S6].</p>
+  </details>
+  <details>
+  <summary><h3>E. Arah Aliran, Panah Modifikator, dan Orientasi Simbol</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan arti berbagai jenis panah pendek, panah miring, serta konsistensi orientasi saat simbol diputar 90 derajat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menafsirkan makna panah arah aliran, panah variabilitas mekanis, dan panah kontrol otomatis tanpa membingungkan fungsi komponen [S1].</p>
+  <h4>Poin bahasan</h4><p>Panah lurus di dalam kotak (arah aliran tetap); panah silang (aliran bolak-balik di jalur tersebut); panah miring melintasi simbol (besaran dapat diatur secara kontinu); orientasi standar aliran energi dari kiri ke kanan atau bawah ke atas [S1][S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Panah aliran (menunjukkan jalur aktif), panah miring panjang (adjustability/variabilitas manual atau otomatis), dan garis aliran normalisasi arah (bawah→atas untuk tekanan naik menuju aktuator) [S1][S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan modifikator panah: (1) identifikasi apakah panah berada di dalam ruang aliran (arah fluida) atau menembus batas simbol (variabilitas); (2) bila menembus batas simbol dan ditambah garis pegas/pilot, catat bahwa pengaturan bersifat proporsional atau otomatis terhadap sinyal; (3) periksa apakah rotasi 90° tetap mempertahankan kontinuitas jalur internal [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Katup cekik (throttle) tanpa panah miring memiliki lubang tetap, sedangkan yang diberi panah miring 45° dapat disetel operator. Latihan: Tafsirkan perbedaan lima simbol katup aliran yang sama bentuk wadahnya tetapi berbeda konfigurasi panah dan garis miringnya [S1].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada simbol grafis arah dan variabilitas; karakterisasi kurva aliran katup proporsional dibahas pada buku kendali terpisah [S1].</p>
+  <h4>Keterkaitan</h4><p>Melengkapi seluruh fondasi Bab 2 dan digunakan secara intensif di Bab 8 hingga Bab 11 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menyangka panah miring yang memotong simbol throttle menunjukkan arah kemiringan pemasangan pipa di lapangan [S1].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 3: Identifikasi Port dan Penandaan Komponen Pneumatik (ISO 5599 dan ISO 11727)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas sistem penomoran port pneumatik berbasis angka menurut standar ISO 5599-1 dan ISO 11727 agar pembaca tidak tertukar antara jalur suplai, port kerja, pembuangan, dan sinyal pilot.</p>
+  <details>
+  <summary><h3>A. Sistem Penomoran Port ISO 5599-1 untuk Katup 5/2 dan 5/3</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan arti setiap angka tunggal dan ganda pada badan serta subbase katup arah pneumatik lima port.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menerjemahkan kode angka port 1, 2, 3, 4, 5, 12, dan 14 pada katup pneumatik serta menjelaskan padanan huruf lamanya (P, A, B, R, S, Y, Z) [S4][S5].</p>
+  <h4>Poin bahasan</h4><p>Port 1 = suplai tekanan (dahulu P); port 2 dan 4 = keluaran kerja menuju aktuator (dahulu B dan A); port 3 dan 5 = pembuangan/exhaust (dahulu S dan R); port 12 dan 14 = lubang sinyal pilot/aktuasi; tekanan kerja maksimum permukaan dudukan ISO 5599-1 mencapai 1,6 MPa (16 bar) [S4][S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>Angka ganjil tunggal: 1 (suplai), 3 dan 5 (exhaust). Angka genap tunggal: 2 dan 4 (keluaran kerja). Angka dua digit diawali 1: 12 (sinyal menghubungkan 1→2 dan 4→5), 14 (sinyal menghubungkan 1→4 dan 2→3) [S4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan hafalan terstruktur ISO 5599-1/11727: digit pertama pada port pilot menunjukkan sumber suplai (1), sedangkan digit kedua menunjukkan port kerja yang diberi tekanan (2 atau 4). Contoh: bila tekanan sinyal masuk di port 14, maka jalur aktif adalah 1 ke 4 (dan 2 membuang ke 3) [S4][S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Katup 5/2 solenoid ganda pada aktuator gripper mendapat pulsa udara di sisi 14 sehingga port 1 terhubung ke 4 (mendorong piston keluar) dan sisi belakang silinder membuang lewat 2→3. Latihan: Tentukan jalur koneksi aktif saat sinyal masuk ke port 12 serta ubah notasi huruf lama P-A-B-R-S ke penomoran angka ISO 5599-1 [S4][S5].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada identifikasi port dan antarmuka logika ISO 5599-1/11727; dimensi baut dan pola pemesinan subbase dibahas di gambar mekanik pabrik [S4].</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 2D dan menjadi pembeda langsung terhadap penandaan huruf hidrolik pada Bab 4 [S4][S6].</p>
+  <h4>Kesalahan umum</h4><p>Menukar port 3 dan 5 dengan suplai 1 atau membaca port 14 sebagai saluran pembuangan exhaust [S4][S5].</p>
+  </details>
+  <details>
+  <summary><h3>B. Penandaan Port Aktuasi Pilot 10, 12, dan 14 menurut ISO 11727</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan makna angka dua digit bagi katup normally open, normally closed, serta fungsi blok aliran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menafsirkan kode angka pilot 10, 12, dan 14 pada katup 3/2, 4/2, dan 5/2 sehingga arah gerak katup dapat diprediksi dari diagram [S5].</p>
+  <h4>Poin bahasan</h4><p>Kode 10 berarti sinyal pilot memblokir aliran dari port 1 (menghasilkan posisi nol/tertutup terhadap suplai); kode 12 menghubungkan port 1 ke 2; kode 14 menghubungkan port 1 ke 4; penerapan pada katup 3/2 NC versus NO [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>Digit pertama = 1 (sumber suplai utama); digit kedua = 0 (blokir aliran), 2 (alirkan ke keluaran 2), atau 4 (alirkan ke keluaran 4) [S5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi pilot pneumatik: (1) periksa nomor kotak di dekat aktuator solenoid/pilot pada diagram; (2) baca dua digit port (10/12/14); (3) geser secara mental kotak katup yang menempel pada sisi sinyal tersebut ke posisi terhubung dengan garis pipa; (4) cocokkan port 1 dengan port tujuan sesuai digit kedua [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada katup 3/2 pneumatik NC, memberi tekanan pilot pada port 12 menghubungkan 1→2 sehingga silinder kerja tunggal memanjang; jika sinyal masuk ke 10 pada varian NO, port 1 terputus. Latihan: Petakan nomor port pilot yang tepat untuk empat konfigurasi katup 3/2 dan 5/2 dalam sebuah tabel pemeriksaan [S5].</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk penomoran mekanisme pilot pneumatik berbasis angka; tidak mencakup penomoran koil listrik atau terminal PLC [S5].</p>
+  <h4>Keterkaitan</h4><p>Memperluas Bab 3A dan menjadi prasyarat pembacaan rangkaian berurutan pneumatik pada Bab 17 [S5].</p>
+  <h4>Kesalahan umum</h4><p>Mengira angka 10 pada katup 3/2 menunjukkan tekanan kerja minimum 10 bar [S5].</p>
+  </details>
+  <details>
+  <summary><h3>C. Konversi Notasi Lama (P, A, B, R, S) ke Notasi Angka ISO</h3></summary>
+  <p><strong>Catatan:</strong> Membantu teknisi yang menangani mesin lintas generasi untuk menerjemahkan penandaan huruf Eropa/DIN lama ke standar angka ISO terkini.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengonversi label port huruf lama pada skema pneumatik lama menjadi kode angka ISO 5599/11727 secara akurat tanpa kesalahan sambungan [S4][S5].</p>
+  <h4>Poin bahasan</h4><p>Tabel pemetaan satu-ke-satu: P→1, A→4 (atau 2 pada katup 3/2), B→2, R→5 (atau 3 pada katup 3/2), S→3, Z→14, Y→12; kehati-hatian khusus pada katup 3/2 yang hanya memiliki satu port kerja dan satu exhaust [S4][S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi lama alfabetis (P, A, B, R, S, Y, Z) versus notasi ISO numerik (1, 2, 3, 4, 5, 12, 14) [S4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur konversi aman: (1) pastikan jumlah port fisik katup terlebih dahulu (3/2, 4/2, atau 5/2); (2) petakan suplai P selalu ke 1; (3) periksa posisi istirahat katup di gambar untuk memastikan apakah A mengacu pada port keluaran 2 atau 4; (4) beri catatan konversi ganda di tepi skema selama pemeliharaan [S4][S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada katup 5/2 lama tertulis P-A-B-R-S; saat mengganti dengan katup baru berlabel 1-4-2-5-3, teknisi mencocokkan suplai ke 1 dan aktuator maju ke 4. Latihan: Terjemahkan label selang dari satu mesin pengemas tahun 1995 (notasi huruf) ke lembar kerja katup baru berstandar ISO 5599-1 [S4][S5].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada padanan pneumatik; sistem hidrolik tetap menggunakan huruf P, T, A, B menurut ISO 9461 [S6].</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Bab 3A–3B dengan Bab 4 sehingga pembaca tidak mencampur huruf hidrolik dan huruf pneumatik lama [S4][S6].</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan penulisan R dan S pada skema pneumatik lama dengan port balik T pada sistem hidrolik [S4][S6].</p>
+  </details>
+  <details>
+  <summary><h3>D. Kode Penandaan Komponen pada Diagram Pneumatik</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan struktur kode identitas unik komponen (tag) untuk mempermudah pencarian barang di panel maupun daftar komponen (BOM).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca dan membedakan penomoran tag kelompok aktuator, katup kontrol arah, katup pemroses sinyal, serta unit suplai pada skema pneumatik industri [S2][S7].</p>
+  <h4>Poin bahasan</h4><p>Sistem penandaan numerik berlapis (contoh: 1.0 = silinder kelompok 1; 1.1 = katup daya utama; 1.2/1.4 = katup sinyal gerak maju; 1.3/1.5 = katup sinyal gerak mundur; 0.1/0.2 = unit suplai udara FRL) dan variasi penandaan huruf-angka ISO 1219-2 [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Indeks kelompok (angka depan sebelum titik = nomor aktuator/rangkaian), indeks fungsi (angka belakang: genap = sinyal ekstensi, ganjil = sinyal retraksi, 0 = aktuator, 1 = katup daya) [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan tag: (1) kelompokkan semua komponen berdasarkan angka pertama tag; (2) temukan aktuator .0 sebagai pusat tiap kelompok; (3) telusuri katup daya .1 tepat di bawahnya; (4) pisahkan elemen sinyal maju (angka genap) dan sinyal mundur (angka ganjil) untuk memeriksa konflik sinyal [S2][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Katup 2.2 adalah elemen sinyal yang memicu langkah maju silinder 2.0 melalui katup kontrol arah 2.1. Latihan: Beri kode identitas standar untuk rangkaian dua silinder pneumatik yang terdiri atas dua aktuator, dua katup 5/2, empat limit valve, dan satu unit FRL [S2].</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan konvensi tag pneumatik umum sesuai prinsip ISO 1219-2; penamaan tag spesifik tiap pabrikan otomotif tetap harus diverifikasi pada legenda gambar [S2].</p>
+  <h4>Keterkaitan</h4><p>Berlanjut langsung ke Bab 15 (penomoran multilembar) dan Bab 17 (rangkaian gerak berurutan pneumatik) [S2].</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan dua katup sinyal dari kelompok aktuator berbeda karena tidak memeriksa digit pertama pada tag [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Tekanan Kerja dan Penandaan Khusus pada Katup Pneumatik</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan pembacaan parameter operasi di dekat simbol katup pneumatik agar selaras dengan batas standar antarmuka ISO 5599-1.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menilai apakah spesifikasi tekanan suplai dan gaya dorong silinder pneumatik di diagram konsisten terhadap batas aman dudukan katup [S4][S7].</p>
+  <h4>Poin bahasan</h4><p>Pencantuman tekanan nominal kerja (umumnya 0,6 MPa / 6 bar gauge); batas maksimum antarmuka ISO 5599-1 sebesar 1,6 MPa (16 bar); kalkulasi gaya silinder pneumatik dasar untuk verifikasi cepat di skema [S4][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan kerja $p$ (bar atau MPa gauge), diameter bore silinder $D$ (m), luas penampang $A = \pi D^2/4$ ($\text{m}^2$), gaya teoritis $F = p \cdot A$ (N) [S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rumus gaya dorong teoritis silinder kerja tunggal/maju: $F = p \cdot (\pi D^2 / 4)$. Untuk $p = 6\text{ bar} = 6 \times 10^5\text{ Pa}$ dan $D = 40\text{ mm} = 0,040\text{ m}$, diperoleh $A = 1,2566 \times 10^{-3}\text{ m}^2$ dan $F = 754,0\text{ N}$ (sebelum faktor gesekan seal) [S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Diagram menunjukkan silinder berlabel D40 dengan suplai regulator 6,0 bar sehingga gaya teoritisnya sekitar 754,0 N. Latihan: Hitung gaya teoritis silinder bor 50 mm pada tekanan kerja 5 bar dan pastikan nilainya masih jauh di bawah batas antarmuka katup ISO 5599-1 (16 bar) [S4][S7].</p>
+  <h4>Batas Cakupan</h4><p>Hanya verifikasi perhitungan cepat dari label diagram; tidak membahas perhitungan konsumsi udara kompresor penuh atau penurunan tekanan pipa panjang [S4][S7].</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 3 dan memberikan intuisi kuantitatif sebelum masuk ke perhitungan silinder hidrolik pada Bab 7 [S7].</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan tekanan absolut 7 bar alih-alih tekanan gauge 6 bar saat menghitung gaya dorong silinder yang membuang ke atmosfer [S7].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 4: Identifikasi Port, Subplate, dan Solenoid Hidrolik (ISO 9461)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas standar ISO 9461:1992 untuk penandaan huruf port hidrolik, saluran pilot serta drain internal/eksternal, antarmuka subplate, dan penamaan solenoid agar sesuai dengan port yang diberi tekanan.</p>
+  <details>
+  <summary><h3>A. Port Utama P, T, A, dan B menurut ISO 9461:1992</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan konvensi huruf baku untuk saluran daya dan saluran kerja pada komponen hidrolik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi fungsi port P, T, A, dan B pada katup arah, subplate, dan manifold hidrolik sesuai standar ISO 9461:1992 [S6].</p>
+  <h4>Poin bahasan</h4><p>P = inlet fluida bertekanan (pump/pressure); T = saluran balik ke tangki (tank/return); A dan B = port keluaran kerja menuju aktuator; penulisan pada permukaan dudukan serta korespondensi langsung terhadap simbol ISO 1219 [S1][S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>P (supply/inlet tekanan), T (return/outlet ke tangki), A dan B (port kerja menuju sisi cap dan sisi rod silinder atau kedua port motor hidrolik) [S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pengecekan cepat di skema: (1) pastikan garis kontinu dari pompa selalu berlabuh di port P; (2) pastikan garis balik menuju simbol tangki selalu keluar dari port T; (3) telusuri jalur A dan B hingga mencapai silinder atau motor; (4) verifikasi urutan label pada blok manifold saat inspeksi lapangan [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada katup 4/3 pusat tertutup, seluruh jalur P, T, A, dan B diblokir pada posisi netral sehingga tekanan pompa tertahan dan aktuator terkunci. Latihan: Cocokkan empat label port P, T, A, B dari sebuah skema hidrolik press dengan port fisik pada gambar potongan blok manifold sederhana [S6].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada identifikasi huruf ISO 9461:1992; pemilihan ukuran ulir BSPP/NPT/SAE tidak dibahas di bab ini [S6].</p>
+  <h4>Keterkaitan</h4><p>Berkebalikan langsung dengan sistem angka pneumatik pada Bab 3 dan menjadi prasyarat Bab 8–10 [S4][S6].</p>
+  <h4>Kesalahan umum</h4><p>Menukar jalur T bertekanan rendah dengan jalur A/B atau menghubungkan saluran kerja langsung ke tangki tanpa melewati katup arah [S6].</p>
+  </details>
+  <details>
+  <summary><h3>B. Port Pilot X, Y, dan V serta Saluran Drain L</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan saluran sinyal pengendali berdebit kecil dari saluran utama dan saluran pembuangan kebocoran internal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menguraikan peran port X, Y, V, dan L pada katup berpenggerak pilot, katup tekanan, serta rumah pompa/motor hidrolik [S6].</p>
+  <h4>Poin bahasan</h4><p>X = suplai pilot tekanan eksternal; Y = saluran balik pilot atau drain eksternal dari ruang kontrol; V = port venting pilot (pembebasan tekanan ke tangki untuk unloading); L = drain kebocoran internal selubung komponen ke tangki; M = titik pengambilan sampel atau pemasangan manometer [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>X (pilot pressure), Y (pilot drain/return), V (venting pilot), L (leakage drain), dan M (monitoring/measurement port) [S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan penelusuran port bantu: (1) identifikasi garis putus-putus yang masuk ke sisi pilot katup sebagai jalur X; (2) periksa apakah drain ruang pegas kembali lewat T (internal) atau keluar sendiri melalui Y (eksternal); (3) tandai titik M sebagai port pemasangan pressure gauge atau test point cepat [S1][S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Katup relief yang dioperasikan pilot memiliki port V yang jika dibuka ke tangki akan membuat katup relief membuang aliran pompa hampir tanpa tekanan (unloading). Latihan: Bedakan fungsi port Y, V, dan L pada tiga komponen berbeda (katup arah pilot, katup relief, pompa piston) dari satu skema HPU [S6].</p>
+  <h4>Batas Cakupan</h4><p>Membahas makna fungsional label port bantu ISO 9461:1992; tidak mencakup perhitungan penurunan tekanan jalur pilot panjang [S6].</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan konvensi garis putus-putus Bab 2B dengan struktur katup pilot pada Bab 9 dan Bab 10 [S1][S6].</p>
+  <h4>Kesalahan umum</h4><p>Menyumbat port Y atau L eksternal dengan plug baja sehingga tekanan terjebak dan merusak seal batang katup atau selubung pompa [S6].</p>
+  </details>
+  <details>
+  <summary><h3>C. Hubungan Penandaan Solenoid terhadap Port Bertekanan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan aturan krusial penamaan solenoid a/b pada katup hidrolik agar teknisi langsung mengetahui sisi mana yang bergerak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menerapkan aturan ISO 9461:1992 bahwa huruf solenoid harus bersesuaian dengan port kerja utama yang diberi tekanan ketika solenoid aktif [S6].</p>
+  <h4>Poin bahasan</h4><p>Solenoid 'a' menghubungkan P ke A (dan B ke T) saat diberi energi listrik; solenoid 'b' menghubungkan P ke B (dan A ke T); pengecekan visual posisi kotak katup terdekat dengan simbol kumparan solenoid [S1][S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kode solenoid 'a' (mengaktifkan aliran P→A), kode solenoid 'b' (mengaktifkan aliran P→B), kotak netral tengah (posisi de-energized untuk katup tiga posisi) [S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur membaca aksi solenoid: (1) tentukan sisi kiri dan kanan simbol katup arah 4/3; (2) dorong kotak sisi solenoid yang aktif ke garis port P, T, A, B; (3) pastikan jalur panah menghubungkan P ke huruf yang sama dengan label solenoid tersebut; (4) catat dampak tekanan balik pada sisi port yang terhubung ke T [S1][S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat teknisi menguji manual override solenoid 'a' pada katup hidrolik pengangkat, oli mengalir dari P menuju port A di sisi cap silinder sehingga batang piston memanjang. Latihan: Periksa dua skema katup 4/3 berbeda pabrikan dan identifikasi apakah label solenoid 'a' dan 'b' konsisten dengan aturan ISO 9461:1992 [S6].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada logika korespondensi solenoid terhadap port hidrolik; rangkaian listrik penggerak relay dan PLC di luar cakupan [S6].</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat utama untuk membaca aktuasi elektrik pada Bab 9C dan pemecahan masalah skema pabrik pada Bab 18 [S6].</p>
+  <h4>Kesalahan umum</h4><p>Membalik posisi kabel solenoid a dan b saat pemasangan ulang karena mengira keduanya hanya penomoran acak kiri-kanan [S6].</p>
+  </details>
+  <details>
+  <summary><h3>D. Port Ganda, Subplate, dan Konvensi Nomor Indeks</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bagaimana katup berlapis atau manifold multi-stasiun menandai beberapa port kerja serupa tanpa membingungkan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menafsirkan penandaan indeks numerik pada port berulang (misalnya A1, A2, P1, P2, M1) pada subplate dan blok manifold terintegrasi [S6].</p>
+  <h4>Poin bahasan</h4><p>Penomoran indeks pada port dengan fungsi identik; perbedaan port suplai utama versus port cabang sekunder pada manifold modular; penandaan titik uji tekanan M di beberapa lokasi untuk isolasi gangguan [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Prefiks huruf fungsi (P, T, A, B, M, X, Y, L) diikuti sufiks angka indeks (1, 2, 3...) yang mengidentifikasi urutan stasiun atau cabang [S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemetaan manifold: (1) buat daftar semua port pada permukaan luar blok sesuai label ISO 9461; (2) kelompokkan port berdasarkan sufiks stasiun (misalnya A1/B1 untuk silinder klem, A2/B2 untuk silinder dorong); (3) tandai titik M1 (tekanan pompa) dan M2 (tekanan tereduksi) [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Blok manifold tiga stasiun menggunakan label P1, T1 untuk saluran suplai utama masuk serta pasangan A1/B1, A2/B2, A3/B3 untuk tiga aktuator berbeda. Latihan: Rancang daftar identifikasi port berindeks untuk sebuah manifold hidrolik dengan dua katup arah dan dua titik uji tekanan M [S6].</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas tata penandaan logis subplate/manifold; tidak membahas gambar pengeboran lubang saluran internal manifold (cross-drilling) [S6].</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Bab 4A–4C menuju pemahaman blok terintegrasi dan modul simbol ISO 1219-3 pada Bab 15 [S3][S6].</p>
+  <h4>Kesalahan umum</h4><p>Menganggap angka indeks pada P1 dan P2 berarti tingkat tekanan yang berbeda padahal keduanya terhubung ke galeri tekanan yang sama [S6].</p>
+  </details>
+  <details>
+  <summary><h3>E. Perbandingan Port Hidrolik versus Pneumatik pada Sistem Hibrida</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan disiplin pemisahan penandaan saat satu mesin produksi memiliki rangkaian hidrolik dan pneumatik berdampingan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan dengan cepat instruksi port huruf hidrolik (ISO 9461) dari port angka pneumatik (ISO 5599/11727) dalam mesin hibrida [S4][S6].</p>
+  <h4>Poin bahasan</h4><p>Matriks perbandingan P/T/A/B/X/Y/L versus 1/2/3/4/5/12/14; alasan teknis pemisahan medium dan keberadaan saluran drain L pada hidrolik; pencegahan kontaminasi silang saat pemeliharaan [S4][S5][S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Sistem fluida cair tertutup (P, T, A, B, X, Y, V, L, M) versus sistem gas terbuka (1, 2, 3, 4, 5, 10, 12, 14) [S4][S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi pada panel hibrida: (1) pastikan warna dan simbol segitiga (hitam vs kosong) di skema; (2) periksa awalan tag dokumen (-HYD atau -PNU); (3) pastikan port pembuangan hidrolik menuju tangki T dan pembuangan pneumatik menuju silencer 3/5; (4) jangan pernah mencampur tabel konversi [S1][S4][S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin cetak injeksi memiliki sistem penjepit cetakan hidrolik (port P, T, A, B) dan ejektor bantu pneumatik (port 1, 2, 3, 4, 5). Latihan: Audit satu halaman daftar sambungan mesin hibrida yang mencampurkan 10 label port dan pisahkan menjadi kelompok ISO 9461 dan ISO 5599-1 [S4][S6].</p>
+  <h4>Batas Cakupan</h4><p>Membahas perbandingan identifikasi port saja; tidak membahas perancangan aktuator elektro-hidrolik atau air-over-oil booster [S4][S6].</p>
+  <h4>Keterkaitan</h4><p>Menutup pasangan Bab 3–4 sebelum melangkah ke simbol komponen penggerak energi pada Bab 5 [S4][S6].</p>
+  <h4>Kesalahan umum</h4><p>Membaca huruf A pada skema pneumatik lama dan huruf A pada skema hidrolik sebagai prosedur koneksi yang sama persis tanpa melihat apakah exhaust harus kembali ke tangki [S4][S6].</p>
+  </details>
+  <details>
+  <summary><h3>F. Studi Kasus Pembacaan Pelat Nama dan Subplate Aktual</h3></summary>
+  <p><strong>Catatan:</strong> Melatih transisi dari membaca huruf pada kertas menuju mengenali stempel aktual di permukaan logam katup pabrik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghubungkan tanda cetak atau stempel port ISO 9461 di permukaan logam subplate dengan posisi kotak pada diagram rangkaian [S6][S7].</p>
+  <h4>Poin bahasan</h4><p>Orientasi pemasangan katup cetop/ISO 4401 dilihat dari atas versus bawah; perbedaan pola port pada sisi kerja versus sisi solenoid; pemetaan titik uji tekanan M dan port pilot X/Y [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Pola dudukan standar (tampak permukaan pemasangan subplate), posisi simetri dan asimetri pin pemosisian untuk mencegah pemasangan terbalik [S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi lapangan: (1) identifikasi arah hadap solenoid kiri/kanan pada subplate; (2) cocokkan huruf stempel P, T, A, B di badan katup; (3) periksa apakah tersedia port bantu X, Y yang tersumbat plug atau terbuka menuju saluran blok; (4) catat kesesuaian dengan diagram sebelum melepas baut [S6][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat mengganti katup 4/3 pada mesin bending, teknisi memastikan pin lokasi cocok dan posisi saluran T mengarah sesuai panah di diagram sebelum mengencangkan empat baut pengikat. Latihan: Diberikan sketsa pelat muka katup dengan stempel P, T, A, B, X, Y, tandai ke mana setiap saluran terhubung pada diagram rangkaian [S6].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada interpretasi penandaan fisik terhadap diagram; prosedur torsi pengencangan baut dan perawatan seal dibahas pada panduan pemeliharaan pabrik [S6].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 4 dengan kesiapan praktis sebelum mempelajari simbol pompa dan kompresor pada Bab 5 [S6][S7].</p>
+  <h4>Kesalahan umum</h4><p>Memasang katup pengganti hanya berdasarkan kesamaan bentuk luar tanpa memverifikasi jalur T internal versus Y eksternal pada stempel badan katup [S6].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 5: Simbol Penggerak Energi: Pompa Hidrolik dan Kompresor Udara</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan pembeda simbol grafis pompa hidrolik perpindahan tetap dan variabel, arah putaran poros, saluran case drain, serta kompresor udara satu maupun dua arah.</p>
+  <details>
+  <summary><h3>A. Pompa Hidrolik Perpindahan Tetap Searah dan Dua Arah</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan simbol pompa dasar dari variasi jumlah segitiga dan orientasi poros input.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi pompa hidrolik fixed displacement searah dan dua arah beserta arah aliran kerja dari simbol lingkaran dan segitiga hitam [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Lingkaran pompa dengan satu segitiga hitam mengarah keluar (aliran searah); dua segitiga hitam berlawanan mengarah keluar (aliran dua arah/reversible); simbol poros putar garis ganda paralel dan panah lengkung arah putaran [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Segitiga hitam penuh di tepi dalam lingkaran mengarah keluar = sumber energi hidrolik (pompa). Garis ganda = poros mekanik penggerak. Panah lengkung = arah rotasi poros yang diizinkan (CW/CCW) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan simbol pompa: (1) pastikan segitiga terisi hitam penuh dan mengarah keluar; (2) hitung jumlah segitiga (1 = searah, 2 = dua arah); (3) periksa sisi hisap (terhubung ke tangki) dan sisi tekan (menuju sistem); (4) verifikasi hubungan debit teoritis $Q_{th} = D_p \cdot n / 1000$ [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pompa roda gigi berkapasitas $D_p = 16\text{ cm}^3/\text{rev}$ diputar motor listrik $n = 1450\text{ rpm}$ menghasilkan debit teoritis $Q_{th} = 16 \times 1450 / 1000 = 23,20\text{ L/min}$ dan pada efisiensi volumetrik $\eta_v = 0,92$ debit aktualnya $Q_{act} = 21,34\text{ L/min}$ [S7]. Latihan: Gambar ulang dan beri label sisi hisap, tekan, dan poros pada pompa dua arah serta hitung debit teoritisnya pada 1200 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada interpretasi simbol dan verifikasi debit label; konstruksi internal roda gigi, vane, dan piston dibahas pada Buku 03 [S1][S7].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 1C dan berpasangan dengan simbol motor hidrolik pada Bab 6 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Tertukar antara simbol pompa (segitiga keluar) dan simbol motor hidrolik (segitiga masuk) saat membaca rangkaian hidrostatis [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Pompa Perpindahan Variabel dan Kompensator Tekanan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan modifikator panah miring dan garis sinyal kontrol pada pompa hidrolik modern.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca simbol pompa piston atau vane variabel termasuk indikasi pengaturan manual, kompensator tekanan, dan load sensing [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Panah miring 45° melintasi lingkaran pompa (kapasitas perpindahan dapat diubah); panah miring dilengkapi simbol pegas dan garis putus-putus pilot internal dari sisi tekan (pressure-compensated); tambahan jalur pilot eksternal X (load-sensing) [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Panah diagonal panjang (variable displacement), blok kontrol persegi kecil menempel di lingkaran (mekanisme kompensator), dan garis putus-putus drain ke tangki (case drain L) [S1][S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur dekomposisi pompa variabel: (1) kenali lingkaran pompa dengan segitiga keluar; (2) catat keberadaan panah miring variabilitas; (3) periksa kotak kontrol yang terhubung (manual, pilot tekanan, atau solenoid proporsional); (4) pastikan adanya jalur putus-putus case drain menuju tangki [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada simbol pompa kompensator tekanan, saat tekanan keluar mencapai nilai pegas kompensator, garis pilot menekan mekanisme pengatur sehingga sudut pelat miring mengecil dan debit turun mendekati nol. Latihan: Uraikan fungsi masing-masing elemen kontrol pada sketsa simbol pompa load-sensing lengkap dengan garis drain [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup analisis kestabilan dinamika kompensator atau perhitungan torsi poros piston aksial [S1].</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2E (panah miring) dengan pembacaan HPU kompleks pada Bab 16 dan Bab 18 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan garis putus-putus case drain di simbol pompa variabel sehingga salah mengira pompa tidak memiliki saluran pengembalian kebocoran [S1][S6].</p>
+  </details>
+  <details>
+  <summary><h3>C. Unit Pompa Ganda (Tandem) dan Penggerak Utama</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara membaca dua pompa yang berbagi satu poros motor listrik atau mesin diesel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menafsirkan simbol pompa ganda atau pompa ganda terkopel pada satu garis poros mekanik serta mengetahui perbedaan simbol penggerak listrik dan mesin bakar [S1][S2].</p>
+  <h4>Poin bahasan</h4><p>Lingkaran bertuliskan huruf M (motor listrik penggerak) atau kotak berlabel mesin penggerak primer; dua atau lebih simbol pompa yang dihubungkan oleh garis ganda poros kontinu yang sama; pembagian aliran tekanan tinggi–rendah [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>M di dalam lingkaran (motor listrik), garis ganda (poros kopel mekanik), titik percabangan hisap bersama menuju dua pompa tandem [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan unit ganda: (1) identifikasi sumber gerak utama di ujung poros; (2) hitung berapa unit pompa yang terpasang seri pada garis ganda yang sama; (3) telusuri apakah kedua pompa memakai saluran hisap tunggal atau terpisah; (4) bedakan kapasitas atau fungsi rangkaian masing-masing keluaran [S1][S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin press memakai pompa tandem berkapasitas besar (untuk langkah cepat bertekanan rendah) dan pompa kecil (untuk langkah penekanan tinggi) yang digerakkan satu motor listrik 15 kW. Latihan: Telusuri aliran keluar dari pompa tandem pada skema sederhana dan tandai katup unloading yang mengistirahatkan pompa besar saat tekanan naik [S2].</p>
+  <h4>Batas Cakupan</h4><p>Membahas pembacaan simbol rakitan penggerak utama; pemilihan daya motor kW dan ukuran kopling dibahas di Buku 03 dan Buku 04 [S1].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 5A–5B dan menjadi fondasi pembacaan enklosur power pack pada Bab 12 dan Bab 16 [S1][S2].</p>
+  <h4>Kesalahan umum</h4><p>Mengira dua lingkaran pompa pada satu garis ganda selalu berarti dua pompa terhubung secara seri hidrolik (tekanan saling menjumlah) [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Simbol Kompresor Udara dan Pompa Vakum Pneumatik</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan konvensi segitiga kosong untuk unit pemampat udara serta orientasi khusus bagi pompa vakum.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan simbol kompresor udara perpindahan tetap, kompresor variabel, serta pompa vakum/generator vakum berdasarkan arah segitiga kosong [S1].</p>
+  <h4>Poin bahasan</h4><p>Lingkaran dengan satu segitiga kosong mengarah keluar (kompresor searah); tambahan segitiga atau garis penanda dua tahap dengan intercooler; orientasi segitiga kosong yang menghisap udara dari sisi sistem menuju atmosfer (pompa vakum) [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Segitiga kosong putih mengarah keluar = kompresor pneumatik. Blok pendingin di antara dua lingkaran kompresor = pendingin antara (intercooler) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan pembacaan unit suplai udara: (1) pastikan segitiga tidak diarsir hitam; (2) cek apakah ujung hisap diambil dari simbol segitiga kosong atmosfer; (3) bila terdapat dua tahap kompresi, kenali simbol cooler di antara keduanya; (4) pastikan ada tangki penerima udara (receiver) sebelum masuk ke jaringan distribusi [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem penanganan lembaran kaca memakai simbol ejektor vakum berbasis venturi yang digambar dengan nosel menyempit dan panah keluar menuju peredam. Latihan: Bedakan tiga simbol pneumatik berikut dari sketsa: kompresor searah, kompresor variabel, dan ejektor vakum [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kalkulasi kompresibilitas adiabatik atau ukuran tangki receiver kompresor udara [S1].</p>
+  <h4>Keterkaitan</h4><p>Berhubungan erat dengan Bab 13 (unit FRL) dan Bab 17 (rangkaian pneumatik dasar) [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menggambar simbol kompresor udara dengan segitiga hitam karena tidak menyadari perbedaan visual hidrolik dan pneumatik [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Enklosur Power Pack, Saluran Hisap, dan Strainer Awal</h3></summary>
+  <p><strong>Catatan:</strong> Menggambarkan bagaimana pompa dikelilingi garis titik-garis enklosur bersama motor penggerak dan tangki dasar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca satu kesatuan simbol unit tenaga hidrolik (HPU) yang digabung dalam batas garis titik-garis enklosur [S1][S2].</p>
+  <h4>Poin bahasan</h4><p>Garis titik-garis tipis mengelilingi tangki, motor listrik, kopling, pompa, dan relief valve dasar; pembeda saluran hisap di bawah level oli versus di atas tangki; simbol saringan hisap (strainer) sebelum inlet pompa [S1][S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis rantai titik-garis = batas enklosur unit fisik tunggal (power pack). Belah ketupat dengan garis putus-putus vertikal = filter/strainer [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca blok HPU: (1) ikuti batas garis titik-garis untuk mengenali komponen yang sudah terpasang pabrik dalam satu rangka; (2) hitung saluran utama yang keluar menembus batas enklosur (biasanya P, T, dan L); (3) periksa keberadaan katup relief pengaman utama di dalam unit [S1][S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah HPU sederhana memiliki empat saluran menembus garis enklosur: P (suplai utama), T (balik tangki), L (drain komponen), dan satu titik sambungan gauge M. Latihan: Inventarisasi tujuh komponen yang berada di dalam garis enklosur sebuah power pack standar dan tentukan mana yang bertekanan tinggi versus rendah [S2].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pembacaan batas enklosur simbol; pemilihan komponen tangki, pendingin, dan akumulator rinci ada di Buku 04 [S1][S2].</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 5 dan menyiapkan pembaca menghadapi simbol komponen bantu pada Bab 12 dan Bab 13 [S1][S2].</p>
+  <h4>Kesalahan umum</h4><p>Menganggap garis titik-garis enklosur adalah jalur pipa drain tambahan yang harus dihubungkan ke tangki lain [S1].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 6: Simbol Penggerak Akhir Berputar: Motor Hidrolik dan Motor Pneumatik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas pembacaan simbol motor hidrolik dan motor pneumatik (searah, dua arah, variabel), unit pompa-motor gabungan, serta aktuator ayun terbatas (semi-rotary actuator).</p>
+  <details>
+  <summary><h3>A. Motor Hidrolik Perpindahan Tetap Searah dan Dua Arah</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan orientasi segitiga hitam menghadap ke dalam lingkaran sebagai tanda konversi energi fluida ke gerak putar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan simbol motor hidrolik fixed displacement satu arah dan dua arah serta mengidentifikasi port drain selubungnya [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Lingkaran dengan satu segitiga hitam mengarah ke dalam (motor searah); dua segitiga hitam berlawanan mengarah ke dalam (motor dua arah); saluran drain selubung (case drain) untuk motor bertekanan balik rendah [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Segitiga hitam penuh di tepi dalam lingkaran mengarah ke pusat = motor hidrolik (penerima energi fluida). Garis putus-putus keluar dari keliling lingkaran = drain L [S1][S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah identifikasi motor hidrolik: (1) pastikan puncak segitiga menunjuk ke arah pusat lingkaran; (2) periksa apakah motor dilengkapi drain eksternal L agar tidak merusak shaft seal saat tekanan balik tinggi; (3) perhatikan garis poros ganda sebagai keluaran torsi mekanik [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor hidrolik penggerak konveyor memiliki dua segitiga hitam mengarah masuk sehingga dapat berputar maju maupun mundur tergantung posisi katup arah 4/3. Latihan: Tunjukkan pada diagram sirkuit hidrostatis mana simbol yang bertindak sebagai pompa dan mana yang bertindak sebagai motor berdasarkan orientasi segitiga [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rumus efisiensi torsi internal motor orbit, gear, atau piston radial (dibahas pada Buku 06) [S1].</p>
+  <h4>Keterkaitan</h4><p>Berpasangan langsung dengan Bab 5A dan menjadi dasar pembacaan sistem penggerak rotasi pada Bab 16 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sebuah motor dapat dioperasikan tanpa saluran drain eksternal padahal diagram menampilkan garis putus-putus keluar dari selubungnya [S1][S6].</p>
+  </details>
+  <details>
+  <summary><h3>B. Motor Hidrolik Variabel dan Transmisi Hidrostatis</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan pembacaan simbol motor berkapasitas variabel serta unit terintegrasi pompa-motor dalam satu rumah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menafsirkan simbol motor variabel dan unit pompa-motor bolak-balik (pump/motor unit) pada rangkaian penggerak beban berat [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Panah miring 45° melintasi lingkaran motor variabel; simbol kombinasi dengan segitiga mengarah keluar dan masuk (dapat bekerja sebagai pompa sekaligus motor saat pengereman regeneratif); jalur flushing dan relief silang pada transmisi tertutup [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Panah diagonal panjang (kapasitas dapat diubah), pasangan segitiga keluar-masuk (operasi empat kuadran sebagai pompa/motor) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi unit gabungan: (1) periksa arah segitiga di kedua sisi lingkaran; (2) bila satu segitiga keluar dan satu segitiga masuk berada pada poros yang sama, unit tersebut adalah pompa-motor; (3) catat saluran drain yang selalu aktif baik saat mendorong beban maupun saat pengereman [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada mesin winch derek, motor hidrolik beroperasi sebagai pompa saat beban turun sehingga membutuhkan katup penahan beban (counterbalance) agar tidak meluncur bebas. Latihan: Identifikasi empat kondisi aliran (maju, mundur, mengerem, diam) pada skema sirkuit tertutup pompa variabel dan motor tetap [S1].</p>
+  <h4>Batas Cakupan</h4><p>Membahas pembacaan simbol grafis transmisi hidrostatis; tidak membahas desain kendali elektronik pompa-motor [S1].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 6A dan mengaitkan konsep dengan katup tekanan counterbalance pada Bab 10 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Mengira satu lingkaran dengan dua segitiga (satu masuk, satu keluar) adalah kesalahan gambar cetak [S1].</p>
+  </details>
+  <details>
+  <summary><h3>C. Motor Pneumatik dan Simbol Arah Putar</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan simbol motor udara bertekanan dengan segitiga kosong menghadap ke dalam lingkaran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan simbol motor pneumatik satu arah dan dua arah serta kebutuhan pembuangan exhaust bebas maupun berperedam [S1].</p>
+  <h4>Poin bahasan</h4><p>Lingkaran dengan segitiga kosong mengarah ke pusat; perbedaan jumlah segitiga (1 = searah, 2 = dua arah); sambungan exhaust ke atmosfer melalui silencer; pemakaian simbol pelumas udara di hulu [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Segitiga kosong putih menghadap ke dalam = motor pneumatik. Panah lengkung di atas garis poros = arah putaran keluaran [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan motor udara: (1) pastikan arsiran segitiga kosong; (2) hitung jumlah port kerja (satu atau dua) untuk menentukan arah putar; (3) periksa keberadaan unit pelumas (lubricator) di hulu bila motor tipe vane membutuhkan pelumasan kabut oli; (4) pastikan ada silencer di jalur buang [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Obeng pneumatik otomatis memakai motor udara dua arah yang dikendalikan katup 5/2 dan exhaust melalui peredam suara ganda. Latihan: Bandingkan simbol motor hidrolik dua arah dan motor pneumatik dua arah lalu sebutkan tiga pembeda visual utamanya [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup analisis konsumsi udara SCFM atau penurunan torsi motor vane akibat ekspansi adiabatik [S1].</p>
+  <h4>Keterkaitan</h4><p>Berpasangan dengan kompresor pada Bab 5D dan unit FRL pada Bab 13 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa adanya jalur pelumas udara di hulu motor pneumatik pada gambar pabrik [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Aktuator Ayun Terbatas (Semi-Rotary Actuator)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan simbol komponen yang menghasilkan gerakan sudut terbatas (misalnya 90° hingga 270°) tanpa putaran penuh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol aktuator semi-rotary hidrolik dan pneumatik beserta indikasi sudut putar dan peredam ujung langkah [S1].</p>
+  <h4>Poin bahasan</h4><p>Busur setengah lingkaran (atau sebagian lingkaran) dengan garis poros dan segitiga hitam/kosong yang menunjukkan gerak bolak-balik sudut terbatas; perbedaan dengan motor putaran kontinu; penandaan sudut nominal misalnya 90° atau 180° [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Simbol busur parsial (gerakan ayun terbatas), dua segitiga berhadapan di dalam busur (gerakan bolak-balik sudut), modifikator kotak kecil di ujung (cushioning/peredaman) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi aktuator ayun: (1) bedakan bentuk busur parsial dari lingkaran penuh; (2) cek arsiran segitiga untuk mengetahui medium (cair/gas); (3) baca angka derajat bila tercantum di sebelah simbol; (4) pastikan adanya katup pengatur aliran jika kecepatan ayun perlu dikontrol [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pemutar palet 180° di jalur perakitan menggunakan aktuator semi-rotary pneumatik dengan bantalan peredam udara di kedua ujung ayunannya. Latihan: Klasifikasikan empat simbol penggerak berputar (motor hidrolik tetap, motor hidrolik variabel, motor pneumatik dua arah, aktuator ayun pneumatik 90°) berdasarkan bentuk rangka dan segitiganya [S1].</p>
+  <h4>Batas Cakupan</h4><p>Membahas pembacaan simbol grafis saja; tidak membahas perhitungan momen inersia beban ayun [S1].</p>
+  <h4>Keterkaitan</h4><p>Menjembatani penggerak putar Bab 6 menuju aktuator gerak lurus pada Bab 7 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Mengira aktuator semi-rotary adalah motor hidrolik yang rusak atau gambar motor yang terpotong saat pencetakan [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Rem Mekanis Terintegrasi dan Penandaan Arah Putaran</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan elemen pengunci poros atau rem pelepas tekanan yang sering menempel pada motor hidrolik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca simbol rem mekanis pegas (spring-applied, hydraulically released brake) yang terintegrasi dengan motor hidrolik pada sistem angkat [S1][S2].</p>
+  <h4>Poin bahasan</h4><p>Kotak rem dengan garis pegas di satu sisi (mengunci saat tidak ada tekanan) dan garis pilot pelepas rem di sisi lain; keterhubungan poros ganda antara motor dan blok rem; alasan keselamatan fail-safe [S1][S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Simbol blok sepatu rem di garis ganda poros, pegas pengunci (penekan mekanis normal), jalur pilot putus-putus (pelepas tekanan hidrolik) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi keamanan rem pada diagram: (1) cari garis ganda poros keluar dari motor; (2) periksa apakah ada kotak rem pegas di sepanjang poros tersebut; (3) telusuri asal tekanan pelepas rem (biasanya dari jalur suplai utama melalui shuttle valve); (4) pastikan rem terkunci saat tekanan turun ke nol [S1][S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor roda gigi penggerak derek memakai rem multi-pelat terpasang pegas yang baru terbuka saat tekanan hidrolik pada jalur pilot mencapai minimal 18 bar. Latihan: Telusuri jalur pembuka rem pada skema winch hidrolik sederhana dan jelaskan kondisi rem saat pompa mati [S2].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada simbol fungsi rem mekanis-hidrolik; tidak membahas perhitungan koefisien gesek kampas rem [S1].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 6 dan mempersiapkan pemahaman terhadap simbol aktuator linear pada Bab 7 serta skema keselamatan pada Bab 19 [S1][S2].</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan rem pegas terbuka saat mesin dimatikan sehingga keliru menilai keamanan beban gantung [S2].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 7: Simbol Aktuator Linear: Silinder Kerja Tunggal, Ganda, dan Teleskopik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas berbagai bentuk grafis silinder hidrolik dan pneumatik, rasio luas diferensial batang piston, peredam akhir langkah (cushioning), serta sensor posisi terintegrasi.</p>
+  <details>
+  <summary><h3>A. Silinder Kerja Tunggal dan Pengembali Pegas</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan struktur simbol silinder satu port daya dengan pengembalian pegas atau gaya gravitasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan simbol silinder kerja tunggal pengembali pegas, silinder kembali oleh beban luar, serta silinder plunger/ram [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Kotak silinder dengan satu port fluida di sisi cap; garis zigzag pegas di dalam atau di luar simbol batang piston (spring return); lubang pernapasan atmosfer kecil pada sisi tanpa tekanan untuk pneumatik; simbol plunger berdiameter batang sama dengan bore [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu saluran masuk fluida, garis pegas zigzag (gaya pembalik), tanda segitiga kosong kecil di sisi lain (breather/venting atmosfer) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan silinder kerja tunggal: (1) hitung jumlah port kerja pada simbol (1 port = kerja tunggal); (2) periksa ada atau tidaknya pegas pembalik di sisi batang; (3) pastikan jika pegas berada di sisi cap maka posisi normal silinder adalah memanjang (normally extended); (4) pada hidrolik plunger, perhatikan arah gaya gravitasi [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Silinder penjepit cepat pneumatik memakai katup 3/2 NC sehingga saat listrik mati, udara membuang ke atmosfer dan pegas mengembalikan batang piston. Latihan: Bedakan tiga sketsa simbol silinder kerja tunggal (normal masuk dengan pegas, normal keluar dengan pegas, plunger hidrolik) dan sebutkan katup penggerak minimalnya [S1].</p>
+  <h4>Batas Cakupan</h4><p>Membahas pembacaan simbol dan fungsi dasar; tidak membahas perhitungan konstanta pegas internal atau buckling batang panjang [S1].</p>
+  <h4>Keterkaitan</h4><p>Berpasangan dengan katup 3/2 pneumatik pada Bab 3B dan Bab 8 [S1][S5].</p>
+  <h4>Kesalahan umum</h4><p>Menghubungkan silinder kerja tunggal ke katup 4/2 tanpa menyumbat satu port kerja atau gagal mengenali posisi normal memanjang [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Silinder Kerja Ganda dan Rasio Diferensial Batang Piston</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan simbol silinder dua port serta cara menghitung beda gaya dan kecepatan antara langkah maju dan mundur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca simbol silinder kerja ganda batang tunggal dan batang ganda (through-rod) serta memverifikasi perbandingan gaya/kecepatan dari label ukuran [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Dua port kerja (cap end dan rod end); perbandingan luas penampang efektif $A_{cap} = \pi D^2/4$ terhadap $A_{ann} = \pi (D^2-d^2)/4$; simbol batang ganda yang menghasilkan gaya dan kecepatan simetris kedua arah [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Diameter dalam bore $D$, diameter batang piston $d$, tekanan kerja $p$, rasio luas diferensial $\phi = A_{cap}/A_{ann}$ [S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi numerik silinder diferensial ($D = 63\text{ mm}$, $d = 28\text{ mm}$, $p = 16\text{ MPa}$): $A_{cap} = \pi (0,063)^2/4 = 3,1172 \times 10^{-3}\text{ m}^2$, $A_{ann} = \pi (0,063^2 - 0,028^2)/4 = 2,5015 \times 10^{-3}\text{ m}^2$. Diperoleh gaya maju $F_{ext} = 49,88\text{ kN}$, gaya tarik $F_{ret} = 40,02\text{ kN}$, dan rasio luas $\phi = 1,25$ [S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada debit masuk $Q = 18\text{ L/min}$ ke silinder $D = 50\text{ mm}$, $d = 22\text{ mm}$, kecepatan maju $v_{ext} = 0,153\text{ m/s}$ sedangkan kecepatan mundur lebih cepat yaitu $v_{ret} = 0,189\text{ m/s}$. Latihan: Hitung gaya maju, gaya tarik, dan rasio luas untuk silinder berlabel 80/45 mm pada tekanan 12 MPa [S7].</p>
+  <h4>Batas Cakupan</h4><p>Hanya perhitungan ideal dari label diagram tanpa efisiensi gesekan seal atau lonjakan tekanan intensifikasi [S7].</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar penting saat memahami bahaya tekanan intensifikasi akibat meter-out di Bab 11 dan rangkaian regeneratif di Bab 16 [S7].</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan maju dan mundur silinder batang tunggal sama besar ketika disuplai debit pompa yang konstan [S7].</p>
+  </details>
+  <details>
+  <summary><h3>C. Silinder Teleskopik Multitahap</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan representasi grafis silinder bertingkat untuk langkah panjang pada ruang pasang pendek.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol silinder teleskopik kerja tunggal maupun kerja ganda serta membedakan tahapan diameter keluar berurutan [S1].</p>
+  <h4>Poin bahasan</h4><p>Simbol piston bersarang bertingkat dua hingga empat tingkat; urutan keluar dimulai dari tingkat berdiameter terbesar (gaya tertinggi, kecepatan terendah) lalu berturut-turut tingkat yang lebih kecil; saluran kerja ganda pada tipe double-acting [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis bertingkat bertumpuk di dalam kotak silinder menunjukkan stage 1, stage 2, hingga stage $n$ dengan diameter berturun $D_1 &gt; D_2 &gt; \dots &gt; D_n$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca silinder teleskopik: (1) hitung jumlah segmen bertingkat di dalam simbol; (2) periksa jumlah port (1 = kerja tunggal kembali gravitasi, 2 = kerja ganda); (3) pahami bahwa tekanan kerja naik bertahap saat silinder berpindah ke tahap diameter lebih kecil untuk beban tetap [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bak truk jungkit memakai simbol silinder teleskopik tiga tingkat kerja tunggal karena berat bak membantu proses penurunan kembali. Latihan: Tentukan tahap mana yang mendorong terlebih dahulu dan mengapa tekanan manometer melonjak ketika pindah ke tahap terakhir pada beban angkat konstan [S7].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup analisis tegangan tekuk silinder teleskopik atau desain seal antar-sleeve [S1].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 7A–7B dan terkait dengan aplikasi mobile serta pembatas tekanan pada Bab 10 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Mengira seluruh tingkat teleskopik bergerak bersamaan atau tahap terkecil memanjang lebih dulu sebelum tahap terbesar [S7].</p>
+  </details>
+  <details>
+  <summary><h3>D. Simbol Peredam Akhir Langkah (Cushioning) Tetap dan Variabel</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan blok persegi kecil di sisi piston pada simbol silinder yang mencegah benturan keras pada ujung langkah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan simbol silinder dengan bantalan peredam ujung tetap dari yang dapat disetel (adjustable cushioning) pada sisi cap maupun rod [S1].</p>
+  <h4>Poin bahasan</h4><p>Kotak persegi panjang sempit pada kedua sisi atau satu sisi blok piston (fixed cushioning); tambahan panah miring 45° melintasi kotak tersebut (adjustable cushioning); fungsi memperlambat kecepatan akhir sebelum menyentuh tutup silinder [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Persegi kecil di muka piston = elemen peredam. Panah miring menembus persegi kecil = sekrup penyetel peredam yang dapat diatur [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi simbol peredam: (1) periksa apakah hanya sisi maju, sisi mundur, atau kedua sisi piston memiliki kotak peredam; (2) periksa keberadaan panah miring untuk menentukan perlu tidaknya penyetelan saat komisioning; (3) pastikan tidak ada modifikasi kecepatan berlebih tanpa bantalan memadai [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Silinder penggeser cepat pneumatik dilengkapi peredam ujung variabel di kedua sisi agar beban tidak membentur tutup silinder. Latihan: Gambar ulang simbol silinder kerja ganda dengan peredam tetap di sisi cap dan peredam variabel di sisi rod [S1].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada interpretasi simbol; penyetelan jumlah putaran jarum cushioning dilakukan saat komisioning mesin [S1].</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 2E (panah miring) dan berinteraksi dengan pengaturan kecepatan eksternal pada Bab 11 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kotak kecil di sisi piston sebagai magnet sensor posisi atau seal tambahan [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Silinder Tanpa Batang (Rodless) dan Indikator Magnetik</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan varian aktuator gerak lurus kompak yang kerap muncul di diagram otomasi pneumatik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengenali simbol silinder tanpa batang (rodless cylinder) dan modifikator magnet permanen untuk pembacaan sensor reed/Hall pada skema [S1][S2].</p>
+  <h4>Poin bahasan</h4><p>Simbol silinder pneumatik dengan kereta beban (carriage) di samping atau di atas tabung tanpa batang memanjang keluar; kotak berarsir diagonal atau tanda kutub magnet kecil di piston yang memberi sinyal ke simbol sensor eksternal [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tabung berbatang tertutup di kedua ujung dengan panah penggerak eksternal (rodless), tanda persegi magnetik di piston (magnetic piston untuk proximity switch) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah identifikasi varian khusus: (1) pastikan tidak ada garis batang menembus tutup ujung; (2) cari simbol kereta geser terhubung ke piston; (3) bila terdapat lambang sensor posisi di dekat tabung, konfirmasi keberadaan magnet pada piston; (4) catat bahwa kedua sisi tabung memiliki luas efektif simetris [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Lini pemotongan kertas menggunakan silinder rodless magnetik yang dilengkapi dua sensor magnetik di posisi ujung 0% dan 100%. Latihan: Identifikasi perbedaan ruang gerak dan simetri gaya antara silinder batang tunggal, batang ganda, dan rodless berdasarkan simbolnya [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perbandingan pita baja versus kopling magnetik internal atau panduan beban samping [S1].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 7 dan menghubungkan posisi sensor magnetik ke Bab 14 (instrumentasi dan sensor) [S1].</p>
+  <h4>Kesalahan umum</h4><p>Memperlakukan silinder tanpa batang seperti silinder diferensial dengan luas maju dan mundur yang berbeda [S1].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 8: Katup Kontrol Arah (DCV): Struktur Kotak, Jalur, dan Posisi Netral</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjadi inti tata bahasa pembacaan rangkaian dengan menguraikan notasi angka N/M katup arah, arah jalur panah internal, berbagai posisi tengah katup 4/3, dan katup geser proporsional.</p>
+  <details>
+  <summary><h3>A. Sistem Notasi N/M: Jumlah Port dan Jumlah Posisi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara membaca sebutan katup 2/2, 3/2, 4/2, 4/3, 5/2, dan 5/3 langsung dari jumlah kotak dan garis port.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menentukan secara tepat angka pertama (jumlah port aktif) dan angka kedua (jumlah posisi sakelar) dari setiap simbol katup kontrol arah [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Setiap kotak persegi melambangkan satu posisi kerja katup; angka pertama ($N$) dihitung dari jumlah garis port yang menempel pada SATU kotak saja (biasanya posisi normal/istirahat); angka kedua ($M$) dihitung dari jumlah total kotak yang berderet [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi $N/M$ di mana $N$ = jumlah port kerja/suplai/buang per kotak posisi, dan $M$ = jumlah posisi diskret katup (umumnya 2 atau 3) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penamaan katup $N/M$: (1) hitung total kotak persegi yang berdempetan → nilai $M$; (2) pilih kotak posisi istirahat (tempat garis saluran eksternal digambar terhubung) lalu hitung seluruh ujung titik garis di tepi atas dan bawah kotak tersebut → nilai $N$; (3) gabungkan menjadi format $N/M$ [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Katup tiga kotak yang kotak tengahnya memiliki dua garis di bawah (P, T) dan dua garis di atas (A, B) adalah katup 4/3. Latihan: Tentukan notasi $N/M$ dari enam sketsa simbol katup acak termasuk satu katup 5/3 dan satu katup 3/2 [S1].</p>
+  <h4>Batas Cakupan</h4><p>Membahas pembacaan notasi posisi dan port diskret; tidak mencakup konstruksi spool atau poppet internal [S1].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 3–4 (penandaan port) dan menjadi prasyarat Bab 9 (aktuasi katup) [S4][S6].</p>
+  <h4>Kesalahan umum</h4><p>Menghitung seluruh port dari ketiga kotak sekaligus sehingga katup 4/3 keliru disebut katup 12/3 [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Jalur Internal: Panah Aliran, Port Tertutup, dan Garis Silang</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan arti setiap garis lurus, panah diagonal, dan simbol huruf T di dalam kotak katup.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menafsirkan jalur aliran yang terbuka, tersilang, atau tertutup pada tiap posisi kotak katup kontrol arah [S1].</p>
+  <h4>Poin bahasan</h4><p>Panah vertikal/diagonal menunjukkan arah aliran fluida yang terhubung; tanda huruf T terbalik atau pendek menunjukkan port yang diblokir (closed port); kotak dengan panah paralel (P→A, B→T) vs panah silang (P→B, A→T) [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Panah = lintasan fluida terbuka (terhubung); T kecil = lintasan tertutup/diblokir; X silang = pembalikan jalur antara suplai/buang menuju port kerja A/B [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur simulasi mental posisi katup: (1) kunci garis eksternal P, T, A, B agar tetap diam di atas kertas; (2) geser kotak target ke lokasi garis eksternal tersebut; (3) ikuti setiap panah di dalam kotak untuk menentukan ke mana aliran pergi; (4) periksa port mana yang berakhir di tanda T tertutup [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada katup 4/2 penggerak silinder, kotak kanan berisi panah paralel (mendorong silinder maju) sedangkan kotak kiri berisi panah silang (menarik silinder mundur). Latihan: Gambarkan hasil koneksi port P, T, A, B pada ketiga posisi sebuah katup 4/3 tanpa memindahkan posisi label port luarnya [S1].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada logika koneksi dua dimensi; tidak mencakup perhitungan overlap/underlap tepi spool saat transisi posisi [S1].</p>
+  <h4>Keterkaitan</h4><p>Mendasari seluruh pembacaan skema rangkaian pada Bab 16 dan Bab 17 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menggeser label port P, T, A, B bersama kotaknya atau mengira panah di dalam kotak berarti arah gerakan fisik spool katup [S1].</p>
+  </details>
+  <details>
+  <summary><h3>C. Katup 4/3 Posisi Netral: Closed, Open, Tandem, dan Float</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan empat jenis konfigurasi tengah paling umum pada katup hidrolik tiga posisi berdasarkan perilakunya terhadap pompa dan beban.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menilai dampak masing-masing tipe pusat katup 4/3 (closed center, open center, tandem center, float center) terhadap penahanan beban dan panas pompa [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Closed center (semua port diblokir — perlu pompa variabel atau relief); Open center (semua port terhubung ke T — pompa unloading namun beban jatuh); Tandem center (P→T terbuka, A dan B diblokir — pompa unloading dan beban tertahan); Float center (P diblokir, A dan B terhubung ke T — aktuator bebas bergerak manual) [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tipe netral: Closed (P,T,A,B diblokir), Open (P,T,A,B terhubung), Tandem (P→T; A,B diblokir), Float (P diblokir; A,B→T) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah memilih analisis pusat katup: (1) periksa apakah pompa tetap atau variabel (pompa tetap menyukai tandem/open agar tidak panas); (2) periksa apakah silinder harus terkunci di tengah langkah (wajib A dan B diblokir); (3) periksa apakah beban harus bisa digerakkan gaya luar saat netral (pilih float); (4) verifikasi dengan kotak tengah diagram [S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Katup 4/3 pengangkat garpu forklift menggunakan pusat tandem sehingga saat tuas dilepas, beban tidak turun dan oli pompa langsung mengalir kembali ke tangki bertekanan rendah. Latihan: Evaluasi empat skenario mesin (klem hidrolik berpompa tetap, winch derek, silinder tekan horizontal yang harus bisa digeser tangan, sistem pompa kompensator) dan tentukan tipe pusat yang tepat [S7].</p>
+  <h4>Batas Cakupan</h4><p>Hanya membandingkan perilaku fungsional empat konfigurasi pusat utama; varian khusus seperti P→A/B (regenerative center) dibahas pada Bab 16 [S1][S7].</p>
+  <h4>Keterkaitan</h4><p>Sangat menentukan ketika menganalisis pembuangan panas unit HPU pada Bab 12 dan skema pabrik pada Bab 18 [S7].</p>
+  <h4>Kesalahan umum</h4><p>Memasang katup closed center pada pompa perpindahan tetap tanpa unloading sehingga seluruh aliran terbuang terus melalui relief valve dan memanaskan oli [S7].</p>
+  </details>
+  <details>
+  <summary><h3>D. Katup Arah 5/2 dan 5/3 pada Sistem Pneumatik</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa katup lima port mendominasi pneumatik serta tiga varian posisi tengah katup 5/3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi fungsi jalur pembuangan terpisah (port 3 dan 5) pada katup 5/2 dan 5/3 serta membedakan pusat tertutup, pusat buang, dan pusat bertekanan [S1][S4][S5].</p>
+  <h4>Poin bahasan</h4><p>Dua port buang terpisah (3 dan 5) memungkinkan pengaturan kecepatan silinder terpisah melalui muffler throttle; katup 5/3 closed center (menghentikan piston sementara), exhaust center (udara dibuang agar piston dapat digeser tangan), dan pressure center (kedua ruang bertekanan sehingga piston seimbang/tertahan kaku) [S4][S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>Katup 5/2 (port 1,2,3,4,5 dua posisi), katup 5/3 closed/exhaust/pressure center [S4][S5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur membaca katup 5/3: (1) pastikan port 1, 2, 3, 4, 5 terhubung dengan benar; (2) amati kotak tengah (semua tanda T = closed; 2→3 dan 4→5 terbuka = exhaust; 1→2 dan 1→4 terbuka = pressure); (3) cocokkan dengan kebutuhan keselamatan saat tombol darurat ditekan [S4][S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pintu pengaman pneumatik memakai katup 5/3 exhaust center sehingga saat sistem mati darurat, operator dapat menggeser pintu secara manual. Latihan: Tentukan pilihan pusat katup 5/3 yang paling aman untuk tiga kasus: penjepit benda kerja, pintu darurat, dan pemosisi silinder kerja ganda dengan beban ringan [S4][S5].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kalkulasi waktu buang udara atau ukuran peredam silencer [S4].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 3A–3B dan digunakan langsung pada Bab 17 (rangkaian pneumatik dasar) [S4][S5].</p>
+  <h4>Kesalahan umum</h4><p>Mengira katup 5/3 closed center dapat mengunci posisi silinder pneumatik seakurat dan sekaku sistem hidrolik padahal udara bersifat kompresibel [S5].</p>
+  </details>
+  <details>
+  <summary><h3>E. Posisi Transisi dan Representasi Simbol Antara (Interim)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara membaca garis putus-putus tambahan di antara kotak katup untuk mengenali kondisi sesaat saat spool bergerak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menafsirkan simbol posisi transisi terbuka (negative overlap) versus tertutup (positive overlap) di antara kotak kerja utama pada diagram hidrolik presisi [S1].</p>
+  <h4>Poin bahasan</h4><p>Kotak atau batas garis putus-putus di antara kotak utama; perbedaan transisi yang memblokir sejenak agar tekanan pompa tidak anjlok (positive overlap) terhadap transisi yang menghubungkan semua port sesaat untuk mengurangi kejutan hidrolik (negative overlap) [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas garis putus-putus antarposisi = kondisi peralihan sesaat (switching transition). Kotak tegas = posisi menetap (steady position) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan transisi: (1) pisahkan kotak bergaris tegas (posisi tunak) dari bagian bergaris putus-putus di antaranya; (2) jangan memasukkan kondisi transisi saat menghitung nilai $M$ pada notasi $N/M$; (3) identifikasi apakah pompa tetap terlindung dari lonjakan tekanan selama perpindahan posisi [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada katup 4/3 dengan beban besar yang bergerak cepat, simbol transisi negatif membantu meredam water hammer saat arah dibalik. Latihan: Periksa dua skema katup 4/3 hidrolik dan tentukan apakah perpindahan dari kiri ke tengah berisiko mengunci atau melonggarkan tekanan sejenak [S1].</p>
+  <h4>Batas Cakupan</h4><p>Hanya membaca tanda grafis kondisi transisi; perancangan kelonggaran spool internal berada di luar cakupan [S1].</p>
+  <h4>Keterkaitan</h4><p>Memperdalam Bab 8A–8C sebelum membahas mekanisme aktuasi pada Bab 9 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menghitung posisi transisi bergaris putus-putus sebagai posisi tetap sehingga katup 4/3 keliru disebut 4/5 [S1].</p>
+  </details>
+  <details>
+  <summary><h3>F. Katup Arah Proporsional dan Simbol Garis Ganda</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan ciri visual yang membedakan katup arah on/off sederhana dari katup proporsional maupun servo yang mengatur arah sekaligus debit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi katup kontrol arah proporsional dari garis paralel di atas dan bawah kotak serta panah miring pada kumparan solenoid [S1].</p>
+  <h4>Poin bahasan</h4><p>Dua garis horizontal paralel di tepi atas dan bawah seluruh deret kotak (menandakan posisi antara yang tak terhingga/kontinu); solenoid proporsional dengan panah miring 45°; indikasi umpan balik posisi spool (LVDT) bila tersedia [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis batas ganda atas-bawah = pengaturan posisi kontinu (proporsional/servo). Solenoid dengan panah miring = kontrol arus listrik variabel [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi katup kontinu: (1) cek apakah terdapat dua garis batas sejajar di sepanjang kotak; (2) pastikan simbol kumparan solenoid memiliki panah miring melintang; (3) periksa apakah ada jalur drain eksternal Y dan suplai pilot X untuk tipe dua tahap; (4) bedakan dari katup on/off yang hanya memiliki satu garis tepi [S1][S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada mesin uji beban dinamis, katup arah 4/3 proporsional berbatas garis ganda dapat mengubah kecepatan silinder sebanding dengan sinyal arus 4–20 mA. Latihan: Bedakan tiga simbol katup 4/3 (on/off standar, proporsional dengan solenoid variabel, servo dengan umpan balik posisi) [S1].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan simbol grafis; pemrograman PID dan kurva histeresis dibahas pada rumpun sistem kendali [S1].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 8 dan menyiapkan transisi ke mekanisme penggerak katup pada Bab 9 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menganggap katup berbatas garis ganda hanyalah kesalahan garis tebal di cetakan sehingga memperlakukannya sebagai katup sakelar on/off biasa [S1].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 9: Mekanisme Aktuasi Katup: Manual, Mekanis, Pilot Fluida, dan Elektrik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan seluruh simbol penggerak di sisi kiri dan kanan kotak katup arah, mekanisme penahan posisi (detent), pegas pengembali, serta gabungan elektro-pilot dua tahap.</p>
+  <details>
+  <summary><h3>A. Aktuasi Manual: Tombol, Tuas, Pedal, dan Penahan (Detent)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan lambang tangan/kaki yang dioperasikan langsung oleh manusia beserta penanda pengunci posisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol aktuasi tombol tekan, tarik, tuas tangan, pedal kaki, serta mekanisme pengunci posisi detent di sisi kotak katup [S1].</p>
+  <h4>Poin bahasan</h4><p>Bentuk blok tombol umum (pushbutton); lingkaran di ujung tuas (tuas tangan); bentuk alas kaki (pedal); lekukan V atau takik garis sejajar (detent/pengunci posisi) yang membedakan katup bistabil manual dari spring return [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Simbol menempel di sisi luar kotak posisi: posisi yang terdekat dengan simbol penggerak adalah kotak yang aktif ketika penggerak ditekan [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca aktuasi manual: (1) amati bentuk ujung tuas/tombol; (2) periksa keberadaan lekukan detent (bila ada, katup tetap di posisi baru setelah tangan dilepas); (3) periksa sisi berlawanan apakah terdapat pegas zigzag (kembali otomatis saat dilepas) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Katup darurat pneumatik memakai simbol tombol jamur merah (pushbutton) di satu sisi dan pegas di sisi lain, atau detent tarik-untuk-reset. Latihan: Gambarkan pasangan penggerak untuk katup 4/3 tuas tangan yang kembali otomatis ke tengah versus yang mengunci di ketiga posisinya [S1].</p>
+  <h4>Batas Cakupan</h4><p>Hanya membaca simbol penggerak manual; ergonomi gaya dorong tuas dibahas di perancangan mesin [S1].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 8 dan langsung berpasangan dengan simbol penggerak mekanis pada Bab 9B [S1].</p>
+  <h4>Kesalahan umum</h4><p>Mengira simbol lekukan detent di luar kotak katup adalah indikator katup pengaman atau saringan udara [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Aktuasi Mekanis: Plunger, Roller, dan Roller Satu Arah</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan simbol katup batas (limit valve) yang ditekan langsung oleh nok (cam) atau batang piston.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan simbol plunger tetap, roller cam dua arah, serta roller idle-return satu arah (flipper) pada rangkaian otomasi mekanis [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Plunger lurus (tekanan aksial langsung); lingkaran kecil di ujung batang (roller dua arah); lingkaran berengsel dengan panah arah atau garis patah (roller satu arah / idle return yang hanya memicu saat silinder bergerak ke satu arah saja) [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Lingkaran kecil = rol pengikut nok. Simbol engsel patah = aksi satu arah (menghindari pemicuan ganda saat gerakan mundur) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan limit valve di skema: (1) identifikasi tag katup dan cari tanda garis posisi yang cocok di dekat batang silinder (misalnya 1.2 di langkah awal, 1.3 di langkah akhir); (2) periksa apakah roller bertipe dua arah atau satu arah; (3) pastikan orientasi panah arah pemicuan sesuai langkah silinder [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada rangkaian pneumatik dengan potensi sinyal tumpang tindih, roller satu arah 1.3 hanya aktif saat silinder memanjang dan melipat bebas saat silinder memendek. Latihan: Analisis kapan katup roller satu arah tertekan pada siklus langkah maju-mundur dua silinder [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kalkulasi profil nok mekanis atau gaya geser batang roller [S1].</p>
+  <h4>Keterkaitan</h4><p>Esensial saat membaca skema rangkaian berurutan pneumatik tanpa PLC pada Bab 17 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Mengganti simbol roller satu arah dengan roller dua arah tanpa menyadari risiko sinyal ganda yang mengunci katup memori [S1].</p>
+  </details>
+  <details>
+  <summary><h3>C. Aktuasi Elektrik: Solenoid Tunggal, Ganda, dan Manual Override</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan simbol kumparan listrik yang menempel pada kotak katup beserta tombol tekan uji manual darurat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca simbol solenoid tunggal dan ganda, indikasi tombol uji darurat (manual override), serta hubungan koil ke daftar referensi listrik [S1][S6].</p>
+  <h4>Poin bahasan</h4><p>Persegi panjang dengan garis miring tunggal di dalamnya (solenoid kumparan listrik); penambahan simbol tombol tekan kecil di dekat solenoid (manual override untuk komisioning); label kode kumparan (Y1, Y2, atau solenoid a/b) [S1][S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kotak bergaris miring tunggal = solenoid listrik. Label tag Y1/Y2 atau a/b = penghubung silang ke diagram listrik/PLC [S1][S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi solenoid: (1) pastikan jumlah solenoid (tunggal + pegas = monostabil; ganda + detent/pegas tengah = bistabil atau 3 posisi); (2) cocokkan huruf a/b terhadap port A/B hidrolik sesuai ISO 9461; (3) catat keberadaan manual override bila diperlukan pengujian tanpa daya listrik [S1][S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Katup 5/2 bistabil pneumatik memiliki solenoid Y1 (port 14) dan Y2 (port 12); bila tegangan terputus, katup tetap pada posisi terakhirnya. Latihan: Jelaskan perbedaan perilaku fail-safe antara katup solenoid tunggal berperegas dan katup solenoid ganda saat listrik pabrik padam [S1].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada simbol solenoid di sisi fluida; perhitungan arus koil 24 VDC / 220 VAC berada di ranah teknik kelistrikan [S1].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 4C (ISO 9461) dan menghubungkan skema daya fluida dengan dokumen listrik pada Bab 18 [S6].</p>
+  <h4>Kesalahan umum</h4><p>Mengira garis miring tunggal di dalam kotak solenoid menandakan katup proporsional atau arah aliran oli [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Aktuasi Pilot Fluida dan Penggerak Gabungan Solenoid-Pilot</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana katup besar yang membutuhkan gaya geser tinggi dikendalikan melalui katup pilot kecil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol penggerak pilot pneumatik/hidrolik (segitiga di kotak penggerak), tipe suplai internal vs eksternal, serta unit dua tahap solenoid-pilot [S1][S6].</p>
+  <h4>Poin bahasan</h4><p>Segitiga kosong di luar kotak (pilot pneumatik) atau segitiga hitam (pilot hidrolik); kotak gabungan solenoid menempel dengan segitiga pilot (piloted solenoid valve); garis titik-garis sumber pilot internal dari P vs jalur X eksternal [S1][S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Segitiga di luar kotak katup = aktuasi tekanan pilot. Suplai internal (cabang dari P) versus suplai eksternal (port X terpisah) [S1][S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca katup dua tahap: (1) identifikasi katup utama (berukuran besar pada saluran daya); (2) baca simbol aktuasi gabungan solenoid + segitiga pilot di ujung kotak; (3) pastikan sumber tekanan pilot berasal dari saluran internal atau eksternal X; (4) periksa kebutuhan saluran drain Y bila digunakan pada hidrolik bertekanan balik tinggi [S1][S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Katup hidrolik NG16 atau NG25 memakai solenoid kecil untuk menggerakkan spool pilot yang kemudian menggeser spool utama dengan tekanan pilot minimal 6 bar. Latihan: Bedakan tiga simbol penggerak: solenoid langsung, pilot fluida murni, dan solenoid-pilot dengan drain eksternal [S1][S6].</p>
+  <h4>Batas Cakupan</h4><p>Membahas pembacaan simbol dua tahap; pemilihan tekanan cracking minimum katup pilot didokumentasikan di katalog pabrikan [S1].</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan Bab 4B (port X/Y) dengan pembacaan blok manifold pabrik besar pada Bab 18 [S6].</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa ketersediaan suplai pilot internal minimum pada katup open center saat mesin baru dinyalakan [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Kombinasi Pegas Pengembali dan Keamanan Fail-Safe</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan bagaimana pegas pengembali dan penggerak sisi berlawanan menentukan posisi aman sistem ketika daya hilang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menganalisis kondisi posisi katup saat terjadi kehilangan listrik atau kehilangan tekanan pilot dari konfigurasi simbol penggerak [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Pegas tunggal pada katup dua posisi (kembali ke posisi normal); pegas ganda pada katup tiga posisi (kembali ke pusat netral); perbandingan ketiadaan pegas pada katup memori bistabil; urutan evaluasi darurat [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis zigzag pegas di satu sisi = monostabil (spring-return). Garis zigzag di kedua sisi kotak tengah = spring-centered [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji keamanan berbasis skema: (1) hilangkan secara mental seluruh sinyal listrik dan tekanan pilot dari gambar; (2) biarkan hanya gaya pegas yang bekerja mendorong kotak katup; (3) telusuri jalur fluida baru yang terbentuk; (4) evaluasi apakah beban jatuh, terjepit, atau berhenti aman [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penjepit benda kerja hidrolik sebaiknya menggunakan katup solenoid ganda berpusat tertutup atau katup check pilot-operated agar benda tidak terlepas saat listrik padam mendadak. Latihan: Lakukan simulasi mati listrik pada tiga skema katup (3/2 NC pegas, 5/2 bistabil, 4/3 open center) lalu laporkan risiko keselamatan masing-masing [S7].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada logika posisi katup saat gagal daya; analisis keandalan ISO 13849-1 (PL/SIL) berada di luar cakupan [S1].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 9 dan langsung diterapkan pada audit keselamatan skema lapangan di Bab 19 [S1][S7].</p>
+  <h4>Kesalahan umum</h4><p>Memasang katup spring-centered open center pada beban vertikal tanpa memikirkan arah jatuhnya beban ketika tegangan listrik hilang [S7].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 10: Katup Pengontrol Tekanan: Relief, Reducing, Sequence, dan Counterbalance</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan keempat katup tekanan utama yang memiliki bentuk kotak dasar serupa namun dibedakan oleh kondisi normal (terbuka/tertutup), sumber sinyal pilot, dan saluran drain.</p>
+  <details>
+  <summary><h3>A. Katup Pengaman Tekanan (Pressure Relief Valve)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pembeda utama simbol relief valve dari katup tekanan lainnya: normal tertutup, pilot dari hulu, dan drain ke tangki.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol relief valve aksi langsung dan pilot-operated beserta makna pegas yang dapat disetel dan saluran pembuangan T [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Satu kotak normal tertutup (panah terputus/offset terhadap jalur P→T); garis putus-putus pilot diambil dari sisi hulu (inlet P); pegas dengan panah miring (setting tekanan maksimum); aliran keluar langsung menuju simbol tangki T [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kotak tunggal offset (normally closed), pilot hulu (mendeteksi tekanan sistem), pegas variabel (tekanan set $p_{set}$), keluaran T (atmosfer tangki) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan identifikasi tiga ciri relief valve: (1) pastikan kotak dalam kondisi tertutup normal; (2) periksa garis pilot berasal dari sisi MASUK (hulu); (3) pastikan keluaran langsung kembali ke tangki (bukan menuju aktuator kedua). Jika dilengkapi port V eksternal, artinya dapat di-vent untuk unloading [S1][S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Relief valve utama disetel pada 180 bar untuk membatasi tekanan pompa bila silinder menabrak pembatas mekanis. Latihan: Gambarkan simbol relief valve aksi langsung dan relief valve pilot-operated lengkap dengan saluran venting V [S1][S6].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup analisis dinamika lonjakan tekanan cracking atau pemilihan ukuran orifis dudukan poppet [S1].</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 2B (garis pilot) dan Bab 4B (port V) serta hadir hampir di seluruh skema hidrolik Bab 16 [S6].</p>
+  <h4>Kesalahan umum</h4><p>Tertukar antara relief valve (pilot dari hulu, ke tangki) dengan reducing valve (pilot dari hilir, ke aktuator) [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Katup Penurun Tekanan (Pressure Reducing Valve)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan katup yang mempertahankan tekanan cabang lebih rendah dari tekanan saluran utama dengan kondisi normal terbuka.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol pressure reducing valve dua arah dan tiga arah serta menjelaskan alasan teknis keberadaan drain eksternal Y [S1][S6].</p>
+  <h4>Poin bahasan</h4><p>Satu kotak normal terbuka (panah menghubungkan inlet ke outlet); garis putus-putus pilot diambil dari sisi HILIR (outlet tekanan rendah); wajib memakai saluran drain eksternal ke tangki agar tekanan balik tidak menggeser setting pegas; hitungan daya panas akibat reduksi tekanan [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kotak tunggal sejajar (normally open), pilot hilir (mendeteksi tekanan tereduksi $p_{out}$), drain eksternal Y (kembali ke tangki) [S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi kerugian daya panas akibat throttling reduksi tekanan: $P_{loss} = (p_{in} - p_{out}) \cdot Q$. Untuk $p_{in} = 180\text{ bar}$, $p_{out} = 65\text{ bar}$, dan $Q = 24\text{ L/min} = 4 \times 10^{-4}\text{ m}^3/\text{s}$, diperoleh $P_{loss} = 115 \times 10^5 \times 4 \times 10^{-4} = 4,60\text{ kW}$ [S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Cabang klem benda kerja menggunakan pressure reducing valve pada 65 bar dari sistem utama 180 bar sehingga pada debit 24 L/min timbul disipasi panas sekitar 4,60 kW. Latihan: Identifikasi perbedaan tiga ciri antara simbol relief valve dan reducing valve pada sebuah lembar skema multi-cabang [S1][S7].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan simbol dan estimasi panas dasar; desain katup penurun tiga arah presisi tidak dirinci [S1].</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 10A dan menjadi kunci pembacaan cabang multi-tekanan pada Bab 18 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Lupa menghubungkan port drain eksternal Y pada katup reducing sehingga oli bocor terjebak dan menaikkan tekanan cabang menyamai tekanan utama [S6].</p>
+  </details>
+  <details>
+  <summary><h3>C. Katup Urutan (Sequence Valve) dan Check Bypass</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan simbol katup yang membuka jalur menuju aktuator kedua setelah tekanan di cabang pertama mencapai nilai tertentu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol sequence valve dan membedakannya dari relief valve melalui keluaran bertekanan serta saluran drain eksternal [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Kotak normal tertutup; garis pilot dari hulu (cabang 1); keluaran menuju aktuator cabang 2 (bukan ke tangki); drain eksternal Y wajib karena sisi keluaran masih bertekanan; sering diparalel dengan katup searah (check valve) agar aliran balik bebas [S1][S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Sequence valve (normally closed, pilot hulu, drain eksternal Y, keluaran port kerja kedua). Bypass check valve (memungkinkan aliran mundur tanpa melewati ambang tekanan) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca rangkaian sekuen: (1) periksa tekanan ambang pegas pada simbol (misalnya 40 bar); (2) pastikan silinder 1 mencapai ujung langkah terlebih dahulu sehingga tekanan naik ke 40 bar; (3) setelah terbuka, aliran mengalir ke silinder 2; (4) saat arah dibalik, periksa jalur balik lewat check valve paralel [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada mesin klem-dan-bor, silinder klem harus menjepit penuh hingga tekanan 45 bar sebelum sequence valve membuka jalur ke silinder bor. Latihan: Bandingkan simbol relief valve dan sequence valve dari tiga atribut: sumber pilot, tujuan keluaran, dan jenis drain [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pembandingan efisiensi sekuen tekanan versus sekuen sensor limit switch elektronik [S7].</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Bab 10A menuju pembacaan rangkaian multi-aktuator hidrolik pada Bab 16 [S1][S7].</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan drain internal pada sequence valve sehingga tekanan kerja di cabang kedua menambah beban balik pada pegas pengaturan [S6].</p>
+  </details>
+  <details>
+  <summary><h3>D. Katup Penahan Beban (Counterbalance Valve)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan simbol katup yang mencegah beban vertikal jatuh bebas dengan menciptakan tekanan balik terkendali.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan simbol counterbalance valve berpenggerak pilot internal/eksternal dari sequence valve serta peran check valve internal untuk aliran balik [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Kotak normal tertutup dengan check valve paralel integral; kombinasi sinyal pilot internal (mencegah lonjakan beban) dan pilot eksternal dari jalur suplai berlawanan (membuka katup dengan ringan saat silinder sengaja diturunkan); aplikasi pada derek dan silinder press vertikal [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Counterbalance valve (pilot rasio seperti 3:1 atau 4:1 antara port berlawanan dan saluran utama beban, check valve aliran naik bebas) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah memverifikasi arah pemasangan pada diagram: (1) pastikan aliran naik ke sisi pendukung beban melewati simbol check valve bebas; (2) pastikan saat beban turun, fluida harus melewati kotak katup yang ditahan pegas; (3) periksa asal garis pilot pembuka eksternal berasal dari sisi berlawanan silinder [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Silinder lengan ekskavator memakai counterbalance valve yang disetel sekitar 1,3 kali tekanan tahan statis beban agar tidak merayap turun saat katup arah netral. Latihan: Telusuri arah aliran naik dan turun melalui simbol counterbalance valve pada skema pengangkat vertikal [S7].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada logika simbol dan fungsi penahan beban; pemilihan rasio pilot optimal memerlukan perhitungan dinamika beban [S7].</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 6E (rem mekanis) dan Bab 10C (sequence valve) dalam konteks keselamatan beban vertikal [S1][S7].</p>
+  <h4>Kesalahan umum</h4><p>Memasang arah check valve counterbalance terbalik pada skema sehingga beban bebas meluncur turun tanpa tahanan [S7].</p>
+  </details>
+  <details>
+  <summary><h3>E. Katup Unloading dan Regulator Tekanan Pneumatik</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan simbol katup pengosong tekanan pompa dengan regulator udara bertekanan (PRV) pada unit FRL.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol unloading valve hidrolik (pilot eksternal X dari jalur tekanan tinggi) dan simbol regulator pneumatik dengan lubang pelepas (relieving) [S1][S4].</p>
+  <h4>Poin bahasan</h4><p>Unloading valve (normal tertutup, pilot dari cabang akumulator/tekanan tinggi untuk mengalihkan aliran pompa ke tangki); regulator pneumatik (mirip reducing valve namun dilengkapi tanda segitiga kecil pembuang tekanan lebih ke atmosfer tanpa drain tangki) [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Relieving regulator (tanda segitiga kecil exhaust ke udara bebas saat tekanan hilir melebihi setelan), non-relieving regulator (tanpa simbol pembuang) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi kedua katup: (1) pada hidrolik, pastikan apakah garis pilot X berasal dari cabang lain (unloading) atau dari hulu dirinya sendiri (relief); (2) pada pneumatik, cari tanda segitiga pembuang kecil di sisi kotak untuk membedakan tipe relieving dari non-relieving [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Rangkaian pompa ganda memakai unloading valve untuk membuang aliran pompa besar ke tangki begitu tekanan sistem melewati 70 bar sementara pompa kecil tetap menekan beban. Latihan: Klasifikasikan kelima simbol katup tekanan Bab 10 ke dalam matriks perbandingan: posisi normal, sumber pilot, tujuan keluaran, dan jenis drain [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup desain rangkaian akumulator ganda atau dinamika tekanan kejut regulator gas [S1].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10 dan menghubungkan regulator udara langsung ke unit FRL pada Bab 13 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Mengira unloading valve berfungsi sebagai relief valve pengaman sehingga salah meletakkan titik pengambilan garis pilotnya [S1].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 11: Katup Pengontrol Aliran dan Katup Searah (Check &amp; Logic Valves)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan simbol pembatas aliran (throttle/orifice), pengatur aliran terkompensasi tekanan, katup searah (check valve), pilot-operated check valve, serta elemen logika OR/AND.</p>
+  <details>
+  <summary><h3>A. Katup Searah (Check Valve) dan Pilot-Operated Check Valve</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan simbol bola-dan-dudukan dasar serta varian dengan jalur pembuka pilot eksternal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi arah aliran bebas dan blokir pada check valve biasa serta mekanisme buka paksa pada pilot-operated check valve (PO check) [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Bola duduk pada bentuk V (tanpa pegas atau dengan pegas penahan tekanan cracking); garis putus-putus pilot menuju sisi bawah bola untuk membuka paksa aliran balik (PO check); perbedaan dengan counterbalance untuk beban inersia rendah [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Lingkaran bola + dudukan V = check valve. Pegas kecil = tekanan buka awal (cracking pressure). Garis pilot putus-putus = sinyal pembuka dari jalur berlawanan [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca simbol searah: (1) arah yang mendorong bola menjauh dari V adalah aliran bebas; (2) arah yang menekan bola ke V adalah terblokir; (3) pada PO check, bila tekanan hadir di garis pilot putus-putus, katup terbuka untuk aliran balik [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Silinder penjepit hidrolik memakai PO check valve di sisi cap agar tidak melonggar oleh kebocoran spool katup arah 4/3 selama penekanan berlangsung. Latihan: Tentukan kondisi buka/tutup sepasang PO check valve (double PO check) ketika kedua port A dan B berada pada posisi netral katup arah [S1].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada simbol logika aliran; perhitungan rasio luas pembuka pilot terhadap tekanan beban dibahas pada panduan desain rangkaian [S1].</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 10D dan kerap dipakai berdampingan pada skema penjepit di Bab 16 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menggambar arah dudukan V terbalik sehingga fluida terblokir saat seharusnya mengalir bebas menuju beban [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Throttle, Orifice, dan Katup Cekik Dua Arah</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan simbol hambatan aliran peka viskositas dari lubang tajam (orifice) dan bentuk variabel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol orifice tetap, throttle variabel, serta mengestimasi penurunan tekanan lokal menggunakan koefisien kehilangan aliran [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Dua busur lengkung saling membelakangi (throttle tetap panjang/peka viskositas); garis zig-zag/menyempit tajam (orifice kurang peka viskositas); panah miring 45° (dapat disetel); hubungan rugi tekanan terhadap kuadrat kecepatan aliran [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Koefisien rugi lokal $K$, massa jenis fluida $\rho$ ($\text{kg/m}^3$), kecepatan rata-rata $v$ (m/s), penurunan tekanan $\Delta p = K \cdot (\rho v^2 / 2)$ [S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi penurunan tekanan lokal pada hambatan aliran: untuk $K = 4,5$, oli $\rho = 870\text{ kg/m}^3$, dan $v = 3,2\text{ m/s}$, diperoleh $\Delta p = 4,5 \times (870 \times 3,2^2 / 2) = 20044,8\text{ Pa} \approx 0,20\text{ bar}$ [S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah katup cekik manual menghasilkan rugi tekanan sekitar 0,20 bar ketika dilewati oli pada kecepatan 3,2 m/s. Latihan: Hitung penurunan tekanan baru apabila kecepatan aliran meningkat dua kali lipat dan jelaskan pengaruhnya terhadap panas oli [S7].</p>
+  <h4>Batas Cakupan</h4><p>Hanya estimasi satu titik dengan koefisien $K$ konstan; tidak menggantikan uji kurva aliran $Q$–$\Delta p$ katalog pabrikan [S7].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 2E (panah miring) dan berpasangan dengan check valve pada Bab 11C [S1][S7].</p>
+  <h4>Kesalahan umum</h4><p>Menganggap katup throttle biasa dapat mempertahankan kecepatan silinder tetap konstan meskipun beban eksternal berubah drastis [S7].</p>
+  </details>
+  <details>
+  <summary><h3>C. One-Way Flow Control: Konfigurasi Meter-In versus Meter-Out</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kombinasi paralel throttle variabel dengan check valve serta posisi pemasangannya di sisi masuk atau keluar aktuator.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menentukan apakah satu-arah pengatur aliran pada diagram bekerja sebagai meter-in, meter-out, atau bleed-off berdasarkan arah check valve [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Throttle paralel dengan check valve di dalam satu kotak garis titik-garis; arah cekik saat masuk ke aktuator (meter-in — cocok untuk beban penahan) vs cekik saat keluar dari aktuator (meter-out — wajib untuk beban yang menarik/overrunning) [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Simbol gabungan dalam kotak: aliran bebas melewati bola check, aliran terkontrol melewati busur throttle variabel [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi arah pemasangan: (1) periksa arah mana bola check terbuka bebas; (2) perhatikan langkah yang sedang dikontrol (maju/mundur); (3) bila fluida dicekik saat memasuki silinder, beri label meter-in; bila dicekik saat meninggalkan silinder menuju tangki, beri label meter-out [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pemotongan logam menggunakan silinder pneumatik atau hidrolik, arah meter-out dipilih agar mata bor tidak melonjak maju ketika menembus sisi belakang pelat. Latihan: Telusuri arah aliran maju dan mundur pada dua skema kontrol aliran satu arah di sisi rod end silinder [S7].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kalkulasi lonjakan tekanan intensifikasi ekstrem di sisi rod akibat penyekikan meter-out ekstrem [S7].</p>
+  <h4>Keterkaitan</h4><p>Berpasangan erat dengan rasio diferensial silinder pada Bab 7B dan rangkaian pneumatik Bab 17 [S1][S7].</p>
+  <h4>Kesalahan umum</h4><p>Memasang pengatur aliran meter-in pada silinder beban tarik (overrunning) sehingga piston melonjak lepas kendali [S7].</p>
+  </details>
+  <details>
+  <summary><h3>D. Katup Pengatur Aliran Terkompensasi Tekanan (Pressure-Compensated)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan simbol katup pengatur aliran presisi yang menjaga debit stabil walaupun tekanan beban berubah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi tanda panah tambahan pengompensasi tekanan di dalam kotak flow control serta membedakannya dari throttle biasa [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Simbol kotak throttle variabel ditambah panah kompensator vertikal/internal (tanda kurva/kotak penyeimbang beda tekanan) dan simbol suhu bila terkompensasi temperatur; perbedaan tipe dua jalur (two-way) dan tiga jalur (three-way priority) [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Throttle variabel + simbol panah kompensator tekanan internal di dalam satu enklosur = flow control terkompensasi tekanan [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca katup kompensasi: (1) bedakan dari throttle sederhana dengan mencari garis panah kompensasi di dalam bingkai simbol; (2) pastikan apakah terdapat port ketiga menuju tangki (three-way) atau hanya dua port seri (two-way); (3) catat arah aliran prioritas bila tiga jalur [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin asah silinder memakai flow control dua jalur terkompensasi tekanan sehingga laju pemakanan meja tetap seragam sepanjang perubahan kekerasan material benda kerja. Latihan: Bandingkan stabilitas kecepatan saat beban naik 50 bar antara throttle biasa dan flow control terkompensasi tekanan pada skema [S7].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan simbol dan perilaku fungsional; tidak membahas struktur pegas hydrostat internal [S1].</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 11B–11C sebelum membahas elemen logika fluida pada Bab 11E [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menganggap tanda lingkaran atau kotak kecil tambahan di samping throttle sebagai saringan partikel halus [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Elemen Logika Pneumatik: Shuttle Valve (OR) dan Dual-Pressure Valve (AND)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan simbol katup logika dasar yang menggabungkan dua sinyal pengendali tanpa memerlukan PLC.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca simbol shuttle valve (gerbang OR) dan two-pressure valve (gerbang AND) serta menelusuri jalur keluaran logika pada skema [S1][S4].</p>
+  <h4>Poin bahasan</h4><p>Shuttle valve (OR): dua masukan berhadapan dengan bola bebas yang menutup sisi bertekanan lebih rendah; Two-pressure valve (AND): dua masukan berhadapan dengan spool bentuk H yang hanya membuka port keluaran bila kedua sisi menerima tekanan bersamaan; port keluaran di tengah [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Gerbang OR (bola di dalam dudukan V ganda — keluaran 2 aktif bila 1 atau 1' aktif); gerbang AND (spool ganda simetris — keluaran 2 aktif hanya bila 1 DAN 1' aktif) [S1][S5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pengujian tabel kebenaran dari simbol: (1) beri nomor masukan 1 dan 1' serta keluaran 2; (2) uji empat kombinasi (0-0, 1-0, 0-1, 1-1); (3) geser bola (OR) atau blok spool H (AND) secara mental; (4) pastikan apakah sinyal keluar hanya terjadi pada kombinasi yang diinginkan [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tombol start ganda tangan (two-hand safety) pada mesin cetak kecil memakai two-pressure valve (AND) sehingga silinder baru turun jika kedua tombol ditekan bersamaan. Latihan: Rancang tabel kebenaran serta identifikasi simbol mana yang mencegah udara bocor mundur ke saluran yang tidak aktif [S1].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada logika OR/AND dasar; desain sirkuit keselamatan two-hand bersertifikat standar ISO 13851 memerlukan komponen tersertifikasi khusus [S1].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 11 dan langsung diterapkan pada rangkaian pneumatik Bab 17 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menggambar atau memasang dua buah tee (T) biasa sebagai pengganti shuttle valve sehingga udara langsung keluar lewat exhaust tombol yang tidak ditekan [S1].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 12: Simbol Akumulator Hidrolik, Penukar Panas, dan Pengkondisi Fluida</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas simbol bejana penyimpan energi bertekanan (akumulator), penukar panas berpendingin udara maupun air, serta pemanas oli pada unit HPU.</p>
+  <details>
+  <summary><h3>A. Simbol Akumulator Berpegas, Berpemberat, dan Bergas (Bladder/Piston)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pembeda visual di dalam kapsul oval akumulator untuk mengenali jenis elemen penyimpan energi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol akumulator tipe pegas, pemberat, dan gas nitrogen (bladder, piston, diaphragm) serta aturan penggambaran gas di bagian atas [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Bentuk kapsul lonjong vertikal dengan satu port oli di bagian bawah; pegas di atas (spring-loaded); balok pemberat di atas (weight-loaded); segitiga kosong menghadap ke atas/bawah di ruang atas (gas-charged) disertai garis pemisah diafragma/piston bila dibedakan [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kapsul lonjong vertikal + segitiga kosong (ruang gas nitrogen bertekanan) + port oli di dasar. Tekanan pra-isi gas $P_0$ (bar) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi ukuran akumulator gas isotermal dari data skema: $V_0 = \Delta V / ((P_0/P_1) - (P_0/P_2))$. Untuk $P_1 = 120\text{ bar}$, $P_2 = 210\text{ bar}$, pra-isi $P_0 = 0,9 P_1 = 108\text{ bar}$, dan volume kerja $\Delta V = 2,0\text{ L}$, diperoleh $V_0 = 2,0 / (0,900 - 0,5143) \approx 5,19\text{ L}$ [S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Akumulator nitrogen 5–6 L (nilai hitung isotermal 5,19 L) dipasang di blok manifold untuk mengompensasi kebocoran dan meredam denyutan. Latihan: Bedakan tiga simbol akumulator (gas, pegas, pemberat) serta hitung volume gas nominal yang diperlukan untuk $\Delta V = 1,5\text{ L}$ pada rentang 100–180 bar [S7].</p>
+  <h4>Batas Cakupan</h4><p>Hanya membaca simbol dan verifikasi volume awal isotermal; perhitungan politropik cepat dan keselamatan bejana tekan dibahas di Buku 04 [S7].</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 5E (HPU) dengan analisis blok keselamatan akumulator pada Bab 12B [S1].</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan simbol segitiga kosong sebagai penanda gas nitrogen dan menghubungkan akumulator ke udara tekan bengkel biasa [S1][S7].</p>
+  </details>
+  <details>
+  <summary><h3>B. Blok Keselamatan Akumulator: Isolasi dan Pengurasan Darurat</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan simbol wajib yang harus mengelilingi akumulator agar energi tersimpan dapat dilepas dengan aman saat perawatan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca simbol accumulator safety block yang mengintegrasikan katup isolasi manual, relief valve, dan katup penguras (dump valve) [S1][S2].</p>
+  <h4>Poin bahasan</h4><p>Enklosur garis titik-garis yang menggabungkan check valve/ball valve isolasi, katup pelepas tekanan darurat manual ke tangki, solenoid dump valve (membuka saat listrik padam), serta titik uji tekanan M [S1][S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Safety block = satu unit manifold pengaman berisi ball valve (isolasi sistem), relief valve (batas tekanan), dan drain valve (pelepasan ke tangki T) [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit keselamatan akumulator di skema: (1) pastikan tidak ada akumulator yang terhubung langsung ke pompa tanpa safety block; (2) periksa jalur pembuangan energi ke tangki saat listrik mati atau tuas manual dibuka; (3) verifikasi tekanan pra-isi nitrogen tertulis di dekat simbol [S2][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum membuka selang utama pada mesin cetak, solenoid dump valve pada safety block membuang seluruh oli bertekanan di akumulator ke tangki hingga gauge M membaca 0 bar. Latihan: Tandai empat elemen pengaman di dalam garis enklosur blok akumulator pada sebuah skema HPU industri [S2].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada identifikasi elemen simbol safety block; prosedur lockout-tagout fisik mengikuti standar keselamatan pabrik [S2].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 12A dan menjadi titik periksa wajib pada audit keselamatan Bab 19 [S2].</p>
+  <h4>Kesalahan umum</h4><p>Melupakan keberadaan akumulator saat membaca skema sehingga mengira tekanan sistem otomatis nol begitu motor pompa dimatikan [S7].</p>
+  </details>
+  <details>
+  <summary><h3>C. Simbol Penukar Panas (Heat Exchanger): Berpendingin Air dan Udara</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan simbol belah ketupat yang dilengkapi panah arah perpindahan kalor keluar dari sistem fluida.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan simbol cooler oli-udara, cooler oli-air, serta heater oli berdasarkan arah dan jenis panah kalor [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Bentuk belah ketupat dasar pengkondisian; dua segitiga kecil saling berhadapan menghadap ke LUAR (pendingin/cooler membuang panas) vs menghadap ke DALAM (pemanas/heater memasukkan panas); jalur kedua bertekanan rendah atau simbol kipas angin untuk pembeda media pendingin [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Belah ketupat + panah panas keluar = cooler (penukar panas pendingin). Belah ketupat + panah panas masuk = heater (pemanas fluida) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah identifikasi penukar panas: (1) periksa posisi belah ketupat pada jalur balik bertekanan rendah; (2) amati arah dua panah kecil (keluar = dingin, masuk = panas); (3) periksa adanya simbol baling-baling kipas (pendingin udara) atau jalur pipa fluida sekunder (pendingin air) [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Cooler oli-udara terpasang di jalur balik tangki dilengkapi katup bypass check valve 2 bar agar lonjakan aliran balik dingin tidak memecahkan inti radiator. Latihan: Bedakan tiga simbol belah ketupat (cooler air, cooler udara dengan kipas, heater listrik) pada potongan skema HPU [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kalkulasi luas permukaan perpindahan panas LMTD atau laju aliran air pendingin (dibahas di Buku 04) [S1].</p>
+  <h4>Keterkaitan</h4><p>Berpasangan dengan filter jalur balik pada Bab 13 dan unit HPU Bab 5E [S1].</p>
+  <h4>Kesalahan umum</h4><p>Membaca panah panas masuk sebagai pendingin sehingga keliru menilai arah aliran energi termal [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Bypass Perlindungan Lonjakan Tekanan pada Cooler dan Filter</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa check valve paralel selalu menyertai penukar panas maupun filter di jalur balik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca fungsi check valve bypass di sekitar cooler atau filter untuk melindungi komponen bertekanan rendah dari lonjakan tekanan oli dingin [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Jalur paralel di samping belah ketupat cooler/filter dengan bola check berpegas (misalnya 2,0–3,5 bar); saat viskositas tinggi ketika start dingin atau saat kisi tersumbat, oli mengalir lewat bypass guna mencegah kerusakan inti [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Check valve paralel berlabel tekanan pegas $\Delta p_{bypass}$ (bar) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembacaan perlindungan bypass: (1) periksa jalur paralel yang mengelilingi komponen; (2) baca label tekanan cracking check valve bypass; (3) pastikan arah aliran normal mengalir masuk melalui cooler/filter dan hanya melewati bypass saat beda tekanan melampaui ambang [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat mesin dinyalakan di pagi hari dengan oli dingin kental, bypass check 2,5 bar terbuka sementara agar inti radiator aluminium tidak bocor. Latihan: Analisis dampak jika check valve bypass di sekitar cooler digambar terbalik atau dihilangkan [S7].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan fungsi bypass; pemilihan viskositas oli dingin dibahas di Buku 07 [S7].</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 11A (check valve) dengan Bab 13 (filter dan indikator clogging) [S1].</p>
+  <h4>Kesalahan umum</h4><p>Mengira bypass check valve menyebabkan seluruh oli panas tidak pernah melewati radiator [S7].</p>
+  </details>
+  <details>
+  <summary><h3>E. Pemanas, Pengering Udara, dan Penukar Panas Pneumatik</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan simbol pemanas oli untuk iklim dingin serta unit pengering udara (air dryer) pada sistem pneumatik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol pemanas oli tangki, pemanas udara, serta air dryer/aftercooler di jalur keluaran kompresor [S1].</p>
+  <h4>Poin bahasan</h4><p>Belah ketupat pemanas dengan panah panas masuk; simbol unit air dryer (kotak pemisah uap air dengan saluran kondensat otomatis di bawah); lokasi ideal setelah kompresor dan tangki receiver sebelum distribusi pabrik [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Belah ketupat pengering (simbol tetes air / saluran kondensat di sudut bawah), segitiga pembuangan kondensat otomatis [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan unit pengkondisi suplai udara: (1) mulai dari kompresor; (2) temukan aftercooler; (3) identifikasi tangki receiver; (4) ikuti arah menuju air dryer dan pastikan adanya jalur kondensat [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jaringan udara instrumen pabrik makanan mewajibkan simbol refrigerated air dryer setelah tangki penampung utama agar katup pneumatik bebas karat air. Latihan: Susun urutan logis lima simbol utama ruang kompresor dari saluran hisap atmosfer hingga pipa distribusi utama [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kalkulasi titik embun (dew point) atau konsumsi listrik pengering refrigeran [S1].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 12 dan menjadi transisi mulus ke filter dan unit FRL pada Bab 13 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan simbol pembuangan kondensat otomatis sehingga tidak menyadari keberadaan saluran drain di lantai ruang kompresor [S1].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Simbol Filter, Separator, Pelumas, dan Unit FRL Pneumatik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas seluruh keluarga simbol penyaringan partikel dan pengkondisian udara termasuk penempatan filter hidrolik, indikator penyumbatan (clogging), serta simbol lengkap dan ringkas unit FRL.</p>
+  <details>
+  <summary><h3>A. Filter Hidrolik: Hisap, Tekanan, Balik, dan Offline</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kesamaan bentuk belah ketupat bergaris putus-putus vertikal serta perbedaannya berdasarkan lokasi pemasangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi jenis filter hidrolik (suction strainer, pressure filter, return filter, dan offline kidney-loop) dari posisi dan simbol tambahannya [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Belah ketupat dengan garis putus-putus vertikal di tengah (elemen penyaring); perbedaan fungsi hisap (mesh kasar tanpa bypass untuk pompa), tekanan (tahan tekanan penuh untuk proteksi katup servo), balik (tahan tekanan rendah sebelum tangki), dan sirkulasi offline mandiri [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Belah ketupat miring + garis titik-titik vertikal = filter/strainer. Kode mikron atau rasio beta ($\beta_x$) kadang dicantumkan di samping simbol [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi posisi filter: (1) periksa lokasi relatif terhadap pompa dan tangki; (2) identifikasi apakah ada check valve bypass paralel (filter tekanan servo sering tanpa bypass agar partikel tidak lolos); (3) periksa adanya simbol pembuang/indikator kotor [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Skema sistem servo memakai filter tekanan 5 µm tanpa bypass tepat di hulu katup proporsional, ditambah filter balik 10 µm dengan bypass di atas tangki. Latihan: Tentukan jenis dan fungsi empat simbol filter pada satu diagram HPU lengkap beserta arah aliran normalnya [S1][S7].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan simbol dan lokasi filter; standar kebersihan oli ISO 4406 rinci dibahas di Buku 07 [S1].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 5E (strainer) dan Bab 12D (bypass) serta berpasangan dengan indikator clogging pada Bab 13B [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan filter berpori sangat halus di jalur hisap pompa sehingga berisiko menyebabkan kavitasi [S7].</p>
+  </details>
+  <details>
+  <summary><h3>B. Indikator Penyumbatan (Clogging Indicator) dan Breather Tangki</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan lambang visual alarm perawatan filter dan saringan pernapasan udara di atas tangki hidrolik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca simbol indikator penyumbatan visual, elektrik, dan diferensial tekanan pada filter serta simbol air breather pada reservoir [S1][S6].</p>
+  <h4>Poin bahasan</h4><p>Garis indikator tekanan diferensial melintasi filter (alarm visual merah/hijau atau sakelar listrik menuju PLC); ambang peringatan sebelum bypass terbuka; simbol belah ketupat kecil di atas tangki (breather pengisi udara) [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga ambang beda tekanan filter contoh: kondisi bersih $\Delta p_{clean} = 0,4\text{ bar}$, alarm visual/elektrik $\Delta p_{alarm} = 2,5\text{ bar}$, katup bypass terbuka $\Delta p_{bypass} = 3,5\text{ bar}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah audit indikator filter: (1) periksa keberadaan lambang sakelar atau pengukur di samping belah ketupat filter; (2) pastikan alarm disetel lebih rendah (2,5 bar) daripada bukaan bypass (3,5 bar) agar teknisi sempat mengganti elemen sebelum oli mengalir kotor; (3) periksa keberadaan breather di atas simbol tangki [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel HMI muncul peringatan filter kotor ketika sakelar clogging mendeteksi beda tekanan 2,5 bar meskipun katup bypass baru akan terbuka di 3,5 bar. Latihan: Tentukan urutan kejadian ketika filter balik semakin tersumbat mulai dari 0,4 bar hingga 4,0 bar berdasarkan simbol yang tersedia [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup desain kimiawi elemen glass-fiber atau pengujian multi-pass ISO 16889 [S1].</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 13A dengan instrumentasi dan sensor pada Bab 14 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan simbol breather tangki sebagai komponen yang tak perlu digambar atau diganti [S1].</p>
+  </details>
+  <details>
+  <summary><h3>C. Filter Pneumatik, Pemisah Air (Water Separator), dan Drain</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan elemen bawah tambahan di belah ketupat filter udara yang menunjukkan penampung kondensat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan simbol filter udara standar, pemisah air manual drain, serta pemisah air otomatis drain pada skema pneumatik [S1].</p>
+  <h4>Poin bahasan</h4><p>Belah ketupat dengan garis putus-putus vertikal (elemen filter), garis melengkung/mangkuk pemisah air di bawahnya; segitiga atau garis pembuang manual versus otomatis; posisi wajib paling hulu dalam rangkaian FRL [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Mangkuk bawah datar + garis putus-putus = filter pemisah air. Lambang katup manual atau pegas otomatis di dasar mangkuk = metode drain [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi unit pemisah: (1) pastikan garis putus-putus penyaring berada di tengah; (2) periksa bagian bawah apakah menunjukkan mangkuk pengumpul tetesan air; (3) identifikasi apakah pembuangan kondensat berupa kran manual atau katup otomatis [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Area pabrik yang lembap menggunakan simbol filter dengan drain otomatis agar penampung kondensat tidak penuh selama shift panjang. Latihan: Identifikasi tiga variasi simbol pemisah kondensat pneumatik (hanya saringan, drain manual, drain otomatis) [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup ukuran partikel koalesen khusus udara medis/makanan [S1].</p>
+  <h4>Keterkaitan</h4><p>Membentuk elemen pertama dari trio unit FRL pada Bab 13D–13E [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menggambar atau memasang pelumas di hulu filter sehingga kabut oli justru ikut tersaring sebelum mencapai silinder [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Pelumas Udara (Lubricator) dan Regulator Unit FRL</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan simbol penambah kabut oli pada udara terkompresi dan urutan pemasangan yang benar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol lubricator serta menggabungkan fungsi Filter, Regulator, dan Lubricator sesuai urutan aliran kiri ke kanan [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Lubricator: belah ketupat dengan satu garis vertikal pendek menggantung di atas (simbol tetesan minyak/kabut oli); urutan wajib Filter → Regulator → Lubricator (F-R-L); catatan sistem bebas oli (oil-free) modern yang meniadakan lubricator [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Belah ketupat + garis vertikal pendek atas = lubricator. Regulator = kotak reducing dengan segitiga pembuang kecil + pressure gauge [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan verifikasi FRL: (1) ikuti arah panah suplai udara masuk; (2) pastikan Filter berada di depan untuk menyaring kotoran/air; (3) diikuti Regulator (lengkap dengan manometer); (4) diakhiri Lubricator hanya bila komponen hilir (seperti motor vane atau silinder khusus) membutuhkan pelumasan [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Lini pengemasan pangan memakai unit FR (tanpa lubricator) karena silinder modern sudah berpelumas permanen (pre-lubricated) dan kabut oli dilarang. Latihan: Audit satu skema pneumatik yang menempatkan lubricator sebelum filter lalu perbaiki urutan dan jelaskan risikonya [S1].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada simbol grafis FRL; pemilihan viskositas oli pelumas udara mengikuti katalog komponen [S1].</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 10E (regulator) dan Bab 13C (filter) menuju simbol ringkas pada Bab 13E [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menyalakan lubricator pada sistem berpelumas permanen yang kemudian mencuci habis gemuk pabrik di dalam silinder [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Simbol Lengkap versus Simbol Sederhana (Ringkas) Unit FRL</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan metode penyederhanaan ISO 1219-1 agar diagram pabrik besar tetap rapi tanpa menggambar ulang puluhan detail internal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menerjemahkan simbol ringkas (simplified symbol) unit FRL menjadi rangkaian komponen lengkapnya saat melakukan perawatan lapangan [S1][S2].</p>
+  <h4>Poin bahasan</h4><p>Simbol lengkap di dalam garis enklosur titik-garis (cocok untuk gambar katalog dan perakitan unit) versus simbol ringkas kotak horizontal gabungan (belah ketupat filter, garis regulator, dan tanda lubricator) yang menghemat ruang skema mesin [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Enklosur FRL detail (3 simbol penuh + gauge + drain) setara fungsional dengan satu blok ringkas ISO 1219-1 yang mencantumkan panah pengatur dan garis pendek pelumas [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur membaca blok ringkas: (1) periksa kompartemen kiri-tengah-kanan di dalam simbol blok FRL; (2) tandai ada/tidaknya garis putus-putus vertikal (F), panah pengatur + gauge (R), dan garis pendek atas (L); (3) cocokkan dengan daftar komponen (BOM) bila membutuhkan detail tipe drain atau tekanan gauge [S1][S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada skema mesin otomatis 20 lembar, seluruh 15 stasiun udara digambar menggunakan simbol ringkas F-R agar rapi, sedangkan lembar pertama memuat satu contoh simbol lengkap sebagai legenda. Latihan: Konversikan satu simbol ringkas FR dengan shut-off valve ke simbol lengkap dalam kotak enklosur [S1][S2].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kalkulasi penurunan tekanan internal unit FRL pada debit puncak [S1].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 13 dan mengaitkan ke pembacaan skema multilembar pada Bab 18 [S1][S2].</p>
+  <h4>Kesalahan umum</h4><p>Menganggap simbol ringkas FR tidak memiliki pengukur tekanan atau mangkuk drain sehingga lupa memeriksa keduanya saat gangguan [S1].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Simbol Instrumentasi, Sensor, dan Titik Uji Diagnostik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas seluruh simbol alat ukur tekanan, aliran, suhu, level oli, sakelar batas listrik/tekanan, dan kopling cepat titik uji (test point) pada rangkaian daya fluida.</p>
+  <details>
+  <summary><h3>A. Pengukur Tekanan (Pressure Gauge) dan Sakelar Tekanan</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan simbol alat pembaca analog lokal dari sakelar yang mengirimkan sinyal kontak listrik ke kontroler.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol pressure gauge, differential pressure gauge, serta pressure switch (dengan penandaan kontak NO/NC dan nilai set) [S1][S2].</p>
+  <h4>Poin bahasan</h4><p>Lingkaran dengan panah diagonal ke atas (manometer/pressure gauge); lingkaran dihubungkan ke kotak persegi kecil berisi kontak listrik (pressure switch); simbol pengukur tekanan diferensial dengan dua port masuk di sisi berlawanan [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Lingkaran + panah diagonal = indikator tekanan analog. Tambahan tanda sakelar/kotak listrik = pressure switch dengan set point $p_{set}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan alat ukur tekanan: (1) tentukan apakah simbol murni indikator visual atau terhubung ke sinyal listrik; (2) catat satuan dan skala kerja (bar/MPa); (3) pastikan keberadaan keran isolasi (gauge isolator) bila dipasang di jalur berdenyut tinggi agar jarum tidak cepat rusak [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum motor press boleh turun, pressure switch pada cabang klem harus mendeteksi tekanan minimal 120 bar untuk menutup kontak listrik ke PLC. Latihan: Bedakan tiga simbol (gauge standar, gauge diferensial, dan pressure switch elektrik) beserta jumlah port fluida masing-masing [S1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kalibrasi metrologi manometer atau pengkabelan terminal PLC [S1].</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 4B (port M) dan menjadi titik ukur utama saat pelacakan gangguan di Bab 19 [S1][S6].</p>
+  <h4>Kesalahan umum</h4><p>Membaca lingkaran sakelar tekanan tanpa memeriksa apakah kontak listriknya berstatus normally open atau normally closed [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Sensor Aliran, Suhu, dan Level Fluida</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan simbol pemantauan laju aliran, temperatur oli tangki, serta batas level cairan untuk proteksi unit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol flow meter, flow switch, termometer/temperature switch, serta level switch pada diagram HPU dan distribusi pabrik [S1][S2].</p>
+  <h4>Poin bahasan</h4><p>Lingkaran aliran dengan garis setengah lingkaran/lengkungan (flow meter); simbol termometer batang/bola merah (indikator suhu); pelampung pada batas garis tangki (level switch batas atas/bawah); pemanfaatan sensor ini sebagai interlock keselamatan pompa [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Alat ukur dalam lingkaran berlabel huruf standar (F = flow, T = temperature, L = level, P = pressure) atau ikon grafis ISO 1219-1 [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi pemantauan HPU: (1) periksa apakah tangki memiliki level switch batas bawah untuk mematikan pompa sebelum menghisap udara; (2) periksa sensor suhu untuk menyalakan kipas cooler otomatis (misalnya di atas 50°C); (3) catat posisi flow meter saat komisioning kecepatan silinder [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tank HPU memiliki level switch ganda — batas peringatan 20% bawah untuk alarm dan batas trip 10% bawah untuk mematikan motor pompa. Latihan: Identifikasi empat jenis simbol pemantau pada enklosur power pack serta tuliskan tindakan pengaman yang dipicunya [S1].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada simbol pemantauan di sisi fluida; spesifikasi sensor RTD/termokopel atau Coriolis berada di luar cakupan [S1].</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 12C (cooler) dan Bab 5E (HPU) dalam pengawasan kondisi operasi [S1].</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa simbol interlock suhu/level pada diagram ketika motor pompa tiba-tiba gagal start [S1].</p>
+  </details>
+  <details>
+  <summary><h3>C. Kopling Cepat Titik Uji (Test Point) dan Port Pengambilan Sampel</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan simbol sambungan kecil bertutup yang memungkinkan teknisi memasang manometer portabel tanpa mengosongkan pipa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengenali simbol quick-disconnect test point (M) dan katup pengambilan sampel oli di skema untuk keperluan diagnostik cepat [S1][S6].</p>
+  <h4>Poin bahasan</h4><p>Simbol sambungan cepat kecil tertutup pegas pada jalur utama yang hanya terbuka saat konektor uji ditekan; label huruf M1, M2, M3 sesuai ISO 9461; perbedaan dengan colokan buta biasa (plug) yang tidak boleh dibuka saat bertekanan [S1][S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Simbol test point (panah kecil/segitiga bertemu dengan penutup ulir) dan kode M (measurement/monitoring port) [S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah merencanakan titik ukur dari skema: (1) temukan seluruh penanda M pada blok manifold; (2) pilih titik M1 di keluaran pompa untuk memeriksa tekanan relief; (3) pilih titik M2/M3 di cabang aktuator untuk memisahkan gangguan katup arah dari gangguan silinder [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan memasang selang mikro manometer ke titik uji M1, teknisi dapat memverifikasi tekanan pompa tanpa perlu memutus fitting utama. Latihan: Tandai tiga lokasi paling efektif untuk memasang titik uji M pada sebuah skema hidrolik dua cabang dengan satu reducing valve [S6].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup prosedur teknis pengambilan sampel kebersihan botol oli menurut ISO 4021 [S6].</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 4B dan digunakan langsung saat verifikasi diagnostik pada Bab 19 [S6].</p>
+  <h4>Kesalahan umum</h4><p>Membuka colokan ulir (plug) bertekanan sebagai pengganti titik uji cepat tanpa mematikan sistem dan menguras tekanan terlebih dahulu [S6].</p>
+  </details>
+  <details>
+  <summary><h3>D. Indikator Posisi Silinder: Limit Switch dan Sensor Proximity</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana posisi gerak fisik batang piston ditautkan secara logis ke simbol sensor tanpa menggambar kabel panjang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca penandaan garis posisi langkah silinder (a0/a1 atau S1/S2) beserta simbol sakelar batas mekanis maupun sensor magnetik non-kontak [S1][S2].</p>
+  <h4>Poin bahasan</h4><p>Garis vertikal pendek di atas garis lintasan batang silinder yang diberi label kode sensor; korespondensi kode tersebut dengan simbol kontak pada dokumen listrik atau katup roller pada dokumen pneumatik; penandaan posisi 0% (penuh masuk) dan 100% (penuh keluar) [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tag posisi batas (1S1/1S2 atau a0/a1), garis batas pendek tegak lurus arah gerak piston [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi keterkaitan posisi: (1) amati seluruh garis vertikal berlabel di atas batang piston; (2) pastikan apakah label itu merujuk pada limit valve pneumatik (Bab 9B) atau sensor proximity elektrik; (3) cocokkan urutan pemicuan dengan diagram langkah gerak (step-displacement diagram) bila tersedia [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Silinder 1A memiliki garis tanda 1B1 di ujung kiri (langkah masuk penuh) dan 1B2 di ujung kanan (langkah keluar penuh) yang mengacu ke dua sensor reed switch magnetik. Latihan: Tentukan di posisi mana sensor harus diletakkan bila sebuah rangkaian meminta gerakan balik otomatis tepat di 80% langkah maju [S2].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pengkabelan PNP/NPN atau jarak deteksi sensor induktif [S2].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 7E (piston magnetik) dan Bab 9B (limit valve) menuju pembacaan sekuens Bab 17 [S1][S2].</p>
+  <h4>Kesalahan umum</h4><p>Mengira garis batas posisi di atas batang silinder adalah stopper mekanis keras yang menahan piston [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Penghitung Waktu (Timer) dan Simbol Kontrol Hibrida</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan simbol komponen penunda waktu pneumatik maupun penggabungan simbol blok sensor elektronik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol pneumatic time-delay valve (NC/NO) yang tersusun dari tangki kecil, throttle satu arah, dan katup 3/2 [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Enklosur kotak gabungan berisi one-way flow control (memperlambat pengisian udara), akumulator/reservoir volume kecil (penampung udara), dan katup 3/2 pilot yang berubah posisi setelah tekanan mencapai ambang; pembeda tunda ON vs tunda OFF [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Enklosur timer pneumatik (throttle cekik + tangki udara kecil + katup 3/2 pilot pegas) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca timer pneumatik: (1) ikuti sinyal kontrol masuk menuju throttle; (2) periksa arah cekik check valve (jika dicekik saat mengisi tangki = tunda ON; jika dicekik saat mengosongkan tangki = tunda OFF); (3) periksa kapan katup 3/2 utama berpindah posisi [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin perekat panas memakai timer pneumatik 5 detik tunda ON agar tekanan klem bertahan sejenak sebelum silinder mundur otomatis. Latihan: Telusuri aliran udara saat sinyal diaktifkan dan saat dilepas pada sketsa simbol timer pneumatik tunda ON [S1].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada simbol timer pneumatik murni; pemrograman timer PLC (TON/TOF) di luar cakupan [S1].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 14 dan menjadi jembatan menuju pembacaan tata letak diagram menyeluruh di Bab 15 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Memasang timer pneumatik dengan arah cekik terbalik sehingga silinder tidak tertahan di ujung melainkan tertunda saat mau bergerak maju [S1].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Struktur Diagram Rangkaian ISO 1219-2: Tata Letak dan Penomoran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan kaidah penyusunan lembar gambar diagram menurut standar ISO 1219-2:2012 agar aliran energi terbaca dari bawah ke atas, penomoran konsisten, dan rujukan antarlembar bebas kebingungan.</p>
+  <details>
+  <summary><h3>A. Hierarki Tata Letak Aliran Energi dari Bawah ke Atas</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan zonasi standar vertikal pada diagram rangkaian daya fluida modern.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun atau membaca zonasi tiga tingkat diagram ISO 1219-2: unit suplai energi di bawah, elemen kendali/pemroses di tengah, dan aktuator di atas [S2][S7].</p>
+  <h4>Poin bahasan</h4><p>Zona bawah (tangki, pompa, kompresor, FRL, power pack); zona tengah (katup kontrol arah, elemen sinyal, katup logika, pengatur tekanan/aliran); zona atas (silinder, motor, aktuator ayun); susunan aliran horizontal kiri ke kanan berdasarkan urutan kerja [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga strata tata letak ISO 1219-2: strata daya (bawah), strata kontrol/katup (tengah), strata kerja/aktuator (atas) [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembacaan cepat berdasarkan zona: (1) mulai dari sudut kiri bawah untuk mengenali sumber energi utama; (2) naik ke zona tengah untuk memeriksa katup pengatur arah dan tekanan; (3) lihat zona atas untuk menghitung jumlah aktuator serta urutan operasinya dari kiri ke kanan [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada skema mesin presisi 3 silinder, urutan kerja digambar berjajar di atas (Silinder 1, Silinder 2, Silinder 3), sementara pompa dan tangki diletakkan bersama di dasar halaman. Latihan: Susun ulang daftar 12 komponen acak menjadi tiga zona vertikal yang memenuhi prinsip ISO 1219-2 [S2].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada aturan tata letak grafis dua dimensi; tidak membahas penempatan fisik pipa di dalam mesin [S2].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 1A dan menjadi kerangka utama bagi Bab 16 hingga Bab 18 [S2].</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan katup relief atau filter secara acak di atas silinder sehingga pembaca kehilangan alur naik tekanan [S2].</p>
+  </details>
+  <details>
+  <summary><h3>B. Konvensi Pengkodean Komponen dan Identifikasi Saluran</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan struktur kode identitas komponen dan selang/pipa menurut standar ISO 1219-2:2012.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menafsirkan format tag komponen terstruktur (kode sirkuit + kode komponen + urutan) dan identifikasi jalur pipa pada diagram besar [S2].</p>
+  <h4>Poin bahasan</h4><p>Struktur penomoran ISO 1219-2 (misalnya -1V1, -1A1, -0Z1 di mana angka depan = nomor sirkuit, huruf = kelas komponen seperti A=aktuator, V=katup, P=pompa/kompresor, Z=pengkondisi/unit bantu, dan angka belakang = nomor urut); pembeda dengan skema numerik lama 1.0/1.1 [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kode ISO 1219-2: prefiks nomor instalasi/sirkuit + kode huruf fungsi (A, V, P, M, S, Z) + angka indeks [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca tag komponen modern: (1) pisahkan digit depan (nomor cabang/aktuator); (2) terjemahkan huruf tengah (A = aktuator, V = katup, M = motor, S = sensor); (3) gunakan digit akhir untuk membedakan komponen sekelas di cabang yang sama [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tag 2V1 berarti katup utama nomor 1 pada sirkuit aktuator 2 (2A1), sedangkan 0Z1 berarti unit bantu pengkondisi energi utama pada sirkuit suplai 0. Latihan: Konversikan enam tag sistem angka lama (1.0, 1.1, 1.2, 0.1) ke kode terstruktur huruf-angka ISO 1219-2 [S2].</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan kaidah umum ISO 1219-2; perusahaan besar dapat menambahkan prefiks lokasi pabrik sendiri sesuai legenda gambar [S2].</p>
+  <h4>Keterkaitan</h4><p>Memperluas Bab 3D agar mencakup hidrolik dan pneumatik modern secara terpadu [S2][S4][S6].</p>
+  <h4>Kesalahan umum</h4><p>Mencampur kode V untuk katup dan S untuk sensor tanpa mengonfirmasi tabel legenda yang berlaku pada proyek tersebut [S2].</p>
+  </details>
+  <details>
+  <summary><h3>C. Daftar Komponen (BOM) dan Tabel Spesifikasi pada Diagram</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan kode tag di atas gambar dengan rincian ukuran, tekanan, dan pabrikan pada tabel daftar material.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengekstrak data teknis penting dari daftar komponen (Bill of Materials) yang melekat di lembar diagram rangkaian ISO 1219-2 [S2].</p>
+  <h4>Poin bahasan</h4><p>Kolom standar BOM: tag komponen, jumlah (qty), deskripsi fungsi, spesifikasi nominal (tekanan, debit, diameter bor/langkah), pabrikan dan nomor katalog; cara menandai komponen opsional atau terintegrasi dalam blok manifold [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Hubungan 1-ke-1 antara tag unik pada simbol grafis dan baris pada tabel daftar komponen (BOM) [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi lintas BOM: (1) pilih satu simbol dari diagram dan catat tag-nya; (2) temukan baris yang sama di BOM; (3) periksa apakah parameter nominal (seperti tekanan set relief atau diameter silinder) sesuai dengan catatan di dekat simbol; (4) laporkan jika ada komponen ganda atau tanpa tag [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Simbol 1A1 di gambar hanya menunjukkan silinder kerja ganda dengan peredam variabel, sedangkan BOM merinci tipe bor 63 mm, batang 28 mm, langkah 400 mm. Latihan: Susun templat BOM berisikan enam kolom wajib untuk satu rangkaian silinder tunggal sederhana lengkap dengan HPU [S2].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup sistem manajemen pembelian ERP atau pengkodean stok gudang [S2].</p>
+  <h4>Keterkaitan</h4><p>Sangat berguna ketika melakukan pembacaan paket dokumen pabrik pada Bab 18 [S2].</p>
+  <h4>Kesalahan umum</h4><p>Memesan suku cadang pengganti hanya dari perkiraan visual simbol tanpa mencocokkan nomor katalog dan varian seal di BOM [S2].</p>
+  </details>
+  <details>
+  <summary><h3>D. Konektor Antarlembar dan Manajemen Saluran Panjang</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan simbol panah referensi yang menghubungkan saluran tekanan atau balik dari satu halaman ke halaman lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menelusuri kontinuitas saluran P, T, L, serta sinyal pilot yang berpindah antarhalaman pada skema multilembar tanpa kehilangan jejak [S2].</p>
+  <h4>Poin bahasan</h4><p>Simbol panah penunjuk arah keluar/masuk dengan label nama jalur, nomor lembar tujuan, serta koordinat grid (baris-kolom); misalnya /3.B4 berarti berlanjut ke lembar 3 baris B kolom 4; pemakaian bus distribusi garis tebal untuk menghindari garis menyilang [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Penanda lintas lembar: label jalur (P/T/X/Y/L) + alamat lembar/koordinat kisi (contoh: → /4.C2) [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah melacak jalur multilembar: (1) catat label jalur dan koordinat tujuan saat garis berhenti di tepi lembar; (2) buka lembar tujuan pada kisi baris-kolom yang tertulis; (3) pastikan tanda panah di lembar tujuan menunjuk ke arah yang berlawanan (masuk) dan membawa label jalur yang sama; (4) verifikasi konsistensi dua arah [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saluran suplai utama P keluar di sisi kanan Lembar 1 dengan label P → /2.A1 dan masuk di sisi kiri Lembar 2 pada kotak kisi A1 bertuliskan P ← /1.F8. Latihan: Lacak jalur drain case L melewati tiga lembar skema contoh dan catat apabila ada rujukan silang yang terputus atau berbeda label [S2].</p>
+  <h4>Batas Cakupan</h4><p>Membahas konvensi pelacakan manual dan PDF; tidak membahas manajemen tautan otomatis di perangkat lunak CAE [S2].</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat utama sebelum membedah paket skema multilembar pada Bab 18 [S2].</p>
+  <h4>Kesalahan umum</h4><p>Mengikuti saluran suplai yang salah di halaman tujuan karena hanya membaca huruf P tanpa memeriksa koordinat gridnya [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Diagram Langkah-Gerak (Step-Displacement Diagram) Pendamping</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan grafik pendamping yang memvisualisasikan urutan gerak beberapa silinder dari waktu ke waktu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca diagram langkah-perpindahan (step-displacement diagram) berdampingan dengan diagram rangkaian ISO 1219-2 untuk memahami urutan kerja mesin [S2][S7].</p>
+  <h4>Poin bahasan</h4><p>Sumbu horizontal = langkah siklus (Step 1, 2, 3, ..., $n$); sumbu vertikal = posisi tiap aktuator (0 = masuk penuh, 1 = keluar penuh); garis sinyal kontrol dan panah pemicu antarsilinder; deteksi potensi tabrakan gerak maupun sinyal bertumpuk [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi siklus singkat: A+ B+ B- A- di mana tanda + berarti langkah maju (0→1) dan - berarti langkah mundur (1→0) [S2][S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca diagram pendamping: (1) daftar semua silinder di kolom kiri; (2) baca kolom langkah satu per satu dari kiri ke kanan; (3) identifikasi sensor mana yang menyentuh ujung langkah untuk memicu garis sinyal menuju langkah berikutnya; (4) cocokkan setiap panah pemicu dengan katup/sensor di skema utama [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Urutan 1A+ 2A+ 1A- 2A- menunjukkan silinder penjepit 1A maju dulu, lalu silinder bor 2A maju, diikuti 1A mundur dan 2A mundur. Latihan: Terjemahkan grafik diagram langkah-gerak dua silinder menjadi notasi urutan singkat dan tentukan posisi sensor yang memicu setiap perubahan arah [S2].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan diagram gerak untuk membantu pembacaan skema; perancangan metode Cascade atau Stepper penuh dibahas di Buku 08 dan 10 [S2].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 15 dan menjadi alat analisis langsung pada Bab 17 (rangkaian pneumatik berurutan) [S2].</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan diagram langkah-gerak pendamping sehingga tidak menyadari mengapa silinder B tidak boleh mundur sebelum silinder A selesai bekerja [S2].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Pembacaan Rangkaian Hidrolik Dasar dari Simbol ke Fisik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mempraktikkan keterampilan membaca diagram hidrolik utuh — dari sirkuit tunggal, regeneratif, unloading akumulator, hingga dua cabang multi-tekanan — dengan menelusuri aliran fase demi fase.</p>
+  <details>
+  <summary><h3>A. Rangkaian Dasar Silinder Hidrolik dengan Pompa Tetap dan Relief</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pelacakan aliran lengkap dari tangki ke silinder dan kembali ke tangki pada tiga posisi katup 4/3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menelusuri jalur aliran bertekanan, aliran balik, dan status relief valve pada posisi maju, netral tandem, serta mundur [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Komponen inti: reservoir, strainer hisap, pompa tetap, motor listrik, relief valve utama, pressure gauge, katup 4/3 tandem center, silinder kerja ganda; perbedaan tekanan saat bergerak bebas vs menabrak ujung langkah (relief terbuka penuh) [S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan kerja $p_{load}$ ditentukan oleh beban mekanis eksternal, sedangkan $p_{set}$ relief hanya membatasi tekanan puncak [S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pelacakan tiga keadaan: (1) posisi netral — P→T terbuka bertekanan rendah, A dan B tertutup menahan silinder; (2) posisi maju — P→A mendorong piston, B→T mengembalikan oli; (3) ujung langkah — aliran terhenti, tekanan melonjak ke $p_{set}$ relief lalu oli kembali ke tangki melalui relief valve [S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat silinder mendorong beban ringan 50 bar padahal relief disetel 180 bar, manometer pompa hanya membaca 50 bar plus rugi pipa. Latihan: Tentukan bacaan perkiraan pressure gauge pada lima momen siklus gerak silinder dasar tersebut [S7].</p>
+  <h4>Batas Cakupan</h4><p>Hanya membaca dan menganalisis rangkaian dasar yang sudah jadi; bukan perancangan rangkaian baru (milik Buku 08) [S7].</p>
+  <h4>Keterkaitan</h4><p>Menghimpun seluruh simbol Bab 4, 5, 7, 8, 10, dan 14 ke dalam satu analisis sirkuit hidrolik utuh [S7].</p>
+  <h4>Kesalahan umum</h4><p>Mengira manometer pompa selalu menunjuk nilai setelan relief valve 180 bar selama silinder sedang bergerak mendorong beban ringan [S7].</p>
+  </details>
+  <details>
+  <summary><h3>B. Rangkaian Regeneratif untuk Langkah Maju Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana aliran buang dari sisi rod dialirkan balik ke sisi cap untuk mempercepat langkah maju silinder diferensial.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengenali ciri visual sambungan regeneratif pada skema serta memverifikasi rasio kecepatan dan gaya bersih selama fase regenerasi [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Saluran B terhubung balik ke P/A melalui katup arah khusus atau katup regeneratif; karena kedua sisi piston bertekanan sama $p$, gaya bersih hanya berasal dari luas batang piston $A_{rod} = \pi d^2/4$; kecepatan maju meningkat sementara gaya tekan menurun drastis [S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya regeneratif $F_{reg} = p \cdot A_{rod}$, kecepatan regeneratif $v_{reg} = Q_p / A_{rod}$ (lebih tinggi daripada $Q_p / A_{cap}$) [S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah mengidentifikasi rangkaian regeneratif: (1) periksa apakah pada salah satu posisi katup, port A, B, dan P saling terhubung; (2) pastikan silinder bertipe diferensial batang tunggal (tidak bekerja pada silinder through-rod); (3) amati keberadaan sequence valve yang memutus regenerasi saat tekanan naik untuk tenaga tekan penuh [S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin press menggunakan mode regeneratif selama pendekatan cepat tanpa beban, lalu berpindah ke mode normal saat menyentuh benda kerja untuk gaya tekan penuh. Latihan: Hitung perbandingan kecepatan dan gaya antara mode normal dan mode regeneratif pada silinder dengan rasio luas 2:1 [S7].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pembacaan prinsip sirkuit regeneratif dari simbol; perancangan ukuran selang debit gabungan dibahas di Buku 08 [S7].</p>
+  <h4>Keterkaitan</h4><p>Memperluas pemahaman rasio luas silinder Bab 7B dan katup sequence Bab 10C [S7].</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan koneksi regeneratif pada silinder batang ganda (symmetrical) sehingga gaya bersih menjadi nol dan silinder tidak bergerak [S7].</p>
+  </details>
+  <details>
+  <summary><h3>C. Rangkaian Pompa Ganda Hi-Lo (High Flow / Low Pressure)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan pembacaan dua pompa yang digabungkan saat tekanan rendah dan dipisahkan otomatis saat tekanan tinggi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menelusuri peran check valve pemisah dan unloading valve pada skema pompa ganda hi-lo untuk menghemat daya motor listrik [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Pompa besar ($Q_1$, tekanan rendah) + pompa kecil ($Q_2$, tekanan tinggi); check valve mencegah aliran balik pompa kecil ke pompa besar; unloading valve membuang aliran pompa besar ke tangki saat tekanan sistem melewati ambang (misalnya 40 bar) [S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Debit gabungan fase cepat $Q_{tot} = Q_1 + Q_2$ pada $p &lt; p_{unload}$; debit fase tekan $Q_{tot} = Q_2$ pada $p \ge p_{unload}$ [S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembacaan dua fase: (1) pada tekanan rendah, check valve terbuka dan unloading valve tertutup → kedua pompa menyuplai silinder; (2) pada tekanan tinggi, pilot unloading membuka → aliran pompa besar dibuang ke tangki bertekanan rendah dan check valve menutup agar pompa kecil tetap menekan beban [S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin potong pelat menggunakan pompa hi-lo agar pisau turun cepat namun hanya memerlukan motor listrik berdaya kecil saat memotong pelat tebal. Latihan: Telusuri di skema komponen mana yang melindungi pompa kecil dari lonjakan saat unloading valve terbuka [S7].</p>
+  <h4>Batas Cakupan</h4><p>Hanya membaca prinsip kerja hi-lo yang ada pada skema; kalkulasi penghematan energi kWh penuh tidak dirinci [S7].</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan simbol pompa tandem Bab 5C, unloading Bab 10E, dan check valve Bab 11A [S7].</p>
+  <h4>Kesalahan umum</h4><p>Mengira saat unloading terbuka maka kedua pompa ikut membuang aliran ke tangki sehingga silinder kehilangan seluruh tekanannya [S7].</p>
+  </details>
+  <details>
+  <summary><h3>D. Rangkaian Cabang Multi-Tekanan dengan Reducing Valve</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pelacakan sistem hidrolik yang menggerakkan beberapa aktuator dengan kebutuhan tekanan puncak berbeda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menafsirkan pembagian tekanan pada skema bercabang menggunakan relief utama dan satu atau lebih pressure reducing valve [S1][S6][S7].</p>
+  <h4>Poin bahasan</h4><p>Cabang utama bertekanan tinggi (misalnya 160 bar untuk silinder press) dan cabang sekunder bertekanan rendah (misalnya 50 bar untuk silinder penjepit); titik uji tekanan terpisah M1 dan M2; drain eksternal Y dari reducing valve kembali langsung ke tangki [S6][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas tekanan cabang sekunder $p_2 \le p_1 - \Delta p_{min}$ dengan pengaturan relief utama selalu lebih tinggi daripada seluruh cabang reduksi [S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi multi-cabang: (1) temukan relief valve utama untuk mengetahui tekanan plafon sistem; (2) telusuri setiap cabang yang melewati katup reducing normal terbuka; (3) pastikan port drain Y terhubung terpisah ke T; (4) cek adanya check valve bypass jika aliran balik cabang harus bebas [S6][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin perkakas memakai 160 bar untuk menggerakkan spindle/chuck besar dan 50 bar untuk klem halus agar benda kerja tipis tidak penyok. Latihan: Tentukan bacaan manometer M1 dan M2 pada kondisi klem bekerja sambil silinder utama sedang diam [S7].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup desain manifold kompensasi panas multi-cabang [S7].</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 10B dan mempersiapkan pemahaman pada skema multilembar pabrik di Bab 18 [S7].</p>
+  <h4>Kesalahan umum</h4><p>Menyetel tekanan relief utama lebih rendah dari setelan pressure reducing valve sehingga cabang sekunder tidak pernah mencapai tekanannya [S7].</p>
+  </details>
+  <details>
+  <summary><h3>E. Rangkaian Pengisian Akumulator (Accumulator Charging)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana akumulator mengisi energi saat siklus diam lalu melepaskannya saat permintaan puncak singkat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membaca interaksi check valve, unloading valve, dan safety block pada rangkaian pengisian akumulator hidrolik [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Pompa mengisi akumulator melalui check valve hingga mencapai tekanan atas $P_2$; unloading valve mengalihkan aliran pompa ke tangki sementara check valve mengunci energi di dalam akumulator; saat tekanan turun ke batas bawah $P_1$, pompa kembali mengisi [S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas pengisian bawah $P_1$ (cut-in), batas pengisian atas $P_2$ (cut-out), selisih histeresis $P_2 - P_1$ [S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penelusuran siklus: (1) fase pengisian (aliran pompa ke akumulator &amp; sistem); (2) fase unloading (pompa berputar ringan ke tangki, beban ditopang akumulator); (3) fase pemakaian puncak (aliran pompa + akumulator bergabung sesaat); (4) fase darurat (dump valve membuka) [S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem pengereman dan kemudi cadangan memakai akumulator terisi sehingga pengemudi tetap dapat menghentikan alat bila mesin tiba-tiba mati. Latihan: Identifikasi lima komponen kritis yang tidak boleh dihilangkan dari blok pengisian akumulator pada sebuah skema industri [S2][S7].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan alur kerja rangkaian akumulator; tidak mencakup uji sertifikasi bejana tekan [S7].</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan Bab 12A–12B dengan prinsip pembuangan tekanan Bab 10E [S7].</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa apakah check valve terletak di hulu atau di hilir jalur unloading sehingga akumulator ikut terkuras setiap kali pompa unloading [S7].</p>
+  </details>
+  <details>
+  <summary><h3>F. Menerjemahkan Diagram ke Tata Letak Fisik Komponen</h3></summary>
+  <p><strong>Catatan:</strong> Melatih kemampuan menghubungkan setiap garis simbol di meja kerja dengan selang, manifold, dan katup logam di dalam mesin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Melaksanakan pemetaan sistematis dari simbol diagram rangkaian ke lokasi komponen fisik, arah selang, dan titik ukur di lapangan [S2][S6][S7].</p>
+  <h4>Poin bahasan</h4><p>Identifikasi jangkar utama (tangki &amp; pompa) sebagai titik awal pelacakan; pembacaan kode label selang/pipa; pencocokan orientasi katup di manifold; pembuatan sketsa koreksi merah (redline) saat ditemukan modifikasi lapangan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Peta komponen fisik (tag pada pelat nama + stempel port ISO 9461 + warna/label selang) diselaraskan terhadap simbol ISO 1219 [S2][S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur jalan-telusur mesin (walkdown): (1) bawa diagram revisi terbaru dan pena penanda; (2) mulai dari HPU lalu verifikasi tag pompa dan motor; (3) ikuti saluran P secara fisik menuju blok manifold; (4) cocokkan setiap port A/B dengan silinder yang benar; (5) tandai komponen tambahan yang tidak tertulis di gambar [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Teknisi baru berhasil menemukan bahwa katup pengatur aliran yang mengendalikan kecepatan turun pintu mesin sebenarnya dipasang tersembunyi di bawah pelat lantai setelah melacak label selang 1A-B. Latihan: Lakukan simulasi pemetaan daftar 10 komponen skema ke tabel lokasi fisik (area panel, manifold belakang, rangka atas, titik ukur) [S2][S6].</p>
+  <h4>Batas Cakupan</h4><p>Membahas metode penelusuran visual; tidak mencakup prosedur pengelasan pipa atau flushing kontaminasi [S2].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 16 dan menjadi latihan langsung sebelum pembaca beralih ke rangkaian pneumatik pada Bab 17 [S2].</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan jarak fisik selang di mesin sama dengan jarak panjang garis di kertas gambar sehingga bingung saat komponen sebenarnya berada di sisi berlawanan [S2].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Pembacaan Rangkaian Pneumatik Dasar dan Gerak Berurutan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pembacaan skema pneumatik mulai dari kontrol langsung/tak langsung hingga sirkuit dua silinder berurutan, pembacaan sinyal tumpang tindih, dan logika keselamatan tombol ganda.</p>
+  <details>
+  <summary><h3>A. Kontrol Langsung versus Kontrol Tak Langsung Silinder Pneumatik</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan sirkuit kecil yang menyuplai silinder langsung lewat tombol dari sirkuit industri yang memakai katup memori pilot.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan kapan kontrol tak langsung (indirect control) melalui katup 5/2 pilot dipakai serta menelusuri jalur daya dan sinyal terpisah [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Kontrol langsung: tombol 3/2 atau 5/2 memutus-sambung aliran kerja utama (cocok untuk silinder bervolume kecil). Kontrol tak langsung: tombol kecil 3/2 hanya mengirim pulsa pilot berdebit kecil menuju katup utama 5/2 pilot yang dekat dengan silinder besar [S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Jalur daya (tebal kontinu dari 1→2/4) versus jalur sinyal kontrol (garis putus-putus/tipis menuju port 12/14) [S1][S4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan kontrol tak langsung: (1) identifikasi unit FRL di bawah; (2) pisahkan katup kecil pemberi sinyal (biasanya di zona tengah bawah) dari katup utama penggerak silinder; (3) telusuri apakah sinyal 14 mendorong katup utama dan apakah pegas atau sinyal 12 mengembalikannya [S4][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Silinder pengangkat berdiameter 100 mm memakai kontrol tak langsung karena katup tombol manual berlubang kecil tidak sanggup mengalirkan udara cepat ke silinder besar. Latihan: Ubah sketsa kontrol langsung satu silinder kerja ganda menjadi kontrol tak langsung dengan katup 5/2 bistabil dan dua tombol 3/2 NC [S7].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pembacaan prinsip rangkaian; bukan perancangan ukuran katup Cv penuh (milik Buku 10) [S7].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 3 dan Bab 9 menuju rangkaian berurutan pneumatik pada Bab 17B–17C [S4][S7].</p>
+  <h4>Kesalahan umum</h4><p>Menghubungkan port buang tombol sinyal kontrol ke dalam port kerja silinder utama secara keliru [S4].</p>
+  </details>
+  <details>
+  <summary><h3>B. Rangkaian Gerak Bolak-Balik Otomatis Berbasis Limit Valve</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bagaimana dua katup roller mengontrol silinder untuk bergerak maju-mundur secara kontinu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menelusuri mekanisme self-reversing pada rangkaian pneumatik menggunakan katup 5/2 bistabil dan dua limit valve a0/a1 [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Katup start/stop utama; limit valve awal langkah (1S1) yang memicu sinyal 14 saat piston penuh masuk; limit valve akhir langkah (1S2) yang memicu sinyal 12 saat piston penuh keluar; katup memori 5/2 bistabil yang menjaga gerak sampai siklus dimatikan [S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Sinyal 1S1 (posisi 0%) → port 14 katup 1V1 (maju); sinyal 1S2 (posisi 100%) → port 12 katup 1V1 (mundur) [S4][S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pelacakan siklus penuh: (1) periksa kondisi awal sebelum start (piston di kiri menekan 1S1); (2) aktifkan tombol start sehingga udara melewati 1S1 ke port 14; (3) silinder memanjang, melepas 1S1, lalu menekan 1S2; (4) sinyal 1S2 masuk ke port 12 membalik posisi katup sehingga silinder kembali ke kiri [S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pengaduk celup otomatis memakai siklus bolak-balik pneumatik yang dapat dihentikan dengan menutup katup 3/2 pemutus jalur 1S1. Latihan: Tentukan di mana katup stop harus disisipkan agar silinder berhenti aman di posisi masuk penuh, bukan berhenti di tengah langkah [S7].</p>
+  <h4>Batas Cakupan</h4><p>Membahas pembacaan skema limit valve mekanis; pemrograman siklus kontinu berbasis PLC berada di luar cakupan [S7].</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 9B (roller) dan Bab 14D (tanda batas posisi) dengan analisis gangguan sinyal pada Bab 17C [S1][S7].</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan katup stop tepat di saluran suplai utama 1 ke katup 5/2 sehingga silinder langsung kehilangan gaya tahan di tengah udara [S7].</p>
+  </details>
+  <details>
+  <summary><h3>C. Mengenali Konflik Sinyal Tumpang Tindih (Overlapping Signal)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan masalah klasik ketika kedua sisi pilot katup 5/2 bistabil menerima tekanan udara secara bersamaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mendeteksi potensi sinyal tumpang tindih pada skema rangkaian dua silinder (misalnya A+ B+ B- A-) dan mengenali solusi simbolik yang digunakan [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Sinyal berlawanan hadir serentak pada port 12 dan 14 sehingga katup 5/2 terkunci dan siklus macet; pengenalan visual dua metode pencegah di diagram: pemakaian roller satu arah (idle return) dan katup pembagi kelompok tekanan (reversing valve/cascade) [S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kondisi konflik: $p_{12} &gt; 0$ DAN $p_{14} &gt; 0$ secara bersamaan pada satu katup bistabil 5/2 [S4][S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah deteksi konflik di skema: (1) pakai diagram langkah-gerak Bab 15E; (2) periksa apakah di akhir suatu langkah sebuah katup roller masih terus tertekan ketika langkah berlawanan ingin dimulai; (3) cek apakah desainer telah memasang roller satu arah atau membagi suplai ke beberapa bus udara grup (line I, line II) [S2][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada urutan A+ B+ B- A-, limit valve b0 tetap tertekan saat awal sehingga sinyal A+ dan B- berpotensi bentrok jika tidak memakai pembagian dua grup udara. Latihan: Identifikasi langkah mana yang memicu konflik sinyal pada skema sederhana A+ B+ A- B- tanpa grup tekanan [S7].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada deteksi dan pengenalan solusi pada skema yang dibaca; perancangan metode Cascade multi-grup dibahas di Buku 10 [S7].</p>
+  <h4>Keterkaitan</h4><p>Memadukan Bab 9B (roller satu arah) dan Bab 15E (diagram langkah-gerak) dalam analisis rangkaian nyata [S2][S7].</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sebuah rangkaian dua silinder yang macet pasti disebabkan katup utama rusak padahal penyebabnya adalah sinyal ganda di port 12 dan 14 [S7].</p>
+  </details>
+  <details>
+  <summary><h3>D. Rangkaian Logika Keselamatan: Two-Hand Control dan AND/OR</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana gerbang logika pneumatik memastikan kedua tangan operator aman sebelum aktuator bergerak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menelusuri aliran udara pada skema two-hand safety control menggunakan katup dual-pressure (AND) dan shuttle valve (OR) [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Dua tombol tekan 3/2 NC dipasang terpisah di sisi kiri dan kanan panel; keduanya memasok sisi berlawanan sebuah gerbang AND; keluaran AND menggerakkan katup utama; pemakaian gerbang OR untuk pilihan start manual/otomatis atau stop darurat [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Start aktif bila S1 AND S2 aktif; sinyal pembatalan/mundur aktif bila S3 OR E-Stop aktif [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pengujian keselamatan dari simbol: (1) tekan secara mental hanya tombol kiri → cek keluaran AND tetap nol; (2) tahan tombol kiri lalu tekan tombol kanan → cek keluaran AND aktif; (3) pastikan kedua tombol kembali ke nol ketika dilepas (spring return) [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin pengepres stiker pneumatik mencegah jari terjepit menggunakan blok two-hand control bersimbol katup AND berwaktu tunda pendek. Latihan: Jelaskan mengapa menahan satu tombol dengan selotip dapat digagalkan oleh modul pengaman dua tangan bersertifikat dibandingkan gerbang AND tunggal [S7].</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan persyaratan standar keselamatan mesin ISO 13851 tipe III-A/B/C yang memerlukan modul tersertifikasi pabrik [S1].</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 11E (elemen logika) dengan audit keselamatan pada Bab 19 [S1].</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan katup shuttle OR sebagai pengganti gerbang AND sehingga menekan salah satu tombol saja sudah menggerakkan mesin [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Kontrol Kecepatan Pneumatik dan Quick Exhaust Valve</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara membaca katup pembuang cepat (quick exhaust) dan pengatur kecepatan meter-out di dekat port silinder.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol quick exhaust valve pada skema serta membandingkan efeknya terhadap kecepatan langkah kembali silinder pneumatik [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Pengatur aliran satu arah meter-out dipasang tepat di port silinder untuk kestabilan gerak; quick exhaust valve memiliki segitiga buang besar di port 3 sehingga udara keluar langsung ke atmosfer tanpa kembali lewat selang panjang ke katup utama [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Quick exhaust: port 1 (masuk dari katup), port 2 (ke silinder), port 3 (buang cepat ke silencer atmosfer) [S4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi kecepatan tinggi: (1) cari simbol kotak kecil dengan check valve internal dan saluran exhaust atmosfer di dekat tutup silinder; (2) telusuri jalur saat udara masuk (1→2) dan saat silinder berbalik arah (2→3 langsung ke luar); (3) pastikan ada silencer peredam kebisingan pada port 3 [S1][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Silinder pemukul (punch) atau pelontar botol berkecepatan tinggi memakai quick exhaust valve di sisi cap agar udara pembuang tidak terhambat selang 4 meter. Latihan: Bedakan posisi pemasangan dan arah simbol antara one-way flow control meter-out dan quick exhaust valve pada silinder kerja ganda [S1].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan simbol dan fungsi dasar; tidak membahas perhitungan kebisingan desibel exhaust [S1].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 17 dan melengkapi kontras antara sirkuit hidrolik Bab 16 dan sirkuit pneumatik Bab 17 [S1][S7].</p>
+  <h4>Kesalahan umum</h4><p>Memasang quick exhaust valve di posisi yang menuntut pengaturan kecepatan lambat konstan sehingga kehilangan kendali laju gerak [S7].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Pembacaan Skema Aktual Pabrik dan Dokumentasi Multilembar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjembatani latihan buku ajar dengan kenyataan industri: skema padat penuh modul manifold, kode pabrik non-standar, revisi tak tercatat, dan koordinasi antara lembar fluida serta lembar listrik.</p>
+  <details>
+  <summary><h3>A. Membedah Skema Hidrolik Press atau Mesin Injeksi Industri</h3></summary>
+  <p><strong>Catatan:</strong> Melatih strategi mengurai satu lembar besar penuh puluhan katup menjadi blok-blok fungsional sederhana.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menerapkan teknik segmentasi warna atau kotak fungsional untuk memahami skema pabrik kompleks tanpa kewalahan oleh kerapatan garis [S2][S7].</p>
+  <h4>Poin bahasan</h4><p>Pemisahan menjadi blok fungsional: suplai HPU, sistem filtrasi/pendingin, blok pengaman akumulator, sirkuit penjepit (clamp), sirkuit gerak utama (inject/press), dan sirkuit bantu (ejector/core pull); pembacaan jalur utama lebih dulu sebelum pilot dan drain [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Hierarki pembacaan: (1) garis tebal daya utama; (2) jalur kendali pilot/drain; (3) sensor, titik uji M, dan keterangan revisi [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur segmentasi skema padat: (1) tandai seluruh garis enklosur manifold dengan stabilo warna berbeda; (2) temukan titik masuk P dan T untuk tiap enklosur; (3) baca fungsi tiap stasiun secara terpisah dari kiri ke kanan; (4) gabungkan logika antar-stasiun terakhir [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada skema mesin injeksi plastik 6 lembar, blok clamp, injection, dan ejector dipisahkan dalam koordinat grid berbeda namun terhubung pada satu bus P dan T utama. Latihan: Kelompokkan 18 simbol pada potongan skema pabrik fiktif menjadi empat blok fungsional terpisah [S2].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada strategi pembacaan dokumen pabrik nyata; tidak mencakup analisis siklus produksi cetak injeksi [S2].</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan seluruh simbol Bab 1–15 ke dalam konteks industri nyata [S2].</p>
+  <h4>Kesalahan umum</h4><p>Mencoba membaca setiap garis putus-putus pilot dan drain secara acak sebelum mengetahui peta blok daya utama [S2].</p>
+  </details>
+  <details>
+  <summary><h3>B. Membaca Simbol Blok Manifold Terintegrasi dan Cartridge Valve</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan cara membaca katup sisipan logika (logic/cartridge valve) yang sangat umum pada mesin berat berdebit besar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi simbol cartridge valve dua arah (2/2 logic element) yang dipasang di dalam blok enklosur manifold bersertifikat ISO 1219 [S1][S2].</p>
+  <h4>Poin bahasan</h4><p>Simbol persegi kecil dengan dua port utama A dan B, pegas penutup, serta ruang atas kontrol X yang diatur katup pilot eksternal; penomoran rasio luas 1:1, 1:1,6, atau 1:2; keunggulannya dalam menggantikan katup spool besar berdebit tinggi [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Logic element / cartridge valve: port A (bawah), port B (samping), port X (ruang pegas atas penentu status buka/tutup) [S1][S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca cartridge valve: (1) pisahkan port daya utama (A dan B) dari port kontrol atas (X); (2) ikuti garis putus-putus dari X menuju katup pilot kecil penutup di atas blok manifold; (3) bila X dibuang ke tangki, tekanan di A atau B membuka elemen; bila X bertekanan, elemen menutup rapat [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin tempa hidrolik 1000 ton memakai empat cartridge valve di dalam blok atas untuk mengatur pengisian cepat dari tangki prefill. Latihan: Telusuri kondisi buka dan tutup sebuah cartridge valve dengan rasio luas 1:2 ketika port X diberi tekanan versus dibuang ke tangki [S1].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan simbol dan prinsip buka-tutup logis; perhitungan tekanan bukaan tepat dari rasio luas dan pegas dipelajari pada referensi hidrolik lanjut [S1].</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 4D (manifold) dan Bab 9D (katup dua tahap) [S1][S6].</p>
+  <h4>Kesalahan umum</h4><p>Mengira simbol kotak kecil bertuliskan A, B, X adalah check valve biasa yang rusak gambarnya [S1].</p>
+  </details>
+  <details>
+  <summary><h3>C. Mengenali Variasi Simbol Lama dan Standar Non-ISO (ANSI/JIC)</h3></summary>
+  <p><strong>Catatan:</strong> Membantu teknisi Indonesia yang menangani mesin impor Amerika atau Jepang era lama untuk tidak salah tafsir.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi perbedaan grafis utama antara simbol ISO 1219 Eropa/Internasional dengan simbol ANSI/JIC lama Amerika (terutama garis zigzag dan katup) [S1][S7].</p>
+  <h4>Poin bahasan</h4><p>Perbedaan bentuk simbol katup cek/throttle, pegas, kompresor/pompa, dan garis batas enklosur; kecenderungan skema ANSI lama menggambar penandaan huruf P, T, A, B dan satuan psi/GPM; strategi membuat tabel konversi sementara di sisi dokumen [S1][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Standar ISO 1219 (SI: bar/MPa, L/min, simbol modern) versus ANSI/NFPA/JIC lama (Imperial: psi, GPM, variasi notasi garis) [S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah aman menangani skema impor non-ISO: (1) cek satuan tekanan dan aliran di blok judul (psi/GPM menandakan tradisi ANSI/US); (2) periksa legenda bawaan manual mesin sebelum menebak simbol asing; (3) konversi nilai tekanan utama ke bar atau MPa (1 bar ≈ 14,504 psi) untuk verifikasi lokal [S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Skema mesin tekan bekas tahun 1988 tertulis relief 2500 psi dan debit 15 GPM yang setara dengan sekitar 172,4 bar dan 56,8 L/min. Latihan: Konversikan empat simbol berbeda antara tradisi JIC lama dan ISO 1219-1 beserta satuan tekanannya [S1][S7].</p>
+  <h4>Batas Cakupan</h4><p>Hanya pengenalan perbedaan visual dasar untuk menghindari kesalahan perawatan; tidak mengajarkan penyusunan gambar ANSI/NFPA baru [S1].</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 1E (blok judul dan satuan) dan Bab 3C (konversi notasi lama) [S2][S4].</p>
+  <h4>Kesalahan umum</h4><p>Membaca angka 250 di skema mesin impor Amerika sebagai 250 bar padahal sebenarnya tertulis 250 psi (sekitar 17,2 bar) [S7].</p>
+  </details>
+  <details>
+  <summary><h3>D. Menyelaraskan Skema Daya Fluida dengan Skema Listrik dan PLC</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan titik sambung referensi antara dokumen mekanik/fluida dan dokumen kelistrikan dalam satu proyek.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menggunakan tabel rujukan silang solenoid dan sensor untuk memverifikasi apakah output PLC benar-benar mengaktifkan katup yang tepat di skema fluida [S2][S6].</p>
+  <h4>Poin bahasan</h4><p>Korespondensi tag solenoid (misalnya 2Y1 di halaman fluida → koil 2Y1 di halaman listrik → alamat Q0.4 PLC); korespondensi sensor batas dan pressure switch (1B2 → input I1.2); pemeriksaan tegangan kerja koil (24 VDC vs 230 VAC) [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kunci referensi silang = tag komponen unik yang identik persis pada diagram fluida, diagram listrik, dan daftar I/O PLC [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi lintas disiplin: (1) pilih satu aktuator yang tidak bergerak; (2) catat tag solenoid di skema fluida; (3) buka skema listrik pada indeks yang sama dan periksa suplai serta relay; (4) pastikan sensor syarat awal di diagram fluida juga berstatus aktif di halaman input PLC [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat silinder klem tidak mau mundur, pengecekan silang menemukan bahwa solenoid 1Y2 terhubung ke output Q1.1 yang menunggu sinyal pressure switch 1P1 mencapai 100 bar. Latihan: Bangun tabel matriks silang 5 baris yang menghubungkan tag fluida, aksi aktuator, tegangan koil, dan alamat I/O fiktif [S2].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada navigasi referensi silang tag; tidak mengajarkan pemrograman logika PLC atau simbol kontak kelistrikan rinci [S2].</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 9C (solenoid) dan Bab 14A/14D (sensor) dalam praktik pemecahan masalah pabrik [S2].</p>
+  <h4>Kesalahan umum</h4><p>Mengecek kebocoran mekanis katup selama berjam-jam padahal tag solenoid di skema fluida menunjuk pada relay listrik yang putus [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Menangani Revisi Tak Tercatat dan Pembuatan Redline Sementara</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan sikap hati-hati ketika kondisi pipa dan katup di lapangan tidak lagi cocok dengan diagram cetak lama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Melakukan pendokumentasian penyimpangan lapangan (redline markup) secara rapi dan aman sebelum memperbarui gambar resmi [S2].</p>
+  <h4>Poin bahasan</h4><p>Penyebab umum ketidaksesuaian (penggantian darurat, penambahan selang bypass, pembalikan posisi manifold); konvensi tanda merah untuk tambahan/koreksi dan tanda biru/silang untuk komponen terlepas; pencatatan tanggal, inisial, dan nomor referensi perbaikan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Redline = coretan koreksi teknis terstruktur pada salinan gambar kerja untuk mencatat keadaan as-built sementara sebelum revisi CAD [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur redline bersih: (1) selalu buat salinan kerja agar gambar induk tidak rusak; (2) tandai garis tambahan/katup baru menggunakan warna merah jelas beserta tag sementara; (3) beri tanda silang pada jalur yang sudah disumbat permanen; (4) serahkan ke tim engineering untuk pembaruan indeks revisi resmi [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Teknisi shift malam mengganti katup 4/3 open center sementara dengan tipe tandem karena stok kosong; tindakan itu dicatat merah di salinan skema agar shift pagi tidak bingung. Latihan: Buat satu catatan redline untuk penambahan pressure gauge port M2 dan satu filter balik tambahan pada diagram dasar [S2].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup sistem persetujuan manajemen perubahan (MOC) korporasi penuh [S2].</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 18 dan langsung diterapkan saat audit keandalan lapangan pada Bab 19 [S2].</p>
+  <h4>Kesalahan umum</h4><p>Menghapus atau menimpa tinta asli gambar cetak induk tanpa mencatat riwayat tanggal dan alasan modifikasi [S2].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 19: Rekonstruksi Rangkaian Lapangan, Audit Simbol, dan Verifikasi Keselamatan</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini menguji seluruh kompetensi pembaca dengan metode merekonstruksi skema dari mesin tanpa dokumen, mengaudit kesalahan simbolik, dan menilai keselamatan energi tersembunyi.</p>
+  <details>
+  <summary><h3>A. Rekonstruksi Diagram dari Mesin Tanpa Dokumen (Reverse Tracing)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan langkah sistematis membuat ulang skema ISO 1219-2 bersih dari melihat langsung selang dan katup di pabrik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun draf skema fungsional dari mesin yang kehilangan dokumentasi asli dengan mengikuti alur energi dari tangki hingga aktuator [S2][S6][S7].</p>
+  <h4>Poin bahasan</h4><p>Persiapan foto komponen dan pelat nama; pemetaan blok utama (HPU, manifold, aktuator); penomoran sementara tag selang; penyusunan ulang tata letak kasar dari bawah ke atas sesuai standar ISO 1219-2; penandaan bagian yang belum terkonfirmasi [S2][S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Skema as-built lapangan: diagram hasil penelusuran fisik yang telah diverifikasi ulang terhadap gerak nyata mesin [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur lima langkah reverse tracing: (1) foto setiap pelat nama pompa, katup, dan silinder; (2) catat label port P/T/A/B atau 1–5; (3) gambar posisi katup berdasarkan kode katalog resmi pabrikan; (4) telusuri setiap selang dengan kode titik ujung sementara; (5) susun ulang dengan tata letak bersih tiga zona ISO 1219-2 [S2][S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat sebuah mesin press tua tanpa gambar manual perlu diperbaiki, tim memotret kode katalog katup Rexroth/Parker pada blok manifold lalu menggambar ulang seluruh jalur P, T, A, dan B ke kertas A3. Latihan: Susun daftar cek lapangan berisi delapan informasi wajib yang harus dikumpulkan saat merekonstruksi sebuah HPU kecil [S2].</p>
+  <h4>Batas Cakupan</h4><p>Membahas metode rekonstruksi fungsional; tidak mencakup pembongkaran internal blok manifold yang membutuhkan pengecekan bor dalam [S2].</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan seluruh pemahaman Bab 1–18 ke dalam proyek dokumentasi nyata [S2].</p>
+  <h4>Kesalahan umum</h4><p>Langsung menggambar ulang bentuk posisi fisik belokan selang secara literal sehingga hasilnya menjadi sketsa ruwet dan tidak terbaca [S2].</p>
+  </details>
+  <details>
+  <summary><h3>B. Checklist Audit Kepatuhan Simbol ISO 1219 dan Port</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan daftar periksa baku untuk meninjau mutu diagram rangkaian baru sebelum dicetak dan dipakai teknisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Melaksanakan audit cepat terhadap diagram rangkaian daya fluida untuk mendeteksi kesalahan geometri, medium, port, atau label yang hilang [S1][S2][S4][S6].</p>
+  <h4>Poin bahasan</h4><p>Pemeriksaan kelengkapan blok judul &amp; satuan; pemisahan arsiran segitiga hidrolik vs pneumatik; titik tebal percabangan saluran; kesesuaian port P/T/A/B/X/Y/L atau 1–5/12/14; konsistensi label tag unik antara gambar dan BOM [S1][S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kriteria lulus audit gambar: 0 ambiguitas persilangan garis, 100% komponen utama bertag, seluruh rujukan silang antarlembar valid [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah audit 10 menit: (1) periksa blok judul, edisi standar, dan satuan tekanan; (2) telusuri apakah ada garis bertemu tanpa titik cabang yang jelas; (3) cek kesesuaian posisi kotak awal terhadap catatan kondisi istirahat; (4) cocokkan seluruh tag dengan baris BOM [S1][S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Audit pra-cetak menemukan satu katup relief pada gambar digambar tanpa garis pilot hulu dan satu silinder pneumatik diberi label port A/B alih-alih angka. Latihan: Audit satu halaman skema yang sengaja disisipi lima cacat simbolik (segitiga salah, drain hilang, persilangan ambigu, label solenoid tertukar, satuan kosong) [S1][S4][S6].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada audit keterbacaan dan kepatuhan simbol gambar; bukan audit kelayakan kekuatan mekanis mesin [S2].</p>
+  <h4>Keterkaitan</h4><p>Merangkum kendali mutu teknis dari seluruh bab sebelum memasuki audit keselamatan pada Bab 19C [S1][S2].</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan pengecekan kesesuaian huruf solenoid a/b karena mengira seluruh katup otomatis terpasang benar di pabrik [S6].</p>
+  </details>
+  <details>
+  <summary><h3>C. Identifikasi Energi Tersimpan dan Titik Isolasi Keselamatan</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan pembacaan skema untuk menemukan seluruh sumber tekanan residu yang berbahaya sebelum perawatan dimulai.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi lokasi energi tersimpan pada diagram (akumulator, beban vertikal menggantung, saluran terjebak check valve) untuk rencana isolasi aman [S2][S7].</p>
+  <h4>Poin bahasan</h4><p>Pemindaian komponen penyimpan tekanan: akumulator nitrogen, silinder penahan beban berat, ruang terjebak di antara double PO check valve dan piston; lokasi katup buang manual (bleed/dump valve) dan titik M untuk memverifikasi nol bar [S2][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kondisi nol energi (zero energy state): tekanan seluruh ruang terukur 0 bar pada manometer dan beban mekanis tersangga fisik [S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit keselamatan dari gambar: (1) matikan secara mental penggerak pompa/kompresor; (2) tandai semua katup check atau pusat tertutup yang dapat mengurung oli bertekanan; (3) tandai semua beban gravitasi yang mengandalkan tekanan hidrolik; (4) pastikan ada jalur pengurasan aman ke tangki/atmosfer sebelum membuka fitting [S2][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum membuka selang di bawah silinder press vertikal, gambar menunjukkan perlunya penyangga blok baja fisik karena double PO check valve mengurung tekanan residu meski pompa sudah mati. Latihan: Lingkari seluruh kantong potensi tekanan terjebak pada sebuah skema hidrolik dengan akumulator dan beban vertikal [S7].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada identifikasi titik bahaya dari skema; prosedur LOTO dan izin kerja aktual mengikuti kebijakan K3 perusahaan [S7].</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 9E (fail-safe) dan Bab 12B (safety block) [S2][S7].</p>
+  <h4>Kesalahan umum</h4><p>Mengira mematikan sakelar utama motor listrik sudah otomatis menghilangkan seluruh tekanan oli di dalam pipa [S7].</p>
+  </details>
+  <details>
+  <summary><h3>D. Pelacakan Gangguan Sistematis Berbasis Diagram Rangkaian</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana membaca skema memangkas waktu pemecahan masalah dengan menguji hipotesis secara logis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menerapkan metode bagi-dua (half-splitting) pada diagram rangkaian untuk mengisolasi gangguan tekanan atau kecepatan tanpa membongkar komponen secara acak [S2][S7].</p>
+  <h4>Poin bahasan</h4><p>Pemisahan masalah antara sumber energi (HPU/FRL), transmisi sinyal kontrol (pilot/solenoid), katup arah, dan aktuator; pemanfaatan titik uji M secara bertahap; pencatatan hasil uji sebelum mengganti suku cadang [S6][S7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Pohon keputusan diagnostik: gejala fisik → cek aliran/tekanan di titik M hulu → isolasi cabang bermasalah → verifikasi kebocoran internal vs hambatan sinyal [S7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah isolasi gangguan: (1) amati gejala (tidak bergerak, lambat, atau panas); (2) gunakan diagram untuk menentukan titik uji tengah di antara pompa dan aktuator; (3) jika tekanan di titik tengah nol, fokus ke sisi hulu; jika tekanan normal tetapi aktuator diam, fokus ke sisi hilir (katup arah atau seal piston) [S6][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Silinder 2A tidak maju sementara silinder 1A normal; dari skema diketahui suplai bersama P dalam kondisi baik sehingga penelusuran langsung terfokus pada solenoid 2Y1, katup 2V1, atau seal silinder 2A1. Latihan: Rancang urutan empat langkah uji berbasis titik M untuk kasus silinder hidrolik yang lambat saat mendorong beban namun normal saat mundur [S7].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada penalaran berbasis gambar; penggunaan flow-tester dan kamera termal fisik dirinci pada manual pemeliharaan [S7].</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan Bab 14C (test point), Bab 16–17 (alur rangkaian), dan Bab 18D (rujukan listrik) [S6][S7].</p>
+  <h4>Kesalahan umum</h4><p>Langsung membongkar pompa utama tanpa memeriksa apakah katup relief macet terbuka atau solenoid arah tidak mendapat tegangan [S7].</p>
+  </details>
+  <details>
+  <summary><h3>E. Proyek Akhir: Membaca dan Mendokumentasikan Satu Skema Utuh</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh buku melalui latihan menyeluruh menganalisis satu diagram rangkaian lengkap dari awal hingga laporan audit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun laporan ringkas hasil pembacaan satu skema daya fluida lengkap meliputi identifikasi komponen, alur kerja, titik uji, dan rekomendasi keselamatan [S1][S2][S4][S6][S7].</p>
+  <h4>Poin bahasan</h4><p>Sistematika laporan pembacaan: (1) metadata blok judul dan standar ISO; (2) tabel komponen utama beserta verifikasi port; (3) narasi urutan operasi dari posisi istirahat hingga kembali; (4) daftar titik uji diagnostik M dan area energi tersimpan; (5) catatan penyimpangan atau hal yang perlu verifikasi lapangan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Portofolio verifikasi pembacaan skema: satu lembar diagram + satu halaman analisis terstruktur [S2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pengerjaan proyek akhir: (1) pilih satu diagram hidrolik atau pneumatik 1–2 halaman yang memiliki minimal dua aktuator dan satu katup tekanan/aliran; (2) jalankan seluruh ceklist audit Bab 19B; (3) tulis alur tiap langkah kerja; (4) identifikasi dua skenario gangguan potensial dan cara melacaknya lewat diagram [S2][S7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Peserta memilih skema mesin klem-dan-tekuk hidrolik dua silinder, menandai seluruh port ISO 9461, memeriksa sequence valve 60 bar, dan mengidentifikasi satu titik jebakan tekanan di sisi cap silinder vertikal. Latihan: Gunakan format lima bagian di atas untuk menuntaskan audit mandiri pada skema aktual di tempat kerja atau buku referensi utama [S2][S6][S7].</p>
+  <h4>Batas Cakupan</h4><p>Merupakan latihan integrasi penutup buku ini; tidak mencakup perancangan sistem baru dari nol yang berada di Buku 08 dan Buku 10 [S2].</p>
+  <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian Buku 02 dan mengarahkan pembaca menuju Buku 03 (pompa hidrolik) dan Buku 04 (unit tenaga hidrolik) [S7].</p>
+  <h4>Kesalahan umum</h4><p>Menyelesaikan pembacaan skema hanya dengan menghafal nama komponen tanpa pernah menelusuri skenario gagal daya maupun arah kebocoran drain [S2][S7].</p>
+  </details>
+</details>
+
+<h2>Daftar Pustaka</h2>
 <ul>
-  <li><strong>ISO 1219-1:2012 (+Amd 1:2016).</strong> <em>Fluid power systems and components — Graphical symbols and circuit diagrams — Part 1: Graphical symbols for conventional use and data-processing applications.</em> Geneva: International Organization for Standardization.</li>
-  <li><strong>ISO 1219-2:2012.</strong> <em>Fluid power systems and components — Graphical symbols and circuit diagrams — Part 2: Circuit diagrams.</em> Geneva: International Organization for Standardization.</li>
-  <li><strong>ISO 5599-1:2001 &amp; ISO 11727.</strong> <em>Pneumatic fluid power — Five-port directional control valves / Identification of ports and control mechanisms.</em> Geneva: International Organization for Standardization.</li>
-  <li><strong>ISO 9461.</strong> <em>Hydraulic fluid power — Identification of valve ports, subplates, control devices and solenoids.</em> Geneva: International Organization for Standardization.</li>
-  <li><strong>ISO 4413:2010.</strong> <em>Hydraulic fluid power — General rules and safety requirements for systems and their components.</em> Geneva: International Organization for Standardization.</li>
-  <li><strong>Esposito, A. (2014).</strong> <em>Fluid Power with Applications</em> (Edisi ke-7). Harlow: Pearson Education.</li>
+<li><strong>[S1]</strong> International Organization for Standardization (ISO). (2012/2016). <em>ISO 1219-1:2012 &amp; Amd.1:2016 — Fluid power systems and components — Graphical symbols and circuit diagrams — Part 1: Graphical symbols for conventional use and data-processing applications</em>. Geneva: ISO. Ringkasan resmi SC1: https://www.ifps.org/iso-standard-sc1</li>
+<li><strong>[S2]</strong> International Organization for Standardization (ISO). (2012). <em>ISO 1219-2:2012 — Fluid power systems and components — Graphical symbols and circuit diagrams — Part 2: Circuit diagrams</em>. Geneva: ISO. Ringkasan resmi SC1: https://www.ifps.org/iso-standard-sc1</li>
+<li><strong>[S3]</strong> International Organization for Standardization (ISO). (2016). <em>ISO 1219-3:2016 — Fluid power systems and components — Graphical symbols and circuit diagrams — Part 3: Symbol modules and connected symbols</em>. Geneva: ISO. Ringkasan resmi SC1: https://www.ifps.org/iso-standard-sc1</li>
+<li><strong>[S4]</strong> International Organization for Standardization (ISO). (1989/2001). <em>ISO 5599-1 — Pneumatic fluid power — Five-port directional control valves — Mounting interface surfaces without electrical connector</em>. Geneva: ISO.</li>
+<li><strong>[S5]</strong> International Organization for Standardization (ISO). (2014). <em>ISO 11727 — Pneumatic fluid power — Identification of ports and control mechanisms of control valves and other components</em>. Geneva: ISO.</li>
+<li><strong>[S6]</strong> International Organization for Standardization (ISO). (1992). <em>ISO 9461:1992 — Hydraulic fluid power — Identification of valve ports, subplates, control devices and solenoids</em>. Geneva: ISO.</li>
+<li><strong>[S7]</strong> Esposito, A. (2009). <em>Fluid Power with Applications</em> (Edisi ke-7). Pearson. ISBN-13: 978-0-13-513690-4. https://www.pearson.com/en-us/subject-catalog/p/fluid-power-with-applications/P200000001006/9780135136904</li>
 </ul>
-
-<details>
-<summary><h2>Bab 1: Kedudukan Simbol Daya Fluida dan Arsitektur Standar ISO 1219</h2></summary>
-<p><strong>Catatan:</strong> Bab pembuka memetakan fungsi bahasa grafis daya fluida, perbedaan ISO 1219-1 dan ISO 1219-2, serta batas buku terhadap gambar mekanik dan diagram listrik.</p>
-  <details>
-  <summary><h3>A. Bahasa grafis universal pada sistem hidrolik dan pneumatik</h3></summary>
-  <p><strong>Catatan:</strong> Mengapa insinyur menggambar simbol fungsional, bukan bentuk fisik komponen.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan alasan penggunaan simbol grafis abstrak pada diagram rangkaian daya fluida dibanding gambar potongan mekanik.</p>
-  <h4>Poin bahasan</h4><p>Simbol mewakili fungsi bukan ukuran fisik atau posisi pemasangan; komunikasi lintas negara tanpa hambatan bahasa; hubungan antara diagram skematik dan daftar komponen (BOM).</p>
-  <h4>Definisi &amp; notasi</h4><p>Simbol grafis daya fluida adalah representasi visual abstrak yang menyatakan fungsi aliran, tekanan, atau konversi energi sebuah komponen tanpa menyatakan dimensi luar maupun konstruksi internal detailnya. (Rujukan: ISO 1219-1:2012, Bagian 1.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi awal diagram: (1) periksa blok judul untuk nomor standar rujukan; (2) pisahkan blok sumber energi, katup pengendali, dan aktuator; (3) cocokkan kode item terhadap daftar komponen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah silinder berdiameter lubang 40 mm dan silinder 160 mm sama-sama digambar dengan simbol persegi panjang berpiston identik; ukuran sebenarnya hanya ditulis pada kode komponen seperti 1A1 di daftar material. Latihan: Standar ISO mana yang mengatur aturan kode identifikasi komponen dan referensi silang halaman pada skema pabrik? (Jawaban: ISO 1219-2:2012.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas tata letak kabel listrik, diagram tangga PLC, maupun toleransi ukuran permesinan pada gambar kerja.</p>
-  <h4>Keterkaitan</h4><p>Menjadi landasan pembacaan simbol dasar pada Bab 2 dan terhubung ke prinsip hukum Pascal pada Buku 01.</p>
-  <h4>Kesalahan umum</h4><p>Mengira ukuran simbol di kertas sebanding dengan diameter fisik komponen atau menganggap letak simbol mencerminkan lokasi pemasangan nyata di mesin.</p>
-  </details>
-  <details>
-  <summary><h3>B. Struktur ISO 1219-1:2012 dan amandemen 2016</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan bagian pertama standar yang mengatur kamus simbol grafis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguraikan struktur pembagian simbol komponen dan aturan warna/arsir dasar pada ISO 1219-1:2012 beserta amandemen 2016.</p>
-  <h4>Poin bahasan</h4><p>Evolusi dari edisi 2006 ke edisi 2012 (+Amd 1:2016); pengelompokan simbol pompa, motor, silinder, katup, dan aksesori; simbol konvensional versus penggunaan pemrosesan data (CAD).</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO 1219-1:2012 (+Amd 1:2016) adalah standar internasional yang menetapkan simbol grafis untuk komponen dan elemen fungsional dalam sistem daya fluida hidrolik maupun pneumatik. (Rujukan: ISO 1219-1:2012+Amd 1:2016.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah memeriksa kepatuhan simbol: (1) pastikan garis batas simbol seragam; (2) cek orientasi panah dan segitiga energi; (3) verifikasi apakah notasi mengikuti revisi 2012+Amd 1 atau edisi lama 2006.</p>
-  <h4>Contoh &amp; latihan</h4><p>Diagram pabrik buatan 2008 masih memakai simbol filter sederhana persegi belah ketupat tanpa kode panah drainase tambahan, sedangkan revisi ISO 1219-1:2012 memperjelas penandaan elemen pemisah air dan indikator penyumbatan. Latihan: Standar ISO mana yang mengatur aturan kode identifikasi komponen dan referensi silang halaman pada skema pabrik? (Jawaban: ISO 1219-2:2012.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membandingkan setiap klausul hak cipta ISO ataupun membahas standar nasional non-ISO secara mendalam.</p>
-  <h4>Keterkaitan</h4><p>Mendukung Bab 2.B tentang konvensi garis serta Bab 15–16 tentang penomoran dan tata letak dokumen ISO 1219-2.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa perbedaan kecil garis pada edisi lama berarti kerusakan komponen, padahal hanya perbedaan revisi standar.</p>
-  </details>
-  <details>
-  <summary><h3>C. Struktur ISO 1219-2:2012 untuk diagram rangkaian</h3></summary>
-  <p><strong>Catatan:</strong> Aturan menyusun simbol-simbol tunggal menjadi satu skema terbaca.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan peran ISO 1219-1 sebagai kamus kata dan ISO 1219-2 sebagai tata bahasa penyusunan diagram rangkaian daya fluida.</p>
-  <h4>Poin bahasan</h4><p>Tata letak kiri-ke-kanan atau bawah-ke-atas; aturan penomoran sirkuit dan kode identifikasi komponen; blok judul, referensi silang antarlembar, dan tabel keadaan.</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO 1219-2:2012 menetapkan aturan penyusunan diagram rangkaian daya fluida lengkap, termasuk penataan elemen, kode identifikasi komponen, dan penulisan informasi pendukung. (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan kualitas skema ISO 1219-2: (1) cek aliran energi utama dari bawah (unit daya) ke atas (aktuator); (2) pastikan setiap komponen punya kode unik; (3) cek blok referensi silang bila jalur melompat halaman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin press dua silinder, unit pompa diberi kode 0Z1 di bagian kiri bawah, katup arah utama 1V1 berada di tengah, dan silinder kerja 1A1 ditempatkan paling atas dengan garis kerja lurus memanjang. Latihan: Standar ISO mana yang mengatur aturan kode identifikasi komponen dan referensi silang halaman pada skema pabrik? (Jawaban: ISO 1219-2:2012.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan urutan kendali atau pemilihan komponen (ranah Buku 08 dan Buku 10).</p>
-  <h4>Keterkaitan</h4><p>Diterapkan secara rinci pada Bab 16 tentang aturan tata letak skema pabrik dan Bab 17 tentang referensi silang.</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan kamus simbol (Bagian 1) dengan aturan tata letak dan kode identifikasi rangkaian (Bagian 2).</p>
-  </details>
-  <details>
-  <summary><h3>D. Perbedaan sistem simbol hidrolik versus pneumatik</h3></summary>
-  <p><strong>Catatan:</strong> Tanda visual pembeda tercepat antara cairan bertekanan dan udara bertekanan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi secara cepat apakah sebuah skema menggambarkan sirkuit hidrolik atau pneumatik dari simbol energi dan jalur pembuangan.</p>
-  <h4>Poin bahasan</h4><p>Segitiga hitam terisi penuh (hidrolik) melawan segitiga putih kosong (pneumatik); jalur balik ke tangki/reservoir tertutup versus pembuangan ke atmosfer terbuka.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam ISO 1219-1, segitiga terisi penuh (solid) menandakan energi fluida cair (hidrolik), sedangkan segitiga kosong (outline) menandakan energi fluida gas/udara bertekanan (pneumatik). (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 3.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan identifikasi cepat 3 langkah: (1) lihat segitiga pada pompa/kompresor dan operator katup; (2) periksa ujung port pembuangan (T ke tangki atau segitiga ke udara bebas); (3) periksa satuan tekanan khas pada tabel data.</p>
-  <h4>Contoh &amp; latihan</h4><p>Skema penjepit benda kerja pneumatik menampilkan segitiga putih di suplai 6 bar dan port 3 serta 5 bermuara ke simbol segitiga terbalik terbuka (atmosfer), sementara dongkrak hidrolik memakai segitiga hitam 160 bar dengan garis balik ke simbol tangki huruf U. Latihan: Standar ISO mana yang mengatur aturan kode identifikasi komponen dan referensi silang halaman pada skema pabrik? (Jawaban: ISO 1219-2:2012.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas sifat fisis kompresibilitas udara maupun viskositas oli (ranah Buku 01 dan Buku 07).</p>
-  <h4>Keterkaitan</h4><p>Menjadi syarat wajib sebelum membaca simbol pompa/kompresor (Bab 3) dan penomoran port (Bab 13–14).</p>
-  <h4>Kesalahan umum</h4><p>Membaca segitiga putih kosong sebagai komponen yang rusak atau tidak terhubung padahal menandakan fluida gas.</p>
-  </details>
-  <details>
-  <summary><h3>E. Batas cakupan terhadap gambar mekanik dan diagram listrik</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan tugas diagram daya fluida dari dokumen teknik lain di pabrik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan dokumen teknik yang tepat ketika informasi ukuran fisik, pemasangan baut, atau logika PLC dibutuhkan.</p>
-  <h4>Poin bahasan</h4><p>Gambar kerja CAD/ISO 128 untuk dimensi dan toleransi; diagram kelistrikan IEC 60617 dan diagram tangga PLC untuk kontrol elektrik; batas integrasi kode solenoid pada batas antar-dokumen.</p>
-  <h4>Definisi &amp; notasi</h4><p>Antarmuka elektro-fluida pada diagram daya fluida dibatasi hanya sampai simbol aktuasi solenoid dan penandaan kode koil (misalnya 1Y1) yang merujuk ke diagram kelistrikan terpisah. (Rujukan: ISO 1219-2:2012; IEC 60617.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur lintas dokumen: (1) catat kode koil solenoid dari diagram ISO 1219 (contoh: 1Y2); (2) buka diagram rangkaian listrik IEC; (3) lacak relay atau keluaran PLC yang memberi tegangan ke 1Y2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat silinder penjepit 2A1 gagal maju, teknisi membaca koil 2Y1 pada skema hidrolik, lalu berpindah ke diagram kelistrikan IEC untuk mengecek apakah modul keluaran Q0.3 mengirim 24 V DC ke 2Y1. Latihan: Standar ISO mana yang mengatur aturan kode identifikasi komponen dan referensi silang halaman pada skema pabrik? (Jawaban: ISO 1219-2:2012.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengajarkan pembacaan simbol kelistrikan IEC 60617, pemrograman PLC, maupun gambar teknik CAD.</p>
-  <h4>Keterkaitan</h4><p>Mengikat batas disiplin terhadap rumpun Teori Sistem Kendali, PLC/SCADA, dan Gambar Teknik CAD.</p>
-  <h4>Kesalahan umum</h4><p>Mengharapkan informasi tegangan listrik, nomor kabel terminal, atau ulir baut dudukan tercantum di dalam simbol katup ISO 1219.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 2: Geometri Dasar, Garis, dan Kotak Fungsional pada ISO 1219-1</h2></summary>
-<p><strong>Catatan:</strong> Membahas elemen pembentuk terkecil simbol—garis, lingkaran, persegi, segitiga, dan panah—sebagai fondasi membaca simbol majemuk.</p>
-  <details>
-  <summary><h3>A. Arti bentuk geometris primer: lingkaran, persegi, belah ketupat, dan setengah lingkaran</h3></summary>
-  <p><strong>Catatan:</strong> Empat bentuk inti pembentuk hampir seluruh komponen daya fluida.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerjemahkan fungsi utama suatu komponen hanya dari bentuk dasar luarnya sebelum melihat detail panah di dalamnya.</p>
-  <h4>Poin bahasan</h4><p>Lingkaran penuh (energi putar: pompa/motor/manometer); persegi panjang (silinder/katup/penutup); belah ketupat (pengkondisi fluida: filter/pendingin/pemanas); setengah lingkaran (penggerak semi-rotari).</p>
-  <h4>Definisi &amp; notasi</h4><p>Bentuk geometris dasar ISO 1219-1 memetakan kelas energi komponen: lingkaran untuk mesin putar atau alat ukur, persegi untuk elemen linier atau posisi katup, dan belah ketupat diputar 45 derajat untuk unit pengkondisian fluida. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah dekode bentuk luar: (1) identifikasi kontur utama; (2) periksa proporsi diameter lingkaran (besar = pompa/motor, kecil = alat ukur/poros); (3) periksa keberadaan garis pembagi internal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu lembar diagram berisi 1 lingkaran besar dengan dua garis poros (motor hidrolik), 1 lingkaran kecil bertanda garis miring (pengukur tekanan/manometer), dan 1 belah ketupat bergaris putus-putus vertikal (filter oli). Latihan: Pada persimpangan dua garis tegak lurus bertanda X tanpa titik hitam, apakah kedua jalur fluida terhubung secara fisik? (Jawaban: tidak terhubung, hanya melintas berpotongan.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas aturan pembuatan blok CAD maupun ketebalan pena gambar mekanik.</p>
-  <h4>Keterkaitan</h4><p>Dipakai langsung untuk menyusun simbol pompa/motor (Bab 3), silinder (Bab 4), dan pengkondisi fluida (Bab 11).</p>
-  <h4>Kesalahan umum</h4><p>Mengira belah ketupat adalah katup pengatur tekanan atau menyamakan ukuran lingkaran pompa dengan lingkaran manometer.</p>
-  </details>
-  <details>
-  <summary><h3>B. Jenis garis: garis utuh, garis putus-putus, dan garis sumbu titik-strip</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan jalur daya utama, jalur sinyal kendali, dan batas kotak rakitan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan fungsi setiap saluran fluida dan batas mekanis berdasarkan pola garis yang digunakan.</p>
-  <h4>Poin bahasan</h4><p>Garis utuh kontinu (saluran kerja, hisap, balik); garis putus-putus pendek (saluran pilot/kendali, drainase internal/eksternal); garis titik-strip panjang (batas unit/enclosure atau manifold terpadu).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pola garis ISO 1219-1 menetapkan peran fungsional saluran: garis utuh untuk aliran daya utama dan pembuangan penuh, garis putus-putus untuk sinyal pilot atau drainase bocoran, dan garis titik-strip untuk batas fisik rakitan atau blok manifold. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi jalur: (1) telusuri semua garis utuh untuk menentukan lintasan daya bertekanan tinggi; (2) tandai garis putus-putus sebagai jalur pilot/drain; (3) periksa batas titik-strip untuk mengetahui komponen mana yang tergabung dalam satu blok manifold.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah katup pelepas pilot-operated memiliki satu jalur utuh P ke T untuk buangan utama, satu garis putus-putus dari hulu P sebagai sinyal penggerak, dan seluruh blok dikelilingi garis titik-strip yang menunjukkan satu kartrid terpadu. Latihan: Pada persimpangan dua garis tegak lurus bertanda X tanpa titik hitam, apakah kedua jalur fluida terhubung secara fisik? (Jawaban: tidak terhubung, hanya melintas berpotongan.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas spesifikasi tebal dinding pipa baja maupun tekanan pecah selang.</p>
-  <h4>Keterkaitan</h4><p>Sangat krusial saat membaca katup pilot (Bab 8), drainase eksternal (Bab 8 dan Bab 14), dan blok manifold (Bab 13.E dan Bab 16.C).</p>
-  <h4>Kesalahan umum</h4><p>Menarik atau membaca jalur pilot putus-putus sebagai pipa suplai utama berdebit besar.</p>
-  </details>
-  <details>
-  <summary><h3>C. Konvensi panah dan garis diagonal variabilitas</h3></summary>
-  <p><strong>Catatan:</strong> Cara standar menandai arah aliran, sumbu gerak, dan kemampuan penyetelan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan apakah komponen bersifat tetap (fixed) atau dapat disetel (variable) serta arah aliran yang diperbolehkan.</p>
-  <h4>Poin bahasan</h4><p>Panah lurus di dalam kotak (arah aliran internal); panah diagonal menembus simbol pada sudut 45 derajat (variabel/dapat disetel); garis lengkung ganda untuk aliran bolak-balik; panah panjang putus-putus untuk gerakan mekanis.</p>
-  <h4>Definisi &amp; notasi</h4><p>Penambahan panah diagonal lurus menembus sebuah simbol pada sudut sekitar 45 derajat menyatakan bahwa besaran operasi komponen tersebut (seperti kapasitas pompa, tekanan bukaan, atau luas cekikan) dapat diatur atau bersifat variabel. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutan pembacaan panah: (1) periksa ujung segitiga terisi/kosong untuk jenis fluida; (2) cek apakah panah berada di dalam kontur (arah aliran) atau menembus melintang (variabilitas); (3) hitung jumlah kepala panah untuk mengetahui kerja searah atau dua arah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Lingkaran pompa dengan segitiga hitam menghadap keluar tanpa garis miring menunjukkan pompa fixed-displacement; begitu garis panah diagonal ditambahkan menembusnya, simbol berubah menjadi pompa variable-displacement. Latihan: Pada persimpangan dua garis tegak lurus bertanda X tanpa titik hitam, apakah kedua jalur fluida terhubung secara fisik? (Jawaban: tidak terhubung, hanya melintas berpotongan.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung sudut pelat swash-plate atau kurva kapasitas pompa (ranah Buku 03).</p>
-  <h4>Keterkaitan</h4><p>Menjadi kunci pembeda pada Bab 3 (pompa tetap vs variabel) dan Bab 10 (katup cekik tetap vs variabel).</p>
-  <h4>Kesalahan umum</h4><p>Mengira panah diagonal menandakan aliran fluida yang menyilang keluar dari bodi komponen.</p>
-  </details>
-  <details>
-  <summary><h3>D. Aturan persimpangan garis: titik sambung versus garis melompat</h3></summary>
-  <p><strong>Catatan:</strong> Menghindari salah baca hubungan saluran pada diagram yang padat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan secara pasti apakah dua garis yang bersilangan pada skema benar-benar terhubung secara fluida atau hanya lewat berpotongan.</p>
-  <h4>Poin bahasan</h4><p>Persimpangan berbentuk T (selalu terhubung tanpa titik wajib); persimpangan silang X bertitik tebal (terhubung); persimpangan silang X polos tanpa titik (tidak terhubung/melewati).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sesuai ISO 1219-2:2012, sambungan tiga jalur atau persimpangan bertitik tebal hitam menunjukkan koneksi fluida fisik, sedangkan dua garis yang bersilangan tegak lurus tanpa titik hitam (atau dengan jembatan lengkung pada gaya lama) tidak terhubung. (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit titik silang: (1) beri sorotan pada setiap persimpangan X; (2) pastikan apakah ada titik sambung berdiameter jelas (sekitar 2 hingga 3 kali tebal garis); (3) bila ragu pada skema tua, periksa konsistensi gaya jembatan lengkung di seluruh lembar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada skema dengan 4 persimpangan di bawah manifold 4/3, dua persimpangan diberi titik hitam karena membagi oli dari jalur P ke katup pengukur tekanan, sementara dua garis silang tanpa titik hanya merupakan lintasan menuju silinder sebelah. Latihan: Pada persimpangan dua garis tegak lurus bertanda X tanpa titik hitam, apakah kedua jalur fluida terhubung secara fisik? (Jawaban: tidak terhubung, hanya melintas berpotongan.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas tata letak pipa fisik 3D agar tidak berbenturan di lapangan.</p>
-  <h4>Keterkaitan</h4><p>Menentukan akurasi penelusuran rangkaian pada Bab 16 hingga Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap semua garis yang bersilangan pada skema otomatis terhubung ke saluran yang sama.</p>
-  </details>
-  <details>
-  <summary><h3>E. Penempatan standar posisi awal (normal/istirahat)</h3></summary>
-  <p><strong>Catatan:</strong> Aturan fundamental: diagram selalu digambar dalam kondisi tidak aktif.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan kondisi aliran saat mesin mati, tidak berenergi listrik, dan belum mendapat sinyal udara/tekanan pilot.</p>
-  <h4>Poin bahasan</h4><p>Posisi pegas default pada katup arah; posisi batang piston silinder saat istirahat; pengecualian untuk katup yang ditekan oleh cam mekanis pada posisi awal siklus (ditandai tanda cam aktif).</p>
-  <h4>Definisi &amp; notasi</h4><p>Diagram rangkaian daya fluida wajib digambarkan dalam kondisi diam/awal siklus (de-energized), di mana setiap katup terhubung ke port pipa pada kotak posisi istirahatnya (biasanya ditentukan oleh pegas pengembali). (Rujukan: ISO 1219-2:2012; Esposito, 2014, Bab 4.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cara mengonfirmasi posisi awal: (1) cari simbol pegas atau penanda posisi nol; (2) telusuri jalur pipa yang menempel tepat pada kotak tersebut; (3) abaikan kotak lain kecuali ketika operator aktuasi dinyatakan aktif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada katup 3/2 normally closed (NC) berpegas, pipa masuk 1 berada pada kotak kanan yang tertutup tanda T dan port kerja 2 terhubung ke pembuangan 3; posisi terbuka 1 ke 2 baru tercapai ketika solenoid di sisi kiri aktif menggeser kotak kiri ke posisi pipa. Latihan: Pada persimpangan dua garis tegak lurus bertanda X tanpa titik hitam, apakah kedua jalur fluida terhubung secara fisik? (Jawaban: tidak terhubung, hanya melintas berpotongan.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman status awal relay di dalam ladder logic PLC.</p>
-  <h4>Keterkaitan</h4><p>Menjadi syarat mutlak sebelum menganalisis katup arah 2/2 sampai 5/3 pada Bab 8 dan Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Membaca kedua kotak katup arah seolah-olah aktif mengalir secara bersamaan.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 3: Sistem Konversi Energi Putar: Simbol Pompa dan Motor</h2></summary>
-<p><strong>Catatan:</strong> Membedakan secara tegas simbol pompa hidrolik, kompresor pneumatik, dan motor penggerak searah maupun dua arah beserta variabilitasnya.</p>
-  <details>
-  <summary><h3>A. Orientasi segitiga energi: pompa versus motor</h3></summary>
-  <p><strong>Catatan:</strong> Satu aturan arah segitiga yang memisahkan penghasil aliran dan pengguna aliran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan simbol pompa/kompresor dari simbol motor hanya dengan memeriksa arah ujung segitiga terhadap lingkaran.</p>
-  <h4>Poin bahasan</h4><p>Segitiga mengarah ke luar (mengirim energi fluida = pompa/kompresor); segitiga mengarah ke dalam (menerima energi fluida = motor); posisi segitiga di tepi dalam lingkaran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada simbol mesin putar ISO 1219-1, segitiga energi di tepi dalam lingkaran yang menunjuk ke arah luar menyatakan pompa atau kompresor, sedangkan segitiga yang menunjuk ke arah dalam menyatakan motor hidrolik atau pneumatik. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek orientasi 2 detik: (1) lihat apakah ada satu atau dua segitiga; (2) amati ujung lancip segitiga (keluar = mendorong fluida ke pipa, dalam = didorong fluida dari pipa); (3) periksa warna isi segitiga (hitam = cairan, putih = gas).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pompa roda gigi eksternal memiliki lingkaran dengan satu segitiga hitam di bagian atas mengarah ke luar ke jalur tekanan P, sedangkan motor roda gigi searah memiliki segitiga hitam menghadap ke dalam dari jalur masuk bertekanan. Latihan: Lingkaran bersegitiga putih menunjuk ke luar dengan sisi masuk ke ruang bertekanan negatif adalah simbol apa? (Jawaban: pompa vakum, segitiga menunjuk keluar ke atmosfer.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kurva torsi, efisiensi volumetrik, maupun konstruksi gigi pompa (ranah Buku 03).</p>
-  <h4>Keterkaitan</h4><p>Terhubung langsung ke komponen unit tenaga hidrolik pada Buku 04 dan motor fluida pada Buku 06.</p>
-  <h4>Kesalahan umum</h4><p>Tertukar membaca pompa sebagai motor ketika diagram diputar 90 derajat atau 180 derajat.</p>
-  </details>
-  <details>
-  <summary><h3>B. Pompa fixed displacement versus variable displacement</h3></summary>
-  <p><strong>Catatan:</strong> Penandaan simbol untuk pompa berkapasitas tetap dan berkapasitas variabel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi pompa yang laju alirnya hanya bergantung putaran poros versus pompa yang volumenya per putaran dapat diubah.</p>
-  <h4>Poin bahasan</h4><p>Simbol tetap tanpa garis miring; simbol variabel dengan panah diagonal menembus lingkaran; kompensator tekanan (pressure-compensated) dengan simbol kotak kontrol di samping lingkaran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pompa perpindahan variabel (variable displacement) ditandai dengan panah diagonal menembus lingkaran pada sudut 45 derajat; bila disertai kotak pegas dan jalur pilot internal, simbol menyatakan pompa berkompensasi tekanan. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca unit pompa kompleks: (1) kenali lingkaran utama + segitiga keluar; (2) cek keberadaan panah diagonal; (3) periksa apakah ada simbol kotak pengatur tekanan/aliran (load sensing atau pressure compensator) yang menempel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada HPU mesin injeksi plastik, pompa piston aksial variabel digambar dengan panah diagonal melintang, ditambah saluran pilot putus-putus ke katup kompensator yang mengecilkan kemiringan swash plate saat tekanan sistem menyentuh 180 bar. Latihan: Lingkaran bersegitiga putih menunjuk ke luar dengan sisi masuk ke ruang bertekanan negatif adalah simbol apa? (Jawaban: pompa vakum, segitiga menunjuk keluar ke atmosfer.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung sudut swash plate atau daya penggerak motor listrik.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan konsep variabilitas dari Bab 2 dan terhubung ke kontrol energi pada Buku 03 dan 08.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap panah diagonal pada pompa berarti arah putaran poros pompa dapat dibalik.</p>
-  </details>
-  <details>
-  <summary><h3>C. Mesin putar searah (unidirectional) versus dua arah (bidirectional)</h3></summary>
-  <p><strong>Catatan:</strong> Cara standar menandai motor atau pompa reversibel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan simbol pompa/motor yang hanya boleh berputar satu arah dari yang mampu berputar searah maupun berlawanan jarum jam.</p>
-  <h4>Poin bahasan</h4><p>Satu segitiga = searah; dua segitiga berlawanan di tepi dalam lingkaran = dua arah (reversibel); panah lengkung di atas garis poros sebagai petunjuk arah putaran poros.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua segitiga yang ditempatkan berseberangan di tepi dalam lingkaran (keduanya menghadap keluar untuk pompa atau keduanya ke dalam untuk motor) menyatakan operasi dua arah (reversibel) pada sistem sirkuit terbuka maupun tertutup. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutan membaca mesin dua arah: (1) hitung jumlah segitiga (1 atau 2); (2) pastikan arah kedua segitiga sama-sama ke luar atau ke dalam; (3) periksa jalur drainase kasus (case drain) putus-putus yang sering muncul pada motor dua arah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor penggerak winch derek menggunakan simbol dua segitiga hitam menghadap ke dalam dengan saluran pembuangan bocoran (drain) putus-putus terhubung langsung ke tangki agar sil poros tidak jebol saat berbalik arah. Latihan: Lingkaran bersegitiga putih menunjuk ke luar dengan sisi masuk ke ruang bertekanan negatif adalah simbol apa? (Jawaban: pompa vakum, segitiga menunjuk keluar ke atmosfer.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas jenis katup pembalik arah yang mengendalikan motor.</p>
-  <h4>Keterkaitan</h4><p>Menjadi prasyarat untuk membaca rangkaian transmisi hidrostatik tertutup pada Buku 08.</p>
-  <h4>Kesalahan umum</h4><p>Menghubungkan pompa dua segitiga tanpa memperhatikan apakah salah satu saluran dilengkapi jalur drainase kasus.</p>
-  </details>
-  <details>
-  <summary><h3>D. Simbol unit pompa-motor (pump/motor unit) dan drainase kasus</h3></summary>
-  <p><strong>Catatan:</strong> Simbol untuk komponen yang bisa bekerja sebagai pompa sekaligus motor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali unit hidrostatik gabungan (misalnya pada pengereman regeneratif) dan saluran drainase internal/eksternal.</p>
-  <h4>Poin bahasan</h4><p>Satu segitiga menghadap luar dan satu menghadap dalam (pump/motor); garis putus-putus dari tepi lingkaran menuju tangki (external case drain) untuk mencegah penumpukan tekanan bocoran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Unit yang memiliki satu segitiga menghadap ke luar dan satu menghadap ke dalam menyatakan mesin yang dapat berganti peran menjadi pompa atau motor dalam dua mode kerja, sedangkan garis putus-putus keluar dari bodi melambangkan drainase kasus eksternal. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi unit pompa-motor: (1) pastikan kedua segitiga memiliki arah berlawanan (satu keluar, satu masuk); (2) periksa apakah garis putus-putus kasus bermuara ke simbol tangki tanpa melewati filter balik bertekanan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada sistem pengereman regeneratif truk sampah hidrolik, unit di roda bekerja sebagai motor (segitiga masuk) saat melaju dan beralih menjadi pompa (segitiga keluar) mengisi akumulator saat mengerem. Latihan: Lingkaran bersegitiga putih menunjuk ke luar dengan sisi masuk ke ruang bertekanan negatif adalah simbol apa? (Jawaban: pompa vakum, segitiga menunjuk keluar ke atmosfer.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas desain bodi bantalan maupun kalkulasi kebocoran volumetrik.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembacaan simbol akumulator (Bab 13) dan skema sirkuit tertutup (Bab 19).</p>
-  <h4>Kesalahan umum</h4><p>Menyalahartikan dua segitiga berlawanan arah sebagai kesalahan gambar atau simbol motor dua arah biasa.</p>
-  </details>
-  <details>
-  <summary><h3>E. Simbol kompresor udara, pompa vakum, dan motor pneumatik</h3></summary>
-  <p><strong>Catatan:</strong> Versi segitiga putih untuk komponen sumber dan pengguna udara bertekanan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan kompresor udara, pompa vakum, dan motor udara pada skema pneumatik industri.</p>
-  <h4>Poin bahasan</h4><p>Lingkaran dengan segitiga putih menghadap keluar (kompresor); segitiga putih menghadap keluar menuju atmosfer (sisi masuk terhubung ke ruang vakum); motor pneumatik searah/dua arah dengan segitiga putih.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kompresor udara digambar memakai lingkaran bersegitiga putih menunjuk keluar menuju tangki penerima udara, sedangkan pompa vakum menarik udara dari sisi proses sehingga segitiga putih menunjuk keluar menuju pembuangan atmosfer. (Rujukan: ISO 1219-1:2012; ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembeda sumber pneumatik: (1) cari isi segitiga (wajib putih kosong); (2) lihat arah aliran terhadap sisi proses vs atmosfer; (3) cek notasi satuan tekanan kerja (bar g untuk kompresor, mbar abs atau kPa vakum untuk pompa vakum).</p>
-  <h4>Contoh &amp; latihan</h4><p>Stasiun pick-and-place memakai kompresor simbol segitiga putih bertekanan 6 bar serta ejector vakum bergambar nozzle Venturi untuk menyedot lembaran kaca tipis dengan tekanan negatif minus 0,6 bar. Latihan: Lingkaran bersegitiga putih menunjuk ke luar dengan sisi masuk ke ruang bertekanan negatif adalah simbol apa? (Jawaban: pompa vakum, segitiga menunjuk keluar ke atmosfer.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas termodinamika kompresi isotermal/adiabatik atau perawatan pengering udara.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan sistem pembangkitan udara ke simbol unit FRL (Bab 11) dan aktuator pneumatik (Bab 4).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan segitiga hitam terisi saat menggambar atau membaca sistem udara bertekanan.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 4: Simbol Aktuator Linier: Silinder Tunggal, Ganda, dan Khusus</h2></summary>
-<p><strong>Catatan:</strong> Mempelajari seluruh variasi simbol silinder hidrolik dan pneumatik beserta fitur peredam (cushioning), magnet sensor, dan batang ganda.</p>
-  <details>
-  <summary><h3>A. Silinder kerja tunggal (single-acting) dengan pegas dan beban</h3></summary>
-  <p><strong>Catatan:</strong> Aktuator paling sederhana yang digerakkan fluida hanya pada satu arah langkah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan jenis pengembalian silinder kerja tunggal (pegas internal, gaya luar, atau gravitasi) melalui simbol.</p>
-  <h4>Poin bahasan</h4><p>Persegi panjang dengan satu port kerja; garis zig-zag pegas di sisi belakang piston (spring return) atau tanpa pegas (pengembalian gaya luar/beban); lubang ventilasi pernapasan sisi udara.</p>
-  <h4>Definisi &amp; notasi</h4><p>Silinder kerja tunggal memiliki tepat satu saluran masuk bertekanan untuk menghasilkan langkah dorong atau tarik, sementara langkah kembali digerakkan oleh pegas internal (digambar zig-zag) atau beban eksternal. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek fitur silinder tunggal: (1) hitung jumlah port pipa kerja (harus 1); (2) periksa sisi berlawanan apakah ada pegas zig-zag; (3) bedakan push-type (pegas di sisi batang) dari pull-type (pegas di sisi pangkal/cap).</p>
-  <h4>Contoh &amp; latihan</h4><p>Silinder pendorong penutup botol pneumatik 32 mm memakai 1 port udara di sisi cap dan garis zig-zag pegas di sisi batang sehingga otomatis memendek saat katup 3/2 membuang udara ke atmosfer. Latihan: Jika sebuah silinder memiliki dua port kerja, dua batang menembus kedua ujung, dan dua kotak kecil berpanah diagonal di sisi piston, sebutkan spesifikasinya. (Jawaban: silinder kerja ganda batang ganda dengan peredam dapat disetel di kedua sisi.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung gaya dorong pegas atau konstanta k pegas (ranah Buku 06).</p>
-  <h4>Keterkaitan</h4><p>Membutuhkan pasangan katup arah 3/2 pada Bab 5 agar dapat beroperasi penuh.</p>
-  <h4>Kesalahan umum</h4><p>Memasang atau mengasumsikan silinder kerja tunggal memiliki dua saluran pipa bertekanan.</p>
-  </details>
-  <details>
-  <summary><h3>B. Silinder kerja ganda (double-acting) batang tunggal dan batang ganda</h3></summary>
-  <p><strong>Catatan:</strong> Aktuator standar industri yang menghasilkan gaya dorong dan tarik terkendali.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan silinder batang tunggal (beda luas efektif) dari silinder batang ganda (luas efektif simetris).</p>
-  <h4>Poin bahasan</h4><p>Dua port kerja (cap end dan rod end); satu batang keluar satu sisi versus dua batang keluar kedua sisi (double-rod / through-rod); garis tebal batas piston.</p>
-  <h4>Definisi &amp; notasi</h4><p>Silinder kerja ganda memiliki dua saluran fluida aktif untuk mendorong maupun menarik piston; variasi batang ganda (double-rod) memiliki luas penampang efektif sama pada kedua sisi sehingga kecepatan maju dan mundur simetris untuk debit identik. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 7.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan rasio area: (1) cek jumlah batang piston yang menembus tutup silinder; (2) bila satu batang, ingat kecepatan balik lebih cepat namun gaya tarik lebih kecil dibanding langkah maju pada tekanan sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin gerinda datar, meja digerakkan silinder hidrolik batang ganda agar kecepatan makan ke kiri dan ke kanan persis sama, sedangkan lengan penekan press menggunakan silinder batang tunggal untuk gaya tekan maksimum. Latihan: Jika sebuah silinder memiliki dua port kerja, dua batang menembus kedua ujung, dan dua kotak kecil berpanah diagonal di sisi piston, sebutkan spesifikasinya. (Jawaban: silinder kerja ganda batang ganda dengan peredam dapat disetel di kedua sisi.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung diameter batang anti-tekuk Euler (ranah Buku 06).</p>
-  <h4>Keterkaitan</h4><p>Dipasangkan dengan katup arah 4/2, 4/3, atau 5/2 pada Bab 5 dan Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Mengira kecepatan maju dan mundur silinder batang tunggal identik bila diberi debit pompa tetap.</p>
-  </details>
-  <details>
-  <summary><h3>C. Silinder dengan peredam akhir langkah (cushioning)</h3></summary>
-  <p><strong>Catatan:</strong> Penandaan simbol blok peredam tetap dan peredam dapat disetel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali keberadaan bantal peredam hidrolik/pneumatik pada ujung langkah silinder dari kotak kecil di kedua sisi piston.</p>
-  <h4>Poin bahasan</h4><p>Persegi kecil di kanan/kiri piston (cushion tetap); persegi kecil ditambah panah diagonal 45 derajat (cushion dapat disetel / adjustable cushioning); peredam di satu sisi atau kedua sisi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Persegi kecil tambahan yang menempel pada badan piston melambangkan mekanisme peredam akhir langkah (cushion) yang memperlambat gerak menjelang batas ujung silinder; panah diagonal menyatakan baut jarum peredam dapat disetel. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi cushion: (1) periksa sisi kiri dan kanan garis piston; (2) hitung berapa sisi yang memiliki kotak peredam; (3) periksa keberadaan panah diagonal untuk penyetelan lapangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Silinder pintu otomatis pneumatik berlangkah 800 mm digambar dengan dua kotak kecil berpanah diagonal di kedua sisi piston sehingga teknisi tahu terdapat dua sekrup jarum penyetel kelembutan tutup di ujung silinder. Latihan: Jika sebuah silinder memiliki dua port kerja, dua batang menembus kedua ujung, dan dua kotak kecil berpanah diagonal di sisi piston, sebutkan spesifikasinya. (Jawaban: silinder kerja ganda batang ganda dengan peredam dapat disetel di kedua sisi.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung energi kinetik pengereman peredam (ranah Buku 06).</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembacaan spesifikasi katup jarum aliran satu arah pada Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan kotak kecil pada piston sehingga tidak menyetel peredam dan menyebabkan benturan keras saat komisioning.</p>
-  </details>
-  <details>
-  <summary><h3>D. Silinder teleskopik, tandem, dan rodless (tanpa batang)</h3></summary>
-  <p><strong>Catatan:</strong> Simbol untuk aplikasi langkah panjang atau ruang pemasangan sempit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi simbol silinder bertingkat (teleskopik), penguat gaya segaris (tandem), dan silinder tanpa batang (rodless).</p>
-  <h4>Poin bahasan</h4><p>Beberapa segmen batang bersarang dalam satu rumah (teleskopik); dua piston terpisah pada satu batang (tandem); simbol kereta magnet/slot mekanis sejajar tabung (rodless cylinder).</p>
-  <h4>Definisi &amp; notasi</h4><p>Silinder teleskopik digambarkan dengan segmen-segmen tabung bertingkat yang memanjang berurutan untuk langkah besar dengan panjang tertutup pendek, sedangkan silinder tandem menggabungkan dua ruang tekan untuk melipatgandakan gaya dorong. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cara membedakan tipe khusus: (1) cari garis segmen bertingkat (teleskopik); (2) cari dua ruang berport ganda terpisah pada satu sumbu (tandem); (3) cari blok geser di luar tabung tanpa batang memanjang keluar (rodless).</p>
-  <h4>Contoh &amp; latihan</h4><p>Bak truk jungkit memakai silinder teleskopik 3 tingkat kerja tunggal bertekanan 190 bar sehingga panjang awal hanya sekitar 1,2 m tetapi mampu menjulur melebihi 3,2 m. Latihan: Jika sebuah silinder memiliki dua port kerja, dua batang menembus kedua ujung, dan dua kotak kecil berpanah diagonal di sisi piston, sebutkan spesifikasinya. (Jawaban: silinder kerja ganda batang ganda dengan peredam dapat disetel di kedua sisi.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas desain seal pita baja atau kapasitas beban momen kereta rodless.</p>
-  <h4>Keterkaitan</h4><p>Memperkaya kosakata aktuator khusus sebelum masuk ke penandaan sensor posisi (Subbab E).</p>
-  <h4>Kesalahan umum</h4><p>Mengira dua port pada setiap sisi silinder teleskopik adalah kesalahan duplikasi gambar.</p>
-  </details>
-  <details>
-  <summary><h3>E. Penandaan magnet piston dan aktuator semi-rotari (oscillating)</h3></summary>
-  <p><strong>Catatan:</strong> Cara standar menandai silinder berpemicu sensor reed dan penggerak sudut terbatas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi keberadaan gelang magnet internal untuk sensor posisi dan membedakan silinder linier dari aktuator putar sudut terbatas.</p>
-  <h4>Poin bahasan</h4><p>Kotak berisi dua garis magnet / simbol S-N pada piston (piston bermagnet untuk reed/proximity switch); setengah lingkaran berpanah ganda (aktuator semi-rotari/rack-pinion).</p>
-  <h4>Definisi &amp; notasi</h4><p>Simbol batang magnet tipis pada tengah piston menandakan silinder dilengkapi cincin magnet permanen guna memicu sakelar sensor luar tanpa kontak, sementara busur setengah lingkaran melambangkan aktuator putar sudut terbatas (misalnya 90 atau 180 derajat). (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pengecekan aktuator sensor: (1) cari tanda magnet di blok piston; (2) periksa simbol sakelar kedekatan (proximity/reed) yang diberi kode 1B1 dan 1B2 tepat di sepanjang lintasan; (3) pada penggerak katup bola, pastikan simbol berbentuk setengah lingkaran.</p>
-  <h4>Contoh &amp; latihan</h4><p>Aktuator penjepit meja indeks menggunakan dua sensor 1B1 (posisi masuk) dan 1B2 (posisi keluar) yang mendeteksi magnet piston, lalu memicu aktuator putar 180 derajat (setengah lingkaran) untuk membalik komponen. Latihan: Jika sebuah silinder memiliki dua port kerja, dua batang menembus kedua ujung, dan dua kotak kecil berpanah diagonal di sisi piston, sebutkan spesifikasinya. (Jawaban: silinder kerja ganda batang ganda dengan peredam dapat disetel di kedua sisi.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pengkabelan sensor PNP/NPN atau diagram listrik sensor.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan aturan penomoran komponen sensor 1B1/1B2 pada Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Memasang sensor magnet pada silinder lapangan yang pada skema tidak mencantumkan simbol cincin magnet piston.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 5: Konvensi Katup Arah: Konsep Kotak, Port, dan Rasio n/m</h2></summary>
-<p><strong>Catatan:</strong> Kunci terpenting membaca skema daya fluida: memahami notasi n/m, jumlah kotak posisi, serta jalur internal di dalam kotak katup.</p>
-  <details>
-  <summary><h3>A. Pengertian rasio n/m (jumlah port versus jumlah posisi)</h3></summary>
-  <p><strong>Catatan:</strong> Mengetahui identitas dasar katup arah dari dua angka yang dipisahkan garis miring.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerjemahkan secara tepat penulisan 2/2, 3/2, 4/2, 4/3, 5/2, dan 5/3 pada skema maupun label katalog.</p>
-  <h4>Poin bahasan</h4><p>Angka pertama n = jumlah port sambungan fluida eksternal pada satu kotak; angka kedua m = jumlah kotak posisi switching; garis miring sebagai pemisah konvensional.</p>
-  <h4>Definisi &amp; notasi</h4><p>Notasi katup arah n/m menyatakan bahwa katup mempunyai n port sambungan fluida pada setiap posisi kerjanya dan m posisi switching yang digambar sebagai m kotak persegi berdampingan. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 8.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung cepat: (1) hitung total kotak persegi berdampingan = nilai m; (2) pilih SATU kotak saja (biasanya posisi istirahat) lalu hitung seluruh titik temu pipa di tepi atas dan bawah kotak itu = nilai n; (3) tulis sebagai n/m.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah katup mempunyai 3 kotak berjajar (m = 3). Di kotak tengah terdapat 2 sambungan di atas (A, B) dan 2 sambungan di bawah (P, T) sehingga n = 4. Katup tersebut adalah katup 4/3 (4-way, 3-position). Latihan: Sebuah katup memiliki 3 kotak posisi; kotak tengah memuat 2 port di atas (A, B) dan 2 port di bawah (P, T). Tuliskan rasio n/m katup tersebut. (Jawaban: 4/3.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan struktur spul geser internal maupun toleransi celah radial (ranah Buku 05).</p>
-  <h4>Keterkaitan</h4><p>Dipakai di seluruh Bab 6 hingga Bab 9 saat mengklasifikasikan katup hidrolik dan pneumatik.</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan seluruh titik sambungan dari semua kotak sehingga menulis katup 4/3 sebagai katup 12/3.</p>
-  </details>
-  <details>
-  <summary><h3>B. Simbol internal kotak: panah lurus, panah silang, dan port tertutup (T)</h3></summary>
-  <p><strong>Catatan:</strong> Tiga karakter internal yang menggambarkan jalannya fluida pada tiap posisi katup.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca jalur koneksi port internal di dalam satu kotak katup tanpa keliru memahami arah aliran.</p>
-  <h4>Poin bahasan</h4><p>Panah lurus vertikal/diagonal (saluran terbuka searah panah); garis berbentuk huruf T kecil (saluran tertutup/diblokir); garis lurus tanpa panah (sambungan terbuka dua arah pada simbol lama).</p>
-  <h4>Definisi &amp; notasi</h4><p>Di dalam setiap kotak posisi katup arah, garis berpanah menyatakan lintasan aliran fluida internal yang terbuka, sedangkan simbol berbentuk huruf T kecil menyatakan port yang terblokir rapat pada posisi tersebut. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah melacak aliran: (1) tempatkan diri pada kotak yang sedang aktif; (2) cocokkan nomor port luar ke titik tepat di tepi kotak aktif; (3) ikuti garis berpanah untuk melihat ke port mana fluida mengalir, dan tandai port bertanda T sebagai buntu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada katup 4/2, kotak kanan memiliki dua panah lurus sejajar (P ke A, B ke T) untuk memajukan silinder, sedangkan kotak kiri memiliki dua panah silang (P ke B, A ke T) untuk memundurkan silinder. Latihan: Sebuah katup memiliki 3 kotak posisi; kotak tengah memuat 2 port di atas (A, B) dan 2 port di bawah (P, T). Tuliskan rasio n/m katup tersebut. (Jawaban: 4/3.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kebocoran internal kecil (internal leakage) melintasi spul katup.</p>
-  <h4>Keterkaitan</h4><p>Menjadi syarat sebelum membaca variasi posisi tengah katup 4/3 pada Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Membaca arah panah di kotak katup 2/2 atau 4/2 sebagai batas absolut searah layaknya katup cek (check valve).</p>
-  </details>
-  <details>
-  <summary><h3>C. Membaca perpindahan posisi kotak secara mental</h3></summary>
-  <p><strong>Catatan:</strong> Teknik memvisualisasikan kotak yang bergeser lurus terhadap pipa yang diam.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Melatih keterampilan utama membaca skema: menggeser kotak katup secara imajiner saat operator kiri atau kanan bekerja.</p>
-  <h4>Poin bahasan</h4><p>Pipa eksternal selalu tetap diam pada kotak istirahat; ketika aktuator kiri aktif, kotak kiri bergeser ke kanan menimpa titik pipa; ketika aktuator kanan aktif, kotak kanan bergeser ke kiri menimpa titik pipa.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sesuai prinsip grafis ISO 1219-1, garis pipa eksternal hanya digambar menyambung pada satu kotak posisi awal; aktivasi operator di sisi kiri memindahkan kotak kiri masuk ke posisi pipa tersebut, dan demikian pula sebaliknya. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur simulasi 3 langkah: (1) beri nomor/nama pada setiap pipa eksternal yang diam; (2) identifikasi operator mana yang diberi sinyal (kiri atau kanan); (3) geser seluruh isi kotak di sisi operator itu sejajar tepat ke pipa diam.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada katup 5/2 bisatabel tanpa pegas, pipa 1, 3, dan 5 menempel di bawah kotak kanan. Saat koil kiri 1Y1 diberi tegangan sesaat, kotak kiri bergeser ke kanan sehingga pipa 1 kini bertemu panah menuju port 4, sedangkan port 2 terhubung ke pembuangan 3. Latihan: Sebuah katup memiliki 3 kotak posisi; kotak tengah memuat 2 port di atas (A, B) dan 2 port di bawah (P, T). Tuliskan rasio n/m katup tersebut. (Jawaban: 4/3.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menganalisis waktu perpindahan spul dalam milidetik atau lonjakan tekanan transien.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar pembacaan urutan gerak mesin pabrik pada Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Menggeser gambar pipa eksternal ke kotak sebelah alih-alih menggeser kotak ke titik pipa.</p>
-  </details>
-  <details>
-  <summary><h3>D. Katup diskrit versus katup transisi (continuous/proportional)</h3></summary>
-  <p><strong>Catatan:</strong> Garis paralel ganda di sepanjang atas dan bawah kotak sebagai tanda transisi halus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan katup arah on-off sederhana dari katup proporsional atau katup servo melalui garis tepi kotak.</p>
-  <h4>Poin bahasan</h4><p>Kotak tunggal tanpa garis luar ganda (katup diskrit on-off); dua garis lurus sejajar memanjang di atas dan bawah seluruh kotak (posisi transisi kontinu / proporsional/servo).</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua garis lurus paralel yang membingkai sisi atas dan bawah kumpulan kotak katup arah menandakan bahwa spul memiliki posisi antara yang tak terhingga (proporsional/servo), bukan hanya berpindah melompat antar posisi ujung. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah identifikasi cepat: (1) cek sisi atas dan bawah deretan kotak; (2) adanya garis sejajar ganda berarti laju aliran dapat diatur sebanding dengan arus sinyal listrik; (3) periksa kotak solenoid dengan panah diagonal (koil proporsional).</p>
-  <h4>Contoh &amp; latihan</h4><p>Katup pengendali kecepatan cetakan press injeksi menampilkan tiga kotak katup 4/3 yang diapit dua garis sejajar atas-bawah serta simbol solenoid berpanah diagonal di kiri dan kanan, menandakan katup proporsional 4/3. Latihan: Sebuah katup memiliki 3 kotak posisi; kotak tengah memuat 2 port di atas (A, B) dan 2 port di bawah (P, T). Tuliskan rasio n/m katup tersebut. (Jawaban: 4/3.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kontroler PID, amplifier proporsional, atau respons frekuensi katup servo.</p>
-  <h4>Keterkaitan</h4><p>Terhubung ke pengantar katup proporsional dan servo pada Buku 05.</p>
-  <h4>Kesalahan umum</h4><p>Mengira dua garis sejajar di atas dan bawah kotak adalah kesalahan ganda (double stroke) saat mencetak PDF.</p>
-  </details>
-  <details>
-  <summary><h3>E. Simbol posisi transisi di antara kotak utama (crossover)</h3></summary>
-  <p><strong>Catatan:</strong> Membaca kotak berbingkai putus-putus di sela antara kotak posisi tetap.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami perilaku sementara (open atau closed transition) saat spul melintas dari satu posisi ke posisi lain.</p>
-  <h4>Poin bahasan</h4><p>Kotak kecil bergaris putus-putus di antara kotak utama; open transition (port sempat terhubung ke T sebentar agar bebas lonjakan); closed transition (port sempat terblokir sesaat agar beban tidak jatuh).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kotak antara bergaris putus-putus yang disisipkan di antara kotak posisi utama menunjukkan kondisi aliran sementara (transition state) ketika elemen geser spul bergerak melewati daerah tengah. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi transisi: (1) cek apakah ada kotak putus-putus tipis di antara kotak utama; (2) perhatikan apakah panah sementara menghubungkan P ke T (menghindari hentakan tekanan) atau menutup semua port (menjaga beban menggantung).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada derek beban berat, katup 4/3 dengan transisi tertutup (closed crossover) mencegah silinder penahan merosot turun sepersekian detik saat operator beralih dari posisi tahan tengah ke posisi angkat. Latihan: Sebuah katup memiliki 3 kotak posisi; kotak tengah memuat 2 port di atas (A, B) dan 2 port di bawah (P, T). Tuliskan rasio n/m katup tersebut. (Jawaban: 4/3.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak merancang panjang overlap atau underlap mekanis pada spul logam.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan analisis posisi tengah katup 4/3 pada Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung kotak transisi putus-putus sebagai posisi kerja permanen m sehingga salah menulis katup 4/3 menjadi katup 4/5.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 6: Simbol Metode Aktuasi dan Pengembalian Katup (Operators)</h2></summary>
-<p><strong>Catatan:</strong> Daftar lengkap simbol penggerak di sisi kiri dan kanan kotak katup: manual, mekanis, pegas, hidrolik, pneumatik, dan elektrik.</p>
-  <details>
-  <summary><h3>A. Aktuasi manual: tombol, tuas, pedal, dan tanda umum</h3></summary>
-  <p><strong>Catatan:</strong> Simbol penggerak katup oleh tenaga manusia langsung.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi jenis tuas, tombol tekan, tombol jamur darurat, dan pedal kaki dari simbol di sisi kotak katup.</p>
-  <h4>Poin bahasan</h4><p>Garis berujung blok persegi terbuka (manual umum); tombol tekan rata (push button); tuas lurus dengan pegangan bola (lever); simbol pijakan kaki (pedal); penandaan pengunci posisi (detent).</p>
-  <h4>Definisi &amp; notasi</h4><p>Aktuator manual ISO 1219-1 digambar menempel di sisi luar kotak posisi ujung dan dibedakan oleh bentuk ujung gagangnya: persegi cekung (umum), lengkung cembung (tombol), batang panjang berbola (tuas), serta siku bertangga (pedal). (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah identifikasi operator manual: (1) periksa ujung paling kiri/kanan luar kotak katup; (2) bedakan tombol tekan dari tombol tarik/putar; (3) periksa keberadaan takik V kecil (detent) yang berarti posisi bertahan tanpa perlu ditahan tangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Stasiun darurat pemotong kertas memakai katup 3/2 dengan tombol jamur bertakik detent di sisi kiri dan pegas di sisi kanan; sekali ditekan, katup terkunci membuang tekanan hingga ditarik atau diputar kembali. Latihan: Simbol apa yang membedakan katup solenoid monostabil dari bistabil? (Jawaban: monostabil memiliki 1 koil + pegas pengembali, bistabil memiliki 2 koil tanpa pegas pemusat.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas standar ergonomi gaya tekan tombol atau prosedur keselamatan ISO 13849.</p>
-  <h4>Keterkaitan</h4><p>Dipakai saat membaca katup pengaman dan konsol operator pada Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan simbol takik detent sehingga mengira tuas otomatis kembali saat dilepas operator.</p>
-  </details>
-  <details>
-  <summary><h3>B. Aktuasi mekanis: plunger, roller lever, idle-return, dan pegas</h3></summary>
-  <p><strong>Catatan:</strong> Penggerak berbasis kontak fisik mesin dan pengembalian otomatis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan sakelar pembatas mekanis satu arah (idle return/one-way trip) dari roller dua arah biasa serta pegas pengembali.</p>
-  <h4>Poin bahasan</h4><p>Plunger (batang pendek); roller (lingkaran kecil di ujung batang); roller satu arah/idle return (engsel miring yang hanya aktif satu arah gerak); garis zig-zag (pegas pemulih); segitiga dengan garis pemisah (penghenti mekanis).</p>
-  <h4>Definisi &amp; notasi</h4><p>Simbol roller satu arah (idle-return roller) memakai garis engsel miring yang menyatakan katup hanya terpicu bila cam bergerak dari satu arah yang ditentukan dan melipat bebas saat cam kembali dari arah berlawanan. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 8.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur memeriksa katup batas (limit valve): (1) pastikan kode komponen seperti 1S2; (2) cek panah arah pemicu tepat di dekat roller satu arah; (3) pastikan pegas pengembali tergambar di sisi seberang kotak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada urutan gerak bolak-balik silinder penanda A+ B+ B- A-, katup batas pneumatik 1S2 dipasang memakai roller idle-return agar hanya mengirim sinyal ke silinder B saat batang A maju, dan tidak terpicu ulang ketika A mundur. Latihan: Simbol apa yang membedakan katup solenoid monostabil dari bistabil? (Jawaban: monostabil memiliki 1 koil + pegas pengembali, bistabil memiliki 2 koil tanpa pegas pemusat.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung momen tumbukan cam atau kecepatan maksimum tumbukan mekanis.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan analisis skema sekuensial pneumatik pada Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Mengganti roller satu arah dengan roller biasa sehingga memicu sinyal palsu pada langkah balik silinder.</p>
-  </details>
-  <details>
-  <summary><h3>C. Aktuasi fluida: pilot pneumatik dan pilot hidrolik</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan sinyal penggerak udara bertekanan dari sinyal oli bertekanan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi katup yang digerakkan oleh sinyal tekanan fluida (langsung atau dari port pilot terpisah).</p>
-  <h4>Poin bahasan</h4><p>Segitiga putih menunjuk ke kotak (pilot pneumatik langsung); segitiga hitam menunjuk ke kotak (pilot hidrolik langsung); garis putus-putus sebagai jalur suplai tekanan pilot ke simbol operator.</p>
-  <h4>Definisi &amp; notasi</h4><p>Penggerak pilot langsung ditandai dengan segitiga tepat di sisi kotak katup: segitiga kosong untuk sinyal udara bertekanan (pneumatik) dan segitiga terisi penuh untuk sinyal cairan bertekanan (hidrolik). (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah memverifikasi sumber pilot: (1) periksa warna segitiga di sisi operator; (2) telusuri garis putus-putus di belakang segitiga itu ke arah sumbernya (12 atau 14 pada pneumatik, X atau P internal pada hidrolik).</p>
-  <h4>Contoh &amp; latihan</h4><p>Katup utama 4/3 pada mesin cetak baja berdebit 300 L/menit tidak cukup kuat digeser solenoid kecil langsung, sehingga memakai pilot hidrolik (segitiga hitam di kedua sisi) yang dipasok dari katup pilot listrik berukuran kecil di atasnya. Latihan: Simbol apa yang membedakan katup solenoid monostabil dari bistabil? (Jawaban: monostabil memiliki 1 koil + pegas pengembali, bistabil memiliki 2 koil tanpa pegas pemusat.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kalkulasi tekanan pilot minimum pembukaan spul.</p>
-  <h4>Keterkaitan</h4><p>Mengikat erat Bab 2 (garis putus-putus) dengan Bab 14–15 (kode port 12, 14, X, Y).</p>
-  <h4>Kesalahan umum</h4><p>Tertukar antara panah arah aliran fluida utama dengan segitiga simbol operator pilot.</p>
-  </details>
-  <details>
-  <summary><h3>D. Aktuasi listrik: solenoid tetap, proporsional, dan ganda</h3></summary>
-  <p><strong>Catatan:</strong> Mengenal kotak kumparan listrik beserta variasi sinyal kontrol kontinu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan solenoid on-off, solenoid ganda (bistabil), dan solenoid proporsional dari garis di dalam kotak operator.</p>
-  <h4>Poin bahasan</h4><p>Persegi panjang dengan garis diagonal tunggal miring (solenoid tunggal); dua garis diagonal/kotak ganda (dua kumparan); kotak solenoid ditambah panah diagonal menembus (kumparan proporsional).</p>
-  <h4>Definisi &amp; notasi</h4><p>Simbol solenoid listrik berupa persegi panjang yang dibelah satu garis miring di dalamnya; penambahan panah diagonal lurus menembus kotak menyatakan kumparan proporsional yang gaya tariknya dikendalikan besaran arus listrik. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek konfigurasi listrik: (1) hitung jumlah kotak solenoid (1 = monostabil dengan pegas balik, 2 = bistabil dengan memori posisi); (2) pastikan kode kumparan unik (1Y1, 1Y2) sesuai daftar referensi silang listrik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Katup 4/2 pembalik meja menggunakan satu solenoid 1Y1 di kiri dan pegas di kanan (kembali otomatis bila daya listrik putus), sedangkan katup penahan posisi menggunakan dua solenoid 2Y1 dan 2Y2 agar tetap pada posisi terakhir saat listrik padam. Latihan: Simbol apa yang membedakan katup solenoid monostabil dari bistabil? (Jawaban: monostabil memiliki 1 koil + pegas pengembali, bistabil memiliki 2 koil tanpa pegas pemusat.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas tegangan kerja kumparan (24 V DC vs 230 V AC) di dalam simbol.</p>
-  <h4>Keterkaitan</h4><p>Dihubungkan ke aturan antarmuka elektro-fluida pada Bab 1.E.</p>
-  <h4>Kesalahan umum</h4><p>Mengira kotak bergaris miring tunggal adalah katup pengatur kecepatan mekanis atau hambatan listrik biasa.</p>
-  </details>
-  <details>
-  <summary><h3>E. Aktuasi gabungan (solenoid-pilot) dan pengunci mekanis (detent)</h3></summary>
-  <p><strong>Catatan:</strong> Operator majemuk paling sering dijumpai pada katup industri berdebit besar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca simbol kombinasi solenoid + pilot tekanan + tombol uji manual (manual override) secara lengkap.</p>
-  <h4>Poin bahasan</h4><p>Gabungan kotak solenoid, segitiga pilot internal, dan simbol tombol uji manual (push-button kecil); pengunci takik V (detent) untuk menahan posisi terakhir katup bistabil.</p>
-  <h4>Definisi &amp; notasi</h4><p>Aktuator gabungan (electro-hydraulic/electro-pneumatic pilot operated) menyusun simbol solenoid, saluran pilot segitiga, dan tombol uji manual (manual override) secara berurutan pada satu sisi kotak katup. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutan membaca rangkaian operator: (1) baca dari tepi terluar menuju dinding kotak; (2) perhatikan tanda cabang 'dan' (berurutan satu garis = solenoid membuka jalan bagi pilot); (3) bedakan tanda 'atau' (paralel = manual override dapat menekan langsung tanpa listrik).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada katup 5/2 industri modern, sisi kiri memiliki urutan: kotak solenoid 1Y1 ditambah tombol uji manual terpisah paralel, lalu segitiga putih pilot internal menuju kotak kiri katup utama. Latihan: Simbol apa yang membedakan katup solenoid monostabil dari bistabil? (Jawaban: monostabil memiliki 1 koil + pegas pengembali, bistabil memiliki 2 koil tanpa pegas pemusat.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas rangkaian listrik interlock atau relay pengaman eksternal.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembacaan katalog katup arah industri aktual pada Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Mengira keberadaan dua simbol di sisi kiri berarti katup membutuhkan dua tegangan listrik berbeda sekaligus.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 7: Konfigurasi Posisi Tengah Katup 4/3 Hidrolik</h2></summary>
-<p><strong>Catatan:</strong> Empat pusat paling populer (closed, open/tandem, float) dan implikasinya terhadap tekanan pompa serta penguncian beban saat posisi netral.</p>
-  <details>
-  <summary><h3>A. Posisi tengah tertutup (all ports blocked / closed center)</h3></summary>
-  <p><strong>Catatan:</strong> Mengunci kedua sisi silinder sekaligus memblokir saluran P dan T.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali simbol pusat tertutup dan memahami alasan penggunaannya pada sistem pompa bertekanan konstan atau akumulator.</p>
-  <h4>Poin bahasan</h4><p>Keempat port P, T, A, B masing-masing berakhir pada tanda T tertutup; silinder terkunci secara hidrolik (dikurangi bocoran internal kecil); pompa tetap harus dibebani katup relief atau pressure compensator bila fixed.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada katup 4/3 pusat tertutup (closed center), keempat port P, T, A, dan B diblokir pada kotak posisi tengah sehingga aktuator tertahan di tempat dan fluida tidak dapat mengalir bebas ke tangki. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 8.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek kesesuaian sirkuit: (1) identifikasi empat huruf T terpisah di kotak tengah; (2) periksa jenis pompa: ideal untuk pompa variabel berkompensasi tekanan atau sistem akumulator, berisiko panas bila dipakai dengan pompa tetap tanpa unloading.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sistem penjepit hidraulik multi-stasiun memakai satu pompa variabel 120 bar dan tiga katup 4/3 closed center sehingga saat semua penjepit berhenti, pompa otomatis turun ke aliran nol (standby) tanpa membuang daya lewat relief. Latihan: Pada katup 4/3 dengan P dan T terhubung lurus sementara A dan B tertutup tanda T, jenis pusat apakah itu? (Jawaban: tandem center.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas hitungan kerugian panas jika dipakai terus-menerus pada pompa tetap.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan katup unloading dan relief pada Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Memasang katup 4/3 closed center pada pompa tetap tanpa katup pelepas atau unloading sehingga memicu panas berlebih.</p>
-  </details>
-  <details>
-  <summary><h3>B. Posisi tengah terbuka penuh (open center)</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan keempat port P, T, A, dan B sekaligus ke jalur tangki.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami konsekuensi pembukaan penuh seluruh port saat posisi netral terhadap panas dan gaya tahan beban.</p>
-  <h4>Poin bahasan</h4><p>Keempat port terhubung langsung menjadi satu simpul ke T; pompa tetap berputar tanpa tekanan (unloading); aktuator bebas digerakkan gaya luar (tidak terkunci).</p>
-  <h4>Definisi &amp; notasi</h4><p>Katup 4/3 pusat terbuka (open center) menyambungkan port P, T, A, dan B secara bersamaan di kotak tengah sehingga aliran pompa kembali ke tangki bertekanan rendah dan silinder dapat bergerak bebas mengikuti beban eksternal. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 8.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi open center: (1) pastikan garis koneksi internal menyatukan keempat ujung port di kotak tengah; (2) cek bahaya beban vertikal (silinder akan jatuh bebas tanpa katup penahan terpisah).</p>
-  <h4>Contoh &amp; latihan</h4><p>Mesin kemudi atau peralatan penggerak horizontal ringan memakai katup open center dengan pompa roda gigi tetap agar energi motor listrik terhemat saat operator tidak menggeser tuas. Latihan: Pada katup 4/3 dengan P dan T terhubung lurus sementara A dan B tertutup tanda T, jenis pusat apakah itu? (Jawaban: tandem center.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas dimensi drop tekanan melalui spul netral.</p>
-  <h4>Keterkaitan</h4><p>Membedakan karakter beban vertikal pada Bab 9 (counterbalance dan check valve terpilot).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan open center untuk menahan lengan derek vertikal tanpa katup pengunci beban.</p>
-  </details>
-  <details>
-  <summary><h3>C. Posisi tengah tandem (tandem center: P ke T, A dan B tertutup)</h3></summary>
-  <p><strong>Catatan:</strong> Kombinasi terbaik untuk pompa tetap: pompa terbebas beban sementara silinder terkunci.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan secara visual simbol tandem center dari open center dan menjelaskan kegunaannya pada beberapa katup seri.</p>
-  <h4>Poin bahasan</h4><p>P dan T terhubung lurus di kotak tengah; port kerja A dan B diblokir tanda T; banyak dipakai pada unit mobil (truk derek, excavator) secara paralel/seri.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada konfigurasi tandem center, port pompa P dihubungkan langsung ke port tangki T untuk melepaskan tekanan pompa, sedangkan port kerja A dan B diblokir guna menahan posisi silinder. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 8.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek visual cepat: (1) cari jalur P ke T yang tersambung bebas; (2) pastikan port A dan B masing-masing memiliki tutup huruf T terpisah; (3) perhatikan bila dua katup tandem dirangkai seri untuk menghemat katup unloading.</p>
-  <h4>Contoh &amp; latihan</h4><p>Unit hidrolik mesin press kecil menggunakan pompa roda gigi tetap 15 L/menit dan katup 4/3 tandem center: saat netral, oli berputar ke tangki hanya pada tekanan sekitar 3 bar sementara piston atas tetap terkunci menahan cetakan. Latihan: Pada katup 4/3 dengan P dan T terhubung lurus sementara A dan B tertutup tanda T, jenis pusat apakah itu? (Jawaban: tandem center.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kehilangan tekanan seri pada blok multi-spool mobil.</p>
-  <h4>Keterkaitan</h4><p>Terhubung ke perbandingan energi terhadap pusat tertutup pada Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Tertukar antara simbol tandem center (A/B diblokir) dengan float center (P diblokir).</p>
-  </details>
-  <details>
-  <summary><h3>D. Posisi tengah mengambang (float center: P tertutup, A dan B ke T)</h3></summary>
-  <p><strong>Catatan:</strong> Menahan pompa tetap bertekanan sambil membiarkan silinder/motor meluncur bebas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi simbol float center dan contoh penerapannya pada mesin bajak, salju, atau pengereman motor.</p>
-  <h4>Poin bahasan</h4><p>Port P diblokir tanda T; port A, B, dan T saling terhubung ke tangki; aktuator tidak menerima tekanan baru namun tidak terkunci sehingga bebas mengikuti kontur permukaan atau berhenti perlahan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Konfigurasi float center memblokir saluran suplai P sambil menghubungkan kedua saluran kerja A dan B ke tangki T sehingga aktuator kehilangan gaya kunci dan bebas mengambang. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 8.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur mengenali float center: (1) lihat sisi bawah kiri (port P) apakah bertanda T tertutup; (2) lihat port A, B, dan T apakah terhubung bersama dalam satu percabangan; (3) cocokkan dengan kebutuhan bebas-inersia motor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor hidrolik pemutar roda gilas yang berat memakai katup 4/3 float center agar ketika diperintahkan berhenti, motor tetap dapat berputar melambat (coast-down) mengikuti inersia tanpa memecahkan pipa akibat hentakan tekanan balik. Latihan: Pada katup 4/3 dengan P dan T terhubung lurus sementara A dan B tertutup tanda T, jenis pusat apakah itu? (Jawaban: tandem center.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas ukuran akumulator kejut untuk pengereman dinamis.</p>
-  <h4>Keterkaitan</h4><p>Menyelesaikan pemetaan empat pusat klasik sebelum masuk ke pusat regeneratif (Subbab E).</p>
-  <h4>Kesalahan umum</h4><p>Memakai closed center pada motor berinersia tinggi sehingga memicu lonjakan tekanan destruktif saat katup tiba-tiba kembali ke tengah.</p>
-  </details>
-  <details>
-  <summary><h3>E. Posisi tengah regeneratif dan kriteria memilih pusat katup</h3></summary>
-  <p><strong>Catatan:</strong> Mengenal simbol khusus untuk pemulihan aliran dan ringkasan matriks pembacaan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali variasi pusat regeneratif (P, A, dan B tersambung; T tertutup) serta menyimpulkan sifat setiap simbol pusat secara cepat.</p>
-  <h4>Poin bahasan</h4><p>Regenerative center (A dan B terhubung ke P untuk gerak cepat batang tunggal); matriks perbandingan 4 posisi pusat terhadap status pompa dan status silinder.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada pusat regeneratif, port suplai P dihubungkan ke kedua sisi kerja A dan B sementara jalur tangki T tertutup, memanfaatkan selisih luas efektif piston silinder batang tunggal untuk mempercepat langkah maju. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan audit 4 pertanyaan untuk kotak tengah mana pun: (1) Apakah P ke T? (pompa bebas beban); (2) Apakah P tertutup? (pompa tetap bertekanan); (3) Apakah A dan B tertutup? (beban terkunci); (4) Apakah A dan B ke T? (beban mengambang).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika sebuah skema memperlihatkan port P tertutup, A dan B tertutup pada katup lain di paralelnya, maka pembaca segera tahu sistem itu mengandalkan pompa variabel atau akumulator, bukan pompa fixed tanpa unloading. Latihan: Pada katup 4/3 dengan P dan T terhubung lurus sementara A dan B tertutup tanda T, jenis pusat apakah itu? (Jawaban: tandem center.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung rasio kecepatan regeneratif atau gaya dorong neto (ranah Buku 08).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pengetahuan katup arah sebelum masuk ke kelompok katup pengendali tekanan pada Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Menghafal nama pusat (tandem, float) tanpa mampu melacak garis P, T, A, dan B langsung di dalam kotak.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 8: Simbol Katup Pengendali Tekanan</h2></summary>
-<p><strong>Catatan:</strong> Mengenali lima keluarga katup tekanan ISO 1219-1 hanya dari letak saluran pilot, arah panah normal, dan saluran pembuangan (drain).</p>
-  <details>
-  <summary><h3>A. Katup pelepas tekanan (pressure relief valve) langsung dan pilot-operated</h3></summary>
-  <p><strong>Catatan:</strong> Pelindung keselamatan utama sistem agar tekanan tidak melampaui batas rancang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan simbol katup relief (normal tertutup, pilot dari hulu/inlet) dari katup penurun tekanan.</p>
-  <h4>Poin bahasan</h4><p>Satu kotak tunggal normal tertutup (panah menyimpang dari garis lurus); jalur pilot putus-putus ditarik dari hulu (P); pegas dapat disetel (panah diagonal pada pegas); arah aliran buangan menuju tangki (T).</p>
-  <h4>Definisi &amp; notasi</h4><p>Katup pelepas tekanan (relief valve) pada kondisi normal tertutup, memperoleh sinyal pilot dari sisi hulu (masuk), dan membuka jalur aliran menuju tangki apabila tekanan hulu melampaui gaya pegas setelan. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 9.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tiga ciri penentu relief valve: (1) kotak posisi normal = jalur tertutup (panah meleset dari titik pipa); (2) sinyal pilot diambil dari saluran MASUK; (3) keluaran bermuara ke simbol tangki (T).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada HPU mesin press, katup relief utama digambar tepat di cabang pompa sebelum katup 4/3 dengan pegas berpanah diagonal bertuliskan 160 bar sehingga seluruh tekanan berlebih langsung dibuang kembali ke reservoir. Latihan: Katup tekanan normal terbuka, pilot dari sisi hilir, dan memiliki drainase eksternal—katup apakah itu? (Jawaban: pressure reducing valve.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung ukuran orifis pegas atau overshoot tekanan transien (ranah Buku 05).</p>
-  <h4>Keterkaitan</h4><p>Terhubung ke fungsi keselamatan sistem bertekanan sesuai standar ISO 4413:2010.</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan panah katup relief lurus sejajar pipa seperti katup normal terbuka (reducing valve).</p>
-  </details>
-  <details>
-  <summary><h3>B. Katup penurun tekanan (pressure reducing valve)</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga tekanan cabang sekunder lebih rendah dari tekanan saluran utama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan simbol pressure reducing valve (normal terbuka, pilot dari hilir/outlet, drain eksternal wajib).</p>
-  <h4>Poin bahasan</h4><p>Satu kotak normal terbuka (panah sejajar tepat dengan saluran masuk-keluar); sinyal pilot ditarik dari sisi HILIR (keluar); garis drainase putus-putus eksternal menuju tangki (T).</p>
-  <h4>Definisi &amp; notasi</h4><p>Berlawanan dengan relief valve, katup penurun tekanan (pressure reducing valve) bersifat normal terbuka, mengambil sinyal pilot dari sisi hilir (keluar), dan memerlukan jalur drainase eksternal menuju tangki agar pegas tidak terkunci oleh tekanan balik. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tiga ciri penentu reducing valve: (1) kotak normal = panah lurus menghubungkan pipa masuk ke keluar; (2) pilot ditarik dari sisi KELUAR; (3) terdapat garis putus-putus drainase ketiga menuju tangki.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah jalur pompa 180 bar memberi daya silinder utama, sementara cabang pencekam halus membutuhkan 40 bar saja. Cabang tersebut dipasang katup reducing normal terbuka berlabel 40 bar dengan pilot dari sisi pencekam dan drain ke tangki. Latihan: Katup tekanan normal terbuka, pilot dari sisi hilir, dan memiliki drainase eksternal—katup apakah itu? (Jawaban: pressure reducing valve.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perbedaan stabilitas jenis 2-way versus 3-way reducing (ranah Buku 05).</p>
-  <h4>Keterkaitan</h4><p>Membutuhkan garis drainase putus-putus yang telah dikenalkan pada Bab 2.B.</p>
-  <h4>Kesalahan umum</h4><p>Tertukar membaca katup reducing sebagai katup relief karena keduanya memakai kotak tunggal dengan pegas berpanah diagonal.</p>
-  </details>
-  <details>
-  <summary><h3>C. Katup urutan (sequence valve) dan drainase eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Mengatur urutan kerja dua silinder berdasarkan tercapainya tekanan tertentu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi simbol sequence valve dari jalur keluaran menuju aktuator kedua (bukan ke tangki) dan adanya drainase eksternal.</p>
-  <h4>Poin bahasan</h4><p>Normal tertutup; pilot ditarik dari sisi hulu (masuk); jalur keluaran menuju aktuator kedua (bukan tangki); drainase eksternal wajib karena keluaran bertekanan tinggi; sering dilengkapi bypass check valve internal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Katup urutan (sequence valve) menyerupai katup relief normal tertutup berpilot hulu, tetapi keluarannya diarahkan ke cabang aktuator kedua yang bertekanan sehingga ruang pegasnya wajib memakai saluran drainase eksternal terpisah ke tangki. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 9.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cara membedakan dari relief valve: (1) lihat ke mana saluran keluar mengarah (jika ke silinder B, bukan ke tangki, maka ini sequence valve); (2) pastikan ada garis putus-putus drainase eksternal menuju simbol tangki.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin bor meja otomatis, silinder penjepit A dijepit dulu hingga mencapai 70 bar; tekanan itu membuka pilot sequence valve sehingga oli baru mengalir ke silinder bor B untuk turun mengebor. Latihan: Katup tekanan normal terbuka, pilot dari sisi hilir, dan memiliki drainase eksternal—katup apakah itu? (Jawaban: pressure reducing valve.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak merancang sekuens tekanan ganda atau jeda waktu.</p>
-  <h4>Keterkaitan</h4><p>Diperluas dengan penggunaan check valve paralel pada Bab 9 agar gerak balik bebas.</p>
-  <h4>Kesalahan umum</h4><p>Melupakan jalur drainase eksternal pada sequence valve sehingga tekanan balik keluaran menjumlah dengan gaya pegas dan mengganggu ambang bukaan.</p>
-  </details>
-  <details>
-  <summary><h3>D. Katup pelepas beban (unloading valve)</h3></summary>
-  <p><strong>Catatan:</strong> Membuka aliran pompa ke tangki menggunakan sinyal pilot dari lokasi jauh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan unloading valve dari relief valve berdasarkan asal garis pilot jarak jauh (remote pilot).</p>
-  <h4>Poin bahasan</h4><p>Normal tertutup; keluaran ke tangki; sinyal pilot putus-putus ditarik dari cabang/sirkuit lain (bukan langsung dari hulu katup itu sendiri); lazim pada sistem dua pompa (hi-lo circuit).</p>
-  <h4>Definisi &amp; notasi</h4><p>Katup unloading bekerja normal tertutup dengan keluaran menuju tangki, namun sinyal pilotnya berasal dari saluran terpisah di tempat lain (remote pilot) sehingga mampu membongkar beban pompa berdebit besar pada tekanan hampir nol. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pengecekan asal pilot: (1) jika pilot kembali ke sisi masuk katup sendiri = relief valve; (2) jika pilot melompat panjang ke sisi pompa tekanan tinggi atau akumulator = unloading valve.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada sistem pompa ganda (hi-lo) mesin press kayu, pompa debit besar 40 L/menit dibuang bebas ke tangki oleh unloading valve begitu sinyal pilot dari cabang pompa tekanan tinggi melampaui setelan 35 bar. Latihan: Katup tekanan normal terbuka, pilot dari sisi hilir, dan memiliki drainase eksternal—katup apakah itu? (Jawaban: pressure reducing valve.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung penghematan daya kW dari unloading (ranah Buku 08).</p>
-  <h4>Keterkaitan</h4><p>Berpasangan erat dengan check valve pemisah sirkuit pompa ganda pada Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Menyambungkan garis pilot unloading ke sisi masuknya sendiri sehingga salah mengidentifikasinya sebagai relief biasa.</p>
-  </details>
-  <details>
-  <summary><h3>E. Katup penyeimbang beban (counterbalance valve)</h3></summary>
-  <p><strong>Catatan:</strong> Menahan beban gravitasi vertikal agar tidak turun meluncur liar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali simbol counterbalance valve yang dilengkapi internal bypass check valve untuk mengangkat beban dengan lancar.</p>
-  <h4>Poin bahasan</h4><p>Normal tertutup; keluaran ke arah tangki/katup 4/3; pilot dapat berupa internal, eksternal, atau kombinasi; dilengkapi check valve paralel berlawanan arah di dalam satu batas garis titik-strip.</p>
-  <h4>Definisi &amp; notasi</h4><p>Katup counterbalance bersifat normal tertutup untuk memberikan tekanan lawan terkendali yang menahan beban jatuh, serta dibungkus garis titik-strip bersama sebuah check valve paralel agar aliran angkat bebas melewati katup saat naik. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 9.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek cepat simbol counterbalance: (1) cari batas titik-strip yang membungkus katup tekanan normal tertutup + check valve bypass; (2) pastikan arah check valve membuka saat fluida masuk mengangkat beban dan menutup saat beban hendak turun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Silinder boom crane dipasangi katup counterbalance di port cap end yang disetel 20 persen di atas tekanan akibat beban penuh sehingga boom tidak jatuh bebas meskipun selang utama menuju katup 4/3 pecah. Latihan: Katup tekanan normal terbuka, pilot dari sisi hilir, dan memiliki drainase eksternal—katup apakah itu? (Jawaban: pressure reducing valve.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas rasio pilot (3:1 vs 4:1) dan instabilitas osilasi beban (ranah Buku 05).</p>
-  <h4>Keterkaitan</h4><p>Menyelesaikan keluarga lima katup tekanan sebelum masuk ke katup satu arah dan katup logika pada Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Memasang relief valve biasa di saluran balik beban tanpa check valve bypass paralel.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 9: Simbol Katup Satu Arah (Check Valve) dan Katup Logika Dasar</h2></summary>
-<p><strong>Catatan:</strong> Mempelajari bola duduk, check valve terpilot buka/tutup, shuttle valve (logika OR), dan two-pressure valve (logika AND).</p>
-  <details>
-  <summary><h3>A. Check valve sederhana dan check valve berpegas</h3></summary>
-  <p><strong>Catatan:</strong> Dioda aliran fluida: mengalirkan bebas satu arah dan memblokir rapat arah sebaliknya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca arah aliran bebas dan arah blokir check valve melalui posisi bola terhadap dudukan kerucut V.</p>
-  <h4>Poin bahasan</h4><p>Bola bulat (atau kerucut) menekan pada sudut huruf V (dudukan); aliran mendorong bola menjauhi V = terbuka bebas; aliran mendorong bola ke dalam V = tertutup rapat; simbol zig-zag pegas menandakan tekanan retak (cracking pressure).</p>
-  <h4>Definisi &amp; notasi</h4><p>Check valve ISO 1219-1 digambarkan dengan lingkaran bola yang duduk pada dudukan berbentuk V; aliran dari sisi V mendorong bola menjauh (terbuka), sedangkan aliran dari sisi belakang bola menekannya erat ke dudukan V (tertutup). (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan 1 detik membaca arah bola: (1) bayangkan fluida sebagai dorongan panah; (2) bila dorongan masuk ke mulut corong V mendorong bola keluar, aliran LEWAT; (3) bila mendorong bola ke dalam corong V, aliran BLOKIR.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada keluaran dua pompa paralel, masing-masing jalur dilengkapi check valve berpegas 0,5 bar agar saat pompa satu berhenti untuk servis, tekanan pompa dua tidak mengalir balik memutar pompa satu ke arah berlawanan. Latihan: Pada gerbang logika pneumatik dua masukan, bila satu port saja bertekanan sudah menghasilkan keluaran ke port 2, komponen apakah itu? (Jawaban: shuttle valve / logika OR.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung kerugian tekanan aliran pada pegas cracking tinggi.</p>
-  <h4>Keterkaitan</h4><p>Menjadi blok penyusun utama untuk katup throttle satu arah (Bab 10) dan bypassing katup tekanan (Bab 8).</p>
-  <h4>Kesalahan umum</h4><p>Salah mengartikan bentuk huruf V sebagai anak panah arah aliran sehingga menggambar atau membaca aliran terbalik.</p>
-  </details>
-  <details>
-  <summary><h3>B. Pilot-operated check valve (PO check valve)</h3></summary>
-  <p><strong>Catatan:</strong> Katup satu arah yang dapat dibuka paksa menggunakan sinyal tekanan pilot.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali simbol PO check valve (garis putus-putus pilot menuju bola) dan kegunaannya untuk penguncian silinder tanpa bocor.</p>
-  <h4>Poin bahasan</h4><p>Check valve berpegas normal ditambah garis putus-putus yang menempel di sisi dudukan/bola; dapat berupa tipe pilot-to-open (umum) atau pilot-to-close.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pilot-operated check valve menambahkan saluran sinyal pilot putus-putus yang mampu menekan bola/poppet menjauhi dudukannya untuk mengizinkan aliran balik terkendali apabila sinyal tekanan pilot tercapai. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 9.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur memeriksa PO check valve: (1) tentukan arah blokir normal bola; (2) ikuti garis putus-putus pilot ke pipa seberang; (3) pahami bahwa saat tekanan dikirim ke sisi seberang, katup kunci otomatis terbuka melepaskan aliran balik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sepasang PO check valve dipasang di depan silinder penopang mobil hidrolik agar saat katup 4/3 berada di tengah, tidak ada kebocoran mikro spul yang membuat mobil perlahan turun semalaman. Latihan: Pada gerbang logika pneumatik dua masukan, bila satu port saja bertekanan sudah menghasilkan keluaran ke port 2, komponen apakah itu? (Jawaban: shuttle valve / logika OR.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung rasio luas pilot terhadap luas dudukan poppet.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan katup pusat tertutup/tandem pada Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap garis putus-putus pilot di PO check valve sebagai saluran drainase eksternal menuju tangki.</p>
-  </details>
-  <details>
-  <summary><h3>C. Shuttle valve (fungsi logika OR)</h3></summary>
-  <p><strong>Catatan:</strong> Memilih sinyal tekanan tertinggi dari dua sumber masukan terpisah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca simbol shuttle valve sebagai gerbang logika OR pada rangkaian kontrol pneumatik maupun hidrolik.</p>
-  <h4>Poin bahasan</h4><p>Dua port masukan berhadapan kiri-kanan (1 dan 1), satu port keluaran tengah atas (2), bola bergeser di tengah dua dudukan V; port bertekanan lebih tinggi mendorong bola menutup port bertekanan rendah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Shuttle valve (katup bolak-balik) merealisasikan fungsi logika OR fluida: sinyal tekanan masuk di port kiri ATAU port kanan akan menggeser bola untuk menutup saluran bertekanan lebih rendah dan mengalirkan fluida menuju port keluaran. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cara melacak kondisi logika: (1) periksa tekanan masukan kiri X dan kanan Y; (2) bila X aktif dan Y nol, bola bergeser ke kanan menutup Y sehingga X keluar ke atas; (3) bila keduanya aktif, tekanan tertinggi yang menang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada pintu pengaman bus pneumatik, sopir dapat membuka pintu dari tombol dasbor ATAU penumpang dari tombol darurat dekat pintu; kedua sinyal masuk ke shuttle valve sebelum menggerakkan katup utama pintu. Latihan: Pada gerbang logika pneumatik dua masukan, bila satu port saja bertekanan sudah menghasilkan keluaran ke port 2, komponen apakah itu? (Jawaban: shuttle valve / logika OR.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas rangkaian gerbang logika listrik atau PLC.</p>
-  <h4>Keterkaitan</h4><p>Menjadi inti logika dasar pada pembacaan skema pneumatik Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Menyambungkan dua pipa masukan langsung dengan konektor T tanpa shuttle valve sehingga udara terbuang lewat port buangan katup yang tidak aktif.</p>
-  </details>
-  <details>
-  <summary><h3>D. Two-pressure valve (fungsi logika AND)</h3></summary>
-  <p><strong>Catatan:</strong> Hanya menghasilkan keluaran bila kedua masukan bertekanan hadir bersamaan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca simbol two-pressure valve (spul H ganda) dan membedakannya secara tegas dari shuttle valve.</p>
-  <h4>Poin bahasan</h4><p>Dua port masukan berhadapan kiri-kanan, satu port keluaran atas, silinder kecil berpenghalang ganda di dalam kotak; bila hanya satu sisi aktif, tekanan itu sendiri menutup akses ke keluaran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Two-pressure valve (katup dua tekanan) merealisasikan fungsi logika AND pneumatik: sinyal keluaran hanya dihasilkan ketika tekanan hadir secara serentak pada port masukan kiri DAN kanan. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek cepat AND vs OR: (1) bola bulat yang bergeser di antara dua corong = shuttle valve (OR); (2) blok spul persegi pendek berbentuk huruf H yang mengunci bila hanya satu sisi ditekan = two-pressure valve (AND).</p>
-  <h4>Contoh &amp; latihan</h4><p>Mesin pres potong kertas mengharuskan operator menekan dua tombol secara bersamaan dengan tangan kiri dan kanan (two-hand control); keduanya menuju two-pressure valve sehingga menekan satu tombol saja tidak dapat memicu pisau turun. Latihan: Pada gerbang logika pneumatik dua masukan, bila satu port saja bertekanan sudah menghasilkan keluaran ke port 2, komponen apakah itu? (Jawaban: shuttle valve / logika OR.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas modul keselamatan waktu serempak (0,5 detik) ISO 13851.</p>
-  <h4>Keterkaitan</h4><p>Berpasangan dengan shuttle valve (Subbab C) dalam diagram kontrol pneumatik.</p>
-  <h4>Kesalahan umum</h4><p>Tertukar membaca blok spul H sebagai katup pengurang tekanan atau shuttle valve OR.</p>
-  </details>
-  <details>
-  <summary><h3>E. Quick exhaust valve (katup buang cepat)</h3></summary>
-  <p><strong>Catatan:</strong> Membuang udara silinder langsung di dekat aktuator guna mempercepat langkah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali simbol quick exhaust valve yang terpasang langsung di port silinder pneumatik.</p>
-  <h4>Poin bahasan</h4><p>Tiga port: masukan suplai (1), keluaran menuju silinder (2), pembuangan langsung besar ke atmosfer (3); di dalam batas titik-strip terdapat elemen penutup yang membuka jalur 2 ke 3 begitu tekanan 1 hilang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Quick exhaust valve adalah katup pembuangan lokal yang memotong lintasan balik panjang menuju katup arah dengan membuang udara langsung ke atmosfer tepat dari port silinder begitu tekanan suplai turun. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi lokasi: (1) cari simbol tiga port terpasang menempel pada ujung silinder pneumatik; (2) perhatikan tanda segitiga pembuangan atmosfer tepat pada port 3 katup tersebut; (3) pastikan jalur masuk dari katup 3/2 atau 5/2 menuju port 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin penanda cepat (stamping), silinder kerja tunggal harus melesat pulang cepat; quick exhaust valve di port cap langsung membuang udara keluar sehingga waktu siklus turun dari 1,2 detik menjadi 0,7 detik. Latihan: Pada gerbang logika pneumatik dua masukan, bila satu port saja bertekanan sudah menghasilkan keluaran ke port 2, komponen apakah itu? (Jawaban: shuttle valve / logika OR.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kebisingan suara buangan (silencer) dalam satuan desibel.</p>
-  <h4>Keterkaitan</h4><p>Terhubung ke pembacaan kecepatan aktuator pneumatik dan peredam suara (silencer) pada Bab 11.D.</p>
-  <h4>Kesalahan umum</h4><p>Memasang quick exhaust valve di panel kontrol jauh dari silinder sehingga tujuan memotong panjang pipa balik tidak tercapai.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 10: Simbol Katup Pengendali Aliran (Flow Control dan Divider)</h2></summary>
-<p><strong>Catatan:</strong> Membedakan cekikan tetap, throttle dapat disetel, flow control berkompensasi tekanan/suhu, dan pembagi aliran (flow divider).</p>
-  <details>
-  <summary><h3>A. Orifis tetap (fixed restrictor) dan katup jarum (adjustable throttle)</h3></summary>
-  <p><strong>Catatan:</strong> Dua simbol dasar penyempitan aliran dengan dan tanpa panah diagonal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan hambatan aliran tetap (orifis/nozzle) dari katup cekik yang luas bukaannya dapat diputar.</p>
-  <h4>Poin bahasan</h4><p>Dua garis lengkung cekung saling membelakangi (penampang menyempit); tanpa panah diagonal = orifis tetap; dengan panah diagonal 45 derajat = throttle/needle valve dapat disetel.</p>
-  <h4>Definisi &amp; notasi</h4><p>Penyempitan aliran (throttle) digambar dengan sepasang busur cekung berhadapan menyerupai pinggang saluran; ketiadaan panah diagonal menyatakan orifis tetap, sementara adanya panah diagonal menyatakan bukaan dapat disetel. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pengecekan dasar: (1) periksa bentuk busur menyempit pada jalur lurus; (2) bedakan apakah efek pembatasan bergantung viskositas (busur panjang halus) atau tak bergantung viskositas/orifis tajam (dua garis segitiga lancip).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada jalur pembuangan silinder penyalur, sebuah katup jarum disetel setengah putaran sehingga laju keluar udara melambat dan pintu tidak membanting keras. Latihan: Aliran masuk ke cap end bebas melewati check valve tetapi aliran keluar dari rod end dicekik throttle—konfigurasi apakah itu? (Jawaban: meter-out.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung koefisien aliran Cv atau angka Reynolds pada orifis (ranah Buku 05).</p>
-  <h4>Keterkaitan</h4><p>Menjadi komponen inti untuk membangun flow control satu arah pada Subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Mengira katup cekik sederhana mampu menjaga kecepatan silinder konstan walaupun beban naik turun drastis.</p>
-  </details>
-  <details>
-  <summary><h3>B. One-way flow control (meter-in versus meter-out)</h3></summary>
-  <p><strong>Catatan:</strong> Kombinasi paling populer: throttle paralel dengan check valve di dalam batas titik-strip.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan secara tepat arah gerak silinder yang diperlambat (meter-in atau meter-out) dari arah duduk bola check valve.</p>
-  <h4>Poin bahasan</h4><p>Throttle variabel paralel dengan check valve terbungkus garis titik-strip; aliran lewat bebas membuka bola pada satu arah, namun dipaksa melewati cekikan throttle pada arah sebaliknya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Katup pengatur aliran satu arah (one-way flow control) menyatukan throttle dapat disetel dan check valve dalam satu bodi titik-strip sehingga laju aliran hanya dicekik pada satu arah aliran saja. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 10.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur 3 detik membaca meter-in vs meter-out: (1) ikuti aliran MASUK ke ruang silinder (bila terblokir bola dan dipaksa lewat cekikan = meter-in); (2) ikuti aliran KELUAR dari ruang silinder (bila terblokir bola dan dipaksa lewat cekikan = meter-out).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada silinder pneumatik dorong horizontal, hampir selalu dipakai konfigurasi meter-out: bola check valve membuka saat udara masuk mengisi cap end, tetapi menutup saat udara keluar dari rod end sehingga gerakan silinder halus tanpa loncatan (stick-slip). Latihan: Aliran masuk ke cap end bebas melewati check valve tetapi aliran keluar dari rod end dicekik throttle—konfigurasi apakah itu? (Jawaban: meter-out.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kalkulasi penurunan tekanan atau efek pemanasan akibat cekikan (ranah Buku 08).</p>
-  <h4>Keterkaitan</h4><p>Sangat sering diuji dalam latihan pembacaan skema pabrik pada Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Membaca arah panah bola terbalik sehingga keliru memprediksi apakah silinder melambat saat maju atau saat mundur.</p>
-  </details>
-  <details>
-  <summary><h3>C. Flow control berkompensasi tekanan dan temperatur</h3></summary>
-  <p><strong>Catatan:</strong> Menambahkan simbol anak panah di dalam kotak pengatur untuk menjaga debit tetap stabil.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi simbol pressure-compensated dan temperature-compensated flow control dari tanda panah vertikal dan termometer.</p>
-  <h4>Poin bahasan</h4><p>Panah lurus vertikal/melintang di sebelah busur cekik (kompensasi tekanan: menjaga beda tekanan ΔP konstan); simbol termometer atau garis berlekuk (kompensasi temperatur untuk menjaga kestabilan terhadap viskositas oli).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penambahan panah penanda kompensasi tekanan tepat pada simbol flow control menyatakan adanya katup perata tekanan internal (compensator spool) yang menjaga debit keluaran tetap konstan meskipun tekanan beban berubah-ubah. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek fitur kompensasi: (1) lihat batas kotak titik-strip; (2) adanya simbol panah vertikal di sisi orifis menyatakan kompensasi tekanan; (3) adanya tanda batang termometer kecil menyatakan kompensasi suhu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Meja mesin frais hidrolik yang menerima gaya potong bervariasi memakai pressure-compensated flow control agar kecepatan pemakanan tetap tepat 120 mm/menit tanpa terpengaruh fluktuasi kekerasan baja. Latihan: Aliran masuk ke cap end bebas melewati check valve tetapi aliran keluar dari rod end dicekik throttle—konfigurasi apakah itu? (Jawaban: meter-out.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung kurva penurunan tekanan kompensator atau efek pemuaian bodi logam.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan analisis rangkaian kontrol kecepatan hidrolik di Buku 08.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan throttle jarum biasa pada rangkaian beban berubah lalu heran melihat kecepatan maju silinder melambat saat beban naik.</p>
-  </details>
-  <details>
-  <summary><h3>D. Pembagi dan penggabung aliran (flow divider / combiner)</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga sinkronisasi kecepatan dua silinder atau dua motor secara bersamaan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca simbol kotak flow divider dari dua jalur cabang berorifis simetris dan tautan garis putus-putus mekanis/hidrolik.</p>
-  <h4>Poin bahasan</h4><p>Satu port masuk dipecah menjadi dua port keluar berlabel rasio (misalnya 50:50); dapat bertipe spul (spool divider) atau roda gigi terhubung poros bersama (gear-type rotary divider).</p>
-  <h4>Definisi &amp; notasi</h4><p>Flow divider membagi satu aliran masuk menjadi dua atau lebih aliran keluar dengan perbandingan tetap (lazimnya 50:50) tanpa bergantung besar beban masing-masing cabang; tipe rotari ditandai beberapa lingkaran pompa/motor pada satu poros garis ganda. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cara mengenali tipe divider: (1) dua lingkaran terhubung satu garis poros lurus = rotary gear flow divider; (2) kotak persegi titik-strip berisi dua orifis dan panah penghubung spul = spool-type flow divider.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dua silinder pengangkat pintu gerbang baja paralel disuplai lewat flow divider 50:50 sehingga kedua sisi pintu naik sejajar meskipun salah satu sisi mendapat beban angin lebih besar. Latihan: Aliran masuk ke cap end bebas melewati check valve tetapi aliran keluar dari rod end dicekik throttle—konfigurasi apakah itu? (Jawaban: meter-out.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas akumulasi galat sinkronisasi saat ujung langkah tidak di-reset.</p>
-  <h4>Keterkaitan</h4><p>Dihubungkan ke pembahasan rangkaian sinkronisasi aktuator pada Buku 08.</p>
-  <h4>Kesalahan umum</h4><p>Mengira sambungan pipa T biasa dapat membagi aliran 50:50 ke dua silinder yang bebannya berbeda.</p>
-  </details>
-  <details>
-  <summary><h3>E. Katup penutup (shut-off valve / ball valve) dan bleed valve</h3></summary>
-  <p><strong>Catatan:</strong> Simbol sederhana untuk isolasi perawatan dan pembuangan udara terjebak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi katup isolasi manual untuk perawatan (LOTO) dan katup buang udara (air bleed).</p>
-  <h4>Poin bahasan</h4><p>Dua segitiga bertemu ujung puncak (bowtie symbol) untuk shut-off valve manual; katup 2/2 mini di titik tertinggi pipa menuju garis buang putus-putus/wadah untuk pembuangan udara.</p>
-  <h4>Definisi &amp; notasi</h4><p>Simbol dua segitiga yang ujung lancipnya saling bertemu (bentuk dasi kupu-kupu) menyatakan katup penutup/isolasi (shut-off valve) yang umumnya dipakai memutus aliran saat perawatan atau isolasi energi. (Rujukan: ISO 1219-1:2012; ISO 4413:2010.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek keselamatan pemeliharaan: (1) cari simbol shut-off di hulu akumulator dan di antara pompa-tangki (saluran isap); (2) pastikan penandaan posisi penguncian (padlock/lockable) untuk prosedur LOTO.</p>
-  <h4>Contoh &amp; latihan</h4><p>Di saluran isap tangki hidrolik terdapat ball valve terbuka penuh (diberi penandaan dikunci terbuka) agar pompa tidak kavitasi akibat katup tertutup tanpa sengaja saat mesin dinyalakan. Latihan: Aliran masuk ke cap end bebas melewati check valve tetapi aliran keluar dari rod end dicekik throttle—konfigurasi apakah itu? (Jawaban: meter-out.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur kerja penguncian LOTO secara administratif.</p>
-  <h4>Keterkaitan</h4><p>Menjadi syarat keselamatan pembacaan unit akumulator dan HPU pada Bab 13 dan Buku 04.</p>
-  <h4>Kesalahan umum</h4><p>Memasang katup penutup biasa tanpa proteksi pengunci pada jalur tekanan pompa atau melewatkan drainase tekanan akumulator.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 11: Simbol Pengkondisian Fluida: Filter, Penukar Panas, dan Unit FRL</h2></summary>
-<p><strong>Catatan:</strong> Keluarga simbol belah ketupat (diamond) ISO 1219-1 untuk menjaga kebersihan, suhu, dan pelumasan fluida hidrolik maupun pneumatik.</p>
-  <details>
-  <summary><h3>A. Filter hidrolik dan indikator penyumbatan (clogging indicator)</h3></summary>
-  <p><strong>Catatan:</strong> Simbol belah ketupat bergaris putus-putus vertikal beserta indikator bypass dan peringatan kotor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali jenis filter hisap, filter tekan, filter balik, dan katup bypass paralel di dalam rumah filter.</p>
-  <h4>Poin bahasan</h4><p>Belah ketupat diputar 45 derajat dengan satu garis vertikal putus-putus di tengah (media saring); tambahan check valve bypass berpegas paralel; simbol sakelar diferensial tekanan atau lampu/manometer penyumbatan (clogging indicator).</p>
-  <h4>Definisi &amp; notasi</h4><p>Filter pada ISO 1219-1 digambar sebagai persegi belah ketupat yang dibelah garis vertikal putus-putus (elemen penyaring); bila disertai garis bypass paralel dengan check valve berpegas, elemen dilengkapi katup pengaman terhadap kebuntuan. (Rujukan: ISO 1219-1:2012; ISO 16889:2022.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan unit filter: (1) periksa lokasi filter (saluran isap, saluran tekan setelah pompa, atau saluran balik ke tangki); (2) cek keberadaan bypass valve (menghindari ledakan elemen atau kavitasi); (3) baca notasi peringkat misalnya 10 µm(c) β10 lebih dari atau sama dengan 200.</p>
-  <h4>Contoh &amp; latihan</h4><p>Filter saluran balik mesin injeksi memiliki simbol belah ketupat bergaris putus-putus dengan bypass check valve 3 bar serta tanda indikator tekanan diferensial yang mengirim sinyal listrik peringatan ketika kotor sebelum bypass terbuka penuh. Latihan: Belah ketupat penukar panas dengan sepasang segitiga kecil menunjuk keluar menyatakan pendingin atau pemanas? (Jawaban: pendingin/cooler, membuang kalor.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung rasio beta filtrasi ISO 16889 maupun kode kebersihan oli ISO 4406 (ranah Buku 04 dan Buku 07).</p>
-  <h4>Keterkaitan</h4><p>Ditempatkan dalam blok HPU lengkap pada Buku 04.</p>
-  <h4>Kesalahan umum</h4><p>Mengira filter tanpa simbol bypass otomatis aman, padahal bila kotor dapat menyebabkan elemen pecah atau kavitasi pompa.</p>
-  </details>
-  <details>
-  <summary><h3>B. Pemisah air (water separator) dan pengering udara (air dryer)</h3></summary>
-  <p><strong>Catatan:</strong> Simbol pengondisi udara bertekanan untuk menghilangkan kondensat dan uap air.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan simbol filter partikel udara dari pemisah air dengan saluran drainase manual maupun otomatis.</p>
-  <h4>Poin bahasan</h4><p>Belah ketupat bergaris putus-putus ditambah kantong penampung cairan di sudut bawah (garis pendek horizontal + tanda tetesan); garis keluar bawah ke panah buang (drain manual atau otomatis).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penambahan garis pembatas mendatar di sudut bawah belah ketupat filter menandakan pemisah air (water separator), sementara adanya segitiga pembuangan di bagian paling bawah menyatakan mekanisme drainase kondensat. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek cepat drainase: (1) periksa ada tidaknya garis batas mangkuk bawah; (2) perhatikan apakah drainase dilengkapi simbol tombol manual atau pelampung otomatis (garis putus-putus ke katup kecil).</p>
-  <h4>Contoh &amp; latihan</h4><p>Unit pengolahan udara utama pabrik memiliki air dryer (belah ketupat dengan simbol termal/pendingin) diikuti pemisah air otomatis (mangkuk bawah berpelampung) sebelum pipa distribusi menjangkau lini perakitan. Latihan: Belah ketupat penukar panas dengan sepasang segitiga kecil menunjuk keluar menyatakan pendingin atau pemanas? (Jawaban: pendingin/cooler, membuang kalor.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kalkulasi titik embun (dew point) atau jenis pengering refrigerasi vs adsorpsi.</p>
-  <h4>Keterkaitan</h4><p>Menjadi bagian dari rangkaian penyederhanaan unit FRL pada Subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menyalahartikan simbol pengering udara (air dryer) sebagai penukar panas pendingin oli hidrolik.</p>
-  </details>
-  <details>
-  <summary><h3>C. Penukar panas: pendingin (cooler), pemanas (heater), dan pengontrol suhu</h3></summary>
-  <p><strong>Catatan:</strong> Simbol belah ketupat berpanah ganda yang membedakan pelepasan dan pemasukan kalor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan simbol pendingin oli (cooler), pemanas oli (heater), dan pengontrol temperatur dua arah dari arah segitiga kecil di dalam belah ketupat.</p>
-  <h4>Poin bahasan</h4><p>Belah ketupat dengan sepasang segitiga kecil mengarah KE LUAR (cooler/pendingin membuang panas); segitiga mengarah KE DALAM (heater/pemanas memasukkan panas); dua pasang segitiga keluar-masuk (pengatur suhu); garis pendingin tambahan untuk air atau kipas udara.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada ISO 1219-1, belah ketupat penukar panas dengan sepasang segitiga menunjuk keluar menyatakan pendingin (heat exchanger/cooler) yang membuang panas dari fluida, sedangkan segitiga menunjuk ke dalam menyatakan pemanas (heater). (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan 2 detik cooler vs heater: (1) perhatikan ujung lancip segitiga termal di dalam belah ketupat; (2) menunjuk keluar = panas keluar dari fluida = pendingin; (3) menunjuk masuk = panas masuk ke fluida = pemanas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Di jalur balik tangki HPU terdapat cooler udara-oli yang digambar belah ketupat bersegitiga keluar disertai simbol kipas motor listrik di luar kotak dan sakelar suhu yang menyalakan kipas saat suhu oli melampaui 55 derajat Celsius. Latihan: Belah ketupat penukar panas dengan sepasang segitiga kecil menunjuk keluar menyatakan pendingin atau pemanas? (Jawaban: pendingin/cooler, membuang kalor.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung kapasitas beban panas dalam kW atau koefisien perpindahan kalor (ranah Buku 04).</p>
-  <h4>Keterkaitan</h4><p>Terhubung ke sistem penstabil temperatur reservoir pada Buku 04.</p>
-  <h4>Kesalahan umum</h4><p>Membaca segitiga kecil di belah ketupat cooler sebagai tanda pompa atau sumber tekanan udara.</p>
-  </details>
-  <details>
-  <summary><h3>D. Pelumas udara (lubricator) dan silencer/muffler</h3></summary>
-  <p><strong>Catatan:</strong> Komponen akhir pengkondisian pneumatik sebelum dan sesudah katup.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali simbol lubricator kabut oli pada jalur suplai pneumatik dan simbol peredam bising (silencer) di port buangan katup.</p>
-  <h4>Poin bahasan</h4><p>Belah ketupat dengan garis tegak lurus pendek masuk dari sudut atas (lubricator kabut oli); segitiga memanjang berujung datar/kotak kecil di port buangan 3 dan 5 (silencer/muffler).</p>
-  <h4>Definisi &amp; notasi</h4><p>Lubricator udara digambar dengan simbol belah ketupat yang dilengkapi garis tegak pendek di bagian atas sebagai penanda penyuntikan kabut pelumas, sedangkan peredam bising (silencer) digambar pada ujung port pembuangan atmosfer. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pengecekan pemeliharaan pneumatik: (1) pastikan apakah unit FRL memakai simbol lubricator (banyak katup modern tipe pre-lubricated justru melarang penambahan kabut oli); (2) pastikan setiap port buangan 3 dan 5 katup terpasang simbol silencer.</p>
-  <h4>Contoh &amp; latihan</h4><p>Stasiun pengencang mur pneumatik memakai unit FRL dengan simbol lubricator di hilir regulator agar motor udara terus terlumasi, sementara silinder ruang bersih (cleanroom) meniadakan lubricator dan memakai silencer khusus berfilter. Latihan: Belah ketupat penukar panas dengan sepasang segitiga kecil menunjuk keluar menyatakan pendingin atau pemanas? (Jawaban: pendingin/cooler, membuang kalor.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas viskositas oli pelumas pneumatik atau spesifikasi tingkat kebisingan dB(A).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi daftar komponen unit layanan udara pada Subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Memasang lubricator secara membabi buta pada lini pneumatik bebas-oli (oil-free) sehingga merusak gemuk pabrik asli di dalam katup.</p>
-  </details>
-  <details>
-  <summary><h3>E. Unit FRL lengkap versus simbol ringkas (simplified symbol)</h3></summary>
-  <p><strong>Catatan:</strong> Cara standar meringkas Filter, Regulator, dan Lubricator dalam satu bingkai diagram.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca baik simbol detail maupun simbol ringkas unit pelayanan udara (air service unit / FRL).</p>
-  <h4>Poin bahasan</h4><p>Simbol lengkap di dalam bingkai garis titik-strip: filter + pemisah air + regulator bertekanan dengan manometer + lubricator; simbol ringkas berupa satu kotak persegi panjang panjang terbagi tiga ruang sederhana.</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO 1219-1 mengizinkan penggunaan simbol ringkas (simplified symbol) berbentuk persegi panjang terbagi segmen untuk unit FRL agar diagram utama yang memiliki banyak mesin tetap bersih dan mudah dibaca. (Rujukan: ISO 1219-1:2012; ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah mencocokkan simbol ringkas: (1) identifikasi kode blok (lazimnya 0Z1); (2) periksa bagian detail atau lembar daftar komponen untuk mengetahui setelan tekanan regulator, mikron filter, dan keberadaan lubricator.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada skema utama mesin pengemasan, suplai udara hanya diwakili satu blok ringkas FRL bertuliskan 0Z1 (6 bar, 40 µm), sedangkan rincian jenis drain otomatis dan pelumas tercatat lengkap di lembar daftar komponen BOM. Latihan: Belah ketupat penukar panas dengan sepasang segitiga kecil menunjuk keluar menyatakan pendingin atau pemanas? (Jawaban: pendingin/cooler, membuang kalor.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak merancang tata letak perpipaan distribusi udara pabrik.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembacaan blok rakitan terpadu pada Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Mengira simbol ringkas FRL tidak memiliki manometer atau relief internal regulator hanya karena tidak digambar penuh.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 12: Simbol Penyimpan Energi: Reservoir, Akumulator, dan Tangki Udara</h2></summary>
-<p><strong>Catatan:</strong> Membedakan tangki terbuka atmosfer, tangki bertekanan, serta tiga keluarga akumulator hidrolik beserta aturan keselamatannya.</p>
-  <details>
-  <summary><h3>A. Reservoir hidrolik (vented vs pressurized) dan penandaan level pipa</h3></summary>
-  <p><strong>Catatan:</strong> Mengapa posisi ujung pipa terhadap garis atas tangki menentukan cara kerja tangki.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca simbol tangki huruf U terbuka versus tangki tertutup bertekanan serta arti pipa berakhir di atas atau di bawah permukaan cairan.</p>
-  <h4>Poin bahasan</h4><p>Huruf U persegi terbuka di atas (tangki atmosfer / vented); persegi tertutup penuh (tangki bertekanan); ujung pipa menyentuh dasar atau berhenti dekat permukaan (pipa tercelup vs di atas permukaan minyak); satu tangki fisik dapat digambar ulang di banyak tempat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada ISO 1219-1, reservoir hidrolik atmosfer digambar sebagai kotak persegi terbuka di sisi atas (seperti huruf U), dan semua simbol tangki di satu lembar diagram dengan kode sama merujuk pada satu tangki fisik tunggal. (Rujukan: ISO 1219-1:2012; ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek instalasi jalur balik: (1) periksa apakah pipa balik berakhir di bawah garis permukaan minyak (mencegah busa dan aerasi); (2) periksa apakah saluran drainase kasus motor/katup masuk terpisah tanpa melewati tekanan balik filter.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah diagram memperlihatkan empat simbol huruf U (di bawah pompa, di bawah katup 4/3, di bawah katup relief, dan di jalur drainase). Keempatnya bermuara pada satu tangki fisik 150 liter yang sama dengan kode 0Z1. Latihan: Media apa yang dilambangkan oleh segitiga putih di ruang atas kapsul akumulator sistem hidrolik? (Jawaban: gas nitrogen kering bertekanan.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung volume tangki (3 sampai 5 kali debit pompa per menit) yang dibahas di Buku 04.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan simbol tangki ke sistem pendinginan dan filtrasi pada Buku 04.</p>
-  <h4>Kesalahan umum</h4><p>Menyalahartikan lima simbol huruf U di berbagai sudut kertas sebagai lima tangki terpisah di pabrik.</p>
-  </details>
-  <details>
-  <summary><h3>B. Akumulator hidrolik: tipe gas (bladder, piston, diaphragm), pegas, dan beban</h3></summary>
-  <p><strong>Catatan:</strong> Kapsul penyimpan energi bertekanan yang membedakan media penekan fluida.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali jenis akumulator hidrolik berdasarkan simbol kecil di ruang atas kapsul lonjong (oval).</p>
-  <h4>Poin bahasan</h4><p>Kontur lonjong vertikal (kapsul); garis horizontal pemisah dengan segitiga putih di atas (gas bertekanan / nitrogen); garis zig-zag (pegas); blok kotak tebal bertanda berat (beban gravitasi/weight-loaded).</p>
-  <h4>Definisi &amp; notasi</h4><p>Akumulator digambar sebagai kapsul lonjong vertikal dengan satu saluran fluida di bagian bawah; media penyimpan energi ditandai di bagian atasnya memakai segitiga kosong (gas bertekanan), pegas zig-zag, atau blok pemberat. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah membaca spesifikasi akumulator: (1) periksa simbol media atas (gas/pegas/beban); (2) baca label di sebelah simbol seperti V0 = 4 L dan P0 = 90 bar (nitrogen pratekanan); (3) periksa keberadaan blok pengaman isolasi dan buang tekanan di bawahnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Unit penyeimbang press hidrolik menggunakan akumulator gas 10 L bertekanan isi awal nitrogen 100 bar yang digambar dengan kapsul oval bersegitiga putih atas dan catatan jelas: isi hanya dengan nitrogen kering, dilarang memakai oksigen. Latihan: Media apa yang dilambangkan oleh segitiga putih di ruang atas kapsul akumulator sistem hidrolik? (Jawaban: gas nitrogen kering bertekanan.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung hukum gas politropik pengisian dan pengosongan akumulator (ranah Buku 04).</p>
-  <h4>Keterkaitan</h4><p>Wajib dibaca bersama katup pengaman dan isolasi akumulator pada Subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Mengira simbol segitiga putih di dalam akumulator berarti ada udara pabrik atau oksigen yang dimasukkan ke dalamnya.</p>
-  </details>
-  <details>
-  <summary><h3>C. Blok pengaman akumulator (isolation, relief, dan manual/auto bleed)</h3></summary>
-  <p><strong>Catatan:</strong> Rangkaian wajib di bawah simbol akumulator sesuai aturan keselamatan ISO 4413:2010.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi katup isolasi manual, katup pelepas tekanan, dan katup pembuangan darurat yang melindungi akumulator.</p>
-  <h4>Poin bahasan</h4><p>Katup isolasi (shut-off); katup pelepas tekanan (safety relief) terkalibrasi batas atas bejana tekan; katup buang manual (dan/atau solenoid auto-bleed) menuju tangki; manometer pembaca tekanan gas/oli.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sesuai standar keselamatan ISO 4413, setiap akumulator hidrolik wajib memiliki sarana isolasi, pembatasan tekanan lebih, serta pembuangan energi tersimpan (discharge) menuju tangki yang aman sebelum pemeliharaan dilakukan. (Rujukan: ISO 4413:2010; ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit keselamatan diagram akumulator: (1) pastikan ada katup relief langsung di antara akumulator dan katup isolasi; (2) pastikan ada katup pembuangan (bleed-down) ke tangki; (3) periksa adanya peringatan energi tersimpan pada skema.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebelum teknisi melepas selang di sirkuit akumulator, skema menuntun mereka memutar katup isolasi 0S1 ke posisi tutup dan membuka katup buang manual 0S2 hingga manometer 0P1 turun membaca tepat 0 bar. Latihan: Media apa yang dilambangkan oleh segitiga putih di ruang atas kapsul akumulator sistem hidrolik? (Jawaban: gas nitrogen kering bertekanan.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak merancang dimensi bejana tekan atau sertifikasi inspeksi bejana (PED/ASME).</p>
-  <h4>Keterkaitan</h4><p>Menjadi syarat wajib kepatuhan terhadap keselamatan energi tersimpan pada Buku 04.</p>
-  <h4>Kesalahan umum</h4><p>Mengira mematikan motor listrik pompa otomatis menghilangkan tekanan berbahaya di dalam akumulator.</p>
-  </details>
-  <details>
-  <summary><h3>D. Tangki penerima udara pneumatik (air receiver) dan pengamanannya</h3></summary>
-  <p><strong>Catatan:</strong> Simbol kapsul horizontal penerima udara bertekanan beserta perlengkapan wajib.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi tangki udara bertekanan dan tiga kelengkapan keselamatan utamanya pada skema pneumatik.</p>
-  <h4>Poin bahasan</h4><p>Kontur kapsul lonjong horizontal (air receiver); katup pengaman (safety relief valve); pengukur tekanan (pressure gauge); katup pembuangan kondensat bawah (manual/auto condensate drain).</p>
-  <h4>Definisi &amp; notasi</h4><p>Tangki penerima udara (air receiver) digambar sebagai kapsul lonjong mendatar bertekanan udara yang lazimnya dilengkapi simbol katup pengaman di atas, manometer di sisi, serta pembuangan kondensat air di titik terendah. (Rujukan: ISO 1219-1:2012; ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pengecekan tangki penerima udara: (1) pastikan lokasi simbol tepat setelah kompresor dan pendingin awal; (2) cek keberadaan saluran pembuangan kondensat di dasar tangki; (3) cek kode tekanan desain maksimal bejana.</p>
-  <h4>Contoh &amp; latihan</h4><p>Di ruang kompresor pabrik, skema menampilkan tangki penerima udara vertikal 500 L bertekanan kerja maksimum 10 bar lengkap dengan katup pelepas 10,5 bar, manometer, dan katup kuras kondensat otomatis. Latihan: Media apa yang dilambangkan oleh segitiga putih di ruang atas kapsul akumulator sistem hidrolik? (Jawaban: gas nitrogen kering bertekanan.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung kapasitas penyimpanan tangki udara atau laju kondensasi.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembacaan unit layanan udara (Bab 11) dan suplai cabang pneumatik (Bab 18).</p>
-  <h4>Kesalahan umum</h4><p>Menggambar tangki udara bertekanan dengan simbol huruf U terbuka layaknya reservoir hidrolik atmosfer.</p>
-  </details>
-  <details>
-  <summary><h3>E. Alat ukur dasar: manometer, termometer, flowmeter, dan sakelar tekanan</h3></summary>
-  <p><strong>Catatan:</strong> Lingkaran kecil instrumen pembacaan kondisi operasi di lapangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan simbol alat ukur visual (analog) dari sakelar sinyal listrik (pressure/temperature switch).</p>
-  <h4>Poin bahasan</h4><p>Lingkaran kecil berpanah miring (manometer/pressure gauge); lingkaran dengan simbol termometer (pengukur suhu); lingkaran dengan dua busur cekung (flowmeter); kotak kecil berpegas dengan kontak listrik (pressure switch).</p>
-  <h4>Definisi &amp; notasi</h4><p>Instrumen ukur digambar sebagai lingkaran kecil: garis panah miring menyatakan penunjuk tekanan (manometer), sedangkan sakelar tekanan (pressure switch) memadukan simbol pilot tekanan berpegas dengan kontak listrik referensi silang. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutan membaca titik ukur: (1) cari simbol lingkaran kecil beserta titik hubung cepatnya (test point); (2) baca rentang ukur maksimum (misalnya 0 hingga 250 bar); (3) bila berupa pressure switch, catat kodenya (misalnya 1S3) untuk melacak kontaknya di diagram listrik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada jalur pompa 160 bar, dipasang test point M1 di hulu katup relief, manometer 0 hingga 250 bar berperedam gliserin, serta sakelar tekanan 0B1 yang menyalakan lampu hijau jika tekanan kerja stabil di atas 120 bar. Latihan: Media apa yang dilambangkan oleh segitiga putih di ruang atas kapsul akumulator sistem hidrolik? (Jawaban: gas nitrogen kering bertekanan.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas standar kalibrasi instrumentasi atau transmiter sinyal 4–20 mA.</p>
-  <h4>Keterkaitan</h4><p>Dipakai dalam latihan pelacakan gangguan pada Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Mengira kotak simbol sakelar tekanan hanya membaca tekanan lokal tanpa terhubung ke rangkaian listrik/PLC.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 13: Sistem Penomoran Port Pneumatik: ISO 5599-1 dan ISO 11727</h2></summary>
-<p><strong>Catatan:</strong> Menguasai aturan angka internasional pada bodi katup pneumatik agar penyambungan selang tidak pernah tertukar antara suplai, kerja, dan buang.</p>
-  <details>
-  <summary><h3>A. Aturan angka port utama: 1 (suplai), 2/4 (kerja), dan 3/5 (buangan)</h3></summary>
-  <p><strong>Catatan:</strong> Kamus angka baku ISO 5599-1 yang menggantikan sistem huruf lama P, A, B, R, S.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerjemahkan setiap angka port utama pada katup 3/2, 5/2, dan 5/3 secara otomatis tanpa melihat manual.</p>
-  <h4>Poin bahasan</h4><p>1 = saluran masuk tekanan suplai (sebelumnya P); 2 dan 4 = saluran kerja keluar menuju aktuator (sebelumnya A dan B); 3 dan 5 = saluran buangan ke atmosfer (sebelumnya R dan S).</p>
-  <h4>Definisi &amp; notasi</h4><p>Standar ISO 5599-1 dan ISO 11727 menetapkan kode angka untuk port katup pneumatik: angka 1 untuk suplai udara bertekanan, angka genap (2, 4) untuk port kerja ke aktuator, dan angka ganjil selain 1 (3, 5) untuk port pembuangan atmosfer. (Rujukan: ISO 5599-1:2001; ISO 11727.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jembatan konversi cepat huruf ke angka: (1) P menjadi 1; (2) A menjadi 2 (umumnya pada sisi aktif normal) atau 4; (3) B menjadi 4 (atau 2 pada 5/2); (4) R menjadi 3; (5) S menjadi 5. Selalu cek alur panah kotak istirahat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada katup 5/2 istirahat, tekanan masuk dari FRL ke port 1, mengalir menuju port 2 (ujung batang silinder sehingga silinder mundur), sementara sisi pangkal silinder membuang udara melalui port 4 keluar ke silencer di port 5. Latihan: Pada katup 5/2 ISO 5599-1, pulsa udara ke port pilot 14 menghubungkan suplai 1 ke port kerja mana? (Jawaban: port 4, sesuai kode dua digit 1→4.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas dimensi ulir BSP/NPT atau standar antarmuka pelat dasar manifold ISO 5599-1.</p>
-  <h4>Keterkaitan</h4><p>Dipasangkan secara kontras dengan penomoran port hidrolik (ISO 9461) pada Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Memasang suplai udara bertekanan 6 bar ke port 3 atau 5 karena mengira urutan angka selalu berurutan dari kiri ke kanan.</p>
-  </details>
-  <details>
-  <summary><h3>B. Arti dua digit sinyal pilot: 12 dan 14 pada katup pneumatik</h3></summary>
-  <p><strong>Catatan:</strong> Rahasia membaca kode dua digit: angka pertama adalah sumber, angka kedua adalah tujuan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan persis jalur mana yang terbuka saat pilot 12 atau pilot 14 diberi tekanan udara.</p>
-  <h4>Poin bahasan</h4><p>Pilot 12 = menghubungkan suplai 1 menuju keluaran 2; Pilot 14 = menghubungkan suplai 1 menuju keluaran 4; Pilot 10 = menutup saluran suplai 1 (tidak terhubung ke kerja).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sesuai ISO 5599-1 dan ISO 11727, kode pilot dua digit menyatakan perpindahan fluida yang dihasilkan: sinyal di port 12 menggeser katup sehingga suplai 1 mengalir ke port kerja 2, sedangkan sinyal di port 14 mengalirkan suplai 1 ke port kerja 4. (Rujukan: ISO 5599-1:2001; ISO 11727.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cara membaca cepat kode dua digit: (1) pisahkan dua angkanya (12 = 1 dan 2); (2) baca kalimat logisnya: 'sinyal ini membuat port 1 terhubung ke port 2'; (3) terapkan hal sama pada 14 ('1 ke 4') dan 10 ('1 diblokir').</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada katup 5/2 bistabil di stasiun bor, memberi pulsa udara ke sisi 14 langsung menggeser kotak kiri sehingga udara dari 1 masuk ke 4 dan mendorong silinder bor maju. Memberi pulsa ke 12 mengembalikan aliran 1 ke 2 sehingga bor mundur. Latihan: Pada katup 5/2 ISO 5599-1, pulsa udara ke port pilot 14 menghubungkan suplai 1 ke port kerja mana? (Jawaban: port 4, sesuai kode dua digit 1→4.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perbedaan sinyal pilot internal vs suplai pilot eksternal bertekanan berbeda.</p>
-  <h4>Keterkaitan</h4><p>Diterapkan saat membaca urutan diagram perpindahan langkah pada Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Mengira angka 12 dan 14 adalah nomor urutan pemasangan selang ke-12 dan ke-14 di dalam mesin.</p>
-  </details>
-  <details>
-  <summary><h3>C. Konversi notasi lama (DIN 24300 huruf) versus ISO 5599-1 angka</h3></summary>
-  <p><strong>Catatan:</strong> Penting saat merawat mesin pabrik tua buatan sebelum tahun 1990-an.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengonversi secara aman diagram pneumatik tua berlabel huruf ke penomoran angka modern tanpa salah sambung.</p>
-  <h4>Poin bahasan</h4><p>Tabel padanan: P ↔ 1; A ↔ 2 atau 4; B ↔ 4 atau 2; R ↔ 3; S ↔ 5; Z ↔ 12; Y ↔ 14; X ↔ 12 (pada katup 3/2 tunggal).</p>
-  <h4>Definisi &amp; notasi</h4><p>Mesin pneumatik generasi lama banyak mengikuti penandaan huruf DIN 24300 (P, A, B, R, S, X, Y, Z) yang kemudian diselaraskan ke penomoran numerik oleh ISO 5599 dan ISO 11727 agar bebas hambatan bahasa. (Rujukan: ISO 5599-1:2001; ISO 11727.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah retrofit katup lama ke baru: (1) jangan hanya menyalin huruf-ke-angka secara mekanis; (2) selalu periksa simbol grafis kotak istirahat dan panah aktif di bodi katup baru; (3) cocokkan fungsi dorong/tarik silinder.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah mesin pengemasan Jerman 1988 menggunakan katup 5/2 berlabel P, A, B, R, S, Z, Y. Saat diganti katup ISO modern, P dipasangkan ke 1, A ke 4, B ke 2, R ke 5, S ke 3, Z ke 12, dan Y ke 14 setelah mengonfirmasi kesamaan kotak aktif. Latihan: Pada katup 5/2 ISO 5599-1, pulsa udara ke port pilot 14 menghubungkan suplai 1 ke port kerja mana? (Jawaban: port 4, sesuai kode dua digit 1→4.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas adaptor mekanis pelat dasar katup lama.</p>
-  <h4>Keterkaitan</h4><p>Memastikan konsistensi saat membandingkan dengan huruf hidrolik pada Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan port A pada katup lama selalu sama dengan port 2 di semua merek katup 5/2 modern.</p>
-  </details>
-  <details>
-  <summary><h3>D. Penandaan port pada katup bantu pneumatik (shuttle, AND, quick exhaust)</h3></summary>
-  <p><strong>Catatan:</strong> Aturan angka seragam untuk elemen logika dan katup satu arah pneumatik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca penomoran port 1, 2, dan 3 pada katup dua tekanan, shuttle valve, dan quick exhaust valve.</p>
-  <h4>Poin bahasan</h4><p>Shuttle valve (1, 1 masukan; 2 keluaran); two-pressure valve (1, 1 masukan; 2 keluaran); quick exhaust (1 suplai, 2 kerja silinder, 3 buang cepat); one-way flow control (1 masuk, 2 keluar).</p>
-  <h4>Definisi &amp; notasi</h4><p>Standar penomoran pneumatik memperluas prinsip yang sama ke seluruh katup bantu: port masukan selalu berlabel 1 (terkadang 1(a) atau 1(b) untuk masukan ganda), keluaran kerja berlabel 2, dan pembuangan atmosfer berlabel 3. (Rujukan: ISO 5599-1:2001; ISO 11727.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah memverifikasi katup kecil di lapangan: (1) temukan cetakan timbul angka 1, 2, 3 di bodi logam/plastik katup; (2) arahkan port 2 tepat ke aktuator atau tahap berikutnya; (3) jangan pernah menutup port 3 kecuali dipasangi silencer.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada bodi aluminium shuttle valve terukir angka 1 di kiri, 1 di kanan, dan 2 di tengah atas; dua selang tombol tekan masuk ke kedua port 1, sedangkan keluaran ke katup pilot utama ditarik dari port 2. Latihan: Pada katup 5/2 ISO 5599-1, pulsa udara ke port pilot 14 menghubungkan suplai 1 ke port kerja mana? (Jawaban: port 4, sesuai kode dua digit 1→4.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas ukuran diameter tubing (4, 6, 8, 10 mm) atau fitting push-in.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pemahaman simbol katup logika dari Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Memasang selang suplai ke port 2 shuttle valve dan berharap sinyal keluar dari port 1.</p>
-  </details>
-  <details>
-  <summary><h3>E. Studi kasus pelabelan manifold katup pneumatik multi-stasiun</h3></summary>
-  <p><strong>Catatan:</strong> Membaca terminal katup modern dengan suplai bersama (common gallery) dan pembuangan terpadu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menelusuri aliran suplai bersama (1) dan buangan bersama (3, 5) pada blok manifold 4 hingga 8 katup.</p>
-  <h4>Poin bahasan</h4><p>Saluran suplai bersama 1 menembus seluruh bodi manifold; port buangan bersama 3 dan 5 bermuara ke silencer besar di ujung blok; port kerja individu 2 dan 4 keluar terpisah menuju masing-masing silinder.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada blok manifold pneumatik ISO 5599-1, garis suplai 1 dan pembuangan 3/5 dihubungkan secara paralel internal melintasi seluruh stasiun katup dalam satu batas garis titik-strip, sementara port 2 dan 4 melayani masing-masing aktuator. (Rujukan: ISO 1219-2:2012; ISO 5599-1:2001.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur memeriksa manifold: (1) pastikan apakah ada pelat penutup buntu (blanking plate) untuk stasiun cadangan; (2) cek apakah ada suplai tekanan ganda (dual pressure) yang memutus galeri 1 memakai sumbat internal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Blok manifold 6 stasiun menggerakkan 6 silinder dengan satu pipa suplai utama 12 mm masuk ke port 1 ujung kiri, sementara port 3 dan 5 keluar menuju dua silencer sinter besar di kedua ujung blok. Latihan: Pada katup 5/2 ISO 5599-1, pulsa udara ke port pilot 14 menghubungkan suplai 1 ke port kerja mana? (Jawaban: port 4, sesuai kode dua digit 1→4.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas protokol fieldbus (IO-Link, Profinet) pada pulau katup elektronik.</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan pembacaan diagram pabrik penuh pada Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Mengira udara buangan dari satu stasiun tidak akan pernah mengganggu stasiun sebelahnya saat ukuran silencer terlalu kecil atau tersumbat.</p>
-  </details>
-  <details>
-  <summary><h3>F. Ringkasan pola port 3/2, 4/2, 5/2, dan 5/3 dalam satu tabel baca cepat</h3></summary>
-  <p><strong>Catatan:</strong> Acuan kilat mencocokkan jumlah kotak, nomor port kerja, dan jalur buangan pneumatik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali pola standar penomoran port untuk empat konfigurasi katup pneumatik paling populer tanpa menebak.</p>
-  <h4>Poin bahasan</h4><p>3/2 (1 suplai, 2 kerja, 3 buang); 4/2 (1 suplai, 2 dan 4 kerja, 3 buang bersama); 5/2 (1 suplai, 2 dan 4 kerja, 3 dan 5 buang terpisah); 5/3 (sama dengan 5/2 ditambah kotak tengah tertutup, buang, atau bertekanan).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada katup 5/2 dan 5/3 ISO 5599-1, dua port pembuangan terpisah (3 dan 5) memungkinkan pengaturan kecepatan maju dan mundur secara independen memakai silencer bercekik pada masing-masing port buangan. (Rujukan: ISO 5599-1:2001; ISO 11727.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah cek cepat bodi katup: (1) hitung total lubang port utama; (2) bila 3 lubang = 3/2; (3) bila 5 lubang dan 1 koil + pegas = 5/2 monostabil; (4) bila 5 lubang dan 2 koil + 2 pegas pemusat = 5/3.</p>
-  <h4>Contoh &amp; latihan</h4><p>Katup 5/3 posisi tengah exhaust (all ports exhausted) membuang udara dari port 2 ke 3 dan dari port 4 ke 5 saat kedua solenoid mati sehingga silinder penjepit dapat digeser tangan secara aman ketika mode perawatan diaktifkan. Latihan: Pada katup 5/2 ISO 5599-1, pulsa udara ke port pilot 14 menghubungkan suplai 1 ke port kerja mana? (Jawaban: port 4, sesuai kode dua digit 1→4.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas ukuran debit nominal standar Qn dalam NL/menit tiap port katup.</p>
-  <h4>Keterkaitan</h4><p>Menutup pembahasan pneumatik ISO 5599-1 sebelum beralih ke sistem huruf hidrolik ISO 9461 pada Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap katup 4/2 dan 5/2 selalu dapat dipertukarkan pada sistem pengatur kecepatan buangan independen.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 14: Sistem Penomoran Port Hidrolik: ISO 9461 dan Praktik Pabrik</h2></summary>
-<p><strong>Catatan:</strong> Memahami penandaan huruf klasik hidrolik (P, T, A, B, X, Y, L) beserta variasi penandaan pada pompa dan blok kartrid.</p>
-  <details>
-  <summary><h3>A. Arti huruf port kerja utama: P, T, A, dan B</h3></summary>
-  <p><strong>Catatan:</strong> Empat huruf utama yang muncul pada hampir setiap pelat nama dan blok katup hidrolik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan secara pasti peran saluran P, T, A, dan B pada katup arah hidrolik standar industri.</p>
-  <h4>Poin bahasan</h4><p>P = saluran masuk tekanan dari pompa (pressure); T = saluran balik ke tangki (tank/return); A dan B = saluran kerja menuju silinder atau motor hidrolik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam sistem hidrolik industri (ISO 9461 dan konvensi grafis ISO 1219), port katup arah diberi tanda huruf: P untuk tekanan masuk pompa, T untuk jalur balik tangki, serta A dan B untuk port kerja menuju aktuator. (Rujukan: ISO 9461; ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pengecekan sambungan di blok subplate: (1) cari kode huruf terukir pada sisi pelat bawah (subplate); (2) pastikan P menghadap jalur tekanan dari pompa; (3) pastikan T menuju jalur balik filter tangki yang tidak bertekanan tinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah katup hidrolik Cetop 3 (ISO 4401 ukuran 03) terpasang pada subplate dengan lubang berukir P (bawah), T (atas), A (kiri), dan B (kanan); tertukar memasang P dan T dapat merusak seal ruang spul katup. Latihan: Pada motor hidrolik dua arah, ke mana jalur bocoran berlabel L wajib bermuara? (Jawaban: langsung ke tangki reservoir tanpa tekanan balik jalur T.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas dimensi pola baut dudukan Cetop/ISO 4401.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pasangan pembanding langsung bagi sistem angka pneumatik (Bab 13).</p>
-  <h4>Kesalahan umum</h4><p>Menukar saluran A dan B dengan mengira tidak berdampak; pada silinder vertikal atau sirkuit ber-PO check valve, penukaran dapat membalik logika keselamatan.</p>
-  </details>
-  <details>
-  <summary><h3>B. Saluran pilot eksternal (X) dan drainase eksternal (Y / L)</h3></summary>
-  <p><strong>Catatan:</strong> Tiga huruf penting untuk katup pilot-operated, katup tekanan, dan motor hidrolik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi secara tepat peran port X, Y, dan L serta konsekuensi fatal bila tersumbat.</p>
-  <h4>Poin bahasan</h4><p>X = sinyal pilot masuk eksternal (external pilot); Y = drainase eksternal dari ruang pegas katup (external drain); L = jalur bocoran kasus pompa atau motor (case drain / leakage).</p>
-  <h4>Definisi &amp; notasi</h4><p>Huruf tambahan X, Y, dan L pada diagram hidrolik memisahkan jalur kendali berdebit kecil dari saluran daya: X memasok tekanan pilot eksternal, Y mengalirkan drainase pegas katup tanpa tekanan balik, dan L mengembalikan bocoran bodi pompa/motor langsung ke tangki. (Rujukan: ISO 9461; ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan emas drainase Y dan L: (1) ikuti garis putus-putus dari port Y atau L; (2) pastikan jalur bermuara LANGSUNG ke tangki di bawah permukaan oli; (3) hindari menyatukannya dengan jalur balik T bertekanan agar seal poros tidak meletus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin press 250 bar, katup arah utama ukuran NG16 memiliki port X yang dipasok tekanan pilot terpisah 50 bar dan port Y yang ditarik langsung melalui pipa baja tersendiri menuju bagian atas tangki reservoir. Latihan: Pada motor hidrolik dua arah, ke mana jalur bocoran berlabel L wajib bermuara? (Jawaban: langsung ke tangki reservoir tanpa tekanan balik jalur T.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan ukuran pipa drainase terhadap viskositas dingin.</p>
-  <h4>Keterkaitan</h4><p>Menegaskan kembali pentingnya garis putus-putus dari Bab 2.B.</p>
-  <h4>Kesalahan umum</h4><p>Menyambungkan saluran drainase kasus L motor hidrolik ke saluran balik T sehingga tekanan balik T merusak sil poros motor.</p>
-  </details>
-  <details>
-  <summary><h3>C. Penandaan port pada pompa dan motor: S, P/A/B, dan D/L</h3></summary>
-  <p><strong>Catatan:</strong> Huruf khusus yang tercetak di rumah aluminium atau besi cor mesin putar hidrolik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca port isap (S), port tekan (P atau A/B), dan drainase (D atau L) pada pompa maupun motor.</p>
-  <h4>Poin bahasan</h4><p>S (suction / inlet dari tangki ke pompa); P atau B (tekanan keluar pompa); A dan B (kedua port kerja bolak-balik pada motor/pompa dua arah); D atau L (drainase kasus).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penandaan port pada mesin putar hidrolik umumnya memakai S untuk saluran isap pompa bertekanan rendah (berukuran lebih besar), P untuk keluaran tekan pompa, serta L atau D untuk port drainase kasus di titik tertinggi rumah mesin. (Rujukan: ISO 9461; ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi arah pemasangan pompa/motor: (1) pastikan port isap S berukuran diameter lebih besar dan menghadap ke tangki; (2) pastikan port drainase L berada di sisi paling atas bodi agar rumah selalu penuh oli pelumas; (3) cocokkan panah putaran poros di rumah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pompa piston aksial 45 cc/rev dipasang dengan port S berdiameter 1,5 inci terhubung ke tangki melalui katup bola terbuka, port P berflensa SAE keluar menuju manifold utama, dan port L teratas mengalir bebas kembali ke reservoir. Latihan: Pada motor hidrolik dua arah, ke mana jalur bocoran berlabel L wajib bermuara? (Jawaban: langsung ke tangki reservoir tanpa tekanan balik jalur T.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemasangan kopling fleksibel atau toleransi keselarasan poros.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pembacaan simbol mesin putar dari Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Memasang pompa piston dengan port drainase L menghadap ke bawah sehingga rumah bantalan kering terisi udara dan aus prematur.</p>
-  </details>
-  <details>
-  <summary><h3>D. Port ukur uji (M / test point) dan kode port pada katup kartrid</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali titik ukur cepat di blok manifold dan angka pada katup sisipan (slip-in cartridge).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca port ukur tekanan M/G dan memahami mengapa katup kartrid memakai angka port 1, 2, 3, dan 4.</p>
-  <h4>Poin bahasan</h4><p>M atau MP = titik sambung manometer/uji tekanan (measuring port); pada katup kartrid ulir (screw-in cartridge), port dihitung dari ujung hidung (1) naik ke samping bodi (2, 3, 4).</p>
-  <h4>Definisi &amp; notasi</h4><p>Port berlabel M atau MP pada blok hidrolik menandakan titik uji tekanan (test point), sedangkan katup kartrid ulir mengikuti penomoran geometri dari ujung bawah (port 1) menuju port samping berikutnya (2, 3) sesuai konfigurasi pabrikan. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 9.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengecekan titik uji: (1) cari kode M1, M2 pada skema sebelum memasang selang pengukur tekanan; (2) cocokkan dengan batas tekanan kerja komponen di cabang itu; (3) pastikan menggunakan kopling uji cepat bertekanan sesuai rating.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk memeriksa apakah pompa atau katup relief yang bermasalah pada mesin injeksi, teknisi membaca titik ukur M1 (keluaran pompa) dan membandingkannya dengan M2 (tekanan setelah katup reducing). Latihan: Pada motor hidrolik dua arah, ke mana jalur bocoran berlabel L wajib bermuara? (Jawaban: langsung ke tangki reservoir tanpa tekanan balik jalur T.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas desain rongga mesin (cavity tooling) katup kartrid.</p>
-  <h4>Keterkaitan</h4><p>Mendukung prosedur pelacakan gangguan di Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Mengira angka port 1 dan 2 pada katup kartrid hidrolik selalu identik artinya dengan kode port pneumatik ISO 5599.</p>
-  </details>
-  <details>
-  <summary><h3>E. Perbandingan ringkas ISO 5599-1 (pneumatik) vs ISO 9461 (hidrolik)</h3></summary>
-  <p><strong>Catatan:</strong> Tabel pembeda cepat dua bahasa penomoran agar tidak tertukar di lapangan mekatronika.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyandingkan kode port udara bertekanan dan oli bertekanan pada satu layar referensi kerja.</p>
-  <h4>Poin bahasan</h4><p>Suplai (1 vs P); kerja (2, 4 vs A, B); buangan (3, 5 vs T); pilot (12, 14 vs X); drainase (tidak lazim vs Y, L); uji tekanan (jarang/port 1 vs M).</p>
-  <h4>Definisi &amp; notasi</h4><p>Meskipun standar simbol grafis ISO 1219 menyatukan bentuk kotak dan panah, penandaan port fisik memisahkan dunia pneumatik (sistem angka ISO 5599-1/11727) dari hidrolik (sistem huruf P, T, A, B, X, Y, L menurut ISO 9461). (Rujukan: ISO 5599-1:2001; ISO 9461; ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan praktis insinyur mekatronika: (1) jika melihat angka 1–5 dan 12/14, langsung rujuk peta pneumatik; (2) jika melihat huruf P, T, A, B, X, Y, L, langsung rujuk peta hidrolik; (3) selalu periksa warna segitiga energi sebagai konfirmasi ganda.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin perakitan otomatis hibrida (pneumatik untuk penjepit cepat, hidrolik untuk pres berat), dua blok diagram berdampingan dengan tegas memisahkan kode 1–5 di sisi kiri dan kode P, T, A, B di sisi kanan. Latihan: Pada motor hidrolik dua arah, ke mana jalur bocoran berlabel L wajib bermuara? (Jawaban: langsung ke tangki reservoir tanpa tekanan balik jalur T.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penomoran jalur listrik atau kabel solenoid PLC.</p>
-  <h4>Keterkaitan</h4><p>Mengikat Bab 13 dan Bab 14 sebelum melangkah ke kode identifikasi komponen ISO 1219-2 di Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan label A/B dengan 2/4 pada gambar diagram hibrida yang sama tanpa legenda yang jelas.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 15: Kode Identifikasi Komponen dan Hierarki Sirkuit (ISO 1219-2)</h2></summary>
-<p><strong>Catatan:</strong> Memahami kode seperti 1A1, 1V2, 1S1, 0Z1, serta pembagian nomor grup sirkuit agar satu komponen di kertas cepat ditemukan di mesin.</p>
-  <details>
-  <summary><h3>A. Anatomi kode identifikasi ISO 1219-2 (Grup – Kode – Urutan)</h3></summary>
-  <p><strong>Catatan:</strong> Format baku identifikasi unik setiap elemen dalam diagram multi-aktuator.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerjemahkan setiap bagian kode seperti 2V1 atau 0P2 ke nomor sirkuit, kelas fungsi, dan urutan komponen.</p>
-  <h4>Poin bahasan</h4><p>Format klasik: [Nomor Grup].[Huruf Kelas][Nomor Urut] (misalnya 0Z1, 1A1, 1V1, 1S2); pemisahan instalasi atau nomor rangkaian opsional untuk mesin besar.</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO 1219-2:2012 menetapkan kode identifikasi komponen untuk menautkan setiap simbol di diagram secara unik ke daftar komponen dan label fisik di mesin, lazimnya menggunakan kombinasi nomor sirkuit, kode huruf fungsi, dan nomor urut. (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah dekode instan: (1) angka pertama = sirkuit/grup kerja (0 = suplai daya bersama; 1, 2, 3 = grup silinder/aktuator masing-masing); (2) huruf tengah = jenis komponen; (3) angka belakang = nomor urut elemen dalam grup itu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin bor tiga stasiun, kode 2V3 berarti elemen katup (V) nomor urut 3 yang mengendalikan grup aktuator kedua (2), sedangkan 0Z1 adalah unit daya bersama (0) penyiapan fluida (Z). Latihan: Terjemahkan kode ISO 1219-2 berikut: 2A1 dan 0Z1. (Jawaban: 2A1 = aktuator silinder ke-1 pada grup 2; 0Z1 = unit suplai/pengkondisian bersama grup 0.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas standar penandaan tag pabrik penuh IEC 81346 secara menyeluruh.</p>
-  <h4>Keterkaitan</h4><p>Menjadi bahasa universal saat membaca daftar material (BOM) dan referensi silang pada Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan nomor urut acak (1, 2, 3, ... 45) di seluruh skema tanpa mengelompokkannya per grup aktuator.</p>
-  </details>
-  <details>
-  <summary><h3>B. Arti huruf kelas komponen: P, A, M, V, S, B, dan Z</h3></summary>
-  <p><strong>Catatan:</strong> Tabel huruf standar untuk langsung menebak fungsi komponen dari kodenya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi fungsi umum sebuah komponen hanya dari huruf kode ISO 1219-2 dalam daftar suku cadang.</p>
-  <h4>Poin bahasan</h4><p>P = pompa/kompresor (juga alat ukur pada konvensi lama); A = aktuator linier/silinder; M = motor penggerak; V = katup (arah/tekanan/aliran); S = sakelar/sinyal kontrol/tombol manual; B = sensor/transduser; Z = perlengkapan tambahan/FRL/filter/akumulator.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kode huruf fungsi ISO 1219-2 mengelompokkan elemen utama daya fluida agar seragam antar-proyek: contoh lazim industri meliputi P (pompa), M (motor), V (katup), A (aktuator), S (elemen sinyal/tombol), B (sensor), dan Z (unit bantu/pengkondisian). (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur memeriksa konsistensi kode: (1) pastikan semua silinder memakai huruf konsisten; (2) periksa blok legenda kode huruf di lembar awal diagram karena sebagian pabrikan Jerman/Eropa memodifikasi huruf tertentu (seperti V untuk katup atau Y untuk koil listrik).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada daftar pesanan suku cadang tertulis 1A1 (silinder 63×200), 1V1 (katup 5/2), 1V2 (one-way flow control), 1S1 (limit valve pangkal), 1S2 (limit valve ujung), dan 0Z1 (unit FRL). Latihan: Terjemahkan kode ISO 1219-2 berikut: 2A1 dan 0Z1. (Jawaban: 2A1 = aktuator silinder ke-1 pada grup 2; 0Z1 = unit suplai/pengkondisian bersama grup 0.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membandingkan setiap variasi huruf pabrikan lokal di luar pedoman ISO 1219-2.</p>
-  <h4>Keterkaitan</h4><p>Dihubungkan ke konvensi koil listrik Y dan sensor B pada Bab 1.E.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan tabel legenda huruf di halaman 1 dokumen pabrik lalu menebak arti huruf P atau S secara keliru.</p>
-  </details>
-  <details>
-  <summary><h3>C. Penomoran grup 0 (suplai) dan penomoran sub-grup aktuator 1, 2, 3</h3></summary>
-  <p><strong>Catatan:</strong> Cara logis memecah mesin berpuluh-puluh silinder menjadi klaster kecil yang rapi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan komponen suplai bersama (grup 0) dari komponen milik stasiun kerja tertentu (grup 1, 2, 3).</p>
-  <h4>Poin bahasan</h4><p>Grup 0 = HPU, tangki, kompresor, FRL, pendingin, akumulator utama; Grup 1 = silinder A beserta seluruh katup dan sensornya; Grup 2 = silinder B beserta kontrolnya; dan seterusnya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam tata letak ISO 1219-2, elemen pembangkitan dan pengkondisian energi bersama dikumpulkan pada grup 0 di bagian kiri/bawah, sementara setiap unit aktuator kerja membentuk kolom vertikal bernomor grup 1, 2, 3, dan seterusnya. (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan penomoran kolom: (1) mulai dari kiri ke kanan mengikuti urutan kerja mesin; (2) beri semua komponen di kolom 1 awalan 1 (1A1, 1V1, 1S1); (3) jika sebuah tombol darurat melayani semua kolom, masukkan ke grup 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mesin pemotong pipa otomatis memiliki 1 unit FRL (0Z1), katup pembuang darurat (0V1), penjepit (grup 1), pendorong (grup 2), dan gergaji (grup 3); saat gergaji macet, teknisi langsung menuju lembar atau kolom berawalan angka 3. Latihan: Terjemahkan kode ISO 1219-2 berikut: 2A1 dan 0Z1. (Jawaban: 2A1 = aktuator silinder ke-1 pada grup 2; 0Z1 = unit suplai/pengkondisian bersama grup 0.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak merancang alur urutan kerja mesin (ranah Buku 08 dan Buku 10).</p>
-  <h4>Keterkaitan</h4><p>Membantu penyusunan tata letak diagram vertikal pada Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan sensor atau katup milik silinder kedua ke dalam nomor grup pertama karena letaknya secara fisik berdekatan di mesin.</p>
-  </details>
-  <details>
-  <summary><h3>D. Menghubungkan kode di diagram ke label fisik (tagging) di lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Fungsi akhir sistem penomoran: pemeliharaan cepat dan aman.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerjemahkan tanda kode di diagram menjadi pelat label fisik yang terpasang di samping komponen mesin.</p>
-  <h4>Poin bahasan</h4><p>Setiap komponen fisik (katup, sensor, silinder, selang) wajib diberi tag identifikasi tahan oli yang persis sama dengan kode ISO 1219-2 di skema; kode selang membantu perakitan ulang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kesesuaian 1-ke-1 antara kode identifikasi pada diagram rangkaian ISO 1219-2 dan pelat penanda fisik (nameplate/tag) di mesin adalah syarat dasar keselamatan operasi dan efisiensi pemeliharaan. (Rujukan: ISO 1219-2:2012; ISO 4413:2010.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit lapangan (as-built verification): (1) bawa diagram terbaru; (2) periksa satu per satu komponen utama dan pastikan tag fisiknya terbaca jelas; (3) tandai bila ada perubahan komponen tanpa pembaruan diagram (redline).</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat katup 2V2 bocor, operator menyebut kode 2V2 via radio ke gudang; teknisi mencari pelat logam bertuliskan 2V2 di manifold belakang dan membandingkannya dengan daftar BOM untuk membawa segel pengganti yang tepat. Latihan: Terjemahkan kode ISO 1219-2 berikut: 2A1 dan 0Z1. (Jawaban: 2A1 = aktuator silinder ke-1 pada grup 2; 0Z1 = unit suplai/pengkondisian bersama grup 0.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas bahan stiker tahan kimia atau sistem pencetakan label termal.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan aturan pembaruan dokumen as-built di Bab 20.</p>
-  <h4>Kesalahan umum</h4><p>Menempelkan label hanya pada bodi katup yang bisa dilepas (bukan pada dudukan tetap), sehingga saat katup ditukar kode komponen menjadi hilang atau tertukar.</p>
-  </details>
-  <details>
-  <summary><h3>E. Daftar komponen (BOM) dan tabel informasi teknis pendamping</h3></summary>
-  <p><strong>Catatan:</strong> Membaca tabel pasangan skema yang memuat ukuran silinder, setelan tekanan, dan nomor suku cadang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan daftar komponen untuk mendapatkan data spesifikasi fisik yang sengaja tidak digambar di dalam simbol.</p>
-  <h4>Poin bahasan</h4><p>Kolom wajib BOM: Kode Item, Jumlah (Qty), Nama/Deskripsi Fungsi, Data Teknis Kunci (diameter, langkah, tekanan setel), Pabrikan &amp; Nomor Suku Cadang (Part No.).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sesuai ISO 1219-2:2012, setiap diagram wajib disertai daftar komponen (parts list) yang mencantumkan kode item, deskripsi, pabrikan, dan spesifikasi teknis yang tidak dapat diekspresikan oleh simbol grafis semata. (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur membaca pasangan skema-BOM: (1) temukan simbol pada skema (misalnya 1V4, katup relief); (2) catat kodenya; (3) buka tabel BOM untuk melihat tekanan bukaan (120 bar), ukuran ulir (G 3/8), dan merek/tipe.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simbol 1A1 di diagram hanya berupa persegi panjang ganda. Saat membuka BOM, teknisi langsung mengetahui spesifikasinya: silinder ganda Ø50 × 250 mm, batang Ø28 mm, peredam ganda dapat disetel, magnet piston terpasang. Latihan: Terjemahkan kode ISO 1219-2 berikut: 2A1 dan 0Z1. (Jawaban: 2A1 = aktuator silinder ke-1 pada grup 2; 0Z1 = unit suplai/pengkondisian bersama grup 0.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas sistem pengadaan ERP atau harga komponen.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan latihan rekonstruksi penuh pada Bab 19 dan Bab 20.</p>
-  <h4>Kesalahan umum</h4><p>Menggambar spesifikasi panjang dan merek secara berdesakan di samping setiap simbol hingga membuat skema penuh sesak dan tidak terbaca.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 16: Aturan Tata Letak Diagram Rangkaian Pabrik (ISO 1219-2)</h2></summary>
-<p><strong>Catatan:</strong> Cara profesional menyusun aliran daya dari bawah ke atas, penataan blok manifold, dan penempatan legenda serta blok judul.</p>
-  <details>
-  <summary><h3>A. Hierarki aliran energi vertikal: suplai bawah, kontrol tengah, aktuator atas</h3></summary>
-  <p><strong>Catatan:</strong> Standar emas tata letak yang membuat skema dapat dipindai dalam hitungan detik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun ulang dan membaca tingkat fungsional diagram daya fluida dari bawah menuju atas.</p>
-  <h4>Poin bahasan</h4><p>Lapisan 1 (paling bawah): unit suplai energi (pompa, tangki, kompresor, FRL); Lapisan 2 (tengah bawah): pemrosesan sinyal/logika; Lapisan 3 (tengah atas): katup kendali daya akhir (4/3, 5/2); Lapisan 4 (paling atas): aktuator (silinder/motor).</p>
-  <h4>Definisi &amp; notasi</h4><p>Tata letak baku ISO 1219-2 menempatkan aliran energi dari bawah ke atas: unit pembangkit daya berada di bagian terbawah, elemen pemroses sinyal dan katup utama di tengah, serta seluruh aktuator kerja berjajar horizontal di bagian paling atas. (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur cepat memindai lembar baru: (1) arahkan mata ke kiri bawah untuk mengetahui tekanan kerja dan jenis sumber energi; (2) sapu ke atas untuk menghitung jumlah aktuator; (3) telusuri kolom tengah dari atas ke bawah untuk memahami pengendali setiap aktuator.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada satu lembar A3 mesin press pneumatik, tiga silinder berjajar rapi di baris teratas, tiga katup 5/2 tepat di bawahnya, katup logika OR/AND di baris menengah, tombol start dan FRL berada di baris bawah. Latihan: Pada tata letak vertikal ISO 1219-2, di lapisan mana unit FRL dan aktuator silinder ditempatkan? (Jawaban: suplai/FRL paling bawah, aktuator paling atas.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas tata letak fisik 3D pemasangan mesin di lantai produksi.</p>
-  <h4>Keterkaitan</h4><p>Memudahkan pembacaan skema multi-halaman pada Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Menggambar aktuator tersebar acak di kiri dan kanan bawah sehingga jalur pipa saling melompat kusut.</p>
-  </details>
-  <details>
-  <summary><h3>B. Penempatan jalur suplai P/1 dan jalur balik T/3/5 secara rapi</h3></summary>
-  <p><strong>Catatan:</strong> Menghindari jalur silang berlebihan dengan rel tekanan dan rel tangki horizontal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca dan menata rel distribusi tekanan horizontal yang melayani banyak katup paralel.</p>
-  <h4>Poin bahasan</h4><p>Rel suplai tekanan horizontal digambar utuh di bawah barisan katup daya; rel balik tangki horizontal sedikit di bawah rel suplai; simbol tangki ulang dapat dipakai di titik balik lokal agar garis tidak terlalu panjang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Penggunaan saluran distribusi bersama (header/gallery) horizontal dan pengulangan simbol reservoir atau sumber suplai lokal mengurangi persimpangan garis sehingga keterbacaan skema meningkat tajam. (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah memeriksa rel distribusi: (1) pastikan setiap katup mengambil suplai dari rel tekanan utama yang jelas titik sambungnya (titik hitam); (2) pastikan saluran balik bermuara ke rel tangki bertekanan rendah yang tidak tercampur jalur drainase kasus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu unit HPU 160 bar memasok 5 blok katup 4/3 melalui satu garis tebal horizontal berlabel P dan menampung oli balik pada garis paralel berlabel T yang bermuara ke filter balik tangki. Latihan: Pada tata letak vertikal ISO 1219-2, di lapisan mana unit FRL dan aktuator silinder ditempatkan? (Jawaban: suplai/FRL paling bawah, aktuator paling atas.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung diameter pipa header terhadap kecepatan aliran fluida.</p>
-  <h4>Keterkaitan</h4><p>Menguatkan disiplin titik silang garis pada Bab 2.D.</p>
-  <h4>Kesalahan umum</h4><p>Menarik satu garis tipis panjang melingkari tepi kertas berkali-kali padahal pengulangan simbol tangki atau label referensi diizinkan standar.</p>
-  </details>
-  <details>
-  <summary><h3>C. Menggambar batas rakitan dan blok manifold (garis titik-strip)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan komponen mana saja yang berada di dalam satu blok baja bor atau kotak panel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi batas fisik manifold hidrolik, kotak panel operator, dan blok katup terpadu dari bingkai garis titik-strip.</p>
-  <h4>Poin bahasan</h4><p>Garis tipis titik-strip mengelilingi sekelompok simbol (enclosure boundary); saluran yang menembus garis batas diberi kode port eksternal (P, T, A1, B1, X, Y) tepat di titik tembusnya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Garis batas titik-strip (chain-thin line) ISO 1219-1/2 menandakan batas fisik sebuah unit rakitan, manifold bor terpadu, atau kabinet kontrol; setiap port yang keluar dari batas tersebut diberi label sambungan fisik. (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek batasan manifold: (1) telusuri kontur garis titik-strip tertutup; (2) catat semua simbol internal yang tidak memiliki pipa luar; (3) perhatikan label port tepat di batas garis karena di situlah pipa/selang eksternal dipasang teknisi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Blok manifold pemotong baja membungkus 1 katup relief, 1 katup 4/3, dan 2 PO check valve dalam satu bingkai titik-strip berlabel 1Z1. Hanya 4 sambungan luar (P, T, A1, B1) yang menembus batas untuk dihubungkan ke selang. Latihan: Pada tata letak vertikal ISO 1219-2, di lapisan mana unit FRL dan aktuator silinder ditempatkan? (Jawaban: suplai/FRL paling bawah, aktuator paling atas.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas gambar pemesinan saluran internal 3D manifold.</p>
-  <h4>Keterkaitan</h4><p>Sangat membantu saat membedakan kebocoran dalam blok versus kebocoran sambungan luar di Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Mencari sambungan pipa eksternal untuk jalur internal di antara dua katup yang sama-sama berada di dalam satu batas manifold.</p>
-  </details>
-  <details>
-  <summary><h3>D. Blok judul (title block), zona grid, dan tabel revisi dokumen</h3></summary>
-  <p><strong>Catatan:</strong> Informasi metadata penting yang wajib dibaca sebelum mulai menganalisis simbol.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memeriksa keabsahan versi dokumen, skala sistem, tekanan kerja maksimum, dan zona koordinat lembar.</p>
-  <h4>Poin bahasan</h4><p>Blok judul: judul mesin, nomor dokumen, nama perancang, tanggal, versi revisi (Rev. A/B/C); tepi lembar dibagi grid kolom (1, 2, 3...) dan baris (A, B, C...) untuk lokasi cepat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sesuai aturan dokumentasi ISO 1219-2:2012, setiap lembar diagram wajib memiliki blok judul identitas, catatan revisi terkini, serta bingkai koordinat zona (huruf baris dan angka kolom) guna mempermudah referensi silang. (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Daftar cek wajib 15 detik sebelum menyentuh mesin: (1) pastikan edisi revisi paling akhir di blok judul; (2) baca catatan tekanan kerja nominal dan jenis fluida (misalnya ISO VG 46); (3) periksa jumlah total halaman (misal Lembar 2 dari 5).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebelum menukar selang mesin press, teknisi memeriksa blok judul dan menemukan dokumen sudah berada di Revisi D dengan catatan perubahan: penambahan katup relief sekunder 1V5 di zona 3B. Latihan: Pada tata letak vertikal ISO 1219-2, di lapisan mana unit FRL dan aktuator silinder ditempatkan? (Jawaban: suplai/FRL paling bawah, aktuator paling atas.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur pengendalian dokumen ISO 9001 secara administratif.</p>
-  <h4>Keterkaitan</h4><p>Menjadi syarat mutlak penggunaan referensi silang antarlembar pada Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Mengerjakan perbaikan lapangan memakai cetakan skema Revisi A yang sudah usang sementara mesin telah dimodifikasi ke Revisi D.</p>
-  </details>
-  <details>
-  <summary><h3>E. Penandaan kondisi operasi dan diagram urutan langkah pendamping</h3></summary>
-  <p><strong>Catatan:</strong> Membaca tabel status dan diagram perpindahan langkah (displacement-step diagram).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggabungkan pembacaan simbol skematik dengan diagram langkah posisi aktuator (A+, B+, B-, A-).</p>
-  <h4>Poin bahasan</h4><p>Diagram perpindahan langkah menampilkan sumbu waktu/langkah di sumbu mendatar dan posisi silinder (0 = masuk, 1 = keluar) di sumbu tegak; garis sinyal menghubungkan pemicu sensor ke gerakan berikutnya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diagram perpindahan langkah (displacement-step diagram) melengkapi skema ISO 1219-2 dengan memperlihatkan urutan waktu gerak setiap aktuator dan titik pemicu sinyal sensor secara grafis. (Rujukan: ISO 1219-2:2012; Esposito, 2014, Bab 10.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cara membaca diagram langkah: (1) ikuti nomor langkah 1, 2, 3, 4 dari kiri ke kanan; (2) lihat garis miring naik (maju/extend), garis datar atas (diam di luar), garis miring turun (mundur/retract); (3) ikuti garis sinyal dari sudut titik ujung ke gerakan selanjutnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Siklus mesin pengebor: Langkah 1–2 silinder penjepit 1A1 maju (A+), menyentuh sensor 1S2 yang memicu silinder bor 2A1 turun (B+), lalu kembali (B-) menyentuh 2S1 yang melepas penjepit (A-). Latihan: Pada tata letak vertikal ISO 1219-2, di lapisan mana unit FRL dan aktuator silinder ditempatkan? (Jawaban: suplai/FRL paling bawah, aktuator paling atas.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak merancang metode kaskade atau pemrograman PLC sekuensial (ranah Buku 08 dan Buku 10).</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan utama menuju studi kasus pembacaan diagram sekuensial di Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Mengira kemiringan garis pada diagram langkah selalu menyatakan kecepatan fisik eksak dalam mm/detik padahal umumnya hanya penanda urutan relatif.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 17: Membaca Skema Multi-Halaman dan Referensi Silang</h2></summary>
-<p><strong>Catatan:</strong> Teknik melacak aliran sinyal dan saluran hidrolik yang melompat dari satu lembar ke lembar lainnya tanpa tersesat.</p>
-  <details>
-  <summary><h3>A. Arti panah sambungan halaman (off-sheet cross-reference)</h3></summary>
-  <p><strong>Catatan:</strong> Format baku simbol panah berujung nomor lembar dan koordinat grid.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengikuti kelanjutan satu saluran fluida atau pilot yang berpindah halaman secara akurat.</p>
-  <h4>Poin bahasan</h4><p>Panah garis keluar di tepi kanan lembar dengan format [Nomor Lembar].[Kolom/Baris] (misalnya /3.A2 = menuju lembar 3 zona A2); nama saluran atau kode sinyal ditulis di samping garis (P, T, 12 Bar Pilot).</p>
-  <h4>Definisi &amp; notasi</h4><p>Referensi silang antarlembar (off-sheet reference) ISO 1219-2 menandai terputusnya sebuah jalur di tepi gambar menggunakan tanda panah bertuliskan tujuan halaman dan koordinat grid pasangan sambungannya. (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur melompat halaman tanpa salah jalur: (1) catat nama garis (misal P-HPU) dan kode tujuan (misal 2.B1); (2) buka lembar 2, cari grid B1; (3) pastikan tanda panah datangnya mencantumkan balik asal (1.D8) dan nama garis yang identik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Di lembar 1 (Unit HPU), saluran tekanan keluar berlabel P berakhir di panah kanan bertuliskan /2.A1. Saat lembar 2 dibuka di sudut kiri atas (A1), panah masuk berlabel P bertuliskan asal /1.E7 dan langsung menyuplai manifold 1. Latihan: Jalur P di lembar 1 berakhir pada panah /3.B2. Di mana panah pasangan datangnya? (Jawaban: lembar 3, kolom 2 baris B.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas fitur hyperlinking otomatis pada perangkat lunak CAD tertentu.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan struktur grid zona yang diperkenalkan pada Bab 16.D.</p>
-  <h4>Kesalahan umum</h4><p>Hanya mencocokkan nama saluran 'P' tanpa memeriksa apakah kode lembar asal-tujuan cocok (pada mesin besar bisa ada beberapa sirkuit P bertekanan berbeda).</p>
-  </details>
-  <details>
-  <summary><h3>B. Referensi silang antara komponen mekanis terpisah (cam/roller/limit valve)</h3></summary>
-  <p><strong>Catatan:</strong> Mengetahui titik kontak fisik yang memicu sebuah katup yang digambar jauh dari silinder.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca garis pendek dan penanda nama pemicu (misalnya 1S2) tepat di atas lintasan batang piston.</p>
-  <h4>Poin bahasan</h4><p>Pada ujung langkah batang piston silinder digambar garis miring kecil bertuliskan nama sensor/katup batas (1S1, 1S2); simbol katup mekanis 1S2 digambar terpisah di baris bawah dengan label nama sama persis.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk menghindari garis mekanis panjang yang memotong skema, ISO 1219-2 menempatkan penanda posisi sensor (misalnya garis pendek 1S1, 1S2) di lintasan batang piston dan mengulang kode identik itu tepat pada operator mekanis katup terkait di baris sinyal bawah. (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cara memastikan pemicu aktif: (1) periksa posisi awal batang piston (menutup atau membuka penanda 1S1); (2) bila tepat di atas tanda 1S1 saat istirahat, tandai kotak kiri katup mekanis 1S1 di bawah sebagai posisi tertekan (aktif) pada awal siklus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Silinder 1A1 saat mundur penuh menekan tanda 1S1. Di bawah skema, katup 3/2 ber-roller 1S1 yang digambar tidak tertekan pada kotak pegas harus dibaca dalam kondisi sedang ditekan sehingga suplai 1 mengalir ke port 2 sebagai izin mulai siklus. Latihan: Jalur P di lembar 1 berakhir pada panah /3.B2. Di mana panah pasangan datangnya? (Jawaban: lembar 3, kolom 2 baris B.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas jarak toleransi pemasangan fisik sakelar pembatas di meja mesin.</p>
-  <h4>Keterkaitan</h4><p>Sangat sering muncul pada skema otomatis pneumatik murni di Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Lupa memeriksa bahwa katup pembatas 1S1 sudah ditekan saat posisi awal sehingga keliru menyimpulkan rangkaian tidak memiliki sinyal mulai.</p>
-  </details>
-  <details>
-  <summary><h3>C. Referensi silang elektro-fluida: koil solenoid ke diagram listrik</h3></summary>
-  <p><strong>Catatan:</strong> Titik temu insinyur mesin dan insinyur listrik saat melacak katup elektrik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghubungkan kode koil solenoid (1Y1) pada skema ISO 1219 ke halaman kontrol listrik IEC.</p>
-  <h4>Poin bahasan</h4><p>Label koil solenoid (misalnya 1Y1) ditempatkan pada kotak operator katup di skema fluida; catatan kecil seperti /E4.3 merujuk lembar diagram kelistrikan 4 kolom 3 tempat koil itu digerakkan relay atau keluaran PLC.</p>
-  <h4>Definisi &amp; notasi</h4><p>Antarmuka dokumentasi elektro-fluida memakai kode identifikasi koil unik (seperti 1Y1) yang muncul di kedua set gambar (fluida dan kelistrikan) beserta referensi silang halaman untuk melacak sumber tegangan aktuasi. (Rujukan: ISO 1219-2:2012; IEC 60617.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur investigasi gangguan elektro-fluida: (1) pastikan lampu indikator LED pada konektor solenoid 1Y1 di mesin menyala atau tidak; (2) bila mati, buka referensi silang listrik; (3) bila menyala tetapi silinder diam, fokuskan pemeriksaan ke spul macet atau tekanan hidrolik kurang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat silinder 3A1 tidak maju, teknisi membaca koil 3Y1 (referensi /E7.2) di skema hidrolik. Di lembar listrik E7.2 tampak keluaran PLC Q1.4 tidak aktif karena syarat sensor pengaman pintu belum tertutup. Latihan: Jalur P di lembar 1 berakhir pada panah /3.B2. Di mana panah pasangan datangnya? (Jawaban: lembar 3, kolom 2 baris B.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pembacaan diagram kelistrikan daya 3 fasa atau ladder logic PLC.</p>
-  <h4>Keterkaitan</h4><p>Memperjelas batas disiplin dari Bab 1.E.</p>
-  <h4>Kesalahan umum</h4><p>Langsung membongkar katup hidrolik sebelum mengecek apakah koil solenoid benar-benar mendapat tegangan dari sisi listrik.</p>
-  </details>
-  <details>
-  <summary><h3>D. Menelusuri sistem bercabang besar dengan kode warna alur sementara</h3></summary>
-  <p><strong>Catatan:</strong> Teknik penelusuran manual (highlighting) untuk menganalisis skema cetak atau PDF kompleks.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memisahkan jalur tekanan tinggi, jalur balik, jalur pilot, dan jalur drainase agar tidak saling membingungkan.</p>
-  <h4>Poin bahasan</h4><p>Standar warna penelusuran latihan populer (non-wajib ISO): merah = tekanan kerja penuh; biru = balik/isap tanpa tekanan; hijau = jalur terperangkap/diam; oranye/kuning = sinyal pilot/drain; ungu = udara buangan/vakum.</p>
-  <h4>Definisi &amp; notasi</h4><p>Metode pewarnaan alur sementara (circuit tracing highlight) bukan bagian wajib ISO 1219, namun sangat efektif memisahkan status tekanan di setiap garis ketika membaca atau mendiagnosis rangkaian padat. (Rujukan: Esposito, 2014, Bab 4.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutan pewarnaan 4 langkah: (1) warnai merah seluruh garis dari keluaran pompa hingga hambatan/katup pertama; (2) warnai biru semua garis terhubung langsung ke tangki; (3) warnai oranye garis putus-putus pilot; (4) geser mental satu katup lalu tinjau ulang warna berubah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada skema hidrolik 3 silinder yang padat, memberi warna merah pada jalur P bertekanan 160 bar dan biru pada seluruh jalur T langsung memperlihatkan bahwa katup penyeimbang di silinder kedua terisolasi oleh check valve. Latihan: Jalur P di lembar 1 berakhir pada panah /3.B2. Di mana panah pasangan datangnya? (Jawaban: lembar 3, kolom 2 baris B.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas standar warna cat pipa fisik di lantai pabrik (ISO 14726/DIN 2403).</p>
-  <h4>Keterkaitan</h4><p>Dipakai langsung pada studi kasus pelacakan skema hidrolik dan pneumatik di Bab 18 dan Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Menandai jalur yang melewati katup tertutup (simbol T) dengan warna merah bertekanan penuh padahal bagian hilirnya terputus dari suplai.</p>
-  </details>
-  <details>
-  <summary><h3>E. Daftar periksa keterhubungan referensi silang multi-lembar</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan tidak ada saluran menggantung atau kode ganda sebelum skema disahkan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menilai kelengkapan dan konsistensi sebuah paket diagram multi-lembar saat serah terima mesin baru.</p>
-  <h4>Poin bahasan</h4><p>Tidak ada panah referensi silang yatim (tanpa pasangan); semua komponen memiliki kode unik; setiap grup punya referensi BOM lengkap; catatan tekanan uji dan jenis fluida tercantum di lembar 1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Audit kelengkapan paket diagram ISO 1219-2 memastikan setiap tautan antarhalaman berpasangan lengkap, setiap simbol terhubung ke satu baris daftar material, dan batas operasi tercatat pada blok catatan umum. (Rujukan: ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi cepat 5 poin: (1) cocokkan daftar isi halaman; (2) uji acak 3 referensi silang halaman; (3) cocokkan acak 3 kode komponen skema ke BOM; (4) cek adanya legenda revisi terbaru; (5) cek apakah instruksi pembuangan energi tersimpan tercantum.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat komisioning mesin baru, audit menemukan satu garis pilot X di lembar 4 mengarah ke panah /2.D9 yang kosong di lembar 2. Cacat gambar segera diperbaiki oleh vendor sebelum berita acara serah terima ditandatangani. Latihan: Jalur P di lembar 1 berakhir pada panah /3.B2. Di mana panah pasangan datangnya? (Jawaban: lembar 3, kolom 2 baris B.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas standar manajemen mutu ISO 9001 di luar dokumentasi teknik fluida.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pedoman peninjauan skema pada Bab 20.</p>
-  <h4>Kesalahan umum</h4><p>Menyetujui dokumen mesin baru hanya berdasarkan tampilan luar yang rapi tanpa menguji pasangan referensi silang antarlembar.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 18: Membaca Skema Pneumatik Industri Aktual</h2></summary>
-<p><strong>Catatan:</strong> Latihan terpandu membaca diagram pneumatik nyata dari suplai FRL hingga rangkaian kendali otomatis dua silinder.</p>
-  <details>
-  <summary><h3>A. Studi skema 1: pengendalian silinder kerja tunggal dan ganda dasar</h3></summary>
-  <p><strong>Catatan:</strong> Membaca skema pneumatik dasar langkah demi langkah dari FRL ke aktuator.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan jalannya udara pada keadaan diam dan aktif untuk silinder tunggal (katup 3/2) dan ganda (katup 5/2).</p>
-  <h4>Poin bahasan</h4><p>Rantai suplai: kompresor → FRL (0Z1) → katup tombol 3/2 NC (1S1) → silinder tunggal pegas (1A1); variasi silinder ganda memakai katup 5/2 (1V1) dan dua one-way flow control (1V2, 1V3).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rangkaian pneumatik dasar ISO 1219 memasangkan unit pengolah udara 0Z1 di sisi bawah dengan katup kontrol arah (3/2 untuk silinder tunggal, 5/2 untuk silinder ganda) guna mengatur suplai dan pembuangan atmosfer secara bergantian. (Rujukan: ISO 1219-2:2012; ISO 5599-1:2001.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pelacakan: (1) posisi diam: port 1 menuju 2 menahan silinder mundur, ruang depan membuang lewat 4 ke 5; (2) tombol ditekan: 1 berpindah ke 4 mendorong silinder maju melewati bola bebas flow control; (3) kecepatan dibatasi oleh cekikan meter-out di sisi buang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada alat penjepit benda kerja bengkel, tombol 1S1 ditekan menggeser katup 5/2 ke posisi aktif. Udara 6 bar mengalir ke cap end, sedangkan udara keluar dari rod end dicekik 1V2 sehingga rahang menjepit lembut tanpa memecahkan benda plastik. Latihan: Pada urutan A+ B+ B- A-, katup batas mana yang memicu B mundur (B-)? (Jawaban: 2S2 di ujung langkah silinder B menuju pilot 12 katup 2V1.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung konsumsi udara bebas dalam NL/menit atau ukuran diameter selang.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan pengetahuan Bab 4, 5, 10, dan 13 secara terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Memasang cekikan meter-in alih-alih meter-out pada silinder pneumatik horizontal sehingga gerak piston tersendat (stick-slip).</p>
-  </details>
-  <details>
-  <summary><h3>B. Studi skema 2: kontrol dua tangan (AND) dan kendali dari dua lokasi (OR)</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan penerapan katup two-pressure dan shuttle valve dalam satu diagram keselamatan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca kombinasi gerbang logika fluida untuk keselamatan operator dan fleksibilitas pengoperasian.</p>
-  <h4>Poin bahasan</h4><p>Two-pressure valve (logika AND) untuk keselamatan dua tangan; shuttle valve (logika OR) untuk menyalakan dari tombol kiri ATAU tombol kanan; pengembalian katup utama 5/2 memakai pilot 12 atau 14.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gerbang logika fluida pada diagram pneumatik dieksekusi langsung menggunakan simbol two-pressure valve (AND) dan shuttle valve (OR) untuk menggabungkan beberapa sinyal katup 3/2 sebelum memasuki port pilot 14 katup utama. (Rujukan: ISO 1219-1:2012; ISO 5599-1:2001.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi kebenaran logika: (1) uji skenario hanya tombol A ditekan; (2) uji hanya tombol B ditekan; (3) uji A dan B ditekan bersamaan; (4) pastikan katup utama 5/2 hanya bergeser saat kondisi syarat terpenuhi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin pengepres label, operator memakai dua tombol 1S1 dan 1S2 yang masuk ke katup AND 1V2 (keduanya wajib ditekan serentak). Di sisi pengembalian, tombol reset darurat 1S3 atau sakelar batas 1S4 masuk lewat shuttle valve OR 1V3 ke port 12. Latihan: Pada urutan A+ B+ B- A-, katup batas mana yang memicu B mundur (B-)? (Jawaban: 2S2 di ujung langkah silinder B menuju pilot 12 katup 2V1.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas sertifikasi sirkuit dua tangan elektronik sesuai ISO 13849.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan langsung simbol Bab 9.C dan 9.D pada kasus nyata.</p>
-  <h4>Kesalahan umum</h4><p>Menyambungkan dua tombol pelepasan ke konektor T langsung sehingga udara keluar melalui port 3 tombol yang tidak ditekan.</p>
-  </details>
-  <details>
-  <summary><h3>C. Studi skema 3: urutan otomatis dua silinder (A+ B+ B- A-)</h3></summary>
-  <p><strong>Catatan:</strong> Menelusuri rangkaian sekuensial murni pneumatik berbasis sakelar batas mekanis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca bagaimana setiap ujung langkah silinder mengaktifkan katup 3/2 pembatas yang memicu gerakan berikutnya.</p>
-  <h4>Poin bahasan</h4><p>Silinder 1A1 (A) dan 2A1 (B); empat sensor batas mekanis (1S1, 1S2, 2S1, 2S2); katup utama bistabil 1V1 dan 2V1; perhatikan roller satu arah (idle return) bila terjadi risiko sinyal bentrok.</p>
-  <h4>Definisi &amp; notasi</h4><p>Skema sekuensial pneumatik menghubungkan sinyal katup pembatas mekanis akhir langkah satu silinder langsung ke port pilot katup memori (5/2 bistabil) silinder berikutnya membentuk siklus tertutup. (Rujukan: ISO 1219-2:2012; Esposito, 2014, Bab 10.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutan pembacaan siklus 4 langkah: (1) posisi awal 1S1 dan 2S1 tertekan; (2) tekan Start → 1S1 mengalir ke 14 pada 1V1 → A maju (A+); (3) ujung A menekan 1S2 → mengalir ke 14 pada 2V1 → B maju (B+); (4) ujung B menekan 2S2 → mengalir ke 12 pada 2V1 → B mundur (B-); (5) pangkal B menekan 2S1 → mengalir ke 12 pada 1V1 → A mundur (A-).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada sistem penanda produk otomatis, silinder A menjepit kotak lalu silinder B turun mencap tanggal kedaluwarsa. Begitu cap selesai naik, B menekan 2S1 yang memerintahkan penjepit A terbuka kembali. Latihan: Pada urutan A+ B+ B- A-, katup batas mana yang memicu B mundur (B-)? (Jawaban: 2S2 di ujung langkah silinder B menuju pilot 12 katup 2V1.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas metode desain kaskade atau pembatalan sinyal permanen (ranah Buku 08).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan diagram langkah Bab 16.E dan roller satu arah Bab 6.B.</p>
-  <h4>Kesalahan umum</h4><p>Lupa memeriksa apakah 1S1 dan 2S1 tetap tertekan sehingga menimbulkan sinyal bentrok (overlapping signal) di kedua sisi pilot katup bistabil.</p>
-  </details>
-  <details>
-  <summary><h3>D. Studi skema 4: penambahan katup tunda waktu (time-delay valve)</h3></summary>
-  <p><strong>Catatan:</strong> Membaca kombinasi throttle, reservoir kecil, dan katup 3/2 sebagai pewaktu pneumatik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi simbol time-delay valve (normal tertutup vs normal terbuka) dalam satu kotak titik-strip.</p>
-  <h4>Poin bahasan</h4><p>One-way flow control mengisi tangki udara mini (volume accumulator) sebelum tekanan mencukupi untuk mendorong pilot katup 3/2; arah cekikan menentukan tunda saat sinyal masuk (ON-delay) atau tunda saat sinyal hilang (OFF-delay).</p>
-  <h4>Definisi &amp; notasi</h4><p>Time-delay valve pneumatik merupakan gabungan tiga simbol di dalam batas garis titik-strip: one-way flow control, tangki akumulator udara mini, dan katup 3/2 pilot-pegas yang baru aktif setelah tekanan tangki mencapai ambang bukaan. (Rujukan: ISO 1219-1:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cara mengenali waktu tunda: (1) cari batas titik-strip berisi cekikan satu arah + kapsul mini + katup 3/2; (2) perhatikan arah bola check valve (bila udara mengisi tangki lewat cekikan = ON-delay; bila terbuang lewat cekikan = OFF-delay).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin penyegel kantong plastik panas, begitu rahang penjepit menekan penuh dan menyentuh 1S2, udara mengalir ke katup tunda waktu 1V5 yang disetel 3 detik sebelum mengirim sinyal mundur ke port 12 agar segel matang sempurna. Latihan: Pada urutan A+ B+ B- A-, katup batas mana yang memicu B mundur (B-)? (Jawaban: 2S2 di ujung langkah silinder B menuju pilot 12 katup 2V1.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung volume tangki mini terhadap waktu tunda eksak.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan pembacaan flow control (Bab 10) dan tangki (Bab 12).</p>
-  <h4>Kesalahan umum</h4><p>Mengira simbol tangki kecil di dalam kotak tunda waktu adalah filter udara atau separator air.</p>
-  </details>
-  <details>
-  <summary><h3>E. Rekonstruksi lapangan: memetakan komponen fisik dari skema pneumatik</h3></summary>
-  <p><strong>Catatan:</strong> Latihan mengubah peta abstrak kertas menjadi daftar pemasangan di panel mesin.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Melakukan verifikasi silang antara skema pneumatik, panjang tubing, dan urutan sambungan fisik port 1–5.</p>
-  <h4>Poin bahasan</h4><p>Checklist rekonstruksi: identifikasi FRL 0Z1 → cabang ke manifold 1V1/2V1 → lacak selang kerja 2 dan 4 ke pangkal/ujung silinder → cek arah flow control dan keberadaan silencer pada port 3/5.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rekonstruksi skema ke fisik membutuhkan pencocokan sistematis kode komponen ISO 1219-2, angka port ISO 5599-1 pada bodi katup, serta verifikasi posisi awal setiap silinder dan sensor sebelum udara suplai dibuka. (Rujukan: ISO 1219-2:2012; ISO 5599-1:2001.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji komisioning aman: (1) putar regulator FRL ke 0 bar; (2) periksa semua sambungan port 1, 2, 4, 3, 5; (3) naikkan tekanan perlahan ke 2 bar dulu untuk mengamati apakah gerak awal sesuai posisi diam skema; (4) baru naikkan ke tekanan kerja 6 bar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat menguji meja pemilah baru, pada tekanan 2 bar silinder 1A1 langsung bergerak maju padahal seharusnya diam di belakang; pemeriksaan menunjukkan selang pada port 2 dan 4 katup 5/2 tertukar pasang. Latihan: Pada urutan A+ B+ B- A-, katup batas mana yang memicu B mundur (B-)? (Jawaban: 2S2 di ujung langkah silinder B menuju pilot 12 katup 2V1.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas standar kebersihan udara ISO 8573-1.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan latihan setara untuk dunia hidrolik pada Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Langsung membuka penuh keran suplai 8 bar saat uji coba perdana tanpa memverifikasi kesesuaian sambungan port di tekanan rendah.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 19: Membaca Skema Hidrolik Industri Aktual</h2></summary>
-<p><strong>Catatan:</strong> Membedah diagram hidrolik nyata bertekanan tinggi: HPU lengkap, sirkuit beban vertikal, pompa ganda hi-lo, dan pelacakan gangguan.</p>
-  <details>
-  <summary><h3>A. Studi skema 1: unit tenaga hidrolik (HPU) dan pengamanan dasarnya</h3></summary>
-  <p><strong>Catatan:</strong> Membaca blok daya hidrolik dari tangki hingga titik keluar P dan masuk T.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi pompa, motor listrik, kopling, filter isap/tekan/balik, katup relief utama, pendingin, dan manometer.</p>
-  <h4>Poin bahasan</h4><p>Tangki ber-breather → katup isolasi isap terbuka → filter kasar/strainer → pompa (segitiga hitam keluar) → kopling poros ke motor listrik M → check valve pemisah → katup relief utama (bercabang ke T) → filter tekan → keluaran P; jalur balik T melewati cooler dan filter balik ber-bypass ke tangki.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diagram HPU standar ISO 1219-2 merangkai seluruh elemen pembangkitan, perlindungan tekanan maksimum, penyaringan, dan pendinginan dalam grup 0 dengan satu batas garis titik-strip apabila terpasang pada satu rangka skid tunggal. (Rujukan: ISO 1219-2:2012; ISO 4413:2010.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan HPU dari skema: (1) pastikan katup relief terhubung langsung di sisi keluar pompa tanpa dihalangi katup isolasi di antaranya; (2) periksa rasio bypass filter balik; (3) lacak jalur pendingin agar tidak menahan tekanan tinggi berlebihan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah HPU mesin injeksi 180 bar memakai pompa piston variabel, relief keselamatan 210 bar sebagai pengaman akhir, cooler udara-oli pada jalur balik T, dan sakelar level oli minimum yang mematikan motor jika tangki bocor parah. Latihan: Titik uji M1 menunjukkan 0 bar saat motor berputar normal. Apa dua pemeriksaan awal tercepat? (Jawaban: periksa katup relief macet terbuka dan kopling/saluran isap pompa.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas ukuran daya kW motor listrik atau perhitungan kapasitas pendingin (ranah Buku 03 dan Buku 04).</p>
-  <h4>Keterkaitan</h4><p>Menjadi penghubung langsung dengan seluruh pembahasan komponen HPU pada Buku 04.</p>
-  <h4>Kesalahan umum</h4><p>Memasang katup isolasi di antara pompa dan katup relief sehingga bila tertutup pompa dapat menghancurkan dirinya sendiri atau memecahkan pipa.</p>
-  </details>
-  <details>
-  <summary><h3>B. Studi skema 2: sirkuit beban vertikal (counterbalance &amp; PO check valve)</h3></summary>
-  <p><strong>Catatan:</strong> Membaca pengaman ganda yang mencegah beban berat jatuh bebas saat listrik padam atau selang pecah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerangkan fungsi check valve terpilot dan counterbalance valve pada lengan angkat vertikal.</p>
-  <h4>Poin bahasan</h4><p>Katup 4/3 tandem/float center di sisi bawah; sepasang atau satu PO check valve tepat di port silinder untuk penguncian anti-bocor; counterbalance valve ber-check valve bypass untuk pengereman halus saat beban turun.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rangkaian penahan beban vertikal menggabungkan katup pengunci (PO check valve) atau katup penyeimbang (counterbalance valve) sedekat mungkin dengan port silinder agar selang menuju katup utama yang pecah tidak menjatuhkan beban. (Rujukan: ISO 1219-2:2012; Esposito, 2014, Bab 9.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah melacak langkah turun aman: (1) periksa tekanan pilot yang diambil dari sisi seberang (rod end atau cap end); (2) pastikan beban tidak turun bebas karena harus melewati cekikan counterbalance yang dikontrol tekanan lawan; (3) periksa jalur drainase internal/eksternal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada dongkrak gunting (scissor lift) meja kerja 5 ton, port bawah silinder terpasang counterbalance valve 150 bar yang dibaut langsung ke blok silinder; bila selang pecah di lantai, katup tetap menutup rapat menahan meja di udara. Latihan: Titik uji M1 menunjukkan 0 bar saat motor berputar normal. Apa dua pemeriksaan awal tercepat? (Jawaban: periksa katup relief macet terbuka dan kopling/saluran isap pompa.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung perbandingan area pilot terhadap beban maksimum.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan pengetahuan Bab 7, 8.E, dan 9.B secara simultan.</p>
-  <h4>Kesalahan umum</h4><p>Menaruh katup counterbalance atau PO check valve di dekat panel HPU bukan menempel langsung pada silinder, sehingga pecahnya selang tetap menjatuhkan beban.</p>
-  </details>
-  <details>
-  <summary><h3>C. Studi skema 3: sirkuit pompa ganda (hi-lo) untuk mesin press</h3></summary>
-  <p><strong>Catatan:</strong> Membaca cara menghemat daya listrik dengan menggabungkan pompa debit besar dan pompa tekanan tinggi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi katup unloading, check valve pemisah, dan katup relief pada sistem press dua tahap.</p>
-  <h4>Poin bahasan</h4><p>Dua pompa pada satu poros motor listrik: pompa debit besar (tekanan rendah, misalnya 40 L/menit) + pompa debit kecil (tekanan tinggi, misalnya 10 L/menit); unloading valve membuang pompa besar ke tangki saat tekanan kerja naik melewati batas rendah; check valve mencegah aliran balik tekanan tinggi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rangkaian pompa ganda (high-low circuit) menggunakan satu check valve pemisah dan satu katup unloading berpilot jarak jauh sehingga kedua pompa bergabung saat langkah cepat tanpa beban, lalu hanya pompa kecil yang bekerja saat fase pengepresan tekanan tinggi. (Rujukan: ISO 1219-2:2012; Esposito, 2014, Bab 9.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek transisi hi-lo: (1) fase gerak cepat: tekanan masih di bawah setelan unloading (misal 35 bar) → debit total = 40 + 10 = 50 L/menit; (2) fase tekan: beban naik di atas 35 bar → pilot membuka unloading → pompa besar bebas ke tangki → pompa kecil menekan sampai 180 bar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mesin pemecah batu hidrolik memakai sistem hi-lo dengan motor listrik hanya 5,5 kW. Saat pisau turun mendekati kayu, gerakan sangat cepat (50 L/menit), dan saat membelah keras, tekanan melonjak ke 180 bar dengan daya motor tetap aman. Latihan: Titik uji M1 menunjukkan 0 bar saat motor berputar normal. Apa dua pemeriksaan awal tercepat? (Jawaban: periksa katup relief macet terbuka dan kopling/saluran isap pompa.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung kebutuhan daya puncak per fasa (ranah Buku 08).</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan simbol Bab 8.D (unloading), Bab 9.A (check valve), dan Bab 3 (pompa ganda).</p>
-  <h4>Kesalahan umum</h4><p>Melupakan check valve di antara jalur pompa besar dan pompa kecil sehingga saat unloading terbuka, kedua pompa langsung membuang ke tangki.</p>
-  </details>
-  <details>
-  <summary><h3>D. Studi skema 4: pelacakan gangguan (troubleshooting) menggunakan diagram</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah skema menjadi peta pencarian kerusakan paling logis tanpa membongkar acak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Melakukan isolasi masalah tekanan nol, gerakan lambat, atau kebocoran internal hanya dengan mengikuti skema dan test point.</p>
-  <h4>Poin bahasan</h4><p>Alur diagnosis: cek tekanan pompa di M1 → bandingkan dengan tekanan beban M2 → periksa suhu saluran balik/drainase (saluran panas menandakan oli bocor melintasi relief atau spul) → uji sinyal pilot X/solenoid.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diagram rangkaian hidrolik yang akurat adalah alat diagnosis utama untuk mengisolasi gangguan tekanan, aliran, maupun kebocoran internal dengan membandingkan nilai pembacaan titik uji M1, M2 terhadap jalur aliran aktif di skema. (Rujukan: ISO 1219-2:2012; Esposito, 2014, Bab 4.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur 4 langkah melacak silinder tidak bertenaga: (1) baca manometer pompa saat perintah maju (jika 0 bar, periksa motor, kopling, isap, atau relief macet terbuka); (2) bila tekanan penuh tetapi silinder diam, cek apakah ada saluran balik panas (indikasi bocoran piston seal); (3) periksa apakah pilot membuka katup penahan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Silinder tekan utama hanya mampu mencapai 60 bar padahal relief disetel 160 bar. Dengan membaca skema, teknisi menyentuh jalur buang katup unloading dan menemukannya panas membara—menunjukkan katup unloading macet sebagian terbuka. Latihan: Titik uji M1 menunjukkan 0 bar saat motor berputar normal. Apa dua pemeriksaan awal tercepat? (Jawaban: periksa katup relief macet terbuka dan kopling/saluran isap pompa.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas analisis spektrometri oli atau partikel aus (ranah Buku 07).</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan seluruh konvensi penomoran titik uji M (Bab 14.D) dan pewarnaan alur (Bab 17.D).</p>
-  <h4>Kesalahan umum</h4><p>Langsung menaikkan sekrup setelan katup relief saat tekanan turun tanpa melacak titik kebocoran di skema, berisiko memecahkan komponen saat hambatan hilang.</p>
-  </details>
-  <details>
-  <summary><h3>E. Rekonstruksi penuh: menyusun daftar komponen dari skema hidrolik pabrik</h3></summary>
-  <p><strong>Catatan:</strong> Langkah terakhir memastikan semua simbol dapat diwujudkan menjadi instalasi aman dan lengkap.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merekapitulasi seluruh kebutuhan komponen, port sambungan, dan catatan keselamatan dari satu lembar skema hidrolik.</p>
-  <h4>Poin bahasan</h4><p>Pisahkan komponen per grup (0, 1, 2); verifikasi tekanan kerja maksimal setiap cabang; pastikan seluruh port drainase Y/L memiliki pipa balik tersendiri; tandai kelengkapan isolasi energi tersimpan (akumulator).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rekonstruksi lengkap skema hidrolik ke instalasi fisik menuntut pemeriksaan silang antara daftar simbol grafis, nomor port ISO 9461, tabel spesifikasi BOM, serta aturan keselamatan tekanan dan energi tersimpan ISO 4413:2010. (Rujukan: ISO 1219-2:2012; ISO 4413:2010.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Audit pra-perakitan 4 cek: (1) cek semua pompa punya proteksi relief langsung; (2) cek rating tekanan pipa/selang melebihi setelan relief; (3) cek setiap katup draining Y/L terpisah ke tangki; (4) cek adanya titik uji M di titik kritis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebelum memesan material untuk proyek press kecil, insinyur merekonstruksi 18 item dari skema menjadi daftar pembelian BOM lengkap beserta panjang selang berflensa SAE, ukuran subplate Cetop 3, dan setelan relief 160 bar. Latihan: Titik uji M1 menunjukkan 0 bar saat motor berputar normal. Apa dua pemeriksaan awal tercepat? (Jawaban: periksa katup relief macet terbuka dan kopling/saluran isap pompa.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kalkulasi penurunan tekanan friksi Darcy-Weisbach di pipa.</p>
-  <h4>Keterkaitan</h4><p>Menjadi penutup aplikasi praktis sebelum masuk ke standar mutu dan pembaruan dokumen di Bab 20.</p>
-  <h4>Kesalahan umum</h4><p>Memesan pipa hidrolik hanya berdasarkan ukuran diameter nominal port katup tanpa memeriksa rating tekanan kerja maksimumnya.</p>
-  </details>
-  <details>
-  <summary><h3>F. Studi skema 5: katup relief berventilasi (vented relief) dan kontrol start-unloaded</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah motor listrik pompa berbeban penuh saat dinyalakan di pagi hari.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca fungsi port vent pada katup relief pilot-operated yang dihubungkan ke katup 2/2 kecil menuju tangki.</p>
-  <h4>Poin bahasan</h4><p>Katup relief utama pilot-operated mempunyai port vent (V); ketika katup solenoid 2/2 NO (bypass start) terbuka menuju tangki, tekanan di ruang pegas relief jatuh menjadi hampir nol sehingga pompa berputar tanpa beban pada tekanan sekitar 2 hingga 5 bar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Fitur venting pada katup relief pilot-operated mengizinkan pembuangan beban pompa secara elektrik menggunakan katup arah mini 2/2 atau 3/2 berdebit sangat kecil karena hanya mengalirkan arus pilot dari ruang pegas katup utama. (Rujukan: ISO 1219-1:2012; Esposito, 2014, Bab 9.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembacaan start-unloaded: (1) pastikan apakah pompa fixed-displacement terhubung ke relief berport vent; (2) saat motor listrik baru menyala (koil 2/2 mati/NO), oli utama mengalir bebas melewati relief utama ke tangki; (3) setelah motor mencapai putaran penuh, koil 2/2 aktif menutup port vent sehingga tekanan sistem naik ke setelan kerja.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada unit HPU 37 kW pompa tetap 120 L/menit, katup 2/2 NG06 mini pada port vent membongkar beban pompa saat start delta-star sehingga arus lonjakan awal motor listrik turun drastis dan keausan kopling berkurang. Latihan: Titik uji M1 menunjukkan 0 bar saat motor berputar normal. Apa dua pemeriksaan awal tercepat? (Jawaban: periksa katup relief macet terbuka dan kopling/saluran isap pompa.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas rangkaian listrik timer star-delta pada panel motor.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan simbol katup tekanan Bab 8.A dengan praktik proteksi motor pompa pada Buku 03 dan Buku 04.</p>
-  <h4>Kesalahan umum</h4><p>Menyumbat port vent relief dengan penutup ulir buntu pada mesin yang seharusnya memakai mode start tanpa beban.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 20: Audit Kualitas Diagram, Kesalahan Umum, dan Pembaruan As-Built</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup yang merangkum daftar periksa audit skema profesional, jebakan pembacaan paling sering terjadi, dan tata cara menjaga diagram tetap akurat selama umur mesin.</p>
-  <details>
-  <summary><h3>A. Sepuluh kesalahan fatal dalam menggambar atau membaca simbol ISO 1219</h3></summary>
-  <p><strong>Catatan:</strong> Daftar jebakan paling sering memicu salah rakit, kerusakan komponen, atau kecelakaan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendeteksi dan menghindari kesalahan interpretasi simbol paling umum di bengkel maupun di meja desain.</p>
-  <h4>Poin bahasan</h4><p>Salah arah segitiga pompa/motor; tertukar segitiga hitam vs putih; melupakan titik sambung X; membaca kotak katup tidak di posisi awal; tertukar relief vs reducing; melupakan drainase eksternal Y/L; salah arah check valve; salah arah flow control meter-in/out; menganggap akumulator tanpa energi; mengabaikan revisi dokumen.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sepuluh kesalahan pembacaan simbol ISO 1219 mayoritas bersumber dari ketidaktelitian membedakan arah orientasi segitiga/panah, mengabaikan pola garis putus-putus pilot/drainase, dan tidak memeriksa kotak posisi istirahat. (Rujukan: ISO 1219-1:2012; ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan kilat: (1) periksa semua segitiga energi; (2) periksa semua persimpangan X; (3) periksa semua drainase eksternal pada reducing, sequence, dan motor; (4) konfirmasi ulang simbol akumulator dan penandaan keselamatan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada sebuah proyek retrofit, teknisi mengganti katup relief dengan katup reducing karena keduanya sama-sama kotak tunggal berpegas miring. Akibatnya seluruh tekanan balik cabang melesat tak terkendali hingga merusak manometer. Latihan: Mengapa skema vektor PDF asli wajib diprioritaskan dibanding foto JPEG saat mengaudit persimpangan garis? (Jawaban: kompresi foto dapat menghilangkan titik sambung X dan menyamarkan garis putus-putus pilot.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kesalahan perhitungan mekanis atau termodinamika fluida.</p>
-  <h4>Keterkaitan</h4><p>Merangkum seluruh kesalahan umum yang tersebar di Bab 1 hingga Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Hanya memeriksa bentuk luar simbol tanpa memperhatikan isi panah dalam, asal garis pilot, dan warna segitiga.</p>
-  </details>
-  <details>
-  <summary><h3>B. Audit keselamatan bertekanan (ISO 4413) dan kesiapan rilis manufaktur</h3></summary>
-  <p><strong>Catatan:</strong> Daftar periksa terstruktur bagi insinyur peninjau sebelum dokumen dirilis ke produksi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Melakukan verifikasi menyeluruh sebuah diagram rangkaian daya fluida sebelum diunduh untuk perakitan atau pembelian.</p>
-  <h4>Poin bahasan</h4><p>Pemeriksaan blok judul dan revisi; verifikasi pemenuhan batas standar (ISO 1219-1:2012+Amd 1, ISO 1219-2:2012); pencocokan 1-ke-1 kode skema ke BOM; verifikasi referensi silang halaman dan listrik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Audit rilis manufaktur berdasarkan ISO 4413:2010 memverifikasi kesiapan produksi secara menyeluruh: perlindungan tekanan lebih tanpa isolasi hulu, blok buang energi tersimpan akumulator, rating tekanan selang, serta kesesuaian label fisik mesin. (Rujukan: ISO 4413:2010; ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah audit 5 tahap: (1) cek metadata blok judul; (2) cek konsistensi simbol dan gaya garis; (3) lacak jalur aliran daya utama dari bawah ke atas; (4) verifikasi setiap perlindungan tekanan dan drainase; (5) cocokkan sampel acak ke BOM.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebelum merilis gambar mesin press seri baru, engineer senior menolak cetak biru karena menemukan tiga katup solenoid tidak memiliki kode referensi silang menuju lembar kelistrikan dan tidak ada batas tekanan uji tertulis. Latihan: Mengapa skema vektor PDF asli wajib diprioritaskan dibanding foto JPEG saat mengaudit persimpangan garis? (Jawaban: kompresi foto dapat menghilangkan titik sambung X dan menyamarkan garis putus-putus pilot.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas alur persetujuan manajemen ERP perusahaan.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan pembahasan daftar periksa integritas Bab 17.E.</p>
-  <h4>Kesalahan umum</h4><p>Melewati pemeriksaan gambar saat tenggat ketat dengan asumsi teknisi di lapangan akan 'menyesuaikan sendiri' saat merakit.</p>
-  </details>
-  <details>
-  <summary><h3>C. Mengelola perubahan lapangan dan pembaruan dokumen as-built (redlining)</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga agar kertas di lemari dokumentasi selalu cocok dengan mesin nyata.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan alur pencatatan modifikasi (redline) dari bengkel kembali ke file induk CAD.</p>
-  <h4>Poin bahasan</h4><p>Tanda merah (redline) untuk setiap perubahan fisik di mesin (penambahan katup, perubahan tekanan setel, perubahan nomor selang); pencatatan tanggal, alasan, dan nama teknisi; pembaruan resmi ke revisi berikutnya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dokumentasi as-built adalah versi akhir diagram rangkaian ISO 1219-2 yang mencerminkan kondisi terpasang nyata di lantai pabrik setelah seluruh modifikasi komisioning dan perbaikan disahkan secara tertulis. (Rujukan: ISO 1219-2:2012; ISO 4413:2010.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur redline disiplin: (1) cetak salinan kerja diagram terbaru; (2) bila dilakukan perubahan di mesin, segera coret komponen lama dan gambar perubahan dengan pena merah disertai inisial dan tanggal; (3) serahkan ke bagian teknik untuk diperbarui di CAD dan dicetak ulang sebagai revisi baru.</p>
-  <h4>Contoh &amp; latihan</h4><p>Setelah komisioning, setelan relief valve dinaikkan dari 140 bar menjadi 155 bar dan ditambahkan satu katup throttle pada silinder kedua. Keduanya langsung dicatat pena merah di lembar cetak mesin dan diperbarui menjadi Revisi B dua hari kemudian. Latihan: Mengapa skema vektor PDF asli wajib diprioritaskan dibanding foto JPEG saat mengaudit persimpangan garis? (Jawaban: kompresi foto dapat menghilangkan titik sambung X dan menyamarkan garis putus-putus pilot.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perangkat lunak manajemen siklus hidup produk (PLM).</p>
-  <h4>Keterkaitan</h4><p>Menutup siklus hidup dokumen teknik yang dimulai sejak Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan modifikasi darurat berjalan bertahun-tahun tanpa dicatat sehingga saat insiden atau pergantian teknisi tidak ada yang tahu keadaan asli rangkaian.</p>
-  </details>
-  <details>
-  <summary><h3>D. Perbedaan tampilan skema CAD modern versus skema cetak klasik</h3></summary>
-  <p><strong>Catatan:</strong> Menyesuaikan pembacaan di layar tablet, SVG interaktif, dan PDF berskala tinggi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghindari kesalahan baca akibat hilangnya ketebalan garis, resolusi rendah, atau pengalihan font simbol.</p>
-  <h4>Poin bahasan</h4><p>Penggunaan format vektor (PDF/SVG/DXF) alih-alih foto buram JPEG; pemeriksaan ketebalan garis putus-putus saat diperkecil di layar ponsel; legenda warna khusus untuk antarmuka SCADA/HMI digital.</p>
-  <h4>Definisi &amp; notasi</h4><p>Meskipun simbol grafis ISO 1219-1:2012 dirancang kompatibel untuk pemrosesan data dan CAD vektor, kehilangan resolusi pada berkas pindaian bitmap sering menyamarkan titik sambung persimpangan dan celah garis putus-putus. (Rujukan: ISO 1219-1:2012+Amd 1:2016.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pencegahan saat membaca skema digital: (1) selalu perbesar (zoom in) persimpangan X untuk membedakan titik sambung dari bercak debu pindaian; (2) prioritaskan dokumen vektor PDF asli; (3) pastikan kode simbol khusus dari pustaka CAD vendor disertai legenda.</p>
-  <h4>Contoh &amp; latihan</h4><p>Teknisi lapangan yang memotret diagram cetak memakai ponsel hampir salah mengira saluran pilot putus-putus sebagai garis lurus utuh akibat buramnya kompresi JPEG; masalah terselesaikan saat file vektor PDF asli dibuka di tablet. Latihan: Mengapa skema vektor PDF asli wajib diprioritaskan dibanding foto JPEG saat mengaudit persimpangan garis? (Jawaban: kompresi foto dapat menghilangkan titik sambung X dan menyamarkan garis putus-putus pilot.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pelatihan penggunaan perangkat lunak CAD hidrolik komersial tertentu.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan aturan grafis konvensional Bab 1 dengan praktik pembacaan digital modern.</p>
-  <h4>Kesalahan umum</h4><p>Mengandalkan hasil fotokopi ulang berkali-kali yang menghilangkan titik sambung hitam kecil dan mengubah garis putus-putus menjadi terlihat utuh.</p>
-  </details>
-  <details>
-  <summary><h3>E. Peta langkah lanjutan setelah menguasai bahasa ISO 1219</h3></summary>
-  <p><strong>Catatan:</strong> Jembatan menuju buku-buku lanjutan di rumpun Hidrolik, Pneumatik, dan Daya Fluida.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan jalur pembelajaran berikutnya sesuai spesialisasi desain komponen, sistem kendali, atau pemeliharaan.</p>
-  <h4>Poin bahasan</h4><p>Pemahaman simbol → ke unit pompa (Buku 03) → unit tenaga/HPU (Buku 04) → katup rinci (Buku 05) → aktuator (Buku 06) → fluida &amp; kontaminasi (Buku 07) → desain rangkaian hidrolik (Buku 08) &amp; pneumatik (Buku 10).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penguasaan literasi simbol grafis ISO 1219 menjadi prasyarat lintas topik di seluruh rumpun Hidrolik, Pneumatik, dan Daya Fluida agar pembaca dapat mempelajari perhitungan pompa, katup, aktuator, dan perancangan rangkaian secara utuh. (Rujukan: ISO 1219-1:2012; ISO 1219-2:2012.)</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rencana belajar praktis: (1) cetak ringkasan simbol utama dan peta port 1–5 vs P–T–A–B; (2) latihan membaca minimal 1 diagram mesin nyata per minggu; (3) lanjutkan ke Buku 03 (Pompa) dan Buku 04 (Unit Tenaga Hidrolik).</p>
-  <h4>Contoh &amp; latihan</h4><p>Seorang teknisi baru yang menuntaskan 20 bab buku ini kini mampu membaca cetak biru 5 lembar mesin cetak plastik pabrik, menemukan kode port Y drainase, serta mendiskusikan perubahan rangkaian bersama insinyur perancang dengan bahasa yang sama. Latihan: Mengapa skema vektor PDF asli wajib diprioritaskan dibanding foto JPEG saat mengaudit persimpangan garis? (Jawaban: kompresi foto dapat menghilangkan titik sambung X dan menyamarkan garis putus-putus pilot.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak menggantikan perhitungan numerik desain rangkaian atau analisis fluida mendalam pada buku-buku berikutnya.</p>
-  <h4>Keterkaitan</h4><p>Menjadi penutup strategis yang menghubungkan Buku 02 dengan Buku 01, 03, 04, 05, 06, 07, 08, dan 10.</p>
-  <h4>Kesalahan umum</h4><p>Berhenti sekadar menghafal bentuk simbol tanpa pernah melatih pembacaan diagram sistem lengkap yang melibatkan koordinasi multi-aktuator.</p>
-  </details>
-</details>
