@@ -918,7 +918,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Untuk lengan 2R planar L1 = 1 m, L2 = 0,8 m pada q0 = (pi/4, pi/3), hitung kolom pertama posisi p(q + h e_1) dan p(q - h e_1) dengan h = 1e-4 rad. Kunci jawaban: J_v1_ana = (-L1 sin(q1) - L2 sin(q1+q2), L1 cos(q1) + L2 cos(q1+q2))^T = (-1,4803, 0,5000)^T m/rad. Dengan beda hingga pusat h = 1e-4 rad, hasil numerik cocok hingga lebih dari 8 digit signifikan (galat orde h^2 sekitar 1e-8).</p>
+  <p>Latihan: Untuk lengan 2R planar L1 = 1 m, L2 = 0,8 m pada q0 = (pi/4, pi/3), hitung kolom pertama posisi p(q + h e_1) dan p(q - h e_1) dengan h = 1e-4 rad. Kunci jawaban: J_v1_ana = (-L1 sin(q1) - L2 sin(q1+q2), L1 cos(q1) + L2 cos(q1+q2))^T = (-1,4798, 0,5001)^T m/rad. Dengan beda hingga pusat h = 1e-4 rad, hasil numerik cocok hingga lebih dari 8 digit signifikan (galat orde h^2 sekitar 1e-8).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas verifikasi numerik terhadap model kinematika maju nominal; tidak membahas identifikasi parameter kalibrasi robot dari data sensor.</p>
@@ -1074,34 +1074,42 @@
   </details>
 
   <details>
-  <summary><h3>E. Daftar periksa validasi Jacobian geometris</h3></summary>
+  <summary><h3>E. Daftar periksa validasi geometris Jacobian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memverifikasi hasil Jacobian geometris menggunakan turunan numerik beda hingga (Lynch &amp; Park, 2017, Bab 5).</p>
+  <p>Memvalidasi matriks Jacobian geometris melalui uji konsistensi fisis sumbu sendi, kesimetrian geometris, dan titik acuan nol tanpa mengulang prosedur beda hingga numerik pada Bab 5.F (Craig, 2022, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bandingkan kolom J dengan (f(q + h*e_j) - f(q)) / h</li>
-    <li>Pilih langkah kecil h sekitar 10^(-6)</li>
-    <li>Pastikan seluruh selisih dekat nol</li>
+    <li>Uji arah vektor kecepatan sudut omega terhadap aturan tangan kanan pada setiap sumbu z sendi.</li>
+    <li>Uji ortogonalitas kolom posisi J_vi terhadap sumbu z_i dan vektor lengan r_i.</li>
+    <li>Uji konsistensi kasus degenerat ketika sendi diperpanjang penuh atau berada tepat di atas sumbu basis.</li>
+    <li>Uji satuan setiap kolom (m/rad untuk revolut posisi, rad/rad untuk rotasi, m/m untuk prismatik).</li>
+    <li>Rujukan silang ke prosedur beda hingga numerik Bab 5.F untuk pengujian otomatis di kode.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Verifikasi numerik beda hingga adalah cara paling cepat dan ampuh untuk mendeteksi kesalahan tanda atau indeks pada matriks Jacobian sebelum dimasukkan ke program kendali.</p>
+  <p>Audit geometris adalah serangkaian pemeriksaan tanda, arah, dan skala berbasis diagram mekanik untuk menangkap kesalahan penulisan kolom Jacobian secara cepat sebelum masuk ke perangkat lunak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Lakukan uji beda hingga pada satu titik acak (hindari titik 0 atau 90 derajat yang kebetulan menyembunyikan salah tanda).</p>
+  <p>Syarat ortogonalitas sendi revolut: (J_vi)^T z_{i-1} = 0 dan (J_vi)^T (p_e - o_{i-1}) = 0. Syarat magnitudo: ||J_vi|| = ||z_{i-1} x (p_e - o_{i-1})||.</p>
+  <ul>
+    <li>Gambar kerangka DH dan sumbu putar z_{i-1} di kertas untuk satu konfigurasi sederhana (sudut 0 atau 90 derajat).</li>
+    <li>Periksa tanda kecepatan ujung efektor berdasarkan aturan tangan kanan bila hanya satu sendi i diputar positif.</li>
+    <li>Verifikasi produk titik J_vi dengan sumbu z_{i-1} dan vektor lengan r_i sama dengan nol.</li>
+    <li>Lanjutkan ke uji numerik otomatis dengan merujuk ke prosedur beda hingga pusat di Bab 5.F.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada titik uji acak q<sub>1</sub> = 0,37 rad, q<sub>2</sub> = 1,12 rad, bila kolom linier geometris memberi [-0,92, 0,54] dan beda hingga memberi [-0,9200, 0,5400], berarti rumus terverifikasi benar. Latihan: mengapa titik uji &theta; = 0 kurang baik untuk mendeteksi salah tanda sinus? (Kunci: karena sin(0) = -sin(0) = 0.)</p>
+  <p>Latihan: Untuk lengan 2R planar L1 = 1 m, L2 = 1 m pada posisi lurus q1 = 0, q2 = 0 (p_e = (2, 0, 0)^T m), periksa apakah kolom pertama J_v1 = (0, 2, 0)^T m/rad lolos uji ortogonalitas terhadap z_0 = (0, 0, 1)^T dan r_1 = (2, 0, 0)^T m. Kunci jawaban: J_v1^T z_0 = 0 dan J_v1^T r_1 = 0; magnitudo ||J_v1|| = 2 m/rad tepat sama dengan jangkauan lengan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Praktik verifikasi rekayasa wajib bagi matriks Jacobian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah bug kendali pada simulasi maupun robot fisik.</p>
+  <p>Melengkapi rangkaian konstruksi geometris Bab 6 dan berpasangan dengan verifikasi numerik beda hingga pada Bab 5.F.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menguji rumus Jacobian hanya pada sudut istimewa 0 atau 180 derajat.</p>
@@ -2275,7 +2283,7 @@
   <p>Periksa syarat dua elemen diagonal <strong>JJ<sup>T</sup></strong> sama dan elemen luar diagonal nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika L<sub>1</sub> = &radic;2 m dan L<sub>2</sub> = 1 m pada &theta;<sub>2</sub> = 135&deg; (cos&theta;<sub>2</sub> = -1/&radic;2): elemen luar diagonal <strong>JJ<sup>T</sup></strong> menjadi nol sehingga kedua jari-jari sama besar (&kappa; = 1,0). Latihan: dapatkah lengan 2R sama panjang (L<sub>1</sub> = L<sub>2</sub>) mencapai &kappa; = 1 tepat pada sudut &theta;<sub>2</sub>? (Kunci: tidak, untuk L<sub>1</sub> = L<sub>2</sub> nilai minimum &kappa; adalah 1 + &radic;2 &approx; 2,414.)</p>
+  <p>Jika L<sub>1</sub> = &radic;2 m dan L<sub>2</sub> = 1 m pada &theta;<sub>2</sub> = 135&deg; (cos&theta;<sub>2</sub> = -1/&radic;2): elemen luar diagonal <strong>JJ<sup>T</sup></strong> menjadi nol sehingga kedua jari-jari sama besar (&kappa; = 1,0). Latihan: dapatkah lengan 2R sama panjang (L<sub>1</sub> = L<sub>2</sub>) mencapai &kappa; = 1 tepat pada sudut &theta;<sub>2</sub>? (Kunci: tidak, untuk L<sub>1</sub> = L<sub>2</sub> nilai minimum &kappa; adalah 1 + &radic;2 &approx; 1,618 (terjadi pada cos(theta_2) = -2/3 atau theta_2 ≈ 131,8 derajat).)</p>
 
   <h4>Batas Cakupan</h4>
   <p>Contoh klasik perancangan dimensi lengan untuk ketangkasan.</p>
