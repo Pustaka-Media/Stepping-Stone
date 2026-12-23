@@ -1151,7 +1151,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji cepat SISO: periksa faktorisasi G(s) untuk melihat apakah ada akar sama pada sisi masukan dan sistem dinamika.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sistem massa-pegas berpasangan bila gaya bekerja tepat di titik simpul (node) suatu mode getar; mode tersebut tidak tereksitasi sehingga secara aljabar terjadi pembatalan pole-zero dan rank C_o turun. Latihan: kaitkan contoh ini dengan uji PBH Bab 8A.</p>
+  <p>Contoh: tinjau sistem SISO berdimensi 2 dengan A = diag(−2, −5), B = [0, 1]^T, dan C = [1, 1] yang mewakili gaya pada titik simpul (node) mode pertama λ_1 = −2. Fungsi alihnya mengalami pembatalan pole-zero: G(s) = C(sI − A)^(−1)B = 1/(s + 5) = (s + 2)/[(s + 2)(s + 5)]. Matriks keterkendalian C_o = [B, AB] = [[0, 0], [1, −5]] memiliki det(C_o) = 0 sehingga rank(C_o) = 1 &lt; 2 (mode s = −2 tidak terkendali). Latihan: verifikasi hilangnya rank menggunakan uji PBH [A − λI, B] pada λ = −2 dan λ = −5 serta periksa apakah realisasi G(s) = 1/(s + 5) minimal.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas coprime factorization matriks MIMO.</p>
   <h4>Keterkaitan</h4>
@@ -1207,7 +1207,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur desain: (1) petakan bentuk ragam mode dominan; (2) tempatkan aktuator di dekat antinode (amplitudo maksimum); (3) hitung σ_min(W_c) untuk membandingkan konfigurasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada balok lentur kantilever, aktuator piezoelektrik di pangkal (regangan maksimum) memberikan σ_min(W_c) jauh lebih besar daripada di ujung bebas (regangan mendekati nol). Latihan: bandingkan dua posisi gaya pada model 2-DOF.</p>
+  <p>Contoh: modelkan dua mode lentur balok kantilever sebagai A = diag(−1, −2) dengan dua kandidat penempatan aktuator: dekat ujung bebas (regangan mode 1 kecil) B_1 = [0,1; 1]^T dan dekat pangkal (regangan maksimum) B_2 = [1; 1]^T. Dari persamaan Lyapunov AW_c + W_cA^T + BB^T = 0 diperoleh W_c1 = [[0,005; 0,0333], [0,0333; 0,25]] dengan σ_min(W_c1) ≈ 5,46×10^(−4), sedangkan W_c2 = [[0,5; 0,3333], [0,3333; 0,25]] dengan σ_min(W_c2) ≈ 1,90×10^(−2). Penempatan B_2 memperbesar σ_min(W_c) sebesar 34,8 kali sehingga kebutuhan energi kontrol pada arah mode terlemah turun drastis. Latihan: hitung perbandingan σ_min(W_c) jika B_3 = [0,5; 1]^T.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada prinsip keterkendalian linear, bukan desain mekanis aktuator fisik.</p>
   <h4>Keterkaitan</h4>
@@ -1242,7 +1242,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk uji dasar: jika y_zi(t) ≡ 0 pada [0, t_1] selalu memaksa x(0) = 0, maka sistem sepenuhnya teramati.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pegas-massa tanpa redaman yang hanya diukur posisinya y = x_1. Karena x_2 = y', turunan pertama sinyal posisi sudah menentukan kecepatan secara unik → sistem teramati. Latihan: analisis jika sensor hanya mengukur kecepatan y = x_2 pada sistem massa-pegas tanpa pegas (m·y'' = u).</p>
+  <p>Contoh: pegas-massa tanpa redaman dengan m = 1 kg, k = 4 N/m (ω_n = 2 rad/s), keadaan x = [x_1, x_2]^T = [posisi, kecepatan]^T, A = [[0, 1], [−4, 0]], dan sensor posisi y = C x = [1, 0]x = x_1. Respons tanpa masukan (u ≡ 0) adalah y_zi(t) = x_1(0)cos(2t) + [x_2(0)/2]sin(2t). Jika y_zi(t) ≡ 0 untuk semua t ∈ [0, T], maka evaluasi pada t = 0 memberi x_1(0) = 0 dan turunan pada t = 0 memberi y'_zi(0) = x_2(0) = 0; matriks keteramatan O_b = [[1, 0], [0, 1]] ber-rank 2 (penuh), sehingga sistem teramati sempurna. Latihan: ulangi analisis untuk sistem massa murni tanpa pegas (m = 1 kg, k = 0) dengan sensor kecepatan y = x_2 dan tunjukkan mengapa x_1(0) tidak dapat direkonstruksi.</p>
   <h4>Batas Cakupan</h4>
   <p>Belum memperhitungkan keberadaan noise sensor yang mengganggu diferensiasi langsung.</p>
   <h4>Keterkaitan</h4>
@@ -2124,7 +2124,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Persamaan lengkap: d(x̂)/dt = (A - L C) x̂ + B u + L y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada motor DC dengan hanya sensor posisi θ (y = x_1), observer menggunakan θ terukur dan tegangan input v_a untuk merekonstruksi kecepatan ω̂ dan arus î secara halus tanpa diferensiasi langsung yang penuh noise. Latihan: gambar diagram blok interkoneksi plant dan observer.</p>
+  <p>Contoh: untuk model motor DC orde-2 yang disederhanakan (x_1 = θ, x_2 = ω) dengan A = [[0, 1], [0, −2]], B = [0, 1]^T, dan C = [1, 0], pilih gain observer L = [4, 5]^T. Persamaan observer orde penuh menjadi x̂' = (A − LC)x̂ + Bu + Ly dengan matriks dinamika galat eksplisit A − LC = [[−4, 1], [−5, −2]]. Polinomial karakteristiknya det(sI − (A − LC)) = s^2 + 6s + 13 menghasilkan kutub galat λ = −3 ± j2 (terstabilkan dengan waktu penetapan sekitar 1,33 s). Latihan: rancang gain L baru agar kutub galat berada di λ = −5 dan λ = −6, lalu tuliskan matriks (A − LC) secara eksplisit.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas observer deterministik Luenberger (bukan filter Kalman stokastik berbasis kovarians).</p>
   <h4>Keterkaitan</h4>
@@ -2383,7 +2383,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan keputusan: ukur SNR sensor y. Bila SNR tinggi (mis. encoder optik resolusi tinggi) dan memori sangat sempit → orde tereduksi; bila noise sensor terasa → orde penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada sistem kemudi dengan sensor potensiometer analog yang penuh derau frekuensi tinggi, observer orde penuh menghasilkan sinyal torsi motor jauh lebih mulus daripada orde tereduksi. Latihan: pilih arsitektur observer untuk giroskop MEMS bising.</p>
+  <p>Contoh: pada sistem kemudi dengan sensor posisi potensiometer analog berderau σ_v = 0,01 rad, tinjau observer orde tereduksi dengan gain koreksi L_e = 7 (estimasi kecepatan z + L_e·y memiliki umpan maju langsung terhadap pengukuran). Derau sensor langsung diteruskan ke estimasi kecepatan sebesar σ_ω̂ ≈ L_e·σ_v = 7 × 0,01 = 0,07 rad/s tanpa penyaringan orde-1 tambahan, dan dengan gain kendali kecepatan k_d = 2 N·m·s/rad memicu riak torsi sesaat ≈ 0,14 N·m. Sebaliknya, observer orde penuh melewatkan derau melalui integrator sehingga menapis komponen frekuensi tinggi di atas frekuensi potong observer. Latihan: jika batas riak torsi maksimum adalah 0,05 N·m dan σ_v = 0,01 rad, tentukan apakah orde tereduksi dengan L_e = 7 memenuhi spesifikasi atau perlu diganti ke observer orde penuh.</p>
   <h4>Batas Cakupan</h4>
   <p>Pendekatan kuantitatif optimal terhadap noise ada pada filter Kalman.</p>
   <h4>Keterkaitan</h4>
@@ -2621,7 +2621,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) bangun matriks C_kandidat untuk setiap lokasi sensor; (2) hitung W_o (atau O_b bila ada integrator); (3) pilih lokasi dengan σ_min terbesar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada struktur jembatan atau balok terjepit-bebas, menempatkan akselerometer dekat ujung bebas menghasilkan sinyal mode pertama yang kuat, sedangkan dekat tumpuan sinyal mendekati nol (σ_min(W_o) kecil). Latihan: bandingkan dua posisi sensor pada model massa-pegas 2-DOF.</p>
+  <p>Contoh: modelkan dua mode lentur balok terjepit-bebas sebagai A = diag(−1, −2) dengan dua kandidat vektor sensor: ujung bebas (C_1 = [1, 0,2]) dan dekat tumpuan (C_2 = [0,05, 0,2]). Dari persamaan Lyapunov A^TW_o + W_oA + C^TC = 0 diperoleh W_o1 = [[0,5; 0,0667], [0,0667; 0,01]] dengan σ_min(W_o1) ≈ 1,09×10^(−3), sedangkan W_o2 = [[0,00125; 0,00333], [0,00333; 0,01]] dengan σ_min(W_o2) ≈ 1,25×10^(−4). Penempatan sensor C_1 menghasilkan σ_min(W_o) 8,74 kali lebih besar daripada C_2 sehingga estimasi mode pertama jauh lebih tahan derau. Latihan: hitung nilai σ_min(W_o) jika sensor dipindah ke posisi tengah dengan C_3 = [0,4, 0,2].</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimasi kombinatorial sensor untuk jaringan skala sangat besar.</p>
   <h4>Keterkaitan</h4>
@@ -2677,7 +2677,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Checklist watchdog: (1) periksa rentang fisik y; (2) periksa laju perubahan maksimum fisik; (3) periksa residu |y - C x̂| terhadap ambang; (4) aktifkan prosedur fail-safe bila melanggar selama k siklus beruntun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika kabel encoder motor terputus sehingga y terbaca konstan 0 sementara u tetap besar, selisih |y - C x̂| melonjak melebihi ambang dalam beberapa siklus dan memicu penghentian motor sebelum kecepatan berlebih. Latihan: tulis pseudokode deteksi kabel putus 3 baris.</p>
+  <p>Contoh: pada sistem penggerak motor dengan periode cuplik T_s = 1 ms, tetapkan ambang residu ε = 0,05 rad dan batas konsekutif N = 3 siklus (waktu deteksi 3T_s = 3 ms). Jika pada saat kabel encoder terputus estimasi model internal menunjukkan x̂_1 = 0,5 rad sementara pembacaan sensor jatuh ke y = 0 rad, residu |r[k]| = |y[k] − C x̂[k]| = |0 − 0,5| = 0,5 rad &gt; 0,05 rad (10 kali ambang). Setelah 3 siklus berturut-turut memenuhi |r[k]| &gt; 0,05 rad, pengawas (watchdog) memutus perintah torsi dan mengaktifkan mode fail-safe pada t = 3 ms. Latihan: tulis pseudokode 3 baris untuk menghitung residu r[k], memperbarui pencacah k_fail, dan memicu bendera fail_safe saat k_fail ≥ 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada batas instrumentasi kendali; bukan perancangan SIL/PL keselamatan fungsional penuh.</p>
   <h4>Keterkaitan</h4>
