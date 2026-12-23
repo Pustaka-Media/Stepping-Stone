@@ -73,9 +73,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>ROI design system</em> = selisih waktu dan biaya cacat yang dihemat oleh pemakaian komponen bersama dibanding biaya pembuatan dan pemeliharaannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Estimasi sederhana: misal 10 squad masing-masing membangun ulang modal dialog 4 jam per kuartal (40 jam). Membangun 1 komponen modal bersama butuh 16 jam; penghematan kotor tahun pertama mencapai 4 x 40 - 16 = 144 jam untuk 1 komponen saja (Mall, 2023).</p>
+  <p>Rumus ROI komponen tunggal tahun pertama: Penghematan Bersih = (N x T_ulang x F_kuartal x 4) - T_bangun, dengan N jumlah tim, T_ulang waktu bangun ulang, F_kuartal frekuensi per kuartal, dan T_bangun usaha membangun satu komponen bersama (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Saat tim merilis promo musiman, ketersediaan komponen kartu produk dan banner siap pakai memangkas waktu peluncuran dari 2 minggu menjadi 3 hari. Latihan: hitung perkiraan jam yang dihemat dari 3 komponen paling sering dipakai.</p>
+  <p>Contoh terhitung: jika 10 tim masing-masing menghabiskan 4 jam per kuartal untuk membangun ulang modal dialog (40 jam per kuartal, atau 160 jam per tahun) dan membangun satu komponen modal bersama membutuhkan 16 jam, penghematan kotor tahun pertama adalah 4 x 40 - 16 = 144 jam untuk 1 komponen saja. Latihan: hitung perkiraan jam yang dihemat dari 3 komponen paling sering dipakai.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas valuasi saham atau proyeksi pendapatan pemasaran.</p>
   <h4>Keterkaitan</h4>
@@ -100,7 +100,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuatan identitas logo dan branding cetak.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengarahkan pemilihan varian komponen di Bab 6 dan pola interaksi di Bab 11 (Kholmatova, 2017).</p>
+  <p>Mengarahkan pemilihan varian komponen di Bab 6 dan pola interaksi di Bab 10 (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis 10 prinsip generik yang bisa dipasang di situs perusahaan mana pun tanpa membedakan karakter produk.</p>
   </details>
@@ -299,7 +299,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar penamaan variabel bahasa pemrograman backend.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjamin kejelasan spesifikasi di dokumentasi Figma dan Storybook Bab 9–10 (Kholmatova, 2017).</p>
+  <p>Menjamin kejelasan spesifikasi di dokumentasi Figma dan Storybook Bab 9 dan Bab 11 (subbab D) (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur nama berdasarkan rupa (btn-green), posisi (header-red), dan versi (blue-new-final).</p>
   </details>
@@ -341,7 +341,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulang rumus perhitungan luminansi relatif WCAG (Buku 13 dan 14).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan sistem token dengan aksesibilitas di Bab 8 dan dokumentasi Bab 10 (W3C, 2023).</p>
+  <p>Menghubungkan sistem token dengan aksesibilitas di Bab 8 dan dokumentasi Bab 11 (W3C, 2023).</p>
   <h4>Kesalahan umum</h4>
   <p>Menampilkan daftar puluhan kode warna tanpa penjelasan perbedaan antara border-subtle dan border-default.</p>
   </details>
@@ -409,7 +409,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teori komposisi grid cetak editorial (Buku 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Mendasari aturan tata letak responsif komponen di Bab 6 dan 11 (Frost, 2016).</p>
+  <p>Mendasari aturan tata letak responsif komponen di Bab 6 dan Bab 12 (subbab E) (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur jarak ganjil seperti 13 px, 17 px, dan 23 px yang membuat tampilan tampak tidak sejajar.</p>
   </details>
@@ -430,7 +430,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pencahayaan 3D atau shader grafis komputer.</p>
   <h4>Keterkaitan</h4>
-  <p>Berpasangan dengan lapisan z-index pada komponen overlay di Bab 11 (Kholmatova, 2017).</p>
+  <p>Berpasangan dengan lapisan z-index pada komponen overlay di Bab 6 dan Bab 10 (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
   <p>Memberi bayangan gelap tebal pada semua kotak di halaman sehingga hierarki kedalaman menjadi kabur.</p>
   </details>
@@ -534,7 +534,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>Deprecation</em> = penandaan bahwa suatu token atau komponen masih berjalan sementara tetapi akan dihapus pada rilis mayor berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Proses transisi 3 fase: (1) tandai token lama sebagai deprecated dan arahkan ke pengganti; (2) beri waktu migrasi (misal 1–2 kuartal) sambil memantau jumlah pemakaian tersisa; (3) hapus permanen baru pada rilis mayor setelah pemakaian mencapai nol (Mall, 2023).</p>
+  <p>Validasi skema JSON 3 langkah: (1) periksa tipe data dan kelengkapan properti value serta type; (2) verifikasi seluruh referensi alias menuju token aktif yang benar-benar ada; (3) tandai properti metadata deprecated berisi pointer ke nama token pengganti sebelum dikompilasi (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Mengubah nama color-btn-blue menjadi color-bg-action-primary dengan menyimpan alias sementara selama 2 rilis mencegah layar checkout tim lain tiba-tiba kehilangan warna. Latihan: tulis catatan migrasi 3 baris untuk satu token yang diganti namanya.</p>
   <h4>Batas Cakupan</h4>
@@ -561,7 +561,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kompresi data jaringan atau virtual scrolling DOM.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi token spasi di Bab 4 dan pola tabel data di Bab 11 (Frost, 2016).</p>
+  <p>Melengkapi token spasi di Bab 4 dan pola tabel data di Bab 10 (subbab E) (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai mode Compact super sempit pada layar ponsel sehingga pengguna sering salah ketuk.</p>
   </details>
@@ -587,7 +587,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penyusunan SVG ikon artistik dari nol.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi spesifikasi komponen di Bab 7 dan dokumentasi Bab 10 (Frost, 2016).</p>
+  <p>Menjadi fondasi spesifikasi komponen di Bab 7 dan dokumentasi Bab 11 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan bagian ikon dan label tanpa jarak tetap sehingga tampilan berubah-ubah di setiap halaman.</p>
   </details>
@@ -629,7 +629,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pustaka validasi form spesifik seperti Zod/Yup.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendasari pola formulir kompleks pada Bab 11 (Pickering, 2019).</p>
+  <p>Mendasari pola formulir kompleks pada Bab 10 (subbab C) (Pickering, 2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai placeholder sebagai pengganti label sehingga pengguna lupa apa isi kolom begitu mulai mengetik.</p>
   </details>
@@ -697,7 +697,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan REST API atau GraphQL backend.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan keterbacaan tabel prop di dokumentasi Storybook Bab 9–10 (Mall, 2023).</p>
+  <p>Menyiapkan keterbacaan tabel prop di dokumentasi Storybook Bab 9 dan Bab 11 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
   <p>Menambah dua prop berbeda yang mengatur hal sama pada satu komponen.</p>
   </details>
@@ -885,7 +885,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>A11y CI gate</em> = pemeriksaan otomatis dalam repositori yang memberi peringatan atau memblokir perubahan komponen bila ditemukan pelanggaran aksesibilitas dasar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur verifikasi 3 tahap: (1) cek panel aksesibilitas di Storybook untuk semua varian; (2) jalankan tes otomatis saat PR dibuka; (3) lakukan cek manual Tab + Escape + NVDA/VoiceOver pada komponen baru sebelum dirilis.</p>
+  <p>Alur panel addon-a11y di Storybook: (1) buka panel Accessibility pada setiap varian cerita komponen; (2) periksa temuan kontras, label kosong, dan peran ARIA yang gagal di tab Violations; (3) perbaiki langsung di kode komponen hingga tab Violations bersih sebelum membuka pull request (W3C, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Saat seorang kontributor mengganti kontras teks label input menjadi terlalu pudar, panel aksesibilitas langsung memberi tanda merah sebelum perubahan sempat diterbitkan ke seluruh produk. Latihan: susun daftar 4 cek manual wajib untuk setiap PR komponen baru.</p>
   <h4>Batas Cakupan</h4>
@@ -953,13 +953,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>Living documentation</em> = dokumentasi komponen yang dihasilkan dan diperbarui langsung dari basis kode sumber yang sama dengan produksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Struktur halaman Docs efektif: (1) nama + deskripsi 1 kalimat tujuan komponen; (2) pratinjau interaktif; (3) tabel props otomatis; (4) contoh Do vs Don't; (5) catatan aksesibilitas (Mall, 2023).</p>
+  <p>Alur autodocs teknis di Storybook: (1) lengkapi komentar JSDoc pada tiap antarmuka TypeScript props termasuk nilai default; (2) aktifkan tag autodocs pada berkas cerita utama; (3) sematkan blok ArgTypes dan Source agar pengembang langsung melihat tanda tangan API dan cuplikan impor terbaru (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Ketika developer menambahkan prop baru 'isCompact' disertai komentar JSDoc singkat, tabel dokumentasi Storybook langsung terbarui otomatis tanpa harus menyunting wiki terpisah. Latihan: susun kerangka 5 bagian halaman Docs untuk komponen Badge.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penerbitan situs dokumentasi statis khusus pemasaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Berpasangan erat dengan strategi portal dokumentasi di Bab 10 (Mall, 2023).</p>
+  <p>Berpasangan erat dengan strategi portal dokumentasi di Bab 11 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
   <p>Memelihara dua tabel prop terpisah di kode dan Notion sehingga isinya cepat berbeda.</p>
   </details>
@@ -995,9 +995,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>Interaction test</em> = skrip verifikasi otomatis yang menjalankan tindakan pengguna nyata di atas komponen terisolasi lalu memeriksa hasil DOM yang diharapkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pola uji 3 tahap: (1) render komponen pada kondisi awal; (2) jalankan tindakan utama (misal klik tombol 'Buka Menu'); (3) pastikan elemen target muncul dan fokus keyboard berada di tempat benar (Pickering, 2019).</p>
+  <p>Struktur play function Storybook: (1) tangkap elemen kanvas menggunakan kueri berbasis peran aksesibel seperti getByRole; (2) jalankan simulasi aksi dengan utilitas userEvent secara berurutan; (3) verifikasi perubahan atribut DOM melalui assertion eksplisit agar tiap cerita langsung teruji saat dirender (Pickering, 2019).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk komponen Dropdown, tes interaksi memastikan menekan tombol panah bawah memindahkan fokus ke opsi pertama dan menekan Escape menutup menu serta mengembalikan fokus ke pemicu. Latihan: tulis 3 langkah skenario uji interaksi untuk komponen Modal.</p>
+  <p>Pada cerita InputPencarian, play function mengetik kata kunci meja, memverifikasi tombol hapus teks muncul, lalu mengekliknya dan memastikan nilai kolom kembali kosong. Latihan: susun urutan kueri, aksi userEvent, dan assertion untuk cerita ToggleSwitch.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengujian end-to-end penuh transaksi backend.</p>
   <h4>Keterkaitan</h4>
@@ -1179,7 +1179,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas strategi penulisan artikel pemasaran atau kampanye media sosial.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekerja berdampingan dengan pola formulir dan status kosong pada Bab 10 (W3C, 2023).</p>
+  <p>Bekerja berdampingan dengan pola formulir dan status kosong pada Bab 10 (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan tim berbeda memakai istilah Masuk, Log in, dan Sign in di layar yang saling terhubung.</p>
   </details>
@@ -1640,7 +1640,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur hukum korporat atau tata kelola dewan direksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyelaraskan prinsip sistem desain dari Bab 1 (Norman, 2013).</p>
+  <p>Menyelaraskan prinsip sistem desain dari Bab 1 (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil keputusan perubahan besar hanya lewat obrolan singkat yang tidak terdokumentasi.</p>
   </details>
@@ -1678,7 +1678,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung waktu rata-rata merancang dan membangun satu halaman fitur sebelum dan sesudah ada sistem. 2. Dokumentasikan pengurangan tiket ketidakkonsistenan visual tiap kuartal. 3. Tunjukkan bagaimana tema ulang atau rebranding berjalan jauh lebih cepat berkat token. 4. Sampaikan laporan ringkas satu halaman setiap kuartal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila 10 tim masing-masing menghemat 4 jam per pekan karena memakai komponen siap pakai, total penghematan mencapai 40 jam kerja per pekan atau sekitar 160 jam per bulan. Latihan: hitung estimasi penghematan untuk jumlah tim di organisasi Anda.</p>
+  <p>Contoh laporan triwulanan: pembaruan identitas visual pada 14 produk yang sebelumnya diperkirakan memakan enam pekan dapat dirampungkan dalam lima hari kerja karena perubahan warna hanya dilakukan di lapisan token inti, dengan biaya pemeliharaan tim inti tetap terkendali. Latihan: susun ringkasan satu halaman dampak kuartalan untuk pimpinan produk Anda.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas akuntansi keuangan perusahaan atau valuasi saham.</p>
   <h4>Keterkaitan</h4>
