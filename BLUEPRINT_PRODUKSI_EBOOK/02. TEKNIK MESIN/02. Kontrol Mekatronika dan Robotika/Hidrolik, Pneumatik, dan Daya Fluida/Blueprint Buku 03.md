@@ -203,7 +203,7 @@
   <h4>Tujuan</h4><p>Menentukan laju daya yang hilang menjadi panas (kW) dan kenaikan temperatur fluida melintasi pompa.</p>
   <h4>Poin bahasan</h4><ul><li>Identitas dasar η_o = P_h / P_in = η_v · η_m.</li><li>Pemisahan panas yang terbawa aliran utama versus aliran buang rumah (case drain).</li><li>Estimasi kenaikan temperatur ΔT pada fluida mineral.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>η_o = η_v · η_m; P_loss = P_in − P_h = P_in (1 − η_o); c_p oli mineral ≈ 1,9–2,0 kJ/(kg·K); ρ ≈ 870 kg/m³.</p>
-  <h4>Rumus &amp; prosedur</h4><p>ΔT (°C) ≈ P_loss (W) / (ρ · Q_a · c_p); aturan praktis cepat untuk oli hidrolik mineral: ΔT (°C) ≈ Δp (bar) · (1/η_o − 1) / 28.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ΔT (°C) ≈ P_loss (W) / (ρ · Q_a · c_p); aturan praktis cepat untuk oli hidrolik mineral: ΔT (°C) ≈ Δp (bar) · (1/η_o − 1) / 17.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pompa pada 200 bar dan Q_a = 50 L/menit dengan η_v = 0,92 dan η_m = 0,90 memiliki η_o = 0,828; P_h = 16,67 kW, P_in = 20,13 kW, sehingga P_loss = 3,46 kW dan ΔT aliran ≈ 2,5 °C. Latihan: hitung ulang bila pompa aus menjadi η_v = 0,78.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan ukuran penukar panas dan kapasitas tangki diserahkan sepenuhnya ke Buku 04. Sumber acuan: Ivantysyn &amp; Ivantysynova (2001); ISO (2019, ISO 4409:2019).</p>
   <h4>Keterkaitan</h4><p>Menjadi indikator utama dalam evaluasi energi ketika memilih pompa variabel vs tetap pada Bab 11–12.</p>
@@ -554,7 +554,7 @@
   <h4>Poin bahasan</h4><ul><li>Lubang kapiler kecil di tengah piston mengalirkan tekanan kerja ke kantong (pocket) sepatu.</li><li>Rasio keseimbangan gaya (balance ratio) umumnya 0,90–0,98 agar sepatu tetap sedikit menekan swash plate tanpa mengikis.</li><li>Munculnya gaya lateral pada dinding silinder akibat komponen reaksi miring swash plate.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Gaya aksial piston F_a = p · A_p; gaya normal swash plate F_n = F_a / cos(α); gaya lateral F_lat = F_a · tan(α).</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi perbandingan gaya lateral pada α = 15° (tan 15° ≈ 0,268) versus α = 20° (tan 20° ≈ 0,364) untuk menunjukkan batas sudut praktis desain.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada tekanan 350 bar dan A_p = 2,545 cm², gaya aksial satu piston mencapai 89 kN; pada α = 16°, gaya lateral pada dinding bore mencapai ≈ 25,5 kN. Latihan: jelaskan kerusakan yang terjadi bila lubang kapiler piston tersumbat partikel keras.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada tekanan 350 bar dan A_p = 2,545 cm², gaya aksial satu piston mencapai ≈ 8,91 kN; pada α = 16°, gaya lateral pada dinding bore mencapai ≈ 2,55 kN. Latihan: jelaskan kerusakan yang terjadi bila lubang kapiler piston tersumbat partikel keras.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan Reynolds ketebalan film hidrodinamik mikro (rujuk Ivantysyn &amp; Ivantysynova, 2001).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan batas sudut desain dengan persyaratan filtrasi ketat pada Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menjalankan pompa tanpa pengisian udara/priming (dry start) sehingga sepatu piston meleleh menempel ke swash plate dalam hitungan detik.</p>
