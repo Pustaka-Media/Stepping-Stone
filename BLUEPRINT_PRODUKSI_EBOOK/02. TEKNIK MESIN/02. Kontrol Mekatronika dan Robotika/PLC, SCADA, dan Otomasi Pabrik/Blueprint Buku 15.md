@@ -1,1316 +1,2613 @@
 <h1>Tangga yang Hidup: Ladder Diagram dan Interlock Dasar</h1>
 
-<h2>Daftar Bab Buku 15</h2>
-
-<p><strong>Bidang:</strong> 02. TEKNIK MESIN | <strong>Cabang:</strong> 02. Kontrol Mekatronika dan Robotika | <strong>Rumpun:</strong> PLC, SCADA, dan Otomasi Pabrik | <strong>Buku:</strong> 15</p>
-
-<p><strong>Batas Cakupan Buku:</strong> Buku ini membahas pemrograman Ladder Diagram (LD) menurut standar IEC 61131-3:2025 (edisi ke-4.0, termasuk perbandingan dengan edisi ke-3.0 tahun 2013): siklus scan PLC, instruksi bit (NO/XIC, NC/XIO, OTE, SET/RESET, SR/RS, R_TRIG/F_TRIG), aljabar Boolean dan De Morgan, timer (TON, TOF, TP, RTO/cascading), counter (CTU, CTD, CTUD), Master Control Relay (MCR) dan alternatif bit permisif, rangkaian start/stop 3-wire dengan seal-in, interlock motor maju-mundur (lunak dan keras), pengantar starter bintang-segitiga (star-delta), konvensi penamaan tag, troubleshooting/simulasi/force aman, serta tiga studi kasus industri terpadu. Buku ini secara tegas <strong>tidak</strong> membahas bahasa pemrograman IEC lain seperti ST/FBD/SFC/IL (Buku 16), instruksi aritmatika/analog/gerak (Buku 17), maupun arsitektur komunikasi SCADA/HMI/jaringan industri.</p>
-
-<p><strong>Daftar Rujukan Utama:</strong></p>
+<h2>Identitas Buku 15</h2>
 <ul>
-<li>IEC 61131-3:2025. <em>Programmable controllers - Part 3: Programming languages</em> (ed. ke-4.0; menggantikan IEC 61131-3:2013 ed. ke-3.0). International Electrotechnical Commission.</li>
-<li>IEC 61131-6:2012. <em>Programmable controllers - Part 6: Functional safety</em>. International Electrotechnical Commission.</li>
-<li>Petruzella, F. D. (2023). <em>Programmable Logic Controllers</em> (ed. ke-6). McGraw-Hill LLC. (Bab 4-9, 13).</li>
-<li>Bolton, W. (2015). <em>Programmable Logic Controllers</em> (ed. ke-6). Newnes / Elsevier. (Bab 4, 6-8).</li>
+  <li><strong>Bidang:</strong> 02. Teknik Mesin</li>
+  <li><strong>Cabang:</strong> 02. Kontrol Mekatronika dan Robotika</li>
+  <li><strong>Rumpun:</strong> PLC, SCADA, dan Otomasi Pabrik</li>
+  <li><strong>Struktur:</strong> 18 bab, 92 subbab</li>
+  <li><strong>Pembaca sasaran:</strong> Mahasiswa teknik mesin/mekatronika, teknisi otomasi, dan insinyur pemeliharaan pemula.</li>
 </ul>
 
+<h2>Daftar Bab Buku 15</h2>
+<p><strong>Batas Cakupan:</strong> Bahasa ladder diagram (LD) sesuai IEC 61131-3:2013; instruksi bit (kontak NO/NC, koil standar/negasi, R_TRIG/F_TRIG); pengunci diri (seal-in), Set/Reset, blok bistable SR/RS, dan Master Control Relay (MCR); timer (TON, TOF, TP) dan counter (CTU, CTD, CTUD); interlock (saling kunci); rangkaian praktis (start/stop, motor maju/mundur, timer bintang–segitiga tingkat pengantar); konvensi penamaan tag dan pelacakan gangguan dasar. Perangkat keras CPU/I/O berada di Buku 14; perbandingan lima bahasa IEC 61131-3 di Buku 16; instruksi aritmatika dan gerak di Buku 17; organisasi POU detail di Buku 18; jaringan komunikasi di Buku 20; HMI/SCADA di Buku 21; keselamatan fungsional mesin dan E-Stop di Buku 22; serta commissioning formal di Buku 23.</p>
 
 <details>
-<summary><h2>Bab 1: Fondasi Ladder Diagram dan Siklus Scan PLC</h2></summary>
-<p><strong>Catatan:</strong> Memahami sejarah relai ke Ladder Diagram (LD), anatomi rail dan rung, serta eksekusi siklik CPU PLC menurut IEC 61131-3.</p>
+<summary><h2>Bab 1: Konsep Dasar Ladder Diagram (LD) dan Rel Daya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan peta kedudukan bahasa Ladder Diagram (LD) sesuai IEC 61131-3:2013, anatomi rel daya kiri–kanan, aliran logika, dan arah evaluasi pemindaian.</p>
+
   <details>
-  <summary><h3>A. Dari Rangkaian Relai Elektromekanis ke Ladder Diagram IEC 61131-3</h3></summary>
-  <p><strong>Catatan:</strong> Transisi simbol kontak relai fisik ke bahasa grafis standar industri.</p>
+  <summary><h3>A. Kedudukan LD dalam Otomasi Pabrik</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan LD sebagai bahasa grafis utama untuk logika diskrit dan interlock.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan hubungan diagram kontrol relai dengan Ladder Diagram modern.</p>
-  <h4>Poin bahasan</h4><p>Relai elektromagnetik vs memori bit PLC; standar IEC 61131-3:2025 ed. ke-4 (dan ed. ke-3 2013).</p>
-  <h4>Definisi &amp; notasi</h4><p>LD = bahasa pemrograman grafis berbentuk tangga dengan dua rail vertikal dan rung horizontal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Baca selalu setiap rung dari rail daya kiri menuju rail kanan sebagai aliran logika virtual.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 1 rangkaian start-stop relai fisik butuh 1 kontaktor dan 3 kabel bantu; di PLC cukup 1 rung 4 instruksi bit. Latihan: sebutkan edisi terbaru IEC 61131-3 per 2025 (kunci: edisi 4.0, IEC 61131-3:2025).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas bahasa ST, FBD, SFC, atau IL (Buku 16).</p>
-  <h4>Keterkaitan</h4><p>Membuka seluruh materi Buku 15. Sumber: IEC 61131-3:2025 &amp; Petruzella (2023), ed. ke-6, Bab 5.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menjelaskan alasan industri memilih LD untuk rangkaian diskrit dan batasnya dibanding bahasa lain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Asal-usul LD dari diagram skematik relai elektromagnetik.</li>
+    <li>Kelebihan keterbacaan visual bagi teknisi pemeliharaan di panel pabrik.</li>
+    <li>Perbedaan peran LD sebagai kontrol diskrit terhadap pemrograman aritmatika.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>LD Ladder Diagram (bahasa grafis berbasis rel dan rung); diskrit sinyal biner TRUE/FALSE (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Petakan seluruh input biner (tombol, sakelar batas) di sisi kiri rung.</li><li>Hubungkan kombinasi kondisi Boolean menuju koil keluaran di sisi kanan.</li><li>Pastikan semua pernyataan mengikuti standar IEC 61131-3:2013.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Panel pompa air sederhana dengan 3 input diskrit (Start, Stop, Level) dan 1 keluaran (Pompa) cukup disusun dalam 1 rung LD. <strong>Latihan:</strong> Identifikasi dua jenis proses di bengkel yang lebih mudah dilacak dengan LD daripada kode teks.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan lengkap lima bahasa IEC 61131-3 (LD, FBD, ST, SFC, IL) berada di Buku 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pengetahuan perangkat keras PLC dari Buku 14 menuju sintaks LD.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba memprogram perhitungan PID atau matriks besar sepenuhnya dengan LD sederhana.</p>
   </details>
   <details>
-  <summary><h3>B. Anatomi Rail Daya, Rung, Cabang Paralel, dan Power Flow Virtual</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan struktur dasar satu anak tangga program LD.</p>
+  <summary><h3>B. Anatomi Rel Daya Kiri, Rung, dan Rel Kanan</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan struktur visual tangga listrik virtual tempat instruksi logika diletakkan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali posisi sah untuk kontak masukan di kiri dan koil keluaran di kanan.</p>
-  <h4>Poin bahasan</h4><p>Left Power Rail (sumber logika TRUE), Right Power Rail (pengembalian), Rung (baris logika), Branch (cabang OR).</p>
-  <h4>Definisi &amp; notasi</h4><p>Aliran logika selalu searah dari kiri ke kanan (tidak ada aliran balik kanan-ke-kiri di IEC 61131-3).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutkan kondisi input di sisi kiri-tengah dan letakkan satu atau lebih koil paralel hanya di ujung kanan rung.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: satu rung dengan dua cabang paralel input ke satu koil motor ekivalen gerbang OR. Latihan: apakah koil keluaran boleh dipasang di tengah seri sebelum kontak input? (kunci: tidak diizinkan pada LD klasik IEC 61131-3).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas tata letak jaringan FBD.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat penulisan seluruh rung Bab 2-18. Sumber: Bolton (2015), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun tata letak rel kiri, anak tangga (rung), dan rel kanan secara benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rel daya kiri sebagai sumber status logika TRUE kontinu.</li>
+    <li>Rung (network) sebagai satu baris evaluasi ekspresi Boolean.</li>
+    <li>Rel daya kanan sebagai titik terminasi jalur keluaran koil.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Power rail rel daya virtual (kiri=TRUE, kanan=terminasi); rung baris logika bernomor urut (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Mulai setiap jalur logika dari rel daya kiri.</li><li>Susun elemen input (kontak) dari kiri ke kanan sebelum koil output.</li><li>Akhiri setiap cabang dengan satu atau lebih elemen koil menuju rel kanan.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada program 10 rung (Rung 0 hingga Rung 9), setiap rung dievaluasi independen mulai dari rel kiri berstatus TRUE (1). <strong>Latihan:</strong> Gambarkan urutan posisi rel kiri, dua kontak seri, dan satu koil keluaran dalam bentuk teks.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tegangan listrik fisik 24 VDC di terminal panel dibahas pada instalasi Buku 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kerangka visual bagi instruksi bit di Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira aliran arus di LD adalah arus fisik bolak-balik nyata, bukan evaluasi nilai logika.</p>
   </details>
   <details>
-  <summary><h3>C. Tiga Tahap Siklus Scan PLC: Input, Eksekusi Program, dan Output</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana PLC membaca status fisik secara berulang setiap beberapa milidetik.</p>
+  <summary><h3>C. Arah Evaluasi Pemindaian Rung (Kiri ke Kanan, Atas ke Bawah)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan dampak urutan penulisan rung terhadap nilai variabel pada satu siklus pemindaian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung waktu respons maksimum sistem kendali dari waktu scan T_scan.</p>
-  <h4>Poin bahasan</h4><p>T_scan = T_input + T_prog + T_output + T_overhead (ms).</p>
-  <h4>Definisi &amp; notasi</h4><p>Input Image Table (salinan masukan), Output Image Table (penyangga keluaran).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Waktu respons terburuk terhadap pulsa sesaat mendekati 2 * T_scan + waktu filter modul input.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: PLC dengan T_scan = 8 ms dan filter input 2 ms memiliki waktu respons terburuk sekitar 2(8) + 2 = 18 ms. Latihan: apakah sensor berpulsa lebar 4 ms dijamin selalu terbaca oleh T_scan = 8 ms? (kunci: tidak, rawan terlewat; butuh high-speed counter atau interrupt).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman interrupt perangkat keras.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan mengapa urutan rung sangat menentukan hasil. Sumber: Petruzella (2023), ed. ke-6, Bab 5.</p>
-  <h4>Kesalahan umum</h4><p>Mengira semua rung di PLC dieksekusi serentak paralel seperti rangkaian kabel tembaga nyata.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menelusuri urutan evaluasi PLC saat dua rung membaca dan menulis tag yang sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola pemindaian berurutan rung 0 hingga rung terakhir.</li>
+    <li>Perbedaan pembacaan memori citra input terhadap bit internal terbaru.</li>
+    <li>Konsep efek keterlambatan satu siklus (one-scan delay).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Scan order urutan evaluasi (atas→bawah, kiri→kanan); t_scan waktu satu siklus (ms) (Petruzella (2017), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Evaluasi kondisi logika pada Rung N dari kiri ke kanan dan perbarui koil output di tabel memori.</li><li>Lanjutkan ke Rung N+1 memakai nilai terbaru dari bit internal yang baru ditulis.</li><li>Hitung jeda waktu respons bila suatu kontak dibaca di atas koil penulisnya.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika t_scan = 5 ms dan Rung 2 membaca koil internal M1 yang baru dihidupkan di Rung 8, M1 baru terbaca TRUE pada siklus berikutnya (jeda +5 ms). <strong>Latihan:</strong> Hitung jeda respons tambahan dalam ms jika sinyal melompati 2 rung terbalik dengan t_scan = 8 ms.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Arsitektur perangkat keras siklus pemindaian CPU secara umum dibahas di Buku 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kritis untuk memahami prioritas koil set/reset di Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan seluruh rung dievaluasi serentak paralel seperti kawat tembaga relai fisik.</p>
   </details>
   <details>
-  <summary><h3>D. Urutan Evaluasi Kiri-ke-Kanan dan Atas-ke-Bawah</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan efek nyata penulisan urutan rung terhadap nilai memori bit internal.</p>
+  <summary><h3>D. Aliran Logika Satu Arah vs Arus Listrik Dua Arah</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan perilaku cabang jembatan (bridge) pada relai keras dari evaluasi LD perangkat lunak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memprediksi hasil logika ketika rung 2 membaca bit yang ditulis pada rung 1.</p>
-  <h4>Poin bahasan</h4><p>Last-rung-wins untuk koil ganda pada satu alamat memori yang sama.</p>
-  <h4>Definisi &amp; notasi</h4><p>CPU mengevaluasi rung 0, rung 1, ..., rung N berurutan; hasil tulis ke Output Image baru dikirim ke terminal fisik di akhir scan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu susun rung berurutan secara kausal dari pembacaan sensor, logika antara, hingga aktuator.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila bit M0 di-SET di rung 1 dan di-RESET di rung 2 saat kedua kondisi aktif, nilai akhir M0 di output fisik adalah FALSE (rung terakhir menang!). Latihan: apakah output fisik berkedip saat bit diubah dua kali dalam satu scan? (kunci: tidak, hanya nilai akhir image table yang ditulis).</p>
-  <h4>Batas Cakupan</h4><p>Belum membahas instruksi double coil hazard penuh (Bab 4E).</p>
-  <h4>Keterkaitan</h4><p>Penting untuk debugging program nyata. Sumber: Petruzella (2023), ed. ke-6, Bab 5.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat mengonversi skema relai jembatan agar sah dijalankan di LD.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aliran evaluasi LD hanya bergerak dari kiri menuju kanan.</li>
+    <li>Larangan arus balik vertikal ke kiri pada mayoritas kompilator PLC.</li>
+    <li>Teknik duplikasi kontak untuk menggantikan jalur jembatan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Power flow aliran logika Boolean satu arah; sneak path jalur arus balik ilegal (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Identifikasi setiap cabang vertikal yang berpotensi mengalir ke kiri.</li><li>Pecah jalur jembatan menjadi dua cabang paralel terpisah menuju rel kanan.</li><li>Verifikasi tabel kebenaran gabungan sebelum dan sesudah konversi.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada 3 kontak seri-jembatan A, B, C, jalur balik melalui B dari bawah ke atas tidak sah di LD sehingga ditulis ulang sebagai (A AND C) OR (B AND D). <strong>Latihan:</strong> Tuliskan bentuk persamaan Boolean setara tanpa jalur balik untuk dua kontak start paralel dengan satu kontak stop seri.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas diagram daya tiga fasa untuk kontaktor motor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghindari galat logika saat migrasi skema panel lama di Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin mentah skema jembatan listrik tua ke LD dan mengira PLC mengevaluasinya dua arah.</p>
   </details>
   <details>
-  <summary><h3>E. Batas Perangkat Lunak PLC Biasa versus Keselamatan Hardwired</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan pemisahan tegas antara logika operasional PLC dan fungsi keselamatan darurat.</p>
+  <summary><h3>E. Persamaan Boolean sebagai Padanan Matematis LD</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan gambar kontak seri/paralel terhadap operator AND, OR, dan NOT.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali mengapa tombol Emergency Stop (E-stop) tidak boleh hanya mengandalkan rung LD biasa.</p>
-  <h4>Poin bahasan</h4><p>IEC 61131-6 (safety PLC) vs PLC standar; IEC 60204-1 kategori henti 0 dan 1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Hardwired safety relay memutus daya koil kontaktor secara fisik saat E-stop ditekan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kirim satu kontak bantu safety relay ke input PLC hanya untuk indikasi alarm dan reset logika, bukan sebagai pemutus utama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila output PLC standar mengalami gagal hubung singkat (shorted triac/relay stuck), E-stop perangkat lunak gagal menghentikan mesin. Latihan: komponen apa yang wajib memutus daya motor secara fisik saat E-stop? (kunci: safety relay/kontaktor hardwired atau Safety PLC tersertifikasi).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan PL/SIL penuh ISO 13849-1.</p>
-  <h4>Keterkaitan</h4><p>Prinsip keselamatan wajib di seluruh seri otomasi. Sumber: IEC 61131-6:2012 &amp; Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerjemahkan satu rung LD ke persamaan Boolean dan memverifikasi tabel kebenarannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kontak seri ekuivalen operator konjungsi AND (·).</li>
+    <li>Kontak paralel ekuivalen operator disjungsi OR (+).</li>
+    <li>Kontak normally closed (NC) ekuivalen negasi NOT.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Boolean algebra; Q := ekspresi logika; tabel kebenaran 2ⁿ kombinasi untuk n input (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Ubah tiap segmen seri menjadi operasi AND dan segmen paralel menjadi OR.</li><li>Tentukan jumlah baris tabel kebenaran: N = 2ⁿ.</li><li>Uji nilai Q untuk seluruh kombinasi biner 0/1 guna memastikan bebas kondisi tak terduga.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Rung dengan (Start OR Seal) seri dengan NOT Stop memiliki 3 variabel input → 2³ = 8 baris tabel kebenaran. Untuk Start=1, Seal=0, Stop=0: Q = (1 OR 0) AND NOT 0 = 1. <strong>Latihan:</strong> Hitung jumlah baris tabel kebenaran untuk rung interlock 4 variabel input (Start, Stop, OL, Door).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup penyederhanaan peta Karnaugh ukuran besar di atas 5 variabel.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar analitis bagi seluruh rangkaian praktis di Bab 9–12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan tanda kurung saat menerjemahkan cabang paralel yang diserikan dengan kontak stop.</p>
+  </details>
+  <details>
+  <summary><h3>F. Membaca Status Rung pada Mode Monitoring Online</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan cara membaca sorotan warna aktif (TRUE) ketika melakukan pelacakan gangguan di editor PLC.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat melokalisasi kontak pemutus yang menahan sebuah koil keluaran tetap OFF.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Indikator visual garis hijau/aktif untuk kondisi logika bernilai 1.</li>
+    <li>Perbedaan warna antara status kontak aktif vs status fisik terminal input.</li>
+    <li>Urutan penelusuran dari koil mati mundur ke kiri menuju kontak pemutus pertama.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Online monitoring pemantauan nilai bit waktu nyata; RLO Result of Logic Operation (Petruzella (2017), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Periksa warna status pada koil target (ON atau OFF).</li><li>Telusuri mundur dari kanan ke kiri mencari elemen pertama yang memutus jalur TRUE.</li><li>Verifikasi apakah bit tersebut berasal dari sensor lapangan, timer, atau interlock.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika 4 kontak seri (A, B, C, D) hanya menampilkan garis aktif sampai B dan putus di C, maka fokus pemeriksaan lapangan langsung diarahkan ke tag C (hemat 75% waktu pelacakan). <strong>Latihan:</strong> Tentukan langkah cek pertama bila tombol Stop NC fisik tertekan tetapi indikator koil di PLC tetap hijau.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur keselamatan lockout-tagout (LOTO) di lapangan berada di Buku 22.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bekal pengujian setiap latihan rung di bab-bab berikutnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengubah logika program padahal jalur terputus akibat kabel sensor fisik kendor.</p>
   </details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Instruksi Bit Dasar: Kontak NO, NC, dan Koil</h2></summary>
-<p><strong>Catatan:</strong> Menguasai pasangan kontak Normally Open (XIC), Normally Closed (XIO), dan koil keluaran (OTE) beserta pemetaan tombol fisik.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas instruksi biner paling dasar pada Ladder Diagram: Normally Open (NO), Normally Closed (NC), koil keluaran, dan negasi keluaran.</p>
+
   <details>
-  <summary><h3>A. Kontak Normally Open (--| |-- / XIC) pada Alamat Bit</h3></summary>
-  <p><strong>Catatan:</strong> Memahami perilaku instruksi kontak terbuka terhadap status bit memori 0 atau 1.</p>
+  <summary><h3>A. Kontak Normally Open (NO) — Pemeriksaan Nilai 1</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perilaku instruksi kontak terbuka (--| |--) terhadap nilai memori biner TRUE.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan kondisi hantaran logika XIC secara tepat.</p>
-  <h4>Poin bahasan</h4><p>XIC (Examine If Closed / NO): TRUE jika bit memori = 1, FALSE jika bit memori = 0.</p>
-  <h4>Definisi &amp; notasi</h4><p>Simbol grafis --| |--.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tanyakan: apakah bit alamat ini sedang bernilai 1? Jika ya, alirkan logika ke kanan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bit DI_Start = 1 membuat kontak --| |-- DI_Start bernilai TRUE. Latihan: jika DI_Start = 0, apakah arus virtual melewati --| |-- DI_Start? (kunci: tidak, FALSE).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pengalamatan word 16-bit.</p>
-  <h4>Keterkaitan</h4><p>Instruksi paling dasar di seluruh program PLC. Sumber: Petruzella (2023), ed. ke-6, Bab 5.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memprediksi status alir kontak NO saat tag input bernilai 0 maupun 1.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kondisi lolos kontak NO: aktif hanya bila bit memori = 1 (TRUE).</li>
+    <li>Perbedaan antara perangkat tombol fisik NO dan instruksi LD NO.</li>
+    <li>Pemetaan sinyal sensor PNP/NPN ke status bit tabel input.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>NO Normally Open (--| |--); tabel kebenaran: bit=0 → FALSE, bit=1 → TRUE (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Baca nilai bit tag di memori input (0 atau 1).</li><li>Teruskan logika TRUE hanya apabila RLO masuk = 1 AND bit tag = 1.</li><li>Catat nama tag yang jelas sesuai konvensi Bab 13.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Tombol Start fisik NO yang sedang ditekan mengirim 24 VDC ke terminal DI → bit memori = 1 → kontak LD NO menutup dan meneruskan status TRUE. <strong>Latihan:</strong> Tentukan status keluaran rung bila RLO masuk = 1 dan dua kontak NO seri bernilai A = 1, B = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengkabelan sink/source perangkat keras DI dibahas di Buku 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendasari kombinasi kontak pengunci pada Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan tombol fisik NC dengan instruksi kontak LD NC secara otomatis.</p>
   </details>
   <details>
-  <summary><h3>B. Kontak Normally Closed (--|/|-- / XIO) dan Efek Pembalikan Logika</h3></summary>
-  <p><strong>Catatan:</strong> Memahami instruksi pembalik bit yang TRUE saat alamat memori bernilai 0.</p>
+  <summary><h3>B. Kontak Normally Closed (NC) — Pemeriksaan Nilai 0</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan logika terbalik instruksi kontak tertutup (--|/|--) terhadap bit memori FALSE.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan kondisi hantaran logika XIO tanpa tertukar dengan kontak fisik kabel.</p>
-  <h4>Poin bahasan</h4><p>XIO (Examine If Open / NC): TRUE jika bit memori = 0, FALSE jika bit memori = 1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Simbol grafis --|/|--.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu pisahkan status fisik tombol (NO/NC di panel) dari jenis instruksi di dalam program LD.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sensor penghalang bernilai 0 saat kosong membuat --|/|-- Sensor_Ada bernilai TRUE. Latihan: bila bit DI_Overload = 1, berapa hasil logika --|/|-- DI_Overload? (kunci: FALSE / 0).</p>
-  <h4>Batas Cakupan</h4><p>Jangan samakan langsung NC fisik dengan NC di LD (dibahas di 2D).</p>
-  <h4>Keterkaitan</h4><p>Dasar rangkaian interlock dan fault detection. Sumber: Bolton (2015), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghindari logika ganda (double negation) saat membaca tombol Stop fisik NC.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kondisi lolos kontak NC: aktif hanya bila bit memori = 0 (FALSE).</li>
+    <li>Aturan klasik Stop fail-safe: tombol Stop fisik NC dipasangkan dengan kontak LD NO.</li>
+    <li>Penggunaan kontak LD NC untuk membalik status bit internal atau sensor.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>NC Normally Closed (--|/|--) = NOT(tag); fail-safe putus kabel langsung menghentikan mesin (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Periksa jenis kontak fisik di lapangan (NO atau NC).</li><li>Untuk Stop fisik NC (normal=1, ditekan/putus=0), gunakan kontak LD NO agar mesin mati saat kabel putus.</li><li>Gunakan kontak LD NC bila ingin mendeteksi kondisi tidak aktif (bit=0).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika Stop fisik adalah NC (keadaan diam mengirim 1), maka memakai kontak LD NO memberi hasil RLO = 1 saat diam, dan 0 saat ditekan atau kabel putus. <strong>Latihan:</strong> Tentukan apa yang terjadi pada motor jika Stop fisik NC justru diprogram dengan kontak LD NC.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perancangan rangkaian E-Stop keselamatan fungsional penuh merupakan ranah Buku 22.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sangat penting bagi interlock motor maju/mundur di Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kontak LD NC untuk tombol Stop fisik NC sehingga tombol harus ditekan untuk menjalankan motor.</p>
   </details>
   <details>
-  <summary><h3>C. Koil Keluaran Standar (--( )-- / OTE) dan Koil Negasi (--(/)--)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan penulisan hasil logika rung ke bit output atau memori internal.</p>
+  <summary><h3>C. Koil Keluaran Standar (--( )--)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan penulisan nilai Boolean langsung (TRUE/FALSE) ke bit memori atau terminal DO.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengendalikan beban digital melalui instruksi koil standar.</p>
-  <h4>Poin bahasan</h4><p>OTE (Output Energize): menulis 1 bila rung TRUE, menulis 0 bila rung FALSE.</p>
-  <h4>Definisi &amp; notasi</h4><p>Simbol grafis --( )--.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan hanya satu OTE untuk setiap alamat bit di seluruh program guna menghindari konflik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila kondisi rung TRUE selama 5 detik lalu FALSE, koil DO_Lamp otomatis ON 5 detik lalu OFF. Latihan: apakah OTE mempertahankan nilai 1 setelah rung menjadi FALSE? (kunci: tidak, langsung kembali ke 0).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas koil retentif Set/Reset (Bab 4).</p>
-  <h4>Keterkaitan</h4><p>Menutup setiap rung kendali dasar. Sumber: Petruzella (2023), ed. ke-6, Bab 5.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mengerti sifat koil standar yang selalu menimpa nilai lama pada setiap siklus pemindaian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan langsung Q := RLO pada akhir rung.</li>
+    <li>Satu koil hanya boleh ditulis di satu lokasi (aturan single-coil).</li>
+    <li>Dampak bahaya koil ganda (double coil syndrome) pada alamat sama.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Standard coil --( )--; single-coil rule (1 alamat output = 1 rung penulis) (Petruzella (2017), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung seluruh kondisi pengaktifan untuk satu keluaran Q.</li><li>Gabungkan semua syarat tersebut sebagai cabang paralel di satu rung tunggal.</li><li>Tulis alamat koil Q tepat satu kali di seluruh program.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika Rung 1 menulis Q0 = 1 tetapi Rung 5 menulis Q0 = 0 pada siklus sama, hasil akhir yang dikirim ke terminal DO fisik adalah 0 (last-rung-wins). <strong>Latihan:</strong> Perbaiki dua rung yang sama-sama menulis koil Lampu_Hijau menjadi satu rung tunggal dengan cabang OR.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koil retentif memori baterai cadangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat membedakan koil standar dari Set/Reset di Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis alamat output fisik yang sama pada tiga rung berbeda untuk alasan kemudahan baca.</p>
   </details>
   <details>
-  <summary><h3>D. Menghindari Jebakan Kabel Tombol STOP Fisik (NC vs NO)</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan prinsip fail-safe saat tombol STOP dikabel NC di panel fisik.</p>
+  <summary><h3>D. Koil Negasi (--(/)--)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan penulisan nilai terbalik Q := NOT(RLO) serta kapan sebaiknya dihindari.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menulis instruksi LD yang benar untuk tombol STOP berkabel fisik NC.</p>
-  <h4>Poin bahasan</h4><p>Saat tidak ditekan, tombol STOP NC mengalirkan 24 VDC sehingga bit input PLC = 1!</p>
-  <h4>Definisi &amp; notasi</h4><p>Pakai instruksi --| |-- (NO/XIC) di dalam LD untuk tombol STOP berkabel NC fisik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji dua skenario: (1) normal -> kabel terhubung -> bit=1 -> rung jalan; (2) tombol ditekan atau kabel putus -> bit=0 -> rung berhenti aman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tombol STOP NC fisik memberi bit DI_Stop = 1 saat normal; memakai --| |-- DI_Stop menghasilkan TRUE saat normal dan FALSE saat ditekan atau kabel putus. Latihan: apa yang terjadi jika teknisi salah memasang --|/|-- DI_Stop untuk tombol NC fisik? (kunci: mesin tidak mau jalan saat normal dan justru jalan saat tombol ditekan!).</p>
-  <h4>Batas Cakupan</h4><p>Wajib dikuasai setiap pemrogram PLC.</p>
-  <h4>Keterkaitan</h4><p>Aturan keselamatan kabel putus (wire-break fail-safe). Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Memakai instruksi --|/|-- pada alamat tombol STOP yang sudah berkabel NC fisik di panel.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggunakan koil negasi secara aman dan mengonversinya menjadi kontak negasi bila diperlukan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perilaku Q = 1 saat rung bernilai 0, dan Q = 0 saat rung bernilai 1.</li>
+    <li>Risiko salah baca oleh teknisi shift malam karena warna indikator terbalik.</li>
+    <li>Alternatif lebih jernih: memakai kontak NC di depan koil standar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Negated coil --(/)--; Q := NOT(RLO) (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan apakah fungsi lebih jelas memakai --(/)-- atau kontak NC + --( )--.</li><li>Uji kondisi saat PLC baru beralih ke mode RUN (RLO=0 langsung mengaktifkan Q=1).</li><li>Tambahkan komentar rung eksplisit bila tetap memakai koil negasi.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Indikator Lampu_Standby dengan RLO = status motor (0=berhenti, 1=jalan) menghasilkan Lampu_Standby = 1 saat motor berhenti. <strong>Latihan:</strong> Ubah rung Lampu_Standby memakai kontak NC Motor_Jalan menuju koil standar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sebagian vendor PLC lama tidak mendukung simbol koil negasi secara native.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi opsi instruksi bit di Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai koil negasi untuk mengendalikan motor berbahaya sehingga menyala otomatis saat logika mati.</p>
   </details>
   <details>
-  <summary><h3>E. Kontak Memori Internal (%M / Internal Relay) sebagai Penyangga Logika</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan bit bantu perangkat lunak untuk menyederhanakan rung kompleks.</p>
+  <summary><h3>E. Deteksi Sisi Naik (R_TRIG) dan Sisi Turun (F_TRIG)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pulsa satu siklus pemindaian saat sinyal berubah dari 0 ke 1 atau 1 ke 0.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memisahkan status kondisi sistem (Run_Permissive) dari output fisik solenoid.</p>
-  <h4>Poin bahasan</h4><p>Bit internal tidak terhubung langsung ke terminal sekrup I/O luar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Contoh alamat IEC: %MX0.0 atau tag boolean M_System_Ready.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan bit internal untuk menyimpan status 'Mesin Siap', 'Mode Auto', atau 'Ada Gangguan'.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menggabungkan 5 syarat aman ke satu koil internal M_Ready membuat 10 rung aktuator di bawahnya cukup memanggil 1 kontak M_Ready. Latihan: sebutkan satu manfaat pemakaian bit internal dibanding menyalin 5 kontak di 10 rung (kunci: mudah diubah di satu tempat dan menghemat waktu scan).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas struktur data array/struct.</p>
-  <h4>Keterkaitan</h4><p>Dasar keterbacaan program rapi. Sumber: Bolton (2015), ed. ke-6, Bab 4.</p>
-  </details>
-  <details>
-  <summary><h3>F. Pembuktian Tabel Kebenaran untuk Kombinasi Kontak Dasar</h3></summary>
-  <p><strong>Catatan:</strong> Memverifikasi kebenaran setiap rung bit dengan menuliskan seluruh kombinasi input 0 dan 1.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung jumlah baris tabel kebenaran 2^n untuk n input digital.</p>
-  <h4>Poin bahasan</h4><p>Evaluasi seluruh kombinasi seri (AND) dan paralel (OR) terhadap output akhir.</p>
-  <h4>Definisi &amp; notasi</h4><p>n input digital memiliki 2^n kombinasi status biner.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Isi kolom tiap kontak antara lalu evaluasi output akhir sesuai seri (AND) atau paralel (OR).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 3 input (A, B, C) menghasilkan 2^3 = 8 baris tabel kebenaran lengkap. Latihan: berapa baris tabel kebenaran untuk 4 input digital independen? (kunci: 16 baris).</p>
-  <h4>Batas Cakupan</h4><p>Praktis untuk audit logika kritis.</p>
-  <h4>Keterkaitan</h4><p>Transisi menuju gerbang logika Boolean Bab 3. Sumber: Petruzella (2023), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menerapkan deteksi transisi tepi untuk pemicu hitung atau toggle tanpa pengulangan ganda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>R_TRIG menghasilkan TRUE tepat selama 1 siklus t_scan saat transisi 0 → 1.</li>
+    <li>F_TRIG menghasilkan TRUE tepat selama 1 siklus t_scan saat transisi 1 → 0.</li>
+    <li>Kebutuhan instance data memori internal untuk menyimpan status siklus sebelumnya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>R_TRIG rising edge (CLK, Q); F_TRIG falling edge (CLK, Q); durasi pulsa = 1 × t_scan (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hubungkan sinyal input mentah ke pin CLK blok R_TRIG/F_TRIG.</li><li>Pastikan blok memiliki nama instance unik (tidak dipakai ulang di dua tempat).</li><li>Gunakan keluaran Q untuk memicu aksi sekali jalan (mis. tambah counter).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Sensor botol aktif 200 ms pada PLC ber-t_scan = 4 ms terbaca 50 siklus berturut-turut; R_TRIG memotongnya menjadi tepat 1 pulsa berdurasi 4 ms. <strong>Latihan:</strong> Berapa kali pulsa terjadi pada R_TRIG bila tombol ditekan terus selama 1 detik dengan t_scan = 10 ms?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup penghitung kecepatan tinggi perangkat keras (HSC) untuk encoder.</p>
+  <h4>Keterkaitan</h4>
+  <p>Wajib dipakai pada input counter di Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai instance R_TRIG yang sama pada dua rung berbeda sehingga riwayat statusnya saling menimpa.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Pemetaan Aljabar Boolean ke Ladder Diagram</h2></summary>
-<p><strong>Catatan:</strong> Menerjemahkan fungsi AND, OR, NOT, NAND, NOR, dan XOR menjadi rangkaian kontak seri-paralel yang efisien.</p>
+<summary><h2>Bab 3: Pengunci Diri (Seal-In) dan Rangkaian Start/Stop</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas konstruksi paling ikonik dalam Ladder Diagram: rangkaian start/stop tiga kawat dengan kontak pengunci diri (seal-in).</p>
+
   <details>
-  <summary><h3>A. Gerbang AND (Seri) dan Gerbang OR (Paralel)</h3></summary>
-  <p><strong>Catatan:</strong> Pemetaan langsung operasi perkalian dan penjumlahan Boolean ke tangga LD.</p>
+  <summary><h3>A. Prinsip Rangkaian Start/Stop Tiga Kawat</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan cara tombol sesaat (momentary) mengunci koil tetap hidup setelah jari dilepas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menulis rung AND dan OR untuk syarat banyak sensor.</p>
-  <h4>Poin bahasan</h4><p>AND: Y = A . B (kontak seri); OR: Y = A + B (kontak paralel).</p>
-  <h4>Definisi &amp; notasi</h4><p>Gabungan: Y = (A + B) . C (cabang paralel A,B lalu seri dengan C).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Identifikasi kata 'DAN' sebagai hubungan seri dan 'ATAU' sebagai cabang paralel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa menyala bila (Level_Tinggi OR Mode_Manual) AND NOT_Overload ditulis sebagai dua kontak paralel lalu seri dengan XIC/XIO overload. Latihan: berapa jumlah kontak untuk Y = A . B . C? (kunci: 3 kontak seri).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penyederhanaan Karnaugh 5+ variabel.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat interlock Bab 11-12. Sumber: Petruzella (2023), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merakit dan menguji persamaan Boolean rangkaian start/stop seal-in standar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kontak pengunci (seal-in) dipasang paralel dengan tombol Start.</li>
+    <li>Syarat pemutus (Stop, Overload) dipasang seri untuk menghentikan penguncian.</li>
+    <li>Respons saat tombol Start dilepas vs saat tombol Stop ditekan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seal-in latching circuit: Q := (Start OR Q) AND Stop_NC AND OL_NC (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pasang kontak NO Start paralel dengan kontak NO milik koil Q sendiri.</li><li>Serikan kondisi Stop (fail-safe) dan kontak trip Overload termal.</li><li>Uji keempat transisi keadaan: diam → start → lepas start → stop.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Urutan 4 siklus: (1) Start=1,Stop=1,Q=0 → Q=1; (2) Start=0,Stop=1,Q=1 → Q=1; (3) Start=0,Stop=0,Q=1 → Q=0; (4) Start=0,Stop=1,Q=0 → Q=0. <strong>Latihan:</strong> Tuliskan hasil evaluasi Q jika Start=1, Stop=0 (ditekan), OL=1, dan nilai sebelumnya Q=0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengkabelan kontaktor daya tiga fasa dijelaskan pada referensi listrik industri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar rangkaian jog/inching (3D) dan start/stop multi-stasiun (3C).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang tombol Start seri di luar cabang seal-in sehingga motor mati begitu tombol dilepas.</p>
   </details>
   <details>
-  <summary><h3>B. Teorema De Morgan untuk Menyederhanakan Kontak NC Paralel</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah ekspresi NOT(A . B) menjadi NOT(A) + NOT(B) dan sebaliknya.</p>
+  <summary><h3>B. Prioritas Berhenti (Stop-Dominant) vs Start-Dominant</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan letak kontak Stop di luar vs di dalam cabang paralel Start.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghindari kesalahan logika saat menegasikan kombinasi sensor.</p>
-  <h4>Poin bahasan</h4><p>Hukum dualitas gerbang NAND dan NOR pada kontak LD.</p>
-  <h4>Definisi &amp; notasi</h4><p>!(A . B) = !A + !B; !(A + B) = !A . !B.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk membalik kondisi gabungan, balik setiap kontak (NO menjadi NC, NC menjadi NO) dan tukar seri dengan paralel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: alarm aktif jika tidak (Suhu_Aman AND Tekanan_Aman) diubah menjadi (!Suhu_Aman OR !Tekanan_Aman). Latihan: ubah !(A + B) ke bentuk ekivalen De Morgan (kunci: !A . !B).</p>
-  <h4>Batas Cakupan</h4><p>Alat audit logika alarm paling sering dipakai.</p>
-  <h4>Keterkaitan</h4><p>Mengurangi kesalahan syarat berhenti darurat. Sumber: Petruzella (2023), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memastikan rangkaian motor selalu memprioritaskan perintah berhenti ketika kedua tombol aktif bersamaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Stop di luar cabang paralel → Stop-Dominant (aman).</li>
+    <li>Stop hanya di dalam cabang seal-in → Start-Dominant (berbahaya).</li>
+    <li>Evaluasi kasus tombol Start macet mekanis (stuck button).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Stop-dominant: Q := (Start OR Q) AND Stop; Start-dominant: Q := Start OR (Q AND Stop) (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Substitusikan kondisi uji Start = 1 dan Stop = 0 (keduanya aktif ditekan).</li><li>Pada Stop-dominant: (1 OR Q) AND 0 = 0 (mesin berhenti).</li><li>Pada Start-dominant: 1 OR (Q AND 0) = 1 (mesin tetap jalan!).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika tombol Start macet di 1 dan operator menekan Stop (0), Stop-dominant mematikan motor (Q = 0), sedangkan Start-dominant gagal menghentikannya. <strong>Latihan:</strong> Buktikan dengan substitusi biner bahwa Q = (Start OR Q) AND Stop bernilai 0 saat Start=1, Stop=0, Q_lama=1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Standar keamanan mesin PL/SIL penuh dibahas di Buku 22.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sejajar dengan pemilihan blok RS dibanding SR di Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan kontak Stop seri hanya di bawah tombol Start bukan pada jalur utama menuju koil.</p>
   </details>
   <details>
-  <summary><h3>C. Konstruksi Gerbang XOR untuk Pembanding Dua Kondisi</h3></summary>
-  <p><strong>Catatan:</strong> Membangun detektor ketidakcocokan dua sensor redundan memakai 4 kontak.</p>
+  <summary><h3>C. Rangkaian Start/Stop Multi-Stasiun</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas rangkaian seal-in untuk dua atau lebih lokasi panel kontrol (lokal dan jarak jauh).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menuliskan Y = (A . !B) + (!A . B) dalam satu rung LD.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan dua sinyal biner untuk mendeteksi perbedaan status.</p>
-  <h4>Definisi &amp; notasi</h4><p>XOR bernilai 1 hanya bila kedua input berbeda status.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan dua cabang paralel: cabang atas A seri !B; cabang bawah !A seri B.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dua sakelar batas pintu pengaman harus bernilai sama; keluaran XOR aktif memicu alarm 'Discrepancy Fault'. Latihan: berapa nilai keluaran XOR saat A = 1 dan B = 1? (kunci: 0 / FALSE).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas operasi XOR tingkat word 16-bit.</p>
-  <h4>Keterkaitan</h4><p>Berguna untuk diagnosa kerusakan sensor. Sumber: Bolton (2015), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menggabungkan beberapa tombol Start dan Stop tanpa merusak prioritas berhenti.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Semua tombol Start dihubungkan paralel (logika OR).</li>
+    <li>Semua tombol Stop dihubungkan seri (logika AND).</li>
+    <li>Evaluasi salah satu Stop ditekan memutus keseluruhan sistem.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Multi-station: Q := (Start1 OR Start2 OR Q) AND Stop1 AND Stop2 (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tambahkan setiap tombol Start baru secara paralel terhadap Start1 dan Q.</li><li>Tambahkan setiap tombol Stop baru secara seri di jalur utama menuju koil.</li><li>Uji kondisi silang: Start1 ditekan sementara Stop2 ditekan.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan 2 stasiun, syarat jalan mensyaratkan minimal 1 Start aktif dan seluruh 2 Stop tidak ditekan (1 × 1 = 1). <strong>Latihan:</strong> Tentukan hasil Q untuk Start1=0, Start2=1, Stop1=1, Stop2=0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jaringan komunikasi HMI/SCADA jarak jauh dibahas pada Buku 20–21.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat interlock multi-motor di Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan dua tombol Stop secara paralel sehingga kedua tombol harus ditekan bersama untuk berhenti.</p>
   </details>
   <details>
-  <summary><h3>D. Penyederhanaan Rung Menggunakan Sifat Distribusi dan Absorpsi</h3></summary>
-  <p><strong>Catatan:</strong> Memangkas kontak ganda yang tidak perlu agar rung mudah dibaca teknisi.</p>
+  <summary><h3>D. Mode Jog / Inching Tanpa Mengunci</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan fungsi gerak sesaat (jog) untuk penyetelan posisi konveyor atau mesin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan A + A . B = A dan A . (A + B) = A.</p>
-  <h4>Poin bahasan</h4><p>Buang cabang redundan yang sudah tercakup oleh syarat lebih sederhana.</p>
-  <h4>Definisi &amp; notasi</h4><p>A + A.B = A; A.(A+B) = A.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji kesetaraan dengan tabel kebenaran sebelum menghapus kontak lama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Y = Start + (Start . Ready) dapat disederhanakan menjadi Y = Start. Latihan: sederhanakan Y = A . (A + B) (kunci: A).</p>
-  <h4>Batas Cakupan</h4><p>Jangan menghapus kontak pengaman eksplisit meski secara aljabar tampak berlebih.</p>
-  <h4>Keterkaitan</h4><p>Menjaga kode tetap ringkas. Sumber: Petruzella (2023), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memisahkan jalur Jog agar tidak ikut mengunci kontak seal-in utama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tombol Jog mengaktifkan koil hanya selama tombol ditekan.</li>
+    <li>Pemisahan cabang menggunakan kontak NC Jog di jalur seal-in.</li>
+    <li>Pencegahan risiko motor terus berlari saat tombol Jog dilepas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jog circuit: Q := (Start OR (Q AND NOT Jog) OR Jog) AND Stop (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pasang kontak NC dari tombol Jog seri di dalam jalur seal-in Q.</li><li>Tambahkan cabang paralel NO Jog menuju koil Q (masih di belakang Stop).</li><li>Uji pelepasan tombol Jog: koil harus langsung kembali ke 0.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Saat Jog=1, seal-in terputus (NOT Jog = 0), tetapi koil tetap ON lewat cabang Jog. Begitu Jog dilepas (0), hasil Q kembali menjadi 0. <strong>Latihan:</strong> Uji kasus bila operator menekan Start dan Jog bersamaan (Start=1, Jog=1, Stop=1) lalu melepas Jog.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kontrol posisi presisi motor servo dibahas di Buku 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi ragam tombol operator dasar di Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang tombol Jog langsung paralel dengan Start sehingga ikut mengaktifkan seal-in permanen.</p>
   </details>
   <details>
-  <summary><h3>E. Prioritas Pemetaan Sensor Keamanan pada Sisi Kiri Rung</h3></summary>
-  <p><strong>Catatan:</strong> Konvensi tata letak visual agar syarat izin utama langsung terlihat di awal rung.</p>
+  <summary><h3>E. Indikator Status Jalan, Berhenti, dan Trip</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan bit keluaran motor ke lampu panel sebagai umpan balik visual operator.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menempatkan permisif keselamatan dan Stop di posisi paling kiri.</p>
-  <h4>Poin bahasan</h4><p>Urutan: Permisif / Stop / Overload -> Cabang Start &amp; Seal-in -> Koil Output.</p>
-  <h4>Definisi &amp; notasi</h4><p>Konvensi kiri-ke-kanan memudahkan pembacaan darurat oleh teknisi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Letakkan seluruh kondisi pemutus utama secara seri di sisi kiri sebelum cabang paralel Start/Seal-in.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: meletakkan kontak I_Overload dan I_Estop_OK tepat setelah rail kiri mencegah seal-in tetap mengunci saat gangguan terjadi. Latihan: apa akibatnya jika tombol Stop hanya diletakkan di cabang Start saja tanpa memutus seal-in? (kunci: motor tidak mau berhenti setelah berjalan).</p>
-  <h4>Batas Cakupan</h4><p>Konvensi gaya pemrograman industri.</p>
-  <h4>Keterkaitan</h4><p>Standar kerapian Bab 11-18. Sumber: Bolton (2015), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memprogram tiga lampu status yang saling lepas tanpa kondisi tumpang tindih.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lampu hijau = Motor_Jalan (1).</li>
+    <li>Lampu merah = NOT Motor_Jalan AND NOT Motor_Trip.</li>
+    <li>Lampu kuning = Motor_Trip (overload aktif).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Status lamps: H_Run := Q; H_Stop := NOT Q AND NOT Trip; H_Trip := Trip (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Buat tiga rung terpisah masing-masing untuk lampu hijau, merah, dan kuning.</li><li>Pastikan saat Trip = 1, hanya lampu kuning menyala.</li><li>Cek apakah ada dua lampu yang menyala bertentangan.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Kondisi (Q=0, Trip=1) menghasilkan H_Run=0, H_Stop=0, H_Trip=1 — tepat 1 lampu aktif untuk menghindari kebingungan operator. <strong>Latihan:</strong> Tentukan status ketiga lampu bila (Q=1, Trip=0) dan (Q=0, Trip=0).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Grafik alarm HMI tingkat pabrik dibahas pada Buku 21.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penutup Bab 3 menuju instruksi Set/Reset di Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalakan lampu hijau dari kontak tombol Start, bukan dari umpan balik koil Q atau aux contact.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Instruksi Set/Reset (Latch/Unlatch) dan Bahaya Double Coil</h2></summary>
-<p><strong>Catatan:</strong> Menguasai koil pengunci retentif S/R, dominasi SR vs RS, serta cara menghilangkan konflik penulisan ganda.</p>
+<summary><h2>Bab 4: Instruksi Set/Reset, Bistable SR/RS, dan MCR</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penyimpanan status dengan koil Set/Reset, perbedaan blok standar IEC SR vs RS, serta kendali zona Master Control Relay.</p>
+
   <details>
-  <summary><h3>A. Koil Set (--(S)-- / OTL) dan Reset (--(R)-- / OTU)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan instruksi penulisan satu arah yang mempertahankan status meski rung kembali FALSE.</p>
+  <summary><h3>A. Koil Set (S) dan Reset (R) untuk Penguncian Memori</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme dua koil terpisah yang menyimpan nilai bit hingga perintah lawan tiba.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan pasangan Set/Reset untuk penguncian status alarm atau langkah.</p>
-  <h4>Poin bahasan</h4><p>Instruksi pengunci memori satu arah (latch dan unlatch).</p>
-  <h4>Definisi &amp; notasi</h4><p>SET menulis 1 bila TRUE (diam bila FALSE); RESET menulis 0 bila TRUE (diam bila FALSE).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Setiap alamat bit yang memiliki SET wajib memiliki minimal satu kondisi RESET yang jelas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sensor bocor memicu SET M_Alarm; meski air surut dan sensor kembali 0, M_Alarm tetap 1 sampai operator menekan tombol Ack (RESET). Latihan: apa status M_Alarm bila keduanya (SET dan RESET) bernilai FALSE? (kunci: mempertahankan nilai terakhir sebelumnya).</p>
-  <h4>Batas Cakupan</h4><p>Berbeda dari OTE yang langsung kembali ke 0.</p>
-  <h4>Keterkaitan</h4><p>Alternatif seal-in Bab 11. Sumber: IEC 61131-3:2025 &amp; Petruzella (2023), ed. ke-6, Bab 5.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mengerti bahwa koil Set hanya menaikkan bit ke 1 dan Reset hanya menurunkannya ke 0.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Set (S) bekerja bila RLO = 1 (menulis 1); bila RLO = 0 status bit tetap.</li>
+    <li>Reset (R) bekerja bila RLO = 1 (menulis 0); bila RLO = 0 status bit tetap.</li>
+    <li>Perbedaan dengan koil standar yang selalu menimpa nilai tiap siklus.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Set --(S)-- / Reset --(R)--; sifat retentive-in-scan antar-rung (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Letakkan kondisi pengaktif pada rung koil Set.</li><li>Letakkan kondisi pemutus pada rung koil Reset.</li><li>Bandingkan urutan rung: instruksi yang muncul lebih akhir menang jika keduanya aktif serentak.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika Rung 1 menulis Set(M1)=1 dan Rung 4 menulis Reset(M1)=1 pada siklus sama, nilai akhir M1 adalah 0 (last-rung-wins). <strong>Latihan:</strong> Tentukan nilai akhir M1 bila Rung 1 adalah Reset(M1)=1 dan Rung 4 adalah Set(M1)=1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penyimpanan non-volatil saat listrik padam bergantung deklarasi RETAIN tiap vendor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar perbandingan blok standar SR dan RS pada 4B–4C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat koil Set untuk suatu alarm tetapi lupa menulis kondisi Reset.</p>
   </details>
   <details>
-  <summary><h3>B. Dominasi Reset (SR) versus Dominasi Set (RS)</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan hasil ketika kondisi Set dan Reset aktif bersamaan pada satu scan.</p>
+  <summary><h3>B. Blok Bistable SR (Set-Dominant)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan blok fungsi memori IEC 61131-3 yang memprioritaskan Set saat S dan R sama-sama TRUE.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih blok prioritas yang aman untuk kendali motor dan alarm.</p>
-  <h4>Poin bahasan</h4><p>Blok standar IEC untuk prioritas ketika Set dan Reset bernilai TRUE serentak.</p>
-  <h4>Definisi &amp; notasi</h4><p>SR dominan Reset (output = 0 bila S=1 dan R=1); RS dominan Set (output = 1 bila S=1 dan R=1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tempatkan instruksi Reset di bawah instruksi Set (last-rung-wins) atau pakai blok standar IEC SR/RS sesuai kebutuhan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika tombol Start ditekan macet bersamaan dengan tombol Stop, logika Reset-Dominant memastikan motor tetap mati. Latihan: kondisi mana yang lebih aman untuk katup bahan bakar darurat? (kunci: Reset/Close-Dominant).</p>
-  <h4>Batas Cakupan</h4><p>Aturan keselamatan dasar.</p>
-  <h4>Keterkaitan</h4><p>Wajib dipahami sebelum merancang interlock Bab 12. Sumber: IEC 61131-3:2025.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis dan menguji persamaan keadaan blok SR pada seluruh 4 kombinasi masukan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pin masukan S1 (Set dominan) dan R (Reset).</li>
+    <li>Persamaan keadaan: Q1 := S1 OR (NOT R AND Q1).</li>
+    <li>Skenario khusus ketika aktivasi dianggap lebih prioritas dari reset.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SR flip-flop (IEC 61131-3): saat S1=1, R=1 → Q1=1 (Bolton (2015), Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hubungkan syarat pengaktifan ke S1 dan syarat penghentian ke R.</li><li>Uji tabel kebenaran keempat kombinasi (0,0), (0,1), (1,0), (1,1).</li><li>Hindari SR untuk koil penggerak motor berbahaya.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada S1=1 dan R=1, blok SR menghasilkan Q1 = 1 OR (0 AND Q_lama) = 1 (Set mendominasi). <strong>Latihan:</strong> Sebutkan satu aplikasi indikasi non-berbahaya di mana logika Set-dominant dapat diterima.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan sintaks ST/FBD penuh ada di Buku 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pasangan langsung bagi blok RS pada 4C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai blok SR untuk mengendalikan pompa atau konveyor yang wajib berhenti saat Stop ditekan.</p>
   </details>
   <details>
-  <summary><h3>C. Perilaku Retentif (Non-Volatile) Saat Listrik Panel Padam</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan bit yang otomatis reset menjadi 0 saat power cycle dari bit yang tetap bertahan.</p>
+  <summary><h3>C. Blok Bistable RS (Reset-Dominant)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pilihan standar industri yang memprioritaskan Reset saat S dan R aktif bersamaan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mencegah mesin tiba-tiba berjalan sendiri saat listrik menyala kembali.</p>
-  <h4>Poin bahasan</h4><p>Retentive memory mempertahankan status terakhir melewati kehilangan daya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Non-retentive bit kembali ke 0 saat PLC cold restart.</p>
-  <h4>Rumus &amp; prosedur</h4><p>JANGAN gunakan bit retentif untuk perintah gerak motor tanpa prosedur restart operator!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menyimpan jumlah total produksi botol di memori retentif itu tepat, tetapi menyimpan bit Run_Conveyor di memori retentif berbahaya. Latihan: apa yang terjadi bila motor langsung menyala kembali begitu listrik PLN pulih? (kunci: bahaya cedera teknisi dan tabrakan produk).</p>
-  <h4>Batas Cakupan</h4><p>Standar keselamatan industri IEC 60204-1.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 11 start-stop. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan blok RS untuk kendali motor dan interlock aman.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pin masukan S (Set) dan R1 (Reset dominan).</li>
+    <li>Persamaan keadaan resmi: Q1 := NOT R1 AND (S OR Q1).</li>
+    <li>Mengapa RS selalu lebih aman daripada SR untuk motor, pemanas, dan katup.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>RS flip-flop (IEC 61131-3): saat S=1, R1=1 → Q1=0 (IronPLC; IEC 61131-3, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hubungkan Start (seri syarat izin jalan) ke pin S.</li><li>Hubungkan Stop OR Fault ke pin R1.</li><li>Verifikasi bahwa saat S=1 dan R1=1, keluaran Q1 wajib bernilai 0.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk motor konveyor (S=1, R1=1), hasil evaluasi adalah Q1 = NOT 1 AND (1 OR Q_lama) = 0 (motor mati). <strong>Latihan:</strong> Tentukan keluaran Q1 blok RS bila S=0, R1=0, dan nilai sebelumnya Q1=1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan relai keselamatan perangkat keras E-Stop (Buku 22).</p>
+  <h4>Keterkaitan</h4>
+  <p>Pilihan terbaik menggantikan seal-in panjang di Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menukar nama pin S1/R (SR) dengan S/R1 (RS) saat memilih blok di editor PLC.</p>
   </details>
   <details>
-  <summary><h3>D. Deteksi Sisi Naik (R_TRIG / P) dan Sisi Turun (F_TRIG / N)</h3></summary>
-  <p><strong>Catatan:</strong> Menghasilkan pulsa tepat satu siklus scan saat tombol ditekan atau dilepas.</p>
+  <summary><h3>D. Master Control Relay (MCR) dan Kendali Zona</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan instruksi pengaktifan/penonaktifan satu blok rung sekaligus dengan satu kontak induk.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mencegah penghitungan berulang ketika tombol hanya ditekan satu kali.</p>
-  <h4>Poin bahasan</h4><p>R_TRIG (rising edge) = TRUE 1 scan pada transisi 0 -> 1; F_TRIG = TRUE 1 scan pada 1 -> 0.</p>
-  <h4>Definisi &amp; notasi</h4><p>Setiap instruksi edge membutuhkan 1 bit memori status scan sebelumnya yang unik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan R_TRIG pada input counter atau tombol toggle agar 1 tekanan 200 ms tidak terbaca 25 kali.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada T_scan = 10 ms, menahan tombol 0,5 detik memberi tepat 1 pulsa R_TRIG bukan 50 pulsa. Latihan: bila dua rung berbagi bit memori edge yang sama, apa akibatnya? (kunci: deteksi pulsa gagal/hilang).</p>
-  <h4>Batas Cakupan</h4><p>Prasyarat langsung Bab 8 (Counter).</p>
-  <h4>Keterkaitan</h4><p>Penting untuk tombol toggle dan counter. Sumber: IEC 61131-3:2025.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memetakan perilaku keluaran koil standar vs Set/Reset di dalam zona MCR yang mati.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>MCR membingkai area rung awal hingga rung akhir (MCR_On → MCR_Off).</li>
+    <li>Saat kondisi MCR = 0, semua koil non-retentif di dalam zona dipaksa ke 0.</li>
+    <li>Koil Set/Latch atau counter mempertahankan nilai terakhirnya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>MCR Master Control Relay (instruksi zona program perangkat lunak) (Bolton (2015), Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tempatkan syarat induk di rung pembuka MCR.</li><li>Tutup zona dengan instruksi penutup MCR yang sepadan.</li><li>Audit seluruh koil di dalam zona: tandai mana yang tetap terkunci bila MCR mati.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dalam zona 8 rung MCR berisi 5 koil standar dan 3 koil Set, saat MCR = 0 kelima koil standar mati tetapi 3 koil Set tetap bernilai 1 jika sebelumnya aktif. <strong>Latihan:</strong> Jelaskan mengapa koil penggerak konveyor berbahaya tidak boleh hanya mengandalkan MCR perangkat lunak.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Relai kontaktor pemutus daya utama keselamatan fisik (Hardwired MCR) dibahas di Buku 22.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar pemisahan mode Auto/Manual pada Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira mematikan MCR otomatis mereset seluruh timer dan koil Set di dalam zona tersebut.</p>
   </details>
   <details>
-  <summary><h3>E. Bahaya Double Coil (Duplicate Destructive Bit) dan Solusinya</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali cacat paling klasik di Ladder Diagram: dua koil OTE pada satu alamat sama.</p>
+  <summary><h3>E. Memilih Seal-In vs RS vs Set/Reset Terpisah</h3></summary>
+  <p><strong>Catatan:</strong> Menyandingkan tiga cara mengunci status agar kode mudah dibaca oleh teknisi pemeliharaan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghilangkan konflik penulisan ganda dengan menggabungkan kondisi paralel.</p>
-  <h4>Poin bahasan</h4><p>Jika dua OTE menulis DO_Valve, rung bawah selalu menimpa rung atas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Double coil = penulisan destruktif ganda ke satu alamat keluaran sama.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Solusi: gabungkan cabang Auto dan Manual memakai bit internal M_Auto_Cmd dan M_Man_Cmd ke satu koil OTE DO_Valve.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: rung 3 menyalakan katup untuk Auto, tetapi rung 10 (mode Manual tidak aktif) menulis 0 sehingga katup tidak pernah menyala di mode Auto. Latihan: bagaimana cara terbaik mengecek double coil di IDE PLC? (kunci: fitur Cross-Reference untuk memastikan hanya 1 OTE per alamat output).</p>
-  <h4>Batas Cakupan</h4><p>Pengecualian sah hanya untuk pasangan terkelola SET/RESET.</p>
-  <h4>Keterkaitan</h4><p>Keterampilan debugging wajib. Sumber: Petruzella (2023), ed. ke-6, Bab 5.</p>
-  <h4>Kesalahan umum</h4><p>Menulis dua koil OTE pada alamat DO_Motor yang sama untuk mode Auto dan mode Manual.</p>
-  </details>
-  <details>
-  <summary><h3>F. Audit Keterbacaan: Kapan Memakai Seal-In vs Set/Reset</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan pilihan paling bersih dan mudah dilacak teknisi lapangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan pilihan paling bersih dan mudah dilacak teknisi lapangan.</p>
-  <h4>Poin bahasan</h4><p>Memilih seal-in untuk kontrol kontinyu satu lokasi dan Set/Reset untuk kejadian lintas rung.</p>
-  <h4>Definisi &amp; notasi</h4><p>Seal-in memusatkan syarat Start dan Stop di satu rung tunggal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Set/Reset cocok untuk alarm/event lintas banyak rung berbeda.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: rangkaian start/stop motor tunggal paling jelas memakai seal-in, sedangkan alarm pabrik dari 12 sensor memakai SET yang di-RESET di tombol pusat. Latihan: mana yang lebih mudah menyebabkan bit 'nyangkut' lupa dimatikan? (kunci: Set/Reset bila penulis lupa menambahkan rung Reset).</p>
-  <h4>Batas Cakupan</h4><p>Menutup seluruh instruksi bit dasar.</p>
-  <h4>Keterkaitan</h4><p>Transisi menuju blok Timer Bab 5-7. Sumber: Bolton (2015), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih pola penguncian paling jernih sesuai kompleksitas rangkaian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Seal-in ideal untuk logika start/stop 1–2 baris sederhana.</li>
+    <li>Blok RS unggul saat syarat Set/Reset banyak dalam satu jaringan.</li>
+    <li>Set/Reset terpisah cocok untuk penanda langkah (state) berjauhan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keterbacaan dan pemeliharaan kode (maintainability) (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung jumlah kondisi pengaktif dan pemutus (≥4 syarat lebih rapi memakai RS).</li><li>Pastikan semua pasangan Set dan Reset mudah ditemukan lewat cross-reference.</li><li>Dokumentasikan alasan pemilihan pada komentar rung.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Rangkaian 1 Start + 1 Stop paling ringkas memakai seal-in; 4 izin jalan + 3 syarat trip lebih bersih memakai blok RS. <strong>Latihan:</strong> Tentukan metode paling rapi untuk menyimpan status 'Mesin_Siap' yang dihidupkan di Rung 2 dan dimatikan di Rung 18.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mesin keadaan (state machine) besar lebih sesuai dibangun dengan SFC (Buku 16).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup bahasan memori bit menuju instruksi waktu di Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur seal-in dan koil Set/Reset pada alamat bit yang sama sehingga sulit dilacak.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Timer On-Delay (TON) untuk Penundaan Nyala</h2></summary>
-<p><strong>Catatan:</strong> Memahami diagram waktu TON, preset PT, akumulasi ET, serta aplikasi debounce dan urutan start bertahap.</p>
+<summary><h2>Bab 5: Timer On-Delay (TON) dan Perhitungan Waktu</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah blok fungsi timer standar IEC 61131-3 TON: pin IN, PT, Q, ET, diagram pewaktuan, serta batas resolusi siklus pemindaian.</p>
+
   <details>
-  <summary><h3>A. Anatomi Blok TON: IN, PT, Q, dan ET Menurut IEC 61131-3</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan keempat pin standar blok fungsi timer On-Delay.</p>
+  <summary><h3>A. Struktur Pin dan Prinsip Kerja TON</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan antarmuka standar IEC blok On-Delay Timer (TON).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan kondisi saat Q menjadi TRUE dan saat ET kembali ke nol.</p>
-  <h4>Poin bahasan</h4><p>IN (input pemicu), PT (Preset Time, tipe TIME), Q (output boolean), ET (Elapsed Time).</p>
-  <h4>Definisi &amp; notasi</h4><p>TON menunda transisi 0 -> 1 pada keluaran Q selama durasi PT.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Saat IN = 1, ET menghitung naik dari 0 menuju PT; ketika ET >= PT, Q berubah jadi 1 dan bertahan selama IN tetap 1. Begitu IN = 0, ET dan Q langsung reset ke 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan PT = T#5s, bila IN aktif selama 7 detik, Q baru ON di detik ke-5 dan bertahan ON selama 2 detik sisanya. Latihan: jika IN dimatikan pada detik ke-3 (sebelum mencapai 5 s), apakah Q pernah menyala? (kunci: tidak, langsung reset ke 0).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas timer retentif RTO (dibahas pada Bab 7).</p>
-  <h4>Keterkaitan</h4><p>Blok timer paling sering dipakai di industri. Sumber: IEC 61131-3:2025 &amp; Petruzella (2023), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memetakan empat pin TON (IN, PT, Q, ET) dan memprediksi transisi keluarannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>IN (BOOL) pemicu hitung; PT (TIME) waktu target (Preset Time).</li>
+    <li>Q (BOOL) aktif setelah ET mencapai PT; ET (TIME) waktu berjalan.</li>
+    <li>Saat IN kembali ke 0, ET seketika di-reset ke T#0s dan Q menjadi 0.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>TON On-Delay Timer; tipe data TIME (mis. T#5s, T#250ms) (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Atur nilai PT sesuai kebutuhan tunda (mis. T#4s).</li><li>Pertahankan IN = 1 hingga ET ≥ PT agar Q berubah menjadi 1.</li><li>Jika IN turun ke 0 sebelum PT tercapai, hitungan gugur dan mulai ulang dari 0.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> TON dengan PT = T#5s menerima IN = 1 pada t = 0 s: di t = 3 s ET = 3 s (Q=0); di t = 5 s ET = 5 s (Q=1); saat IN = 0 di t = 7 s, ET = 0 s (Q=0). <strong>Latihan:</strong> Tentukan nilai ET dan Q pada t = 2 s, 6 s, dan 8 s bila PT = T#6s dan IN aktif t = 1–9 s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Timer retentif (RTO) bukan blok dasar IEC 61131-3 standar meski tersedia di beberapa vendor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan langsung pada timer bintang-segitiga di Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap TON tetap melanjutkan hitungan setelah sinyal IN hilang sesaat (flicker).</p>
   </details>
   <details>
-  <summary><h3>B. Diagram Waktu (Timing Diagram) TON pada Pulsa Singkat</h3></summary>
-  <p><strong>Catatan:</strong> Menggambar dan membaca respons Q terhadap pulsa input lebih pendek maupun lebih panjang dari PT.</p>
+  <summary><h3>B. Diagram Pewaktuan (Timing Diagram) TON</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan cara membaca dan menggambar grafik IN, ET, dan Q terhadap sumbu waktu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memprediksi perilaku filter waktu terhadap derau sensor.</p>
-  <h4>Poin bahasan</h4><p>Sumbu horizontal = waktu t; kurva bertingkat IN, ET (tanjakan linear), dan Q.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pulsa input berdurasi < PT ditolak sepenuhnya dan tidak pernah mengaktifkan Q.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan lebar pulsa masuk t_p terhadap nilai preset PT.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: getaran daun konveyor memicu sensor palsu berdurasi 80 ms; memasang TON dengan PT = T#300ms menyaring habis pulsa palsu tersebut. Latihan: berapa durasi minimum agar benda asli memicu Q pada PT = T#300ms? (kunci: >= 300 ms).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas filter RC perangkat keras.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan fungsi debounce Bab 5C. Sumber: Bolton (2015), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup mengenali efek pulsa pendek (glitch) yang lebih singkat dari PT.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sumbu horizontal menunjukkan waktu (s atau ms).</li>
+    <li>Kurva ET menanjak linear 1:1 saat IN = 1.</li>
+    <li>Pulsa IN yang durasinya kurang dari PT tidak pernah menaikkan Q ke 1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Timing diagram; filter debounce perangkat lunak (durasi pulsa ≥ PT) (Bolton (2015), Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Plot perubahan IN dari 0 ke 1 dan 1 ke 0.</li><li>Gambar tanjakan ET hingga mentok di nilai PT.</li><li>Aktifkan garis Q hanya selama ET = PT dan IN masih bernilai 1.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Sensor bergetar memicu pulsa IN = 1 selama 80 ms. Dengan TON PT = T#200ms, karena 80 ms kurang dari 200 ms, keluaran Q tetap 0 (gangguan terfilter). <strong>Latihan:</strong> Berapa durasi minimum pulsa IN agar TON dengan PT = T#350ms dapat menghasilkan Q = 1?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup filter perangkat keras RC pada modul input digital.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar membandingkan TON terhadap TOF dan TP di Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menaruh waktu mulai Q tepat saat IN naik, bukan saat ET mencapai PT.</p>
   </details>
   <details>
-  <summary><h3>C. Filter Debounce Sensor dan Sakelar Mekanis</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah pemicuan ganda dari pantulan kontak tombol atau goyangan produk di konveyor.</p>
+  <summary><h3>C. Akurasi Waktu TON dan Pengaruh Siklus Scan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan selisih kecil waktu nyata akibat waktu pemindaian CPU (jitter).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menetapkan nilai PT debounce yang tidak mengganggu kecepatan produksi.</p>
-  <h4>Poin bahasan</h4><p>T_debounce umum: 10-50 ms untuk tombol; 100-500 ms untuk sensor fotolistrik produk.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio aman: T_debounce <= 0,3 * t_produk.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ukur durasi lewat produk asli di konveyor, lalu pilih PT di bawah 30% durasi tersebut namun di atas noise.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: botol melintas selama 600 ms di depan sensor; debounce PT = T#150ms aman (25% dari 600 ms) dan menolak kilatan cahaya sesaat 50 ms. Latihan: apakah PT = T#800ms aman untuk botol 600 ms? (kunci: tidak, botol tidak akan pernah terdeteksi).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas laju konveyor tinggi > 10 produk/detik.</p>
-  <h4>Keterkaitan</h4><p>Aplikasi praktis TON paling umum. Sumber: Petruzella (2023), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menghitung batas kesalahan maksimum waktu tunda berbasis t_scan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Waktu nyata tunda minimum = PT; maksimum sekitar PT + t_scan.</li>
+    <li>Toleransi tinggi membutuhkan PT jauh lebih besar daripada t_scan.</li>
+    <li>Pertimbangkan tugas siklik interupsi bila presisi milidetik kritis.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Scan jitter Δt_err ≤ t_scan (ms); t_aktual ∈ [PT, PT + t_scan] (Petruzella (2017), Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Catat nilai waktu siklus maksimum PLC (mis. t_scan = 12 ms).</li><li>Hitung galat relatif: %Err = (t_scan / PT) × 100%.</li><li>Pastikan PT minimal 10× lebih besar dari t_scan agar galat di bawah 10%.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk PT = 1.000 ms dan t_scan = 15 ms, galat maksimum akibat scan adalah 1,5%. Untuk PT = 50 ms, galat melonjak ke 30%. <strong>Latihan:</strong> Hitung persentase galat maksimum untuk timer PT = 250 ms pada PLC dengan t_scan = 10 ms.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konfigurasi hardware interrupt tugas cepat dibahas di Buku 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kembali konsep waktu respons dari Buku 14 dan Bab 1C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyetel timer PT = 10 ms pada PLC ber-t_scan = 20 ms dan mengharapkan ketepatan akurat.</p>
   </details>
   <details>
-  <summary><h3>D. Start Bertahap (Staggered Start) Tiga Motor untuk Menekan Lonjakan Arus</h3></summary>
-  <p><strong>Catatan:</strong> Menyalakan konveyor A, B, dan C berjeda waktu agar arus start tidak jatuh serentak.</p>
+  <summary><h3>D. Rangkaian Pemancar Pulsa Berulang (Flasher / Blinker)</h3></summary>
+  <p><strong>Catatan:</strong> Merakit dua blok TON saling mengunci untuk menghasilkan sinyal kedip lampu alarm.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang kaskade dua timer TON berurutan.</p>
-  <h4>Poin bahasan</h4><p>Motor 1 langsung ON -> TON_1 (T#5s) menyalakan Motor 2 -> TON_2 (T#5s) menyalakan Motor 3.</p>
-  <h4>Definisi &amp; notasi</h4><p>t_total = jumlah seluruh nilai PT antar motor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rangkai Q dari timer sebelumnya sebagai syarat IN bagi motor dan timer tahap berikutnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 3 motor masing-masing arus start 60 A; start bertahap jeda 5 s menjaga puncak arus jauh di bawah 180 A (hanya 1 motor start tiap saat). Latihan: kapan Motor 3 menyala bila tombol Start ditekan pada t = 0? (kunci: pada t = 10 s).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan ukuran MCCB atau kabel daya.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan TON pada pengendalian beban pabrik. Sumber: Petruzella (2023), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan durasi ON dan OFF secara terpisah dari dua nilai PT.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>TON_1 mengatur waktu OFF (T_off), TON_2 mengatur waktu ON (T_on).</li>
+    <li>Periode gelombang T_total = T_off + T_on; frekuensi f = 1 / T_total.</li>
+    <li>Kontak NC dari TON_2 mereset TON_1 secara otomatis.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Astabil / blinker; duty cycle = T_on / (T_on + T_off) × 100% (Bolton (2015), Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pasang Enable AND NOT TON_2.Q menuju IN pada TON_1 (PT = T_off).</li><li>Pasang TON_1.Q menuju IN pada TON_2 (PT = T_on).</li><li>Ambil keluaran lampu berkedip dari TON_1.Q.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan T_off = 0,6 s dan T_on = 0,4 s: T_total = 1,0 s, f = 1,0 Hz, dan duty cycle = (0,4 / 1,0) × 100% = 40%. <strong>Latihan:</strong> Hitung periode total, frekuensi (Hz), dan duty cycle bila T_off = 1,5 s dan T_on = 0,5 s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Beberapa PLC memiliki bit clock bawaan; blok TON diajarkan agar portabel lintas vendor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghidupkan lampu peringatan kuning berkedip dari Bab 3E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan kontak NOT TON_2.Q sehingga blinker hanya menyala sekali lalu diam.</p>
   </details>
   <details>
-  <summary><h3>E. Peringatan Awal (Pre-Start Alarm) Sebelum Konveyor Bergerak</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun urutan sirene peringatan 3 detik sebelum motor utama diizinkan hidup.</p>
+  <summary><h3>E. Tunda Peringatan Awal (Pre-Start Alarm) Konveyor</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan TON untuk membunyikan sirene peringatan sebelum motor konveyor mulai berputar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Meningkatkan keselamatan operator di sekitar mesin berputar.</p>
-  <h4>Poin bahasan</h4><p>Start -> Sirene menyala + TON (T#3s) -> setelah 3 s, motor ON dan sirene mati.</p>
-  <h4>Definisi &amp; notasi</h4><p>M_Start_Seq = perintah jalan; TON_Ready.Q = izin gerak motor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pastikan tombol Stop selalu memutus kedua sirene dan motor seketika.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sirene dinyalakan oleh M_Start_Seq seri !TON_Ready.Q, sedangkan motor dinyalakan oleh TON_Ready.Q. Latihan: apa yang terjadi jika operator menekan Stop pada detik ke-2? (kunci: sirene langsung mati dan motor batal start).</p>
-  <h4>Batas Cakupan</h4><p>Wajib pada lini konveyor panjang.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan timer dengan K3 industri. Sumber: Bolton (2015), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengurutkan keluaran sirene lebih dulu selama PT detik sebelum motor aktif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Start mengunci bit izin_start; sirene berbunyi selama izin_start AND NOT TON.Q.</li>
+    <li>Motor aktif hanya setelah TON.Q berubah menjadi 1.</li>
+    <li>Menekan Stop segera memutus sirene maupun motor.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pre-start warning; urutan tunda sekuensial berbasis 1 timer TON (Petruzella (2017), Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Kunci permintaan jalan ke bit Izin_Konveyor lewat seal-in/RS.</li><li>Jalankan TON (PT = T#5s) dari Izin_Konveyor.</li><li>Aktifkan sirene saat Izin_Konveyor AND NOT TON.Q; aktifkan motor saat TON.Q = 1.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika PT = 5 s, antara t = 0–5 s hanya sirene yang berbunyi (motor=0); mulai t = 5 s sirene padam dan motor jalan (motor=1). <strong>Latihan:</strong> Ubah logika sirene bila dikehendaki sirene tetap berbunyi 2 detik pertama setelah motor jalan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sistem peringatan evakuasi darurat terintegrasi berada di Buku 22.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pengantar langsung ke timer tunda mati (TOF) di Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan motor bersamaan dengan sirene di rung yang sama tanpa jeda aman.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Timer Off-Delay (TOF) dan Pulse Timer (TP)</h2></summary>
-<p><strong>Catatan:</strong> Menguasai tunda mati untuk kipas pendingin, serta pulsa berdurasi tetap untuk ejektor dan pelumas otomatis.</p>
+<summary><h2>Bab 6: Timer Off-Delay (TOF) dan Timer Pulse (TP)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melengkapi keluarga timer IEC 61131-3 dengan Off-Delay (TOF) dan Pulse (TP), beserta perbandingan perilakunya terhadap TON.</p>
+
   <details>
-  <summary><h3>A. Anatomi dan Diagram Waktu Timer Off-Delay (TOF)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana Q langsung aktif saat IN = 1 dan bertahan selama PT setelah IN jatuh ke 0.</p>
+  <summary><h3>A. Struktur Pin dan Prinsip Kerja TOF</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan blok timer tunda mati yang menahan keluaran tetap ON selama PT setelah input turun.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memprediksi respons TOF terhadap perubahan sinyal masukan.</p>
-  <h4>Poin bahasan</h4><p>TOF menunda transisi 1 -> 0 keluaran Q selama durasi PT.</p>
-  <h4>Definisi &amp; notasi</h4><p>Saat IN = 1: Q = 1 dan ET = 0. Saat IN turun 1 -> 0: ET naik menuju PT sementara Q tetap 1; ketika ET >= PT, Q mati.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika IN kembali menjadi 1 di tengah hitungan tunda mati, ET langsung di-reset ke 0 dan Q tetap menyala.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kipas pendingin panel dikendalikan TOF T#60s setelah pemanas mati agar panas sisa terbuang. Latihan: bila pemanas hidup kembali 20 detik setelah mati pada PT = 60 s, berapa lama lagi kipas berjalan setelah pemanas benar-benar mati nanti? (kunci: kembali penuh 60 detik).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas termostat analog.</p>
-  <h4>Keterkaitan</h4><p>Kontras langsung terhadap TON Bab 5. Sumber: IEC 61131-3:2025 &amp; Petruzella (2023), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melacak keluaran TOF pada saat IN naik, IN turun, serta saat IN kembali naik di tengah hitungan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saat IN = 1, Q langsung bernilai 1 dan ET = T#0s.</li>
+    <li>Saat IN turun ke 0, ET menghitung naik menuju PT sambil menahan Q = 1.</li>
+    <li>Begitu ET = PT, Q padam menjadi 0.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>TOF Off-Delay Timer; IN, PT, Q, ET (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Gunakan TOF untuk kipas pendingin atau lampu tunda mati.</li><li>Amati bahwa pulsa IN = 1 di tengah hitungan langsung mereset ET kembali ke 0.</li><li>Periksa perilaku saat PLC pertama kali beralih ke RUN.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> TOF (PT = T#10s): IN=1 di t=0 → Q=1; IN turun 0 di t=4 s → ET naik; di t=9 s ET=5 s (Q=1); di t=14 s ET=10 s (Q=0). <strong>Latihan:</strong> Tentukan waktu padam Q jika PT = T#8s, IN=1 di t=0–3 s, mati di t=3–7 s, nyala ulang di t=7–9 s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup konfigurasi hardware off-delay relay panel.</p>
+  <h4>Keterkaitan</h4>
+  <p>Aplikasi klasik pendingin kompresor atau lampu tangga otomatis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira TOF mulai menghitung ET ketika IN naik ke 1 seperti TON.</p>
   </details>
   <details>
-  <summary><h3>B. Jebakan Reset Saat Power Loss pada TOF</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali mengapa banyak insinyur lebih memilih kombinasi TON dibanding TOF.</p>
+  <summary><h3>B. Struktur Pin dan Prinsip Kerja Timer Pulse (TP)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pembangkit pulsa tunggal berdurasi tepat PT tanpa terpengaruh panjang sinyal pemicu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menilai risiko status awal Q saat PLC baru menyala.</p>
-  <h4>Poin bahasan</h4><p>Perbedaan implementasi perilaku booting TOF antar vendor PLC.</p>
-  <h4>Definisi &amp; notasi</h4><p>Selalu uji perilaku timer setelah siklus power OFF-ON di bangku uji sebelum ke pabrik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk portabilitas tinggi, evaluasi apakah logika dapat ditulis memakai TON + kontak NC.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kipas pendingin aman bila tetap OFF saat baru booting dingin, berbeda dari alarm proses. Latihan: sebutkan satu keunggulan memakai TON dengan kontak NC dibanding TOF pada tim lintas merek PLC (kunci: perilaku TON lebih seragam dan mudah dipahami teknisi listrik).</p>
-  <h4>Batas Cakupan</h4><p>Catatan portabilitas kode IEC.</p>
-  <h4>Keterkaitan</h4><p>Mencegah kejutan saat migrasi PLC. Sumber: Bolton (2015), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan pulsa tetap TP dari durasi keluaran TON dan TOF.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saat IN berubah 0 → 1, Q segera menyala 1 dan ET menghitung dari 0 ke PT.</li>
+    <li>Durasi Q = 1 selalu tepat PT.</li>
+    <li>Pemicu ulang IN di tengah pulsa diabaikan (non-retriggerable).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>TP Timer Pulse; non-retriggerable fixed pulse width = PT (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hubungkan pemicu ke IN blok TP dengan PT = durasi pulsa diinginkan.</li><li>Pastikan pemicu berikutnya masuk setelah ET selesai dan IN turun ke 0.</li><li>Gunakan TP untuk solenoid ejektor atau dosis katup waktu tetap.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> TP (PT = T#2s) dipicu IN = 1 selama 0,3 s → Q menyala tepat 2,0 s. Bila IN aktif 5,0 s → Q tetap mati setelah 2,0 s. <strong>Latihan:</strong> Berapa lama katup solenoid terbuka dengan TP PT = T#1,5s bila sensor aktif selama 4,0 s?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aplikasi aliran volume dosis presisi ber-flowmeter dibahas di Buku 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membandingkan ketiga blok waktu pada 6C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan TP memperpanjang waktu keluaran saat tombol pemicu terus ditekan.</p>
   </details>
   <details>
-  <summary><h3>C. Anatomi dan Diagram Waktu Pulse Timer (TP)</h3></summary>
-  <p><strong>Catatan:</strong> Menghasilkan satu pulsa keluaran berdurasi tepat PT tanpa peduli apakah input singkat atau panjang.</p>
+  <summary><h3>C. Perbandingan Perilaku TON, TOF, dan TP</h3></summary>
+  <p><strong>Catatan:</strong> Menyandingkan ketiga blok timer standar IEC pada satu pola pulsa masukan yang identik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengendalikan katup tiup udara atau ejektor pneumatik secara presisi.</p>
-  <h4>Poin bahasan</h4><p>TP membangkitkan pulsa tunggal non-retriggerable berdurasi tetap PT.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada sisi naik IN (0 -> 1), Q langsung = 1 dan ET menghitung dari 0 hingga PT (tidak dapat dipotong lebih awal!).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selama Q = 1, perubahan IN (menjadi 0 maupun 1 lagi) diabaikan hingga ET mencapai PT.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: silinder penolak produk cacat membutuhkan pulsa solenoid tepat 400 ms (TP PT=T#400ms) walau sensor hanya tersentuh 50 ms. Latihan: jika sensor tertahan terus selama 2 detik pada PT = 400 ms, berapa lama solenoid menyala? (kunci: tepat 400 ms, lalu mati).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kontrol posisi servo.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi keluarga 3 timer standar IEC 61131-3. Sumber: IEC 61131-3:2025.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup memilih jenis timer yang tepat tanpa mencoba-coba acak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>TON menunda nyala (Q aktif setelah tunda PT).</li>
+    <li>TOF menunda mati (Q aktif selama IN=1 ditambah tunda PT).</li>
+    <li>TP mengunci lebar pulsa tepat PT sejak tepi naik IN.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Matriks perbandingan TON / TOF / TP pada 1 siklus pemicu (Bolton (2015), Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Catat waktu awal dan akhir sinyal IN (mis. t = 2 s s.d. t = 5 s, durasi 3 s).</li><li>Hitung durasi Q = 1 untuk PT = 2 s pada tiap blok.</li><li>Verifikasi: TON = 1 s (t=4–5); TOF = 5 s (t=2–7); TP = 2 s (t=2–4).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk IN aktif t = 0–6 s dan PT = 2 s: TON aktif 4 s (t=2–6), TOF aktif 8 s (t=0–8), dan TP aktif 2 s (t=0–2). <strong>Latihan:</strong> Hitung waktu mulai, berhenti, dan durasi Q untuk TON, TOF, dan TP bila IN aktif t=1–4 s dan PT=5 s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Timer khusus vendor seperti TONR/TMR disebut hanya sebagai pembanding di 6D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat merangkai logika gabungan timer–counter di Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar menggunakan TON untuk menahan lampu tetap hidup setelah sakelar dimatikan.</p>
   </details>
   <details>
-  <summary><h3>D. Perbandingan Langsung TON, TOF, dan TP dalam Satu Tabel</h3></summary>
-  <p><strong>Catatan:</strong> Memilih jenis timer paling tepat dari kebutuhan urutan waktu kerja.</p>
+  <summary><h3>D. Strategi Membuat Timer Retentif Memakai Logika Dasar</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan cara menjumlahkan akumulasi waktu kerja saat IN sering berhenti dan hidup kembali.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan pemicu mulai, perilaku pulsa pendek, dan reset ketiga timer.</p>
-  <h4>Poin bahasan</h4><p>TON: tunda ON; TOF: tunda OFF; TP: pulsa tetap tidak terinterupsi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tiga blok timer baku menurut standar IEC 61131-3.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cocokkan skenario aplikasi terhadap respons saat IN naik dan saat IN turun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jeda start motor -> TON; kipas pasca-henti -> TOF; tembakan udara ejektor -> TP. Latihan: timer mana yang tetap menyelesaikan hitungan PT meski IN langsung turun ke 0? (kunci: TP).</p>
-  <h4>Batas Cakupan</h4><p>Rangkuman Bab 5-6.</p>
-  <h4>Keterkaitan</h4><p>Menghindari salah pilih blok timer. Sumber: IEC 61131-3:2025.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami konsep timer retentif untuk mencatat jam operasi mesin.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>TON standar kehilangan ET saat IN turun ke 0.</li>
+    <li>Gunakan pulsa 1 detik (blinker Bab 5D) + counter CTU (Bab 7) untuk akumulasi retentif.</li>
+    <li>Sediakan tombol Reset khusus untuk mengembalikan total jam ke nol.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Retentive timing via 1 s pulse + CTU (jam kerja = CV / 3.600) (Petruzella (2017), Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Kirim pulsa 1 s AND Motor_Jalan ke input CU counter CTU.</li><li>Biarkan CV bertahan meski Motor_Jalan berubah menjadi 0.</li><li>Hubungkan tombol Reset_Jam ke pin R counter.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Motor jalan 20 menit (1.200 s) lalu 40 menit (2.400 s): total CV = 3.600 pulsa (tepat 1,0 jam operasi). <strong>Latihan:</strong> Hitung nilai CV counter jika motor beroperasi 2 jam 15 menit memakai pulsa 1 detik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengelolaan jam perawatan berbasis database SCADA dibahas di Buku 21.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan logis langsung menuju Bab 7 (Counter).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan TON tunggal untuk menghitung total jam kerja mesin yang sering hidup–mati.</p>
   </details>
   <details>
-  <summary><h3>E. Merangkai Lampu Berkedip (Flasher / Blinker) dari Dua Timer TON</h3></summary>
-  <p><strong>Catatan:</strong> Membangun generator gelombang kotak 1 Hz (0,5 s ON / 0,5 s OFF) memakai dua TON saling mengunci.</p>
+  <summary><h3>E. Kasus Kipas Pendingin Pasca-Henti Mesin (TOF)</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan TOF untuk menjaga kipas pendingin tetap berputar setelah pemanas dimatikan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membangun generator gelombang kotak 1 Hz (0,5 s ON / 0,5 s OFF) memakai dua TON saling mengunci.</p>
-  <h4>Poin bahasan</h4><p>Menghitung frekuensi kedip lampu indikator alarm dari dua preset PT.</p>
-  <h4>Definisi &amp; notasi</h4><p>T_period = PT_ON + PT_OFF; f = 1 / T_period (Hz); duty cycle = PT_ON / T_period.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan kontak NC dari TON_2 untuk memicu TON_1 dan kontak Q dari TON_1 untuk memicu TON_2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: PT_ON = T#500ms dan PT_OFF = T#500ms menghasilkan periode 1,0 s (1 Hz) dengan duty cycle 50%. Latihan: atur PT_ON dan PT_OFF untuk lampu peringatan cepat 2 Hz duty cycle 25% (kunci: PT_ON = 125 ms, PT_OFF = 375 ms).</p>
-  <h4>Batas Cakupan</h4><p>Ketelitian dipengaruhi variasi T_scan.</p>
-  <h4>Keterkaitan</h4><p>Latihan klasik penguasaan timer berinteraksi. Sumber: Petruzella (2023), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memastikan kipas langsung menyala saat pemanas aktif dan baru padam PT detik sesudahnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungkan bit Pemanas_Aktif ke pin IN blok TOF.</li>
+    <li>Atur PT sesuai kebutuhan pendinginan (mis. T#30s).</li>
+    <li>Tambahkan tombol override pembersihan darurat bila diperlukan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Post-cooling timer menggunakan TOF (Bolton (2015), Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Setel Pemanas_Aktif sebagai masukan IN blok TOF.</li><li>Hubungkan TOF.Q langsung ke koil Kipas_Pendingin.</li><li>Pastikan start ulang sebelum 30 s menjaga kipas tetap berjalan tanpa jeda.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pemanas menyala 120 s lalu mati; dengan TOF PT = 30 s, kipas tetap berputar hingga t = 150 s. <strong>Latihan:</strong> Ubah skenario jika kipas juga diminta mulai berputar 5 detik lebih dulu sebelum pemanas menyala.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup perhitungan laju perpindahan panas termal konveksi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok Timer (Bab 5–6) menuju Counter (Bab 7).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan tombol Stop langsung ke kipas sehingga kipas ikut berhenti sebelum suhu turun.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Timer Retentif, Cascading, dan Presisi Waktu Scan</h2></summary>
-<p><strong>Catatan:</strong> Mengenal penghitung waktu kumulatif (RTO), rantai waktu berjam-jam, serta dampak T_scan terhadap akurasi timer.</p>
+<summary><h2>Bab 7: Counter IEC 61131-3: CTU, CTD, dan CTUD</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penghitung naik (CTU), penghitung turun (CTD), serta penghitung dua arah (CTUD) dengan pemicu sisi naik.</p>
+
   <details>
-  <summary><h3>A. Konsep Timer Retentif (RTO) untuk Menghitung Jam Operasi</h3></summary>
-  <p><strong>Catatan:</strong> Mempertahankan nilai akumulasi ET ketika input berhenti sementara, hingga reset eksplisit diberikan.</p>
+  <summary><h3>A. Counter Up (CTU) — Menghitung Maju ke Preset</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan antarmuka standar blok penghitung naik CTU (CU, R, PV, Q, CV).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan RTO untuk pengingat jadwal perawatan bantalan atau ganti oli.</p>
-  <h4>Poin bahasan</h4><p>ET tidak kembali ke 0 saat IN = 0; hanya kembali ke 0 saat pin R (Reset) bernilai TRUE.</p>
-  <h4>Definisi &amp; notasi</h4><p>Timer akumulatif memerlukan reset eksplisit dari operator atau logika perawatan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada IEC 61131-3 murni yang tidak memiliki blok RTO bawaan, kombinasikan timer pendek dengan counter jam.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: motor bekerja 3 jam pagi dan 4 jam sore; RTO menyimpan total 7 jam tanpa hilang saat istirahat siang. Latihan: kapan ET pada RTO kembali ke nol? (kunci: hanya saat input Reset diaktifkan).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas sistem CMMS perawatan penuh.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan TON dengan Counter Bab 8. Sumber: Petruzella (2023), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung perubahan nilai CV dan status Q pada setiap transisi CU dari 0 ke 1.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>CU masukan pulsa naik (0 → 1 menaikkan CV +1); R mereset CV = 0.</li>
+    <li>PV (Preset Value) target integer; CV (Current Value) nilai kini.</li>
+    <li>Q bernilai TRUE selama CV ≥ PV.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>CTU Count Up; tipe data INT; kondisi aktif Q := (CV ≥ PV) (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pasang sinyal sensor melewati R_TRIG ke CU.</li><li>Setel PV sesuai jumlah kemasan (mis. 12 botol/dus).</li><li>Hubungkan sinyal reset siklus selesai ke pin R.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan PV = 12, setelah 11 botol lewat CV = 11 (Q=0); pada botol ke-12 CV = 12 (Q=1, dus penuh). <strong>Latihan:</strong> Tentukan nilai CV dan Q jika ada 15 pulsa masuk ke CTU ber-PV = 12 tanpa reset R.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Overflow INT (+32.767) dihindari memakai DINT untuk hitungan jutaan (Buku 17).</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipasangkan dengan timer pada Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan reset R sehingga dus berikutnya langsung bernilai Q = 1.</p>
   </details>
   <details>
-  <summary><h3>B. Merangkai Timer + Counter (Cascading) untuk Durasi Sangat Panjang</h3></summary>
-  <p><strong>Catatan:</strong> Mengatasi batas tipe data atau memantau durasi hari/minggu dengan kombinasi pulsa 1 menit dan counter.</p>
+  <summary><h3>B. Counter Down (CTD) — Menghitung Mundur ke Nol</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan blok CTD (CD, LD, PV, Q, CV) untuk pelacakan sisa stok atau hitungan mundur batch.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung preset counter untuk target durasi jam atau hari.</p>
-  <h4>Poin bahasan</h4><p>1 jam = 60 pulsa 1 menit; 1 hari = 1.440 pulsa 1 menit.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cascading timer-counter membagi durasi besar menjadi hitungan integer kecil.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan timer osilator 1 menit untuk memberi pulsa CU pada counter CTU.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: memantau interval pelumasan 10 jam memakai pulsa 1 menit dengan PV counter = 600. Latihan: berapa PV counter untuk interval 72 jam berbasis pulsa 1 menit? (kunci: 4.320).</p>
-  <h4>Batas Cakupan</h4><p>Mengurangi risiko overflow integer kecil.</p>
-  <h4>Keterkaitan</h4><p>Jembatan ke Bab 8 (Counter). Sumber: Bolton (2015), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca membedakan pin Load (LD) pada CTD dari pin Reset (R) pada CTU.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>LD mengisi ulang CV := PV (bukan nol).</li>
+    <li>CD menurunkan CV −1 pada setiap transisi 0 → 1.</li>
+    <li>Q bernilai TRUE selama CV ≤ 0.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>CTD Count Down; LD Load Preset; kondisi aktif Q := (CV ≤ 0) (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Aktifkan LD sesaat di awal batch untuk memuat PV ke CV.</li><li>Kirim pulsa pengeluaran barang ke pin CD.</li><li>Gunakan Q = 1 sebagai penanda batch habis.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Batch awal PV = 50: setelah 35 item keluar, CV = 15 (Q=0); setelah 15 item lagi keluar, CV = 0 (Q=1). <strong>Latihan:</strong> Tentukan CV dan Q pada CTD (PV = 20) setelah LD ditekan lalu menerima 22 pulsa CD.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Nilai negatif CV tetap sah hingga batas bawah tipe INT (−32.768).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi opsi penghitung batch di 7A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memicu pin LD sebelum mulai menghitung sehingga CV sudah 0 sejak awal.</p>
   </details>
   <details>
-  <summary><h3>C. Dampak Waktu Scan terhadap Galat Resolusi Timer</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa timer 100 ms pada PLC ber-scan 15 ms bisa aktif terlambat hingga 15 ms.</p>
+  <summary><h3>C. Counter Up/Down (CTUD) untuk Melacak Stok Zona</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jumlah objek aktif di dalam konveyor, gudang kecil, atau ruang parkir.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menaksir batas deviasi waktu maksimum timer perangkat lunak.</p>
-  <h4>Poin bahasan</h4><p>Rentang waktu aktif aktual berada di antara PT hingga PT ditambah satu waktu scan T_scan pada timer sinkron per-scan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Galat relatif maksimum = T_scan / PT * 100%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jangan mengandalkan timer LD biasa untuk aplikasi sinkronisasi < 5 ms.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada T_scan = 12 ms dan PT = 100 ms, output Q dapat aktif di rentang 100 hingga 112 ms (galat hingga +12%). Latihan: berapa galat relatif maksimum jika PT = 1.000 ms pada T_scan yang sama? (kunci: +1,2%, jauh lebih akurat).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas timer perangkat keras interrupt.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan disiplin presisi otomasi. Sumber: Petruzella (2023), ed. ke-6, Bab 5.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memantau kapasitas penuh (QU) sekaligus kosong (QD) dari satu blok CTUD.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pin CU menaikkan CV +1; pin CD menurunkan CV −1.</li>
+    <li>QU aktif bila CV ≥ PV; QD aktif bila CV ≤ 0.</li>
+    <li>Pin R mengembalikan CV ke 0; pin LD memuat PV ke CV.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>CTUD Count Up/Down; QU := (CV ≥ PV); QD := (CV ≤ 0) (Bolton (2015), Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hubungkan sensor masuk zona ke CU dan sensor keluar zona ke CD.</li><li>Setel PV = kapasitas maksimum zona.</li><li>Pakai QU menutup gerbang masuk dan QD menandai zona kosong.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Ruang parkir kapasitas PV = 10: 7 masuk (CV=7), 3 keluar (CV=4), 6 masuk lagi (CV=10, QU=1 → lampu PENUH menyala). <strong>Latihan:</strong> Hitung nilai CV, QU, dan QD jika PV = 5, 4 benda masuk, 2 keluar, lalu 3 masuk kembali.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dua kendaraan serentak melewati sensor memerlukan dua jalur atau buffer perangkat keras.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat pemantauan kapasitas sistem pada Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan satu sensor saja di pintu dua arah sehingga tidak membedakan masuk vs keluar.</p>
   </details>
   <details>
-  <summary><h3>D. Mengonversi Format Tipe Data TIME IEC 61131-3</h3></summary>
-  <p><strong>Catatan:</strong> Menulis satuan waktu secara eksplisit (ms, s, m, h, d) agar bebas salah faktor 1.000.</p>
+  <summary><h3>D. Batas Frekuensi Pulsa Counter Perangkat Lunak</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan hubungan antara lebar pulsa sensor dan waktu siklus PLC.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghindari kekeliruan antara milidetik dan detik pada preset PT.</p>
-  <h4>Poin bahasan</h4><p>T#500ms, T#2s500ms, T#1m30s, T#1h.</p>
-  <h4>Definisi &amp; notasi</h4><p>Literal TIME diawali prefiks T# diikuti angka dan satuan waktu.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu gunakan penulisan literal IEC yang jelas alih-alih angka mentah integer.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sistem berbasis ms, menulis angka 5 hanya memberi tunda 5 ms, bukan 5 detik (5.000 ms). Latihan: tuliskan durasi 2 menit 15 detik dalam format literal IEC TIME (kunci: T#2m15s).</p>
-  <h4>Batas Cakupan</h4><p>Mencegah kesalahan satuan waktu paling umum.</p>
-  <h4>Keterkaitan</h4><p>Standar IEC 61131-3:2025.</p>
-  <h4>Kesalahan umum</h4><p>Kewaspadaan dasar setiap pemrogram PLC.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menghitung apakah objek bergerak terlalu cepat bagi counter LD biasa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satu pulsa harus bertahan ON ≥ t_scan dan OFF ≥ t_scan.</li>
+    <li>Periode minimum pulsa T_min ≥ 2 × t_scan.</li>
+    <li>Frekuensi maksimum teoritis f_maks ≈ 1 / (2 × t_scan).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>f_maks = 1 / (2 · t_scan) (Hz); T_pulsa ≥ t_scan (ms) (Petruzella (2017), Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Ukur t_scan maksimum PLC (mis. 10 ms = 0,01 s).</li><li>Hitung f_maks = 1 / (2 × 0,01) = 50 Hz.</li><li>Bila melampaui f_maks, alihkan ke modul High-Speed Counter (HSC).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Botol melaju 80 botol/detik (lebar pulsa 6 ms) pada PLC ber-t_scan = 10 ms: pulsa terlewat karena 6 ms kurang dari 10 ms. <strong>Latihan:</strong> Hitung frekuensi maksimum teoritis counter LD bila PLC mencatat t_scan = 4 ms.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemrograman modul HSC khusus berada pada Buku 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan batas CPU (Buku 14) ke akurasi hitungan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalahkan sensor fotolistrik rusak saat kehilangan hitungan akibat pulsa lebih cepat dari scan.</p>
   </details>
   <details>
-  <summary><h3>E. Daftar Periksa Audit Penggunaan Timer dalam Proyek</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan setiap blok timer memiliki nama tag unik, nilai PT logis, dan tidak ada reset konflik.</p>
+  <summary><h3>E. Cascading Dua Counter untuk Hitungan Besar</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan keluaran Q counter pertama ke CU counter kedua guna menghitung nilai besar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mencegah tabrakan instance data block timer yang menyebabkannya macet.</p>
-  <h4>Poin bahasan</h4><p>Setiap instans TON/TOF/TP wajib memakai tag memori terpisah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Instans timer = struktur memori terdedikasi berisi PT, ET, IN, dan Q.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa dengan Cross-Reference agar satu nama timer tidak pernah dipakai di dua rung berbeda.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menyalin rung timer tanpa mengganti nama tag T_Delay_1 membuat kedua rung saling mengacaukan ET. Latihan: sebutkan dampak memanggil instans TON yang sama pada dua rung paralel (kunci: waktu melompat tidak menentu dan Q gagal bekerja benar).</p>
-  <h4>Batas Cakupan</h4><p>Menutup seluruh rangkaian Bab Timer.</p>
-  <h4>Keterkaitan</h4><p>Transisi menuju Counter Bab 8-9. Sumber: Petruzella (2023), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung kapasitas total gabungan dua counter berseri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kapasitas gabungan = PV₁ × PV₂.</li>
+    <li>Saat CTU₁ mencapai PV₁, CTU₁.Q memicu CU CTU₂ sekaligus mereset CTU₁.</li>
+    <li>Cocok untuk pengelompokan unit (botol → dus → palet).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cascaded counters: Total = (CV₂ × PV₁) + CV₁ (Bolton (2015), Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pasang CTU₁ dengan PV₁ = jumlah botol/dus (mis. 24).</li><li>Hubungkan CTU₁.Q ke R CTU₁ dan ke CU CTU₂ (PV₂ = 50 dus/palet).</li><li>Hitung total unit dari (CV₂ × PV₁) + CV₁.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> PV₁ = 24 dan PV₂ = 50 (1.200 botol/palet): saat CV₂ = 12 dan CV₁ = 7, total = (12 × 24) + 7 = 295 botol. <strong>Latihan:</strong> Hitung total item jika PV₁ = 12, CV₂ = 8, dan CV₁ = 5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Instruksi aritmatika 32-bit DINT dibahas penuh pada Buku 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan kombinasi timer dan counter di Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mereset CTU₁ saat memicu CTU₂ sehingga CTU₂ hanya bertambah sekali.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Counter Naik (CTU) dan Turun (CTD)</h2></summary>
-<p><strong>Catatan:</strong> Menguasai penghitung kejadian diskrit standar IEC 61131-3 untuk pengepakan, batch produksi, dan pemantauan stok.</p>
+<summary><h2>Bab 8: Kombinasi Timer dan Counter pada Rangkaian Otomatis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memadukan blok timer (Bab 5–6) dan counter (Bab 7) untuk menyelesaikan logika pengemasan, deteksi macet, dan siklus bertahap.</p>
+
   <details>
-  <summary><h3>A. Anatomi Blok CTU: CU, R, PV, Q, dan CV</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan lima pin standar penghitung naik IEC 61131-3.</p>
+  <summary><h3>A. Deteksi Kemacetan Konveyor (Jam Detection)</h3></summary>
+  <p><strong>Catatan:</strong> Mendeteksi botol berhenti di depan sensor terlalu lama menggunakan timer TON.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan kapan nilai CV bertambah, kapan Q aktif, dan kapan reset terjadi.</p>
-  <h4>Poin bahasan</h4><p>CU (count up edge), R (reset), PV (preset value), Q (done bit), CV (current value).</p>
-  <h4>Definisi &amp; notasi</h4><p>CTU menaikkan CV sebesar 1 setiap sisi naik (0 -&gt; 1) pada pin CU.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Q menjadi TRUE saat CV &gt;= PV; saat R = TRUE, CV langsung menjadi 0 dan Q menjadi FALSE.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kotak menampung PV = 12 botol; setelah 12 botol lewat, CV = 12 dan Q menyalakan lampu 'Kotak Penuh'. Latihan: bila botol ke-13 lewat tanpa reset, berapa nilai CV? (kunci: 13, Q tetap TRUE).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas High-Speed Counter (HSC) &gt; 10 kHz.</p>
-  <h4>Keterkaitan</h4><p>Blok penghitung paling umum. Sumber: IEC 61131-3:2025 &amp; Petruzella (2023), ed. ke-6, Bab 8.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan benda lewat normal dari kemacetan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sensor tertutup sesaat (mis. 0,4 s) saat botol melaju normal.</li>
+    <li>Macet terjadi bila sensor tertutup kontinu melampaui PT (mis. T#3s).</li>
+    <li>Keluaran TON.Q mengunci alarm Macet lewat blok RS.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jam timer: IN := Sensor_Botol; PT &gt; t_lewat_normal (Petruzella (2017), Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hubungkan Sensor_Botol ke IN blok TON (PT = T#3s).</li><li>Pasang TON.Q ke S blok RS alarm Macet; tombol Reset_Alarm ke R1.</li><li>Uji normal (0,4 s) vs macet (4,0 s).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Botol normal melewati sensor 0,5 s. Dengan PT = 3,0 s, margin aman sebesar 6× lipat mencegah alarm palsu. <strong>Latihan:</strong> Tentukan PT yang masuk akal bila botol terpanjang melewati sensor selama 1,2 s pada kecepatan paling lambat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pencegahan mekanis penumpukan botol di rel panduan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Aplikasi langsung dari pemahaman durasi pulsa Bab 5B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyetel PT lebih pendek daripada waktu lewat botol lambat sehingga memicu alarm palsu.</p>
   </details>
   <details>
-  <summary><h3>B. Anatomi Blok CTD: CD, LD, PV, Q, dan CV</h3></summary>
-  <p><strong>Catatan:</strong> Memahami penghitung mundur dari nilai PV menuju nol.</p>
+  <summary><h3>B. Pengemasan Botol Berbatas Waktu dan Jumlah</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan CTU (hitung 6 botol) dan TON (jeda penggeser dus 2 detik).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan CTD untuk menghitung sisa stok atau sisa pukulan mesin.</p>
-  <h4>Poin bahasan</h4><p>CD (count down edge), LD (load preset), PV, Q, CV.</p>
-  <h4>Definisi &amp; notasi</h4><p>CTD memuat nilai PV ke CV saat LD = TRUE dan mengurangi CV sebesar 1 tiap sisi naik CD.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Q menjadi TRUE ketika CV &lt;= 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mesin pelubang dijatah PV = 50 siklus sebelum inspeksi; setiap pukulan mengurangi CV hingga CV = 0 mengaktifkan Q. Latihan: apakah CV pada CTD otomatis memuat ulang PV saat mencapai 0? (kunci: tidak, harus dipicu LD).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada tipe data INT/DINT dasar.</p>
-  <h4>Keterkaitan</h4><p>Pasangan langsung CTU. Sumber: IEC 61131-3:2025.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca menyusun penghentian sementara konveyor botol saat dus penuh diganti.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>CTU menghitung 6 botol lalu memicu status Dus_Penuh.</li>
+    <li>Dus_Penuh menjalankan konveyor penggeser dus selama PT = T#2s.</li>
+    <li>Selesai 2 s, TON.Q mereset CTU untuk siklus berikutnya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batching logic: CTU (PV=6) → TON (PT=2s) → Reset CTU (Bolton (2015), Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Gunakan Sensor_Botol melewati R_TRIG menuju CU CTU (PV = 6).</li><li>Kunci CTU.Q ke Ganti_Dus untuk menghentikan pengisian dan menjalankan TON 2 s.</li><li>Gunakan TON.Q mereset CTU dan membuka kunci Ganti_Dus.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada 600 botol/jam, terbentuk 100 dus/jam; total waktu ganti dus adalah 100 × 2 s = 200 s (5,6% waktu siklus). <strong>Latihan:</strong> Hitung jumlah dus/jam dan total waktu ganti dus untuk 1.200 botol/jam (PV = 12, PT = 3 s).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Urutan pengemas multi-stasiun kompleks lebih ideal disusun dengan SFC (Buku 16).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan sekaligus Bab 2E, Bab 5A, dan Bab 7A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai reset langsung CTU.Q tanpa jeda sehingga konveyor dus tidak sempat berpindah.</p>
   </details>
   <details>
-  <summary><h3>C. Mengapa Counter Bekerja Berbasis Sisi Naik (Edge-Triggered)</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa menahan sensor ON selama 3 detik tetap hanya menambah hitungan 1.</p>
+  <summary><h3>C. Pembatas Percobaan Gagal (Retry Counter) Start Mesin</h3></summary>
+  <p><strong>Catatan:</strong> Mengizinkan 3 kali percobaan start otomatis dengan jeda 5 detik sebelum mengunci Lockout.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan counter internal yang sudah ber-edge dari kebutuhan debounce.</p>
-  <h4>Poin bahasan</h4><p>Transisi 0 -&gt; 1 memicu kenaikan CV tepat satu kali per siklus scan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sinyal yang berkedip (bounce) 4 kali dalam 100 ms akan menambah hitungan 4 kali!</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu pasang filter debounce TON (Bab 5C) di depan input CU bila sensor rentan getar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kardus tergetar di depan sensor fotolistrik menghasilkan 3 pulsa palsu; debounce 100 ms menjaga hitungan tepat 1. Latihan: berapa kenaikan CV bila sensor menyala kontinu 10 detik tanpa turun? (kunci: 1).</p>
-  <h4>Batas Cakupan</h4><p>Penting untuk akurasi jumlah produksi.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 5C dengan Bab 8A. Sumber: Petruzella (2023), ed. ke-6, Bab 8.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggabungkan TON jeda ulang dan CTU batas percobaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiap kegagalan start memicu jeda pendinginan TON (PT = T#5s).</li>
+    <li>Setelah 3 kali gagal (CTU.CV = 3), sistem mengunci alarm Fault permanen.</li>
+    <li>Start berhasil langsung mereset counter percobaan ke nol.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Retry limit: PV = 3 percobaan; lockout hingga operator menekan Reset (Petruzella (2017), Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Kirim sinyal Gagal_Start ke CU CTU (PV = 3) dan mulai jeda TON 5 s.</li><li>Izinkan percobaan ulang hanya bila TON.Q = 1 AND NOT CTU.Q.</li><li>Reset CTU saat Mesin_Berhasil_Jalan atau Reset manual ditekan.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan jeda 5 s, 3 kegagalan beruntun menghabiskan 3 × 5 s = 15 s sebelum alarm Lockout menghentikan sistem. <strong>Latihan:</strong> Berapa total waktu sebelum lockout bila batas percobaan dinaikkan menjadi 4 kali dengan jeda 8 s?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengaman pembakaran boiler penuh wajib mengikuti standar NFPA/IEC keselamatan (Buku 22).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengamankan peralatan dari kerusakan berulang saat gagal start.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengizinkan percobaan ulang tanpa batas yang membakar motor starter.</p>
   </details>
   <details>
-  <summary><h3>D. Reset Otomatis Batch Counter untuk Pengepakan Berulang</h3></summary>
-  <p><strong>Catatan:</strong> Mereset CTU otomatis sesaat setelah Q aktif sambil menggerakkan konveyor kotak.</p>
+  <summary><h3>D. Deteksi Frekuensi Aliran Lambat (Watchdog Pulsa)</h3></summary>
+  <p><strong>Catatan:</strong> Memantau apakah poros berputar minimal sekali dalam rentang waktu PT.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mereset CTU otomatis sesaat setelah Q aktif sambil menggerakkan konveyor kotak.</p>
-  <h4>Poin bahasan</h4><p>Menghindari kehilangan hitungan kotak saat proses pemindahan sedang berlangsung.</p>
-  <h4>Definisi &amp; notasi</h4><p>Hubungkan Q (atau pulsa selesai dorong) ke pin R pada CTU.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pastikan sinyal R tidak hanya hidup 1 scan bila ada lampu indikator atau silinder yang perlu waktu bergerak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: saat CV = 12, aktifkan timer TP 2 s untuk mendorong kotak penuh keluar dan reset counter saat dorongan selesai. Latihan: mengapa mereset CTU langsung oleh Q tanpa tunda dapat membuat silinder pendorong gagal bergerak? (kunci: Q hanya aktif 1 scan lalu langsung hilang).</p>
-  <h4>Batas Cakupan</h4><p>Pola pemrograman industri penting.</p>
-  <h4>Keterkaitan</h4><p>Menghindari bug paling sering pada batching. Sumber: Bolton (2015), ed. ke-6, Bab 8.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat membuat pengawas putaran (motion watchdog) berbasis sensor proximity.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sensor berputar normal memicu transisi 0→1 dan 1→0 setiap siklus.</li>
+    <li>Dua timer TON (diam di 0 dan diam di 1) mendeteksi poros macet di mana pun.</li>
+    <li>Bila salah satu timer mencapai PT, alarm Poros_Macet aktif.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Stall watchdog: TON_H (IN=Prox) dan TON_L (IN=NOT Prox) (Bolton (2015), Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Ukur periode putaran paling lambat (60 rpm = 1 s/putaran).</li><li>Atur PT kedua timer ke ~2–3× periode (T#2,5s).</li><li>Gabungkan (TON_H.Q OR TON_L.Q) untuk mengunci alarm macet.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika poros 60 rpm berhenti tepat di depan sensor (Prox=1 terus), TON_H mencapai 2,5 s dan mematikan motor. <strong>Latihan:</strong> Tentukan PT watchdog yang aman untuk poros putaran 30 rpm (1 putaran tiap 2 s).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengukuran rpm presisi menggunakan instruksi frekuensi/HSC berada di Buku 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melindungi konveyor dari selip sabuk atau patah kopling.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memakai satu timer pada Prox=0 sehingga gagal mendeteksi macet tepat di depan sensor.</p>
   </details>
   <details>
-  <summary><h3>E. Cascading Dua CTU untuk Menghitung Jutaan Produk</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan counter satuan dan counter ribuan untuk melewati batas INT 16-bit (32.767).</p>
+  <summary><h3>E. Uji Simulasi Urutan Timer–Counter Sebelum Unduh</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel skenario uji (test case) untuk memverifikasi rung di simulator PLC.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggabungkan counter satuan dan counter ribuan untuk melewati batas INT 16-bit (32.767).</p>
-  <h4>Poin bahasan</h4><p>Menghindari integer overflow pada penghitung produksi tahunan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Batas INT bertanda 16-bit = +32.767.</p>
-  <h4>Rumus &amp; prosedur</h4><p>CTU_1 (PV = 1.000) memberi pulsa ke CTU_2 lalu auto-reset; total = CV_2 * 1.000 + CV_1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: CV_2 = 14 dan CV_1 = 235 berarti total produksi 14.235 unit. Latihan: berapa total unit jika CV_2 = 50 dan CV_1 = 8? (kunci: 50.008 unit).</p>
-  <h4>Batas Cakupan</h4><p>Alternatif modern: gunakan tipe data DINT/UDINT 32-bit.</p>
-  <h4>Keterkaitan</h4><p>Keterampilan praktis pada PLC kompak. Sumber: Petruzella (2023), ed. ke-6, Bab 8.</p>
-  </details>
-  <details>
-  <summary><h3>F. Perbandingan Batas INT (16-bit) vs DINT (32-bit) pada Counter</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan kapan counter 16-bit cukup dan kapan wajib memakai 32-bit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan kapan counter 16-bit cukup dan kapan wajib memakai 32-bit.</p>
-  <h4>Poin bahasan</h4><p>Menghitung waktu sebelum counter mengalami overflow pada laju produksi tinggi.</p>
-  <h4>Definisi &amp; notasi</h4><p>INT maksimum = 32.767; DINT maksimum = 2.147.483.647.</p>
-  <h4>Rumus &amp; prosedur</h4><p>t_overflow = max_count / laju_per_detik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada laju 2 botol/detik, INT 16-bit penuh dalam 32.767 / 2 = 16.383 detik (~4,5 jam!). Latihan: apakah INT aman untuk penghitung total harian pada laju 2 botol/detik? (kunci: tidak, wajib memakai DINT atau cascading).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pencegahan overflow.</p>
-  <h4>Keterkaitan</h4><p>Penutup Bab 8. Sumber: IEC 61131-3:2025.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis minimal 3 kasus uji: normal, batas pinggir, dan gangguan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Catat kondisi awal input, stimulasi langkah, dan keluaran harapan.</li>
+    <li>Bandingkan status bit simulasi terhadap kolom harapan.</li>
+    <li>Hanya nyatakan lulus bila seluruh skenario lulus tanpa efek samping.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Test table (Skenario | Input | Harapan | Aktual | Status) (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Siapkan baris uji Normal (siklus berjalan hingga selesai).</li><li>Siapkan baris uji Batas (sinyal berhenti tepat sebelum PT).</li><li>Siapkan baris uji Gangguan (Stop ditekan saat timer sedang aktif).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dari 4 skenario uji (Normal, Reset tengah, Batas PT−1, Stop darurat), kelulusan 4/4 (100%) wajib tercapai sebelum uji lapangan. <strong>Latihan:</strong> Susun satu baris kasus uji gangguan untuk rangkaian pengemasan Bab 8B.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur formal commissioning pabrik lengkap dibahas di Buku 23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengakhiri blok kombinasi menuju pola saling kunci di Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengunduh program ke mesin produksi tanpa pengujian simulasi meja.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Counter Dua Arah (CTUD) untuk Kapasitas Sistem</h2></summary>
-<p><strong>Catatan:</strong> Menggunakan penghitung naik-turun CTUD untuk memantau jumlah benda di dalam konveyor akumulasi atau ruang parkir.</p>
+<summary><h2>Bab 9: Interlock (Saling Kunci): Konsep dan Pola Dasar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan prinsip interlock (saling kunci) dalam mencegah dua aksi saling bertentangan atau kondisi operasi yang membahayakan peralatan.</p>
+
   <details>
-  <summary><h3>A. Anatomi Blok CTUD: CU, CD, R, LD, PV, QU, QD, dan CV</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan seluruh delapan pin standar blok counter dua arah IEC 61131-3.</p>
+  <summary><h3>A. Apa Itu Interlock dan Mengapa Diperlukan</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan interlock (syarat izin logis) dari urutan waktu biasa dan E-Stop keselamatan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memantau kondisi penuh (QU) dan kondisi kosong (QD) sekaligus.</p>
-  <h4>Poin bahasan</h4><p>QU = TRUE jika CV &gt;= PV; QD = TRUE jika CV &lt;= 0.</p>
-  <h4>Definisi &amp; notasi</h4><p>CTUD menggabungkan fungsi CTU dan CTD dalam satu nilai CV tunggal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>R mereset CV ke 0; LD memuat PV ke CV; CU menambah 1 dan CD mengurangi 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ruang oven menampung maks PV = 8 baki; QU mengunci pintu masuk saat penuh, QD mengizinkan pemanasan mati saat kosong. Latihan: bila CV = 0 dan ada 1 barang keluar tanpa pengaman, apa nilai CV pada CTUD bertanda INT? (kunci: -1, sehingga wajib dikunci dengan !QD).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas encoder kuadratur A/B.</p>
-  <h4>Keterkaitan</h4><p>Aplikasi klasik pelacakan inventori zona. Sumber: IEC 61131-3:2025.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menyebutkan dua contoh pasangan kondisi saling melarang di mesin industri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Interlock mengizinkan atau menghalangi suatu keluaran berdasarkan status proses lain.</li>
+    <li>Contoh klasik: katup isi tidak boleh buka saat katup kuras terbuka.</li>
+    <li>Membedakan interlock peralatan (perangkat lunak) dari keselamatan manusia.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Permissive (izin boleh jalan) vs Interlock (pemutus wajib berhenti) (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Daftarkan semua keadaan saling bertentangan pada sebuah mesin.</li><li>Terjemahkan tiap larangan menjadi kontak NC seri di rung lawan.</li><li>Verifikasi apakah perlu interlock keras (hardwired) tambahan di luar PLC.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Sistem 2 aksi (A=Maju, B=Mundur) memiliki 4 kombinasi; interlock menghapus kombinasi terlarang (A=1, B=1) sehingga tinggal 3 kombinasi sah. <strong>Latihan:</strong> Sebutkan satu pasang aksi yang saling dilarang pada tangki pencampur berpengaduk.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Persyaratan keselamatan fungsional manusia (PL/SIL) wajib lewat perangkat keras khusus (Buku 22).</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat langsung bagi Bab 10 (Motor Maju/Mundur).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan interlock perangkat lunak PLC biasa dengan rangkaian keselamatan E-Stop.</p>
   </details>
   <details>
-  <summary><h3>B. Penanganan Pulsa CU dan CD Serentak pada Satu Scan</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan perilaku CTUD ketika satu benda masuk dan satu benda keluar bersamaan.</p>
+  <summary><h3>B. Interlock Saling Silang (Cross-Interlocking) Dua Keluaran</h3></summary>
+  <p><strong>Catatan:</strong> Memasang kontak NC koil A di rung B dan kontak NC koil B di rung A secara simetris.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan tidak ada hitungan yang hilang saat proses kontinu.</p>
-  <h4>Poin bahasan</h4><p>Secara matematis: +1 - 1 = 0 sehingga CV tetap sama.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada implementasi IEC standar, kedua sisi naik dievaluasi dalam satu pemanggilan blok.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji simulasi skenario CU=1 dan CD=1 pada scan sama sebelum komisioning.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila 5 botol berada di jalur akumulasi lalu 1 masuk dan 1 keluar serentak, CV tetap 5. Latihan: apakah CV berubah bila keduanya aktif bersamaan? (kunci: tidak, tetap 5).</p>
-  <h4>Batas Cakupan</h4><p>Sifat deterministik kontrol digital.</p>
-  <h4>Keterkaitan</h4><p>Mencegah galat penghitungan jalur cepat. Sumber: Bolton (2015), ed. ke-6, Bab 8.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup membuktikan secara Boolean bahwa kedua keluaran mustahil aktif serentak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rung A memuat seri NOT B; rung B memuat seri NOT A.</li>
+    <li>Persamaan: A := SyaratA AND NOT B; B := SyaratB AND NOT A.</li>
+    <li>Pengecekan race condition saat kedua tombol ditekan pada siklus sama.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cross-interlock; invariansi mutu: A AND B = 0 selalu (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pasang kontak NC B sebelum koil A, dan kontak NC A sebelum koil B.</li><li>Uji kedua tombol ditekan bersamaan pada siklus yang sama (t = 0).</li><li>Tambahkan kontak NC tombol lawan agar tidak bergantung semata urutan rung.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika SyaratA=1 dan SyaratB=1 serentak (A=0, B=0 awal), Rung A berjalan dulu → A=1; lalu Rung B melihat NOT A = 0 → B=0. <strong>Latihan:</strong> Apa yang terjadi jika kedua tombol Start_Maju dan Start_Mundur tidak di-interlock silang tombolnya?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis waktu tunda mekanis kontaktor ada di Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Langsung dipakai pada kendali motor maju/mundur di Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memasang kontak NC B di rung A tanpa memasang kebalikannya di rung B.</p>
   </details>
   <details>
-  <summary><h3>C. Mengunci Nilai CV pada Rentang 0 sampai PV</h3></summary>
-  <p><strong>Catatan:</strong> Menambahkan syarat kontak NC dari QU pada CU dan NC dari QD pada CD.</p>
+  <summary><h3>C. Interlock Sekuensial (Cascade / Dependent Start)</h3></summary>
+  <p><strong>Catatan:</strong> Mengharuskan konveyor hilir jalan lebih dulu sebelum konveyor hulu boleh menyala.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menambahkan syarat kontak NC dari QU pada CU dan NC dari QD pada CD.</p>
-  <h4>Poin bahasan</h4><p>Mencegah hitungan negatif atau melampaui kapasitas fisik jalur.</p>
-  <h4>Definisi &amp; notasi</h4><p>CU_izin = Sensor_Masuk AND !CTUD.QU; CD_izin = Sensor_Keluar AND !CTUD.QD.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tambahkan juga alarm jika sensor tetap terpicu saat jalur sudah penuh.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika parkir berkapasitas 20 mobil, !QU memutus penghitung naik bila ada mobil mencoba memicu sensor saat penuh. Latihan: apa yang dicegah oleh kontak !QD pada jalur CD? (kunci: nilai negatif palsu saat jalur kosong).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada integritas logika.</p>
-  <h4>Keterkaitan</h4><p>Praktik terbaik pemrograman lapangan. Sumber: Petruzella (2023), ed. ke-6, Bab 8.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merakit urutan start berantai A → B → C dan mati serentak bila hilir berhenti.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konveyor B hanya boleh start jika A sudah berjalan (A = 1).</li>
+    <li>Jika A berhenti atau trip, B otomatis ikut berhenti mencegah penumpukan.</li>
+    <li>Tambahkan tunda waktu antar-motor untuk membatasi arus start puncak.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Permissive cascade: B := (StartB OR B) AND StopB AND A (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Masukkan kontak NO status jalan A sebagai syarat seri di rung B.</li><li>Ulangi pola sama untuk C terhadap status jalan B.</li><li>Uji skenario trip konveyor A: pastikan B dan C seketika mati.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Tiga konveyor (A=hilir, B=tengah, C=hulu): saat A trip (0), kondisi B dan C menjadi 0 dalam satu siklus pemindaian. <strong>Latihan:</strong> Urutkan mana yang dinyalakan paling awal untuk mencegah tumpahan bijih: Crusher atau Konveyor Keluar?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis kapasitas beban motor listrik ada di Buku 10/11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan menuju aplikasi industri di Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil status izin dari tombol Start A alih-alih kontak umpan balik jalan aktual A.</p>
   </details>
   <details>
-  <summary><h3>D. Menghitung Produk Baik vs Cacat untuk Statistik Sederhana</h3></summary>
-  <p><strong>Catatan:</strong> Memakai dua counter terpisah (Total dan Reject) untuk memantau mutu lini.</p>
+  <summary><h3>D. Interlock Pintu Pelindung dan Batas Posisi</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan sakelar batas (limit switch) agar mesin berhenti di ujung langkah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memakai dua counter terpisah (Total dan Reject) untuk memantau mutu lini.</p>
-  <h4>Poin bahasan</h4><p>Menghitung persentase cacat harian sederhana dari dua nilai CV.</p>
-  <h4>Definisi &amp; notasi</h4><p>Reject_Rate (%) = (CV_Reject / CV_Total) * 100%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pastikan kedua counter di-reset serentak setiap pergantian shift kerja.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: CV_Total = 500 dan CV_Reject = 15 memberi reject rate 3,0%. Latihan: apakah pembagian harus dicek agar CV_Total != 0? (kunci: ya, mencegah galat division-by-zero).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kalkulasi statistik OEE penuh (SCADA).</p>
-  <h4>Keterkaitan</h4><p>Menjembatani PLC dasar ke pemantauan mutu. Sumber: Petruzella (2023), ed. ke-6, Bab 8.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menempatkan kontak batas gerak di jalur penggerak yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>LS_Kanan hanya memutus perintah Gerak_Kanan.</li>
+    <li>Perintah Gerak_Kiri tetap diizinkan agar meja mesin dapat mundur keluar.</li>
+    <li>Evaluasi apakah sakelar batas memakai kontak fisik fail-safe (NC).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>End-of-travel interlock; LS_Kanan dan LS_Kiri (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pasang kontak LS_Kanan (fail-safe) seri pada rung Gerak_Kanan saja.</li><li>Pasang kontak LS_Kiri seri pada rung Gerak_Kiri saja.</li><li>Uji gerak keluar dari ujung kanan: hanya tombol Kiri boleh aktif.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Ketika meja menekan LS_Kanan (0), Gerak_Kanan menjadi 0 sedangkan Gerak_Kiri tetap dapat dihidupkan menjauh dari dinding. <strong>Latihan:</strong> Jelaskan akibatnya jika LS_Kanan dipasang seri di atas kedua arah Gerak_Kanan dan Gerak_Kiri.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pintu pengaman manusia kelas PL d/e wajib memakai relai pengaman khusus (Buku 22).</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan kembali pada mesin pres dan pintu otomatis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar kabel atau tag LS_Kanan dengan LS_Kiri sehingga meja menabrak batas ujung.</p>
   </details>
   <details>
-  <summary><h3>E. Daftar Periksa Audit Counter Sebelum Uji Pabrik</h3></summary>
-  <p><strong>Catatan:</strong> Memverifikasi preset, memori retentif, filter debounce, dan reset shift.</p>
+  <summary><h3>E. Interlock Level Tangki dan Proteksi Dry-Run Pompa</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah pompa berjalan kering saat tangki kosong serta mencegah luber saat penuh.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memverifikasi preset, memori retentif, filter debounce, dan reset shift.</p>
-  <h4>Poin bahasan</h4><p>Mencegah salah hitung produk saat start-up lini.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cek PV &gt; 0; cek R/LD tidak aktif terus; cek debounce input; cek overflow.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Catat status retentif CV sesuai kebijakan pabrik (hilang saat mati vs bertahan).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: membiarkan pin R terhubung langsung ke tombol reset yang macet TRUE membuat counter selamanya di 0. Latihan: apa dampak lupa memfilter sinyal fotolistrik produk bening? (kunci: hitungan ganda akibat pantulan).</p>
-  <h4>Batas Cakupan</h4><p>Menutup seluruh Bab Counter.</p>
-  <h4>Keterkaitan</h4><p>Transisi menuju MCR Bab 10. Sumber: Bolton (2015), ed. ke-6, Bab 8.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca menggabungkan sakelar level rendah dan tinggi dengan pita histeresis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Level Rendah (LS_Low) mematikan pompa mencegah dry-run.</li>
+    <li>Level Tinggi (LS_High) menghentikan pengisian mencegah luber.</li>
+    <li>Pita mati (deadband) mencegah pompa hidup-mati cepat (chattering).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hysteresis control: Pump := (LS_High OR Pump) AND LS_Low (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Gunakan LS_High dan LS_Low sesuai arah kerja pompa (isi atau kuras).</li><li>Berikan jarak fisik memadai di antara kedua pelampung.</li><li>Tambahkan timer TON kecil (1–2 s) untuk meredam riak permukaan air.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Tangki 1.000 L dengan LS_Low = 200 L dan LS_High = 900 L menghasilkan volume kerja aktif sebesar 700 L per siklus pompa. <strong>Latihan:</strong> Hitung volume kerja efektif per siklus jika tangki 2.500 L memiliki LS_Low = 400 L dan LS_High = 2.100 L.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kendali level kontinu memakai sensor analog 4–20 mA berada di Buku 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup pola dasar interlock menuju aplikasi motor maju/mundur di Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memakai satu pelampung tanpa histeresis sehingga pompa cepat terbakar karena chattering.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Master Control Relay (MCR) dan Kontrol Zona</h2></summary>
-<p><strong>Catatan:</strong> Mengenal zona aktif/nonaktif MCR, perilakunya terhadap koil OTE vs S/R, serta alternatif aman berbasis bit permisif.</p>
+<summary><h2>Bab 10: Rangkaian Motor Maju/Mundur dan Interlock Ganda</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merakit sistem motor bolak-balik tiga fasa: interlock tombol, interlock kontaktor perangkat lunak, interlock mekanis/keras, dan jeda mati pembalikan.</p>
+
   <details>
-  <summary><h3>A. Cara Kerja Pasangan Instruksi MCR (Start Zone dan End Zone)</h3></summary>
-  <p><strong>Catatan:</strong> Mematikan sekelompok rung sekaligus ketika kondisi zona MCR bernilai FALSE.</p>
+  <summary><h3>A. Struktur Logika Motor Maju/Mundur (Forward/Reverse)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan kebutuhan dua koil (FWD dan REV) yang mustahil aktif bersamaan demi mencegah hubung singkat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mematikan sekelompok rung sekaligus ketika kondisi zona MCR bernilai FALSE.</p>
-  <h4>Poin bahasan</h4><p>Memahami efek MCR terhadap koil OTE dan timer di dalam zona.</p>
-  <h4>Definisi &amp; notasi</h4><p>MCR aktif (TRUE): semua rung di dalam zona dieksekusi normal; MCR FALSE: koil OTE dipaksa 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>MCR wajib selalu ditutup dengan instruksi penutup zona (END MCR).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: zona 10 rung proses pemanasan dibungkus MCR yang dikendalikan oleh bit M_Heater_Zone_OK. Latihan: apa yang terjadi pada OTE di dalam zona saat MCR FALSE? (kunci: dipaksa menjadi 0 / OFF).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas lompatan subrutin JMP/LBL.</p>
-  <h4>Keterkaitan</h4><p>Pengenalan instruksi kontrol zona klasik. Sumber: Petruzella (2023), ed. ke-6, Bab 9.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis persamaan Boolean kedua arah termasuk syarat Stop dan Overload.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tombol Start_FWD mengunci koil K_FWD; Start_REV mengunci koil K_REV.</li>
+    <li>Keduanya wajib memuat syarat Stop dan OL_NC secara seri.</li>
+    <li>Bahaya hubung singkat antar-fasa bila dua kontaktor daya menutup serentak.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>FWD := (Start_FWD OR FWD) AND Stop AND OL AND NOT REV; REV simetris (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Rakit rung FWD lengkap dengan seal-in dan kontak NC dari K_REV.</li><li>Rakit rung REV simetris dengan seal-in dan kontak NC dari K_FWD.</li><li>Uji kedua tombol Stop dan OL memutus kedua arah.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada simulasi motor normal, saat FWD=1, nilai NOT FWD = 0 sehingga menekan Start_REV tidak akan menghidupkan K_REV. <strong>Latihan:</strong> Tentukan nilai FWD dan REV bila FWD=1, OL=0 (trip), dan Start_REV=1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Diagram daya tiga fasa pembalik urutan L1–L2–L3 dibahas pada instalasi kelistrikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan langsung cross-interlock dari Bab 9B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengandalkan interlock perangkat lunak PLC tanpa menyertakan interlock kontaktor keras.</p>
   </details>
   <details>
-  <summary><h3>B. Bahaya Koil Set/Reset dan Timer Retentif di Dalam Zona MCR</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa MCR FALSE tidak otomatis mereset bit SET/OTL yang sudah menyala.</p>
+  <summary><h3>B. Interlock Tombol (Pushbutton Interlocking)</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan kontak NC tombol lawan agar operator dapat berpindah arah langsung dengan aman.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghindari jebakan aktuator tetap ON meski zona MCR dimatikan.</p>
-  <h4>Poin bahasan</h4><p>OTE dipaksa 0 oleh MCR FALSE; bit SET/OTL dan RTO tetap mempertahankan nilai terakhirnya!</p>
-  <h4>Definisi &amp; notasi</h4><p>Selalu periksa jenis koil di dalam zona sebelum memakai MCR.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Contoh: bila katup dinyalakan dengan koil SET di dalam zona MCR, mematikan MCR tidak menutup katup tersebut. Latihan: instruksi koil mana yang aman dimatikan otomatis saat MCR FALSE? (kunci: OTE standar).</p>
-  <h4>Contoh &amp; latihan</h4><p>Peringatan keselamatan penting.</p>
-  <h4>Batas Cakupan</h4><p>Menjelaskan mengapa banyak standar melarang MCR. Sumber: Petruzella (2023), ed. ke-6, Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Memasukkan koil Set (OTL) di dalam zona MCR lalu mengira ia ikut mati saat MCR OFF.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mengerti perbedaan tombol saling silang dari interlock koil saja.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memakai tombol ganda (1 NO + 1 NC) atau kontak NC input lawan di rung.</li>
+    <li>Menekan Start_REV langsung memutus penguncian FWD.</li>
+    <li>Mencegah kondisi balap ketika kedua tombol ditekan bersamaan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pushbutton interlock: FWD memuat NOT Start_REV; REV memuat NOT Start_FWD (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pasang kontak NC dari tag Start_REV seri pada rung FWD.</li><li>Pasang kontak NC dari tag Start_FWD seri pada rung REV.</li><li>Uji kasus penekanan kedua tombol serentak: kedua koil tetap 0.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Ketika motor maju (FWD=1) dan operator menekan Start_REV (1), jalur FWD terputus (NOT 1 = 0) sekaligus mengizinkan peralihan ke REV setelah jeda aman. <strong>Latihan:</strong> Tentukan apa yang terjadi bila kedua tombol Start_FWD dan Start_REV ditekan bersamaan pada rancangan ini.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tombol fisik darurat Stop terpisah tetap wajib ada di panel.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi lapisan pengaman ganda bersama 10C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan operator langsung membalik putaran motor besar tanpa jeda berhenti.</p>
   </details>
   <details>
-  <summary><h3>C. MCR Perangkat Lunak Bukan Pengganti Safety Relay Fisik</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan bahwa MCR di dalam Ladder Diagram tidak memenuhi syarat E-stop IEC 60204-1.</p>
+  <summary><h3>C. Jeda Waktu Mati (Dead-Time) Sebelum Pembalikan Arah</h3></summary>
+  <p><strong>Catatan:</strong> Memberi waktu tunda menggunakan timer TOF/TON agar busur api kontaktor padam dan rotor berhenti.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menegaskan bahwa MCR di dalam Ladder Diagram tidak memenuhi syarat E-stop IEC 60204-1.</p>
-  <h4>Poin bahasan</h4><p>Memisahkan fungsi kontrol zona dari fungsi keselamatan jiwa.</p>
-  <h4>Definisi &amp; notasi</h4><p>MCR lunak bergantung penuh pada eksekusi CPU PLC.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan selalu kontaktor dan safety relay hardwired untuk memutus catu daya zona berisiko.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika CPU PLC hang atau freeze saat output ON, MCR lunak gagal mematikan motor. Latihan: di mana MCR keras (hardwired) dipasang? (kunci: pada rangkaian catu daya modul output atau koil kontaktor utama).</p>
-  <h4>Batas Cakupan</h4><p>Sejalan dengan Bab 1E.</p>
-  <h4>Keterkaitan</h4><p>Konsistensi standar K3 listrik. Sumber: IEC 61131-6:2012.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menghitung durasi dead-time minimum saat membalik arah putaran motor.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Timer jeda aktif ketika koil FWD maupun REV baru saja dimatikan.</li>
+    <li>Perintah arah berlawanan tertahan sampai waktu inersia berhenti terlewati.</li>
+    <li>Mencegah lonjakan arus pengereman berlebih (plugging current).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Reversing dead-time: PT_jeda ≥ t_mati_kontaktor + t_henti_rotor (Petruzella (2017), Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Ukur waktu pelepasan busur kontaktor (~30–50 ms) dan waktu berhenti rotor (mis. 3 s).</li><li>Pasang timer jeda (PT = T#4s) yang aktif setelah kedua koil 0.</li><li>Izinkan start arah baru hanya setelah timer jeda selesai.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika rotor berhenti dalam 2,5 s dan kontaktor lepas dalam 0,05 s, maka dead-time aman minimum ≥ 2,55 s (praktis dipilih T#3s–T#4s). <strong>Latihan:</strong> Hitung dead-time aman minimum jika waktu deselerasi rotor adalah 5,2 s dengan margin keamanan +20%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengereman dinamik menggunakan VFD/inverter berada di luar cakupan LD dasar ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan kembali timer tunda pada rangkaian aplikasi nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai jeda hanya 10 ms padahal kontaktor fisik memerlukan waktu lepas mekanis 40 ms.</p>
   </details>
   <details>
-  <summary><h3>D. Alternatif Modern yang Lebih Jelas: Bit Permisif Seri di Setiap Rung</h3></summary>
-  <p><strong>Catatan:</strong> Mengganti blok MCR tersembunyi dengan kontak M_Zone_Enable eksplisit di awal tiap rung.</p>
+  <summary><h3>D. Interlock Perangkat Lunak vs Interlock Keras (Hardwired)</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan keharusan dua lapis perlindungan pada beban daya berisiko tinggi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengganti blok MCR tersembunyi dengan kontak M_Zone_Enable eksplisit di awal tiap rung.</p>
-  <h4>Poin bahasan</h4><p>Mempermudah troubleshooting teknisi saat memantau online status rung.</p>
-  <h4>Definisi &amp; notasi</h4><p>Saat teknisi membuka rung di layar laptop, syarat M_Zone_Enable langsung terlihat merah/hijau.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tidak perlu menggulir ke atas untuk mencari pasangan MCR.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 5 rung pompa yang memakai kontak M_Auto_Enable di sisi kiri jauh lebih cepat dilacak daripada dibungkus MCR. Latihan: sebutkan alasan utama standar pemrograman pabrik modern melarang pemakaian MCR? (kunci: menyulitkan pelacakan status aktif/nonaktif rung dan rawan membiarkan bit SET menyangkut).</p>
-  <h4>Batas Cakupan</h4><p>Gaya pemrograman standar industri modern.</p>
-  <h4>Keterkaitan</h4><p>Diterapkan pada studi kasus Bab 11-18. Sumber: Petruzella (2023), ed. ke-6, Bab 9.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa kontak NC fisik kontaktor wajib dipasang seri di luar PLC.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>PLC rentan terhadap kondisi output lengket (welded relay DO) atau force-bit.</li>
+    <li>Interlock mekanis fisik (tuas pengunci antar-kontaktor) mencegah dua kontaktor menutup bersama.</li>
+    <li>Interlock elektrik keras memakai kontak bantu NC fisik pada koil A1–A2.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Defense in depth: PLC interlock + hardwired NC auxiliary + mechanical latch (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pasang interlock logika di dalam LD (lapis 1).</li><li>Rangkai kontak bantu NC kontaktor FWD seri dengan koil REV fisik di panel (lapis 2).</li><li>Gunakan unit mechanical interlock fisik pada rel kontaktor (lapis 3).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika output DO PLC rusak menempel ON pada jalur FWD, kontak bantu NC fisik FWD di panel tetap memutus daya ke koil REV sehingga hubung singkat dicegah. <strong>Latihan:</strong> Sebutkan tiga lapis perlindungan pada rangkaian motor maju/mundur daya besar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup perhitungan kapasitas pemutus arus (kA) MCB/MCCB.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga batas tegas terhadap keselamatan fungsional di Buku 22.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus kabel interlock fisik di panel dengan alasan 'sudah ada di program PLC'.</p>
   </details>
   <details>
-  <summary><h3>E. Ringkasan Aturan Pengendalian Zona Aman</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun checklist keputusan kapan menghindari MCR dan cara membersihkan program lama.</p>
+  <summary><h3>E. Umpan Balik Kontaktor (Aux Contact Feedback)</h3></summary>
+  <p><strong>Catatan:</strong> Mendeteksi ketidaksesuaian antara perintah output PLC dan status penutupan fisik kontaktor.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun checklist keputusan kapan menghindari MCR dan cara membersihkan program lama.</p>
-  <h4>Poin bahasan</h4><p>Menjaga kode program selalu transparan dan mudah dirawat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Audit: cek SET/R di dalam MCR, cek batas akhir zona, cek E-stop hardwired.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Saat merefaktor program lama, ganti MCR satu per satu dengan kontak permisif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: memindahkan 8 rung dari zona MCR ke kontak M_Run_OK menghilangkan kebingungan saat pemeliharaan. Latihan: bagaimana cara mendeteksi zona MCR yang belum ditutup? (kunci: periksa pesan peringatan kompilator IDE).</p>
-  <h4>Batas Cakupan</h4><p>Menutup Bab 10.</p>
-  <h4>Keterkaitan</h4><p>Transisi menuju rangkaian praktis Bab 11-14. Sumber: Bolton (2015), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat membuat alarm gagal jalan (feedback fault) memakai timer TON.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika perintah DO = 1 tetapi feedback DI = 0 selama &gt; PT (mis. 500 ms), muncul alarm.</li>
+    <li>Sama halnya bila DO = 0 tetapi feedback DI = 1 (indikasi kontaktor lengket/welded).</li>
+    <li>Pengamanan ini mencegah PLC menganggap motor sudah berputar padahal kontaktor tidak menutup.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Feedback discrepancy: Fault := TON(DO XOR DI_FB, PT=500ms) (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hubungkan kontak bantu NO kontaktor ke terminal DI PLC sebagai tag FB_FWD.</li><li>Evaluasi kondisi berbeda: (DO_FWD AND NOT FB_FWD) OR (NOT DO_FWD AND FB_FWD).</li><li>Kunci alarm Gagal_Kontaktor bila selisih bertahan lebih dari 500 ms.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan waktu tutup normal kontaktor 40 ms, menetapkan PT = 500 ms memberi margin lebih dari 12× lipat sebelum alarm discrepancy berbunyi. <strong>Latihan:</strong> Tentukan status alarm bila DO_FWD = 1, FB_FWD = 0, dan kondisi ini baru berlangsung selama 120 ms.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas diagnostik arus fasa memakai current transformer.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 10 menuju pengantar timer bintang-segitiga Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil status 'motor berjalan' langsung dari koil DO PLC tanpa umpan balik kontaktor fisik.</p>
+  </details>
+  <details>
+  <summary><h3>F. Checklist Uji Meja Rangkaian Maju/Mundur</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum enam skenario wajib sebelum rangkaian maju/mundur dihubungkan ke motor nyata.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup memverifikasi nol kemungkinan hubung singkat pada seluruh kombinasi tombol.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji start normal maju, stop, lalu jeda dead-time sebelum mundur.</li>
+    <li>Uji tekan kedua tombol serentak serta simulasi trip overload.</li>
+    <li>Uji skenario feedback discrepancy (kontaktor macet).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Checklist FAT 6 poin (lulus 6/6 wajib sebelum energi daya dihubungkan) (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Jalankan 6 uji: (1) FWD normal, (2) Stop, (3) Dead-time, (4) Dual-press, (5) OL trip, (6) FB fault.</li><li>Catat nilai bit aktual pada tiap langkah.</li><li>Tandai LULUS hanya jika seluruh 6 uji sesuai tabel kebenaran.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Skor pengujian 5/6 (mis. dual-press masih menyalakan FWD sebentar) berstatus GAGAL dan dilarang masuk tahap penyalaan motor. <strong>Latihan:</strong> Tambahkan satu skenario uji ke-7 khusus untuk kasus tombol Stop macet tertekan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengujian komisioning lapangan lengkap dibahas pada Buku 23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi transisi logis ke rangkaian motor bintang-segitiga di Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menghubungkan daya 380 V ke motor sebelum menguji logika dead-time dan dual-press.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Rangkaian Start/Stop dan Seal-In Praktis</h2></summary>
-<p><strong>Catatan:</strong> Membangun fondasi kontrol motor industri: seal-in 3-wire, multi-station start/stop, serta indikasi status dan overload.</p>
+<summary><h2>Bab 11: Timer Bintang–Segitiga (Star–Delta) Tingkat Pengantar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan urutan logis perpindahan start bintang (Y) ke jalan segitiga (Δ) memakai 3 koil kontaktor, 1 timer TON, dan interlock jeda transisi.</p>
+
   <details>
-  <summary><h3>A. Anatomi Rangkaian Start/Stop 3-Wire dengan Seal-In</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun satu rung standar industri untuk menghidupkan dan mematikan motor dengan tombol sesaat.</p>
+  <summary><h3>A. Tujuan Pengurangan Arus Start Bintang–Segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara ringkas mengapa motor induksi besar dimulai dalam sambungan bintang sebelum pindah ke segitiga.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menulis rung Start-Stop yang tahan gagal (fail-safe) dan Reset-Dominant.</p>
-  <h4>Poin bahasan</h4><p>Rail Kiri -&gt; Stop (XIC, fisik NC) -&gt; Overload (XIC, fisik NC) -&gt; [Start (NO) OR Seal-in (DO_Motor)] -&gt; Koil DO_Motor.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kontak seal-in mengambil alamat koil motor sendiri (atau kontak bantu kontaktor).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji tiga kondisi: tekan Start (mengunci), lepas Start (tetap jalan), tekan Stop (langsung putus).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tombol Start ditekan 0,3 s cukup untuk menyalakan motor hingga tombol Stop ditekan. Latihan: jika tombol Start ditekan terus dan Stop ditekan sesaat, apakah motor berhenti? (kunci: ya, karena Stop berada di luar cabang paralel).</p>
-  <h4>Batas Cakupan</h4><p>Standar paling fundamental di seluruh industri.</p>
-  <h4>Keterkaitan</h4><p>Dasar Bab 12-14. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami rasio arus dan torsi awal antara sambungan Y dan Δ.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sambungan bintang menurunkan tegangan tiap belitan sebesar 1/√3 (≈57,7%).</li>
+    <li>Arus start dan torsi awal turun menjadi tepat 1/3 (≈33,3%) dari start langsung (DOL).</li>
+    <li>Motor pindah ke segitiga setelah kecepatan mendekati nominal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>I_start_Y = (1/3) · I_start_DOL; V_phase_Y = V_line / √3 (Petruzella (2017), Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Bandingkan arus start langsung (DOL) motor (tipikal 6× I_nominal).</li><li>Hitung arus start bintang = (1/3) × I_DOL.</li><li>Tentukan kebutuhan jeda waktu akselerasi sebelum pindah ke Δ.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Motor berarus nominal 40 A memiliki arus start DOL ≈ 240 A (6×). Memakai start bintang menurunkannya menjadi 240 / 3 = 80 A (hanya 2× I_nominal). <strong>Latihan:</strong> Hitung perkiraan arus start bintang (A) untuk motor berarus nominal 60 A jika I_DOL = 6 × I_nominal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan daya mekanis kurva beban-kecepatan dan VFD dibahas di luar lingkup LD pengantar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar merancang logika tiga kontaktor pada subbab 11B–11D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai start bintang–segitiga pada motor yang hanya dirancang untuk sambungan DOL tunggal.</p>
   </details>
   <details>
-  <summary><h3>B. Konfigurasi Multi-Station: Banyak Tombol Start dan Stop</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan 2 atau lebih lokasi kendali (misal lokal panel dan ruang operator).</p>
+  <summary><h3>B. Urutan Tiga Kontaktor: Utama (KM), Bintang (KS), Segitiga (KD)</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan pengaktifan bertahap kontaktor Utama, Bintang, dan Segitiga selama satu siklus start.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memasang seluruh tombol Start secara paralel dan seluruh tombol Stop secara seri.</p>
-  <h4>Poin bahasan</h4><p>Start total = Start_1 OR Start_2; Stop total = Stop_1 AND Stop_2 (untuk NC fisik).</p>
-  <h4>Definisi &amp; notasi</h4><p>Salah menyambung Stop secara paralel akan melumpuhkan seluruh tombol Stop!</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pastikan setiap stasiun operator dapat mematikan mesin tanpa terhalang stasiun lain.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dua tombol Stop NC dipasang seri sehingga menekan salah satu langsung membuka rung dan mematikan motor. Latihan: jika ada 3 tombol Start dan 3 tombol Stop NC, bagaimana hubungan masing-masing? (kunci: 3 Start paralel, 3 Stop seri).</p>
-  <h4>Batas Cakupan</h4><p>Menghindari cacat keselamatan fatal.</p>
-  <h4>Keterkaitan</h4><p>Wajib pada konveyor dan crane. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menuliskan status ketiga koil pada fase Diam, Bintang, Transisi, dan Segitiga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fase Diam: KM=0, KS=0, KD=0.</li>
+    <li>Fase Bintang (0 s.d. PT): KM=1, KS=1, KD=0.</li>
+    <li>Fase Segitiga (setelah PT + jeda): KM=1, KS=0, KD=1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>3 kontaktor: KM (Main), KS (Star), KD (Delta); syarat mutlak KS AND KD = 0 (Bolton (2015), Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Kunci permintaan Start ke KM (Main) sekaligus memulai TON_Star (PT = T#6s–T#10s).</li><li>Aktifkan KS saat KM = 1 AND NOT TON_Star.Q AND NOT KD.</li><li>Aktifkan KD setelah jeda transisi selesai dan KS dipastikan 0.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan waktu bintang 8,0 s dan jeda mati 0,05 s: KM=1 sejak t=0; KS=1 selama t=0–8,0 s; transisi mati di t=8,00–8,05 s; KD=1 mulai t=8,05 s. <strong>Latihan:</strong> Tuliskan tabel status (KM, KS, KD) pada t = 3 s, t = 8,02 s, dan t = 10 s untuk skenario di atas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengkabelan fisik enam terminal kumparan U1–V1–W1–U2–V2–W2 dibahas di instalasi listrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan interlock silang KS/KD dari Bab 9B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengaktifkan KS dan KD bersama sehingga langsung terjadi hubung singkat tiga fasa.</p>
   </details>
   <details>
-  <summary><h3>C. Umpan Balik Kontaktor (Feedback Verify) dan Alarm Gagal Jalan</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan perintah DO_Motor terhadap kontak bantu NO kontaktor DI_Run_FB.</p>
+  <summary><h3>C. Jeda Transisi Terbuka (Open-Transition Dead-Time)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan peran timer kedua kecil (50–100 ms) agar kontaktor bintang benar-benar terbuka sebelum segitiga menutup.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendeteksi kontaktor macet, kabel putus, atau MCB trip dalam 2 detik.</p>
-  <h4>Poin bahasan</h4><p>Jika DO_Motor = 1 AND !DI_Run_FB selama TON T#2s -&gt; SET Alarm_Fail_To_Start.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tunda 1-2 detik memberi waktu mekanis bagi kontaktor untuk menutup.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan sinyal yang sama terbalik (!DO_Motor AND DI_Run_FB) untuk alarm 'Contactor Welded / Stuck Closed'.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila perintah jalan aktif namun kontak bantu tidak menutup setelah 2 s, PLC memutus perintah jalan dan menyalakan alarm gangguan. Latihan: berapa waktu tunda umum untuk verifikasi kontaktor 3-fasa kecil? (kunci: 0,5 hingga 2,0 detik).</p>
-  <h4>Batas Cakupan</h4><p>Meningkatkan keandalan diagnostik pabrik.</p>
-  <h4>Keterkaitan</h4><p>Memakai TON Bab 5 bersama logika seal-in. Sumber: Bolton (2015), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung mengapa jeda transisi harus lebih besar dari waktu lepas kontaktor.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Setelah TON_Star selesai, KS dimatikan lebih dulu.</li>
+    <li>Timer transisi TON_Trans (PT = T#50ms–T#100ms) memberi jeda aman.</li>
+    <li>KD baru boleh diaktifkan setelah TON_Trans.Q = 1 AND NOT KS.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Open-transition timer: PT_trans &gt; t_release_KS (ms) (Petruzella (2017), Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Catat waktu lepas mekanis kontaktor bintang (tipikal 20–40 ms).</li><li>Setel TON_Trans minimal 2× waktu lepas (mis. T#80ms–T#100ms).</li><li>Sertakan kontak NC fisik KS seri dengan koil KD di panel.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika waktu lepas mekanis kontaktor KS adalah 30 ms, menyetel TON_Trans = 100 ms memberi margin aman lebih dari 3× lipat. <strong>Latihan:</strong> Evaluasi risiko menyetel TON_Trans = 15 ms bila waktu lepas kontaktor KS adalah 35 ms.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sistem transisi tertutup (closed-transition) dengan resistor khusus tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sejajar dengan dead-time motor maju/mundur pada Bab 10C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyalakan KD di rung berikutnya tanpa menunggu jeda lepas kontak fisik KS.</p>
   </details>
   <details>
-  <summary><h3>D. Indikasi Lampu Status: Running, Stopped, dan Fault</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan tiga warna lampu panel standar IEC 60073 / IEC 60204-1.</p>
+  <summary><h3>D. Penanganan Stop dan Overload Saat Berada di Fase Bintang</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan tombol Stop atau trip Overload seketika memutus KM, KS, dan KD pada fase mana pun.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memetakan tiga warna lampu panel standar IEC 60073 / IEC 60204-1.</p>
-  <h4>Poin bahasan</h4><p>Menghubungkan status logika motor ke lampu indikator yang konsisten.</p>
-  <h4>Definisi &amp; notasi</h4><p>Merah/Kuning = Gangguan/Stop (sesuai standar pabrik); Hijau = Berjalan; Kuning berkedip = Alarm belum diakui.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan bit internal tunggal untuk status lalu arahkan ke lampu masing-masing.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: lampu hijau dinyalakan oleh DI_Run_FB (bukan hanya DO_Motor) agar mencerminkan keadaan nyata kontaktor. Latihan: mengapa lebih baik menyalakan lampu 'Running' dari kontak bantu kontaktor? (kunci: agar operator tidak tertipu saat kabel koil putus).</p>
-  <h4>Batas Cakupan</h4><p>Standar antarmuka operator dasar.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi rangkaian kontrol motor. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memverifikasi bahwa timer TON_Star ikut ter-reset saat motor dimatikan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Stop atau OL memutus koil KM.</li>
+    <li>Karena KS, KD, dan TON_Star semuanya di-AND-kan dengan KM, ketiganya langsung kembali ke 0.</li>
+    <li>Saat Start ditekan ulang, siklus selalu dimulai dari fase Bintang lagi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Master enable KM: hilangnya KM mereset KS, KD, dan timer secara otomatis (Bolton (2015), Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Letakkan syarat Stop dan OL pada jalur induk pengaktif KM.</li><li>Pasang kontak NO KM sebagai syarat seri di rung KS, KD, dan TON_Star.</li><li>Uji pemutusan pada t = 4 s (fase Bintang) dan t = 20 s (fase Segitiga).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika motor dihentikan pada t = 4 s (ET = 4 s), KM turun ke 0 → KS=0, KD=0, dan ET seketika kembali ke T#0s siap start ulang. <strong>Latihan:</strong> Tentukan akibatnya bila kontak KM tidak dipasang seri di depan TON_Star.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Koordinasi relay beban lebih thermal di posisi line vs phase winding dibahas di kelistrikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup bahasan bintang-segitiga menuju migrasi skema relai Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan reset timer saat Stop sehingga start ulang langsung melompat ke sambungan Segitiga.</p>
   </details>
   <details>
-  <summary><h3>E. Mode Seleksi Hand-Off-Auto (HOA)</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan perintah manual teknisi (jog/hand) dari perintah otomatis proses (auto).</p>
+  <summary><h3>E. Pemilihan Waktu Akselerasi Bintang yang Wajar</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan batas waktu bintang agar tidak terlalu singkat (lonjakan arus) maupun terlalu lama (panas).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memisahkan perintah manual teknisi (jog/hand) dari perintah otomatis proses (auto).</p>
-  <h4>Poin bahasan</h4><p>Memastikan syarat overload dan Stop darurat tetap aktif di kedua mode.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tiga posisi sakelar pemilih: HAND (manual), OFF (mati), AUTO (otomatis).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu gabungkan cabang HAND dan AUTO ke satu koil OTE tunggal agar bebas double coil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: saat HOA di posisi OFF, baik tombol lokal maupun sinyal otomatis tidak bisa menyalakan pompa. Latihan: apakah kontak overload boleh di-bypass pada mode HAND? (kunci: tidak boleh, motor tetap wajib terlindungi).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas antarmuka HMI/SCADA.</p>
-  <h4>Keterkaitan</h4><p>Pola standar pompa dan kipas industri. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
-  </details>
-  <details>
-  <summary><h3>F. Fitur Jogging (Inching) Tanpa Mengunci Seal-In</h3></summary>
-  <p><strong>Catatan:</strong> Mengizinkan operator menggerakkan mesin sebentar untuk penyetelan mekanis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengizinkan operator menggerakkan mesin sebentar untuk penyetelan mekanis.</p>
-  <h4>Poin bahasan</h4><p>Memutus jalur seal-in ketika tombol Jog ditekan agar motor langsung berhenti saat dilepas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gunakan tombol Jog ber-kontak ganda (NO untuk nyala, NC untuk memutus cabang seal-in).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alternatif PLC: tombol Jog mengaktifkan motor langsung tanpa melewati cabang seal-in.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: saat menyetel sabuk konveyor, teknisi menekan Jog sesaat; begitu jari dilepas, motor langsung berhenti tanpa perlu menekan Stop. Latihan: apa bahaya bila tombol Jog masih terhubung ke seal-in? (kunci: mesin terus melaju tak terkendali saat dilepas).</p>
-  <h4>Batas Cakupan</h4><p>Menutup seluruh rangkaian dasar motor.</p>
-  <h4>Keterkaitan</h4><p>Transisi menuju interlock Bab 12. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengevaluasi apakah nilai PT bintang sesuai beban inersia motor.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Beban ringan (pompa kecil/kipas rendah inersia): biasanya 4–7 s.</li>
+    <li>Beban berat (kipas besar/kompresor): biasanya 8–15 s.</li>
+    <li>Jika motor tidak mencapai kecepatan nominal setelah PT, periksa beban atau torsi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rule of thumb PT_star: pindah ke Δ saat putaran ≈ 80–90% kecepatan sinkron (Petruzella (2017), Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pantau arus fasa selama pengujian start awal.</li><li>Tunggu sampai arus bintang turun mendekati stabil sebelum berpindah ke Δ.</li><li>Sesuaikan PT dengan margin +1 s di atas waktu stabil tersebut.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Kipas sentrifugal besar memerlukan 9 s untuk mencapai ~85% putaran penuh; PT_star disetel ke 10 s (bukan 3 s yang menimbulkan lonjakan arus besar saat pindah Δ). <strong>Latihan:</strong> Sebutkan gejala di tang amper (clamp meter) bila PT_star disetel terlalu singkat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan kurva torsi-kecepatan motor induksi berada pada disiplin Kelistrikan (Bidang 04).</p>
+  <h4>Keterkaitan</h4>
+  <p>Transisi langsung ke teknik migrasi skema relai di Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyetel semua motor di pabrik ke satu angka PT seragam tanpa melihat beban inersia.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Interlock (Saling Kunci) dan Motor Maju-Mundur</h2></summary>
-<p><strong>Catatan:</strong> Mencegah hubung singkat fasa-ke-fasa pada motor forward-reverse melalui interlock perangkat lunak sekaligus perangkat keras.</p>
+<summary><h2>Bab 12: Konversi Skema Relai Keras ke Ladder Diagram</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas metode sistematis menerjemahkan gambar diagram tangga relai lama di panel ke program PLC LD yang bersih dan fail-safe.</p>
+
   <details>
-  <summary><h3>A. Pengertian Interlock: Permisif, Eksklusif, dan Sekuensial</h3></summary>
-  <p><strong>Catatan:</strong> Mengklasifikasikan tiga jenis saling kunci dalam otomasi industri.</p>
+  <summary><h3>A. Memetakan Input/Output Fisik dari Skema Panel</h3></summary>
+  <p><strong>Catatan:</strong> Menginventarisasi seluruh sakelar, sensor, kontaktor, dan lampu sebelum menulis satu rung pun.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengklasifikasikan tiga jenis saling kunci dalam otomasi industri.</p>
-  <h4>Poin bahasan</h4><p>Memilih pola interlock yang tepat sesuai risiko mekanis dan listrik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Permisif (izin kondisi awal); Eksklusif (tidak boleh aktif bersamaan); Sekuensial (A harus jalan sebelum B).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Interlock eksklusif wajib dipasang pada motor maju-mundur dan starter bintang-segitiga.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa pelumas wajib aktif (sekuensial) sebelum motor utama spindel diizinkan berputar. Latihan: jenis interlock apa yang mencegah kontaktor Maju dan Mundur menutup serentak? (kunci: interlock eksklusif).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada logika LD dasar.</p>
-  <h4>Keterkaitan</h4><p>Konsep inti keamanan proses. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuat tabel pemetaan I/O (tag, tipe NO/NC fisik, alamat terminal).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pisahkan komponen pemberi sinyal (DI) dari beban penggerak (DO).</li>
+    <li>Catat apakah kontak fisik tombol berupa NO atau NC.</li>
+    <li>Jangan mengonversi relai bantu internal lama menjadi I/O fisik (cukup bit memori M).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel I/O mapping (Tag | Deskripsi | Fisik NO/NC | Alamat) (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Daftar semua tombol/sensor lapangan ke kolom DI.</li><li>Daftar semua koil kontaktor/lampu ke kolom DO.</li><li>Ganti seluruh relai bantu (CR1, CR2) dengan tag memori internal Boolean.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Panel lama berisi 2 tombol, 1 overload, 4 relai bantu CR, dan 2 lampu: hanya membutuhkan 3 DI dan 2 DO pada PLC (4 CR menjadi bit internal, hemat 4 titik DO). <strong>Latihan:</strong> Hitung jumlah DI dan DO minimum untuk panel dengan Start, Stop, LS1, 3 relai bantu, 1 kontaktor, dan 1 lampu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penetapan ukuran modul cadangan I/O (spare 20%) dibahas di Buku 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat penamaan tag baku di Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan relai bantu CR lama ke modul output PLC hanya karena mengikuti gambar lama.</p>
   </details>
   <details>
-  <summary><h3>B. Rangkaian Motor Maju-Mundur (Forward-Reverse) dengan Interlock Ganda</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan kontak NC saling silang antar koil Maju dan Mundur di dalam Ladder Diagram.</p>
+  <summary><h3>B. Menerjemahkan Logika Kontak Stop NC Fail-Safe</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan prinsip pemutusan kawat tetap berjalan aman setelah dikonversi ke perangkat lunak PLC.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menulis dua rung forward-reverse yang aman dari perintah bersamaan.</p>
-  <h4>Poin bahasan</h4><p>Rung FWD memuat kontak --|/|-- REV; rung REV memuat kontak --|/|-- FWD.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada satu scan yang sama, keduanya tidak akan pernah sama-sama bernilai TRUE.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tambahkan kontak NC dari feedback fisik DI_REV_FB di rung FWD dan sebaliknya untuk pengamanan ekstra.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila operator menekan tombol REV saat motor sedang FWD, perintah REV ditolak sampai motor berhenti dulu. Latihan: apa akibat hubung singkat pada daya 3-fasa jika kontaktor FWD dan REV menutup serentak? (kunci: short-circuit fasa-ke-fasa berbahaya/ledakan busur listrik!).</p>
-  <h4>Batas Cakupan</h4><p>Wajib disertai interlock mekanis/listrik hardwired (Subbab 12C).</p>
-  <h4>Keterkaitan</h4><p>Pola paling krusial di pengendalian motor. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Hanya mengandalkan interlock di PLC tanpa memasang interlock mekanis pada kontaktor.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca tidak terjebak membalik simbol kontak NC skema keras secara harfiah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Di skema keras, Stop fisik berupa NC agar saat kabel putus daya terputus.</li>
+    <li>Di input PLC, saat diam sinyal Stop bernilai 1; saat ditekan/putus bernilai 0.</li>
+    <li>Maka di program LD wajib memakai kontak NO (--| |--) agar tetap fail-safe.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan emas Stop: fisik NC + program LD NO = fail-safe (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tandai setiap perangkat stop/batas sebagai fail-safe NC fisik.</li><li>Verifikasi nilai bit di PLC: diam = 1, ditekan/putus = 0.</li><li>Gunakan kontak LD NO pada program dan uji simulasi kabel dicabut.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada uji cabut kabel terminal Stop fisik, sinyal DI turun dari 1 ke 0 → kontak LD NO terbuka → motor langsung berhenti (lulus uji fail-safe). <strong>Latihan:</strong> Tuliskan status motor jika kabel terminal Stop putus pada dua kasus: (a) LD NO, (b) LD NC.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perangkat keselamatan E-Stop Kategori 3/4 tetap wajib diputus keras di luar PLC (Buku 22).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengulang pengingat vital dari Bab 2B dalam konteks migrasi nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin simbol NC dari gambar kertas lama langsung ke editor PLC.</p>
   </details>
   <details>
-  <summary><h3>C. Interlock Mekanis dan Listrik Hardwired sebagai Lapisan Kedua</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa interlock di perangkat lunak saja tidak cukup untuk kontaktor daya.</p>
+  <summary><h3>C. Mengubah Mode Auto/Manual Memakai Selektor</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan jalur kendali otomatis (sensor/timer) dari kendali manual (tombol operator).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa interlock di perangkat lunak saja tidak cukup untuk kontaktor daya.</p>
-  <h4>Poin bahasan</h4><p>Memahami prinsip pertahanan berlapis (defense in depth) pada panel kontrol.</p>
-  <h4>Definisi &amp; notasi</h4><p>Interlock mekanis = palang plastik antar dua kontaktor; interlock listrik = kontak bantu NC saling silang di kabel koil.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kombinasi PLC + kontak bantu NC + palang mekanis memberi perlindungan terhadap kontaktor macet/welded.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila kontak utama FWD meleleh menempel (welded), software PLC tidak tahu jika tanpa feedback, namun interlock mekanis/listrik mencegah REV menarik. Latihan: komponen apa yang secara fisik menghalangi dua kontaktor menutup bersamaan? (kunci: mechanical interlock bar).</p>
-  <h4>Batas Cakupan</h4><p>Wajib pada setiap starter reversing dan star-delta.</p>
-  <h4>Keterkaitan</h4><p>Sejalan dengan Bab 1E. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencegah perintah Auto dan Manual saling bertabrakan pada satu keluaran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Selektor 2 posisi (Manual=0, Auto=1) memilih cabang aktif.</li>
+    <li>Cabang Auto di-AND-kan dengan tag Mode_Auto; cabang Manual dengan NOT Mode_Auto.</li>
+    <li>Keduanya bermuara ke satu koil tunggal (menghindari double coil).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mode selector: Q := ((Auto_Cmd AND Mode_Auto) OR (Man_Cmd AND NOT Mode_Auto)) AND Safety (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Buat tag Mode_Auto dari sakelar selektor panel.</li><li>Gabungkan cabang Auto dan Manual secara paralel dalam satu rung tunggal.</li><li>Pastikan syarat Stop/OL berada di luar cabang keduanya.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Saat Mode_Auto = 0 (Manual), meski sensor level memerintahkan Auto_Cmd = 1, cabang Auto bernilai 0 sehingga operator memegang kendali penuh. <strong>Latihan:</strong> Tambahkan posisi tengah 'OFF' (selektor 3 posisi: Man/Off/Auto) ke dalam persamaan Boolean di atas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengelolaan izin akses level operator HMI dibahas pada Buku 21.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan struktur kode modular rapi pada Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat dua rung terpisah untuk Auto dan Manual yang sama-sama menulis alamat koil pompa yang sama.</p>
   </details>
   <details>
-  <summary><h3>D. Jeda Waktu Pembalikan Arah (Dead-Time) Menggunakan TON</h3></summary>
-  <p><strong>Catatan:</strong> Memberi waktu henti aman (misal 3-5 detik) agar motor berhenti berputar sebelum berbalik arah.</p>
+  <summary><h3>D. Menangani Transisi Awal Saat PLC Berpindah ke RUN (First Scan)</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan bit khusus siklus pertama untuk menginisialisasi status aman ketika PLC baru menyala.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memberi waktu henti aman (misal 3-5 detik) agar motor berhenti berputar sebelum berbalik arah.</p>
-  <h4>Poin bahasan</h4><p>Mencegah arus lonjakan tinggi dan tegangan mekanis poros saat pembalikan mendadak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Saat FWD berhenti -&gt; TON_DeadTime (T#3s) -&gt; setelah selesai, izin REV baru aktif.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Semakin besar inersia beban (kipas besar, flywheel), semakin lama dead-time dibutuhkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mesin pengaduk berhenti dari FWD dan menunggu 4 detik hingga baling-baling diam sebelum REV menyala. Latihan: sebutkan satu kerugian membalik arah motor 3-fasa saat masih berputar cepat (kunci: arus plugging sangat tinggi dan torsi kejut merusak kopling/poros).</p>
-  <h4>Batas Cakupan</h4><p>Untuk pengereman dinamis lanjut gunakan VFD (di luar cakupan).</p>
-  <h4>Keterkaitan</h4><p>Memadukan timer TON Bab 5 dengan interlock Bab 12. Sumber: Bolton (2015), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mengerti pentingnya mereset bit alarm palsu atau urutan setengah jalan saat daya pulih.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bit First_Scan bernilai 1 hanya pada siklus pemindaian pertama setelah RUN.</li>
+    <li>Dipakai untuk memuat nilai awal counter CTD atau mereset status Auto sementara.</li>
+    <li>Mencegah mesin tiba-tiba bergerak sendiri seketika listrik pabrik kembali menyala.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>First scan bit (S:FS / FirstScan); inisialisasi aman saat startup (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Gunakan kontak First_Scan untuk mereset bit pengunci motor dan perintah Auto.</li><li>Muat nilai awal preset yang aman ke register/counter.</li><li>Uji simulasi pemadaman lalu penyalaan ulang PLC.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Bila listrik padam saat motor berjalan di langkah 3, First_Scan mereset status ke Langkah 0 (Diam) sehingga mesin tidak langsung bergerak menimpa pekerja. <strong>Latihan:</strong> Sebutkan dua bit yang wajib di-reset pada siklus First_Scan saat mesin baru dihidupkan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rincian memori retentif NVRAM tiap merek PLC berada di Buku 14/18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup bahasan konversi skema lama menuju standar penamaan tag di Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan bit motor tetap terkunci ON setelah listrik padam sehingga mesin start mendadak.</p>
   </details>
   <details>
-  <summary><h3>E. Pembatas Posisi Fisik (Limit Switch) pada Gerak Maju-Mundur</h3></summary>
-  <p><strong>Catatan:</strong> Menghentikan motor tepat saat pintu atau meja mencapai ujung lintasan kiri/kanan.</p>
+  <summary><h3>E. Verifikasi Akhir Tabel Kebenaran Hasil Konversi</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan respons program LD baru terhadap respons panel relai lama baris demi baris.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghentikan motor tepat saat pintu atau meja mencapai ujung lintasan kiri/kanan.</p>
-  <h4>Poin bahasan</h4><p>Menghubungkan limit switch NC fail-safe pada rung FWD dan REV.</p>
-  <h4>Definisi &amp; notasi</h4><p>LS_Right (NC) memutus FWD; LS_Left (NC) memutus REV.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Saat LS_Right tertekan, motor masih tetap diizinkan bergerak ke kiri (REV) untuk keluar dari ujung!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: meja bor mencapai ujung kanan menekan LS_Right; jalur FWD terputus seketika namun tombol REV tetap aktif menarik meja kembali. Latihan: apa yang terjadi jika LS_Right dipasang pada jalur bersama sebelum percabangan FWD dan REV? (kunci: meja terjebak tidak bisa mundur kembali!).</p>
-  <h4>Batas Cakupan</h4><p>Menutup seluruh topik interlock motor.</p>
-  <h4>Keterkaitan</h4><p>Transisi menuju Star-Delta Bab 13. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menemukan ketidaksesuaian logika sebelum panel relai lama dibongkar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Catat semua kondisi input dari skema lama (mis. 8 kombinasi untuk 3 input).</li>
+    <li>Jalankan simulasi program LD pada seluruh kombinasi tersebut.</li>
+    <li>Pastikan hasil keluaran cocok 100% (kecuali perbaikan bug fail-safe yang sengaja dilakukan).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Equivalence check: skor kecocokan = (baris cocok / total baris) × 100% (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Buat tabel kebenaran skema relai lama.</li><li>Isi kolom hasil simulasi LD baru di sebelahnya.</li><li>Selisih 1 baris pun wajib ditinjau ulang sebelum komisioning.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Skema konversi 3 input (8 kombinasi) yang cocok 7/8 baris (87,5%) masih menyimpan 1 cacat logika yang wajib diperbaiki sebelum terpasang. <strong>Latihan:</strong> Sebutkan satu situasi di mana keluaran LD baru memang sengaja berbeda dari relai lama demi keselamatan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dokumen serah terima FAT/SAT formal diulas di Buku 23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membuka bab tata kelola penamaan tag di Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membongkar panel lama sebelum kesetaraan logika program baru teruji tuntas.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Pengantar Starter Bintang-Segitiga (Star-Delta)</h2></summary>
-<p><strong>Catatan:</strong> Memahami alasan pengurangan arus start menjadi 1/3, urutan tiga kontaktor (KM, KS, KD), serta jeda transisi aman di LD.</p>
+<summary><h2>Bab 13: Konvensi Penamaan Tag dan Dokumentasi Ladder Diagram</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan standar penamaan tag yang konsisten, deskriptif, dan mudah dicari agar program LD dapat dirawat oleh tim lintas shift.</p>
+
   <details>
-  <summary><h3>A. Prinsip Pengurangan Arus Start: Hubungan Bintang (Y) vs Segitiga (D)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan secara ringkas mengapa motor besar di-start dengan bintang sebelum pindah ke segitiga.</p>
+  <summary><h3>A. Mengapa Alamat Mentah (%I0.0 / %Q0.1) Sulit Dirawat</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan pemrograman berbasis simbolik (tag) terhadap alamat memori absolut.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan secara ringkas mengapa motor besar di-start dengan bintang sebelum pindah ke segitiga.</p>
-  <h4>Poin bahasan</h4><p>Memahami rasio tegangan, arus, dan torsi start 1/3 pada starter star-delta.</p>
-  <h4>Definisi &amp; notasi</h4><p>V_phase(Y) = V_line / sqrt(3); I_start(Y) = (1/3) * I_start(D); T_start(Y) = (1/3) * T_start(D).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Berlaku pada motor induksi 3-fasa yang didesain bekerja normal dalam hubungan Delta (misal 380/400 V Delta).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: motor 15 kW memiliki arus start DOL 180 A; dengan start bintang-segitiga, arus start awal turun menjadi 60 A (1/3-nya!). Latihan: berapa persentase torsi start bintang dibanding segitiga? (kunci: sekitar 33,3% atau 1/3).</p>
-  <h4>Batas Cakupan</h4><p>Pengantar tingkat dasar; tidak membahas perhitungan soft-starter atau VFD.</p>
-  <h4>Keterkaitan</h4><p>Dasar urutan tiga kontaktor Subbab 13B. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami keuntungan mengganti alamat mentah dengan nama variabel deskriptif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Nama simbolik tetap sama walau kabel dipindah ke nomor terminal cadangan.</li>
+    <li>Mengurangi salah baca saat pelacakan darurat dini hari.</li>
+    <li>Kewajiban pemetaan simbolik pada IEC 61131-3 modern.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Symbolic tag vs direct address (%IX0.0, %QX0.1, %MX0.0) (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Deklarasikan setiap I/O dalam tabel tag sebelum menyusun rung.</li><li>Hindari memakai alamat angka telanjang di dalam logika utama.</li><li>Catat perubahan alamat fisik cukup di satu tabel I/O.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Tag PB_Start_Pmp01 jauh lebih cepat dipahami daripada %I0.3 saat teknisi melacak gangguan 200 rung dalam keadaan mesin berhenti. <strong>Latihan:</strong> Ubah alamat mentah berikut menjadi nama tag jelas: %I0.0 (sensor level penuh tangki 1) dan %Q0.2 (katup buang tangki 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aturan sintaks penamaan lintas-POU global vs lokal dibahas di Buku 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar pola prefiks standar pada subbab 13B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis ratusan rung hanya memakai M0, M1, Q0 tanpa nama atau deskripsi.</p>
   </details>
   <details>
-  <summary><h3>B. Urutan Tiga Kontaktor: Main (KM), Star (KS), dan Delta (KD)</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan urutan penutupan kontaktor dari tombol Start hingga operasi kontinu.</p>
+  <summary><h3>B. Pola Prefiks Tag Berdasarkan Jenis Perangkat</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan struktur penamaan seragam berbasis awalan perangkat dan nomor unit (mirip semangat ISA-5.1).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memetakan urutan penutupan kontaktor dari tombol Start hingga operasi kontinu.</p>
-  <h4>Poin bahasan</h4><p>Menulis logika rung KM, KS, dan KD lengkap dengan interlock eksklusif.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tahap 1: KM dan KS ON (motor jalan bintang) -&gt; TON_Star (T#5s) -&gt; Tahap 2: KS OFF, jeda transisi, KD ON.</p>
-  <h4>Rumus &amp; prosedur</h4><p>KS dan KD WAJIB di-interlock silang (lunak dan keras) karena keduanya menyambung ujung lilitan secara berbeda!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: selama 5 detik pertama hanya KM dan KS yang aktif; setelah motor mendekati ~80% rpm nominal, KS lepas lalu KD masuk. Latihan: apa akibatnya jika KS dan KD menutup serentak? (kunci: hubung singkat 3-fasa langsung pada terminal motor).</p>
-  <h4>Batas Cakupan</h4><p>Wajib memakai mechanical interlock antara KS dan KD.</p>
-  <h4>Keterkaitan</h4><p>Aplikasi langsung interlock Bab 12 dan TON Bab 5. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup merancang skema prefiks konsisten untuk seluruh panel kecil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh prefiks umum: PB_ (pushbutton), LS_ (limit switch), SV_ (solenoid valve), MTR_ (motor), LT_ (lampu).</li>
+    <li>Gabungkan dengan lokasi/area dan nomor aset (mis. M1_Pmp_Run).</li>
+    <li>Gunakan pola huruf seragam (PascalCase atau snake_case) tanpa spasi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pola tag: [Tipe]_[Area/Mesin]_[Fungsi] (tanpa spasi/simbol khusus) (Petruzella (2017), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tetapkan daftar prefiks singkat (maks 3–4 huruf) di lembar standar proyek.</li><li>Terapkan konsisten pada seluruh input, output, timer, dan counter.</li><li>Cegah duplikasi sinonim (mis. jangan campur Pump_ dan Pmp_).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Tiga perangkat pada Pompa 01: PB_P01_Start (DI), MTR_P01_Cmd (DO), dan TON_P01_Delay (instance timer) — langsung terurut rapi secara abjad di editor. <strong>Latihan:</strong> Rancang tiga nama tag konsisten untuk tombol stop, sensor tekanan, dan katup udara pada Kompresor 02.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Skema P&amp;ID standar ISA-5.1 lengkap di luar lingkup pengantar LD.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memudahkan pencarian referensi silang pada Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menamai tag dengan singkatan acak yang hanya dipahami pembuat program awal.</p>
   </details>
   <details>
-  <summary><h3>C. Jeda Transisi Terbuka (Open-Transition Dead-Time 50-100 ms)</h3></summary>
-  <p><strong>Catatan:</strong> Menambahkan jeda singkat antara lepasnya KS dan masuknya KD agar busur api sempat padam.</p>
+  <summary><h3>C. Penamaan Bit Negatif dan Status Fail-Safe</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari salah tafsir nilai 0/1 dengan memberi nama sesuai kondisi saat bit bernilai TRUE (1).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menambahkan jeda singkat antara lepasnya KS dan masuknya KD agar busur api sempat padam.</p>
-  <h4>Poin bahasan</h4><p>Mencegah arc-over saat berpindah dari bintang ke segitiga.</p>
-  <h4>Definisi &amp; notasi</h4><p>TON_Trans (T#50ms sampai T#100ms) antara !KS_FB dan penyalaan KD.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Terlalu singkat (&lt; 20 ms): risiko busur api; terlalu lama (&gt; 300 ms): putaran motor turun drastis sehingga arus melonjak lagi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menggunakan TON_Trans T#80ms setelah kontak bantu NC KS terbuka memberi ruang padam busur yang aman. Latihan: mengapa jeda transisi sebaiknya tidak disetel 5 detik? (kunci: motor melambat jauh sehingga arus re-energizing segitiga sangat besar).</p>
-  <h4>Batas Cakupan</h4><p>Catatan desain praktis panel industri.</p>
-  <h4>Keterkaitan</h4><p>Mencegah kerusakan kontaktor. Sumber: Bolton (2015), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan aturan penamaan 'TRUE means name is true'.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk tombol Stop NC (diam=1, tekan=0), beri nama PB_Stop_OK atau PB_Stop_NotPressed.</li>
+    <li>Untuk alarm Trip aktif=1, beri nama ALM_Overload_Trip.</li>
+    <li>Meminimalkan kebutuhan logika terbalik yang membingungkan di dalam rung.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konvensi polaritas nama: nama tag menggambarkan arti saat bit = 1 (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Periksa kondisi fisik normal saat kabel utuh terhubung.</li><li>Jika nilai 1 berarti aman/normal, akhiri nama dengan _OK atau _Healthy.</li><li>Bila nilai 1 berarti gangguan, awali dengan ALM_ atau FLT_.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Membaca kontak NO dari tag PB_Stop_OK jauh lebih masuk akal secara bahasa ('lanjut jika Stop OK') dibanding membaca kontak NO dari tag PB_Stop. <strong>Latihan:</strong> Perbaiki nama tag 'Emergency_Stop' agar artinya tegas ketika bernilai 1 dalam sistem fail-safe.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Integrasi warna alarm standar HMI/SCADA dibahas pada Buku 21.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung kembali prinsip fail-safe Bab 2B dan Bab 12B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menamai tag 'Fault_Off' sehingga operator bingung apakah nilai 1 berarti rusak atau sehat.</p>
   </details>
   <details>
-  <summary><h3>D. Menentukan Preset Waktu Star (T_star) Secara Praktis</h3></summary>
-  <p><strong>Catatan:</strong> Panduan memilih durasi mode bintang sesuai ukuran dan beban motor.</p>
+  <summary><h3>D. Komentar Rung dan Deskripsi Tujuan Logika</h3></summary>
+  <p><strong>Catatan:</strong> Menuliskan alasan mengapa sebuah rung ada, bukan sekadar mengulang bunyi simbol kontak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Panduan memilih durasi mode bintang sesuai ukuran dan beban motor.</p>
-  <h4>Poin bahasan</h4><p>Menghindari perpindahan terlalu cepat (lonjakan arus) atau terlalu lama (panas lilitan).</p>
-  <h4>Definisi &amp; notasi</h4><p>Beban ringan (pompa/kipas kecil): 3-6 detik; beban inersia besar: 8-15 detik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Transisi ideal terjadi saat arus motor di mode bintang sudah turun mendekati stabil (~75-85% rpm penuh).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa sentrifugal ringan 11 kW umumnya cukup T_star = T#5s. Latihan: apakah motor berbeban berat seperti crusher harus berpindah ke delta lebih cepat atau lebih lambat dari kipas ringan? (kunci: lebih lambat agar rpm tercapai dulu).</p>
-  <h4>Batas Cakupan</h4><p>Bukan pengganti studi koordinasi proteksi penuh.</p>
-  <h4>Keterkaitan</h4><p>Menutup perancangan star-delta pengantar. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis komentar rung yang ringkas dan bernilai bagi pemeliharaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Komentar buruk: 'Jika A dan B maka C' (hanya mengulang gambar).</li>
+    <li>Komentar baik: 'Izin start pompa pendingin jika level tangki aman dan katup hisap terbuka'.</li>
+    <li>Sertakan nilai parameter penting seperti alasan pemilihan PT timer.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rung comment: menjelaskan maksud proses &amp; batas parameter (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tulis 1 kalimat maksud fungsional di bagian atas tiap rung penting.</li><li>Tambahkan catatan alasan angka PT atau PV bila bukan bawaan (mis. jeda 4 s untuk inersia rotor).</li><li>Perbarui komentar setiap kali logika diubah.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Rung dengan komentar 'Dead-time 4 s agar rotor konveyor berhenti sebelum pembalikan arah' mencegah teknisi masa depan memangkas PT sembarangan ke 0,1 s. <strong>Latihan:</strong> Tulis ulang komentar buruk 'Start TON1 3 detik' menjadi komentar informatif untuk deteksi macet botol.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Standar dokumentasi perangkat lunak lengkap perusahaan berada pada Buku 18/23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bagian dari disiplin audit kode di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan komentar usang yang bertentangan dengan isi rung setelah modifikasi.</p>
   </details>
   <details>
-  <summary><h3>E. Daftar Periksa Keamanan Sebelum Menjalankan Motor Star-Delta</h3></summary>
-  <p><strong>Catatan:</strong> Audit empat poin wajib pada simulasi dan panel sebelum diberi daya 380 V.</p>
+  <summary><h3>E. Audit Konsistensi Tabel Tag Sebelum Rilis</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa tag yang tidak terpakai (unused tags) dan tag duplikat sebelum diserahkan ke operasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Audit empat poin wajib pada simulasi dan panel sebelum diberi daya 380 V.</p>
-  <h4>Poin bahasan</h4><p>Memastikan urutan KS -&gt; dead-time -&gt; KD benar tanpa celah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cek interlock lunak; cek interlock mekanis; cek polaritas kabel 6 terminal U1-V1-W1/U2-V2-W2; cek OL.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji pertama selalu dilakukan tanpa beban mekanis atau dengan kontaktor terpisah dari daya utama (dry test).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: uji kering di panel 24 V memastikan LED KS menyala 5 s, mati 80 ms, lalu KD menyala tanpa pernah tumpang tindih. Latihan: sebutkan dua komponen interlock yang wajib ada antara KS dan KD (kunci: kontak bantu NC silang dan palang interlock mekanis).</p>
-  <h4>Batas Cakupan</h4><p>Menutup Bab 13.</p>
-  <h4>Keterkaitan</h4><p>Transisi menuju konvensi tag Bab 14. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membersihkan daftar variabel agar ramping dan bebas tag mati.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan fitur Cross-Reference untuk menemukan tag tanpa penulis atau tanpa pembaca.</li>
+    <li>Hapus tag percobaan lama (Temp_1, Test_Bit) dari program akhir.</li>
+    <li>Cocokkan jumlah tag aktif dengan lembar skema kabel panel.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Unused tag audit: rasio tag bersih = (tag terpakai / total tag) × 100% (Petruzella (2017), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Buka laporan Cross-Reference seluruh program.</li><li>Tandai tag yang hanya ditulis tanpa dibaca (mungkin lupa disambung) atau dibaca tanpa ditulis.</li><li>Arsipkan versi bersih program beserta tanggal revisi.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dari 80 tag deklarasi, ditemukan 6 tag uji coba tak terpakai → bersihkan hingga 74/74 (100%) terhubung jelas. <strong>Latihan:</strong> Apa risiko bila sebuah tag input kritis dibaca di 4 rung tetapi lupa dipetakan ke alamat terminal DI fisik?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kontrol versi Git/PLCOpen untuk proyek besar diulas pada Buku 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup bab dokumentasi menuju teknik debugging di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meninggalkan puluhan bit uji coba 'Test123' yang membingungkan pemelihara berikutnya.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Konvensi Penamaan Tag dan Struktur Program Rapi</h2></summary>
-<p><strong>Catatan:</strong> Menetapkan standar penamaan tag, komentar rung, dan pengelompokan rutin agar program PLC mudah dibaca dan dirawat tim lintas shift.</p>
+<summary><h2>Bab 14: Pelacakan Gangguan (Debugging) Ladder Diagram</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas teknik diagnostik praktis untuk menemukan kesalahan logika umum: double coil, flicker sinyal, pemakaian force yang aman, dan cross-reference.</p>
+
   <details>
-  <summary><h3>A. Pola Penamaan Tag Berbasis Prefiks I/O dan Area</h3></summary>
-  <p><strong>Catatan:</strong> Mengganti alamat mentah (%I0.0, %Q0.1) dengan nama simbolik yang langsung menjelaskan fungsi fisik.</p>
+  <summary><h3>A. Mendeteksi dan Menghapus Masalah Koil Ganda (Double Coil)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan gejala klasik keluaran berkedip atau tidak mau hidup akibat ditulis di dua rung berbeda.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengganti alamat mentah (%I0.0, %Q0.1) dengan nama simbolik yang langsung menjelaskan fungsi fisik.</p>
-  <h4>Poin bahasan</h4><p>Menyusun konvensi penamaan tag yang konsisten di seluruh proyek.</p>
-  <h4>Definisi &amp; notasi</h4><p>Format: [Tipe]_[Area]_[Perangkat]_[Fungsi] (contoh: DI_CV1_PE_BoxDetect, DO_CV1_M1_Run).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prefiks baku: DI (Digital Input), DO (Digital Output), M (Internal Bit), T (Timer), C (Counter).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: nama tag DI_PMP1_OL_OK langsung memberi tahu teknisi itu adalah input overload pompa 1 tanpa membuka wiring diagram. Latihan: buatkan nama tag simbolik untuk keluaran katup buang tangki 2 (kunci: DO_TNK2_VLV_Drain).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas standar alamat OPC UA atau tag SCADA.</p>
-  <h4>Keterkaitan</h4><p>Dasar pemeliharaan profesional. Sumber: Petruzella (2023), ed. ke-6, Bab 5.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai Cross-Reference untuk memburu semua penulis ganda pada satu tag.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: Rung 2 terlihat hijau (ON), namun terminal fisik DO tetap mati.</li>
+    <li>Penyebab: Rung 14 menulis FALSE ke alamat yang sama (last-rung-wins).</li>
+    <li>Solusi: gabungkan semua syarat dalam satu rung dengan cabang paralel OR.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Double coil syndrome: >1 instruksi koil standar pada tag sama (Petruzella (2017), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Klik kanan tag bermasalah lalu buka daftar Cross-Reference (kolom Read vs Write).</li><li>Bila kolom Write mencatat ≥2 baris koil standar --( )--, gabungkan keduanya.</li><li>Uji ulang setelah kompilasi untuk memastikan tinggal tepat 1 penulis.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Output Lampu_Siap memiliki 2 Write (Rung 3=ON, Rung 11=OFF). Saat digabung menjadi 1 rung (Syarat3 OR Syarat11), konflik hilang total. <strong>Latihan:</strong> Tentukan gejala di lapangan jika Rung 2 mengaktifkan motor tetapi Rung 9 mematikannya setiap siklus pemindaian.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengecualian pasangan Set dan Reset memang memiliki 2 penulis terencana (Bab 4A).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan kembali aturan single-coil Bab 2C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan lebih banyak rung lagi di bagian paling bawah untuk 'mengalahkan' rung atas.</p>
   </details>
   <details>
-  <summary><h3>B. Penamaan Sinyal Negatif (Active-Low) yang Tidak Membingungkan</h3></summary>
-  <p><strong>Catatan:</strong> Menambahkan akhiran _OK, _Healthy, atau _NC pada input fail-safe agar arti logika 1 selalu jelas.</p>
+  <summary><h3>B. Melacak Konflik Interlock dan Loop Tak Terputus</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan langkah isolasi ketika sebuah mesin terus tertahan di kondisi diam tanpa pesan alarm.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menambahkan akhiran _OK, _Healthy, atau _NC pada input fail-safe agar arti logika 1 selalu jelas.</p>
-  <h4>Poin bahasan</h4><p>Menghindari nama ambigu seperti DI_Fault yang bernilai 1 saat normal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika bit = 1 saat kondisi aman/normal, beri nama _OK atau _NotFault (contoh: DI_M1_Overload_OK).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika bit = 1 saat sedang terjadi gangguan, beri nama _Fault atau _Trip.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tombol Stop fisik NC diberi nama DI_Stop_OK (1 = tidak ditekan/normal, 0 = ditekan/kabel putus). Latihan: mengapa nama DI_Estop_Pressed bernilai 1 saat normal sangat berbahaya? (kunci: membalik makna bacaan teknisi saat troubleshooting).</p>
-  <h4>Batas Cakupan</h4><p>Mencegah galat tafsir saat darurat.</p>
-  <h4>Keterkaitan</h4><p>Menjaga konsistensi Bab 2D. Sumber: Bolton (2015), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menelusuri rantai syarat izin jalan (permissive chain) secara sistematis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Catat semua kontak seri di rung koil utama.</li>
+    <li>Identifikasi bit pertama yang bernilai 0 lalu lompat ke rung penulisnya.</li>
+    <li>Ulangi hingga menemukan akar penyebab (sensor fisik, timer, atau interlock silang).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Root-cause tracing: mundur dari keluaran ke input sumber pertama (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Buka monitoring online pada rung koil yang gagal hidup.</li><li>Catat tag pertama di jalur kiri-ke-kanan yang memutus status TRUE.</li><li>Lompat ke penulis tag tersebut dan cek hingga bertemu terminal DI fisik.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Koil Pompa menunggu Izin_Sistem → menunggu Katup_Terbuka → menunggu sensor DI_04; pelacakan 3 lompatan langsung menemukan sakelar katup kendor. <strong>Latihan:</strong> Susun urutan penelusuran bila konveyor B tidak mau jalan meski tombol Start_B ditekan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pelacakan gangguan jaringan Ethernet/Modbus dibahas pada Buku 20.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengembangkan teknik monitoring dari Bab 1F.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menuduh modul output PLC rusak sebelum memeriksa rantai permissive di perangkat lunak.</p>
   </details>
   <details>
-  <summary><h3>C. Komentar Rung dan Dokumentasi Perubahan (Revision Header)</h3></summary>
-  <p><strong>Catatan:</strong> Menulis keterangan maksud logika (mengapa), bukan sekadar mengulang teks simbol kontak.</p>
+  <summary><h3>C. Bahaya Memakai Force I/O Tanpa Prosedur</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan risiko fatal memaksa nilai bit input/output (forcing) pada mesin hidup.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menulis keterangan maksud logika (mengapa), bukan sekadar mengulang teks simbol kontak.</p>
-  <h4>Poin bahasan</h4><p>Memudahkan serah terima proyek dan audit pemeliharaan tahunan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Header rutin: Nama Mesin, Versi, Tanggal, Penulis, Ringkasan Perubahan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Komentar rung menjelaskan tujuan bisnis/keselamatan dari anak tangga tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: alih-alih menulis 'Jika Start dan bukan Stop maka Motor ON', tulislah 'Menyalakan konveyor pengisian dengan interlock pintu pengaman tertutup'. Latihan: informasi apa yang wajib ada pada catatan revisi ketika preset timer diubah di lapangan? (kunci: tanggal, nilai lama-baru, alasan, dan nama teknisi).</p>
-  <h4>Batas Cakupan</h4><p>Standar dokumentasi teknik dasar.</p>
-  <h4>Keterkaitan</h4><p>Penting untuk ISO 9001 dan audit pabrik. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami kapan forcing boleh dipakai untuk uji singkat dan kewajiban mencabutnya kembali.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Force menimpa pembacaan sensor atau keluaran fisik tanpa mempedulikan kabel nyata.</li>
+    <li>Lupa melepas force (unforce) dapat mematikan proteksi interlock atau overload.</li>
+    <li>Selalu catat daftar force aktif dan pasang indikator visual sebelum meninggalkan panel.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Force I/O override sementara untuk diagnostik; wajib 0 force aktif saat produksi (Petruzella (2017), Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pastikan area mesin aman dan kosong sebelum mengaktifkan force.</li><li>Uji sesingkat mungkin hanya satu titik dalam satu waktu.</li><li>Verifikasi panel status 'No Forces Active' sebelum kembali ke mode produksi.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Meninggalkan 1 bit Force ON pada kontak LS_Pintu membuat mesin tetap beroperasi saat pintu dibuka oleh operator. <strong>Latihan:</strong> Sebutkan dua aturan keselamatan wajib sebelum seorang teknisi diizinkan memakai fitur Force.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup bypassing keselamatan fungsional resmi yang wajib izin khusus (Buku 22).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga budaya kerja aman di lapangan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjadikan force perangkat lunak sebagai solusi permanen mengganti sensor rusak.</p>
   </details>
   <details>
-  <summary><h3>D. Struktur Organisasi Program ke Dalam Rutin Logis</h3></summary>
-  <p><strong>Catatan:</strong> Memecah program besar menjadi blok rutin terpisah (Input Map, Logic, Interlock, Output Map, Alarms).</p>
+  <summary><h3>D. Mendiagnosis Sinyal Input Bergetar (Contact Bounce)</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali kasus counter melompat lebih cepat atau koil berkedip akibat pantulan mekanis sakelar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memecah program besar menjadi blok rutin terpisah (Input Map, Logic, Interlock, Output Map, Alarms).</p>
-  <h4>Poin bahasan</h4><p>Mencegah ratusan rung bercampur aduk dalam satu file raksasa.</p>
-  <h4>Definisi &amp; notasi</h4><p>Urutan eksekusi: (1) Pemetaan Input + Debounce -&gt; (2) Permisif/Mode -&gt; (3) Sekuens -&gt; (4) Output Interlock -&gt; (5) Alarm.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pemetaan I/O (I/O Buffering) memudahkan mengganti nomor terminal rusak hanya di satu rung.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila modul input DI0.3 rusak, cukup pindahkan kabel ke DI0.7 dan ubah 1 rung di Input Map tanpa menyentuh 20 rung logika. Latihan: mengapa memisahkan Output Map di bagian akhir mengurangi risiko double coil? (kunci: setiap koil fisik hanya muncul tepat satu kali di Output Map).</p>
-  <h4>Batas Cakupan</h4><p>Pengantar struktur modular.</p>
-  <h4>Keterkaitan</h4><p>Fondasi menuju SFC/POU di Buku 16. Sumber: IEC 61131-3:2025.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan filter tunda TON singkat untuk meredam gangguan bounce.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sakelar mekanis dapat memantul 0–1 sebanyak 2–5 kali dalam 5–20 ms saat ditekan.</li>
+    <li>Jika t_scan kecil (mis. 2 ms), PLC menangkap seluruh pantulan sebagai pulsa terpisah.</li>
+    <li>Tambahkan TON debounce (PT = T#20ms–T#50ms) sebelum pemicu counter.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Debounce software: PT_debounce &gt; t_bounce_maks (tipikal 20–50 ms) (Bolton (2015), Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Amati lonjakan CV counter saat satu tombol/benda ditekan perlahan.</li><li>Sisipkan TON dengan PT = T#30ms antara DI mentah dan blok R_TRIG/CTU.</li><li>Uji ulang 10 kali penekanan untuk memastikan CV bertambah tepat +10.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Tanpa debounce, 10 penekanan tombol mencatat CV = 14 (kelebihan +40%); setelah dipasang TON 30 ms, CV tepat = 10 (akurasi 100%). <strong>Latihan:</strong> Berapa PT debounce minimum yang aman bila waktu pantul sakelar terukur 18 ms?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Filter debounce perangkat keras bawaan modul DI dibahas di Buku 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung langsung ke Bab 5B dan Bab 7A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambah jeda debounce terlalu besar (mis. 2 detik) sehingga menekan tombol terasa tidak responsif.</p>
   </details>
   <details>
-  <summary><h3>E. Penomoran Alamat Kertas Gambar vs Tag Memori</h3></summary>
-  <p><strong>Catatan:</strong> Menyelaraskan label kabel fisik di panel listrik (wire ferrule) dengan nama tag di IDE PLC.</p>
+  <summary><h3>E. Memakai Catatan Revisi dan Backup Sebelum Mengedit</h3></summary>
+  <p><strong>Catatan:</strong> Membiasakan penyimpanan cadangan program aktif sebelum melakukan modifikasi online.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyelaraskan label kabel fisik di panel listrik (wire ferrule) dengan nama tag di IDE PLC.</p>
-  <h4>Poin bahasan</h4><p>Mempercepat pencarian kabel di panel 200+ terminal saat mesin berhenti.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cantumkan kedua informasi (alamat terminal + nama tag) pada deskripsi tag dan daftar I/O.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Simpan tabel I/O List resmi dalam format spreadsheet sebelum mulai mengoding.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tag DI_CV1_Start dipetakan ke terminal X1:10 / %IX0.0 dengan deskripsi 'Tombol Hijau Panel Lokal'. Latihan: apa akibatnya bila label kabel fisik tidak cocok dengan daftar I/O program? (kunci: waktu downtime membengkak tajam saat troubleshooting).</p>
-  <h4>Batas Cakupan</h4><p>Menutup Bab 14.</p>
-  <h4>Keterkaitan</h4><p>Siap digunakan di studi kasus Bab 15-18. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan alur rollback cepat bila perubahan baru memicu galat tak terduga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Selalu buat backup file bertanggal (mis. Konveyor_v1_2_20261223) sebelum edit.</li>
+    <li>Tulis alasan perubahan dalam log revisi.</li>
+    <li>Siapkan rencana kembali ke versi stabil dalam kurang dari 5 menit bila gagal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Backup &amp; rollback disiplin modifikasi program (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Unggah (upload) program yang sedang berjalan di PLC dan simpan sebagai salinan aman.</li><li>Lakukan perubahan minimal di salinan baru lalu uji di simulator.</li><li>Unduh perubahan pada saat mesin berhenti aman dan verifikasi ulang.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Ketika revisi baru memicu timer meleset, keberadaan file backup memungkinkan pemulihan produksi hanya dalam 2 menit alih-alih 2 jam. <strong>Latihan:</strong> Tuliskan format penamaan file backup yang memuat nama mesin, nomor revisi, dan tanggal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sistem manajemen versi Git/server pabrik terpusat dibahas di Buku 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup bab debugging menuju studi kasus terpadu Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menimpa file proyek utama tanpa menyalin versi stabil sebelumnya.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Troubleshooting, Simulasi Offline, dan Forcing Aman</h2></summary>
-<p><strong>Catatan:</strong> Menguasai metode pelacakan gangguan online monitoring, pengujian meja (FAT), dan larangan berbahaya seputar force I/O.</p>
+<summary><h2>Bab 15: Studi Kasus 1: Kendali Dua Pompa Bergantian (Duty/Standby)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mempraktikkan seluruh instruksi Bab 1–13 untuk membangun sistem dua pompa yang beroperasi bergantian secara adil dan otomatis mengambil alih saat satu pompa trip.</p>
+
   <details>
-  <summary><h3>A. Membaca Status Rung Online (Highlight Hijau/Biru vs Abu-Abu)</h3></summary>
-  <p><strong>Catatan:</strong> Menelusuri titik pemutus aliran logika virtual dari kiri ke kanan saat mesin tidak mau hidup.</p>
+  <summary><h3>A. Arsitektur I/O dan Syarat Operasi Duty/Standby</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan daftar input/output serta aturan pergantian dua pompa (P1 dan P2).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menelusuri titik pemutus aliran logika virtual dari kiri ke kanan saat mesin tidak mau hidup.</p>
-  <h4>Poin bahasan</h4><p>Menemukan kondisi permisif mana yang sedang FALSE dalam hitungan detik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Mulai selalu dari koil output yang mati, lalu telusuri mundur ke kiri hingga kontak pertama yang putus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah seluruh kontak di sebelah kanan titik putus bernilai TRUE atau tidak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: motor gagal jalan; saat online terlihat kontak DI_Safety_Door berwarna abu-abu (FALSE), langsung mengarah pada sakelar pintu yang kendor. Latihan: apa penyebab klasik koil tetap mati walau semua kontak di kiri tampak hijau (TRUE)? (kunci: double coil di rung bawah, rutin tidak dipanggil, atau mode Force aktif).</p>
-  <h4>Batas Cakupan</h4><p>Keterampilan lapangan nomor satu.</p>
-  <h4>Keterkaitan</h4><p>Memangkas waktu henti produksi. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merumuskan tujuan keadilan jam kerja dan pengambilalihan otomatis (failover).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Input: Start, Stop, Level_Demand, FB_P1, FB_P2, Trip_P1, Trip_P2.</li>
+    <li>Output: Cmd_P1, Cmd_P2, ALM_Fail.</li>
+    <li>Aturan: hanya 1 pompa aktif saat permintaan normal; pompa kedua menggantikan jika pompa aktif trip.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Duty (aktif utama) vs Standby (cadangan otomatis) (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Petakan seluruh 7 DI dan 3 DO ke tabel tag baku sesuai Bab 13B.</li><li>Buat bit penentu giliran Lead_Is_P1 (0 = P2 utama, 1 = P1 utama).</li><li>Pastikan kedua pompa tidak pernah jalan bersamaan pada mode tunggal.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Bila kapasitas tiap pompa adalah 100 L/menit dan kebutuhan tangki 80 L/menit, satu pompa Duty sudah mencukupi sementara pompa kedua siap sebagai Standby. <strong>Latihan:</strong> Tentukan status pompa P1 dan P2 bila Lead_Is_P1 = 1, Level_Demand = 1, dan Trip_P1 = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sistem pompa variabel berkecepatan VFD dibahas di Buku 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan materi Bab 3, Bab 9, dan Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan kedua pompa secara bersamaan terus-menerus sehingga keduanya aus pada waktu yang sama.</p>
   </details>
   <details>
-  <summary><h3>B. Membedakan Gangguan Perangkat Keras vs Perangkat Lunak</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan LED modul I/O fisik sebagai batas pemisah tegas antara kabel lapangan dan program PLC.</p>
+  <summary><h3>B. Logika Pengalihan Giliran (Toggle / Alternator)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah bit giliran Lead_Is_P1 setiap kali permintaan pompa selesai turun (1 → 0).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan LED modul I/O fisik sebagai batas pemisah tegas antara kabel lapangan dan program PLC.</p>
-  <h4>Poin bahasan</h4><p>Menentukan cepat apakah tim listrik (kabel/sensor) atau tim otomasi (program) yang perlu bertindak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cek LED modul input: jika tombol ditekan namun LED modul mati, gangguan ada di kabel/sensor/24 VDC.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika LED modul menyala tetapi status di IDE tidak sesuai, cek alamat tag atau modul rusak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sensor fotolistrik menyala LED oranye di bodi sensor, tetapi LED kanal input PLC mati -&gt; berarti kabel sinyal putus atau salah polaritas PNP/NPN. Latihan: jika DO_Valve menyala hijau di IDE dan LED output PLC menyala tetapi solenoid tidak bunyi, di mana letak gangguan? (kunci: di kabel ke solenoid, koil solenoid putus, atau sumber daya output terputus).</p>
-  <h4>Batas Cakupan</h4><p>Pendekatan isolasi bertahap.</p>
-  <h4>Keterkaitan</h4><p>Prosedur wajib teknisi pemeliharaan. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merangkai toggle berbasis F_TRIG agar beban kerja kedua pompa seimbang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan F_TRIG pada sinyal Level_Demand (saat siklus selesai).</li>
+    <li>Balik nilai Lead_Is_P1 (0→1 atau 1→0) tepat satu kali per siklus.</li>
+    <li>Pastikan perubahan giliran hanya terjadi saat kedua pompa diam.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Alternator flip-flop: tiap tepi turun siklus → Lead := NOT Lead (Bolton (2015), Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hubungkan Level_Demand ke blok F_TRIG untuk menghasilkan pulsa Toggle_Pulse.</li><li>Gunakan RS/SR atau cabang XOR sederhana: Lead := (Toggle AND NOT Lead) OR (NOT Toggle AND Lead).</li><li>Cek bahwa 1 siklus selesai membalik giliran tepat 1 kali.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dalam 100 siklus pengisian tangki, P1 bekerja 50 siklus (50%) dan P2 bekerja 50 siklus (50%). <strong>Latihan:</strong> Evaluasi nilai baru Lead jika nilai lama Lead = 0 dan pulsa Toggle = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penyeimbangan jam operasi berbasis angka runtime aktual dapat dikembangkan lewat counter (Bab 6D).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan langsung F_TRIG dari Bab 2E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memakai deteksi tepi (edge) sehingga bit Lead berkedip bolak-balik setiap siklus pemindaian.</p>
   </details>
   <details>
-  <summary><h3>C. Menguji Program pada Simulator Offline Sebelum Ke Panel</h3></summary>
-  <p><strong>Catatan:</strong> Memvalidasi seluruh logika bit, timer, counter, dan interlock tanpa risiko kerusakan mekanis.</p>
+  <summary><h3>C. Logika Failover Otomatis Saat Pompa Duty Trip</h3></summary>
+  <p><strong>Catatan:</strong> Menjalankan pompa Standby seketika apabila pompa Duty mengalami overload atau gagal umpan balik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memvalidasi seluruh logika bit, timer, counter, dan interlock tanpa risiko kerusakan mekanis.</p>
-  <h4>Poin bahasan</h4><p>Menyusun skenario uji (test case) lengkap sebelum hari komisioning.</p>
-  <h4>Definisi &amp; notasi</h4><p>Minimal uji 4 skenario: Normal Start-Stop, Interlock Konflik, Gangguan Overload, dan Power Cycle.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Catat hasil tiap skenario pada lembar checklist pengujian.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada motor maju-mundur, tekan FWD dan REV bersamaan di simulator untuk memastikan hanya satu atau nol koil yang aktif. Latihan: sebutkan satu kerugian langsung melompati uji simulasi ke panel nyata? (kunci: bug interlock dapat langsung menyebabkan hubung singkat atau tabrakan silinder).</p>
-  <h4>Batas Cakupan</h4><p>Menerapkan kualitas sebelum rilis.</p>
-  <h4>Keterkaitan</h4><p>Menghemat biaya dan waktu komisioning. Sumber: Bolton (2015), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun ekspresi Boolean pemilihan P1 dan P2 dalam dua rung bersih.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>P1 jalan jika diminta sebagai Lead (dan sehat) OR diminta sebagai cadangan saat P2 trip.</li>
+    <li>P2 simetris terhadap P1.</li>
+    <li>Jika kedua pompa trip bersamaan, aktifkan ALM_Fail.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cmd_P1 := Demand AND NOT Trip_P1 AND (Lead_Is_P1 OR Trip_P2) (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tulis rung Cmd_P1 sesuai persamaan di atas.</li><li>Tulis rung Cmd_P2 simetris memakai NOT Lead_Is_P1 OR Trip_P1.</li><li>Tambahkan rung ALM_Fail := Trip_P1 AND Trip_P2.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Saat Demand=1, Lead_Is_P1=1, Trip_P1=1, Trip_P2=0 → Cmd_P1=0 dan Cmd_P2=1 (pompa P2 mengambil alih dalam 1 siklus scan). <strong>Latihan:</strong> Uji kasus Demand=1, Lead_Is_P1=0, Trip_P1=0, Trip_P2=1: tentukan nilai Cmd_P1, Cmd_P2, dan ALM_Fail.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perlindungan water-hammer katup balik berada di luar cakupan LD pengantar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memadukan interlock dan redundansi sederhana.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memutus pompa yang trip tanpa memicu pengambilalihan oleh pompa cadangan.</p>
   </details>
   <details>
-  <summary><h3>D. Prosedur Aman Penggunaan Force I/O dan Tanggung Jawab Hapus Force</h3></summary>
-  <p><strong>Catatan:</strong> Memahami bahaya besar meninggalkan Force ON setelah uji selesai.</p>
+  <summary><h3>D. Jeda Transisi dan Peringatan Alarm Tunggal</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan timer tunda singkat (1 s) saat failover untuk meredam hentakan tekanan pipa.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membatasi penggunaan force hanya untuk diagnostik singkat dengan catatan tertulis.</p>
-  <h4>Poin bahasan</h4><p>Force mengabaikan sinyal fisik sensor nyata dan memaksa bit tetap 0 atau 1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dilarang keras mem-force sinyal E-stop, pintu pengaman, atau overload motor!</p>
-  <h4>Rumus &amp; prosedur</h4><p>Contoh: mem-force sensor level penuh menjadi 0 agar pompa jalan terus saat uji dapat membuat tangki meluap. Latihan: langkah wajib apa sebelum meninggalkan panel seusai debugging? (kunci: bersihkan seluruh Force aktif dan verifikasi indikator Force pada CPU mati).</p>
-  <h4>Contoh &amp; latihan</h4><p>Standar K3 otomasi ketat.</p>
-  <h4>Batas Cakupan</h4><p>Melindungi operator dan aset pabrik. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
-  <h4>Keterkaitan</h4><p>Meninggalkan status Force aktif pada sensor pengaman setelah pemeliharaan selesai.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggabungkan TON tunda failover dengan alarm pemberitahuan operator.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saat Trip terjadi, tunggu PT = T#1s sebelum pompa Standby menyala.</li>
+    <li>Alarm pemeliharaan berbunyi bila salah satu pompa trip (Trip_P1 OR Trip_P2).</li>
+    <li>Alarm kritis aktif bila kedua pompa trip bersamaan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Failover delay TON (PT=1s); ALM_Warn := Trip1 OR Trip2 (Bolton (2015), Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Masukkan syarat Trip lawan melewati TON 1 s sebelum membuka cabang cadangan.</li><li>Pisahkan lampu peringatan satu pompa rusak vs kedua pompa rusak.</li><li>Uji pemulihan saat pompa yang trip sudah di-reset manual.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan jeda 1 s, hentakan tekanan dan arus start transien dipisahkan rapi dari kejadian trip pompa pertama. <strong>Latihan:</strong> Sebutkan keuntungan memiliki dua tingkat alarm (Peringatan vs Kritis) di ruang kontrol.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Integrasi tren alarm ke SCADA berada di Buku 21.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi keandalan sistem 2 pompa.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mematikan alarm begitu pompa cadangan menyala sehingga pompa yang rusak terlupakan.</p>
   </details>
   <details>
-  <summary><h3>E. Daftar Periksa Audit Cross-Reference Sebelum Serah Terima</h3></summary>
-  <p><strong>Catatan:</strong> Mendeteksi alamat yatim (unused tag), koil ganda, dan instans timer/counter duplikat.</p>
+  <summary><h3>E. Uji Matriks 8 Skenario Duty/Standby</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi seluruh kombinasi Demand, Lead, Trip_P1, dan Trip_P2.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendeteksi alamat yatim (unused tag), koil ganda, dan instans timer/counter duplikat.</p>
-  <h4>Poin bahasan</h4><p>Menjamin program bersih bebas cacat tersembunyi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Periksa: 0 double coil OTE; 0 duplikat instance TON/CTU; 0 SET tanpa RESET.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hapus atau dokumentasikan tag cadangan sebelum rilis produksi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: laporan Cross-Reference langsung menyoroti 2 kemunculan '( )' pada DO_Pump_1. Latihan: mana yang harus dicari di Cross-Reference untuk mendeteksi double coil: kontak atau penulisan koil (write)? (kunci: penulisan/write koil).</p>
-  <h4>Batas Cakupan</h4><p>Alat audit standar IDE PLC.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 15. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
-  </details>
-  <details>
-  <summary><h3>F. Pencadangan (Backup) Program dan Kontrol Versi Proyek</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga salinan proyek terverifikasi lengkap beserta komentar dan nilai preset.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjaga salinan proyek terverifikasi lengkap beserta komentar dan nilai preset.</p>
-  <h4>Poin bahasan</h4><p>Menghindari kehilangan logika kerja jika CPU PLC rusak mendadak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Simpan file backup dengan penamaan Mesin_Tanggal_Versi.ext di minimal 2 lokasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan (compare online/offline) sebelum mengunduh perubahan baru ke pabrik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menyimpan versi 'Conveyor_20261223_v1.2' memudahkan rollback instan jika perubahan baru menimbulkan gangguan. Latihan: mengapa upload dari PLC lama kadang kehilangan komentar rung? (kunci: beberapa PLC lama hanya menyimpan kode terkompilasi tanpa teks komentar).</p>
-  <h4>Batas Cakupan</h4><p>Praktik manajemen aset otomasi.</p>
-  <h4>Keterkaitan</h4><p>Penting untuk keberlanjutan operasi. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memastikan tidak ada kondisi terlarang (P1=1 dan P2=1) di seluruh tabel uji.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji semua 8 kombinasi dari (Lead, Trip1, Trip2) saat Demand=1.</li>
+    <li>Verifikasi jumlah pompa aktif selalu 1 (atau 0 bila keduanya trip).</li>
+    <li>Catat hasil simulasi sebagai dokumentasi lulus uji.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Matriks verifikasi: P1 AND P2 = 0 pada semua 8 kasus (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Susun tabel 8 baris kombinasi (Lead, Trip1, Trip2).</li><li>Hitung keluaran Cmd_P1 dan Cmd_P2 tiap baris.</li><li>Pastikan rasio kegagalan interlock = 0/8.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada baris (Lead=1, Trip1=0, Trip2=0): P1=1, P2=0. Pada baris (Lead=1, Trip1=1, Trip2=1): P1=0, P2=0, ALM_Fail=1. <strong>Latihan:</strong> Lengkapi hasil Cmd_P1, Cmd_P2, dan ALM_Fail untuk baris (Lead=0, Trip1=0, Trip2=0).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur uji penerimaan pabrik formal (FAT) dibahas di Buku 23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Studi Kasus 1 menuju Studi Kasus 2 (Bab 16).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menguji kondisi normal tanpa menyimulasikan kegagalan salah satu maupun kedua pompa.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Studi Kasus 1: Sistem Pencampur Tangki Otomatis</h2></summary>
-<p><strong>Catatan:</strong> Merancang program Ladder Diagram lengkap untuk mengisi tangki hingga level penuh, mengaduk 15 detik, dan mengosongkan tangki.</p>
+<summary><h2>Bab 16: Studi Kasus 2: Konveyor Sortir Tiga Tahap</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun sistem konveyor pemilah barang sederhana menggunakan urutan start kaskade, timer pembuangan, counter rekap, dan alarm macet.</p>
+
   <details>
-  <summary><h3>A. Spesifikasi Operasi dan Daftar I/O Lengkap</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun tabel input (Start, Stop, Low/High Level, OL) dan output (Valve In, Mixer, Valve Out).</p>
+  <summary><h3>A. Tata Letak dan Daftar Tag Konveyor Sortir</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan 2 konveyor (Utama &amp; Pengumpan), 1 sensor tinggi, 1 ejektor, dan 1 sensor hitung.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun tabel input (Start, Stop, Low/High Level, OL) dan output (Valve In, Mixer, Valve Out).</p>
-  <h4>Poin bahasan</h4><p>Memetakan seluruh sinyal fisik sebelum menulis satu rung pun.</p>
-  <h4>Definisi &amp; notasi</h4><p>5 DI (Start, Stop_NC, LS_Low, LS_High, OL_OK) dan 3 DO (VLV_In, MTR_Mix, VLV_Out).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan: IDLE -&gt; FILL -&gt; MIX (15 s) -&gt; DRAIN -&gt; kembali ke IDLE atau ulang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: saat tangki kosong (LS_Low = 0) dan Start ditekan, VLV_In terbuka mengisi hingga LS_High = 1. Latihan: mengapa katup buang VLV_Out wajib di-interlock tertutup selama tahap FILL dan MIX? (kunci: mencegah cairan tumpah keluar sebelum tercampur).</p>
-  <h4>Batas Cakupan</h4><p>Penerapan terpadu Bab 2-5 dan 11-12.</p>
-  <h4>Keterkaitan</h4><p>Menjadi cetak biru proyek mini pertama. Sumber: Petruzella (2023), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan kebutuhan sinyal diskrit sistem sortir otomatis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>DI: Start, Stop, Sen_Tinggi, Sen_Lewat, FB_K1, FB_K2.</li>
+    <li>DO: MTR_K1 (hilir), MTR_K2 (hulu), SOL_Ejektor, ALM_Macet.</li>
+    <li>Target: memilah barang terlalu tinggi agar keluar jalur sebelum masuk pengemasan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sortir diskrit 2 konveyor + 1 ejektor pneumatik (Petruzella (2017), Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Kelompokkan tag input/output sesuai prefiks standar Bab 13B.</li><li>Tetapkan urutan start aman: MTR_K1 jalan lebih dulu baru MTR_K2.</li><li>Tetapkan urutan stop: MTR_K2 mati dulu (atau serentak saat Stop/Macet).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan kecepatan konveyor 0,5 m/s dan jarak sensor ke ejektor 1,0 m, waktu tunda dorong adalah t = 1,0 / 0,5 = 2,0 s. <strong>Latihan:</strong> Hitung waktu tunda ejektor jika kecepatan konveyor 0,8 m/s dan jarak sensor ke ejektor 1,2 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pelacakan banyak barang sekaligus menggunakan bit shift register dibahas pada Buku 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan sekaligus Bab 5, Bab 7, Bab 8, dan Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalakan konveyor pengumpan lebih dulu daripada konveyor utama.</p>
   </details>
   <details>
-  <summary><h3>B. Logika Pengisian (FILL) dengan Seal-In dan Interlock Penuh</h3></summary>
-  <p><strong>Catatan:</strong> Menulis rung pengisian yang mengunci diri dan berhenti tepat saat LS_High aktif.</p>
+  <summary><h3>B. Urutan Start Kaskade dengan Jeda Arus 3 Detik</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari penumpukan barang dan lonjakan arus dengan menyalakan MTR_K2 setelah MTR_K1 stabil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menulis rung pengisian yang mengunci diri dan berhenti tepat saat LS_High aktif.</p>
-  <h4>Poin bahasan</h4><p>Mencegah pengisian meluap melalui interlock eksklusif terhadap VLV_Out.</p>
-  <h4>Definisi &amp; notasi</h4><p>M_Fill aktif saat Start (dan !M_Mix, !M_Drain), mengunci sampai LS_High = 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tambahkan kontak Stop_OK NC fisik dan pengaman level tinggi darurat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: saat LS_High menjadi 1, M_Fill langsung lepas dan memicu transisi ke M_Mix. Latihan: apa yang terjadi jika kabel LS_High putus saat tangki penuh (bila salah pakai NO)? (kunci: tangki meluap; gunakan NO untuk deteksi penuh atau sensor fail-safe ganda).</p>
-  <h4>Batas Cakupan</h4><p>Menerapkan seal-in Bab 11.</p>
-  <h4>Keterkaitan</h4><p>Menjaga konsistensi keamanan tangki. Sumber: Bolton (2015), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menggabungkan permissive cascade dan TON 3 detik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Start menyalakan MTR_K1 dan memulai TON_K2 (PT = T#3s).</li>
+    <li>MTR_K2 menyala bila FB_K1 = 1 AND TON_K2.Q = 1.</li>
+    <li>Jika FB_K1 hilang (trip/macet), MTR_K2 seketika mati.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>K2 := Start_Latch AND FB_K1 AND TON_K2.Q (Bolton (2015), Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pasang syarat FB_K1 (umpan balik aktual, bukan koil DO) seri dengan TON_K2.</li><li>Uji pemutusan FB_K1 saat kedua konveyor berjalan.</li><li>Pastikan K2 mati tanpa menunggu timer apa pun.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan jeda 3 s, kedua motor masing-masing berarus start 30 A tidak bertumpuk (puncak tetap ~30 A alih-alih 60 A). <strong>Latihan:</strong> Tentukan status K2 bila TON_K2.Q = 1 tetapi umpan balik kontaktor FB_K1 = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan daya start trafo pabrik di luar lingkup buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan kaskade Bab 9C dan feedback Bab 10E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil syarat izin K2 dari koil DO K1 sehingga K2 tetap jalan meski K1 trip.</p>
   </details>
   <details>
-  <summary><h3>C. Logika Pengadukan (MIX) dengan Timer TON 15 Detik</h3></summary>
-  <p><strong>Catatan:</strong> Menyalakan motor pengaduk tepat 15 detik menggunakan TON dan memutus saat selesai.</p>
+  <summary><h3>C. Pewaktuan Ejektor Barang Tinggi (TON + TP)</h3></summary>
+  <p><strong>Catatan:</strong> Menunda dorongan sesuai jarak tempuh lalu mengaktifkan solenoid dengan lebar pulsa tetap.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyalakan motor pengaduk tepat 15 detik menggunakan TON dan memutus saat selesai.</p>
-  <h4>Poin bahasan</h4><p>Menggabungkan interlock level minimum (mixer tidak boleh jalan kering).</p>
-  <h4>Definisi &amp; notasi</h4><p>M_Mix menyalakan MTR_Mix dan TON_Mix (PT = T#15s) selama LS_Low = 1 dan OL_OK = 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Setelah TON_Mix.Q aktif, matikan M_Mix dan aktifkan M_Drain.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila motor pengaduk trip overload di detik ke-8, timer berhenti dan alarm fault aktif. Latihan: berapa durasi pengadukan jika operator menekan Stop di detik ke-6? (kunci: berhenti langsung di detik ke-6, motor aman mati).</p>
-  <h4>Batas Cakupan</h4><p>Menerapkan TON Bab 5.</p>
-  <h4>Keterkaitan</h4><p>Terhubung ke tahap drain Subbab 16D. Sumber: Petruzella (2023), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merangkai TON (tunda jarak) diikuti TP (durasi dorong) secara akurat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>TON_Delay (PT = 2,0 s) menunggu barang sampai di depan ejektor.</li>
+    <li>TP_Push (PT = 0,6 s) mendorong barang keluar jalur secara konsisten.</li>
+    <li>Pastikan jarak antar-barang cukup agar tidak menabrak saat ejektor bekerja.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ejektor 2 timer: Sen_Tinggi → TON_Delay (2,0 s) → TP_Push (0,6 s) (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hubungkan Sen_Tinggi ke IN pada TON_Delay (PT = T#2s).</li><li>Sambungkan TON_Delay.Q ke IN pada TP_Push (PT = T#600ms).</li><li>Uji dengan kecepatan konveyor tetap 0,5 m/s.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Barang melintas di t=0 s → ejektor mulai mendorong pada t=2,0 s → solenoid tertarik kembali tepat pada t=2,6 s. <strong>Latihan:</strong> Tentukan kapan solenoid ejektor aktif dan kembali mati bila PT_delay = 1,5 s dan PT_push = 0,8 s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bila kecepatan konveyor berubah-ubah (VFD), wajib gunakan encoder + HSC (Buku 17).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan dua blok timer standar Bab 5–6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai TON tanpa TP sehingga solenoid tetap menjulur atau tidak kembali bila sensor pendek.</p>
   </details>
   <details>
-  <summary><h3>D. Logika Pengosongan (DRAIN) hingga Level Rendah Tercapai</h3></summary>
-  <p><strong>Catatan:</strong> Membuka katup buang hingga tangki benar-benar kosong lalu kembali ke status siap.</p>
+  <summary><h3>D. Penghitungan Barang Lolos dan Barang Ditolak</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung total produksi baik (CTU_OK) dan total ditolak (CTU_NG) untuk laporan shift.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuka katup buang hingga tangki benar-benar kosong lalu kembali ke status siap.</p>
-  <h4>Poin bahasan</h4><p>Mengendalikan pengosongan bersih tanpa meninggalkan sisa cairan.</p>
-  <h4>Definisi &amp; notasi</h4><p>M_Drain membuka VLV_Out sampai LS_Low turun menjadi 0 (dengan opsi TOF tunda 3 s untuk tetesan akhir).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Interlock memastikan VLV_In dan MTR_Mix mati selama M_Drain aktif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menambahkan tunda ekstra TOF 3 detik setelah LS_Low = 0 membantu sisa cairan terkuras bersih dari dasar kerucut. Latihan: berapa jumlah koil OTE yang menulis VLV_Out? (kunci: tepat 1 koil OTE untuk menghindari double coil).</p>
-  <h4>Batas Cakupan</h4><p>Menerapkan TOF Bab 6.</p>
-  <h4>Keterkaitan</h4><p>Menutup satu siklus penuh proses batch. Sumber: Bolton (2015), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rasio penolakan sederhana (%Reject) dari dua nilai counter.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>CTU_OK terpicu R_TRIG pada Sen_Lewat (ujung jalur).</li>
+    <li>CTU_NG terpicu R_TRIG pada SOL_Ejektor.</li>
+    <li>Kedua counter direset bersama di awal shift baru.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>%Reject = [CV_NG / (CV_OK + CV_NG)] × 100% (Petruzella (2017), Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pasang R_TRIG di depan masing-masing CTU agar satu barang = satu hitungan.</li><li>Sediakan tombol Reset_Shift dengan kunci pengaman.</li><li>Rekap kedua nilai CV sebelum mereset.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Di akhir shift: CV_OK = 475 dan CV_NG = 25 → total = 500 barang; %Reject = (25 / 500) × 100% = 5,0%. <strong>Latihan:</strong> Hitung total barang dan %Reject jika CV_OK = 768 dan CV_NG = 32.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengiriman laporan produksi otomatis ke server MES/SCADA berada di Buku 21.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan CTU Bab 7A dan R_TRIG Bab 2E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung total produksi tanpa memisahkan reset antar-shift.</p>
   </details>
   <details>
-  <summary><h3>E. Ringkasan Pengujian Empat Skenario Kritis Tangki</h3></summary>
-  <p><strong>Catatan:</strong> Memvalidasi alur penuh, kondisi darurat Stop di tengah proses, dan trip overload.</p>
+  <summary><h3>E. Alarm Macet Konveyor dan Penghentian Terkendali</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan jam timer (Bab 8A) pada sensor lewat untuk melindungi konveyor dari tumpukan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memvalidasi alur penuh, kondisi darurat Stop di tengah proses, dan trip overload.</p>
-  <h4>Poin bahasan</h4><p>Membuktikan tangki bebas kebocoran dan konflik keluaran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Uji normal, uji Stop saat FILL, uji OL saat MIX, uji LS_Low putus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tidak ada dua tahap (FILL/MIX/DRAIN) yang pernah aktif bersamaan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menekan Stop di tahap MIX langsung mematikan MTR_Mix dan menjaga kedua katup tertutup aman. Latihan: sebutkan syarat awal wajib agar tombol Start dapat memulai siklus baru (kunci: tangki tidak dalam status fault dan Stop_OK aktif).</p>
-  <h4>Batas Cakupan</h4><p>Menutup Studi Kasus 1.</p>
-  <h4>Keterkaitan</h4><p>Jembatan ke Studi Kasus 2 Bab 17. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memutus pengumpan K2 lebih dulu dan membunyikan alarm saat macet terdeteksi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>TON_Jam aktif bila Sen_Lewat tertutup ≥ 4 s saat K1 berjalan.</li>
+    <li>TON_Jam.Q mengunci RS alarm ALM_Macet.</li>
+    <li>Saat ALM_Macet = 1, K2 dihentikan segera agar tumpukan tidak membesar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jam interlock: K1_Run AND Sen_Lewat → TON (4 s) → ALM_Macet (Bolton (2015), Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Gunakan syarat seri K1_Run AND Sen_Lewat menuju IN pada TON_Jam.</li><li>Kunci keluaran ke ALM_Macet memakai blok RS (reset-dominant).</li><li>Pasang NOT ALM_Macet seri pada rung K2.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Karena motor K1 berjalan normal memindahkan barang dalam 0,8 s, PT = 4 s memberi margin 5× lipat sebelum alarm menghentikan pengumpan. <strong>Latihan:</strong> Sebutkan alasan teknis mengapa syarat K1_Run wajib di-AND-kan dengan Sen_Lewat pada TON_Jam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengaman tarikan tali darurat (pull-cord switch) sepanjang konveyor dibahas di Buku 22.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup studi kasus sistem sortir menuju batas cakupan &amp; persiapan lanjut di Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak menyertakan K1_Run pada jam timer sehingga alarm tetap bunyi saat konveyor memang sedang berhenti.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Studi Kasus 2: Konveyor Pengepakan dan Penolak Cacat</h2></summary>
-<p><strong>Catatan:</strong> Mengintegrasikan sensor debounce TON, pulsa ejektor TP, dan batch counter CTU pada satu lini pengemasan.</p>
+<summary><h2>Bab 17: Batas LD Dasar dan Praktik Terbaik Keterbacaan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas batasan bahasa Ladder Diagram sederhana ketika berhadapan dengan tugas kompleks, aritmatika, atau keselamatan fungsional.</p>
+
   <details>
-  <summary><h3>A. Spesifikasi Lini Konveyor dan Daftar I/O</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan sensor deteksi botol, sensor cacat, motor konveyor, silinder ejektor, dan lampu kotak penuh.</p>
+  <summary><h3>A. Kapan Berpindah dari LD ke FBD, ST, atau SFC</h3></summary>
+  <p><strong>Catatan:</strong> Membantu pembaca memilih bahasa lain sesuai kompleksitas tanpa memaksakan seluruh logika ke LD.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memetakan sensor deteksi botol, sensor cacat, motor konveyor, silinder ejektor, dan lampu kotak penuh.</p>
-  <h4>Poin bahasan</h4><p>Menyiapkan daftar I/O terstruktur sesuai konvensi Bab 14.</p>
-  <h4>Definisi &amp; notasi</h4><p>DI: Start, Stop_OK, PE_Bottle, PE_Reject, OL_OK. DO: CV_Run, SOL_Reject, Lamp_Full.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Preset batch: PV = 12 botol baik per kotak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: botol cacat yang ditolak ejektor tidak boleh ikut terhitung sebagai botol baik di kotak. Latihan: bagaimana cara mencegah botol cacat terhitung oleh CTU botol baik? (kunci: gunakan kontak NC penanda cacat !M_Reject atau letakkan sensor hitung setelah zona reject).</p>
-  <h4>Batas Cakupan</h4><p>Penerapan Bab 5, 6, 8, dan 14.</p>
-  <h4>Keterkaitan</h4><p>Kasus industri pengemasan nyata. Sumber: Petruzella (2023), ed. ke-6, Bab 8.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mengenali tanda bahwa suatu fungsi lebih cocok ditulis dengan ST, FBD, atau SFC.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>LD unggul untuk interlock diskrit dan rangkaian start/stop.</li>
+    <li>ST unggul untuk rumus matematika, perulangan (loop), dan string.</li>
+    <li>SFC unggul untuk urutan produksi banyak tahap (batch/sekuen).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemilihan bahasa tepat sasaran (Buku 16) (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Evaluasi apakah sebuah rung memuat lebih dari 6 cabang paralel rumit.</li><li>Bila berisi rumus aljabar atau array, pertimbangkan blok ST.</li><li>Bila berupa sekuen &gt;5 langkah kaku, pertimbangkan SFC.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Mengimplementasikan loop rata-rata 50 sampel analog membutuhkan 100+ rung bila dipaksa di LD dasar, namun cukup 4 baris kode di Structured Text (ST). <strong>Latihan:</strong> Pilih bahasa IEC 61131-3 paling cocok untuk: (a) motor maju/mundur, (b) rumus konversi suhu kuadratik, (c) siklus cuci 8 tahap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan mendalam kelima bahasa IEC 61131-3 berada penuh di Buku 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan batas cakupan Buku 15 terhadap Buku 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan semua modul program ditulis dalam LD meski tidak terbaca lagi.</p>
   </details>
   <details>
-  <summary><h3>B. Debounce Sensor Produk dan Pulsa Silinder Ejektor (TP)</h3></summary>
-  <p><strong>Catatan:</strong> Menyaring kilatan palsu pada PE_Bottle dan menembakkan silinder penolak selama 350 ms.</p>
+  <summary><h3>B. Kapan Membutuhkan Instruksi Aritmatika dan Gerak</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan logika biner buku ini dari pengolahan nilai analog, perbandingan angka, dan kontrol gerak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyaring kilatan palsu pada PE_Bottle dan menembakkan silinder penolak selama 350 ms.</p>
-  <h4>Poin bahasan</h4><p>Menjamin akurasi deteksi dan konsistensi gaya dorong ejektor.</p>
-  <h4>Definisi &amp; notasi</h4><p>TON_Debounce (T#80ms) pada PE_Bottle; TP_Eject (T#350ms) memicu SOL_Reject.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tunda sedikit (TON_Delay) bila sensor cacat berada di hulu silinder ejektor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jarak sensor ke silinder 0,30 m pada laju sabuk 0,50 m/s memberi jeda tepat 600 ms sebelum TP_Eject aktif. Latihan: berapa jeda bila laju sabuk dipercepat menjadi 1,0 m/s? (kunci: 300 ms).</p>
-  <h4>Batas Cakupan</h4><p>Menerapkan TP Bab 6C.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kinematika sabuk dengan timing PLC. Sumber: IEC 61131-3:2025.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat mengidentifikasi kebutuhan penskalaan sinyal atau kendali posisi sebagai materi Buku 17.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>LD dasar hanya memproses bit (0/1), waktu (TON/TOF/TP), dan hitungan sederhana (CTU/CTD/CTUD).</li>
+    <li>Penskalaan sensor 4–20 mA, perbandingan (&gt;, &lt;, =), dan kontrol PID berada di Buku 17.</li>
+    <li>Pemosisian servo/stepper dan pulsa PTO merupakan ranah kontrol gerak.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas tipe data: BOOL/TIME/INT dasar (Buku 15) vs REAL/PID/Motion (Buku 17) (Petruzella (2017), Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Periksa apakah sebuah kebutuhan cukup memakai kontak biner (mis. sakelar level).</li><li>Jika membutuhkan angka desimal suhu atau tekanan kontinu, tandai untuk Buku 17.</li><li>Gunakan arsitektur POU terpisah agar bagian diskrit tetap bersih.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Menghitung suhu ruang dalam °C dari arus 4–20 mA (nilai 0–27.648) membutuhkan instruksi skala REAL di Buku 17, bukan kontak NO/NC. <strong>Latihan:</strong> Kelompokkan 4 tugas berikut ke Buku 15 atau Buku 17: (a) seal-in pompa, (b) PID suhu, (c) interlock pintu, (d) kontrol servo.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Detail seluruh instruksi aritmatika dan gerak dibahas lengkap di Buku 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga garis pemisah tegas dengan Buku 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mengaproksimasi kontrol PID kontinu dengan puluhan timer bertingkat di LD.</p>
   </details>
   <details>
-  <summary><h3>C. Batch Counter 12 Botol dengan Penghentian Sementara Kotak</h3></summary>
-  <p><strong>Catatan:</strong> Menghentikan pengumpanan saat kotak mencapai 12 botol dan menyalakan indikator ganti kotak.</p>
+  <summary><h3>C. Batas LD terhadap Keselamatan Fungsional dan E-Stop</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa PLC standar dan program LD biasa tidak boleh menggantikan rangkaian keselamatan E-Stop.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghentikan pengumpanan saat kotak mencapai 12 botol dan menyalakan indikator ganti kotak.</p>
-  <h4>Poin bahasan</h4><p>Memastikan tidak ada botol ke-13 jatuh sebelum kotak baru siap.</p>
-  <h4>Definisi &amp; notasi</h4><p>CTU_Batch (PV = 12) menghitung sisi naik PE_Bottle_Clean.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Saat CTU_Batch.Q aktif -&gt; CV_Run berhenti, Lamp_Full menyala hingga operator menekan tombol Reset/NextBox.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: begitu operator meletakkan kotak kosong dan menekan NextBox, counter di-reset ke 0 dan konveyor kembali berjalan. Latihan: apakah tombol NextBox sebaiknya melewati R_TRIG atau langsung ke pin R? (kunci: langsung ke R aman, asalkan tombol tidak tertahan macet).</p>
-  <h4>Batas Cakupan</h4><p>Menerapkan CTU Bab 8A.</p>
-  <h4>Keterkaitan</h4><p>Terhubung ke reset otomatis/manual. Sumber: Petruzella (2023), ed. ke-6, Bab 8.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami alasan pemisahan PLC standar dari Safety PLC / relai keselamatan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>PLC standar tidak tersertifikasi SIL/PL untuk menghentikan bahaya cedera manusia.</li>
+    <li>Tombol E-Stop wajib memutus daya utama aktuator lewat relai keselamatan keras.</li>
+    <li>PLC standar hanya menerima kontak bantu umpan balik E-Stop untuk menampilkan status.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemisahan tegas: Kontrol Proses (PLC standar) vs Keselamatan (Safety Relay/PL/SIL) (Bolton (2015), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pastikan setiap tombol E-Stop memutus daya kontaktor lewat sirkuit keselamatan independen.</li><li>Salurkan satu kontak bantu E-Stop ke DI PLC sekadar untuk menghentikan logika dan memicu alarm.</li><li>Jangan pernah mengandalkan bit LD tunggal sebagai pengaman manusia.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Saat tombol E-Stop ditekan, kontaktor daya motor langsung lepas dalam 20 ms melalui relai keselamatan keras tanpa menunggu siklus scan CPU PLC standar. <strong>Latihan:</strong> Jelaskan mengapa kontak E-Stop tetap dihubungkan ke input PLC meskipun sudah memutus daya di panel keras.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Standar ISO 13849-1, IEC 62061, dan kategori berhenti 0/1/2 dibahas penuh di Buku 22.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan batas keselamatan terhadap Buku 22.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang tombol E-Stop hanya ke terminal input PLC biasa lalu berharap program LD menghentikan bahaya.</p>
   </details>
   <details>
-  <summary><h3>D. Alarm Kotak Tidak Diganti (Timeout 30 Detik) dengan Blinker</h3></summary>
-  <p><strong>Catatan:</strong> Menyalakan lampu berkedip 1 Hz jika kotak penuh dibiarkan terlalu lama tanpa diganti.</p>
+  <summary><h3>D. Struktur Rung Bersih: Batas Kompleksitas Visual</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga setiap rung muat pada satu layar monitor tanpa harus menggulir horizontal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyalakan lampu berkedip 1 Hz jika kotak penuh dibiarkan terlalu lama tanpa diganti.</p>
-  <h4>Poin bahasan</h4><p>Mempercepat respons operator di lini produksi sibuk.</p>
-  <h4>Definisi &amp; notasi</h4><p>CTU_Batch.Q memicu TON_Timeout (T#30s) -&gt; mengaktifkan generator flasher Bab 6E.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Suara buzzer dapat dimatikan sementara oleh tombol Silence tanpa mematikan lampu berkedip.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: setelah 30 detik kotak penuh tak terganti, lampu kuning berubah dari nyala tetap menjadi berkedip 1 Hz. Latihan: berapa nilai PT_ON dan PT_OFF untuk flasher 1 Hz duty cycle 50%? (kunci: masing-masing T#500ms).</p>
-  <h4>Batas Cakupan</h4><p>Menerapkan flasher Bab 6E.</p>
-  <h4>Keterkaitan</h4><p>Meningkatkan ergonomi peringatan operator. Sumber: Bolton (2015), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memecah rung terlalu panjang menjadi dua tahap dengan bit perantara deskriptif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Idealnya ≤ 6 elemen seri dan ≤ 4 cabang paralel per rung.</li>
+    <li>Gunakan koil perantara (mis. Izin_Jalan_OK) untuk menyederhanakan ekspresi panjang.</li>
+    <li>Meningkatkan kemudahan pelacakan gangguan dan mengurangi salah baca.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Modularitas visual: pecah ekspresi >6 syarat memakai bit intermediate (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Identifikasi rung yang melebihi satu lebar layar monitor standar.</li><li>Kelompokkan syarat sejenis (mis. 4 syarat keamanan proses) ke satu bit Izin_Proses.</li><li>Gunakan kontak tunggal Izin_Proses pada rung kendali motor utama.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Satu rung raksasa dengan 11 kontak seri dipecah menjadi 2 rung rapi (Izin_Level = 4 kontak; Motor = Izin_Level + 4 kontak) sehingga langsung terbaca utuh tanpa scroll. <strong>Latihan:</strong> Pecah syarat jalan 8 kontak (Start, Stop, OL, Door, Pressure, Temp, Level, Auto) menjadi dua rung logis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengorganisasian penuh ke dalam Program Organization Units (POU) dibahas di Buku 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Meningkatkan mutu kode dari seluruh studi kasus.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk seluruh logika satu mesin penuh dalam 2–3 rung raksasa yang sulit dilacak.</p>
   </details>
   <details>
-  <summary><h3>E. Penghitungan Total Produksi Shift dengan DINT/Cascading</h3></summary>
-  <p><strong>Catatan:</strong> Menambahkan counter total harian agar manajemen dapat mencatat hasil shift.</p>
+  <summary><h3>E. Portabilitas Program LD Antar-Vendor PLC</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan elemen standar IEC yang mudah dipindah lintas merek dibanding fitur khusus vendor.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menambahkan counter total harian agar manajemen dapat mencatat hasil shift.</p>
-  <h4>Poin bahasan</h4><p>Mencegah overflow ketika produksi melampaui 32.767 botol.</p>
-  <h4>Definisi &amp; notasi</h4><p>C_Box_Total menghitung setiap kali CTU_Batch.Q naik (1 kotak = 12 botol).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Total botol = C_Box_Total.CV * 12 + CTU_Batch.CV.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila 250 kotak penuh sudah lewat dan 7 botol ada di kotak aktif, total produksi adalah 3.007 botol. Latihan: berapa total jika 100 kotak penuh dan 11 botol di kotak aktif? (kunci: 1.211 botol).</p>
-  <h4>Batas Cakupan</h4><p>Menutup Studi Kasus 2.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan PLC dasar ke pelaporan produksi. Sumber: Petruzella (2023), ed. ke-6, Bab 8.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih blok standar (TON, TOF, TP, CTU, SR, RS) untuk mengurangi ketergantungan vendor.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Blok standar IEC (TON, CTU, RS, R_TRIG) berperilaku konsisten di CODESYS, Siemens, Beckhoff, dan lainnya.</li>
+    <li>Hindari ketergantungan pada bit memori khusus pabrikan bila tidak perlu.</li>
+    <li>Gunakan penamaan tag deskriptif dan hindari alamat absolut terikat perangkat keras.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Portabilitas IEC 61131-3; standard function blocks (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Utamakan blok standar IEC 61131-3 daripada instruksi warisan khusus vendor.</li><li>Pisahkan pemetaan alamat terminal I/O fisik dari blok logika utama.</li><li>Catat perbedaan kecil vendor (mis. tipe TIME atau urutan pin).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Proyek berbasis blok standar IEC (TON, CTU, RS) dapat dimigrasi ke vendor lain dengan penyesuaian hanya ~10% pemetaan I/O, dibanding >60% penulisan ulang bila penuh instruksi khusus. <strong>Latihan:</strong> Sebutkan tiga blok fungsi standar IEC yang paling aman dipakai lintas merek PLC.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Format ekspor/impor PLCopen XML lintas vendor dibahas pada Buku 16/18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup bahasan praktis menuju sintesis akhir di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai instruksi rahasia khusus satu merek untuk tugas sederhana seperti kedip lampu 1 Hz.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Studi Kasus 3: Pintu Gerbang dan Pengaman Area</h2></summary>
-<p><strong>Catatan:</strong> Menggabungkan motor maju-mundur, limit switch, sensor halangan fotolistrik, dan dead-time pembalikan arah.</p>
+<summary><h2>Bab 18: Sintesis Akhir dan Estafet Seri Otomasi Pabrik</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh penguasaan Ladder Diagram dan interlock dasar dalam satu checklist kesiapan sebelum melangkah ke Buku 16 dan seterusnya.</p>
+
   <details>
-  <summary><h3>A. Spesifikasi Gerak dan Daftar I/O Pintu Otomatis</h3></summary>
-  <p><strong>Catatan:</strong> Merancang kendali aman gerbang industri memakai dua tombol (Open/Close), dua limit switch, dan sensor halangan.</p>
+  <summary><h3>A. Peta Integrasi Instruksi LD Dasar</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun kembali seluruh elemen yang dikuasai: bit, memori, timer, counter, dan interlock.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang kendali aman gerbang industri memakai dua tombol (Open/Close), dua limit switch, dan sensor halangan.</p>
-  <h4>Poin bahasan</h4><p>Memastikan pintu tidak pernah menjepit kendaraan atau operator.</p>
-  <h4>Definisi &amp; notasi</h4><p>DI: PB_Open, PB_Close, Stop_OK, LS_Open_NC, LS_Close_NC, PE_Safety_OK, OL_OK. DO: MTR_Open, MTR_Close.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Interlock eksklusif lunak dan keras antara MTR_Open dan MTR_Close.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: saat gerbang menutup dan ada orang memutus PE_Safety_OK, gerbang langsung berhenti dan berbalik membuka. Latihan: mengapa sensor PE_Safety_OK sebaiknya aktif-rendah (putus kabel = 0)? (kunci: fail-safe sehingga kabel putus menghentikan gerak tutup).</p>
-  <h4>Batas Cakupan</h4><p>Penerapan Bab 12 secara menyeluruh.</p>
-  <h4>Keterkaitan</h4><p>Kasus nyata keselamatan area pabrik. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghubungkan tiap kebutuhan lapangan ke instruksi LD paling ringkas dan aman.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sinyal diskrit → NO/NC/R_TRIG/F_TRIG.</li>
+    <li>Penguncian → seal-in Stop-dominant atau blok RS (Reset-dominant).</li>
+    <li>Waktu/hitungan/keamanan → TON/TOF/TP, CTU/CTD/CTUD, cross-interlock.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta ringkas instrumen Ladder Diagram IEC 61131-3 (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan jenis masalah kontrol (kombinasional, memori, pewaktuan, penghitungan, interlock).</li><li>Pilih pasangan instruksi standar IEC yang sesuai.</li><li>Terapkan konvensi penamaan tag dan komentar rung sejak baris pertama.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Seluruh proyek pemula (pompa, maju/mundur, bintang-segitiga, konveyor sortir) cukup dibangun dari 10 instruksi inti standar IEC. <strong>Latihan:</strong> Pasangkan empat kebutuhan berikut ke instruksi paling tepat: (a) tunda mati kipas, (b) hitung dus penuh, (c) deteksi tepi naik, (d) pengunci aman.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang penjelasan rinci masing-masing instruksi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum seluruh Bab 1–16 secara utuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal ratusan instruksi lanjutan sebelum menguasai 10 instruksi inti LD.</p>
   </details>
   <details>
-  <summary><h3>B. Rung Buka dan Tutup dengan Limit Switch Ujung</h3></summary>
-  <p><strong>Catatan:</strong> Memutus motor buka tepat di LS_Open dan motor tutup tepat di LS_Close.</p>
+  <summary><h3>B. Checklist Audit Mutu Program LD Sebelum Serah Terima</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan 8 butir audit akhir sebelum program dianggap siap produksi di pabrik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memutus motor buka tepat di LS_Open dan motor tutup tepat di LS_Close.</p>
-  <h4>Poin bahasan</h4><p>Memastikan arah kebalikan selalu tetap tersedia di masing-masing ujung.</p>
-  <h4>Definisi &amp; notasi</h4><p>MTR_Open berhenti saat LS_Open_NC = 0; MTR_Close berhenti saat LS_Close_NC = 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tambahkan kontak NC silang antar MTR_Open dan MTR_Close di dalam masing-masing rung.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: saat pintu terbuka penuh (LS_Open_NC = 0), menekan PB_Open tidak berefek, tetapi PB_Close langsung menutup gerbang. Latihan: apa akibat salah menempatkan LS_Open di seri sebelum percabangan kedua motor? (kunci: pintu terkunci terbuka selamanya).</p>
-  <h4>Batas Cakupan</h4><p>Menerapkan Bab 12E.</p>
-  <h4>Keterkaitan</h4><p>Pencegahan cacat mekanis ujung lintasan. Sumber: Bolton (2015), ed. ke-6, Bab 4.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai apakah suatu proyek LD pemula bebas cacat kritis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek single-coil (nol double coil) dan prioritas berhenti (Stop/Reset-dominant).</li>
+    <li>Cek interlock keras untuk motor berbahaya dan inisialisasi First_Scan.</li>
+    <li>Cek kelengkapan tag bersih, komentar rung, force = 0, dan backup terbaru.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Checklist rilis LD 8 titik (wajib 8/8 lulus sebelum produksi) (Petruzella (2017), Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Verifikasi 8 titik melalui Cross-Reference, simulasi, dan inspeksi panel.</li><li>Tandai LULUS hanya jika seluruh 8 titik tanpa pengecualian terpenuhi.</li><li>Simpan hasil checklist bersama arsip versi program.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Program yang memenuhi 7/8 titik namun masih menyisakan 1 Force aktif pada input sensor tidak lulus rilis dan wajib diperbaiki sebelum serah terima. <strong>Latihan:</strong> Sebutkan tiga butir dari checklist 8 titik yang paling berpotensi menyebabkan bahaya bila diabaikan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur audit keselamatan formal ISO/IEC berada di Buku 22–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan seluruh disiplin Bab 12–14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan program tanpa menghapus force uji dan tanpa menyalin arsip cadangan.</p>
   </details>
   <details>
-  <summary><h3>C. Pembalikan Aman Saat Sensor Halangan Terpicu (Dead-Time)</h3></summary>
-  <p><strong>Catatan:</strong> Memberi jeda 1,5 detik ketika menutup dihentikan oleh sensor halangan sebelum motor berbalik membuka.</p>
+  <summary><h3>C. Menghubungkan Buku 15 ke Buku 16 (Lima Bahasa IEC 61131-3)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana pengetahuan LD langsung mempermudah pembelajaran FBD, ST, SFC, dan IL.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memberi jeda 1,5 detik ketika menutup dihentikan oleh sensor halangan sebelum motor berbalik membuka.</p>
-  <h4>Poin bahasan</h4><p>Mencegah arus plugging dan kejut roda gigi saat pintu berbalik arah cepat.</p>
-  <h4>Definisi &amp; notasi</h4><p>PE_Safety_OK = 0 saat menutup -&gt; lepas MTR_Close -&gt; TON_Rev (T#1500ms) -&gt; nyalakan MTR_Open.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tambahkan lampu berkedip dan klakson selama pintu bergerak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kendaraan melintas memutus sinar fotolistrik; gerbang berhenti 1,5 s lalu membuka penuh kembali. Latihan: komponen apa yang tetap melindungi operator jika PLC gagal membaca sensor? (kunci: tepi pengaman mekanis/safety edge hardwired).</p>
-  <h4>Batas Cakupan</h4><p>Menerapkan Bab 12D.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan keselamatan elektrikal dan mekanis. Sumber: Petruzella (2023), ed. ke-6, Bab 6.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami posisi Buku 15 sebagai fondasi sebelum membandingkan lima bahasa di Buku 16.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan Boolean LD (Bab 1E) diterjemahkan langsung ke ekspresi ST.</li>
+    <li>Blok TON/CTU/RS pada LD identik antarmukanya dengan blok pada FBD.</li>
+    <li>Alur bertahap studi kasus (Bab 16) merupakan jembatan alami menuju SFC.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Estafet seri: Buku 14 (Hardware) → 15 (LD) → 16 (5 Bahasa) → 17 (Aritmatika) → 22 (Safety) (IEC 61131-3 (2013)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tulis ulang satu rung start/stop seal-in dari LD ke format 1 baris ST untuk melihat kesetaraannya.</li><li>Gunakan antarmuka pin TON/CTU yang sama saat berpindah ke FBD.</li><li>Lanjutkan perbandingan portabilitas di Buku 16.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Rung seal-in Bab 3A dalam LD setara langsung dengan satu pernyataan ST: Q := (Start OR Q) AND Stop_NC AND OL_NC. <strong>Latihan:</strong> Tuliskan persamaan Boolean ST setara untuk blok RS reset-dominant dari Bab 4C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan sintaks lengkap FBD/ST/SFC/IL merupakan cakupan Buku 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memastikan kesinambungan antarbuku tanpa pengulangan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mempelajari lima bahasa secara terpisah seolah-olah masing-masing memiliki standar timer berbeda.</p>
   </details>
   <details>
-  <summary><h3>D. Timer Timeout Gerak Macet (Travel Time Supervision)</h3></summary>
-  <p><strong>Catatan:</strong> Mematikan motor otomatis bila pintu tidak mencapai limit switch dalam 20 detik.</p>
+  <summary><h3>D. Proyek Mini Mandiri: Sistem Gerbang Parkir Otomatis</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan tugas penutup terintegrasi yang menggabungkan CTUD, TON, interlock, dan lampu status.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mematikan motor otomatis bila pintu tidak mencapai limit switch dalam 20 detik.</p>
-  <h4>Poin bahasan</h4><p>Melindungi motor dari terbakar jika rel macet atau rantai putus.</p>
-  <h4>Definisi &amp; notasi</h4><p>MTR_Open ATAU MTR_Close aktif -&gt; TON_Travel (T#20s) -&gt; SET Alarm_Jam, lepas motor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Preset waktu dipilih sekitar 130-150% dari waktu buka/tutup normal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: waktu tempuh normal pintu 14 detik; preset pengawas 20 detik aman untuk operasi normal namun cepat memutus jika rel terganjal batu. Latihan: berapa preset yang wajar bila gerak normal 10 detik? (kunci: 13 hingga 15 detik).</p>
-  <h4>Batas Cakupan</h4><p>Fitur proteksi industri wajib.</p>
-  <h4>Keterkaitan</h4><p>Memakai TON sebagai watchdog proses. Sumber: Bolton (2015), ed. ke-6, Bab 7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat merancang spesifikasi I/O, tabel kebenaran, dan rung LD proyek mandiri lengkap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Input: Sen_Masuk, Sen_Keluar, LS_Buka, LS_Tutup, Tombol_Reset, Stop.</li>
+    <li>Output: MTR_Buka, MTR_Tutup, Lampu_Tersedia, Lampu_Penuh.</li>
+    <li>Kapasitas parkir PV = 15 mobil; interlock melarang Buka dan Tutup bersamaan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Proyek integrasi: CTUD (PV=15) + cross-interlock + TON tunda tutup (Bolton (2015), Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Susun tabel tag I/O baku (6 DI, 4 DO).</li><li>Rakit CTUD untuk menghitung jumlah mobil dan mengaktifkan Lampu_Penuh saat CV ≥ 15.</li><li>Tambahkan cross-interlock serta batas LS_Buka/LS_Tutup pada motor palang.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Saat 15 mobil telah masuk (CV = 15), gerbang tidak lagi membuka untuk mobil ke-16 hingga ada 1 mobil keluar (CV = 14). <strong>Latihan:</strong> Tambahkan satu fitur timer TON 3 detik untuk menutup palang otomatis setelah mobil melewati sensor masuk.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Integrasi pembaca kartu RFID atau kamera pelat nomor berada di luar lingkup buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji kematangan pembaca atas seluruh materi Bab 1–17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memulai menggambar rung proyek sebelum mendaftar seluruh I/O dan kondisi interlock terlarang.</p>
   </details>
   <details>
-  <summary><h3>E. Penutupan Otomatis Opsional (Auto-Close Delay)</h3></summary>
-  <p><strong>Catatan:</strong> Menambahkan opsi TOF/TON 30 detik untuk menutup pintu otomatis hanya saat mode Auto aktif.</p>
+  <summary><h3>E. Penutup: Disiplin Pengendali yang Andal</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Buku 15 dengan menegaskan bahwa program LD terbaik adalah yang aman, sederhana, dan mudah dilacak oleh siapa pun.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menambahkan opsi TOF/TON 30 detik untuk menutup pintu otomatis hanya saat mode Auto aktif.</p>
-  <h4>Poin bahasan</h4><p>Menjaga area tetap tertutup aman tanpa bergantung pada ingatan operator.</p>
-  <h4>Definisi &amp; notasi</h4><p>LS_Open penuh AND Mode_Auto AND PE_Safety_OK -&gt; TON_AutoClose (T#30s) -&gt; perintah tutup.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Setiap kali ada kendaraan memutus PE_Safety_OK, hitungan 30 detik di-reset ulang ke 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila truk masih berdiri di depan pintu, pintu tidak akan pernah mulai menutup. Latihan: apakah fitur Auto-Close boleh aktif saat sakelar HOA di posisi HAND? (kunci: tidak, hanya pada posisi AUTO).</p>
-  <h4>Batas Cakupan</h4><p>Menutup Studi Kasus 3.</p>
-  <h4>Keterkaitan</h4><p>Sintesis lengkap kontrol diskrit Buku 15. Sumber: Petruzella (2023), ed. ke-6, Bab 6-7.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca siap mengaudit dan membangun logika diskrit industri dengan standar rekayasa yang konsisten.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Utamakan keselamatan fail-safe, prioritas berhenti, dan interlock berlapis.</li>
+    <li>Jaga struktur kode ramping, terkomentar jelas, dan portabel mengikuti IEC 61131-3.</li>
+    <li>Selalu pisahkan batas kontrol proses dari keselamatan fungsional manusia.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prinsip inti: aman (fail-safe) + jernih (readable) + teruji (verified) (Petruzella (2017), Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Terapkan prinsip 'keselamatan lebih dulu daripada kemudahan tulis'.</li><li>Uji semua kondisi batas di simulator sebelum menyalakan beban fisik.</li><li>Lanjutkan perjalanan seri ke Buku 16 (Lima Bahasa Satu Kontroler).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Program 25 rung yang rapi, terkomentar, dan lulus 8/8 checklist rilis jauh lebih bernilai daripada program 15 rung padat penuh trik tersembunyi. <strong>Latihan:</strong> Tuliskan satu prinsip terpenting dari Buku 15 yang akan langsung Anda terapkan pada rancangan panel berikutnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Buku 15 secara tuntas sesuai Batas Cakupan seri PLC, SCADA, dan Otomasi Pabrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Estafet berakhir rapi menuju Buku 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap program PLC selesai begitu lampu simulasi pertama kali menyala hijau.</p>
   </details>
 </details>
 
-<details>
-<summary><h2>Bab 19: Penutup dan Transisi Menuju Buku 16</h2></summary>
-<p><strong>Catatan:</strong> Merangkum daftar periksa kompetensi Ladder Diagram serta memetakan batas lanjut menuju bahasa IEC 61131-3 lainnya.</p>
-  <details>
-  <summary><h3>A. Daftar Periksa Audit Mandiri Program Ladder Diagram</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum delapan syarat mutu wajib sebelum program diunduh ke pabrik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merangkum delapan syarat mutu wajib sebelum program diunduh ke pabrik.</p>
-  <h4>Poin bahasan</h4><p>Memastikan setiap proyek LD bebas bug fatal dan mudah dirawat.</p>
-  <h4>Definisi &amp; notasi</h4><p>8 cek: E-stop hardwired, STOP fail-safe NC, 0 double coil, Reset-dominant, tag unik timer/counter, debounce, dead-time motor, dan force bersih.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jalankan checklist pada setiap rilis revisi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: memeriksa Cross-Reference untuk memastikan 0 double coil hanya memakan 2 menit namun menghemat berjam-jam downtime. Latihan: mana yang lebih aman untuk koil darurat: Set-Dominant atau Reset-Dominant? (kunci: Reset-Dominant).</p>
-  <h4>Batas Cakupan</h4><p>Ringkasan kualitas menyeluruh.</p>
-  <h4>Keterkaitan</h4><p>Menutup inti Buku 15. Sumber: Petruzella (2023), ed. ke-6, Bab 5-9.</p>
-  </details>
-  <details>
-  <summary><h3>B. Kapan Tetap Memakai Ladder Diagram vs Beralih Bahasa</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan batasan praktis LD ketika logika matematika atau urutan multi-langkah mulai rumit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan batasan praktis LD ketika logika matematika atau urutan multi-langkah mulai rumit.</p>
-  <h4>Poin bahasan</h4><p>Memilih bahasa IEC 61131-3 terbaik per bagian proyek.</p>
-  <h4>Definisi &amp; notasi</h4><p>LD: interlock diskrit &amp; kontrol motor; ST: rumus matematika &amp; loop; FBD: aliran proses/PID; SFC: urutan tahap besar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Satu proyek PLC modern umumnya menggabungkan beberapa bahasa sesuai kekuatannya masing-masing.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tetap tulis interlock motor dan E-stop status dalam LD agar mudah dibaca teknisi listrik, lalu panggil blok ST untuk kalkulasi skala suhu. Latihan: bahasa mana yang paling ideal untuk rumus regresi atau loop array? (kunci: Structured Text / ST).</p>
-  <h4>Batas Cakupan</h4><p>Menghindari fanatisme satu bahasa.</p>
-  <h4>Keterkaitan</h4><p>Membuka jalan ke Buku 16. Sumber: IEC 61131-3:2025.</p>
-  </details>
-  <details>
-  <summary><h3>C. Peta Transisi ke Buku 16: Bahasa IEC 61131-3 Lainnya</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan materi yang sengaja tidak dibahas di Buku 15 agar tidak tumpang tindih.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memetakan materi yang sengaja tidak dibahas di Buku 15 agar tidak tumpang tindih.</p>
-  <h4>Poin bahasan</h4><p>Mengenalkan ST, FBD, SFC, dan IL secara garis besar sebagai kelanjutan seri.</p>
-  <h4>Definisi &amp; notasi</h4><p>Buku 16 mengupas tuntas sintaks ST, blok FBD, langkah-transisi SFC, dan transisi IL yang deprecated.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan seluruh konsep tag, timer, dan counter dari Buku 15 sebagai fondasi Buku 16.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: blok TON, TOF, TP, CTU, CTD, dan CTUD memiliki nama pin identik baik di LD maupun di ST dan FBD. Latihan: apakah IEC 61131-3:2025 masih mempertahankan IL sebagai bahasa aktif penuh? (kunci: tidak, IL telah dinyatakan deprecated pada edisi ke-3/4).</p>
-  <h4>Batas Cakupan</h4><p>Batas cakupan tegas antar-buku.</p>
-  <h4>Keterkaitan</h4><p>Jembatan resmi ke Blueprint Buku 16.md. Sumber: IEC 61131-3:2025.</p>
-  </details>
-  <details>
-  <summary><h3>D. Peta Transisi ke Buku 17: Instruksi Aritmatika, Analog, dan Gerak</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan perpindahan dari dunia bit biner (0/1) ke angka nyata (INT, REAL) dan sinyal 4-20 mA.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan perpindahan dari dunia bit biner (0/1) ke angka nyata (INT, REAL) dan sinyal 4-20 mA.</p>
-  <h4>Poin bahasan</h4><p>Menghubungkan dasar diskrit Buku 15 dengan pengendalian kontinu industri.</p>
-  <h4>Definisi &amp; notasi</h4><p>Buku 17 membahas scaling analog, komparator, instruksi matematika, serta blok gerak dasar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Seluruh logika boolean Buku 15 tetap dipakai untuk mengaktifkan atau mengunci mode gerak di Buku 17.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: komparator suhu &gt; 80 C menghasilkan bit boolean yang masuk langsung ke rung interlock LD Buku 15. Latihan: rentang arus standar instrumen analog industri yang akan ditemui di Buku 17? (kunci: 4-20 mA).</p>
-  <h4>Batas Cakupan</h4><p>Batas cakupan tegas antar-buku.</p>
-  <h4>Keterkaitan</h4><p>Jembatan ke Blueprint Buku 17.md. Sumber: Petruzella (2023), ed. ke-6, Bab 10-11.</p>
-  </details>
-  <details>
-  <summary><h3>E. Rujukan Utama dan Standar Resmi yang Disarankan</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan daftar bacaan terverifikasi untuk memperdalam pemrograman PLC industri.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyajikan daftar bacaan terverifikasi untuk memperdalam pemrograman PLC industri.</p>
-  <h4>Poin bahasan</h4><p>Mengarahkan pembaca ke sumber primer resmi dan buku teks akademik.</p>
-  <h4>Definisi &amp; notasi</h4><p>IEC 61131-3:2025 (ed. ke-4.0); IEC 61131-6:2012; Petruzella (2023) ed. ke-6; Bolton (2015) ed. ke-6.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu rujuk dokumentasi manual vendor (Siemens, Rockwell, Mitsubishi, Omron) untuk detail alamat perangkat keras.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: periksa Annex B IEC 61131-3:2025 untuk daftar perubahan fitur dibanding edisi 2013. Latihan: standar IEC bagian berapa yang mengatur keselamatan fungsional PLC? (kunci: IEC 61131-6).</p>
-  <h4>Batas Cakupan</h4><p>Menutup seluruh isi Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Penutup resmi Blueprint Buku 15.md. Sumber: IEC 61131-3:2025.</p>
-  </details>
-</details>
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>Bolton, W. (2015). <em>Programmable Logic Controllers</em> (6th ed.). Newnes / Elsevier. ISBN 978-0-12-802929-9.</li>
+  <li>IEC 61131-3 (2013). <em>Programmable controllers — Part 3: Programming languages</em> (Edition 3.0). International Electrotechnical Commission.</li>
+  <li>IronPLC (IEC 61131-3 Standard Library Reference). <em>RS — Reset-dominant bistable function block</em>. <a href="https://www.ironplc.com/reference/standard-library/function-blocks/rs.html">IronPLC RS Reference</a>.</li>
+  <li>Petruzella, F. D. (2017). <em>Programmable Logic Controllers</em> (5th ed.). McGraw-Hill Education. ISBN 978-0-07-337384-3.</li>
+</ul>
