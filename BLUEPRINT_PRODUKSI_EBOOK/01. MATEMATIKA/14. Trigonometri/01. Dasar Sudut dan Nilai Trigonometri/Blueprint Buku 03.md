@@ -490,7 +490,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada lingkaran satuan, P(π/4) = (√2/2, √2/2). Cek: (√2/2)² + (√2/2)² = 1/2 + 1/2 = 1! Latihan: hitung nilai eksak 2 sin 45° · cos 45°. (Kunci: 2(1/2) = 1.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada konstruksi persegi satuan dan diagonalnya untuk memperoleh nilai eksak 45° (π/4); sudut 30° dan 60° diturunkan terpisah pada Bab 5C.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi acuan semua kelipatan ganjil π/4 di kuadran II–IV.</p>
   <h4>Kesalahan umum</h4>
@@ -511,7 +511,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Perhatikan bahwa sin 30° = cos 60° = 1/2 dan sin 60° = cos 30° = √3/2. Latihan: hitung nilai eksak sin²30° + sin²60° + sin²45°. (Kunci: 1/4 + 3/4 + 1/2 = 3/2.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada pemotongan segitiga sama sisi untuk menurunkan nilai eksak 30° (π/6) dan 60° (π/3); perluasan ke kuadran II–IV dibahas pada Bab 8–10.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi acuan semua kelipatan π/6 dan π/3 di kuadran II–IV.</p>
   <h4>Kesalahan umum</h4>
@@ -579,7 +579,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>tan 30° = (1/2)/(√3/2) = 1/√3 = √3/3 ≈ 0,5774. Latihan: hitung nilai eksak tan 30° · tan 60° + tan 45°. (Kunci: 1 + 1 = 2.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada evaluasi tangen dari hasil bagi sin θ / cos θ untuk lima sudut kuadran I termasuk kasus tak terdefinisi di 90°; grafik asimtot tangen dibahas pada Buku 06.</p>
   <h4>Keterkaitan</h4>
   <p>Menyiapkan latihan nilai eksak Bab 13.</p>
   <h4>Kesalahan umum</h4>
@@ -600,7 +600,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>cot 90° = cos 90° / sin 90° = 0/1 = 0! Latihan: hitung nilai eksak cot²30° − 1. (Kunci: 3 − 1 = 2.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada nilai eksak kotangen (cos θ / sin θ) pada sudut 0°–90° termasuk penandaan pembagian nol di 0°; sifat periode kotangen berada di Buku 06.</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi pasangan ko-fungsi tan–cot.</p>
   <h4>Kesalahan umum</h4>
@@ -663,7 +663,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung (sin 30° + cos 60°) / (sec 60° − tan 45°) = (1/2 + 1/2) / (2 − 1) = 1/1 = 1! Latihan: hitung nilai eksak (csc 30° · tan 60°) / (sec 45° · cos 45°). (Kunci: (2√3) / (√2 · √2/2) = 2√3 / 1 = 2√3.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada operasi aritmetika dasar (tambah, kurang, kali, bagi) enam fungsi sudut istimewa kuadran I tanpa penyederhanaan identitas trigonometri umum (Buku 10).</p>
   <h4>Keterkaitan</h4>
   <p>Persiapan langsung untuk Bab 13.</p>
   <h4>Kesalahan umum</h4>
@@ -708,7 +708,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Ambil tanda sin dan cos di kuadran terkait. 2. Jika tanda sama → tan positif; jika beda → tan negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh konkret: pada θ = 230° di kuadran III (keduanya negatif, x ≈ −0,64 dan y ≈ −0,77), hasil bagi tan 230° = (−0,77)/(−0,64) ≈ +1,19 (positif). Latihan: sebutkan dua kuadran di mana tan θ bernilai negatif.</p>
+  <p>Contoh konkret: pada θ = 230° di kuadran III (keduanya negatif, x ≈ −0,6428 dan y ≈ −0,7660), hasil bagi tan 230° = (−0,7660)/(−0,6428) ≈ +1,1917 (positif). Latihan: sebutkan dua kuadran di mana tan θ bernilai negatif.</p>
   <h4>Batas Cakupan</h4>
   <p>Menjelaskan periode dasar tangen 180° (Buku 06).</p>
   <h4>Keterkaitan</h4>
@@ -820,7 +820,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>sec 135° = −√2; csc 135° = +√2; tan 135° = −1. Latihan: hitung nilai eksak sin 135° + cos 135°. (Kunci: 0!)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada pencerminan titik 45° terhadap sumbu-y untuk sudut 135° (3π/4) beserta rasionalisasi tandanya; sudut kuadran III–IV ditinjau pada Bab 9–10.</p>
   <h4>Keterkaitan</h4>
   <p>Diterapkan pada garis miring bergradien −1.</p>
   <h4>Kesalahan umum</h4>
@@ -862,7 +862,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>sec 180° + cos 180° = −1 + (−1) = −2. Latihan: hitung nilai eksak sin 150° − cos 180°. (Kunci: 1/2 − (−1) = 3/2.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada pembacaan langsung koordinat titik kuadrantal (−1, 0) untuk 180° (π) dan penandaan asimtot/tak terdefinisi fungsi kebalikannya.</p>
   <h4>Keterkaitan</h4>
   <p>Pembatas antara kuadran II dan kuadran III.</p>
   <h4>Kesalahan umum</h4>
@@ -883,7 +883,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>cos 120° + cos 60° = −1/2 + 1/2 = 0; sin 135° = sin 45° = √2/2. Latihan: sederhanakan cos 150° + sin 120° − tan 135°. (Kunci: −√3/2 + √3/2 − (−1) = 1.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada relasi suplemen 180° − θ secara geometris di lingkaran satuan; pembuktian formal dengan rumus selisih sudut menjadi cakupan Buku 11.</p>
   <h4>Keterkaitan</h4>
   <p>Mempersiapkan hukum sinus kasus ambigu di Buku 16.</p>
   <h4>Kesalahan umum</h4>
@@ -930,7 +930,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>sin 225° + cos 225° = −√2. Latihan: hitung nilai eksak sin 225° · cos 225° · tan 225°. (Kunci: (+1/2) · 1 = 1/2.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada penentuan koordinat (−√2/2, −√2/2) untuk sudut 225° (5π/4) memakai sudut acuan 45° di kuadran III.</p>
   <h4>Keterkaitan</h4>
   <p>Kelipatan ganjil π/4 ketiga pada lingkaran satuan.</p>
   <h4>Kesalahan umum</h4>
@@ -972,7 +972,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>sin 270° + cos 270° + cot 270° = −1 + 0 + 0 = −1. Latihan: hitung nilai eksak 2 csc 270° − 3 cos 180°. (Kunci: −2 − (−3) = +1.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada evaluasi enam fungsi trigonometri di sudut batas sumbu-y negatif 270° (3π/2) dengan titik (0, −1) tanpa pembahasan limit menuju asimtot.</p>
   <h4>Keterkaitan</h4>
   <p>Pembatas antara kuadran III dan kuadran IV.</p>
   <h4>Kesalahan umum</h4>
@@ -993,7 +993,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>tan(210°) = tan(30°) = √3/3; sin(210°) = −sin(30°) = −1/2. Latihan: sederhanakan sin 225° − sin 45° + tan 225°. (Kunci: −√2 + 1.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada simetri rotasi setengah putaran θ + 180° di lingkaran satuan sebagai jembatan menuju kuadran IV pada Bab 10.</p>
   <h4>Keterkaitan</h4>
   <p>Menyiapkan sifat periodisitas π tangen (Buku 06).</p>
   <h4>Kesalahan umum</h4>
@@ -1019,7 +1019,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>sec 300° = +2; csc 300° = −2√3/3; cot 300° = −√3/3. Latihan: hitung nilai eksak cos 300° + cos 60°. (Kunci: 1/2 + 1/2 = 1.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada perhitungan koordinat titik 300° (5π/3) menggunakan sudut acuan 60° serta aturan tanda kuadran IV (x positif, y negatif).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 9 ke kuadran IV.</p>
   <h4>Kesalahan umum</h4>
@@ -1061,7 +1061,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>cek: 1 + (−√3/3)² = 1 + 1/3 = 4/3 = (2√3/3)² = sec²330°! Latihan: hitung nilai eksak 4 sin 330° + 2 sec 300°. (Kunci: −2 + 4 = 2.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada penentuan nilai eksak sudut 330° (11π/6) lewat sudut acuan 30°; tidak mencakup sudut kelipatan 15° seperti 345° (Buku 11).</p>
   <h4>Keterkaitan</h4>
   <p>Menutup tiga sudut istimewa kuadran IV.</p>
   <h4>Kesalahan umum</h4>
@@ -1082,7 +1082,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>cos 360° − sin 270° = 1 − (−1) = 2. Latihan: sebutkan semua sudut di [0°, 360°] tempat sec θ = 1. (Kunci: 0° dan 360°.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada identifikasi kesamaan posisi terminal 360° (2π) dengan 0° di titik (1, 0) sebagai dasar koterminal satu putaran.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup satu putaran penuh lingkaran satuan.</p>
   <h4>Kesalahan umum</h4>
@@ -1103,7 +1103,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>tan(−5π/4) = tan(3π/4) = −1; sin(765°) = sin(45°) = √2/2. Latihan: hitung nilai eksak cos(−7π/6) dan sec(−300°). (Kunci: −√3/2 dan +2.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada reduksi sudut istimewa negatif maupun melebihi 360° melalui kelipatan bulat 360°; pergeseran fase gelombang kontinu dibahas pada Buku 05.</p>
   <h4>Keterkaitan</h4>
   <p>Menyatukan seluruh Bab 8–10 dengan Buku 01 Bab 11–12.</p>
   <h4>Kesalahan umum</h4>
@@ -1150,7 +1150,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Baris 300° (5π/3): sin = −√3/2, cos = 1/2, tan = −√3. Latihan: temukan dua sudut di [0°, 360°) yang sama-sama memiliki cos θ = −1/2. (Kunci: 120° dan 240°.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada tabulasi nilai sin, cos, dan tan untuk 210°–360° (kuadran III–IV) dengan tanda kuadran lengkap; tabel 0°–180° sudah tersusun pada Bab 11A.</p>
   <h4>Keterkaitan</h4>
   <p>Penting sebagai pengantar persamaan trigonometri dasar.</p>
   <h4>Kesalahan umum</h4>
@@ -1171,7 +1171,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada 225°: csc = −√2, sec = −√2, cot = 1. Latihan: cari semua sudut di [0°, 360°) di mana csc θ = −2. (Kunci: 210° dan 330°.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada penyusunan tabel fungsi resiprokal (csc, sec, cot) untuk seluruh sudut istimewa 0°–360° termasuk tanda tak terdefinisi di titik nol penyebut.</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi seluruh 6 fungsi pada satu lingkaran penuh.</p>
   <h4>Kesalahan umum</h4>
@@ -1192,7 +1192,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>cos θ = −√3/2 → θ′ = 30°, cos negatif di II & III → θ = 150° dan 210°! Latihan: cari semua θ ∈ [0°, 360°) bila tan θ = −√3. (Kunci: 120° dan 300°.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada pembacaan tabel terbalik di selang satu putaran [0°, 360°) untuk sudut istimewa; himpunan solusi umum periodik dibahas di Buku 14.</p>
   <h4>Keterkaitan</h4>
   <p>Jembatan paling langsung menuju Buku 14 (persamaan trigonometri).</p>
   <h4>Kesalahan umum</h4>
@@ -1213,7 +1213,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Koordinat terdekat dengan sumbu-x (30°, 150°, 210°, 330°) selalu punya |x| = √3/2 (lebih besar dari |y| = 1/2!). Latihan: sudut mana di kuadran III yang |y|-nya lebih besar dari |x|? (Kunci: 240° (4π/3)!)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada visualisasi ringkas koordinat enam belas titik sudut istimewa pada satu diagram lingkaran satuan statis tanpa animasi gerak harmonik.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 11 sebagai peta visual Buku 03.</p>
   <h4>Kesalahan umum</h4>
@@ -1433,7 +1433,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (√3/2)² + (−√2/2)² − (−1) = 3/4 + 1/2 + 1 = 9/4. Latihan: hitung cos(120°)·sin(210°) + tan(315°)·cot(135°). (Kunci: (−1/2)(−1/2) + (−1)(−1) = 1/4 + 1 = 5/4.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada evaluasi aritmetika numerik ekspresi gabungan nilai sudut istimewa tanpa membuktikan identitas trigonometri umum (Buku 10).</p>
   <h4>Keterkaitan</h4>
   <p>Menyiapkan latihan pembuktian identitas di Buku 10.</p>
   <h4>Kesalahan umum</h4>
@@ -1543,7 +1543,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada (sin 130° · cos 290°) / tan 215°: sin 130° (+), cos 290° (+), tan 215° (+) → hasilnya (+)! Latihan: tentukan tanda dari (sin 200° · sec 110°) / (tan 300° · csc 160°). (Kunci: (−)(−) / (−)(+) = (+)/(−) = (−).)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada analisis tanda aljabar hasil kali dan hasil bagi fungsi per kuadran tanpa menghitung magnitudo numerik eksaknya.</p>
   <h4>Keterkaitan</h4>
   <p>Melatih kecepatan analisis tanda.</p>
   <h4>Kesalahan umum</h4>
@@ -1564,7 +1564,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pernyataan 'jika sin θ > 0 dan cos θ < 0, maka sec θ < 0' benar (hanya kuadran II, tempat sec negatif!). Latihan: uji benar/salah 'jika tan θ > 0, maka sin θ > 0'. (Kunci: salah (kuadran III: tan > 0 tetapi sin < 0!).)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada pengujian benar/salah pernyataan tanda kuadran dan pencarian contoh penyangkal kualitatif tanpa melibatkan pertidaksamaan trigonometri (Buku 15).</p>
   <h4>Keterkaitan</h4>
   <p>Menutup latihan tanda sebelum masuk aplikasi gaya Bab 15.</p>
   <h4>Kesalahan umum</h4>
@@ -1632,7 +1632,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Gaya 40 N di 0° dan 40 N di 120° menghasilkan R_x = 40 − 20 = 20 N, R_y = 0 + 20√3 ≈ 34,64 N → R = √(400 + 1.200) = 40 N di sudut 60°! Latihan: hitung resultan gaya 50 N di 30° dan 50 N di 150°. (Kunci: R_x = 0, R_y = 50 N (murni ke atas, sudut 90°!).)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada penjumlahan dua vektor gaya 2D statis pada bidang datar dengan sudut istimewa; dinamika gerak (hukum Newton II) dan vektor 3D berada di luar Buku 03.</p>
   <h4>Keterkaitan</h4>
   <p>Persiapan langsung untuk studi kasus tiga gaya Bab 18.</p>
   <h4>Kesalahan umum</h4>
@@ -1653,7 +1653,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Gaya 120 N pada 225° memiliki F_x = −60√2 N (kiri) dan F_y = −60√2 N (bawah). Latihan: tentukan sudut baku bagi gaya yang mengarah ke kanan-bawah membentuk 30° di bawah sumbu-x positif. (Kunci: 330° (atau −30°).)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada dekomposisi komponen gaya tarik statis 2D pada kuadran II dan III tanpa memperhitungkan gaya gesek kinetik ataupun momen torsi.</p>
   <h4>Keterkaitan</h4>
   <p>Menghilangkan rasa takut terhadap komponen vektor bertanda negatif.</p>
   <h4>Kesalahan umum</h4>
@@ -1674,7 +1674,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Jika dua gaya menghasilkan resultan 50 N pada sudut 60°, gaya penyeimbangnya adalah 50 N pada sudut 60° + 180° = 240°! Latihan: cari gaya penyeimbang untuk dua gaya 30 N di 0° dan 40 N di 90°. (Kunci: besar 50 N, sudut ≈ 233,13°.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada penentuan satu vektor pengimbang (ekuilibrian) untuk kesetimbangan titik partikel 2D statis dengan syarat ΣFx = 0 dan ΣFy = 0.</p>
   <h4>Keterkaitan</h4>
   <p>Pengantar langsung studi kasus Bab 18.</p>
   <h4>Kesalahan umum</h4>
@@ -1700,7 +1700,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk sin 100°: 90° &lt; 100° &lt; 120° (sinus turun di kuadran II) → √3/2 (≈ 0,866) &lt; sin 100° &lt; 1! Latihan: apit nilai cos 140° di antara dua nilai istimewa. (Kunci: −√3/2 &lt; cos 140° &lt; −√2/2.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada penentuan batas atas dan bawah nilai sudut non-istimewa memakai sifat monoton kuadran tanpa deret Taylor maupun interpolasi orde tinggi.</p>
   <h4>Keterkaitan</h4>
   <p>Alat uji kewajaran penting saat menggunakan kalkulator.</p>
   <h4>Kesalahan umum</h4>
@@ -1920,7 +1920,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk F = 100 N: R_x = 100 − 50 − 50 = 0 N; R_y = 0 + 50√3 − 50√3 = 0 N! Latihan: periksa apakah sistem berputar +30° (30°, 150°, 270°) juga tetap seimbang. (Kunci: ya, R_x = 0 dan R_y = 0!)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada pembuktian kesetimbangan sistem simetris tiga gaya 2D sama besar (0°, 120°, 240°) memakai nilai eksak lingkaran satuan.</p>
   <h4>Keterkaitan</h4>
   <p>Penerapan paling elegan dari Bab 8–10.</p>
   <h4>Kesalahan umum</h4>
@@ -1941,7 +1941,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>R_x = 50√3 − 30√3 + 0 = 20√3 ≈ 34,64 N; R_y = 50 + 30 − 80 = 0 N! Jadi resultannya tepat 20√3 N mengarah murni ke kanan (0°)! Latihan: hitung resultan bila F₃ diubah menjadi 100 N di 270°. (Kunci: R_x = 20√3 N, R_y = −20 N → R = 40 N pada sudut 330°!)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada perhitungan resultan sistem asimetris tiga gaya 2D koplanar (30°, 150°, 270°) tanpa analisis tegangan batang ataupun struktur 3D.</p>
   <h4>Keterkaitan</h4>
   <p>Memadukan seluruh keterampilan nilai eksak Bab 5–11 dan gaya Bab 15.</p>
   <h4>Kesalahan umum</h4>
@@ -1962,7 +1962,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Jika F₁ = 40√3 N @ 0° dan F₂ = 40 N @ 90°, maka E = (−40√3, −40) N → |E| = √(4.800 + 1.600) = 80 N; titik satuannya (−√3/2, −1/2) → tepat sudut 210°! Latihan: cari gaya penyeimbang bila F₁ = 50 N @ 135° dan F₂ = 50 N @ 225°. (Kunci: E = 50√2 N @ 0°!)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada pencarian besar dan arah gaya ketiga agar titik partikel 2D kembali setimbang statis dengan sudut acuan standar.</p>
   <h4>Keterkaitan</h4>
   <p>Mengubah pencarian sudut balik menjadi latihan terbalik Bab 11D.</p>
   <h4>Kesalahan umum</h4>
@@ -1983,7 +1983,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada F = 100 N yang bergeser dari 120° ke 135°: F_x berubah dari −50 N ke −70,71 N (turun 20,71 N), dan F_y turun dari 86,60 N ke 70,71 N (turun 15,89 N). Latihan: bandingkan dampak jika sudut justru turun dari 120° ke 90°. (Kunci: F_x naik menjadi 0 N, F_y naik maksimal ke 100 N.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi dibatasi pada definisi nilai eksak sudut istimewa di lingkaran satuan; sifat grafik gelombang dan identitas trigonometri lanjut dibahas pada Buku 05–13.</p>
+  <p>Dibatasi pada uji kepekaan resultan saat satu gaya digeser ±15° secara statis di bidang datar; pemodelan optimasi lanjut tidak dicakup dalam Buku 03.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan Bab 16 (laju perubahan sudut) dengan keselamatan struktur sederhana.</p>
   <h4>Kesalahan umum</h4>
