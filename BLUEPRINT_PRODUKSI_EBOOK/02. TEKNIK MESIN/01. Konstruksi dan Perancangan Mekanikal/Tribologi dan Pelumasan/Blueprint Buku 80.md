@@ -529,7 +529,7 @@
   <h4>Poin bahasan</h4><p>Mirip Timken namun fokus pada peringkat keausan material pasangan.</p>
   <h4>Definisi &amp; notasi</h4><p>V_blok = (w * R^2 / 2) * [2 arcsin(b / (2R)) - sin(2 arcsin(b / (2R)))].</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ukur lebar scar b pada blok dan jari-jari cincin R. Langkah 2: hitung sudut busur dalam radian. Langkah 3: hitung volume V_blok.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk R = 17,5 mm, lebar blok w = 6,35 mm, dan b = 2,0 mm, volume aus blok sangat kecil (~0,12 mm^3). Latihan: mengapa blok sebaiknya lebih lunak dari cincin pada uji ASTM G77 (kunci: agar keausan terukur akurat pada satu permukaan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk R = 17,5 mm, lebar blok w = 6,35 mm, dan b = 2,0 mm, volume aus blok sangat kecil (~0,24 mm^3). Latihan: mengapa blok sebaiknya lebih lunak dari cincin pada uji ASTM G77 (kunci: agar keausan terukur akurat pada satu permukaan).</p>
   <h4>Batas Cakupan</h4><p>Tingkat pengantar; tidak membahas variasi ASTM G137 penuh.</p>
   <h4>Keterkaitan</h4><p>Pelengkap metode utama Buku 80. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan sudut derajat pada rumus 2 arcsin(b/2R) sehingga hasil volume menjadi negatif atau kacau.</p>
