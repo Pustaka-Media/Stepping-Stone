@@ -1,6 +1,6 @@
 <h1>Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi</h1>
 
-<p><strong>Identitas Buku:</strong> Bidang 02. Teknik Mesin — Cabang 01. Konstruksi dan Perancangan Mekanikal — Rumpun Kinematika dan Dinamika Mesin — Blueprint Buku 52 (20 bab, 100 subbab).</p>
+<p><strong>Identitas Buku:</strong> Bidang 02. Teknik Mesin — Cabang 01. Konstruksi dan Perancangan Mekanikal — Rumpun Kinematika dan Dinamika Mesin — Blueprint Buku 52 (20 bab, 104 subbab).</p>
 
 <p><strong>Batas Cakupan:</strong> Kapasitas kerja mesin per siklus; momen puntir poros engkol dan diagram momen puntir (turning moment diagram) untuk analisis usaha; fluktuasi energi maksimum; koefisien fluktuasi kecepatan (Cs) dan energi (Ce); pemilihan dan pemosisian roda gila berbasis inersia dan energi tersimpan; aplikasi pada punch press, mesin pembakaran, dan kompresor. Persamaan gerak multi-silinder penuh dibahas di Buku 55 (penyeimbangan; Konstruksi dan Perancangan Mekanikal) dan Buku 56 (gaya sendi; Konstruksi dan Perancangan Mekanikal). TIDAK membahas teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)).</p>
 
@@ -986,7 +986,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan akurasi rumus kuadratik penuh terhadap pendekatan linier untuk C_s besar.</p>
   <h4>Poin bahasan</h4><p>Eksak: ΔE = ½ I (ω_max² − ω_min²); Pendekatan: ΔE = I · ω_mean² · C_s.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus pendekatan ω_mean = ½(ω_max+ω_min) sangat tepat untuk C_s kecil (&lt; 0,10), tetapi pada C_s besar seperti punch press lebih baik mengecek langsung nilai ω_max dan ω_min eksak dari energi kinetik (Norton, 2020, Bab 11).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus pendekatan ω_mean = ½(ω_max+ω_min) sangat tepat untuk C_s kecil (kurang dari 0,10), tetapi pada C_s besar seperti punch press lebih baik mengecek langsung nilai ω_max dan ω_min eksak dari energi kinetik (Norton, 2020, Bab 11).</p>
   <h4>Rumus &amp; prosedur</h4><p>Diberikan ω_max, hitung ω_min = √(ω_max² − 2·ΔE/I) secara eksak lalu bandingkan terhadap hasil pendekatan ω_max − C_s·ω_mean.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada roda gila I = 5 kg·m², ω_max = 25 rad/s, dan ΔE = 600 J: ω_min = √(625 − 240) = √385 = 19,62 rad/s (penurunan 5,38 rad/s). Latihan: Hitung selisih persen bila ω_min ditaksir lewat pendekatan C_s = ΔE/(I·ω_max²).</p>
   <h4>Batas Cakupan</h4><p>Penting khusus pada C_s di atas ~0,15.</p>
