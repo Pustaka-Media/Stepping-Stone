@@ -18,13 +18,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Keterampilan utama: merangkai langkah 'Definisi segitiga siku-siku sferis (C = 90°)' mulai dari Dalam △ABC dengan C = 90°: 0 &lt; a, b, c, A, B &lt; π sampai hasil akhir.</p>
+  <p>Keterampilan utama: merangkai langkah 'Definisi segitiga siku-siku sferis (C = 90°)' mulai dari Dalam △ABC dengan C = 90°: 0 < a, b, c, A, B < π sampai hasil akhir.</p>
 
   <h4>Poin bahasan</h4>
   <p>Menetapkan C = 90°, kaki a dan b berhadapan sudut A dan B, serta hipotenusa c. Inti teknis: Identifikasi tepat satu sudut 90° sebagai C.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam △ABC dengan C = 90°: 0 &lt; a, b, c, A, B &lt; π.</p>
+  <p>Dalam △ABC dengan C = 90°: 0 < a, b, c, A, B < π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi tepat satu sudut 90° sebagai C. Langkah 2: sisi di hadapannya adalah c.</p>
@@ -142,14 +142,14 @@
   <details>
   <summary><h3>E. Perbandingan awal dengan segitiga siku-siku datar</h3></summary>
 
-  <p><strong>Catatan:</strong> Menunjukkan mengapa A + B &gt; 90° pada bola dan c tidak mengikuti a² + b² = c² secara eksak.</p>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa A + B > 90° pada bola dan c tidak mengikuti a² + b² = c² secara eksak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Sasaran subbab: menurunkan hasil 'Perbandingan awal dengan segitiga siku-siku datar' lalu memverifikasinya lewat Pada bola, Pythagoras sferis berbentuk cos c = cos a cos b, bukan c² = a² + b².</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan mengapa A + B &gt; 90° pada bola dan c tidak mengikuti a² + b² = c² secara eksak. Materi menyoroti syarat Pada bola, Pythagoras sferis berbentuk cos c = cos a cos b, bukan c² = a² + b² serta penerapannya.</p>
+  <p>Menunjukkan mengapa A + B > 90° pada bola dan c tidak mengikuti a² + b² = c² secara eksak. Materi menyoroti syarat Pada bola, Pythagoras sferis berbentuk cos c = cos a cos b, bukan c² = a² + b² serta penerapannya.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada bola, Pythagoras sferis berbentuk cos c = cos a cos b, bukan c² = a² + b².</p>
@@ -677,22 +677,22 @@
 <details>
 <summary><h2>Bab 5: Aturan Kuadran (Sign Rules) pada Segitiga Siku-Siku</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merumuskan aturan tanda untuk menentukan apakah suatu sisi/sudut bernilai lancip (&lt; 90°), tepat 90°, atau tumpul (&gt; 90°).</p>
+<p><strong>Catatan:</strong> Bab ini merumuskan aturan tanda untuk menentukan apakah suatu sisi/sudut bernilai lancip (< 90°), tepat 90°, atau tumpul (> 90°).</p>
 
   <details>
   <summary><h3>A. Aturan Kuadran I: sisi a dan sudut A selalu sekuadran</h3></summary>
 
-  <p><strong>Catatan:</strong> Membuktikan dari cos A = cos a sin B (karena sin B &gt; 0 selalu) bahwa cos A dan cos a bertanda sama.</p>
+  <p><strong>Catatan:</strong> Membuktikan dari cos A = cos a sin B (karena sin B > 0 selalu) bahwa cos A dan cos a bertanda sama.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab: menurunkan hasil 'Aturan Kuadran I' lalu memverifikasinya lewat 0° &lt; A &lt; 90° ⇔ 0° &lt; a &lt; 90°.</p>
+  <p>Sasaran subbab: menurunkan hasil 'Aturan Kuadran I' lalu memverifikasinya lewat 0° < A < 90° ⇔ 0° < a < 90°.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membuktikan dari cos A = cos a sin B (karena sin B &gt; 0 selalu) bahwa cos A dan cos a bertanda sama. Materi menyoroti syarat 0° &lt; A &lt; 90° ⇔ 0° &lt; a &lt; 90° serta penerapannya.</p>
+  <p>Membuktikan dari cos A = cos a sin B (karena sin B > 0 selalu) bahwa cos A dan cos a bertanda sama. Materi menyoroti syarat 0° < A < 90° ⇔ 0° < a < 90° serta penerapannya.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>0° &lt; A &lt; 90° ⇔ 0° &lt; a &lt; 90°; A = 90° ⇔ a = 90°; 90° &lt; A &lt; 180° ⇔ 90° &lt; a &lt; 180°.</p>
+  <p>0° < A < 90° ⇔ 0° < a < 90°; A = 90° ⇔ a = 90°; 90° < A < 180° ⇔ 90° < a < 180°.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Gunakan aturan ini setiap kali menyelesaikan persamaan sin a = sin c sin A untuk memilih nilai lancip atau tumpul!. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -707,7 +707,7 @@
   <p>Melanjutkan Bab 4 (Lima Identitas Tangen/Kotangen (Aturan Adjacent)) ke 5B (Todhunter, 2025, Bab 3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan prosedural 'Aturan Kuadran I': salah memetakan posisi komponen di dalam 0° &lt; A &lt; 90° ⇔ 0° &lt; a &lt; 90°.</p>
+  <p>Kesilapan prosedural 'Aturan Kuadran I': salah memetakan posisi komponen di dalam 0° < A < 90° ⇔ 0° < a < 90°.</p>
 
   </details>
 
@@ -724,7 +724,7 @@
   <p>Membuktikan dari cos c = cos a cos b bahwa c lancip bila a dan b sekuadran, serta c tumpul bila berbeda kuadran. Poin kunci berawal dari identifikasi besaran pada Cek langsung tanda hasil kali cos a · cos b.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>c &lt; 90° ⇔ (a, b keduanya lancip atau keduanya tumpul); c &gt; 90° ⇔ satu lancip dan satu tumpul.</p>
+  <p>c < 90° ⇔ (a, b keduanya lancip atau keduanya tumpul); c > 90° ⇔ satu lancip dan satu tumpul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Cek langsung tanda hasil kali cos a · cos b. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -739,7 +739,7 @@
   <p>Penghubung 5A ke 5C (Van Brummelen, 2013, Bab 3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan sering terjadi: mencampur satuan derajat dan radian saat mengolah c &lt; 90° ⇔ (a, b keduanya lancip atau keduanya tumpul).</p>
+  <p>Kekeliruan sering terjadi: mencampur satuan derajat dan radian saat mengolah c < 90° ⇔ (a, b keduanya lancip atau keduanya tumpul).</p>
 
   </details>
 
@@ -750,13 +750,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi: menguji hubungan 'Aturan Kuadran III' dari c &lt; 90° ⇔ A dan B sekuadran.</p>
+  <p>Target kompetensi: menguji hubungan 'Aturan Kuadran III' dari c < 90° ⇔ A dan B sekuadran.</p>
 
   <h4>Poin bahasan</h4>
   <p>Membuktikan dari cos c = cot A cot B bahwa c lancip bila A dan B sekuadran, tumpul bila berlawanan. Penekanan hitungan di Bila A = 120° dan B = 135°, keduanya tumpul ⇒ c pasti lancip (cos c = (−1/√3)(−1) = +0,5774 ⇒ c ≈ 54,74°)!.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>c &lt; 90° ⇔ A dan B sekuadran; c &gt; 90° ⇔ A dan B berbeda kuadran.</p>
+  <p>c < 90° ⇔ A dan B sekuadran; c > 90° ⇔ A dan B berbeda kuadran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Periksa tanda hasil kali cot A · cot B. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -977,20 +977,20 @@
   <details>
   <summary><h3>E. Kasus 5: dua sudut diketahui (A, B)</h3></summary>
 
-  <p><strong>Catatan:</strong> Menyelesaikan c, a, dan b (hanya ada solusi jika A + B &gt; 90° dan |A − B| &lt; 90°).</p>
+  <p><strong>Catatan:</strong> Menyelesaikan c, a, dan b (hanya ada solusi jika A + B > 90° dan |A − B| < 90°).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan kebenaran 'Kasus 5' serta mengecek syarat Cek dulu apakah |cos A / sin B| &lt; 1 sebelum menghitung arccos.</p>
+  <p>Indikator tuntas: membuktikan kebenaran 'Kasus 5' serta mengecek syarat Cek dulu apakah |cos A / sin B| < 1 sebelum menghitung arccos.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menyelesaikan c, a, dan b (hanya ada solusi jika A + B &gt; 90° dan |A − B| &lt; 90°). Poin kunci berawal dari identifikasi besaran pada Cek dulu apakah |cos A / sin B| &lt; 1 sebelum menghitung arccos.</p>
+  <p>Menyelesaikan c, a, dan b (hanya ada solusi jika A + B > 90° dan |A − B| < 90°). Poin kunci berawal dari identifikasi besaran pada Cek dulu apakah |cos A / sin B| < 1 sebelum menghitung arccos.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos c = cot A cot B; cos a = cos A / sin B; cos b = cos B / sin A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Cek dulu apakah |cos A / sin B| &lt; 1 sebelum menghitung arccos. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
+  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Cek dulu apakah |cos A / sin B| < 1 sebelum menghitung arccos. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk A = 60°, B = 60°: cos c = 1/3 ⇒ c ≈ 70,53°; cos a = 0,5/(√3/2) = 1/√3 ⇒ a = b ≈ 54,74°. Uji mandiri: modifikasi satu sudut atau sisi pada 'Kasus 5', lalu hitung ulang.</p>
@@ -1020,19 +1020,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi: menguji hubungan 'Syarat eksistensi 0, 1, atau 2 solusi' dari 0 solusi jika (a, A beda kuadran) atau (sin a &gt; sin A).</p>
+  <p>Target kompetensi: menguji hubungan 'Syarat eksistensi 0, 1, atau 2 solusi' dari 0 solusi jika (a, A beda kuadran) atau (sin a > sin A).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menganalisis persamaan sin c = sin a / sin A beserta aturan Kuadran I (a dan A harus sekuadran). Penekanan hitungan di Jika a = 30° dan A = 60°: sekuadran (lancip) dan sin 30° = 0,5 &lt; sin 60° = 0,866 ⇒ tepat 2 solusi!.</p>
+  <p>Menganalisis persamaan sin c = sin a / sin A beserta aturan Kuadran I (a dan A harus sekuadran). Penekanan hitungan di Jika a = 30° dan A = 60°: sekuadran (lancip) dan sin 30° = 0,5 < sin 60° = 0,866 ⇒ tepat 2 solusi!.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>0 solusi jika (a, A beda kuadran) atau (sin a &gt; sin A); 1 solusi jika a = A = 90° atau sin a = sin A; 2 solusi jika a, A sekuadran dan sin a &lt; sin A.</p>
+  <p>0 solusi jika (a, A beda kuadran) atau (sin a > sin A); 1 solusi jika a = A = 90° atau sin a = sin A; 2 solusi jika a, A sekuadran dan sin a < sin A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Bandingkan nilai sin a terhadap sin A terlebih dahulu. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika a = 30° dan A = 60°: sekuadran (lancip) dan sin 30° = 0,5 &lt; sin 60° = 0,866 ⇒ tepat 2 solusi!. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
+  <p>Jika a = 30° dan A = 60°: sekuadran (lancip) dan sin 30° = 0,5 < sin 60° = 0,866 ⇒ tepat 2 solusi!. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 7A ('Syarat eksistensi 0, 1, atau 2 solusi'): siku-siku/kuadranal di Buku 21; dasar bola di Buku 20 dan oblik di Buku 22.</p>
@@ -1041,7 +1041,7 @@
   <p>Melanjutkan Bab 6 (Segitiga Siku-Siku: Enam Kasus Penyelesaian Lengkap) ke 7B (Todhunter, 2025, Bab 4).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Peringatan hitung 'Syarat eksistensi 0, 1, atau 2 solusi': melompati pemeriksaan hasil antara pada Jika a = 30° dan A = 60°: sekuadran (lancip) dan sin 30° = 0,5 &lt; sin 60° = 0,866 ⇒ tepat 2 solusi!.</p>
+  <p>Peringatan hitung 'Syarat eksistensi 0, 1, atau 2 solusi': melompati pemeriksaan hasil antara pada Jika a = 30° dan A = 60°: sekuadran (lancip) dan sin 30° = 0,5 < sin 60° = 0,866 ⇒ tepat 2 solusi!.</p>
 
   </details>
 
@@ -1144,17 +1144,17 @@
   <details>
   <summary><h3>E. Contoh gagal (0 solusi) akibat melanggar Kuadran I</h3></summary>
 
-  <p><strong>Catatan:</strong> Menunjukkan mengapa (a = 30°, A = 120°) tidak memiliki solusi meski sin 30° &lt; sin 120°.</p>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa (a = 30°, A = 120°) tidak memiliki solusi meski sin 30° < sin 120°.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan persoalan 'Contoh gagal (0 solusi) akibat melanggar Kuadran I' secara analitis menggunakan a &lt; 90° dan A &gt; 90° bertentangan dengan cos A = cos a sin B (sin B &gt; 0).</p>
+  <p>Kompetensi akhir: menyelesaikan persoalan 'Contoh gagal (0 solusi) akibat melanggar Kuadran I' secara analitis menggunakan a < 90° dan A > 90° bertentangan dengan cos A = cos a sin B (sin B > 0).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan mengapa (a = 30°, A = 120°) tidak memiliki solusi meski sin 30° &lt; sin 120°. Diskusi menggabungkan teori a &lt; 90° dan A &gt; 90° bertentangan dengan cos A = cos a sin B (sin B &gt; 0) dengan verifikasi numerik.</p>
+  <p>Menunjukkan mengapa (a = 30°, A = 120°) tidak memiliki solusi meski sin 30° < sin 120°. Diskusi menggabungkan teori a < 90° dan A > 90° bertentangan dengan cos A = cos a sin B (sin B > 0) dengan verifikasi numerik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>a &lt; 90° dan A &gt; 90° bertentangan dengan cos A = cos a sin B (sin B &gt; 0).</p>
+  <p>a < 90° dan A > 90° bertentangan dengan cos A = cos a sin B (sin B > 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Selalu cek sekuadran sebelum menghitung sin a / sin A. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -1283,13 +1283,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi: menguji hubungan 'Aturan tanda untuk segitiga kuadranal' dari 0° &lt; a &lt; 90° ⇔ 0° &lt; A &lt; 90°.</p>
+  <p>Target kompetensi: menguji hubungan 'Aturan tanda untuk segitiga kuadranal' dari 0° < a < 90° ⇔ 0° < A < 90°.</p>
 
   <h4>Poin bahasan</h4>
   <p>Menurunkan aturan kuadran ganda: C tumpul ⇔ A dan B sekuadran; a dan A tetap sekuadran. Penekanan hitungan di Untuk a = 60° (L) dan b = 60° (L), sudut C ≈ 109,47° memang tumpul (sesuai aturan!).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>0° &lt; a &lt; 90° ⇔ 0° &lt; A &lt; 90°; C &gt; 90° ⇔ a dan b sekuadran.</p>
+  <p>0° < a < 90° ⇔ 0° < A < 90°; C > 90° ⇔ a dan b sekuadran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Bandingkan langsung dengan Aturan Kuadran Bab 5. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -1597,7 +1597,7 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Selesaikan segitiga kedua dari (p, θ_2). Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk kasus ASA (A = 45°, B = 60°, c = 50°), tarik garis tinggi h dari C ke sisi c yang membagi c = p + q. Gunakan sudut bantu φ dengan tan φ = tan c cos A (atau prosedur dua langkah dari identitas cot h): pada segitiga ini, hasil numerik akhirnya adalah a ≈ 39,20°, b ≈ 46,42°, dan C ≈ 87,44° (cek hukum sinus: sin a/sin A ≈ 0,894; sin b/sin B ≈ 0,837—gunakan Analogi Napier di Buku 22 untuk presisi penuh). Praktik langsung: selesaikan satu kasus baru bertema 'Menyelesaikan kasus ASA memakai garis tinggi' memakai tiga desimal.</p>
+  <p>Untuk kasus ASA dengan A = 45°, B = 60°, dan c = 50°, penyelesaian melalui hukum kosinus sudut atau pembelahan garis tinggi menghasilkan cos C = −cos 45° cos 60° + sin 45° sin 60° cos 50° ≈ 0,04007 ⇒ C ≈ 87,70°. Dengan hukum sinus diperoleh a ≈ 32,83° dan b ≈ 41,60°, dengan ketiga rasio sinus identik: sin a/sin A = sin b/sin B = sin c/sin C ≈ 0,76666. Praktik langsung: selesaikan satu kasus baru bertema 'Menyelesaikan kasus ASA memakai garis tinggi' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 10C ('Menyelesaikan kasus ASA memakai garis tinggi'): siku-siku/kuadranal di Buku 21; dasar bola di Buku 20 dan oblik di Buku 22.</p>
@@ -1919,16 +1919,16 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menerapkan prinsip 'Pengecekan residu (self-check) memakai rumus keempat' terhadap kasus berbasis Jika selisih residu &gt; 0,01°, ulangi pemeriksaan kuadran atau pembulatan antara.</p>
+  <p>Capaian belajar: menerapkan prinsip 'Pengecekan residu (self-check) memakai rumus keempat' terhadap kasus berbasis Jika selisih residu > 0,01°, ulangi pemeriksaan kuadran atau pembulatan antara.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menganalisis kebiasaan profesional menyisakan satu rumus Napier yang belum dipakai sebagai verifikasi akhir. Urutan sajian meliputi konsep, perumusan Jika selisih residu &gt; 0,01°, ulangi pemeriksaan kuadran atau pembulatan antara, dan uji angka.</p>
+  <p>Menganalisis kebiasaan profesional menyisakan satu rumus Napier yang belum dipakai sebagai verifikasi akhir. Urutan sajian meliputi konsep, perumusan Jika selisih residu > 0,01°, ulangi pemeriksaan kuadran atau pembulatan antara, dan uji angka.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Uji identitas cos c = cot A cot B atau sin a / sin A = sin b / sin B.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Jika selisih residu &gt; 0,01°, ulangi pemeriksaan kuadran atau pembulatan antara. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
+  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Jika selisih residu > 0,01°, ulangi pemeriksaan kuadran atau pembulatan antara. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bila dihitung a = 30°, b = 45°, c = 52,24°, A = 39,23°, B = 63,43°: cek sin a/sin A = 0,7906 ≈ sin b/sin B = 0,7906 ≈ sin c = 0,7906!. Latihan cek: verifikasi kembali hasil 12C dengan identitas sferis pasangan.</p>
@@ -2054,16 +2054,16 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan kebenaran 'Lama siang di khatulistiwa dan lintang kutub' serta mengecek syarat Tafsirkan |tan φ tan δ| &gt; 1 sebagai ketiadaan terbit atau terbenam.</p>
+  <p>Indikator tuntas: membuktikan kebenaran 'Lama siang di khatulistiwa dan lintang kutub' serta mengecek syarat Tafsirkan |tan φ tan δ| > 1 sebagai ketiadaan terbit atau terbenam.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Memeriksa kasus ekstrem φ = 0° (siang selalu 12 jam) dan |φ + δ| ≥ 90° (matahari tengah malam). Poin kunci berawal dari identifikasi besaran pada Tafsirkan |tan φ tan δ| &gt; 1 sebagai ketiadaan terbit atau terbenam.</p>
+  <p>Memeriksa kasus ekstrem φ = 0° (siang selalu 12 jam) dan |φ + δ| ≥ 90° (matahari tengah malam). Poin kunci berawal dari identifikasi besaran pada Tafsirkan |tan φ tan δ| > 1 sebagai ketiadaan terbit atau terbenam.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>φ = 0° ⇒ cos H = 0 ⇒ H = 90° (6 jam pagi ke 6 jam sore = 12 jam).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Tafsirkan |tan φ tan δ| &gt; 1 sebagai ketiadaan terbit atau terbenam. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
+  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Tafsirkan |tan φ tan δ| > 1 sebagai ketiadaan terbit atau terbenam. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Pada φ = 66,56°U (Lingkaran Arktik) saat δ = +23,44°, cos H = −1 ⇒ H = 180° (siang 24 jam penuh!). Uji mandiri: modifikasi satu sudut atau sisi pada 'Lama siang di khatulistiwa dan lintang kutub', lalu hitung ulang.</p>
@@ -2201,7 +2201,7 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Perhatikan bahwa penggantian a → ia mengubah cos(ia) menjadi cosh(a). Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Di ruang hiperbolik dengan a = b = 1, cosh c = cosh² 1 ≈ 2,381 ⇒ c ≈ 1,512 &gt; √2 ≈ 1,414 (kebalikan dari bola yang &lt; √2!). Latihan cek: verifikasi kembali hasil 14A dengan identitas sferis pasangan.</p>
+  <p>Di ruang hiperbolik dengan a = b = 1, cosh c = cosh² 1 ≈ 2,381 ⇒ c ≈ 1,512 > √2 ≈ 1,414 (kebalikan dari bola yang < √2!). Latihan cek: verifikasi kembali hasil 14A dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 14A ('Tiga wajah Teorema Pythagoras'): siku-siku/kuadranal di Buku 21; dasar bola di Buku 20 dan oblik di Buku 22.</p>
@@ -2249,17 +2249,17 @@
   <details>
   <summary><h3>C. Mengapa cos c = cos a cos b berlaku tanpa batas besar a, b?</h3></summary>
 
-  <p><strong>Catatan:</strong> Menjelaskan bahwa untuk sebarang 0 &lt; a, b &lt; π, hasil kali cos a cos b selalu berada di (−1, 1) sehingga c tunggal selalu ada.</p>
+  <p><strong>Catatan:</strong> Menjelaskan bahwa untuk sebarang 0 < a, b < π, hasil kali cos a cos b selalu berada di (−1, 1) sehingga c tunggal selalu ada.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menjelaskan Mengapa cos c = cos a cos b berlaku tanpa batas besar a, b? memakai acuan |cos a cos b| &lt; 1 selalu untuk a, b ∈ (0, π).</p>
+  <p>Pembaca sanggup menjelaskan Mengapa cos c = cos a cos b berlaku tanpa batas besar a, b? memakai acuan |cos a cos b| < 1 selalu untuk a, b ∈ (0, π).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan bahwa untuk sebarang 0 &lt; a, b &lt; π, hasil kali cos a cos b selalu berada di (−1, 1) sehingga c tunggal selalu ada. Pokok bahasan berpusat pada |cos a cos b| &lt; 1 selalu untuk a, b ∈ (0, π).</p>
+  <p>Menjelaskan bahwa untuk sebarang 0 < a, b < π, hasil kali cos a cos b selalu berada di (−1, 1) sehingga c tunggal selalu ada. Pokok bahasan berpusat pada |cos a cos b| < 1 selalu untuk a, b ∈ (0, π).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>|cos a cos b| &lt; 1 selalu untuk a, b ∈ (0, π).</p>
+  <p>|cos a cos b| < 1 selalu untuk a, b ∈ (0, π).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Ini menjamin kasus (a, b) selalu memiliki tepat satu segitiga siku-siku sferis!. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -2464,7 +2464,7 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Gunakan Napier siku-siku pada (A', b') untuk mencari a', c', B' lalu suplemenkan. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kajian kuadranal c = 90°, a = 45°, B = 70°: bentuk segitiga kutub siku-siku dengan C' = 90°, A' = 180° − 45° = 135°, dan b' = 180° − 70° = 110°. Dengan Napier diperoleh tan a' = tan b' cos C' (atau sin a' = sin b' sin ...): gunakan cot B' = cos b' / tan a'? Lebih langsung: cos c' = cos a' cos b' dan tan a' = tan c' cos B' ⇒ di segitiga kutub (c' = 180° − C, b' = 110°, A' = 135°): cos c' = −tan(135°) ... pakai rumus tepat sin(co-A') = tan b' tan(co-c') ⇒ cos 135° = tan 110° cot c' ⇒ cot c' = (−0,70711)/(−2,74748) ≈ 0,25737 ⇒ c' ≈ 75,56° ⇒ C = 180° − 75,56° = 104,44°; tan a' = sin b' tan A' = 0,93969 × (−1) = −0,93969 ⇒ a' ≈ 136,78° ⇒ A = 43,22°; cos a' = cos c' cos b' ... ⇒ cos b' = 110° memberi sin B' = sin b'/sin c' ⇒ b = 180° − B' ≈ 76,75°. Latihan cek: verifikasi kembali hasil 15D dengan identitas sferis pasangan.</p>
+  <p>Kajian kuadranal c = 90°, a = 45°, B = 70°: bentuk segitiga kutub siku-siku dengan C' = 90°, A' = 180° − 45° = 135°, dan b' = 180° − 70° = 110°. Dengan aturan Napier pada segitiga kutub diperoleh: (1) cos B' = cos 110° sin 135° ≈ −0,24184 ⇒ B' ≈ 104,00° ⇒ b = 180° − 104,00° = 76,00°; (2) cot c' = cos 135° / tan 110° ≈ 0,25737 ⇒ c' ≈ 75,57° ⇒ C = 104,43°; (3) tan a' = sin 110° tan 135° ≈ −0,93969 ⇒ a' ≈ 136,78° ⇒ A = 43,22°. Latihan cek: verifikasi kembali hasil 15D dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 15D ('Kajian 4'): siku-siku/kuadranal di Buku 21; dasar bola di Buku 20 dan oblik di Buku 22.</p>
@@ -2496,7 +2496,7 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Bandingkan k dengan sin b / sin B dan sin c. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada Kajian 1: sin 40°/sin 45,69° ≈ 0,8982; sin 55°/sin 65,78° ≈ 0,8983; sin 63,93° ≈ 0,8983 — selisih &lt; 0,0002!. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
+  <p>Pada Kajian 1: sin 40°/sin 45,69° ≈ 0,8982; sin 55°/sin 65,78° ≈ 0,8983; sin 63,93° ≈ 0,8983 — selisih < 0,0002!. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 15E ('Audit residu pada keempat kajian'): siku-siku/kuadranal di Buku 21; dasar bola di Buku 20 dan oblik di Buku 22.</p>
@@ -2599,7 +2599,7 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Cek sin a ≤ sin c untuk pasangan (c, a): jika terpenuhi, cos b = cos c / cos a selalu memiliki tepat satu nilai b ∈ (0°, 180°), dan c lancip bila a, b sekuadran (tumpul bila berbeda kuadran). Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh membuktikan a &gt; c tetap valid: ambil c = 130° dan a = 140°. Karena sin 140° = 0,6428 ≤ sin 130° = 0,7660, solusi eksis: cos b = cos 130° / cos 140° ≈ −0,64279 / −0,76604 ≈ 0,83910 ⇒ b ≈ 32,95° (lancip, berbeda kuadran dari a = 140° sehingga c = 130° tumpul). Uji mandiri: modifikasi satu sudut atau sisi pada 'Tanda peringatan untuk kasus ambigu dan kuadranal', lalu hitung ulang.</p>
+  <p>Contoh membuktikan a > c tetap valid: ambil c = 130° dan a = 140°. Karena sin 140° = 0,6428 ≤ sin 130° = 0,7660, solusi eksis: cos b = cos 130° / cos 140° ≈ −0,64279 / −0,76604 ≈ 0,83910 ⇒ b ≈ 32,95° (lancip, berbeda kuadran dari a = 140° sehingga c = 130° tumpul). Uji mandiri: modifikasi satu sudut atau sisi pada 'Tanda peringatan untuk kasus ambigu dan kuadranal', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 16C ('Tanda peringatan untuk kasus ambigu dan kuadranal'): siku-siku/kuadranal di Buku 21; dasar bola di Buku 20 dan oblik di Buku 22.</p>
@@ -2750,17 +2750,17 @@
   <details>
   <summary><h3>C. Menggunakan A + B = 90° (kebiasaan bidang datar)</h3></summary>
 
-  <p><strong>Catatan:</strong> Menegaskan kembali bahwa pada segitiga siku-siku sferis selalu berlaku A + B &gt; 90°.</p>
+  <p><strong>Catatan:</strong> Menegaskan kembali bahwa pada segitiga siku-siku sferis selalu berlaku A + B > 90°.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan persoalan 'Menggunakan A + B = 90° (kebiasaan bidang datar)' secara analitis menggunakan 90° &lt; A + B &lt; 270° (bukan 90°!).</p>
+  <p>Kompetensi akhir: menyelesaikan persoalan 'Menggunakan A + B = 90° (kebiasaan bidang datar)' secara analitis menggunakan 90° < A + B < 270° (bukan 90°!).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menegaskan kembali bahwa pada segitiga siku-siku sferis selalu berlaku A + B &gt; 90°. Diskusi menggabungkan teori 90° &lt; A + B &lt; 270° (bukan 90°!) dengan verifikasi numerik.</p>
+  <p>Menegaskan kembali bahwa pada segitiga siku-siku sferis selalu berlaku A + B > 90°. Diskusi menggabungkan teori 90° < A + B < 270° (bukan 90°!) dengan verifikasi numerik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>90° &lt; A + B &lt; 270° (bukan 90°!).</p>
+  <p>90° < A + B < 270° (bukan 90°!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Cari B lewat rumus Napier (misal cos c = cot A cot B), jangan 90° − A!. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -2782,14 +2782,14 @@
   <details>
   <summary><h3>D. Mengabaikan solusi kedua pada kasus ambigu (a, A)</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengingatkan kewajiban melaporkan kedua cabang solusi saat a, A sekuadran dan sin a &lt; sin A.</p>
+  <p><strong>Catatan:</strong> Mengingatkan kewajiban melaporkan kedua cabang solusi saat a, A sekuadran dan sin a < sin A.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca sanggup menjelaskan Mengabaikan solusi kedua pada kasus ambigu (a, A) memakai acuan Solusi kedua adalah komplemen/suplemen dari b, c, B.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Mengingatkan kewajiban melaporkan kedua cabang solusi saat a, A sekuadran dan sin a &lt; sin A. Pokok bahasan berpusat pada Solusi kedua adalah komplemen/suplemen dari b, c, B.</p>
+  <p>Mengingatkan kewajiban melaporkan kedua cabang solusi saat a, A sekuadran dan sin a < sin A. Pokok bahasan berpusat pada Solusi kedua adalah komplemen/suplemen dari b, c, B.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Solusi kedua adalah komplemen/suplemen dari b, c, B.</p>
@@ -2927,7 +2927,7 @@
   <p>Soal (a = 40°, A = 65°, C = 90°) yang meminta kedua cabang solusi dan luas masing-masing. Bahasan merinci peran Bandingkan E_1 dan E_2 (perhatikan E_1 + E_2 = 2A = 130°!) pada segitiga terkait.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Cek sin 40° = 0,6428 &lt; sin 65° = 0,9063 ⇒ 2 solusi.</p>
+  <p>Cek sin 40° = 0,6428 < sin 65° = 0,9063 ⇒ 2 solusi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Bandingkan E_1 dan E_2 (perhatikan E_1 + E_2 = 2A = 130°!). Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -2942,7 +2942,7 @@
   <p>Penghubung 18B ke 18D (Todhunter, 2025, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas 'Latihan sintesis 2': mengabaikan syarat domain Cek sin 40° = 0,6428 &lt; sin 65° = 0,9063 ⇒ 2 solusi.</p>
+  <p>Jebakan khas 'Latihan sintesis 2': mengabaikan syarat domain Cek sin 40° = 0,6428 < sin 65° = 0,9063 ⇒ 2 solusi.</p>
 
   </details>
 
@@ -3029,7 +3029,7 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Pastikan semua kasus batas 90° telah diuji. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>(1) 'A dan a selalu sekuadran bila C = 90°' (Benar). (2) 'Kasus (a, b) bisa memiliki dua solusi' (Salah, selalu tunggal!). (3) 'Pada segitiga siku-siku sferis, A + B selalu &gt; 90°' (Benar). (4) 'Segitiga kuadranal adalah kutub dari segitiga siku-siku' (Benar). (5) 'Untuk c = 90°, cos C = +cos A cos B' (Salah, harus minus!). Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
+  <p>(1) 'A dan a selalu sekuadran bila C = 90°' (Benar). (2) 'Kasus (a, b) bisa memiliki dua solusi' (Salah, selalu tunggal!). (3) 'Pada segitiga siku-siku sferis, A + B selalu > 90°' (Benar). (4) 'Segitiga kuadranal adalah kutub dari segitiga siku-siku' (Benar). (5) 'Untuk c = 90°, cos C = +cos A cos B' (Salah, harus minus!). Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 18F ('Uji diagnostik benar/salah Buku 21'): siku-siku/kuadranal di Buku 21; dasar bola di Buku 20 dan oblik di Buku 22.</p>
