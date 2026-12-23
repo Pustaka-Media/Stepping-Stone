@@ -2,5342 +2,2039 @@
 
 <h2>Daftar Bab Buku 16</h2>
 
-<p><strong>Batas Cakupan:</strong> Design system (component library: Storybook; design token: color, typography, spacing; pattern library; documentation); aplikasi (skala produk); aplikasi di industri (Tokopedia, Gojek). TIDAK membahas visual design detail (dibahas di Buku 13)</p>
+<p><strong>Batas Cakupan:</strong> Design system (component library: Storybook; design token: color, typography, spacing; pattern library; documentation); aplikasi (skala produk); aplikasi di industri (Tokopedia, Gojek). TIDAK membahas visual design detail (dibahas di Buku 13).</p>
+
+<p><strong>Ringkasan Arsitektur:</strong> Blueprint ini terdiri atas 18 bab dan 92 subbab yang disusun secara bertahap dari fondasi sistem desain, metodologi Atomic Design, design token, arsitektur komponen, aksesibilitas, Storybook, pattern library, dokumentasi hidup, lokalisasi, pengujian kualitas, versioning, tata kelola, metrik adopsi, studi kasus industri Indonesia, hingga peta jalan implementasi 90 hari.</p>
+
+<p><strong>Daftar Pustaka dan Sumber Kunci:</strong></p>
+<ul>
+<li>Frost, B. (2016). <em>Atomic Design</em>. Brad Frost Web. ISBN 978-0-9982966-0-9. Tersedia di https://bradfrost.com/blog/post/atomic-web-design/</li>
+<li>Kholmatova, A. (2017). <em>Design Systems: A Practical Guide for Creating Design Languages for Digital Products</em>. Smashing Media AG. ISBN 978-3-945749-58-6. Tersedia di https://www.smashingmagazine.com/printed-books/design-systems/</li>
+<li>Mall, D. (2023). <em>Design That Scales: Creating a Sustainable Design System Practice</em>. Rosenfeld Media. ISBN 978-1-959029-21-2. Tersedia di https://rosenfeldmedia.com/books/design-that-scales/</li>
+<li>Nielsen, J. (1994). <em>10 Usability Heuristics for User Interface Design</em>. Nielsen Norman Group. Tersedia di https://www.nngroup.com/articles/ten-usability-heuristics/</li>
+<li>Norman, D. A. (2013). <em>The Design of Everyday Things: Revised and Expanded Edition</em>. Basic Books. ISBN 978-0-465-05065-9.</li>
+<li>Pickering, H. (2019). <em>Inclusive Components</em>. Smashing Media AG. ISBN 978-3-945749-82-1.</li>
+<li>W3C (2023). <em>Web Content Accessibility Guidelines (WCAG) 2.2</em>. World Wide Web Consortium. Tersedia di https://www.w3.org/TR/WCAG22/</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Fondasi Design System dan Cara Kerja Skala Produk</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mendefinisikan design system secara tegas, membedakannya dari style guide maupun UI kit statis, serta menjelaskan mengapa organisasi dengan multi-produk membutuhkan sistem desain bersama.</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pengertian Design System vs Style Guide vs UI Kit</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan istilah yang kerap tertukar agar tim memiliki ekspektasi lingkup kerja yang sama sejak hari pertama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membedakan cakupan brand guideline, style guide, UI kit, pattern library, dan design system secara tepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; kerangka kerja terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Style guide (aturan visual dasar), UI kit (berkas aset Figma/Sketch statis), component library (kode komponen teruji), pattern library (pola interaksi berulang), dan design system (keseluruhan bahasa desain + token + kode + dokumentasi + tata kelola) (Kholmatova, 2017; Mall, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Design system</em> = ekosistem hidup yang menyatukan prinsip desain, design token, komponen kode, pola interaksi, dokumentasi, dan tata kelola untuk membangun produk konsisten dalam skala besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Identifikasi cepat 4 lapis: (1) hanya PDF logo dan warna = brand guide; (2) file Figma berisi tombol = UI kit; (3) paket kode React/Flutter = component library; (4) seluruhnya terhubung ke prinsip dan proses rilis = design system (Kholmatova, 2017).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Tim produk yang hanya menyalin file Figma tanpa menyamakan komponen kode tetap mengalami ketidaksinkronan antara desain dan produksi. Latihan: klasifikasikan 4 aset desain yang dimiliki tim Anda saat ini.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik ilustrasi merek atau teori tipografi artistik (Buku 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; kerangka kerja terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem wireframe fidelitas rendah menguji sebelum pengembangan diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi fondasi arsitektur token di Bab 3–4 dan komponen di Bab 6 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum Hick: keputusan melambat seiring jumlah pilihan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyebut satu berkas komponen Figma sebagai design system lengkap padahal belum ada kode maupun dokumentasi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Kapan Organisasi Benar-Benar Membutuhkan Design System</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung tanda kematangan produk agar startup kecil tidak membangun sistem raksasa terlalu dini.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menilai apakah produknya sudah membutuhkan design system penuh, sistem ringan, atau cukup pustaka dasar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; kerangka kerja terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Tanda kebutuhan: dua atau lebih produk/platform digital, inkonsistensi UI lintas squad, duplikasi kerja rekayasa tombol/form berulang; pendekatan bertahap sesuai ukuran tim (Mall, 2023; Frost, 2016).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Duplikasi UI</em> = pengerjaan ulang elemen antarmuka identik (misal tombol primer atau kolom input) di banyak repositori tanpa berbagi sumber tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Heuristik kesiapan: (1) tim &lt; 5 orang dengan 1 MVP: cukup UI kit rapi + token warna dasar; (2) tim 10–30 orang dengan web + mobile: bangun komponen inti terpakai ulang; (3) multi-produk &gt; 30 orang: bentuk tim pengelola khusus (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Startup dengan dua produk (aplikasi pelanggan dan portal mitra) segera menghemat puluhan jam rekayasa per bulan ketika berbagi satu paket token warna dan tombol. Latihan: nilai kesiapan tim Anda dengan 3 indikator di atas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perencanaan bisnis atau struktur anggaran korporasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem wireframe fidelitas rendah menguji sebelum pengembangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Menyambung ke model tata kelola tim di Bab 15 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghabiskan 6 bulan membangun 80 komponen sebelum produk memiliki pengguna aktif.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Nilai Bisnis, Konsistensi, dan Kecepatan Rilis</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur manfaat nyata design system dengan bahasa kecepatan pengembangan, konsistensi pengalaman, dan pengurangan cacat antarmuka.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun argumen berbasis perhitungan penghematan waktu untuk memperoleh dukungan manajemen.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; kerangka kerja terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Manfaat terukur: percepatan perakitan layar baru, penurunan bug tampilan dan aksesibilitas, peningkatan konsistensi alur pengguna, kemudahan onboarding desainer dan developer baru (Mall, 2023; Frost, 2016).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>ROI design system</em> = selisih waktu dan biaya cacat yang dihemat oleh pemakaian komponen bersama dibanding biaya pembuatan dan pemeliharaannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima pengguna cukup menemukan hampir semua masalah usabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Estimasi sederhana: misal 10 squad masing-masing membangun ulang modal dialog 4 jam per kuartal (40 jam). Membangun 1 komponen modal bersama butuh 16 jam; penghematan kotor tahun pertama mencapai 4 x 40 - 16 = 144 jam untuk 1 komponen saja (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem wireframe fidelitas rendah menguji sebelum pengembangan diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Saat tim merilis promo musiman, ketersediaan komponen kartu produk dan banner siap pakai memangkas waktu peluncuran dari 2 minggu menjadi 3 hari. Latihan: hitung perkiraan jam yang dihemat dari 3 komponen paling sering dipakai.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas valuasi saham atau proyeksi pendapatan pemasaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem hukum Hick: keputusan melambat seiring jumlah pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; kerangka kerja terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem ambang Doherty: respons optimal di bawah 400 ms dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terhubung dengan metrik adopsi sistem pada Bab 16 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (wireframe fidelitas rendah menguji sebelum pengembangan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjual design system ke manajemen hanya dengan alasan 'agar tampilan terlihat lebih rapi' tanpa angka efisiensi.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Prinsip Desain dan Bahasa Desain Bersama</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan 3–5 prinsip tajam yang membimbing keputusan desain ketika dokumentasi komponen tidak menyebut kasus spesifik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menulis prinsip desain yang konkret dan mampu menolak opsi buruk, bukan sekadar slogan kosong.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; dimensi hitung terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Perbedaan prinsip kosong ('mudah digunakan', 'modern') vs prinsip operasional ('kejelasan mengalahkan hiasan', 'aksi utama selalu satu klik'); keterkaitan nilai produk dengan nada suara (voice and tone) (Kholmatova, 2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Prinsip desain</em> = pernyataan keputusan yang sengaja memprioritaskan satu nilai di atas nilai lain saat terjadi trade-off dalam desain antarmuka.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: lima pengguna cukup menemukan hampir semua masalah usabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji ketajaman prinsip: (1) balik kalimat prinsip tersebut; (2) jika kebalikannya terdengar konyol (misal 'tidak ramah'), prinsip terlalu klise; (3) prinsip kuat memiliki lawan yang masuk akal (misal 'padat data' vs 'lega dan minimalis') (Kholmatova, 2017).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem ambang Doherty: respons optimal di bawah 400 ms pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada aplikasi kasir UMKM, prinsip 'Kecepatan Transaksi di Atas Estetika Dekoratif' membantu desainer memilih tabel padat terbaca dibanding kartu bergambar besar. Latihan: tulis 3 prinsip berpasangan untuk aplikasi layanan publik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembuatan identitas logo dan branding cetak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Mengarahkan pemilihan varian komponen di Bab 6 dan pola interaksi di Bab 11 (Kholmatova, 2017).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 10 prinsip generik yang bisa dipasang di situs perusahaan mana pun tanpa membedakan karakter produk.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Pelajaran Ekosistem Industri: Tokopedia (Unify) dan Gojek (Asphalt)</h3></summary>
+  <p><strong>Catatan:</strong> Mempelajari bagaimana perusahaan teknologi besar Indonesia merancang dan merawat design system untuk menopang puluhan produk paralel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengidentifikasi pola arsitektur bersama dari praktik ekosistem multi-produk berskala besar di Indonesia.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Tantangan super-app Indonesia: keberagaman lini layanan (transportasi, pesan-antar, finansial, marketplace), konsistensi lintas Android/iOS/Web, dukungan perangkat kelas menengah, serta kebutuhan lokalisasi teks panjang Bahasa Indonesia (Kholmatova, 2017; Mall, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Multi-product system</em> = design system yang menyediakan fondasi token dan komponen inti seragam sambil tetap memberi ruang karakter bagi tiap sub-produk.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pola umum adaptasi super-app: (1) pisahkan fondasi token netral dari tema merek tiap layanan; (2) bangun komponen inti lintas platform dengan spesifikasi perilaku setara; (3) dokumentasikan panduan pemakaian nyata lengkap dengan contoh boleh/tidak boleh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Saat satu komponen tombol atau kartu dipakai baik di layanan belanja maupun tagihan, pembaruan kontras atau target sentuh cukup dilakukan sekali di tingkat token inti dan langsung menyebar ke seluruh layar. Latihan: identifikasi 3 tantangan khusus saat menyatukan web dan mobile di produk Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas detail rahasia kode internal perusahaan tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: desain Sistem: Design System dan Komponen untuk dipakai pada bab berikutnya, "Studi kasus: design token: color, typography, spacing pada sistem nyata". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Membuka bahasan strategi token multi-tema di Bab 4 dan studi kasus industri di Bab 17 (Mall, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin mentah tampilan visual sistem perusahaan besar tanpa menyesuaikannya dengan kebutuhan produk sendiri.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Studi kasus: design token: color, typography, spacing pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian design token: color, typography, spacing dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar design token: color, typography, spacing; Mekanisme design token: color, typography, spacing langkah demi langkah; Bukti, data, dan contoh pendukung design token: color, typography, spacing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: design token: color, typography, spacing pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Metodologi Atomic Design dan Inventaris Antarmuka</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan metodologi Atomic Design dari Brad Frost untuk memecah antarmuka kompleks menjadi unit modular yang dapat disusun ulang, serta cara mengaudit UI yang sudah ada.</p>
   <details>
-  <summary><h3>A. Pengertian design token: color, typography, spacing dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Lima Tahap Atomic Design: Atom, Molekul, Organisme, Template, Halaman</h3></summary>
+  <p><strong>Catatan:</strong> Memahami hierarki komposisi antarmuka dari elemen terkecil hingga layar akhir berisi data nyata.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian studi kasus: design token: color, typography, spacing pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai design token: color — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengelompokkan setiap elemen pada tangkapan layar aplikasi ke dalam 5 tingkatan Atomic Design secara konsisten.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian design token: color dalam studi kasus: design token: color, typography, spacing pada sistem nyata</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Pokok spacing pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Atoms (label, input, tombol, ikon); Molecules (gabungan atom untuk satu fungsi seperti form pencarian); Organisms (bagian halaman utuh seperti header atau grid produk); Templates (kerangka tata letak tanpa data final); Pages (instance nyata dengan konten riil) (Frost, 2016).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah design token: color, typography, spacing, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Pembaca dikenalkan pada kosakata pokoknya — design token: color; typography; spacing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: design token: color, typography, spacing pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Atomic Design</em> = metodologi mental untuk membangun sistem antarmuka secara bersamaan pada tingkat komponen terkecil maupun tingkat halaman utuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ambang Doherty: respons optimal di bawah 400 ms. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks design token: color, typography, spacing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada design token: color, typography, spacing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah dekomposisi: (1) cetak atau kumpulkan layar kunci; (2) lingkari blok bagian besar (organisme); (3) pecah ke kelompok fungsional kecil (molekul); (4) pisahkan elemen dasar HTML/UI (atom); (5) petakan ke kerangka template (Frost, 2016).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: design token: color, typography, spacing pada sistem nyata yang memuat design token: color: diketahui dan ditanyakan ditulis lebih dulu, pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas diterapkan pada design token: color, typography, spacing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada design token: color diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada design token: color, typography, spacing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Kolom pencarian header terdiri dari atom label, input teks, dan tombol ikon kaca pembesar yang bergabung menjadi molekul search bar, lalu masuk ke organisme navbar. Latihan: pecah halaman detail produk e-commerce ke 5 tingkat Atomic Design.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: design token: color, typography, spacing pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mewajibkan struktur folder kode harus bernama atoms/molecules/organisms secara kaku.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, design token: color, typography, spacing meletakkan bekal bagi seluruh rangkaian studi kasus: design token: color, typography, spacing pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem wireframe fidelitas rendah menguji sebelum pengembangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar design token: color, typography, spacing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian studi kasus: design token: color, typography, spacing pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok design token: color tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: design token: color, typography, spacing pada sistem nyata</li>
-    <li>Pokok hubungan dasar design token: color pada subbab ini</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; dimensi hitung terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah design token: color, typography, spacing, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — design token: color; typography; spacing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: design token: color, typography, spacing pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks design token: color, typography, spacing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada design token: color, typography, spacing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: design token: color, typography, spacing pada sistem nyata yang memuat design token: color: diketahui dan ditanyakan ditulis lebih dulu, pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas diterapkan pada design token: color, typography, spacing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada design token: color diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada design token: color, typography, spacing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: design token: color, typography, spacing pada sistem nyata. Ruang subbab sebelumnya ("Pengertian design token: color, typography, spacing dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme design token: color, typography, spacing langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian design token: color, typography, spacing dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme design token: color, typography, spacing langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem ambang Doherty: respons optimal di bawah 400 ms dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi kerangka penamaan struktur komponen pada Bab 6 dan Storybook di Bab 9 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada design token: color, typography, spacing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum Hick: keputusan melambat seiring jumlah pilihan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Berdebat berjam-jam apakah sebuah kartu produk itu molekul atau organisme alih-alih fokus pada kegunaan ulangnya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme design token: color, typography, spacing langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Melakukan UI Audit dan Interface Inventory</h3></summary>
+  <p><strong>Catatan:</strong> Mengumpulkan seluruh variasi tombol, input, warna, dan ikon yang saat ini tersebar di produk untuk membuktikan inkonsistensi nyata.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian studi kasus: design token: color, typography, spacing pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan design token: color dari typography dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: design token: color, typography, spacing pada sistem nyata.</p>
-
+  <p>Pembaca mampu menjalankan interface inventory 1 hari dan merangkum duplikasi komponen menjadi peta prioritas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme design token: color dalam studi kasus: design token: color, typography, spacing pada sistem nyata</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Pokok spacing langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; dimensi hitung terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Cara mengumpulkan tangkapan layar per kategori (tombol, formulir, navigasi, modal, kartu, warna, ukuran teks); mengelompokkan varian yang nyaris sama; mempresentasikan hasil audit visual kepada pemangku kepentingan (Frost, 2016; Kholmatova, 2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design token: color, typography, spacing sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (design token: color; typography; spacing) diurai lebih dulu, sebab kekeliruan pada studi kasus: design token: color, typography, spacing pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Interface inventory</em> = katalog visual seluruh potongan UI yang saat ini hidup di produk produksi guna mengungkap duplikasi dan ketidakkonsistenan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design token: color, typography, spacing diringkas oleh pakem kelompok berikut: ambang Doherty: respons optimal di bawah 400 ms. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design token: color, typography, spacing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur 4 langkah: (1) tentukan 5–8 alur produk utama; (2) tangkap setiap elemen berdasarkan jenisnya ke papan visual bersama; (3) hitung jumlah variasi duplikat (misal 11 gaya tombol berbeda); (4) pilih 5–8 komponen teratas yang paling mendesak diseragamkan (Frost, 2016).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design token: color dari awal sampai akhir: rumusan soal, penerapan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas pada design token: color, typography, spacing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design token: color yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design token: color, typography, spacing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sebuah audit pada portal web menemukan 14 nuansa warna abu-abu dan 9 gaya ukuran sudut kartu yang nyaris tak terbedakan; meringkasnya menjadi 5 abu-abu dan 2 radius langsung mempermudah desain dan CSS. Latihan: kumpulkan semua gaya tombol yang ada di satu situs pilihan Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: design token: color, typography, spacing pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar design token: color, typography, spacing") dan subbab berikutnya ("Bukti, data, dan contoh pendukung design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas audit performa bundel CSS/JS teknis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar design token: color, typography, spacing" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem wireframe fidelitas rendah menguji sebelum pengembangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design token: color, typography, spacing sebagai bahan mentahnya.</p>
-
+  <p>Menentukan daftar komponen MVP yang akan dibangun di Bab 6 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada design token: color, typography, spacing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: design token: color, typography, spacing pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ambang Doherty: respons optimal di bawah 400 ms, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mulai mendesain komponen baru dari nol tanpa pernah memeriksa apa yang sudah dipakai di produksi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung design token: color, typography, spacing</h3></summary>
-
+  <summary><h3>C. Prinsip Single Responsibility dan Komposisi Komponen</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga agar setiap komponen kecil mengerjakan satu tugas dengan baik sehingga mudah digabungkan tanpa menimbulkan kerumitan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian studi kasus: design token: color, typography, spacing pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan design token: color dari typography dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: design token: color, typography, spacing pada sistem nyata.</p>
-
+  <p>Pembaca mampu merancang API komponen modular menggunakan komposisi (slot/children) alih-alih puluhan prop kaku.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: design token: color, typography, spacing pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung design token: color pada subbab ini</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; kerangka kerja terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Masalah komponen monolitik dengan 30 prop boolean; kelebihan pola komposisi (Header, Body, Footer terpisah); batas abstraksi agar kode tetap mudah dibaca pengembang baru (Frost, 2016; Pickering, 2019).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: design token: color, typography, spacing dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (design token: color; typography; spacing) diurai lebih dulu, sebab kekeliruan pada studi kasus: design token: color, typography, spacing pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Komposisi komponen</em> = strategi merakit komponen kompleks dari potongan kecil yang saling disisipkan secara fleksibel daripada mengonfigurasi semua variasi lewat flag boolean.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada design token: color, typography, spacing bertumpu pada pakem kelompok ini: wireframe fidelitas rendah menguji sebelum pengembangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal design token: color, typography, spacing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji modularitas: (1) jika sebuah komponen membutuhkan lebih dari 8–10 prop boolean untuk berbagai kasus, pecah menjadi sub-komponen; (2) sediakan slot konten bebas untuk bagian dinamis; (3) pastikan perubahan satu varian tidak merusak varian lain (Frost, 2016).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: design token: color, typography, spacing pada sistem nyata diambil kasus yang memuat design token: color, lalu design token: color, typography, spacing dikerjakan mengikuti pakem hukum Hick: keputusan melambat seiring jumlah pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data design token: color dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga design token: color, typography, spacing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Alih-alih satu komponen Card dengan prop hasImage, hasBadge, hasFooterButton, dan isHorizontal, sediakan struktur terkomposisi CardMedia, CardContent, dan CardActions. Latihan: sederhanakan 1 komponen kartu penuh prop menjadi 3 sub-komponen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: design token: color, typography, spacing pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme design token: color, typography, spacing langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pola manajemen state framework backend.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme design token: color, typography, spacing langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan studi kasus: design token: color, typography, spacing pada sistem nyata dengan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan design token: color, typography, spacing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian studi kasus: design token: color, typography, spacing pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil design token: color dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan design token: color dalam studi kasus: design token: color, typography, spacing pada sistem nyata</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Pokok spacing pada subbab ini</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; dimensi hitung terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: design token: color, typography, spacing dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — heuristik pertama Nielsen: visibilitas status sistem. Pembaca dikenalkan pada kosakata pokoknya — design token: color; typography; spacing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: design token: color, typography, spacing pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada design token: color, typography, spacing bertumpu pada pakem kelompok ini: lima pengguna cukup menemukan hampir semua masalah usabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal design token: color, typography, spacing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: design token: color, typography, spacing pada sistem nyata diambil kasus yang memuat design token: color, lalu design token: color, typography, spacing dikerjakan mengikuti pakem wireframe fidelitas rendah menguji sebelum pengembangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data design token: color dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga design token: color, typography, spacing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: design token: color, typography, spacing pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung design token: color, typography, spacing") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung design token: color, typography, spacing" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan studi kasus: design token: color, typography, spacing pada sistem nyata dengan pakem hukum Hick: keputusan melambat seiring jumlah pilihan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendasari perancangan prop dan varian komponen pada Bab 7 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada design token: color, typography, spacing, kekeliruan khas pembaca adalah tertukar antara design token: color dan typography, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membuat satu komponen serba bisa raksasa yang sulit diuji dan menakutkan untuk diubah.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam design token: color, typography, spacing</h3></summary>
-
+  <summary><h3>D. Menghindari Over-Abstraction: Rule of Three</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah tim buru-buru memasukkan komponen satu kali pakai ke dalam design system inti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian studi kasus: design token: color, typography, spacing pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai design token: color — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memutuskan kapan suatu pola layak masuk ke sistem inti versus tetap menjadi komponen lokal fitur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam design token: color dalam studi kasus: design token: color, typography, spacing pada sistem nyata</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Pokok spacing pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; dimensi hitung terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Konsep Rule of Three (baru abstraksikan ke sistem pusat bila pola dibutuhkan minimal 2–3 konteks berbeda); biaya pemeliharaan jangka panjang tiap komponen bersama; konsep lapisan komponen lokal (product-specific) vs inti (core) (Mall, 2023; Kholmatova, 2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah design token: color, typography, spacing, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — design token: color; typography; spacing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: design token: color, typography, spacing pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Rule of Three</em> = pedoman praktis untuk menunda generalisasi komponen hingga pola serupa benar-benar muncul dan dibutuhkan di sedikitnya tiga tempat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks design token: color, typography, spacing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada design token: color, typography, spacing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tiga pertanyaan saring: (1) apakah komponen ini dipakai oleh minimal 2 squad atau 3 layar?; (2) apakah perilakunya stabil dan tidak sering berubah tiap minggu?; (3) siapa yang bersedia merawatnya? Jika tidak, simpan di tingkat fitur lokal (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: design token: color, typography, spacing pada sistem nyata yang memuat design token: color: diketahui dan ditanyakan ditulis lebih dulu, pakem lima pengguna cukup menemukan hampir semua masalah usabilitas diterapkan pada design token: color, typography, spacing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada design token: color diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada design token: color, typography, spacing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Kalender jadwal kampanye khusus promo tahunan cukup hidup di repositori tim pemasaran, bukan dipaksakan menjadi komponen global yang membebani semua aplikasi. Latihan: evaluasi 3 komponen baru apakah layak masuk sistem inti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: design token: color, typography, spacing pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan design token: color, typography, spacing") dan subbab berikutnya ("Sintesis sementara mengenai design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas arsitektur microservices.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan design token: color, typography, spacing" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem ambang Doherty: respons optimal di bawah 400 ms dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sejalan dengan tata kelola kontribusi komponen di Bab 15 (Mall, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memenuhi pustaka inti dengan komponen eksperimen sekali pakai yang kemudian terbengkalai.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai design token: color, typography, spacing</h3></summary>
-
+  <summary><h3>E. Alur Kerja Kolaboratif Paralel: Desain dan Rekayasa</h3></summary>
+  <p><strong>Catatan:</strong> Mengakhiri proses serah terima satu arah (waterfall) dengan membangun token dan komponen bersama sejak awal sprint.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian studi kasus: design token: color, typography, spacing pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan design token: color dari typography dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: design token: color, typography, spacing pada sistem nyata.</p>
-
+  <p>Pembaca mampu merancang alur kerja terpadu antara Figma dan repositori kode sehingga perubahan tersinkronisasi cepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai design token: color dalam studi kasus: design token: color, typography, spacing pada sistem nyata</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Pokok spacing pada subbab ini</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; kerangka kerja terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Peran desainer dan engineer dalam sesi pasangan (pairing); verifikasi pada perangkat dan browser nyata sedini mungkin; menghindari pembaruan hanya di Figma tanpa pembaruan di kode (Frost, 2016; Mall, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design token: color, typography, spacing sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Pembaca dikenalkan pada kosakata pokoknya — design token: color; typography; spacing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: design token: color, typography, spacing pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Sinkronisasi desain-kode</em> = praktik menjaga nama token, nama komponen, dan properti varian di alat desain selalu identik dengan kode produksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design token: color, typography, spacing diringkas oleh pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design token: color, typography, spacing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Siklus 4 langkah: (1) sepakati nama komponen dan varian bersama sebelum menggambar detail; (2) bangun token dasar bersama di kode dan Figma; (3) uji langsung komponen di Storybook atau aplikasi uji; (4) terbitkan rilis serentak dengan catatan perubahan (Frost, 2016).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design token: color dari awal sampai akhir: rumusan soal, penerapan pakem lima pengguna cukup menemukan hampir semua masalah usabilitas pada design token: color, typography, spacing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design token: color yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design token: color, typography, spacing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Menyamakan nama prop 'variant: primary | secondary | ghost' antara Figma dan React menghapus kebingungan saat developer membaca spesifikasi halaman. Latihan: petakan nama 3 prop tombol agar identik di desain dan kode.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: design token: color, typography, spacing pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas administrasi alat manajemen proyek Jira/Linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam design token: color, typography, spacing" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: design token: color, typography, spacing pada sistem nyata untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang pattern library". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem ambang Doherty: respons optimal di bawah 400 ms; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design token: color, typography, spacing sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan jembatan menuju pengelolaan design token di Bab 3–4 dan Storybook di Bab 9 (Frost, 2016).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan desain Figma tampak berbeda jauh dari komponen yang benar-benar tayang di produksi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Batas keabsahan uraian tentang pattern library</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian pattern library dan kedudukannya dalam bab ini; Mekanisme pattern library langkah demi langkah; Salah tafsir yang lazim mengenai pattern library; Sejarah singkat pemahaman tentang pattern library. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang pattern library sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Design Token: Konsep, Hirarki, dan Konvensi Penamaan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas unit terkecil keputusan visual dalam design system—design token—mulai dari arsitektur tiga lapis hingga konvensi penamaan yang tahan perubahan merek dan tema.</p>
   <details>
-  <summary><h3>A. Pengertian pattern library dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Apa Itu Design Token dan Mengapa Lebih Kuat dari Nilai Hardcoded</h3></summary>
+  <p><strong>Catatan:</strong> Mengganti angka warna dan jarak mentah yang tersebar di kode dengan nama bermakna yang dapat diubah dari satu sumber tunggal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pattern library secara tepat dalam rangkaian batas keabsahan uraian tentang pattern library. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pattern library tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjelaskan manfaat design token lintas platform (CSS, Android XML/Compose, iOS Swift) dibanding variabel statis biasa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pattern library dalam batas keabsahan uraian tentang pattern library</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; kerangka kerja terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Definisi design token sebagai pasangan nama-nilai agnostik platform; perbedaan kode hardcoded (#2563EB) vs token semantik (color.action.primary); kemudahan pembaruan serentak lintas web, Android, dan iOS dari satu file sumber JSON (Frost, 2016; Mall, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pattern library sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: lima pengguna cukup menemukan hampir semua masalah usabilitas. Istilah penyusunnya — pattern library — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pattern library. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Design token</em> = representasi atomik keputusan desain visual (warna, spasi, tipografi, radius, elevasi) yang disimpan dalam format terstruktur lintas platform.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pattern library diringkas oleh pakem kelompok berikut: ambang Doherty: respons optimal di bawah 400 ms. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pattern library pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Format konseptual JSON sederhana: nama token, nilai asli, tipe (color/dimension/fontSize), dan deskripsi pemakaian. Satu sumber ini dikompilasi menjadi variabel CSS, konstanta Kotlin, dan properti Swift.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pattern library dari awal sampai akhir: rumusan soal, penerapan pakem wireframe fidelitas rendah menguji sebelum pengembangan pada pattern library, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pattern library yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pattern library dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Ketika warna merek utama berubah sedikit untuk memenuhi kontras WCAG 2.2 AA, tim cukup memperbarui satu nilai token dan seluruh 400 layar web serta mobile ikut berubah tanpa pencarian manual. Latihan: ubah 3 nilai CSS mentah menjadi nama token bermakna.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang pattern library dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pattern library langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori harmoni warna HSL/OKLCH secara mendalam (Buku 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pattern library meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang pattern library. Ke depan, hasilnya diteruskan ke "Mekanisme pattern library langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem hukum Hick: keputusan melambat seiring jumlah pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pattern library sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pattern library langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pattern library secara tepat dalam rangkaian batas keabsahan uraian tentang pattern library. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pattern library — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pattern library langkah demi langkah dalam batas keabsahan uraian tentang pattern library</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; dimensi hitung terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pattern library dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — pattern library — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pattern library. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pattern library bertumpu pada pakem kelompok ini: lima pengguna cukup menemukan hampir semua masalah usabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pattern library dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pattern library diambil kasus yang memuat pattern library, lalu pattern library dikerjakan mengikuti pakem wireframe fidelitas rendah menguji sebelum pengembangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pattern library dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pattern library harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang pattern library dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pattern library dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pattern library") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pattern library dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pattern library kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pattern library", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pattern library dengan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi bahan baku kategori token di Bab 4 dan pipeline distribusi di Bab 5 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pattern library, kekeliruan khas pembaca adalah tertukar antara pattern library dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis nilai heksadesimal langsung di dalam file komponen sambil mengklaim sudah memakai design token.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai pattern library</h3></summary>
-
+  <summary><h3>B. Arsitektur Tiga Lapis: Primitive, Semantic, dan Component Token</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun lapisan abstraksi agar perubahan tema gelap (dark mode) atau rebranding dapat dilakukan tanpa menyentuh komponen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pattern library secara tepat dalam rangkaian batas keabsahan uraian tentang pattern library. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pattern library dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu merancang struktur token tiga lapis yang memisahkan palet mentah dari tujuan penggunaannya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pattern library dalam batas keabsahan uraian tentang pattern library</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; kerangka kerja terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Primitive/Global tokens (blue-600 = #2563EB); Semantic/Alias tokens (color-bg-action = referensi blue-600); Component tokens (button-primary-bg = referensi color-bg-action); kapan cukup 2 lapis untuk tim kecil (Kholmatova, 2017; Mall, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pattern library sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: ambang Doherty: respons optimal di bawah 400 ms. Pembaca dikenalkan pada kosakata pokoknya — pattern library — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pattern library, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Semantic token</em> = token perantara yang menamai fungsi atau maksud suatu nilai visual (seperti teks sekunder atau latar error), bukan rupa warnanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pattern library diringkas oleh pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pattern library pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pola pemetaan: (1) definisikan skala primitive netral dan merek; (2) petakan primitive ke peran semantik (background, surface, border, text, feedback); (3) gunakan token komponen hanya bila satu komponen benar-benar butuh kontrol override terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pattern library dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada pattern library, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pattern library yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pattern library dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dengan memakai color-surface-card alih-alih white-100, peralihan ke mode gelap cukup memetakan ulang lapisan semantik ke warna abu-abu tua tanpa mengubah satu pun tombol atau kartu. Latihan: susun pemetaan 3 lapis untuk status pesan error.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pattern library. Ruang subbab sebelumnya ("Mekanisme pattern library langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pattern library") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penulisan compiler build custom dari nol.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pattern library langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pattern library kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pattern library", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pattern library sebagai bahan mentahnya.</p>
-
+  <p>Digunakan langsung untuk multi-theme dan dark mode pada Bab 5 (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pattern library rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang pattern library. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem heuristik pertama Nielsen: visibilitas status sistem, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai nama primitive seperti color-blue-500 langsung di dalam komponen sehingga dark mode menjadi mustahil dikelola.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang pattern library</h3></summary>
-
+  <summary><h3>C. Konvensi Penamaan Token yang Jelas dan Konsisten</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan tata nama yang dapat ditebak oleh desainer maupun pengembang baru tanpa harus selalu membuka kamus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pattern library secara tepat dalam rangkaian batas keabsahan uraian tentang pattern library. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pattern library dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu merancang skema penamaan token berpola kategori-properti-peran-status.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pattern library dalam batas keabsahan uraian tentang pattern library</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pola penamaan umum (namespace.category.role.variant.state); menghindari nama warna literal pada lapis semantik; konsistensi huruf kecil, pemisah tanda hubung atau titik, dan urutan kata (Kholmatova, 2017; Mall, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pattern library, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Pembaca dikenalkan pada kosakata pokoknya — pattern library — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pattern library, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Taksonomi token</em> = tata aturan penamaan berjenjang agar setiap token unik, deskriptif, dan mudah dicari lewat autocomplete editor.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pattern library.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pattern library, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Struktur 4–5 bagian: kategori (color/space/font) + peran (text/bg/border) + konteks (primary/subtle/danger) + status (default/hover/disabled). Contoh: color-bg-danger-subtle dan space-inset-md.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang pattern library yang memuat pattern library: diketahui dan ditanyakan ditulis lebih dulu, pakem heuristik pertama Nielsen: visibilitas status sistem diterapkan pada pattern library baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pattern library diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pattern library, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Nama color-text-muted jauh lebih tahan masa depan daripada color-gray-light-v2 ketika warna berubah menjadi sedikit kebiruan di tema baru. Latihan: rapikan 5 nama variabel CSS acak menjadi pola taksonomi konsisten.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pattern library. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pattern library") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pattern library") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas standar penamaan variabel bahasa pemrograman backend.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pattern library" sebagai bekal masuk; tanpa bekal itu, pattern library kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pattern library", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem wireframe fidelitas rendah menguji sebelum pengembangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjamin kejelasan spesifikasi di dokumentasi Figma dan Storybook Bab 9–10 (Kholmatova, 2017).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur nama berdasarkan rupa (btn-green), posisi (header-red), dan versi (blue-new-final).</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pattern library</h3></summary>
-
+  <summary><h3>D. Menjaga Skala Terbatas dan Mencegah Inflasi Token</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari munculnya ratusan token yang terlalu mirip sehingga manfaat sistem justru hilang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pattern library secara tepat dalam rangkaian batas keabsahan uraian tentang pattern library. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pattern library dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memangkas daftar token duplikat dan menentukan kapan penambahan token baru benar-benar sah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pattern library dalam batas keabsahan uraian tentang pattern library</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; dimensi hitung terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Tanda inflasi token (ada 12 ukuran spasi dari 11 px sampai 22 px); strategi menggabungkan nilai berdekatan ke skala 4 px/8 px; pemeriksaan berkala token yang tidak lagi terpakai (Mall, 2023; Frost, 2016).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pattern library, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: ambang Doherty: respons optimal di bawah 400 ms. Unsur istilah yang menyusunnya (pattern library) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pattern library umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Inflasi token</em> = pertumbuhan jumlah token tak terkendali yang membuat pilihan menjadi membingungkan dan mengurangi konsistensi visual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pattern library.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pattern library, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Aturan pemangkasan: (1) periksa selisih nilai berdekatan di bawah 2 px pada spasi atau radius; (2) gabungkan ke skala standar terdekat; (3) wajibkan persetujuan peninjau sebelum menambah token global baru (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang pattern library yang memuat pattern library: diketahui dan ditanyakan ditulis lebih dulu, pakem lima pengguna cukup menemukan hampir semua masalah usabilitas diterapkan pada pattern library baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pattern library diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pattern library, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Mengganti nilai spasi liar 14 px, 15 px, dan 17 px menjadi satu token space-4 (16 px) menciptakan ritme layar yang lebih rapi dan mengurangi beban memilih bagi desainer. Latihan: pangkas daftar 10 nilai radius sudut acak menjadi skala 4 token bersih.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang pattern library. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pattern library") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas optimasi ukuran berkas gambar atau font web.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pattern library" sebagai bekal masuk; tanpa bekal itu, pattern library kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang pattern library untuk dipakai pada bab berikutnya, "Teknik analisis terkait aplikasi di industri (Tokopedia, Gojek)". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem wireframe fidelitas rendah menguji sebelum pengembangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendukung tata kelola pemeliharaan sistem di Bab 15 (Mall, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan token baru setiap kali ada satu layar unik yang sedikit melenceng dari grid.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Dokumentasi Penggunaan Token: Kapan Dipakai dan Kapan Tidak</h3></summary>
+  <p><strong>Catatan:</strong> Melengkapi tabel nama dan nilai token dengan panduan singkat konteks penggunaan agar tim tidak salah memilih.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis deskripsi pemakaian token yang langsung menjawab kebingungan umum developer.</p>
+  <h4>Poin bahasan</h4>
+  <p>Komponen entri dokumentasi token (nama, pratinjau nilai, peran yang dianjurkan, pasangan kontras yang aman, contoh salah pakai); menampilkan nama token di tampilan inspeksi desain (Kholmatova, 2017; W3C, 2023).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Deskripsi semantik</em> = kalimat singkat pada metadata token yang menjelaskan situasi antarmuka tempat token tersebut boleh diterapkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Templat 2 baris per token: (1) Gunakan untuk: peran spesifik (misal latar kartu di atas kanvas utama); (2) Hindari untuk: peran yang mirip tetapi salah (misal jangan pakai untuk latar tombol utama) (Kholmatova, 2017).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mencantumkan catatan 'pasangan teks wajib: color-text-on-primary agar rasio kontras memenuhi WCAG 2.2 AA minimal 4,5:1' mencegah developer menaruh teks gelap di atas tombol biru tua. Latihan: tulis catatan penggunaan untuk 3 token status (success, warning, danger).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang rumus perhitungan luminansi relatif WCAG (Buku 13 dan 14).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan sistem token dengan aksesibilitas di Bab 8 dan dokumentasi Bab 10 (W3C, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menampilkan daftar puluhan kode warna tanpa penjelasan perbedaan antara border-subtle dan border-default.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Teknik analisis terkait aplikasi di industri (Tokopedia, Gojek)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek); Mekanisme aplikasi di industri (Tokopedia, Gojek) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi di industri (Tokopedia, Gojek); Batas keabsahan dan kegagalan model aplikasi di industri (Tokopedia, Gojek). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait aplikasi di industri (Tokopedia, Gojek) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Kategori Token Inti: Warna, Tipografi, Spasi, dan Elevasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merinci cara menyusun empat kategori token paling penting—warna, tipografi, spasi/grid, serta radius dan elevasi—untuk kebutuhan web dan aplikasi seluler.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)</h3></summary>
-
+  <summary><h3>A. Token Warna Semantik dan Status Antarmuka</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun kelompok warna netral, aksen merek, serta status umpan balik yang otomatis menjamin keterbacaan kontras.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri (Tokopedia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu merancang palet token warna semantik lengkap untuk latar, teks, garis tepi, dan status sistem.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok hubungan dasar aplikasi di industri (Tokopedia pada subbab ini</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Empat keluarga warna semantik: Netral (canvas, surface, border, text), Merek/Aksi (primary, secondary), Status (success, warning, danger, info), serta Pasangan Kontras (on-primary, on-surface); status interaksi (hover, pressed, disabled) (W3C, 2023; Kholmatova, 2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (Tokopedia, Gojek) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: hukum Hick: keputusan melambat seiring jumlah pilihan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (Tokopedia; gojek) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait aplikasi di industri (Tokopedia, Gojek), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Pasangan token kontras</em> = penetapan dua token warna yang sengaja dirancang berpasangan (latar dan teks di atasnya) agar selalu memenuhi minimal 4,5:1 untuk teks normal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (Tokopedia, Gojek) diringkas oleh pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (Tokopedia, Gojek) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah penyusunan: (1) mulai dari skala netral 10–12 tingkat; (2) buat pasangan solid + subtle untuk masing-masing status (misal danger-solid dan danger-subtle); (3) uji rasio kontras tiap pasangan teks terhadap latarnya (W3C, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (Tokopedia dari awal sampai akhir: rumusan soal, penerapan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas pada aplikasi di industri (Tokopedia, Gojek), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (Tokopedia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (Tokopedia, Gojek) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Alih-alih menebak warna teks di atas badge peringatan kuning, sediakan pasangan color-bg-warning-subtle dengan color-text-warning-strong agar tetap terbaca tajam. Latihan: susun pasangan warna latar dan teks untuk 4 status umpan balik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait aplikasi di industri (Tokopedia, Gojek) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi di industri (Tokopedia, Gojek) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori pencampuran warna HSL/OKLCH artistik (Buku 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri (Tokopedia, Gojek) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi di industri (Tokopedia, Gojek) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem wireframe fidelitas rendah menguji sebelum pengembangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (Tokopedia, Gojek) sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi kepatuhan aksesibilitas warna pada Bab 8 (W3C, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri (Tokopedia, Gojek) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem heuristik pertama Nielsen: visibilitas status sistem, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memilih warna teks abu-abu terlalu muda untuk placeholder atau status nonaktif hingga nyaris tak terbaca.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme aplikasi di industri (Tokopedia, Gojek) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Token Tipografi Komposit: Ukuran, Berat, Line-Height, dan Tracking</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan sifat huruf ke dalam gaya teks terstruktur yang mudah diterapkan seragam lintas halaman.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (Tokopedia dari gojek) dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek).</p>
-
+  <p>Pembaca mampu menyusun 6–10 token tipografi (heading, body, label, caption) dengan hierarki jelas dan nyaman dibaca di ponsel maupun desktop.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi di industri (Tokopedia dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok gojek) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; dimensi hitung terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Token atomik tipografi (fontFamily, fontSize, fontWeight, lineHeight, letterSpacing) dan gaya komposit (display, heading-lg/md/sm, body-md/sm, label, caption); penggunaan satuan relatif rem di web dan sp di Android agar menghormati zoom pengguna (W3C, 2023; Frost, 2016).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (Tokopedia, Gojek) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — lima pengguna cukup menemukan hampir semua masalah usabilitas. Istilah penyusunnya — aplikasi di industri (Tokopedia; gojek) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Token komposit tipografi</em> = satu nama gaya teks yang sekaligus membungkus keluarga huruf, ukuran, berat, dan tinggi baris.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (Tokopedia, Gojek) bertumpu pada pakem kelompok ini: heuristik pertama Nielsen: visibilitas status sistem. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (Tokopedia, Gojek) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Panduan proporsi cepat: (1) body dasar web 16 px (1 rem) dengan line-height 1,5 (24 px); (2) judul besar menggunakan line-height lebih rapat (1,2–1,25); (3) batasi jumlah ukuran teks inti agar hierarki tetap tegas (W3C, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait aplikasi di industri (Tokopedia, Gojek) diambil kasus yang memuat aplikasi di industri (Tokopedia, lalu aplikasi di industri (Tokopedia, Gojek) dikerjakan mengikuti pakem ambang Doherty: respons optimal di bawah 400 ms sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (Tokopedia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (Tokopedia, Gojek) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Mendefinisikan text-style-body-md (16 px / 24 px) dan text-style-label-sm (12 px / 16 px, medium) mencegah munculnya teks 13 px atau 15 px yang acak di berbagai modul. Latihan: buat tabel 7 token tipografi komposit lengkap dengan ukuran dan line-height.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sejarah jenis huruf serif dan sans-serif (Buku 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi di industri (Tokopedia, Gojek)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan teknik analisis terkait aplikasi di industri (Tokopedia, Gojek) dengan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan sistem tipografi ke adaptasi teks panjang Bahasa Indonesia di Bab 12 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di industri (Tokopedia, Gojek), kekeliruan khas pembaca adalah tertukar antara aplikasi di industri (Tokopedia dan gojek), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memakai ukuran piksel tetap yang mengabaikan pengaturan ukuran huruf besar dari sistem operasi pengguna.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi di industri (Tokopedia, Gojek)</h3></summary>
-
+  <summary><h3>C. Token Spasi, Padding, Gap, dan Layout Grid</h3></summary>
+  <p><strong>Catatan:</strong> Menciptakan ritme visual harmonis dan mempermudah penyesuaian antar-layar menggunakan kelipatan spasi konsisten.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (Tokopedia dari gojek) dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek).</p>
-
+  <p>Pembaca mampu menyusun skala token spasi berbasis 4 px/8 px serta membedakan token jarak dalam (inset) dan jarak antar-elemen (gap).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi di industri (Tokopedia pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; dimensi hitung terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Skala dasar 4 px (4, 8, 12, 16, 24, 32, 48, 64 px); penamaan t-shirt (xs, sm, md, lg, xl) vs numerik (space-100, space-200); token breakpoint responsif untuk ponsel, tablet, dan desktop (Frost, 2016; Kholmatova, 2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (Tokopedia, Gojek) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — hukum Hick: keputusan melambat seiring jumlah pilihan. Istilah penyusunnya — aplikasi di industri (Tokopedia; gojek) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Skala spasi 4 px</em> = deret ukuran jarak yang berakar pada kelipatan 4 piksel sehingga selaras dengan kerapatan layar web dan mobile modern.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (Tokopedia, Gojek) bertumpu pada pakem kelompok ini: lima pengguna cukup menemukan hampir semua masalah usabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (Tokopedia, Gojek) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Penerapan praktis: (1) gunakan 4–8 px untuk elemen berkerabat erat (ikon + teks); (2) gunakan 12–16 px untuk jarak dalam kartu dan antar-kolom form; (3) gunakan 24–48 px untuk memisahkan blok bagian besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait aplikasi di industri (Tokopedia, Gojek) diambil kasus yang memuat aplikasi di industri (Tokopedia, lalu aplikasi di industri (Tokopedia, Gojek) dikerjakan mengikuti pakem wireframe fidelitas rendah menguji sebelum pengembangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (Tokopedia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (Tokopedia, Gojek) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Menetapkan padding kartu space-md (16 px) dan jarak antar-bagian space-xl (32 px) membuat halaman terasa lapang teratur tanpa desainer perlu menebak angka piksel baru. Latihan: petakan jarak pada 1 layar daftar artikel ke skala 4 px.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Ruang subbab sebelumnya ("Mekanisme aplikasi di industri (Tokopedia, Gojek) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori komposisi grid cetak editorial (Buku 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di industri (Tokopedia, Gojek) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi di industri (Tokopedia, Gojek)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan teknik analisis terkait aplikasi di industri (Tokopedia, Gojek) dengan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi di industri (Tokopedia, Gojek)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (Tokopedia dari gojek) dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok kegagalan model aplikasi di industri (Tokopedia pada subbab ini</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; dimensi hitung terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (Tokopedia, Gojek) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: wireframe fidelitas rendah menguji sebelum pengembangan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (Tokopedia; gojek) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait aplikasi di industri (Tokopedia, Gojek), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (Tokopedia, Gojek) diringkas oleh pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (Tokopedia, Gojek) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (Tokopedia dari awal sampai akhir: rumusan soal, penerapan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas pada aplikasi di industri (Tokopedia, Gojek), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (Tokopedia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (Tokopedia, Gojek) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di industri (Tokopedia, Gojek)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi di industri (Tokopedia, Gojek)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di industri (Tokopedia, Gojek)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem heuristik pertama Nielsen: visibilitas status sistem; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (Tokopedia, Gojek) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai aplikasi di industri (Tokopedia, Gojek)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri (Tokopedia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi di industri (Tokopedia dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (Tokopedia, Gojek) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: hukum Hick: keputusan melambat seiring jumlah pilihan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (Tokopedia; gojek) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait aplikasi di industri (Tokopedia, Gojek), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (Tokopedia, Gojek) diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (Tokopedia, Gojek) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (Tokopedia dari awal sampai akhir: rumusan soal, penerapan pakem ambang Doherty: respons optimal di bawah 400 ms pada aplikasi di industri (Tokopedia, Gojek), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (Tokopedia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (Tokopedia, Gojek) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di industri (Tokopedia, Gojek)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi di industri (Tokopedia, Gojek)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi di industri (Tokopedia, Gojek)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem heuristik pertama Nielsen: visibilitas status sistem; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (Tokopedia, Gojek) sebagai bahan mentahnya.</p>
-
+  <p>Mendasari aturan tata letak responsif komponen di Bab 6 dan 11 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri (Tokopedia, Gojek) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem wireframe fidelitas rendah menguji sebelum pengembangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencampur jarak ganjil seperti 13 px, 17 px, dan 23 px yang membuat tampilan tampak tidak sejajar.</p>
   </details>
-
   <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi di industri (Tokopedia, Gojek)</h3></summary>
-
+  <summary><h3>D. Token Radius Sudut, Border Width, dan Elevasi (Bayangan)</h3></summary>
+  <p><strong>Catatan:</strong> Memberi karakter konsisten dan menandakan lapisan kedalaman antar-elemen seperti kartu, dropdown, dan modal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (Tokopedia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menetapkan skala radius, ketebalan garis, serta 3–4 tingkat elevasi/bayangan yang jelas dan seragam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi di industri (Tokopedia dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; dimensi hitung terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Token radius (none, sm, md, lg, full/pill); ketebalan border (thin 1 px, thick 2 px); tingkat elevasi (flat, raised/card, floating/dropdown, overlay/modal); cara menyesuaikan elevasi pada mode gelap memakai perbedaan kecerahan latar (Kholmatova, 2017; Frost, 2016).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (Tokopedia, Gojek) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Unsur istilah yang menyusunnya (aplikasi di industri (Tokopedia; gojek)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi di industri (Tokopedia, Gojek) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Elevasi</em> = hierarki kedalaman visual untuk memisahkan elemen yang menempel di latar (kartu) dari elemen yang melayang di atasnya (modal atau menu).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (Tokopedia, Gojek) diringkas oleh pakem kelompok berikut: lima pengguna cukup menemukan hampir semua masalah usabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (Tokopedia, Gojek) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Skema 4 lapis: (1) elevasi 0 = kanvas datar; (2) elevasi 1 = kartu/container; (3) elevasi 2 = popover/dropdown/sticky bar; (4) elevasi 3 = dialog modal. Pada dark mode, naikkan tingkat terang permukaan alih-alih hanya menebalkan bayangan hitam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (Tokopedia dari awal sampai akhir: rumusan soal, penerapan pakem heuristik pertama Nielsen: visibilitas status sistem pada aplikasi di industri (Tokopedia, Gojek), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (Tokopedia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (Tokopedia, Gojek) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Menggunakan radius-md (8 px) untuk input dan tombol, serta radius-lg (12 px) untuk kartu menjaga kesatuan bentuk visual tanpa sudut terlalu lancip atau terlalu bulat acak. Latihan: susun daftar 4 token elevasi beserta contoh komponen pemakainya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di industri (Tokopedia, Gojek)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pencahayaan 3D atau shader grafis komputer.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di industri (Tokopedia, Gojek)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di industri (Tokopedia, Gojek)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem ambang Doherty: respons optimal di bawah 400 ms; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (Tokopedia, Gojek) sebagai bahan mentahnya.</p>
-
+  <p>Berpasangan dengan lapisan z-index pada komponen overlay di Bab 11 (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri (Tokopedia, Gojek) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima pengguna cukup menemukan hampir semua masalah usabilitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memberi bayangan gelap tebal pada semua kotak di halaman sehingga hierarki kedalaman menjadi kabur.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi di industri (Tokopedia, Gojek)</h3></summary>
-
+  <summary><h3>E. Token Gerak (Motion): Durasi dan Kurva Easing</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga animasi transisi tetap cepat, halus, responsif, dan menghormati preferensi pengurangan gerak pengguna.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (Tokopedia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mendefinisikan token durasi dan kurva easing sederhana untuk mikro-interaksi serta menghormati prefers-reduced-motion.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi di industri (Tokopedia dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; dimensi hitung terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Tiga rentang durasi (fast 100–150 ms untuk hover/toggle, normal 200–300 ms untuk modal/drawer, slow 300–500 ms untuk transisi halaman); kurva easing masuk/keluar; menonaktifkan atau memendekkan gerak saat reduced motion aktif (W3C, 2023; Pickering, 2019).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (Tokopedia, Gojek) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — aplikasi di industri (Tokopedia; gojek) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Motion token</em> = konstanta waktu dan kurva percepatan animasi yang mencegah transisi antarmuka terasa tersentak atau terlalu lambat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (Tokopedia, Gojek) bertumpu pada pakem kelompok ini: wireframe fidelitas rendah menguji sebelum pengembangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (Tokopedia, Gojek) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Aturan ringkas: (1) gunakan durasi pendek untuk elemen kecil yang sering ditekan; (2) gunakan ease-out saat elemen muncul dan ease-in saat menghilang; (3) sediakan pemetaan durasi 0 ms untuk pengguna yang mengaktifkan pengurangan gerak sistem (W3C, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait aplikasi di industri (Tokopedia, Gojek) diambil kasus yang memuat aplikasi di industri (Tokopedia, lalu aplikasi di industri (Tokopedia, Gojek) dikerjakan mengikuti pakem ambang Doherty: respons optimal di bawah 400 ms sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (Tokopedia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (Tokopedia, Gojek) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dropdown yang muncul dengan motion-duration-fast (120 ms) terasa gesit dibanding animasi 600 ms yang membuat pengguna menunggu. Latihan: tetapkan durasi dan kurva untuk 3 interaksi (tooltip, accordion, modal dialog).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi di industri (Tokopedia, Gojek). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas animasi karakter 3D atau motion graphics video.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi di industri (Tokopedia, Gojek)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait aplikasi di industri (Tokopedia, Gojek) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada aplikasi (skala produk)". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan teknik analisis terkait aplikasi di industri (Tokopedia, Gojek) dengan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung kepatuhan aksesibilitas gerak WCAG di Bab 8 (W3C, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat animasi berlama-lama pada setiap pergantian tab hingga memperlambat tugas pengguna rutin.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Parameter penentu dan sensitivitasnya pada aplikasi (skala produk)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi (skala produk); Mekanisme aplikasi (skala produk) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi (skala produk); Penerapan aplikasi (skala produk) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada aplikasi (skala produk) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Otomasi, Tema Ganda (Dark Mode), dan Distribusi Token</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara mengubah satu file definisi token JSON menjadi kode siap pakai bagi web, Android, dan iOS serta mengelola tema gelap dan multi-merek.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>A. Alur Kerja Single Source of Truth dari JSON ke Multi-Platform</h3></summary>
+  <p><strong>Catatan:</strong> Menghilangkan penyalinan nilai warna manual antara desainer, web developer, dan mobile engineer.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (skala produk) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merancang alur transformasi otomatis dari berkas token JSON menuju keluaran CSS, Kotlin/XML, dan Swift.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk)</li>
-    <li>Pokok hubungan dasar aplikasi (skala produk) pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; kerangka kerja terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Format token agnostik platform (mengacu pola JSON terstruktur); alat transformasi seperti Style Dictionary; menghasilkan variabel CSS (:root custom properties), resource XML/Compose Android, dan ekstensi Swift iOS dalam satu pipeline CI (Mall, 2023; Frost, 2016).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi (skala produk) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Pipeline token</em> = rangkaian proses otomatis yang membaca sumber JSON, memvalidasi format, dan mengompilasinya menjadi berkas siap pakai tiap platform.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Lima langkah pipeline: (1) ekspor atau perbarui file tokens.json di repositori Git; (2) jalankan validasi skema dan kontras otomatis; (3) kompilasi menjadi CSS, Android, dan iOS; (4) terbitkan versi paket baru; (5) informasikan perubahan ke tim produk (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi (skala produk) yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem wireframe fidelitas rendah menguji sebelum pengembangan diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Ketika tim desain memperbarui warna aksen di Figma lalu mengirim pull request JSON, script otomatis menghasilkan ulang berkas untuk web dan mobile tanpa salah ketik kode heksadesimal. Latihan: gambar diagram alur 5 langkah pipeline token untuk tim Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Ruang subbab berikutnya ("Mekanisme aplikasi (skala produk) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas konfigurasi mendalam server Jenkins atau GitLab Runner.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (skala produk) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (skala produk) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan definisi token Bab 3–4 ke distribusi paket komponen Bab 14 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (skala produk) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum Hick: keputusan melambat seiring jumlah pilihan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyalin nilai token secara manual dari Figma ke tiga repositori berbeda setiap kali ada pembaruan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme aplikasi (skala produk) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Merancang Tema Gelap (Dark Mode) Menggunakan Pemetaan Semantik</h3></summary>
+  <p><strong>Catatan:</strong> Membuat mode gelap yang tetap nyaman dibaca tanpa sekadar membalik warna putih menjadi hitam pekat secara mekanis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memetakan ulang token semantik untuk tema gelap sambil menjaga rasio kontras teks dan kedalaman permukaan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (skala produk) langkah demi langkah dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk)</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; kerangka kerja terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Mengapa hitam murni (#000000) dan putih murni (#FFFFFF) dapat terasa menyilaukan; pemakaian abu-abu gelap bertingkat untuk elevasi; menurunkan kejenuhan warna status agar tidak menusuk mata; uji kontras ulang di mode gelap (W3C, 2023; Kholmatova, 2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (skala produk) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — PSSUQ mengukur kepuasan pasca pengujian usabilitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (skala produk) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi (skala produk), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Theme switching</em> = penggantian kumpulan nilai pada lapisan token semantik tanpa mengubah struktur markup maupun kode komponen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (skala produk) bertumpu pada pakem kelompok ini: hukum Hick: keputusan melambat seiring jumlah pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (skala produk) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur pemetaan: (1) siapkan dua kelompok nilai semantik (light dan dark) yang mengacu skala primitive yang sama; (2) atur latar kanvas paling gelap, kartu sedikit lebih terang, modal lebih terang lagi; (3) verifikasi ulang semua pasangan teks minimal 4,5:1 (W3C, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi (skala produk) diambil kasus yang memuat aplikasi (skala produk), lalu aplikasi (skala produk) dikerjakan mengikuti pakem lima pengguna cukup menemukan hampir semua masalah usabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (skala produk) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (skala produk) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada mode terang, kartu putih memiliki bayangan lembut di atas kanvas abu-abu muda; pada mode gelap, kartu #1E293B diletakkan di atas kanvas #0F172A sehingga kedalaman tetap terbaca jernih. Latihan: buat tabel pemetaan 5 token semantik untuk light vs dark mode.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (skala produk)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori fisiologi retina mata secara klinis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi (skala produk) dengan pakem wireframe fidelitas rendah menguji sebelum pengembangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerapkan arsitektur tiga lapis token Bab 3 dalam praktik nyata (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (skala produk), kekeliruan khas pembaca adalah tertukar antara aplikasi (skala produk) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan CSS filter invert() otomatis yang justru merusak warna foto, ikon, dan kontras.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>C. Arsitektur Multi-Brand dan White-Label Theming</h3></summary>
+  <p><strong>Catatan:</strong> Melayani beberapa merek atau lini produk berbeda dari satu pustaka komponen inti yang sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Pada akhir subbab, pembaca sanggup membedakan aplikasi (skala produk) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk).</p>
-
+  <p>Pembaca mampu memisahkan token inti bersama dari berkas tema spesifik tiap merek tanpa menggandakan kode komponen.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (skala produk) pada subbab ini</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; dimensi hitung terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pola super-app atau platform SaaS white-label; pemisahan variabel merek (warna aksen, font heading, radius tombol) vs struktur interaksi tetap; pengujian visual lintas seluruh tema sebelum rilis (Mall, 2023; Kholmatova, 2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (skala produk) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — ambang Doherty: respons optimal di bawah 400 ms. Istilah penyusunnya — aplikasi (skala produk) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>White-label theming</em> = kemampuan mengganti identitas visual seluruh aplikasi hanya dengan menukar paket token merek pada satu basis kode komponen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (skala produk) bertumpu pada pakem kelompok ini: heuristik pertama Nielsen: visibilitas status sistem. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (skala produk) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah arsitektur: (1) identifikasi atribut mana yang boleh berbeda antar-merek (biasanya warna primer, radius, huruf); (2) kunci tata letak, ukuran target sentuh, dan pola aksesibilitas agar tetap seragam; (3) jalankan pratinjau Storybook dengan pemilih tema (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi (skala produk) diambil kasus yang memuat aplikasi (skala produk), lalu aplikasi (skala produk) dikerjakan mengikuti pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (skala produk) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (skala produk) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dua lini produk—layanan logistik biru dan layanan makanan hijau—tetap berbagi 100% kode tombol, form, dan tabel dengan menukar hanya berkas tema masing-masing. Latihan: tentukan 4 token yang boleh berbeda dan 3 aspek yang harus dikunci lintas merek.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Ruang subbab sebelumnya ("Mekanisme aplikasi (skala produk) langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi (skala produk) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas strategi hukum merek dagang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (skala produk) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (skala produk) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi (skala produk) dengan pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan aplikasi (skala produk) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Pada akhir subbab, pembaca sanggup membedakan aplikasi (skala produk) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (skala produk) pada kasus nyata dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk)</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: hukum Hick: keputusan melambat seiring jumlah pilihan. Istilah penyusunnya — aplikasi (skala produk) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi (skala produk) yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem heuristik pertama Nielsen: visibilitas status sistem diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (skala produk)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem ambang Doherty: respons optimal di bawah 400 ms dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sejalan dengan studi kasus ekosistem Tokopedia dan Gojek di Bab 1 dan 17 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (skala produk) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (wireframe fidelitas rendah menguji sebelum pengembangan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membuat percabangan repositori (fork) penuh untuk tiap merek baru hingga pemeliharaan menjadi dua kali lipat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>D. Validasi Otomatis dan Deteksi Token Usang (Deprecation)</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga kebersihan basis kode saat nama token diubah atau dihentikan tanpa mendadak merusak layar tim produk.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Pada akhir subbab, pembaca sanggup membedakan aplikasi (skala produk) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk).</p>
-
+  <p>Pembaca mampu merancang alur penghentian token secara bertahap dengan alias sementara dan peringatan konsol.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk)</li>
-    <li>Pokok kegagalan model aplikasi (skala produk) pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; dimensi hitung terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Menghindari penghapusan mendadak (breaking change); penggunaan metadata deprecated dengan petunjuk token pengganti; pelacakan otomatis pemakaian token lama di repositori produk (Mall, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Istilah penyusunnya — aplikasi (skala produk) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Deprecation</em> = penandaan bahwa suatu token atau komponen masih berjalan sementara tetapi akan dihapus pada rilis mayor berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Proses transisi 3 fase: (1) tandai token lama sebagai deprecated dan arahkan ke pengganti; (2) beri waktu migrasi (misal 1–2 kuartal) sambil memantau jumlah pemakaian tersisa; (3) hapus permanen baru pada rilis mayor setelah pemakaian mencapai nol (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi (skala produk) yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem ambang Doherty: respons optimal di bawah 400 ms diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Mengubah nama color-btn-blue menjadi color-bg-action-primary dengan menyimpan alias sementara selama 2 rilis mencegah layar checkout tim lain tiba-tiba kehilangan warna. Latihan: tulis catatan migrasi 3 baris untuk satu token yang diganti namanya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi (skala produk) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi (skala produk) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas alat migrasi codemod AST tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (skala produk) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem hukum Hick: keputusan melambat seiring jumlah pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai aplikasi (skala produk)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Pada akhir subbab, pembaca sanggup membedakan aplikasi (skala produk) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (skala produk) dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk)</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; kerangka kerja terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (skala produk) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — wireframe fidelitas rendah menguji sebelum pengembangan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (skala produk) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi (skala produk), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (skala produk) bertumpu pada pakem kelompok ini: ambang Doherty: respons optimal di bawah 400 ms. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (skala produk) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi (skala produk) diambil kasus yang memuat aplikasi (skala produk), lalu aplikasi (skala produk) dikerjakan mengikuti pakem heuristik pertama Nielsen: visibilitas status sistem sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (skala produk) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (skala produk) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi (skala produk). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada aplikasi (skala produk) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan design system (component library: Storybook". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi (skala produk) dengan pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung kebijakan versioning semantik pada Bab 14 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (skala produk), kekeliruan khas pembaca adalah tertukar antara aplikasi (skala produk) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung mengganti nama 50 token sekaligus dalam satu rilis minor tanpa pemberitahuan.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Dampak Kepadatan Informasi (Density Modes): Compact vs Comfortable</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan pilihan kerapatan tampilan bagi aplikasi enterprise padat tabel versus aplikasi konsumen santai.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun varian kepadatan (compact, default, spacious) hanya melalui pengubahan token spasi dan tinggi baris.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kapan density mode dibutuhkan (dashboard admin, kasir, analitik data vs aplikasi mobile konsumen); token yang berubah (padding tabel, tinggi baris, gap form); menjaga ukuran target sentuh minimum tetap aman di perangkat layar sentuh (Frost, 2016; W3C, 2023).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Density mode</em> = kumpulan nilai token spasi alternatif yang membuat antarmuka lebih padat data atau lebih lapang tanpa mengubah komponen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Skala praktis: (1) Comfortable: tinggi kontrol 44–48 px untuk layar sentuh mobile; (2) Default: tinggi kontrol 40 px untuk web umum; (3) Compact: tinggi kontrol 32 px hanya untuk desktop mouse padat tabel (tetap jaga keterbacaan huruf) (W3C, 2023).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dashboard operasional gudang menyediakan mode Compact agar operator bisa memindai 20 baris pesanan sekaligus tanpa menggulir panjang di layar laptop. Latihan: tentukan nilai tinggi tombol dan padding baris tabel untuk mode Default vs Compact.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kompresi data jaringan atau virtual scrolling DOM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi token spasi di Bab 4 dan pola tabel data di Bab 11 (Frost, 2016).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai mode Compact super sempit pada layar ponsel sehingga pengguna sering salah ketuk.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Contoh penerapan gagasan design system (component library: Storybook</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian design system (component library: Storybook dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar design system (component library: Storybook; Penerapan design system (component library: Storybook pada kasus nyata; Sejarah singkat pemahaman tentang design system (component library: Storybook. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan design system (component library: Storybook sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Arsitektur Komponen Inti: Dari Tombol hingga Formulir</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas anatomi, status interaksi, dan praktik terbaik merancang komponen paling sering dipakai di seluruh produk digital.</p>
   <details>
-  <summary><h3>A. Pengertian design system (component library: Storybook dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Anatomi Komponen: Container, Label, Ikon, dan Slot</h3></summary>
+  <p><strong>Catatan:</strong> Memecah struktur internal setiap komponen agar ukuran, jarak, dan perilakunya dapat dijelaskan tanpa ambiguitas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design system (component library: Storybook secara tepat dalam rangkaian contoh penerapan gagasan design system (component library: Storybook. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai design system (component library: Storybook — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mendokumentasikan anatomi komponen secara visual dengan penanda nomor bagian yang jelas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian design system (component library: Storybook dalam contoh penerapan gagasan design system (component library: Storybook</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; kerangka kerja terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Bagian wajib anatomi (container luar, ikon awal/akhir, label utama, teks bantu/subteks, indikator status); batasan panjang teks dan perilaku pemotongan (truncation vs wrapping); keselarasan vertikal elemen (Frost, 2016; Kholmatova, 2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: design system (component library: Storybook dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — design system (component library: Storybook — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan design system (component library: Storybook. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Anatomi komponen</em> = diagram dan daftar terstruktur seluruh elemen internal pembentuk sebuah komponen beserta aturan opsional atau wajibnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada design system (component library: Storybook bertumpu pada pakem kelompok ini: ambang Doherty: respons optimal di bawah 400 ms. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal design system (component library: Storybook dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah dokumentasi: (1) gambar komponen besar dengan nomor 1, 2, 3 pada tiap elemen; (2) jelaskan mana bagian wajib dan mana opsional; (3) tuliskan aturan saat teks label melampaui lebar maksimum (wrapping 2 baris atau elipsis).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan design system (component library: Storybook diambil kasus yang memuat design system (component library: Storybook, lalu design system (component library: Storybook dikerjakan mengikuti pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data design system (component library: Storybook dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga design system (component library: Storybook harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada anatomi komponen Text Input: (1) Label wajib di atas, (2) Container input, (3) Ikon awal opsional, (4) Nilai/placeholder, (5) Ikon aksi akhir opsional, dan (6) Helper/error text di bawah. Latihan: buat daftar anatomi 5 bagian untuk komponen Alert Banner.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan design system (component library: Storybook dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar design system (component library: Storybook") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penyusunan SVG ikon artistik dari nol.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, design system (component library: Storybook meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan design system (component library: Storybook. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar design system (component library: Storybook", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan design system (component library: Storybook dengan pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar design system (component library: Storybook</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design system (component library: Storybook secara tepat dalam rangkaian contoh penerapan gagasan design system (component library: Storybook. Pada akhir subbab, pembaca sanggup membedakan design system (component library: Storybook dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan design system (component library: Storybook.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan design system (component library: Storybook</li>
-    <li>Pokok hubungan dasar design system (component library: Storybook pada subbab ini</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; dimensi hitung terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah design system (component library: Storybook, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Istilah penyusunnya — design system (component library: Storybook — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan design system (component library: Storybook. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks design system (component library: Storybook.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada design system (component library: Storybook, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan design system (component library: Storybook yang memuat design system (component library: Storybook: diketahui dan ditanyakan ditulis lebih dulu, pakem ambang Doherty: respons optimal di bawah 400 ms diterapkan pada design system (component library: Storybook baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada design system (component library: Storybook diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada design system (component library: Storybook, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan design system (component library: Storybook. Ruang subbab sebelumnya ("Pengertian design system (component library: Storybook dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan design system (component library: Storybook pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian design system (component library: Storybook dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, design system (component library: Storybook kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan design system (component library: Storybook pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem lima pengguna cukup menemukan hampir semua masalah usabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi fondasi spesifikasi komponen di Bab 7 dan dokumentasi Bab 10 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada design system (component library: Storybook ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum Hick: keputusan melambat seiring jumlah pilihan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membiarkan bagian ikon dan label tanpa jarak tetap sehingga tampilan berubah-ubah di setiap halaman.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan design system (component library: Storybook pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Komponen Aksi: Button, Icon Button, dan Link</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan hierarki aksi di layar selalu tegas sehingga pengguna langsung mengenali tindakan utama versus tindakan pendukung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design system (component library: Storybook secara tepat dalam rangkaian contoh penerapan gagasan design system (component library: Storybook. Pada akhir subbab, pembaca sanggup membedakan design system (component library: Storybook dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan design system (component library: Storybook.</p>
-
+  <p>Pembaca mampu merancang varian tombol (primary, secondary, tertiary/ghost, destructive) dan membedakan pemakaian button versus link.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan design system (component library: Storybook pada kasus nyata dalam contoh penerapan gagasan design system (component library: Storybook</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; kerangka kerja terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Aturan satu aksi utama per area pandang; pemakaian button untuk menjalankan aksi/kirim data vs link untuk berpindah halaman; ukuran (sm, md, lg); status loading dan pencegahan klik ganda; icon-only button wajib memiliki label aksesibel (Pickering, 2019; Kholmatova, 2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design system (component library: Storybook sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: ambang Doherty: respons optimal di bawah 400 ms. Pembaca dikenalkan pada kosakata pokoknya — design system (component library: Storybook — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan design system (component library: Storybook, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Hierarki tombol</em> = pembedaan bobot visual tombol guna membantu pengguna memprioritaskan tindakan terpenting tanpa ragu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design system (component library: Storybook diringkas oleh pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design system (component library: Storybook pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Panduan pemilihan: (1) Primary solid untuk aksi utama tunggal; (2) Secondary outline/subtle untuk aksi pendamping; (3) Ghost/text untuk aksi ringan; (4) Destructive merah hanya untuk hapus/batal permanen (Pickering, 2019).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design system (component library: Storybook dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada design system (component library: Storybook, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design system (component library: Storybook yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design system (component library: Storybook dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada dialog konfirmasi hapus berkas, tombol Batal memakai varian secondary dan Hapus Permanen memakai destructive agar pengguna terhindar dari salah tekan. Latihan: tentukan varian button atau link untuk 5 elemen aksi pada halaman keranjang belanja.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan design system (component library: Storybook. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar design system (component library: Storybook") dan subbab berikutnya ("Sejarah singkat pemahaman tentang design system (component library: Storybook") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas strategi microcopy tombol untuk A/B testing konversi (Buku 15).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar design system (component library: Storybook" sebagai bekal masuk; tanpa bekal itu, design system (component library: Storybook kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang design system (component library: Storybook", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design system (component library: Storybook sebagai bahan mentahnya.</p>
-
+  <p>Berpasangan dengan aturan fokus dan aksesibilitas di Bab 8 (Pickering, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada design system (component library: Storybook rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan design system (component library: Storybook. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem heuristik pertama Nielsen: visibilitas status sistem, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menaruh tiga tombol solid berwarna menyala berdampingan dalam satu kartu sehingga tidak ada fokus utama.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang design system (component library: Storybook</h3></summary>
-
+  <summary><h3>C. Komponen Input Formulir: Text, Select, Checkbox, Radio, dan Toggle</h3></summary>
+  <p><strong>Catatan:</strong> Merancang elemen pengumpulan data pengguna yang jelas, mudah dipindai, dan tahan kesalahan input.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design system (component library: Storybook secara tepat dalam rangkaian contoh penerapan gagasan design system (component library: Storybook. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai design system (component library: Storybook — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memilih kontrol formulir yang tepat berdasarkan jumlah pilihan dan kebutuhan umpan balik seketika.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang design system (component library: Storybook dalam contoh penerapan gagasan design system (component library: Storybook</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; kerangka kerja terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Kapan memakai radio (2–5 opsi saling eksklusif) vs select dropdown (&gt; 5 opsi) vs checkbox (multi-pilihan) vs toggle switch (pengaturan instan aktif/nonaktif); label selalu terlihat di atas kolom (bukan menggantung hanya pada placeholder); format helper text dan error (Pickering, 2019; Frost, 2016).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: design system (component library: Storybook dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — ambang Doherty: respons optimal di bawah 400 ms. Istilah penyusunnya — design system (component library: Storybook — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan design system (component library: Storybook. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Kontrol input</em> = komponen interaktif untuk menerima, memilih, atau mengubah nilai data dari pengguna.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada design system (component library: Storybook bertumpu pada pakem kelompok ini: wireframe fidelitas rendah menguji sebelum pengembangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal design system (component library: Storybook dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Aturan praktis: (1) 1 opsi on/off instan = toggle; (2) 2–5 pilihan tunggal = radio; (3) pilihan ganda = checkbox; (4) &gt; 6–7 pilihan tunggal = dropdown atau combobox dengan pencarian (Pickering, 2019).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan design system (component library: Storybook diambil kasus yang memuat design system (component library: Storybook, lalu design system (component library: Storybook dikerjakan mengikuti pakem lima pengguna cukup menemukan hampir semua masalah usabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data design system (component library: Storybook dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga design system (component library: Storybook harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Menyembunyikan pilihan 'Metode Pembayaran' (QRIS, Transfer, COD) di dalam dropdown memaksa 1 klik ekstra; menampilkannya sebagai radio card langsung mempercepat pemindaian. Latihan: tentukan kontrol input paling tepat untuk 4 kolom formulir registrasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan design system (component library: Storybook. Ruang subbab sebelumnya ("Penerapan design system (component library: Storybook pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai design system (component library: Storybook") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pustaka validasi form spesifik seperti Zod/Yup.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan design system (component library: Storybook pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, design system (component library: Storybook kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai design system (component library: Storybook", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan design system (component library: Storybook dengan pakem heuristik pertama Nielsen: visibilitas status sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendasari pola formulir kompleks pada Bab 11 (Pickering, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai placeholder sebagai pengganti label sehingga pengguna lupa apa isi kolom begitu mulai mengetik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai design system (component library: Storybook</h3></summary>
-
+  <summary><h3>D. Komponen Umpan Balik: Alert, Banner, Toast, Badge, dan Skeleton</h3></summary>
+  <p><strong>Catatan:</strong> Memberi informasi status sistem yang proporsional tanpa memutus konsentrasi atau menutupi aksi penting.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design system (component library: Storybook secara tepat dalam rangkaian contoh penerapan gagasan design system (component library: Storybook. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok design system (component library: Storybook tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memilih komponen feedback yang pas berdasarkan urgensi pesan dan apakah pesan perlu ditindaklanjuti.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai design system (component library: Storybook dalam contoh penerapan gagasan design system (component library: Storybook</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; dimensi hitung terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Toast sementara (konfirmasi ringan non-kritis), Banner/Alert inline (peringatan penting yang tetap terlihat hingga selesai), Modal Dialog (keputusan kritis yang memblokir), Badge/Tag (label status ringkas), Skeleton loader (antisipasi tata letak saat memuat) (Kholmatova, 2017; Pickering, 2019).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design system (component library: Storybook sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: lima pengguna cukup menemukan hampir semua masalah usabilitas. Istilah penyusunnya — design system (component library: Storybook — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan design system (component library: Storybook. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Feedback component</em> = elemen antarmuka yang memberi tahu pengguna mengenai perubahan status, hasil tindakan, atau kondisi pemuatan data.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design system (component library: Storybook diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design system (component library: Storybook pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Matriks urgensi: (1) info ringan berhasil = toast 3–5 detik; (2) error validasi/gangguan layanan = alert banner statis di halaman; (3) aksi permanen berisiko tinggi = dialog konfirmasi (Pickering, 2019).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design system (component library: Storybook dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada design system (component library: Storybook, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design system (component library: Storybook yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design system (component library: Storybook dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jangan taruh pesan error transaksi gagal pembayaran ke dalam toast 3 detik yang keburu menghilang sebelum pengguna sempat membaca alasan kegagalan. Latihan: pilih komponen umpan balik terbaik untuk 4 situasi aplikasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan design system (component library: Storybook dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang design system (component library: Storybook") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas push notification tingkat sistem operasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang design system (component library: Storybook" sebagai bekal masuk; tanpa bekal itu, design system (component library: Storybook kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan design system (component library: Storybook untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami aplikasi (skala produk)". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem ambang Doherty: respons optimal di bawah 400 ms; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design system (component library: Storybook sebagai bahan mentahnya.</p>
-
+  <p>Menjaga kejelasan status sistem sesuai prinsip evaluasi heuristik (Buku 15).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk empat toast sekaligus di sudut layar hingga menutupi tombol navigasi utama.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Status Interaksi Lengkap: Default, Hover, Focus, Active, Disabled, Loading</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan semua keadaan komponen secara tuntas agar tidak ada celah tampilan yang harus ditebak oleh developer.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melengkapi matriks 6–7 status interaksi dasar untuk komponen interaktif sebelum diserahkan ke rekayasa.</p>
+  <h4>Poin bahasan</h4>
+  <p>Default, Hover (mouse melintas), Focus-visible (fokus keyboard jelas), Active/Pressed (saat ditekan), Disabled (tidak dapat dipakai sementara), Loading (sedang memproses), Error/Invalid (input tidak sah); mengapa fokus keyboard tidak boleh dihapus (W3C, 2023; Pickering, 2019).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>State matrix</em> = daftar menyeluruh perubahan visual dan perilaku komponen terhadap berbagai interaksi pengguna maupun kondisi sistem.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Checklist sebelum handoff: (1) pastikan focus ring kontras terhadap latar; (2) pastikan hover hanya memberi petunjuk halus tanpa menggeser ukuran elemen; (3) pada loading, cegah klik berulang tetapi pertahankan lebar tombol agar tidak melompat (W3C, 2023).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menjaga lebar tombol tetap stabil saat label 'Bayar Sekarang' berganti menjadi spinner loading mencegah tata letak bergeser mendadak. Latihan: lengkapi 6 status visual untuk komponen Checkbox dan Select.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas state machine XState di sisi kode.</p>
+  <h4>Keterkaitan</h4>
+  <p>Langsung dipakai dalam spesifikasi prop Bab 7 dan pengujian visual Bab 13 (W3C, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menggambar status Default di Figma lalu membiarkan status Hover, Focus, dan Error tidak terdefinisi.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Perbandingan pendekatan dalam memahami aplikasi (skala produk)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui mekanisme aplikasi (skala produk) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi (skala produk); Sejarah singkat pemahaman tentang aplikasi (skala produk); Teknik pengukuran yang terkait dengan aplikasi (skala produk). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami aplikasi (skala produk) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Varian, Prop API, dan Kompatibilitas Desain-Kode</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membantu merancang antarmuka pemrograman (API) komponen yang rapi, konsisten di seluruh pustaka, dan selaras antara Figma Variants dengan prop React/Flutter/Swift.</p>
   <details>
-  <summary><h3>A. Mekanisme aplikasi (skala produk) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Merancang Prop API yang Konsisten Lintas Komponen</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari penamaan prop berbeda-beda pada komponen serupa (misal size vs dimension atau disabled vs isDisabled).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (skala produk). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menetapkan kamus konvensi nama prop standar untuk seluruh pustaka komponen tim.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (skala produk) langkah demi langkah dalam perbandingan pendekatan dalam memahami aplikasi (skala produk)</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; dimensi hitung terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Keseragaman nilai enum (size: sm | md | lg; tone: neutral | info | success | warning | danger); pola boolean konsisten (isDisabled, isLoading); penanganan nilai default yang aman agar komponen langsung berjalan dengan sedikit konfigurasi (Frost, 2016; Mall, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi (skala produk) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Component API</em> = kontrak publik berupa nama prop, tipe nilai, dan perilaku bawaan yang dipakai pengembang untuk mengonfigurasi sebuah komponen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Empat aturan kontrak: (1) satu konsep, satu nama di seluruh komponen; (2) gunakan tipe union/enum ketat alih-alih string bebas; (3) dokumentasikan nilai default secara eksplisit; (4) hindari mengganti arti prop yang sudah ada (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi (skala produk) yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem wireframe fidelitas rendah menguji sebelum pengembangan diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika Button memakai size='sm'|'md'|'lg' dan Input memakai size='small'|'medium'|'large', developer akan terus melakukan salah ketik; menyeragamkannya ke sm/md/lg mempercepat kerja. Latihan: seragamkan penamaan prop 3 komponen berbeda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi (skala produk). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perancangan REST API atau GraphQL backend.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (skala produk) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami aplikasi (skala produk). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem lima pengguna cukup menemukan hampir semua masalah usabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan keterbacaan tabel prop di dokumentasi Storybook Bab 9–10 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (skala produk) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PSSUQ mengukur kepuasan pasca pengujian usabilitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menambah dua prop berbeda yang mengatur hal sama pada satu komponen.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>B. Menyusun Figma Variants dan Component Properties dengan Efisien</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah ledakan jumlah varian (ratusan kotak tombol duplikat) dengan memanfaatkan fitur properti teks, boolean, dan instance swap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (skala produk). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (skala produk) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memangkas ukuran file library Figma secara drastis sambil tetap memudahkan desainer memakai komponen.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami aplikasi (skala produk)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (skala produk) pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Perbedaan Variants (mengubah gaya dasar/status) vs Boolean properties (tampilkan/sembunyikan ikon) vs Text properties (ubah label langsung) vs Instance swap (ganti ikon); batas matriks varian yang masih sehat (Frost, 2016; Mall, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi (skala produk) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Ledakan varian</em> = kondisi di mana kombinasi semua prop menghasilkan ratusan hingga ribuan frame dalam satu komponen Figma sehingga lambat dibuka.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Teknik perampingan: (1) gunakan Variants hanya untuk dimensi yang benar-benar mengubah struktur/warna utama; (2) pindah toggle ikon opsional ke Boolean property; (3) pindah variasi teks ke Text property agar tidak membuat varian baru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi (skala produk) yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem hukum Hick: keputusan melambat seiring jumlah pilihan diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dengan memindahkan status ikon kiri/kanan ke Boolean dan Instance swap, satu set tombol 240 varian dapat dipangkas menjadi hanya 36 varian yang jauh lebih ringan dan mudah dirawat. Latihan: identifikasi properti mana yang sebaiknya jadi Boolean pada komponen Card.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi (skala produk). Ruang subbab sebelumnya ("Mekanisme aplikasi (skala produk) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas fitur tutorial pemula menggambar vektor di Figma.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (skala produk) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem wireframe fidelitas rendah menguji sebelum pengembangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang aplikasi (skala produk)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (skala produk). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (skala produk) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (skala produk) dalam perbandingan pendekatan dalam memahami aplikasi (skala produk)</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (skala produk) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi (skala produk), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi (skala produk) yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem heuristik pertama Nielsen: visibilitas status sistem diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi (skala produk) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (skala produk)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem lima pengguna cukup menemukan hampir semua masalah usabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi (skala produk)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (skala produk). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (skala produk) dalam perbandingan pendekatan dalam memahami aplikasi (skala produk)</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: hukum Hick: keputusan melambat seiring jumlah pilihan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (skala produk) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi (skala produk), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima pengguna cukup menemukan hampir semua masalah usabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi (skala produk) yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem heuristik pertama Nielsen: visibilitas status sistem diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi (skala produk). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (skala produk)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem wireframe fidelitas rendah menguji sebelum pengembangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjaga sinkronisasi Figma dan kode sejak Bab 2 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (skala produk) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lima pengguna cukup menemukan hampir semua masalah usabilitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menduplikasi seluruh set tombol hanya karena ingin mengubah warna ikon di dalamnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>C. Mengelola Slot Konten Dinamis dan Sub-Komponen</h3></summary>
+  <p><strong>Catatan:</strong> Memberi keleluasaan bagi desainer dan pengembang menyusun konten bervariasi tanpa mematahkan komponen induk.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (skala produk). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan pola slot terstruktur untuk header, body, dan footer pada komponen kontainer seperti Modal dan Card.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (skala produk) dalam perbandingan pendekatan dalam memahami aplikasi (skala produk)</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Konsep slot/children (area fleksibel dalam komponen); keuntungan dibanding mengunci konten teks kaku; menandai area slot secara jelas pada Figma dan contoh kode; menghindari detach instance di tim produk (Frost, 2016; Pickering, 2019).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi (skala produk) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Slot</em> = ruang penampung yang disediakan komponen induk agar tim produk dapat menyisipkan komponen lain yang relevan tanpa mengubah kode inti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ambang Doherty: respons optimal di bawah 400 ms. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pola slot: (1) pisahkan bingkai stabil (padding, border, radius, tombol tutup) dari konten dinamis; (2) izinkan komponen anak masuk ke slot body; (3) tulis panduan batasan isi agar tata letak tidak pecah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi (skala produk) yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem wireframe fidelitas rendah menguji sebelum pengembangan diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sebuah komponen Modal Dialog dengan slot body fleksibel bisa menampung formulir login, rincian transaksi, maupun pilihan alamat tanpa perlu membuat tiga komponen modal terpisah. Latihan: rancang 3 slot pada komponen Drawer samping.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi (skala produk). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (skala produk)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas manipulasi DOM tingkat rendah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem heuristik pertama Nielsen: visibilitas status sistem dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sejalan dengan prinsip komposisi di Bab 2 (Frost, 2016).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa desainer melakukan detach instance setiap kali ingin memasukkan baris info tambahan ke dalam kartu.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>D. Konten Ekstrem: Teks Panjang, Tanpa Data, dan Responsivitas</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketahanan desain komponen pada kondisi nyata yang jauh dari teks contoh ideal 'teks contoh tiruan'.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (skala produk). Pada akhir subbab, pembaca sanggup membedakan aplikasi (skala produk) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi (skala produk).</p>
-
+  <p>Pembaca mampu memeriksa setiap komponen terhadap 5 kasus batas konten sebelum komponen dinyatakan siap produksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (skala produk) dalam perbandingan pendekatan dalam memahami aplikasi (skala produk)</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; dimensi hitung terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Teks label sangat panjang (umum pada terjemahan Bahasa Indonesia/Jerman), nilai angka besar (harga jutaan/miliaran Rupiah), gambar berasio aneh, kondisi kosong (empty state), serta layar ponsel sempit 320–360 px (Frost, 2016; W3C, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (skala produk) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — PSSUQ mengukur kepuasan pasca pengujian usabilitas. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi (skala produk) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Stress test komponen</em> = pengujian visual dengan konten ekstrem guna menemukan titik patah tata letak lebih awal di ruang desain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (skala produk) bertumpu pada pakem kelompok ini: lima pengguna cukup menemukan hampir semua masalah usabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (skala produk) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lima kasus uji wajib: (1) teks 2x lebih panjang dari perkiraan; (2) harga Rp999.999.999; (3) teks 1 kata sangat pendek; (4) data kosong atau gagal muat gambar; (5) lebar kontainer 320 px (Frost, 2016).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi (skala produk) diambil kasus yang memuat aplikasi (skala produk), lalu aplikasi (skala produk) dikerjakan mengikuti pakem heuristik pertama Nielsen: visibilitas status sistem sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (skala produk) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (skala produk) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tombol 'Simpan' terlihat pas di desain, tetapi ketika dipakai sebagai 'Konfirmasi dan Lanjutkan Pembayaran' di ponsel 360 px, teksnya meluap keluar batas; menetapkan aturan wrapping atau min-height memperbaiki cacat itu sejak awal. Latihan: stress test 1 kartu produk dengan harga miliaran.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi (skala produk). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas uji beban server backend (stress testing jaringan).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami aplikasi (skala produk) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aplikasi (skala produk)". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi (skala produk) dengan pakem ambang Doherty: respons optimal di bawah 400 ms; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung persiapan lokalisasi dan aksesibilitas reflow di Bab 8 dan 12 (W3C, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyetujui komponen hanya dengan nama contoh 'Budi' dan harga 'Rp10.000'.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Penulisan Spesifikasi Handoff dan Kontrak Perilaku</h3></summary>
+  <p><strong>Catatan:</strong> Mendokumentasikan interaksi keyboard, transisi, dan respons layar yang tidak tampak dari gambar statis semata.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis lembar spesifikasi singkat 1 halaman yang menjawab seluruh pertanyaan developer saat implementasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lima komponen spesifikasi perilaku: anatomi &amp; token, matriks varian/prop, perilaku keyboard/fokus, transisi/responsivitas, serta edge cases (overflow/error) (Kholmatova, 2017; Pickering, 2019).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Spesifikasi perilaku</em> = uraian tertulis mengenai bagaimana komponen merespons klik, ketukan, tombol keyboard, perubahan ukuran layar, dan data ekstrem.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Templat ringkas: (1) tautan Figma + daftar token yang dipakai; (2) perilaku tiap status; (3) interaksi keyboard (Tab, Enter, Space, Escape); (4) aturan pemotongan teks; (5) daftar kasus batas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menulis 'saat dibuka, fokus pindah ke judul dialog; menekan Escape menutup modal dan mengembalikan fokus ke tombol pemicu' mencegah 3 bug aksesibilitas sebelum kode pertama ditulis. Latihan: buat spesifikasi perilaku 5 butir untuk komponen Dropdown Menu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas detail implementasi framework CSS tertentu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan komponen agar siap diuji aksesibilitasnya di Bab 8 (Pickering, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap gambar layar statis di Figma sudah cukup menjelaskan semua interaksi dinamis.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Salah tafsir yang lazim tentang aplikasi (skala produk)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian aplikasi (skala produk) dan kedudukannya dalam bab ini; Mekanisme aplikasi (skala produk) langkah demi langkah; Batas keabsahan dan kegagalan model aplikasi (skala produk); Salah tafsir yang lazim mengenai aplikasi (skala produk). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang aplikasi (skala produk) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Aksesibilitas Terintegrasi di Tingkat Design System</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menekankan keuntungan strategis membangun kepatuhan aksesibilitas sekali di dalam komponen inti sehingga ratusan halaman produk otomatis menjadi lebih inklusif.</p>
   <details>
-  <summary><h3>A. Pengertian aplikasi (skala produk) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Mengapa Aksesibilitas Harus Dibangun di Komponen Inti</h3></summary>
+  <p><strong>Catatan:</strong> Mengurangi beban tim fitur dengan menyelesaikan sebagian besar kriteria WCAG dasar langsung pada fondasi sistem.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (skala produk). Pada akhir subbab, pembaca sanggup membedakan aplikasi (skala produk) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi (skala produk).</p>
-
+  <p>Pembaca mampu menjelaskan pembagian tanggung jawab aksesibilitas antara tim design system dan tim produk pemakai.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (skala produk) dalam salah tafsir yang lazim tentang aplikasi (skala produk)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; dimensi hitung terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Manfaat 'built-in accessibility': fokus ring otomatis, kontras token teruji, ARIA dasar benar, target sentuh aman; hal yang tetap menjadi tanggung jawab tim produk (urutan heading halaman, alt text gambar spesifik, alur tugas keseluruhan) (Pickering, 2019; W3C, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (skala produk) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — lima pengguna cukup menemukan hampir semua masalah usabilitas. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (skala produk) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Aksesibilitas bawaan</em> = kepatuhan teknis yang dikemas di dalam komponen bersama sehingga pemakai komponen tidak perlu merakit ulang dari nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (skala produk) bertumpu pada pakem kelompok ini: hukum Hick: keputusan melambat seiring jumlah pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (skala produk) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pembagian peran 2 lapis: (1) Tim Sistem menjamin kontras token, fokus keyboard, semantik HTML, dan ukuran sentuh; (2) Tim Produk menjamin label bermakna, urutan baca logis, dan teks alternatif kontekstual (W3C, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi (skala produk) diambil kasus yang memuat aplikasi (skala produk), lalu aplikasi (skala produk) dikerjakan mengikuti pakem ambang Doherty: respons optimal di bawah 400 ms sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (skala produk) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (skala produk) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika komponen Button sudah memakai elemen native button dengan target sentuh 44x44 px dan focus ring jelas, 50 tim fitur otomatis terlindungi dari cacat tersebut. Latihan: pisahkan 4 isu aksesibilitas ke tanggung jawab Tim Sistem atau Tim Produk.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi (skala produk). Ruang subbab berikutnya ("Mekanisme aplikasi (skala produk) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang seluruh daftar kriteria sukses WCAG 2.2 secara penuh (cakupan Buku 14).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (skala produk) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aplikasi (skala produk). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (skala produk) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi (skala produk) dengan pakem wireframe fidelitas rendah menguji sebelum pengembangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme aplikasi (skala produk) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (skala produk). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (skala produk) langkah demi langkah dalam salah tafsir yang lazim tentang aplikasi (skala produk)</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: ambang Doherty: respons optimal di bawah 400 ms. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (skala produk) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi (skala produk) yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem heuristik pertama Nielsen: visibilitas status sistem diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi (skala produk). Ruang subbab sebelumnya ("Pengertian aplikasi (skala produk) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (skala produk) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjembatani Buku 14 (Aksesibilitas) ke dalam implementasi nyata pustaka komponen Buku 16 (W3C, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (skala produk) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum Hick: keputusan melambat seiring jumlah pilihan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengasumsikan memakai design system aksesibel berarti halaman akhir otomatis 100% bebas cacat tanpa uji.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>B. Menjamin Kontras Token dan Dukungan High Contrast</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi rasio kontras pada tingkat token agar kombinasi teks dan latar yang tidak aman tidak pernah lolos ke rilis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (skala produk). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan pengujian kontras otomatis pada pasangan token warna untuk mode terang dan gelap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang aplikasi (skala produk)</li>
-    <li>Pokok kegagalan model aplikasi (skala produk) pada subbab ini</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; dimensi hitung terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Standar dasar 4,5:1 teks normal dan 3:1 teks besar/batas UI sesuai WCAG 2.2 AA; memelihara pasangan token eksplisit; menguji tampilan Windows Forced Colors agar garis batas komponen tetap tampak (W3C, 2023; Pickering, 2019).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: lima pengguna cukup menemukan hampir semua masalah usabilitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (skala produk) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi (skala produk), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Guardrail kontras</em> = aturan validasi otomatis yang menolak perubahan nilai token warna bila pasangan teks-latarnya turun di bawah ambang rasio minimum.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Checklist token warna: (1) uji semua pasangan text + background; (2) uji ikon kontrol dan border input (minimal 3:1); (3) jangan hilangkan border transparan yang dibutuhkan mode kontras tinggi (W3C, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem wireframe fidelitas rendah menguji sebelum pengembangan pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Menurunkan kecerahan warna abu-abu teks bantuan dari #94A3B8 ke #64748B di atas latar putih langsung menaikkan keterbacaan di seluruh formulir produk sekaligus memenuhi standar AA. Latihan: periksa 3 pasangan warna tombol di desain Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi (skala produk). Ruang subbab sebelumnya ("Mekanisme aplikasi (skala produk) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang rumus matematika luminansi relatif secara penuh (Buku 13 dan 14).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (skala produk) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem hukum Hick: keputusan melambat seiring jumlah pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi (skala produk)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (skala produk). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (skala produk) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (skala produk) dalam salah tafsir yang lazim tentang aplikasi (skala produk)</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; dimensi hitung terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: wireframe fidelitas rendah menguji sebelum pengembangan. Istilah penyusunnya — aplikasi (skala produk) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi (skala produk). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ambang Doherty: respons optimal di bawah 400 ms. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi (skala produk) yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem lima pengguna cukup menemukan hampir semua masalah usabilitas diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi (skala produk). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (skala produk)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem hukum Hick: keputusan melambat seiring jumlah pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi token warna semantik Bab 4 (W3C, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (skala produk) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ambang Doherty: respons optimal di bawah 400 ms); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai warna teks lembut demi kesan minimalis hingga gagal terbaca di luar ruangan atau layar redup.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>C. Navigasi Keyboard, Focus Ring, dan Target Sentuh Aman</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan setiap komponen interaktif memiliki indikator fokus seragam dan ukuran area ketuk nyaman di perangkat seluler.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (skala produk). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menentukan spesifikasi ukuran minimum target sentuh dan gaya focus-visible seragam untuk seluruh sistem.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (skala produk) dalam salah tafsir yang lazim tentang aplikasi (skala produk)</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; kerangka kerja terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pemakaian focus-visible agar ring fokus tajam bagi pengguna keyboard tanpa mengganggu pengguna mouse; target minimum WCAG 2.2 SC 2.5.8 (24x24 CSS px) dan rekomendasi praktis mobile (44x44 pt / 48x48 dp); navigasi tombol panah pada widget komposit (W3C, 2023; Pickering, 2019).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (skala produk) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — wireframe fidelitas rendah menguji sebelum pengembangan. Istilah penyusunnya — aplikasi (skala produk) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi (skala produk). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Focus-visible token</em> = gaya garis tepi luar standar (biasanya 2 px solid dengan offset 2 px) yang seragam pada semua komponen interaktif sistem.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (skala produk) bertumpu pada pakem kelompok ini: heuristik pertama Nielsen: visibilitas status sistem. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (skala produk) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Aturan implementasi: (1) sediakan token outline-focus terpisah dari warna merek bila perlu kontras tinggi; (2) jaga ruang aman (hit area) di sekitar ikon kecil agar mudah diketuk jari; (3) uji alur Tab dan Escape pada semua overlay (W3C, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi (skala produk) diambil kasus yang memuat aplikasi (skala produk), lalu aplikasi (skala produk) dikerjakan mengikuti pakem hukum Hick: keputusan melambat seiring jumlah pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (skala produk) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (skala produk) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Ikon tutup (X) modal berukuran visual 16 px dibungkus tombol transparan 44x44 px sehingga tetap terlihat rapi namun mudah ditekan jari tanpa meleset. Latihan: rancang spesifikasi token fokus untuk latar terang dan gelap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi (skala produk). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas panduan pembaca layar secara teknis rinci per OS (Buku 14).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aplikasi (skala produk) untuk dipakai pada bab berikutnya, "Studi kasus: aplikasi (skala produk) pada sistem nyata". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi (skala produk) dengan pakem ambang Doherty: respons optimal di bawah 400 ms; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi status interaksi Bab 6 (W3C, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus outline fokus bawaan browser di reset CSS global tanpa menggantinya.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menjaga Semantik HTML dan Dukungan Pembaca Layar</h3></summary>
+  <p><strong>Catatan:</strong> Membangun komponen di atas elemen HTML native yang benar sebelum menambahkan atribut ARIA tambahan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan komponen inti seperti Button, Input, Dialog, dan Table memakai elemen semantik tepat dan atribut label yang tidak hilang.</p>
+  <h4>Poin bahasan</h4>
+  <p>Wajibkan label terhubung pada setiap Input; gunakan elemen native button, nav, dialog; beri prop ariaLabel wajib pada komponen IconButton; pastikan pesan error form terhubung via aria-describedby (Pickering, 2019; W3C, 2023).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Semantik bawaan</em> = penggunaan tag HTML asli sesuai perannya sehingga keyboard dan pembaca layar bekerja otomatis tanpa skrip tambahan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Checklist komponen inti: (1) Button menggunakan tag button bukan div; (2) IconButton menolak kompilasi/peringatan jika label teks kosong; (3) Alert dan Toast memakai role yang sesuai (status/alert) (Pickering, 2019).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menjadikan properti label wajib di TypeScript pada komponen IconButton mencegah developer lupa memberi nama aksesibel bagi tombol ikon keranjang atau hapus. Latihan: tulis 3 aturan semantik wajib untuk komponen Accordion.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang seluruh algoritma Accessible Name W3C (Buku 14).</p>
+  <h4>Keterkaitan</h4>
+  <p>Berpasangan dengan spesifikasi perilaku Bab 7 (Pickering, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat komponen tab atau dropdown murni dari tag div tanpa dukungan keyboard maupun peran ARIA.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pengujian Aksesibilitas Otomatis di Pipeline Komponen</h3></summary>
+  <p><strong>Catatan:</strong> Memasang pemeriksaan otomatis pada setiap komponen di Storybook agar regresi aksesibilitas tertangkap sebelum rilis paket.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan pengujian aksesibilitas dasar (axe) ke dalam alur tinjauan pull request pustaka komponen.</p>
+  <h4>Poin bahasan</h4>
+  <p>Peran addon aksesibilitas di Storybook (misal addon-a11y berbasis axe-core); batas alat otomatis (menangkap sekitar 30–40% masalah teknis, sisanya tetap butuh uji keyboard dan pembaca layar manual); menjadikan nol pelanggaran kritis sebagai syarat merge (W3C, 2023; Mall, 2023).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>A11y CI gate</em> = pemeriksaan otomatis dalam repositori yang memberi peringatan atau memblokir perubahan komponen bila ditemukan pelanggaran aksesibilitas dasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur verifikasi 3 tahap: (1) cek panel aksesibilitas di Storybook untuk semua varian; (2) jalankan tes otomatis saat PR dibuka; (3) lakukan cek manual Tab + Escape + NVDA/VoiceOver pada komponen baru sebelum dirilis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat seorang kontributor mengganti kontras teks label input menjadi terlalu pudar, panel aksesibilitas langsung memberi tanda merah sebelum perubahan sempat diterbitkan ke seluruh produk. Latihan: susun daftar 4 cek manual wajib untuk setiap PR komponen baru.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konfigurasi detail runner CI cloud spesifik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung langsung ke penggunaan Storybook pada Bab 9 (W3C, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap lampu hijau tes otomatis menjamin komponen sudah nyaman digunakan penyandang disabilitas.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Studi kasus: aplikasi (skala produk) pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian aplikasi (skala produk) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi (skala produk); Bukti, data, dan contoh pendukung aplikasi (skala produk); Salah tafsir yang lazim mengenai aplikasi (skala produk). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: aplikasi (skala produk) pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Component Library dan Ekosistem Storybook</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas cara membangun ruang kerja pengembangan komponen yang terisolasi menggunakan Storybook untuk menguji, mendokumentasikan, dan membagikan komponen kepada seluruh tim.</p>
   <details>
-  <summary><h3>A. Pengertian aplikasi (skala produk) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Mengapa Mengembangkan Komponen Secara Terisolasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengakhiri kebiasaan mengetes komponen hanya di dalam halaman produksi yang penuh ketergantungan API dan state bisnis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian studi kasus: aplikasi (skala produk) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (skala produk) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjelaskan manfaat lingkungan workbench terisolasi bagi kecepatan pembuatan, debugging, dan peninjauan desain.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (skala produk) dalam studi kasus: aplikasi (skala produk) pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; kerangka kerja terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Kesulitan meniru kondisi error atau loading di dalam aplikasi penuh; keunggulan workbench (fokus satu komponen, mudah melihat semua varian berdampingan, menjadi ruang tinjauan bersama desainer-developer) (Frost, 2016; Mall, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada studi kasus: aplikasi (skala produk) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Component workbench</em> = lingkungan terpisah dari aplikasi utama tempat setiap komponen UI dirender, diuji, dan didokumentasikan secara mandiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah adopsi: (1) mulai dari 3 komponen inti paling sering dipakai (Button, Input, Card); (2) buat satu halaman per komponen yang menampilkan seluruh varian dan status; (3) bagikan tautan pratinjau ke tim desain untuk ulasan cepat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem ambang Doherty: respons optimal di bawah 400 ms pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Daripada harus login dan mengisi 5 langkah keranjang belanja hanya untuk melihat tampilan state Error pada modal pembayaran, Storybook menampilkannya dalam satu klik. Latihan: sebutkan 3 kondisi komponen yang sulit direproduksi di aplikasi utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi (skala produk) pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perbandingan mendalam framework React, Vue, atau Angular.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (skala produk) meletakkan bekal bagi seluruh rangkaian studi kasus: aplikasi (skala produk) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi (skala produk)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian studi kasus: aplikasi (skala produk) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: aplikasi (skala produk) pada sistem nyata</li>
-    <li>Pokok hubungan dasar aplikasi (skala produk) pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; dimensi hitung terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (skala produk) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: aplikasi (skala produk) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: aplikasi (skala produk) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi (skala produk) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (skala produk) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem ambang Doherty: respons optimal di bawah 400 ms; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
+  <p>Meneruskan filosofi Pattern Lab dari Brad Frost (2016) ke praktik industri modern.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (skala produk) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: aplikasi (skala produk) pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencampur pemanggilan API database langsung ke dalam komponen tombol atau kartu presentasi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>B. Anatomi Story yang Baik dan Pola CSF</h3></summary>
+  <p><strong>Catatan:</strong> Menulis skenario tampilan (stories) yang tidak hanya memamerkan kasus sempurna, tetapi juga kondisi batas dan error.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian studi kasus: aplikasi (skala produk) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (skala produk) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyusun 4–6 story esensial untuk sebuah komponen dengan kontrol interaktif yang jelas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: aplikasi (skala produk) pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (skala produk) pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; kerangka kerja terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Struktur meta + export story; story wajib (Default, Semua Varian, Loading, Disabled, Error, Teks Panjang); pemanfaatan Controls/Args agar desainer dan PM bisa mencoba nilai prop langsung di browser (Frost, 2016; Mall, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — aplikasi (skala produk) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aplikasi (skala produk) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Story</em> = satu rekaman skenario tampilan komponen pada kombinasi nilai prop tertentu yang dapat dibuka ulang kapan saja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: ambang Doherty: respons optimal di bawah 400 ms. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Rekomendasi daftar story: (1) Default (penggunaan umum); (2) Variants (primary/secondary/dst.); (3) Sizes; (4) States (loading/disabled/error); (5) ExtremeContent (teks panjang Bahasa Indonesia) (Frost, 2016).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Menambahkan story 'LongIndonesianLabel' pada komponen Tab memastikan teks seperti 'Riwayat Pembayaran Tagihan' tidak memotong tata letak sebelum rilis. Latihan: tulis daftar 5 story wajib untuk komponen Alert Banner.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aplikasi (skala produk) pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (skala produk)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sintaks konfigurasi lanjutan bundler Vite atau Webpack.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi (skala produk)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian studi kasus: aplikasi (skala produk) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan aplikasi (skala produk) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: aplikasi (skala produk) pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (skala produk) dalam studi kasus: aplikasi (skala produk) pada sistem nyata</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (skala produk) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: aplikasi (skala produk) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: aplikasi (skala produk) pada sistem nyata yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem wireframe fidelitas rendah menguji sebelum pengembangan diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aplikasi (skala produk) pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (skala produk)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem lima pengguna cukup menemukan hampir semua masalah usabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi dasar pengujian visual dan interaksi pada Bab 13 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (skala produk) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum Hick: keputusan melambat seiring jumlah pilihan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Hanya menulis satu story 'Default' tanpa pernah mendokumentasikan status error atau teks panjang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>C. Dokumentasi Otomatis Props, JSDoc, dan MDX di Storybook</h3></summary>
+  <p><strong>Catatan:</strong> Membuat dokumentasi hidup yang otomatis mengikuti perubahan kode sehingga tidak cepat usang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian studi kasus: aplikasi (skala produk) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan aplikasi (skala produk) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: aplikasi (skala produk) pada sistem nyata.</p>
-
+  <p>Pembaca mampu menyusun halaman docs komponen gabungan antara tabel prop otomatis dan panduan naratif singkat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (skala produk) dalam studi kasus: aplikasi (skala produk) pada sistem nyata</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; dimensi hitung terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Mengambil deskripsi prop dan tipe data langsung dari komentar kode/TypeScript (autodocs); menambahkan narasi kapan pakai/jangan pakai lewat MDX; menyediakan tombol salin potongan kode siap pakai (Mall, 2023; Frost, 2016).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada studi kasus: aplikasi (skala produk) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Living documentation</em> = dokumentasi komponen yang dihasilkan dan diperbarui langsung dari basis kode sumber yang sama dengan produksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Struktur halaman Docs efektif: (1) nama + deskripsi 1 kalimat tujuan komponen; (2) pratinjau interaktif; (3) tabel props otomatis; (4) contoh Do vs Don't; (5) catatan aksesibilitas (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Ketika developer menambahkan prop baru 'isCompact' disertai komentar JSDoc singkat, tabel dokumentasi Storybook langsung terbarui otomatis tanpa harus menyunting wiki terpisah. Latihan: susun kerangka 5 bagian halaman Docs untuk komponen Badge.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: aplikasi (skala produk) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (skala produk)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penerbitan situs dokumentasi statis khusus pemasaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem ambang Doherty: respons optimal di bawah 400 ms; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
+  <p>Berpasangan erat dengan strategi portal dokumentasi di Bab 10 (Mall, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memelihara dua tabel prop terpisah di kode dan Notion sehingga isinya cepat berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>D. Menghubungkan Pratinjau Desain Figma dengan Storybook</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan kedua dunia sehingga desainer memeriksa implementasi asli tanpa pindah banyak tab.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian studi kasus: aplikasi (skala produk) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (skala produk) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menautkan tautan Figma ke Storybook dan memanfaatkan tinjauan desain visual sebelum kode di-merge.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (skala produk) dalam studi kasus: aplikasi (skala produk) pada sistem nyata</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Menyematkan tautan frame Figma di halaman story; membandingkan jarak token, ukuran font, dan warna aktual di browser terhadap spesifikasi desain; review PR visual berbasis tautan preview (Mall, 2023; Frost, 2016).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — aplikasi (skala produk) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aplikasi (skala produk) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Design review preview</em> = situs pratinjau sementara yang otomatis terbit untuk setiap pull request komponen agar desainer dapat mengecek hasil nyata di browser.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: lima pengguna cukup menemukan hampir semua masalah usabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Alur verifikasi 3 langkah: (1) developer membuka PR komponen beserta tautan Storybook preview; (2) desainer menguji semua varian, hover, dan tampilan mobile langsung di browser; (3) berikan umpan balik spesifik pada jarak/warna sebelum merge (Mall, 2023).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Menemukan bahwa garis bawah tab aktif bergeser 2 px terlalu tinggi saat tinjauan Storybook PR jauh lebih mudah diperbaiki daripada menemukannya sesudah masuk ke 12 halaman produksi. Latihan: buat daftar 4 poin tinjauan cepat desainer di Storybook.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aplikasi (skala produk) pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (skala produk)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas biaya langganan cloud hosting pihak ketiga.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat kolaborasi paralel desain-rekayasa dari Bab 2 (Frost, 2016).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menunggu sampai akhir kuartal baru memeriksa apakah tampilan komponen di kode sesuai dengan desain.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>E. Pengujian Interaksi dan Play Function Dasar</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan perilaku klik, buka-tutup dropdown, dan perpindahan fokus benar-benar bekerja di dalam komponen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian studi kasus: aplikasi (skala produk) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu merancang skenario uji interaksi singkat pada story (misal klik tombol -> dialog muncul -> tekan Escape -> tertutup).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (skala produk) dalam studi kasus: aplikasi (skala produk) pada sistem nyata</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Perbedaan tampilan statis vs interaksi dinamis; simulasi tindakan pengguna (click, type, press Tab/Escape); menangkap regresi interaksi penting sejak awal sebelum komponen masuk aplikasi utama (Pickering, 2019; Mall, 2023).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — aplikasi (skala produk) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aplikasi (skala produk) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Interaction test</em> = skrip verifikasi otomatis yang menjalankan tindakan pengguna nyata di atas komponen terisolasi lalu memeriksa hasil DOM yang diharapkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ambang Doherty: respons optimal di bawah 400 ms. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pola uji 3 tahap: (1) render komponen pada kondisi awal; (2) jalankan tindakan utama (misal klik tombol 'Buka Menu'); (3) pastikan elemen target muncul dan fokus keyboard berada di tempat benar (Pickering, 2019).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: aplikasi (skala produk) pada sistem nyata yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem lima pengguna cukup menemukan hampir semua masalah usabilitas diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk komponen Dropdown, tes interaksi memastikan menekan tombol panah bawah memindahkan fokus ke opsi pertama dan menekan Escape menutup menu serta mengembalikan fokus ke pemicu. Latihan: tulis 3 langkah skenario uji interaksi untuk komponen Modal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi (skala produk) pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pengujian end-to-end penuh transaksi backend.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: aplikasi (skala produk) pada sistem nyata untuk dipakai pada bab berikutnya, "Keterkaitan documentation) dengan bahasan lain di buku ini". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem wireframe fidelitas rendah menguji sebelum pengembangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi strategi pengujian menyeluruh pada Bab 13 (Pickering, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menguji hanya apakah komponen berhasil dirender tanpa error tanpa pernah mengecek apakah tombolnya berfungsi.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Alternatif &amp; Konteks Mobile (Widgetbook/Preview Native)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bahwa konsep workbench komponen berlaku pula untuk aplikasi native Android, iOS, dan Flutter.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan pola katalog komponen terisolasi di platform non-web dengan prinsip yang sama.</p>
+  <h4>Poin bahasan</h4>
+  <p>Prinsip serupa di ekosistem mobile (aplikasi katalog/showcase internal, Flutter Widgetbook, SwiftUI Previews, Compose Previews); menjaga kesetaraan varian dan token antara Storybook web dan katalog mobile (Frost, 2016; Mall, 2023).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Component catalog mobile</em> = aplikasi internal atau fitur pratinjau IDE yang merender seluruh komponen native lintas ukuran layar dan tema.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah penyelarasan lintas platform: (1) gunakan daftar nama komponen dan varian identik sebagai panduan utama; (2) sediakan pratinjau light/dark mode dan font besar (accessibility scaling); (3) perbarui katalog tiap kali komponen native dirilis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tim mobile memakai aplikasi showcase kecil yang memungkinkan PM mengetuk tombol dan mencoba mode font besar di ponsel asli tanpa harus menembus alur transaksi rumit. Latihan: buat daftar 4 komponen prioritas untuk katalog mobile tim Anda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sintaks coding spesifik Jetpack Compose atau SwiftUI.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi strategi multi-platform dari Bab 5 (Mall, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat dokumentasi hidup hanya untuk web sementara tim Android dan iOS dibiarkan tanpa rujukan.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Keterkaitan documentation) dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian documentation) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar documentation); Mekanisme documentation) langkah demi langkah; Penerapan documentation) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan documentation) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Pattern Library dan Pola Interaksi Lintas Halaman</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperluas komponen atomik menjadi pattern library yang menangkap pola interaksi berulang seperti navigasi, pencarian, formulir multi-langkah, dan penanganan status kosong.</p>
   <details>
-  <summary><h3>A. Pengertian documentation) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Perbedaan Component Library dan Pattern Library</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan komponen antarmuka terisolasi dari pola solusi untuk masalah interaksi pengguna yang berulang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan documentation) secara tepat dalam rangkaian keterkaitan documentation) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan documentation) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan documentation) dengan bahasan lain di buku ini.</p>
-
+  <p>Pembaca mampu mengklasifikasikan aset desain ke dalam component library atau pattern library secara tepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian documentation) dalam keterkaitan documentation) dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Definisi pola interaksi; peran konteks tugas pengguna; relasi komposisi antara beberapa komponen; kapan sebuah pola layak didokumentasikan sebagai standar global.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti documentation) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Istilah penyusunnya — documentation) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan documentation) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Component library memuat blok pembangun tunggal seperti tombol atau input, sedangkan pattern library mendokumentasikan kombinasi komponen dan aturan perilaku untuk tujuan pengguna tertentu (Kholmatova, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur documentation) diringkas oleh pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi documentation) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Identifikasi masalah interaksi yang muncul di minimal tiga fitur berbeda. 2. Petakan komponen penyusun pola. 3. Tetapkan aturan perilaku, urutan fokus, dan teks mikro standar. 4. Publikasikan contoh baik dan contoh salah berdampingan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus documentation) dari awal sampai akhir: rumusan soal, penerapan pakem wireframe fidelitas rendah menguji sebelum pengembangan pada documentation), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data documentation) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang documentation) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Alur verifikasi kode OTP menggabungkan input numerik, penghitung waktu mundur, tombol kirim ulang, dan pesan kesalahan. Latihan: pilih dua alur di aplikasi favorit Anda lalu klasifikasikan mana komponen dan mana pola.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan documentation) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar documentation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas tata letak estetika mikro atau teori warna (dibahas di Buku 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, documentation) meletakkan bekal bagi seluruh rangkaian keterkaitan documentation) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar documentation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem ambang Doherty: respons optimal di bawah 400 ms; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil documentation) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar documentation)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan documentation) secara tepat dalam rangkaian keterkaitan documentation) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan documentation) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan documentation) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan documentation) dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar documentation) pada subbab ini</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; dimensi hitung terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: documentation) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — hukum Hick: keputusan melambat seiring jumlah pilihan. Unsur istilah yang menyusunnya (documentation)) diurai lebih dulu, sebab kekeliruan pada keterkaitan documentation) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada documentation) bertumpu pada pakem kelompok ini: ambang Doherty: respons optimal di bawah 400 ms. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal documentation) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan documentation) dengan bahasan lain di buku ini diambil kasus yang memuat documentation), lalu documentation) dikerjakan mengikuti pakem heuristik pertama Nielsen: visibilitas status sistem sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data documentation) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga documentation) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan documentation) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian documentation) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme documentation) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian documentation) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, documentation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme documentation) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan keterkaitan documentation) dengan bahasan lain di buku ini dengan pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan inventaris Atomic Design di Bab 2 dengan dokumentasi sistem di Bab 11 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada documentation), kekeliruan khas pembaca adalah tertukar antara documentation) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasukkan setiap halaman fitur unik ke dalam pattern library sehingga dokumentasi kehilangan fokus.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme documentation) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Pola Navigasi, Breadcrumb, dan Pencarian</h3></summary>
+  <p><strong>Catatan:</strong> Standarisasi pola orientasi pengguna agar perpindahan antarhalaman tetap konsisten pada aplikasi berskala besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan documentation) secara tepat dalam rangkaian keterkaitan documentation) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai documentation) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu merancang pedoman navigasi atas, navigasi samping, tab, breadcrumb, dan bilah pencarian yang seragam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme documentation) langkah demi langkah dalam keterkaitan documentation) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; kerangka kerja terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Hierarki informasi maksimal tiga tingkat; perilaku sticky header saat gulir; status aktif yang jelas; pencarian dengan saran otomatis dan filter bertingkat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: documentation) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — lima pengguna cukup menemukan hampir semua masalah usabilitas. Pembaca dikenalkan pada kosakata pokoknya — documentation) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan documentation) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pola navigasi adalah struktur kontrol yang menjawab posisi pengguna saat ini, tujuan yang tersedia, dan cara kembali ke tingkat sebelumnya (Kholmatova, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada documentation) bertumpu pada pakem kelompok ini: ambang Doherty: respons optimal di bawah 400 ms. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal documentation) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tentukan batas maksimum item navigasi utama. 2. Tetapkan aturan pemotongan teks atau pengelompokan ke menu lainnya. 3. Pastikan semua item navigasi mendukung navigasi papan ketik. 4. Sinkronkan label navigasi dengan judul halaman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan documentation) dengan bahasan lain di buku ini diambil kasus yang memuat documentation), lalu documentation) dikerjakan mengikuti pakem hukum Hick: keputusan melambat seiring jumlah pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data documentation) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga documentation) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada portal e-dagang, breadcrumb menampilkan Beranda, Elektronik, Audio, lalu Earphone Nirkabel. Latihan: evaluasi sebuah situs dengan menu lebih dari sembilan item dan usulkan pengelompokan ulang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan documentation) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar documentation)") dan subbab berikutnya ("Penerapan documentation) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas algoritma peringkat mesin pencari sisi peladen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar documentation)" sebagai bekal masuk; tanpa bekal itu, documentation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan documentation) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan keterkaitan documentation) dengan bahasan lain di buku ini dengan pakem heuristik pertama Nielsen: visibilitas status sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung kepatuhan aksesibilitas navigasi pada Bab 8 (W3C, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada documentation), kekeliruan khas pembaca adalah tertukar antara documentation) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memakai label navigasi berbeda untuk tujuan halaman yang sama di menu web dan menu seluler.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan documentation) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Pola Formulir Kompleks dan Validasi Bertahap</h3></summary>
+  <p><strong>Catatan:</strong> Mengurangi beban kognitif dan tingkat kesalahan pengguna pada formulir panjang seperti pendaftaran dan pembayaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan documentation) secara tepat dalam rangkaian keterkaitan documentation) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil documentation) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun pola formulir satu kolom, validasi sebaris, dan langkah wizard dengan umpan balik yang konstruktif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan documentation) pada kasus nyata dalam keterkaitan documentation) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pengelompokan kolom logis; penempatan label di atas input; validasi saat kehilangan fokus vs saat kirim; preservasi data saat terjadi kesalahan peladen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: documentation) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — hukum Hick: keputusan melambat seiring jumlah pilihan. Unsur istilah yang menyusunnya (documentation)) diurai lebih dulu, sebab kekeliruan pada keterkaitan documentation) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Validasi sebaris adalah mekanisme umpan balik yang memeriksa nilai kolom tepat setelah pengguna menyelesaikan interaksi pada kolom tersebut tanpa menunggu seluruh formulir dikirim (Pickering, 2019).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada documentation) bertumpu pada pakem kelompok ini: ambang Doherty: respons optimal di bawah 400 ms. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal documentation) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Pecah formulir lebih dari delapan kolom menjadi langkah tematik. 2. Tampilkan indikator progres langkah yang jelas. 3. Gunakan pesan kesalahan yang menyebut kolom, sebab, dan langkah perbaikan. 4. Nonaktifkan pembersihan otomatis input yang sudah benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan documentation) dengan bahasan lain di buku ini diambil kasus yang memuat documentation), lalu documentation) dikerjakan mengikuti pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data documentation) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga documentation) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pesan kesalahan yang baik berbunyi: Nomor ponsel harus diawali 08 dan terdiri dari 10 hingga 13 digit. Latihan: ubah tiga pesan kesalahan generik menjadi pesan perbaikan yang spesifik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan documentation) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme documentation) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model documentation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas konfigurasi keamanan autentikasi backend atau enkripsi basis data.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme documentation) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, documentation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model documentation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan keterkaitan documentation) dengan bahasan lain di buku ini dengan pakem wireframe fidelitas rendah menguji sebelum pengembangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengintegrasikan komponen input dan prop API dari Bab 6 dan Bab 7 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada documentation), kekeliruan khas pembaca adalah tertukar antara documentation) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menampilkan kesalahan hanya melalui warna merah tanpa ikon atau teks penjelas sehingga sulit dipahami pengguna buta warna.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model documentation)</h3></summary>
-
+  <summary><h3>D. Status Kosong, Status Muat, dan Pemulihan Kesalahan</h3></summary>
+  <p><strong>Catatan:</strong> Menangani kondisi tepi antarmuka agar pengguna tidak pernah menemui layar buntu tanpa panduan tindak lanjut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan documentation) secara tepat dalam rangkaian keterkaitan documentation) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan documentation) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan documentation) dengan bahasan lain di buku ini.</p>
-
+  <p>Pembaca mampu mendokumentasikan pola empty state, skeleton loading, dan layar galat sistem yang konsisten.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan documentation) dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model documentation) pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perbedaan kosong awal vs hasil pencarian nihil; skeleton screen vs spinner; tombol muat ulang dan jalur kembali; nada bahasa yang menenangkan dan jujur.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: documentation) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — hukum Hick: keputusan melambat seiring jumlah pilihan. Unsur istilah yang menyusunnya (documentation)) diurai lebih dulu, sebab kekeliruan pada keterkaitan documentation) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Status kosong adalah tampilan antarmuka yang muncul ketika suatu wadah data belum memiliki rekaman untuk ditampilkan dan harus menawarkan tindakan berikutnya yang relevan (Kholmatova, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada documentation) bertumpu pada pakem kelompok ini: lima pengguna cukup menemukan hampir semua masalah usabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal documentation) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Identifikasi seluruh kondisi tepi komponen data. 2. Tetapkan batas waktu tampilan skeleton sebelum menampilkan tombol coba lagi. 3. Sertakan satu tindakan utama pada setiap empty state. 4. Catat kode galat teknis secara halus untuk dukungan pelanggan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan documentation) dengan bahasan lain di buku ini diambil kasus yang memuat documentation), lalu documentation) dikerjakan mengikuti pakem heuristik pertama Nielsen: visibilitas status sistem sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data documentation) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga documentation) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Halaman riwayat pesanan baru menampilkan ilustrasi ringkas, kalimat Belum ada pesanan selesai, dan tombol Jelajahi Produk. Latihan: rancang teks dan tindakan untuk tiga kondisi nihil pada aplikasi keuangan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan documentation) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan documentation) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai documentation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perancangan ilustrasi artistik detail (dibahas di Buku 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan documentation) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, documentation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai documentation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan keterkaitan documentation) dengan bahasan lain di buku ini dengan pakem wireframe fidelitas rendah menguji sebelum pengembangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai documentation)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan documentation) secara tepat dalam rangkaian keterkaitan documentation) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai documentation) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai documentation) dalam keterkaitan documentation) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; kerangka kerja terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti documentation) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: lima pengguna cukup menemukan hampir semua masalah usabilitas. Istilah penyusunnya — documentation) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan documentation) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur documentation) diringkas oleh pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi documentation) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus documentation) dari awal sampai akhir: rumusan soal, penerapan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas pada documentation), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data documentation) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang documentation) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan documentation) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model documentation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model documentation)" sebagai bekal masuk; tanpa bekal itu, documentation) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan documentation) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pendalaman: aplikasi (skala produk)". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem wireframe fidelitas rendah menguji sebelum pengembangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil documentation) sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat keandalan pengujian interaksi pada Bab 13 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada documentation) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan documentation) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem heuristik pertama Nielsen: visibilitas status sistem, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menampilkan layar putih kosong saat API mengembalikan larik data kosong.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pola Tabel Data, Filter, dan Aksi Massal</h3></summary>
+  <p><strong>Catatan:</strong> Menstandarkan penyajian kumpulan data besar untuk dasbor operasional dan alat internal perusahaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan pola pengurutan kolom, filter multi-kriteria, paginasi, dan bilah aksi massal yang efisien.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perataan teks kiri untuk kategori dan kanan untuk angka; penempelan kolom identitas saat gulir horizontal; pemilihan baris dengan kotak centang; umpan balik jumlah baris terpilih.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aksi massal adalah pola operasi yang memungkinkan pengguna menerapkan satu perubahan status atau ekspor ke beberapa baris tabel sekaligus setelah seleksi eksplisit (Pickering, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan kolom wajib tampil dan kolom sekunder tersembunyi. 2. Terapkan filter aktif sebagai chip yang mudah dihapus satuan. 3. Berikan konfirmasi tambahan untuk aksi massal destruktif. 4. Pastikan paginasi menampilkan rentang baris dan total rekaman.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada tabel 1.240 transaksi dengan 25 baris per halaman, terdapat 50 halaman (1240 dibagi 25 sama dengan 49,6 dibulatkan ke atas menjadi 50). Latihan: rancang perilaku bilah aksi massal untuk penghapusan 15 item sekaligus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas optimasi kueri SQL atau indeks basis data untuk paginasi sisi peladen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bahan dokumentasi lintas produk di Bab 11 (Mall, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memungkinkan pengguna menyeleksi semua baris di halaman tanpa kejelasan apakah seleksi berlaku untuk satu halaman atau seluruh 1.240 rekaman.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Pendalaman: aplikasi (skala produk)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi (skala produk); Salah tafsir yang lazim mengenai aplikasi (skala produk); Sejarah singkat pemahaman tentang aplikasi (skala produk); Teknik pengukuran yang terkait dengan aplikasi (skala produk). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: aplikasi (skala produk) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Dokumentasi Sistem Desain yang Hidup dan Dapat Dicari</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merancang arsitektur dokumentasi agar desainer, pengembang, dan penulis konten dapat menemukan pedoman komponen secara cepat tanpa mengandalkan tanya jawab manual.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>A. Anatomi Halaman Dokumentasi Komponen</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan templat halaman seragam agar setiap komponen memiliki kelengkapan informasi yang setara.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian pendalaman: aplikasi (skala produk). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun struktur halaman dokumentasi yang memuat ringkasan, anatomi, varian, pedoman pakai, aksesibilitas, dan tautan kode.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: aplikasi (skala produk)</li>
-    <li>Pokok hubungan dasar aplikasi (skala produk) pada subbab ini</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; kerangka kerja terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Blok ringkasan singkat; pratinjau interaktif; daftar anatomi bernomor; panduan lakukan dan jangan lakukan; catatan perubahan terbaru.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (skala produk) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi (skala produk), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dokumentasi hidup adalah portal rujukan yang tersinkronisasi langsung dengan token dan kode produksi sehingga perubahan teknis tercermin otomatis di halaman panduan (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Terapkan templat Markdown atau MDX baku di seluruh halaman komponen. 2. Wajibkan minimal dua pasangan contoh benar dan salah. 3. Sertakan tautan Figma dan repositori kode di bagian atas. 4. Cantumkan pemilik komponen dan status kematangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem wireframe fidelitas rendah menguji sebelum pengembangan pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Status kematangan dapat dibagi menjadi Eksperimental, Beta, Stabil, dan Dihentikan. Latihan: audit satu halaman dokumentasi internal lalu lengkapi bagian yang hilang dari templat baku.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi (skala produk). Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas konfigurasi infrastruktur peladen hosting situs dokumentasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (skala produk) meletakkan bekal bagi seluruh rangkaian pendalaman: aplikasi (skala produk). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem ambang Doherty: respons optimal di bawah 400 ms; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Storybook pada Bab 9 dengan tata kelola rilis pada Bab 14 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (skala produk) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: aplikasi (skala produk). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum Hick: keputusan melambat seiring jumlah pilihan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis dokumentasi panjang tanpa pratinjau visual atau contoh kode siap salin.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>B. Panduan Konten, Nada Bahasa, dan UX Writing</h3></summary>
+  <p><strong>Catatan:</strong> Menyelaraskan suara merek dan istilah antarmuka agar teks mikro di seluruh produk terasa ditulis oleh satu tim.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian pendalaman: aplikasi (skala produk). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (skala produk) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu merumuskan glosarium antarmuka, aturan kapitalisasi, format tanggal, dan panduan pesan sistem.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (skala produk) dalam pendalaman: aplikasi (skala produk)</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; dimensi hitung terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Prinsip suara merek; penulisan kata kerja aktif pada tombol; konsistensi istilah teknis; aturan lokalisasi mata uang dan bilangan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi (skala produk) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Panduan konten sistem desain adalah himpunan standar bahasa, istilah, dan nada komunikasi antarmuka yang menjamin konsistensi makna lintas fitur (Kholmatova, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: ambang Doherty: respons optimal di bawah 400 ms. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Susun daftar istilah resmi beserta istilah yang dilarang. 2. Tentukan aturan kapitalisasi kalimat untuk judul dan tombol. 3. Buat templat kalimat untuk konfirmasi, peringatan, dan galat. 4. Tinjau ulang istilah setiap kuartal bersama tim produk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem wireframe fidelitas rendah menguji sebelum pengembangan pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh konsistensi: gunakan Simpan perubahan bukan OK pada tombol konfirmasi formulir profil. Latihan: buat glosarium sepuluh istilah antarmuka untuk aplikasi layanan pengiriman.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi (skala produk). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (skala produk)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas strategi penulisan artikel pemasaran atau kampanye media sosial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
+  <p>Bekerja berdampingan dengan pola formulir dan status kosong pada Bab 10 (W3C, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (skala produk) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: aplikasi (skala produk). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ambang Doherty: respons optimal di bawah 400 ms, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membiarkan tim berbeda memakai istilah Masuk, Log in, dan Sign in di layar yang saling terhubung.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>C. Arsitektur Informasi dan Pencarian Portal Dokumentasi</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan pengguna dokumentasi menemukan jawaban dalam hitungan detik meskipun katalog komponen mencapai ratusan item.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian pendalaman: aplikasi (skala produk). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (skala produk) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merancang taksonomi menu, alias pencarian, dan navigasi silang pada situs dokumentasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (skala produk) dalam pendalaman: aplikasi (skala produk)</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; kerangka kerja terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pengelompokan berbasis tugas vs berbasis komponen; indeks kata kunci sinonim; penandaan versi aktif; navigasi cepat lewat pintasan papan ketik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (skala produk) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — wireframe fidelitas rendah menguji sebelum pengembangan. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi (skala produk) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Alias pencarian adalah kata kunci alternatif yang dipetakan ke satu nama komponen resmi agar pengguna tetap menemukan hasil yang tepat walau memakai istilah berbeda (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (skala produk) bertumpu pada pakem kelompok ini: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (skala produk) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Catat kueri pencarian tanpa hasil dari analitik bulanan. 2. Tambahkan sinonim populer ke metadata komponen. 3. Pisahkan kategori Fondasi, Komponen, Pola, dan Konten. 4. Tampilkan tautan komponen terkait di akhir setiap halaman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi (skala produk) diambil kasus yang memuat aplikasi (skala produk), lalu aplikasi (skala produk) dikerjakan mengikuti pakem heuristik pertama Nielsen: visibilitas status sistem sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (skala produk) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (skala produk) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Komponen Snackbar diberi alias toast, notifikasi singkat, dan pemberitahuan bawah. Latihan: susun daftar alias untuk lima komponen inti di tim Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi (skala produk). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (skala produk)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas algoritma pengindeksan mesin pencari komersial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi (skala produk) dengan pakem hukum Hick: keputusan melambat seiring jumlah pilihan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi (skala produk)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian pendalaman: aplikasi (skala produk). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (skala produk) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (skala produk) dalam pendalaman: aplikasi (skala produk)</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; dimensi hitung terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: lima pengguna cukup menemukan hampir semua masalah usabilitas. Istilah penyusunnya — aplikasi (skala produk) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi (skala produk). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem ambang Doherty: respons optimal di bawah 400 ms pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi (skala produk). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (skala produk)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem heuristik pertama Nielsen: visibilitas status sistem; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
+  <p>Mendukung metrik efektivitas adopsi sistem pada Bab 16 (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (skala produk) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: aplikasi (skala produk). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem wireframe fidelitas rendah menguji sebelum pengembangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengurutkan dokumentasi berdasarkan struktur folder kode internal yang tidak dipahami desainer.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>D. Dokumentasi Desain di Figma dan Sinkronisasi Handoff</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga agar perpustakaan Figma selaras dengan panduan portal dan tidak menimbulkan ambiguitas saat serah terima.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian pendalaman: aplikasi (skala produk). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (skala produk) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menata struktur halaman Figma, properti komponen, dan deskripsi pemakaian untuk kolaborasi desain ke kode.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (skala produk) dalam pendalaman: aplikasi (skala produk)</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Konvensi penamaan lapisan; pemetaan nama variabel ke token; catatan perilaku responsif; tautan langsung ke halaman dokumentasi web.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: wireframe fidelitas rendah menguji sebelum pengembangan. Istilah penyusunnya — aplikasi (skala produk) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi (skala produk). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Handoff berbasis sistem adalah proses serah terima desain di mana pengembang membaca nama komponen dan token resmi alih-alih menyalin nilai piksel dan warna secara manual (Frost, 2016).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Samakan nama komponen Figma dengan nama ekspor kode secara persis. 2. Isi kolom deskripsi komponen Figma dengan ringkasan fungsi dan tautan portal. 3. Gunakan tanda visual untuk komponen yang sudah usang. 4. Jadwalkan audit paritas Figma dan kode setiap rilis minor.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi (skala produk) yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem ambang Doherty: respons optimal di bawah 400 ms diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tombol utama memakai nama Button dengan varian primary dan ukuran medium di kedua alat. Latihan: periksa satu berkas Figma proyek lalu tandai tiga ketidaksesuaian nama prop terhadap kode.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi (skala produk). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (skala produk)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik ilustrasi vektor atau manipulasi foto di Figma (dibahas di Buku 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem heuristik pertama Nielsen: visibilitas status sistem dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan prop API pada Bab 7 dengan tata kelola pembaruan di Bab 15 (Mall, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan catatan teks bebas di samping kanvas Figma yang segera usang saat komponen diperbarui.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Pemeliharaan dan Audit Dokumentasi</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah pembusukan dokumentasi dengan siklus peninjauan terjadwal dan metrik kesegaran halaman.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian pendalaman: aplikasi (skala produk). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun daftar periksa audit triwulanan dan indikator kesehatan dokumentasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (skala produk) dalam pendalaman: aplikasi (skala produk)</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; dimensi hitung terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Deteksi tautan rusak; pencocokan tanggal pembaruan terakhir; penghapusan cuplikan kode usang; mekanisme umpan balik pembaca di setiap halaman.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (skala produk) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — lima pengguna cukup menemukan hampir semua masalah usabilitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (skala produk) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi (skala produk), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kesegaran dokumentasi adalah tingkat kesesuaian antara panduan tertulis, aset desain aktif, dan implementasi kode di versi produksi terkini (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (skala produk) bertumpu pada pakem kelompok ini: ambang Doherty: respons optimal di bawah 400 ms. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (skala produk) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tampilkan tanggal tinjauan terakhir pada footer setiap halaman. 2. Jalankan pemeriksaan tautan mati secara otomatis di pipeline CI. 3. Beri formulir umpan balik singkat apakah halaman membantu. 4. Arsipkan komponen dihentikan dengan panduan migrasi yang jelas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi (skala produk) diambil kasus yang memuat aplikasi (skala produk), lalu aplikasi (skala produk) dikerjakan mengikuti pakem heuristik pertama Nielsen: visibilitas status sistem sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (skala produk) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (skala produk) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika 18 dari 24 halaman komponen telah diperbarui dalam 90 hari terakhir, skor kesegaran dokumentasi adalah 75 persen. Latihan: buat jadwal tinjauan rotasi empat pekan untuk 40 halaman dokumentasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi (skala produk). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kebijakan retensi arsip hukum perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: aplikasi (skala produk) untuk dipakai pada bab berikutnya, "Model teoretis untuk aplikasi (skala produk)". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi (skala produk) dengan pakem wireframe fidelitas rendah menguji sebelum pengembangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi fondasi operasional bagi tata kelola kontribusi di Bab 15 (Kholmatova, 2017).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis dokumentasi sekali saat peluncuran awal lalu membiarkannya tidak tersentuh selama lebih dari satu tahun.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Model teoretis untuk aplikasi (skala produk)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian aplikasi (skala produk) dan kedudukannya dalam bab ini; Mekanisme aplikasi (skala produk) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi (skala produk); Penerapan aplikasi (skala produk) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk aplikasi (skala produk) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Lokalisasi, Internasionalisasi, dan Kesiapan Multi-Platform</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memastikan komponen dan token sistem desain tetap rapi ketika produk berkembang ke berbagai bahasa, arah penulisan, perangkat, dan ukuran layar.</p>
   <details>
-  <summary><h3>A. Pengertian aplikasi (skala produk) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Desain Komponen Tahan Ekspansi Teks Bahasa</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari pemotongan teks atau kerusakan tata letak saat label antarmuka diterjemahkan antarbahasa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian model teoretis untuk aplikasi (skala produk). Pada akhir subbab, pembaca sanggup membedakan aplikasi (skala produk) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi (skala produk).</p>
-
+  <p>Pembaca mampu merancang wadah tombol, tab, dan kartu yang fleksibel terhadap variasi panjang string terjemahan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (skala produk) dalam model teoretis untuk aplikasi (skala produk)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; dimensi hitung terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Rasio ekspansi teks Inggris ke Indonesia dan Jerman; larangan lebar tetap kaku pada tombol; aturan pemenggalan baris dan tooltip; pengujian pseudo-localization.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (skala produk) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi (skala produk), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ekspansi teks adalah pertambahan panjang karakter dan lebar visual ketika sebuah pesan antarmuka diterjemahkan dari bahasa sumber ke bahasa sasaran (W3C, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Gunakan lebar minimum alih-alih lebar tetap pada tombol dan lencana. 2. Uji komponen dengan string buatan sepanjang 35 persen lebih panjang. 3. Pastikan tinggi baris kartu menyesuaikan otomatis bila teks menjadi dua baris. 4. Hindari menggabungkan teks dinamis ke dalam gambar statis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem wireframe fidelitas rendah menguji sebelum pengembangan pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Kata Inggris Save (4 huruf) menjadi Simpan (6 huruf) dan pada bahasa Jerman menjadi Speichern (9 huruf), yaitu ekspansi 125 persen dibanding Inggris. Latihan: uji satu kartu produk dengan label bahasa Indonesia yang 40 persen lebih panjang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (skala produk). Ruang subbab berikutnya ("Mekanisme aplikasi (skala produk) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas proses penerjemahan dokumen hukum atau alur kerja penerjemah profesional.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (skala produk) meletakkan bekal bagi seluruh rangkaian model teoretis untuk aplikasi (skala produk). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (skala produk) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem ambang Doherty: respons optimal di bawah 400 ms; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme aplikasi (skala produk) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian model teoretis untuk aplikasi (skala produk). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (skala produk) langkah demi langkah dalam model teoretis untuk aplikasi (skala produk)</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: lima pengguna cukup menemukan hampir semua masalah usabilitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (skala produk) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi (skala produk), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem ambang Doherty: respons optimal di bawah 400 ms pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi (skala produk). Ruang subbab sebelumnya ("Pengertian aplikasi (skala produk) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (skala produk) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem hukum Hick: keputusan melambat seiring jumlah pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat arsitektur komponen fleksibel dari Bab 6 (Pickering, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (skala produk) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi (skala produk). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem wireframe fidelitas rendah menguji sebelum pengembangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasang lebar tombol tepat seukuran teks Inggris sehingga terpotong dengan elipsis saat dilokalkan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>B. Dukungan Arah Penulisan Kiri-ke-Kanan dan Kanan-ke-Kiri</h3></summary>
+  <p><strong>Catatan:</strong> Menyiapkan properti logis CSS dan pembalikan ikon arah agar sistem siap mendukung bahasa Arab atau Ibrani.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian model teoretis untuk aplikasi (skala produk). Pada akhir subbab, pembaca sanggup membedakan aplikasi (skala produk) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi (skala produk).</p>
-
+  <p>Pembaca mampu mengganti properti fisik kiri dan kanan dengan properti logis awal dan akhir di seluruh token spasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk aplikasi (skala produk)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (skala produk) pada subbab ini</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; kerangka kerja terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Properti logis start dan end; daftar ikon yang wajib dibalik vs tidak boleh dibalik; perataan teks dinamis; pengujian atribut dir rtl.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (skala produk) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — ambang Doherty: respons optimal di bawah 400 ms. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (skala produk) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi (skala produk), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Properti logis tata letak adalah pendefinisian margin, padding, dan batas yang mengikuti arah aliran teks dokumen bukan sisi fisik layar (W3C, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (skala produk) bertumpu pada pakem kelompok ini: wireframe fidelitas rendah menguji sebelum pengembangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (skala produk) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Ganti padding-left dan margin-right dengan padding-inline-start dan margin-inline-end. 2. Tandai ikon panah navigasi sebagai ikon yang dicerminkan pada mode RTL. 3. Pertahankan ikon jam, tanda centang, dan logo merek tanpa dicerminkan. 4. Jalankan tangkapan layar otomatis pada mode LTR dan RTL.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi (skala produk) diambil kasus yang memuat aplikasi (skala produk), lalu aplikasi (skala produk) dikerjakan mengikuti pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (skala produk) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (skala produk) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada tombol lanjut dengan ikon panah kanan di mode LTR, ikon berpindah ke kiri teks dan menghadap ke kiri saat mode RTL aktif. Latihan: petakan delapan properti CSS fisik menjadi padanan logisnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi (skala produk). Ruang subbab sebelumnya ("Mekanisme aplikasi (skala produk) langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi (skala produk) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kaidah kaligrafi atau tipografi tradisional aksara Arab (dibahas di Buku 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (skala produk) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (skala produk) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi (skala produk) dengan pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan aplikasi (skala produk) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian model teoretis untuk aplikasi (skala produk). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (skala produk) pada kasus nyata dalam model teoretis untuk aplikasi (skala produk)</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (skala produk), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: wireframe fidelitas rendah menguji sebelum pengembangan. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi (skala produk) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (skala produk).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (skala produk), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi (skala produk) yang memuat aplikasi (skala produk): diketahui dan ditanyakan ditulis lebih dulu, pakem hukum Hick: keputusan melambat seiring jumlah pilihan diterapkan pada aplikasi (skala produk) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (skala produk) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (skala produk), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi (skala produk). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (skala produk)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem ambang Doherty: respons optimal di bawah 400 ms dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terhubung langsung dengan token spasi dan distribusi CSS pada Bab 4 dan Bab 5 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (skala produk) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (heuristik pertama Nielsen: visibilitas status sistem); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencerminkan ikon pemutar video atau grafik deret waktu padahal urutan kronologis internasional tidak selalu dibalik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>C. Format Lokal Bilangan, Mata Uang, dan Tanggal</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga kejelasan informasi transaksi pada produk regional dengan pemisah ribuan, simbol mata uang, dan kalender lokal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian model teoretis untuk aplikasi (skala produk). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (skala produk) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun aturan pemformatan data lokal di tingkat komponen input dan tampilan tabel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (skala produk) dalam model teoretis untuk aplikasi (skala produk)</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; kerangka kerja terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pemisah desimal koma vs titik; penulisan Rupiah tanpa desimal berlebih; format tanggal ambigu seperti 03/04/2026; dukungan zona waktu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: hukum Hick: keputusan melambat seiring jumlah pilihan. Unsur istilah yang menyusunnya (aplikasi (skala produk)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi (skala produk) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pemformatan lokal adalah penyesuaian representasi visual angka, mata uang, dan waktu berdasarkan konvensi wilayah pengguna tanpa mengubah nilai data mentah (Kholmatova, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Simpan angka dan waktu dalam format standar netral di lapisan data. 2. Gunakan nama bulan singkat seperti 23 Des 2026 alih-alih angka ambigu. 3. Terapkan rata kanan dan angka tabular pada kolom mata uang. 4. Cantumkan zona waktu eksplisit untuk jadwal lintas wilayah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem heuristik pertama Nielsen: visibilitas status sistem pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Nilai transaksi seratus lima puluh ribu rupiah ditampilkan sebagai Rp150.000 pada lokal Indonesia dengan pemisah ribuan titik. Latihan: standarkan format tampilan tiga metrik harga, diskon persen, dan tanggal jatuh tempo.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aplikasi (skala produk) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi (skala produk) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perhitungan kurs valuta asing atau regulasi perpajakan lintas negara.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (skala produk) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi pola tabel data pada Bab 10 (Frost, 2016).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menampilkan format tanggal bulan-hari-tahun AS kepada pengguna Indonesia sehingga tanggal 04/07 disalahartikan sebagai 4 Juli.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>D. Paritas Komponen di Web, Android, iOS, dan Mobile Web</h3></summary>
+  <p><strong>Catatan:</strong> Menyeimbangkan konsistensi merek dengan kenyamanan kebiasaan sistem operasi masing-masing platform.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian model teoretis untuk aplikasi (skala produk). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (skala produk) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memutuskan bagian mana yang harus identik lintas platform dan bagian mana yang boleh mengikuti pola bawaan OS.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (skala produk) dalam model teoretis untuk aplikasi (skala produk)</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Identitas bersama pada warna dan tipografi; pola bawaan OS untuk pemilih tanggal dan sheet bawah; perbedaan ukuran target sentuh; tata kelola rilis multi-platform.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — aplikasi (skala produk) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi (skala produk). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Paritas konseptual adalah keselarasan tujuan, terminologi, dan token desain lintas platform tanpa memaksa tiruan visual mentah yang melanggar konvensi OS (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: lima pengguna cukup menemukan hampir semua masalah usabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Samakan nama token semantik di web, Android, dan iOS. 2. Hormati pola navigasi kembali bawaan Android dan gestur geser iOS. 3. Dokumentasikan perbedaan perilaku yang disengaja pada halaman komponen. 4. Jaga ukuran target sentuh minimal 44 hingga 48 piksel logis di perangkat seluler.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Komponen Date Picker dapat memakai dialog kalender native di Android dan roda gulir atau kalender ringkas di iOS sementara token warna aktif tetap sama. Latihan: pilih lima komponen dan tentukan mana yang wajib seragam penuh dan mana yang adaptif OS.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi (skala produk). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (skala produk)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas tutorial sintaks Flutter, SwiftUI, atau Kotlin.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (skala produk)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem wireframe fidelitas rendah menguji sebelum pengembangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
+  <p>Melanjutkan strategi distribusi token multi-platform pada Bab 5 (Frost, 2016).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa tombol dan dialog bergaya iOS tampil identik di Android sehingga pengguna merasa asing saat berinteraksi.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi (skala produk)</h3></summary>
-
+  <summary><h3>E. Adaptasi Responsif untuk Layar Lebar, Tablet, dan Ponsel</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan titik henti dan perilaku adaptasi komponen dari layar ponsel sempit hingga monitor lebar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (skala produk) secara tepat dalam rangkaian model teoretis untuk aplikasi (skala produk). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (skala produk) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merancang matriks responsif untuk grid, tipografi fluida, dan perubahan varian komponen berdasarkan ruang tersedia.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (skala produk) dalam model teoretis untuk aplikasi (skala produk)</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; kerangka kerja terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Titik henti standar; container queries vs media queries; konversi tabel menjadi kartu di layar kecil; skala tipografi antarukuran layar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (skala produk) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — aplikasi (skala produk) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi (skala produk). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Adaptasi komponen berbasis wadah adalah kemampuan komponen mengubah tata letaknya sesuai lebar wadah induk tempat komponen dipasang, bukan semata lebar jendela peramban (Frost, 2016).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (skala produk) diringkas oleh pakem kelompok berikut: ambang Doherty: respons optimal di bawah 400 ms. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (skala produk) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Rancang tampilan mulai dari layar ponsel terkecil lalu tingkatkan bertahap. 2. Tetapkan aturan perubahan jumlah kolom grid pada tiap titik henti. 3. Pastikan komponen di dalam panel samping tetap terbaca pada lebar 320 piksel. 4. Uji transisi orientasi potret dan lanskap pada tablet.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (skala produk) dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada aplikasi (skala produk), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (skala produk) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (skala produk) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Grid empat kolom pada desktop 1440 piksel berubah menjadi dua kolom pada tablet 768 piksel dan satu kolom penuh pada ponsel 360 piksel. Latihan: buat matriks responsif untuk komponen kartu katalog.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi (skala produk). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas optimasi gambar jaringan CDN atau kompresi aset video.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi (skala produk)" sebagai bekal masuk; tanpa bekal itu, aplikasi (skala produk) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk aplikasi (skala produk) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek)". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem wireframe fidelitas rendah menguji sebelum pengembangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (skala produk) sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan sistem grid token pada Bab 4 dengan pengujian visual di Bab 13 (W3C, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyembunyikan fitur penting secara sepihak di tampilan ponsel tanpa menyediakan akses alternatif.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian aplikasi di industri (Tokopedia, Gojek) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek); Mekanisme aplikasi di industri (Tokopedia, Gojek) langkah demi langkah; Sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia, Gojek). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Pengujian Visual, Interaksi, dan Kualitas Komponen</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memastikan setiap pembaruan token atau komponen tidak merusak ratusan layar produk yang sudah berjalan melalui strategi pengujian berlapis.</p>
   <details>
-  <summary><h3>A. Pengertian aplikasi di industri (Tokopedia, Gojek) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pengujian Regresi Visual Otomatis</h3></summary>
+  <p><strong>Catatan:</strong> Mendeteksi pergeseran piksel, perubahan warna, dan pemotongan teks yang luput dari pengujian unit fungsional.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (Tokopedia dari gojek) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek).</p>
-
+  <p>Pembaca mampu merancang alur tangkapan layar perbandingan sebelum dan sesudah perubahan kode komponen.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi di industri (Tokopedia dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; kerangka kerja terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Baseline tangkapan layar; ambang toleransi perbedaan piksel; peninjauan diff oleh desainer dan pengembang; stabilisasi animasi saat perekaman.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (Tokopedia, Gojek) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — ambang Doherty: respons optimal di bawah 400 ms. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (Tokopedia; gojek) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengujian regresi visual adalah perbandingan otomatis citra hasil render komponen baru terhadap citra acuan stabil untuk menemukan perubahan tampilan yang tidak disengaja (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (Tokopedia, Gojek) bertumpu pada pakem kelompok ini: heuristik pertama Nielsen: visibilitas status sistem. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (Tokopedia, Gojek) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Bekukan animasi dan waktu sistem saat tangkapan layar diambil. 2. Rekam setiap varian utama termasuk kondisi kesalahan dan mode gelap. 3. Wajibkan persetujuan manusia sebelum memperbarui baseline yang berubah. 4. Integrasikan pemeriksaan ini pada setiap permintaan penggabungan kode.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek) diambil kasus yang memuat aplikasi di industri (Tokopedia, lalu aplikasi di industri (Tokopedia, Gojek) dikerjakan mengikuti pakem hukum Hick: keputusan melambat seiring jumlah pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (Tokopedia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (Tokopedia, Gojek) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika satu perubahan token jarak memicu diff pada 14 dari 120 cerita komponen, tim harus memverifikasi apakah ke-14 perubahan itu disengaja sebelum digabung. Latihan: buat daftar 6 kondisi tombol yang wajib masuk baseline visual.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas detail instalasi server CI atau pengaturan kontainer Docker.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri (Tokopedia, Gojek) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek) dengan pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (Tokopedia dari gojek) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok hubungan dasar aplikasi di industri (Tokopedia pada subbab ini</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; dimensi hitung terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri (Tokopedia, Gojek), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: hukum Hick: keputusan melambat seiring jumlah pilihan. Unsur istilah yang menyusunnya (aplikasi di industri (Tokopedia; gojek)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri (Tokopedia, Gojek).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri (Tokopedia, Gojek), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek) yang memuat aplikasi di industri (Tokopedia: diketahui dan ditanyakan ditulis lebih dulu, pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas diterapkan pada aplikasi di industri (Tokopedia, Gojek) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri (Tokopedia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri (Tokopedia, Gojek), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi di industri (Tokopedia, Gojek) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi di industri (Tokopedia, Gojek) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di industri (Tokopedia, Gojek) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi di industri (Tokopedia, Gojek) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem wireframe fidelitas rendah menguji sebelum pengembangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memanfaatkan katalog cerita terisolasi Storybook dari Bab 9 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri (Tokopedia, Gojek) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (heuristik pertama Nielsen: visibilitas status sistem); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyetujui semua perubahan baseline secara massal tanpa meninjau satu per satu tangkapan layar yang bergeser.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme aplikasi di industri (Tokopedia, Gojek) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Pengujian Interaksi dan Perilaku Papan Ketik</h3></summary>
+  <p><strong>Catatan:</strong> Memvalidasi alur klik, fokus tab, pintasan Escape, dan pembaruan status dinamis komponen secara terotomasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri (Tokopedia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyusun skenario pengujian interaksi untuk komponen interaktif seperti modal, menu turun, dan tab.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi di industri (Tokopedia dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok gojek) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; kerangka kerja terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Urutan fokus logis; perangkap fokus dalam dialog; pemulihan fokus ke pemicu saat dialog ditutup; navigasi tombol panah pada daftar pilihan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (Tokopedia, Gojek) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: ambang Doherty: respons optimal di bawah 400 ms. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (Tokopedia; gojek) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengujian interaksi adalah simulasi langkah pengguna nyata terhadap komponen untuk memastikan perubahan status DOM dan fokus sesuai spesifikasi perilaku (Pickering, 2019).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (Tokopedia, Gojek) diringkas oleh pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (Tokopedia, Gojek) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis daftar peristiwa input yang harus didukung komponen. 2. Verifikasi nilai atribut ARIA berubah seiring status aktif atau terbuka. 3. Pastikan tombol Escape menutup lapisan melayang dan mengembalikan fokus. 4. Uji skenario ketukan ganda agar tidak memicu pengiriman ganda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (Tokopedia dari awal sampai akhir: rumusan soal, penerapan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas pada aplikasi di industri (Tokopedia, Gojek), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (Tokopedia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (Tokopedia, Gojek) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Saat pengguna menekan Tab tiga kali di dalam modal konfirmasi, fokus berputar dari tombol Batal ke tombol Hapus lalu kembali ke ikon Tutup tanpa keluar ke latar belakang. Latihan: susun 5 skenario uji untuk komponen akordeon.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penulisan kode tes end-to-end backend atau pengujian beban API.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia, Gojek)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (Tokopedia, Gojek) sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi kepatuhan aksesibilitas WCAG pada Bab 8 (W3C, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri (Tokopedia, Gojek) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum Hick: keputusan melambat seiring jumlah pilihan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menguji komponen hanya dengan klik tetikus sehingga jebakan papan ketik baru terdeteksi oleh pengguna akhir.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia, Gojek)</h3></summary>
-
+  <summary><h3>C. Audit Aksesibilitas Otomatis vs Manual</h3></summary>
+  <p><strong>Catatan:</strong> Memahami batas pemeriksaan mesin agar tim tetap menjalankan evaluasi pembaca layar dan kontras nyata.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (Tokopedia dari gojek) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek).</p>
-
+  <p>Pembaca mampu menggabungkan pemindaian otomatis untuk masalah struktural dengan daftar periksa manual untuk kualitas pengalaman.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; dimensi hitung terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Jenis galat yang tertangkap mesin seperti label kosong dan kontras rendah; masalah yang butuh manusia seperti kejelasan teks alternatif; frekuensi audit rilis.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (Tokopedia, Gojek) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: wireframe fidelitas rendah menguji sebelum pengembangan. Istilah penyusunnya — aplikasi di industri (Tokopedia; gojek) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Audit hibrida aksesibilitas adalah pendekatan pengujian gabungan yang memakai alat otomatis sebagai gerbang awal lalu evaluasi manusia untuk menilai konteks makna dan alur kerja (W3C, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (Tokopedia, Gojek) diringkas oleh pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (Tokopedia, Gojek) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Jalankan pemeriksa otomatis pada setiap cerita komponen di pipeline. 2. Tolak penggabungan kode jika muncul pelanggaran tingkat kritis. 3. Lakukan uji pembaca layar manual pada setiap komponen baru atau perombakan besar. 4. Catat temuan manual dalam tiket perbaikan dengan prioritas jelas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (Tokopedia dari awal sampai akhir: rumusan soal, penerapan pakem ambang Doherty: respons optimal di bawah 400 ms pada aplikasi di industri (Tokopedia, Gojek), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (Tokopedia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (Tokopedia, Gojek) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pemeriksa otomatis mampu memastikan gambar memiliki atribut alt, tetapi hanya peninjau manusia yang tahu apakah alt berbunyi gambar123 cukup bermakna atau tidak. Latihan: pilah delapan kriteria aksesibilitas ke kelompok otomatis atau manual.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek). Ruang subbab sebelumnya ("Mekanisme aplikasi di industri (Tokopedia, Gojek) langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik pengujian penetrasi keamanan aplikasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di industri (Tokopedia, Gojek) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi di industri (Tokopedia, Gojek)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem hukum Hick: keputusan melambat seiring jumlah pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (Tokopedia, Gojek) sebagai bahan mentahnya.</p>
-
+  <p>Membangun di atas fondasi WCAG 2.2 pada Bab 8 (Pickering, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim sistem desain sepenuhnya aksesibel hanya karena alat otomatis menunjukkan nol peringatan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi di industri (Tokopedia, Gojek)</h3></summary>
-
+  <summary><h3>D. Pengujian Kinerja Render dan Ukuran Bundel</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga agar adopsi pustaka komponen tidak memperlambat waktu muat halaman produk pengguna.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri (Tokopedia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menetapkan anggaran ukuran bundel per komponen dan strategi tree-shaking pada paket desain.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di industri (Tokopedia dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; dimensi hitung terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Impor terpisah per komponen; pemantauan ukuran terkompresi; deteksi ketergantungan berat yang tidak perlu; dampak ulang render berlebih.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (Tokopedia, Gojek) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — PSSUQ mengukur kepuasan pasca pengujian usabilitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (Tokopedia; gojek) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Anggaran bundel komponen adalah batas maksimum ukuran kode JavaScript dan CSS terkompresi yang diizinkan untuk satu komponen atau keseluruhan paket sistem desain (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (Tokopedia, Gojek) bertumpu pada pakem kelompok ini: wireframe fidelitas rendah menguji sebelum pengembangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (Tokopedia, Gojek) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Ukur ukuran paket sebelum dan sesudah menambah ketergantungan pihak ketiga. 2. Pastikan ekspor modul mendukung tree-shaking sehingga komponen tak terpakai tidak ikut dimuat. 3. Hindari membundel seluruh pustaka ikon ke dalam satu impor utama. 4. Tampilkan peringatan CI jika ukuran melonjak melewati ambang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek) diambil kasus yang memuat aplikasi di industri (Tokopedia, lalu aplikasi di industri (Tokopedia, Gojek) dikerjakan mengikuti pakem lima pengguna cukup menemukan hampir semua masalah usabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (Tokopedia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (Tokopedia, Gojek) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika anggaran paket inti adalah 40 kilobyte terkompresi dan penambahan komponen grafik menaikkan ukuran menjadi 68 kilobyte, pisahkan komponen grafik ke paket opsional tersendiri. Latihan: identifikasi tiga ketergantungan yang layak dipisahkan dari paket inti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas konfigurasi CDN jaringan global atau penyetelan mesin basis data.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia, Gojek)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek) untuk dipakai pada bab berikutnya, "Pendalaman: aplikasi di industri (Tokopedia, Gojek)". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi di industri (Tokopedia, Gojek) dengan pakem heuristik pertama Nielsen: visibilitas status sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung keandalan distribusi token dan komponen pada Bab 5 dan Bab 14 (Frost, 2016).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengimpor satu komponen tombol tetapi ikut memuat pustaka tanggal dan pembuat grafik di halaman utama.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Kriteria Kesiapan Rilis Komponen (Definition of Done)</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan standar kualitas desain, kode, aksesibilitas, dokumentasi, dan pengujian dalam satu gerbang rilis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun daftar periksa Definition of Done yang dapat diaudit sebelum komponen berstatus stabil.</p>
+  <h4>Poin bahasan</h4>
+  <p>Daftar periksa lintas disiplin; penanggung jawab tanda tangan; pelacakan utang desain; pengecualian darurat dengan tenggat perbaikan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Definition of Done komponen adalah kesepakatan tertulis mengenai seluruh syarat kualitas yang wajib dipenuhi sebelum sebuah komponen boleh dipakai luas di produk produksi (Kholmatova, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Verifikasi paritas visual Figma dan Storybook selesai. 2. Pastikan pengujian visual, interaksi, dan aksesibilitas lulus. 3. Lengkapi halaman dokumentasi dan contoh lakukan serta jangan lakukan. 4. Tetapkan nomor versi SemVer dan catatan rilis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah komponen baru yang lulus 8 dari 10 syarat tetap berstatus Beta hingga dua syarat tersisa dipenuhi penuh. Latihan: adaptasi daftar periksa 10 poin untuk kondisi tim produk berukuran kecil.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas manajemen rilis infrastruktur peladen backend.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penghubung langsung menuju Bab 14 mengenai versioning dan migrasi (Mall, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menandai komponen sebagai Stabil padahal dokumentasi pemakaian dan panduan aksesibilitasnya belum ditulis.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Pendalaman: aplikasi di industri (Tokopedia, Gojek)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian aplikasi di industri (Tokopedia, Gojek) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek); Penerapan aplikasi di industri (Tokopedia, Gojek) pada kasus nyata; Sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia, Gojek). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: aplikasi di industri (Tokopedia, Gojek) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Versioning, SemVer, Changelog, dan Strategi Migrasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara merilis pembaruan sistem desain secara aman tanpa mematahkan puluhan aplikasi konsumen yang memiliki jadwal rilis berbeda.</p>
   <details>
-  <summary><h3>A. Pengertian aplikasi di industri (Tokopedia, Gojek) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Penerapan Semantic Versioning pada Sistem Desain</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan nomor versi yang bermakna untuk mengomunikasikan skala dampak setiap perubahan kepada tim konsumen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian pendalaman: aplikasi di industri (Tokopedia, Gojek). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (Tokopedia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengklasifikasikan perubahan token dan komponen ke dalam rilis patch, minor, atau major.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi di industri (Tokopedia dalam pendalaman: aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; kerangka kerja terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Aturan MAJOR.MINOR.PATCH; perbedaan perubahan visual halus vs perubahan API yang memutus; penomoran rilis pra-stabil seperti beta dan rc.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (Tokopedia, Gojek) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: ambang Doherty: respons optimal di bawah 400 ms. Unsur istilah yang menyusunnya (aplikasi di industri (Tokopedia; gojek)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi di industri (Tokopedia, Gojek) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Semantic Versioning adalah konvensi tiga angka versi di mana patch memperbaiki galat tanpa ubah API, minor menambah fitur kompatibel mundur, dan major memuat perubahan yang memutus kompatibilitas (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (Tokopedia, Gojek) diringkas oleh pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (Tokopedia, Gojek) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Kaji apakah konsumen harus mengubah kode saat memperbarui versi. 2. Naikkan angka patch untuk perbaikan kontras kecil atau bug interaksi. 3. Naikkan angka minor untuk varian atau komponen baru yang opsional. 4. Naikkan angka major bila menghapus prop atau mengganti perilaku inti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (Tokopedia dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada aplikasi di industri (Tokopedia, Gojek), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (Tokopedia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (Tokopedia, Gojek) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Mengubah nama prop tombol dari isDisabled menjadi disabled wajib menjadi rilis major seperti 3.0.0 karena kode lama akan gagal. Latihan: tentukan jenis kenaikan versi untuk enam skenario perubahan token dan komponen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi di industri (Tokopedia, Gojek). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur manajemen paket bahasa pemrograman tertentu secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri (Tokopedia, Gojek) meletakkan bekal bagi seluruh rangkaian pendalaman: aplikasi di industri (Tokopedia, Gojek). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem wireframe fidelitas rendah menguji sebelum pengembangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (Tokopedia, Gojek) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian pendalaman: aplikasi di industri (Tokopedia, Gojek). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (Tokopedia dari gojek) dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi di industri (Tokopedia, Gojek).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok hubungan dasar aplikasi di industri (Tokopedia pada subbab ini</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; dimensi hitung terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri (Tokopedia, Gojek), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: lima pengguna cukup menemukan hampir semua masalah usabilitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (Tokopedia; gojek) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi di industri (Tokopedia, Gojek), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri (Tokopedia, Gojek).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri (Tokopedia, Gojek), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi di industri (Tokopedia, Gojek) yang memuat aplikasi di industri (Tokopedia: diketahui dan ditanyakan ditulis lebih dulu, pakem wireframe fidelitas rendah menguji sebelum pengembangan diterapkan pada aplikasi di industri (Tokopedia, Gojek) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri (Tokopedia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri (Tokopedia, Gojek), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi di industri (Tokopedia, Gojek) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi di industri (Tokopedia, Gojek) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi di industri (Tokopedia, Gojek) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di industri (Tokopedia, Gojek) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi di industri (Tokopedia, Gojek) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem hukum Hick: keputusan melambat seiring jumlah pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan prop API pada Bab 7 dengan komunikasi rilis pada Bab 14 subbab B (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri (Tokopedia, Gojek) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (heuristik pertama Nielsen: visibilitas status sistem); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyelipkan perubahan visual besar atau penghapusan prop ke dalam rilis patch sehingga mengejutkan tim produk.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan aplikasi di industri (Tokopedia, Gojek) pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Menulis Changelog dan Catatan Rilis yang Jelas</h3></summary>
+  <p><strong>Catatan:</strong> Menyampaikan apa yang berubah, mengapa berubah, dan tindakan yang diperlukan konsumen dalam format yang mudah dipindai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian pendalaman: aplikasi di industri (Tokopedia, Gojek). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (Tokopedia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun catatan rilis dwiperspektif untuk desainer sekaligus pengembang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi di industri (Tokopedia dalam pendalaman: aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok gojek) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; kerangka kerja terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pengelompokan Ditambahkan, Diubah, Dihentikan, dan Diperbaiki; tautan pratinjau visual; estimasi usaha migrasi; saluran pengumuman internal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (Tokopedia, Gojek) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — PSSUQ mengukur kepuasan pasca pengujian usabilitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (Tokopedia; gojek) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi di industri (Tokopedia, Gojek), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Changelog sistem desain adalah catatan kronologis perubahan tiap versi yang menyoroti dampak produk, alasan desain, dan panduan penyesuaian bagi tim pengguna (Kholmatova, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (Tokopedia, Gojek) bertumpu pada pakem kelompok ini: wireframe fidelitas rendah menguji sebelum pengembangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (Tokopedia, Gojek) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tulis ringkasan dampak dalam satu kalimat pembuka. 2. Pisahkan perubahan token, komponen, dan dokumentasi. 3. Sertakan contoh perbandingan sebelum dan sesudah untuk perubahan major. 4. Publikasikan catatan serentak di portal dokumentasi dan kanal komunikasi tim.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi di industri (Tokopedia, Gojek) diambil kasus yang memuat aplikasi di industri (Tokopedia, lalu aplikasi di industri (Tokopedia, Gojek) dikerjakan mengikuti pakem lima pengguna cukup menemukan hampir semua masalah usabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (Tokopedia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (Tokopedia, Gojek) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Catatan rilis major ideal mencantumkan tingkat dampak, tautan panduan migrasi, dan tanggal berakhir dukungan versi lama. Latihan: sunting satu log komit teknis menjadi catatan rilis yang ramah bagi desainer.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi di industri (Tokopedia, Gojek) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembuatan materi siaran pers eksternal untuk pelanggan akhir.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di industri (Tokopedia, Gojek)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia, Gojek)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi di industri (Tokopedia, Gojek) dengan pakem hukum Hick: keputusan melambat seiring jumlah pilihan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung kejelasan tata kelola komunikasi pada Bab 15 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di industri (Tokopedia, Gojek), kekeliruan khas pembaca adalah tertukar antara aplikasi di industri (Tokopedia dan gojek), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyalinkan log komit mentah seperti fix typo atau update css sebagai catatan rilis resmi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia, Gojek)</h3></summary>
-
+  <summary><h3>C. Siklus Deprecation yang Beradab</h3></summary>
+  <p><strong>Catatan:</strong> Memberi ruang waktu yang adil bagi tim produk untuk berpindah dari komponen lama ke komponen baru tanpa tekanan mendadak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian pendalaman: aplikasi di industri (Tokopedia, Gojek). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (Tokopedia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu merancang kebijakan masa transisi, peringatan konsol, dan jadwal penghentian dukungan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia dalam pendalaman: aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Penandaan di Figma dan kode; durasi masa tenggang yang realistis; komunikasi berjenjang kepada pemilik produk; pencabutan bersih setelah adopsi nol.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (Tokopedia, Gojek) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: lima pengguna cukup menemukan hampir semua masalah usabilitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (Tokopedia; gojek) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi di industri (Tokopedia, Gojek), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Deprecation adalah penandaan resmi bahwa sebuah komponen atau token masih berjalan sementara tetapi akan dihapus pada versi major mendatang karena digantikan solusi yang lebih baik (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (Tokopedia, Gojek) diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (Tokopedia, Gojek) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Umumkan alasan penghentian dan padanan penggantinya. 2. Pasang tanda usang di nama komponen Figma dan peringatan tidak mengganggu di mode pengembangan. 3. Berikan masa transisi minimal satu hingga dua kuartal untuk perubahan luas. 4. Hapus aset lama hanya setelah pemakaian di produksi turun di bawah ambang aman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (Tokopedia dari awal sampai akhir: rumusan soal, penerapan pakem heuristik pertama Nielsen: visibilitas status sistem pada aplikasi di industri (Tokopedia, Gojek), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (Tokopedia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (Tokopedia, Gojek) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika komponen BannerLama masih dipakai di 40 halaman pada akhir kuartal, perpanjang masa transisi atau bantu migrasi tim dengan beban tertinggi sebelum menghapusnya. Latihan: susun linimasa deprecation tiga bulan untuk komponen dropdown lama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi di industri (Tokopedia, Gojek). Ruang subbab sebelumnya ("Penerapan aplikasi di industri (Tokopedia, Gojek) pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemensiunan layanan peladen backend atau basis data.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi di industri (Tokopedia, Gojek) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di industri (Tokopedia, Gojek)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem ambang Doherty: respons optimal di bawah 400 ms; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (Tokopedia, Gojek) sebagai bahan mentahnya.</p>
-
+  <p>Terhubung dengan pemantauan adopsi pada Bab 16 (Kholmatova, 2017).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus komponen lama langsung pada rilis berikutnya tanpa pemberitahuan atau padanan pengganti.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi di industri (Tokopedia, Gojek)</h3></summary>
-
+  <summary><h3>D. Panduan Migrasi dan Otomasi Pembaruan</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan biaya peningkatan versi dengan menyediakan langkah migrasi konkret dan alat bantu otomatis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (Tokopedia, Gojek) secara tepat dalam rangkaian pendalaman: aplikasi di industri (Tokopedia, Gojek). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (Tokopedia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun panduan migrasi langkah demi langkah serta mengidentifikasi pola yang aman diotomatisasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi di industri (Tokopedia dalam pendalaman: aplikasi di industri (Tokopedia, Gojek)</li>
-    <li>Pokok gojek) pada subbab ini</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Tabel pemetaan prop lama ke baru; urutan peningkatan bertahap; konsep codemod untuk substitusi sintaks massal; pengujian asap pascamigrasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (Tokopedia, Gojek) sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: ambang Doherty: respons optimal di bawah 400 ms. Unsur istilah yang menyusunnya (aplikasi di industri (Tokopedia; gojek)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi di industri (Tokopedia, Gojek) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Codemod adalah skrip transformasi kode otomatis yang memperbarui pemakaian komponen atau nama token lama menjadi format baru secara konsisten di banyak berkas (Frost, 2016).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (Tokopedia, Gojek) diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (Tokopedia, Gojek) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Petakan seluruh perubahan API dalam tabel dua kolom. 2. Pisahkan perubahan mekanis yang aman diotomatisasi dari perubahan desain yang butuh tinjauan manusia. 3. Uji panduan migrasi pada satu aplikasi percontohan terlebih dahulu. 4. Catat masalah umum dan solusi cepat di bagian tanya jawab migrasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (Tokopedia dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada aplikasi di industri (Tokopedia, Gojek), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (Tokopedia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (Tokopedia, Gojek) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Perubahan 300 impor nama token warna lama ke nama semantik baru dapat dipangkas dari tiga hari kerja manual menjadi kurang dari satu jam dengan skrip substitusi terverifikasi. Latihan: buat tabel pemetaan migrasi untuk lima perubahan prop.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi di industri (Tokopedia, Gojek). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia, Gojek)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas tutorial penulisan skrip parser AST secara teknis mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi di industri (Tokopedia, Gojek)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (Tokopedia, Gojek) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: aplikasi di industri (Tokopedia, Gojek) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang design token: color, typography, spacing". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (Tokopedia, Gojek) sebagai bahan mentahnya.</p>
-
+  <p>Mengurangi hambatan pembaruan yang diukur dalam metrik adopsi Bab 16 (Mall, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerbitkan versi major tanpa panduan migrasi sehingga tim produk memilih menunda pembaruan selama berbulan-bulan.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Strategi Paket Monorepo vs Multi-Paket</h3></summary>
+  <p><strong>Catatan:</strong> Memilih cara pengemasan komponen yang menyeimbangkan kemudahan pemeliharaan dengan fleksibilitas pembaruan konsumen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan keuntungan dan risiko satu paket gabungan terhadap paket terpisah per komponen.</p>
+  <h4>Poin bahasan</h4>
+  <p>Satu paket versi tunggal; paket modular per domain; pengelolaan ketergantungan token; beban perawatan rilis dan matriks kompatibilitas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengemasan modular adalah strategi memisahkan komponen berat atau jarang dipakai ke dalam paket tersendiri agar tim dapat memperbarui bagian tertentu tanpa menaikkan seluruh sistem (Mall, 2023).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Mulai dengan satu paket inti saat jumlah komponen masih di bawah tiga puluh. 2. Pisahkan komponen khusus seperti grafik atau editor teks ketika ukuran bundel membengkak. 3. Jaga paket token selalu berdiri sendiri agar mudah dikonsumsi lintas platform. 4. Dokumentasikan tabel kompatibilitas versi antar paket.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Organisasi dengan 12 tim produk sering memakai satu paket token terpisah dan satu paket komponen inti agar perubahan warna tidak memaksa pembaruan logika interaksi. Latihan: rekomendasikan struktur paket untuk tim rintisan berisi enam pengembang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konfigurasi registri paket internal atau manajemen keamanan rantai pasok perangkat lunak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pembahasan kinerja ukuran bundel pada Bab 13 (Frost, 2016).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memecah setiap tombol dan ikon menjadi puluhan paket terpisah terlalu dini sehingga menyebabkan konflik versi.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Sejarah perkembangan pemahaman tentang design token: color, typography, spacing</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian design token: color, typography, spacing dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar design token: color, typography, spacing; Mekanisme design token: color, typography, spacing langkah demi langkah; Bukti, data, dan contoh pendukung design token: color, typography, spacing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang design token: color, typography, spacing sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Tata Kelola, Model Tim, dan Alur Kontribusi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas aspek organisasi yang sering menentukan keberhasilan atau kegagalan sistem desain: siapa yang mengambil keputusan, siapa yang memelihara, dan bagaimana tim produk ikut berkontribusi.</p>
   <details>
-  <summary><h3>A. Pengertian design token: color, typography, spacing dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Model Organisasi: Terpusat, Terfederasi, dan Hibrida</h3></summary>
+  <p><strong>Catatan:</strong> Memilih struktur kepemilikan sistem desain yang sesuai dengan ukuran perusahaan dan jumlah produk.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok design token: color tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membandingkan tiga model tata kelola tim beserta kelebihan, risiko, dan titik transisinya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian design token: color dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Pokok spacing pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; dimensi hitung terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Model terpusat dengan tim inti khusus; model terfederasi dengan perwakilan tiap produk; model hibrida yang menggabungkan kurator inti dan kontributor produk.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah design token: color, typography, spacing, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — design token: color; typography; spacing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Model tata kelola hibrida adalah struktur tim di mana satu kelompok inti menjaga arsitektur, token, dan kualitas sistem sementara tim produk menyumbang komponen baru sesuai standar bersama (Kholmatova, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ambang Doherty: respons optimal di bawah 400 ms. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks design token: color, typography, spacing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada design token: color, typography, spacing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Petakan jumlah desainer, pengembang antarmuka, dan produk aktif. 2. Gunakan model terfederasi ringan saat baru memulai. 3. Bentuk tim inti atau hibrida ketika konsistensi mulai terpecah di atas tiga produk. 4. Tetapkan hak suara keputusan akhir agar tidak terjadi kebuntuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang design token: color, typography, spacing yang memuat design token: color: diketahui dan ditanyakan ditulis lebih dulu, pakem lima pengguna cukup menemukan hampir semua masalah usabilitas diterapkan pada design token: color, typography, spacing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada design token: color diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada design token: color, typography, spacing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada perusahaan dengan lima suku produk dan total 35 desainer, model hibrida dengan 3 orang tim inti dan 1 perwakilan per suku mencegah hambatan antrean. Latihan: tentukan model yang paling cocok untuk perusahaan Anda beserta alasannya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas struktur organisasi sumber daya manusia di luar lingkup tim produk digital.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, design token: color, typography, spacing meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar design token: color, typography, spacing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok design token: color tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing</li>
-    <li>Pokok hubungan dasar design token: color pada subbab ini</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah design token: color, typography, spacing, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: ambang Doherty: respons optimal di bawah 400 ms. Istilah penyusunnya — design token: color; typography; spacing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum Hick: keputusan melambat seiring jumlah pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks design token: color, typography, spacing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada design token: color, typography, spacing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang design token: color, typography, spacing yang memuat design token: color: diketahui dan ditanyakan ditulis lebih dulu, pakem wireframe fidelitas rendah menguji sebelum pengembangan diterapkan pada design token: color, typography, spacing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada design token: color diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada design token: color, typography, spacing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Ruang subbab sebelumnya ("Pengertian design token: color, typography, spacing dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme design token: color, typography, spacing langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian design token: color, typography, spacing dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme design token: color, typography, spacing langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menguatkan arah adopsi lintas tim yang diukur pada Bab 16 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada design token: color, typography, spacing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum Hick: keputusan melambat seiring jumlah pilihan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membentuk tim inti yang sepenuhnya terpisah dari kebutuhan produk nyata sehingga menghasilkan komponen menara gading.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme design token: color, typography, spacing langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Alur Pengajuan dan Kontribusi Komponen Baru</h3></summary>
+  <p><strong>Catatan:</strong> Membangun jalur terbuka namun terkontrol agar tim produk dapat mengajukan perbaikan atau komponen baru.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Pada akhir subbab, pembaca sanggup membedakan design token: color dari typography dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing.</p>
-
+  <p>Pembaca mampu mendokumentasikan alur usulan dari identifikasi kebutuhan, tinjauan kelayakan, perancangan, hingga penggabungan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme design token: color dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Pokok spacing langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; dimensi hitung terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Formulir usulan komponen; kriteria masuk sistem global vs lokal produk; sesi tinjauan mingguan; pendampingan kontributor pertama kali.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: design token: color, typography, spacing dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — ambang Doherty: respons optimal di bawah 400 ms. Istilah penyusunnya — design token: color; typography; spacing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Alur kontribusi sistem adalah prosedur terstruktur yang memandu tim di luar tim inti untuk mengusulkan, merancang, mengodekan, dan mendokumentasikan aset bersama secara setara mutunya (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada design token: color, typography, spacing bertumpu pada pakem kelompok ini: hukum Hick: keputusan melambat seiring jumlah pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal design token: color, typography, spacing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Minta pengaju menjelaskan masalah pengguna dan bukti bahwa komponen dibutuhkan minimal dua produk. 2. Saring apakah kebutuhan cukup dijawab lewat varian komponen yang ada. 3. Jadwalkan sesi pasangan kerja bersama kurator sistem. 4. Berikan kredit kontributor pada catatan rilis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang design token: color, typography, spacing diambil kasus yang memuat design token: color, lalu design token: color, typography, spacing dikerjakan mengikuti pakem wireframe fidelitas rendah menguji sebelum pengembangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data design token: color dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga design token: color, typography, spacing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sebuah fitur baru membutuhkan kartu perbandingan paket khusus; jika baru dipakai satu tim selama dua bulan, simpan di repositori produk lokal dulu sebelum dipromosikan ke sistem global. Latihan: gambar diagram alir kontribusi lima tahap di catatan tim.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang design token: color, typography, spacing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar design token: color, typography, spacing") dan subbab berikutnya ("Bukti, data, dan contoh pendukung design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas proses pengadaan vendor eksternal atau kontrak pengembangan lepas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar design token: color, typography, spacing" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang design token: color, typography, spacing dengan pakem heuristik pertama Nielsen: visibilitas status sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memastikan standar Definition of Done pada Bab 13 selalu dipatuhi oleh kontributor baru (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada design token: color, typography, spacing, kekeliruan khas pembaca adalah tertukar antara design token: color dan typography, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membiarkan tim produk menunggu berbulan-bulan tanpa kepastian sehingga mereka akhirnya membuat salinan komponen sendiri.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung design token: color, typography, spacing</h3></summary>
-
+  <summary><h3>C. Mekanisme Pengambilan Keputusan dan Penyelesaian Konflik</h3></summary>
+  <p><strong>Catatan:</strong> Mengurangi perdebatan selera pribadi dengan menjadikan prinsip sistem, data pengguna, dan aksesibilitas sebagai wasit.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil design token: color dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun kerangka RFC singkat dan aturan konsensus untuk perubahan kontroversial.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung design token: color pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Dokumen permintaan komentar RFC; batas waktu diskusi; kriteria objektif penilai seperti kontras dan kemudahan pakai; eskalasi saat buntu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design token: color, typography, spacing sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: lima pengguna cukup menemukan hampir semua masalah usabilitas. Unsur istilah yang menyusunnya (design token: color; typography; spacing) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang design token: color, typography, spacing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Request for Comments atau RFC adalah dokumen usulan ringkas yang dibuka bagi seluruh pemangku kepentingan untuk memberi masukan berbasis bukti sebelum keputusan arsitektur disahkan (Kholmatova, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design token: color, typography, spacing diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design token: color, typography, spacing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis masalah, opsi solusi, dan konsekuensi masing-masing opsi. 2. Buka masa tanggapan tiga hingga lima hari kerja. 3. Evaluasi masukan berdasarkan prinsip desain, data uji pengguna, dan biaya perawatan. 4. Catat keputusan akhir beserta alasannya sebagai arsip sejarah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design token: color dari awal sampai akhir: rumusan soal, penerapan pakem heuristik pertama Nielsen: visibilitas status sistem pada design token: color, typography, spacing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design token: color yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design token: color, typography, spacing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Saat terjadi perdebatan antara modal tengah dan sheet bawah untuk filter seluler, tim merujuk bukti jangkauan ibu jari dan uji kegunaan singkat alih-alih selera pribadi. Latihan: susun templat RFC satu halaman.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Ruang subbab sebelumnya ("Mekanisme design token: color, typography, spacing langkah demi langkah") dan subbab berikutnya ("Penerapan design token: color, typography, spacing pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur hukum korporat atau tata kelola dewan direksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme design token: color, typography, spacing langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan design token: color, typography, spacing pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem hukum Hick: keputusan melambat seiring jumlah pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design token: color, typography, spacing sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan design token: color, typography, spacing pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai design token: color — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan design token: color dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Pokok spacing pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; dimensi hitung terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design token: color, typography, spacing sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: ambang Doherty: respons optimal di bawah 400 ms. Pembaca dikenalkan pada kosakata pokoknya — design token: color; typography; spacing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang design token: color, typography, spacing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design token: color, typography, spacing diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design token: color, typography, spacing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design token: color dari awal sampai akhir: rumusan soal, penerapan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas pada design token: color, typography, spacing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design token: color yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design token: color, typography, spacing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung design token: color, typography, spacing") dan subbab berikutnya ("Salah tafsir yang lazim mengenai design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung design token: color, typography, spacing" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem heuristik pertama Nielsen: visibilitas status sistem; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design token: color, typography, spacing sebagai bahan mentahnya.</p>
-
+  <p>Menyelaraskan prinsip sistem desain dari Bab 1 (Norman, 2013).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada design token: color, typography, spacing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem wireframe fidelitas rendah menguji sebelum pengembangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengambil keputusan perubahan besar hanya lewat obrolan singkat yang tidak terdokumentasi.</p>
   </details>
-
   <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai design token: color, typography, spacing</h3></summary>
-
+  <summary><h3>D. Dukungan Komunitas Internal, Office Hours, dan Edukasi</h3></summary>
+  <p><strong>Catatan:</strong> Menumbuhkan rasa memiliki agar tim produk melihat sistem desain sebagai mitra kerja, bukan polisi desain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok design token: color tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merancang jadwal office hours, kanal tanya jawab, dan materi orientasi anggota baru.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai design token: color dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Pokok spacing pada subbab ini</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Sesi klinik desain mingguan; templat pertanyaan agar diagnosis cepat; orientasi desainer dan insinyur baru; perayaan kemenangan adopsi bersama.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design token: color, typography, spacing sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Pembaca dikenalkan pada kosakata pokoknya — design token: color; typography; spacing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang design token: color, typography, spacing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Office hours sistem desain adalah sesi konsultasi terjadwal tempat tim produk membawa masalah antarmuka nyata untuk mendapat bantuan langsung dari kurator sistem (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design token: color, typography, spacing diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design token: color, typography, spacing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tetapkan jadwal tetap mingguan berdurasi 45 hingga 60 menit. 2. Minta peserta mengirim tautan Figma atau halaman terkait sebelum sesi. 3. Rangkum pertanyaan yang sering muncul menjadi pembaruan FAQ portal. 4. Sediakan modul orientasi ringkas untuk karyawan baru pada pekan pertama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design token: color dari awal sampai akhir: rumusan soal, penerapan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas pada design token: color, typography, spacing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design token: color yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design token: color, typography, spacing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika tiga tim berbeda menanyakan hal serupa mengenai token elevasi dalam sebulan, ubah jawaban tersebut menjadi panduan visual permanen di portal dokumentasi. Latihan: rancang agenda orientasi 60 menit untuk anggota baru.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang design token: color, typography, spacing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan design token: color, typography, spacing pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pelatihan pemasaran atau manajemen layanan pelanggan eksternal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan design token: color, typography, spacing pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang design token: color, typography, spacing untuk dipakai pada bab berikutnya, "Model teoretis untuk design system (component library: Storybook". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design token: color, typography, spacing sebagai bahan mentahnya.</p>
-
+  <p>Mendukung peningkatan kepuasan pengguna internal pada Bab 16 (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada design token: color, typography, spacing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang design token: color, typography, spacing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem wireframe fidelitas rendah menguji sebelum pengembangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjawab pertanyaan hanya lewat pesan pribadi sehingga pengetahuan tidak dapat ditemukan ulang oleh rekan lain.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pendanaan Berkelanjutan dan Dukungan Pimpinan</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan nilai bisnis sistem desain agar anggaran pemeliharaan tetap terlindungi di tengah tekanan target fitur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghubungkan investasi sistem desain dengan efisiensi rekayasa, konsistensi merek, dan pengurangan cacat antarmuka.</p>
+  <h4>Poin bahasan</h4>
+  <p>Biaya membangun ulang komponen duplikat; kecepatan peluncuran eksperimen; pengurangan utang desain; laporan dampak berkala kepada pimpinan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kasus bisnis sistem desain adalah argumentasi kuantitatif yang menerjemahkan penghematan waktu desain dan kode serta penurunan cacat visual menjadi nilai strategis bagi perusahaan (Mall, 2023).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung waktu rata-rata merancang dan membangun satu halaman fitur sebelum dan sesudah ada sistem. 2. Dokumentasikan pengurangan tiket ketidakkonsistenan visual tiap kuartal. 3. Tunjukkan bagaimana tema ulang atau rebranding berjalan jauh lebih cepat berkat token. 4. Sampaikan laporan ringkas satu halaman setiap kuartal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila 10 tim masing-masing menghemat 4 jam per pekan karena memakai komponen siap pakai, total penghematan mencapai 40 jam kerja per pekan atau sekitar 160 jam per bulan. Latihan: hitung estimasi penghematan untuk jumlah tim di organisasi Anda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas akuntansi keuangan perusahaan atau valuasi saham.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan data metrik nyata yang dijelaskan pada Bab 16 (Frost, 2016).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan keberhasilan sistem hanya dari jumlah komponen dibuat tanpa menunjukkan penghematan waktu atau dampak mutu.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Model teoretis untuk design system (component library: Storybook</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui mekanisme design system (component library: Storybook langkah demi langkah; Penerapan design system (component library: Storybook pada kasus nyata; Batas keabsahan dan kegagalan model design system (component library: Storybook; Salah tafsir yang lazim mengenai design system (component library: Storybook. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk design system (component library: Storybook sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Metrik Adopsi, Kesehatan Sistem, dan Dampak Bisnis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menggeser fokus dari sekadar membangun komponen menjadi mengukur sejauh mana sistem desain benar-benar dipakai, mempermudah kerja, dan meningkatkan kualitas produk.</p>
   <details>
-  <summary><h3>A. Mekanisme design system (component library: Storybook langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Mengukur Persentase Adopsi Komponen dan Token</h3></summary>
+  <p><strong>Catatan:</strong> Mengetahui bagian mana dari produk yang sudah memakai sistem resmi dan bagian mana yang masih memakai kode khusus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design system (component library: Storybook secara tepat dalam rangkaian model teoretis untuk design system (component library: Storybook. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok design system (component library: Storybook tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merumuskan metrik cakupan adopsi di repositori kode dan berkas Figma secara terukur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme design system (component library: Storybook langkah demi langkah dalam model teoretis untuk design system (component library: Storybook</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Rasio impor komponen resmi vs kustom; cakupan penggunaan design token alih-alih nilai heksa mentah; perbandingan antarproduk; tren per kuartal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design system (component library: Storybook sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Pembaca dikenalkan pada kosakata pokoknya — design system (component library: Storybook — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk design system (component library: Storybook, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tingkat adopsi sistem desain adalah persentase elemen antarmuka aktif di produk produksi yang dirender menggunakan komponen atau token resmi dibanding implementasi kustom (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design system (component library: Storybook diringkas oleh pakem kelompok berikut: lima pengguna cukup menemukan hampir semua masalah usabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design system (component library: Storybook pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Pindai berkas antarmuka untuk menghitung jumlah impor resmi dan nilai keras manual. 2. Hitung rasio adopsi tiap repositori produk. 3. Kelompokkan halaman prioritas bertraffic tinggi untuk sasaran migrasi awal. 4. Tampilkan tren bulanan alih-alih hanya satu angka sesaat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design system (component library: Storybook dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada design system (component library: Storybook, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design system (component library: Storybook yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design system (component library: Storybook dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika sebuah aplikasi memakai 184 instans komponen resmi dari total 230 instans antarmuka, tingkat adopsinya adalah 80 persen. Latihan: tentukan tiga token atau komponen yang paling sering diabaikan dan cari tahu penyebabnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk design system (component library: Storybook. Ruang subbab berikutnya ("Penerapan design system (component library: Storybook pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metrik penjualan produk akhir atau akuisisi pemasaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, design system (component library: Storybook meletakkan bekal bagi seluruh rangkaian model teoretis untuk design system (component library: Storybook. Ke depan, hasilnya diteruskan ke "Penerapan design system (component library: Storybook pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem wireframe fidelitas rendah menguji sebelum pengembangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design system (component library: Storybook sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan pemantauan deprecation dari Bab 14 dengan laporan bisnis Bab 15 (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada design system (component library: Storybook rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk design system (component library: Storybook. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima pengguna cukup menemukan hampir semua masalah usabilitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memaksa angka adopsi 100 persen dengan melarang pengecualian kreatif yang sah pada fitur eksperimental.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan design system (component library: Storybook pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Kecepatan Kerja dan Efisiensi Tim Produk</h3></summary>
+  <p><strong>Catatan:</strong> Menilai apakah sistem desain benar-benar mempercepat siklus ide menuju rilis atau justru memperlambat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design system (component library: Storybook secara tepat dalam rangkaian model teoretis untuk design system (component library: Storybook. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok design system (component library: Storybook tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu melacak waktu tunggu desain, frekuensi pengulangan kerja, dan survei produktivitas internal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan design system (component library: Storybook pada kasus nyata dalam model teoretis untuk design system (component library: Storybook</li>
-    <li>Kerangka: lima pengguna cukup menemukan hampir semua masalah usabilitas; dimensi hitung terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Waktu pembuatan prototipe layar baru; penurunan revisi gaya saat QA; skor kemudahan pemakaian sistem oleh desainer dan pengembang; identifikasi hambatan ulasan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah design system (component library: Storybook, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: hukum Hick: keputusan melambat seiring jumlah pilihan. Pembaca dikenalkan pada kosakata pokoknya — design system (component library: Storybook — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk design system (component library: Storybook, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Efisiensi siklus antarmuka adalah pengurangan durasi dan pengulangan kerja yang diperlukan tim untuk merancang, mengimplementasikan, dan memverifikasi sebuah layar baru (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks design system (component library: Storybook.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada design system (component library: Storybook, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Ambil data dasar waktu pengerjaan dua fitur serupa sebelum adopsi. 2. Lakukan survei singkat triwulanan menggunakan skala Likert 1 hingga 5. 3. Catat berapa persen tiket revisi QA yang terkait inkonsistensi visual. 4. Bandingkan waktu tunggu peninjauan komponen antarbulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk design system (component library: Storybook yang memuat design system (component library: Storybook: diketahui dan ditanyakan ditulis lebih dulu, pakem heuristik pertama Nielsen: visibilitas status sistem diterapkan pada design system (component library: Storybook baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada design system (component library: Storybook diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada design system (component library: Storybook, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Apabila waktu pembuatan prototipe alur checkout turun dari 16 jam menjadi 6 jam, terjadi penghematan sebesar 62,5 persen. Latihan: susun lima pertanyaan survei kepuasan internal yang dapat dijawab dalam dua menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk design system (component library: Storybook dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme design system (component library: Storybook langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model design system (component library: Storybook") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas evaluasi kinerja individu karyawan atau penilaian bonus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme design system (component library: Storybook langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, design system (component library: Storybook kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model design system (component library: Storybook", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendukung argumentasi pendanaan berkelanjutan pada Bab 15 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada design system (component library: Storybook ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (wireframe fidelitas rendah menguji sebelum pengembangan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengukur kecepatan hanya dari jumlah permintaan penggabungan kode tanpa menilai mutu hasil rilis.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model design system (component library: Storybook</h3></summary>
-
+  <summary><h3>C. Pelacakan Deviasi (Detach) dan Utang Desain</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali kapan tim produk terpaksa melepas komponen dari sistem sebagai sinyal adanya kekurangan varian atau fleksibilitas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design system (component library: Storybook secara tepat dalam rangkaian model teoretis untuk design system (component library: Storybook. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok design system (component library: Storybook tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menafsirkan peristiwa detach komponen di Figma dan penulisan ulang CSS sebagai umpan balik berharga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk design system (component library: Storybook</li>
-    <li>Pokok kegagalan model design system (component library: Storybook pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; kerangka kerja terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Alasan umum detach; pembedaan antara salah pakai vs kekurangan komponen asli; pencatatan utang desain; prioritas perbaikan berdasarkan frekuensi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design system (component library: Storybook sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Unsur istilah yang menyusunnya (design system (component library: Storybook) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk design system (component library: Storybook umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Deviasi komponen atau detach adalah tindakan memutus tautan sebuah instans dari pustaka sistem desain untuk mengubah struktur atau gayanya secara manual (Kholmatova, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design system (component library: Storybook diringkas oleh pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design system (component library: Storybook pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Pantau komponen yang paling sering di-detach dalam satu kuartal. 2. Wawancarai tiga desainer yang melakukannya untuk memahami kebutuhan nyata. 3. Pilih antara menambah prop resmi, memperjelas panduan, atau membuat varian baru. 4. Tutup celah tersebut agar detach serupa tidak terulang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design system (component library: Storybook dari awal sampai akhir: rumusan soal, penerapan pakem lima pengguna cukup menemukan hampir semua masalah usabilitas pada design system (component library: Storybook, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design system (component library: Storybook yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design system (component library: Storybook dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari 50 peristiwa detach pada komponen Card dalam sebulan, 32 di antaranya terjadi karena kebutuhan slot lencana diskon di sudut atas. Itu menandakan perlunya slot lencana resmi. Latihan: analisis lima contoh override manual di proyek Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk design system (component library: Storybook dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan design system (component library: Storybook pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai design system (component library: Storybook") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sanksi disipliner bagi desainer yang melepas komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan design system (component library: Storybook pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, design system (component library: Storybook kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai design system (component library: Storybook", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem hukum Hick: keputusan melambat seiring jumlah pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design system (component library: Storybook sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai design system (component library: Storybook</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design system (component library: Storybook secara tepat dalam rangkaian model teoretis untuk design system (component library: Storybook. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil design system (component library: Storybook dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai design system (component library: Storybook dalam model teoretis untuk design system (component library: Storybook</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; kerangka kerja terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design system (component library: Storybook sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: ambang Doherty: respons optimal di bawah 400 ms. Istilah penyusunnya — design system (component library: Storybook — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk design system (component library: Storybook. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design system (component library: Storybook diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design system (component library: Storybook pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design system (component library: Storybook dari awal sampai akhir: rumusan soal, penerapan pakem heuristik pertama Nielsen: visibilitas status sistem pada design system (component library: Storybook, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design system (component library: Storybook yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design system (component library: Storybook dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk design system (component library: Storybook. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model design system (component library: Storybook") dan subbab berikutnya ("Pertanyaan terbuka terkait design system (component library: Storybook") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model design system (component library: Storybook" sebagai bekal masuk; tanpa bekal itu, design system (component library: Storybook kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait design system (component library: Storybook", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design system (component library: Storybook sebagai bahan mentahnya.</p>
-
+  <p>Terhubung langsung dengan evaluasi prop API pada Bab 7 dan alur kontribusi Bab 15 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada design system (component library: Storybook rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk design system (component library: Storybook. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem wireframe fidelitas rendah menguji sebelum pengembangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap semua detach sebagai kelalaian tim produk tanpa memeriksa apakah komponen inti memang terlalu kaku.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait design system (component library: Storybook</h3></summary>
-
+  <summary><h3>D. Kualitas Pengalaman Pengguna Akhir dan Aksesibilitas</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan konsistensi sistem juga menghasilkan produk yang lebih mudah dipelajari dan inklusif bagi pengguna akhir.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design system (component library: Storybook secara tepat dalam rangkaian model teoretis untuk design system (component library: Storybook. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok design system (component library: Storybook tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghubungkan perbaikan sistem desain dengan metrik kegunaan dan skor kepatuhan aksesibilitas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait design system (component library: Storybook dalam model teoretis untuk design system (component library: Storybook</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Laju penyelesaian tugas; penurunan kesalahan pengisian formulir; jumlah pelanggaran kontras dan fokus lintas halaman; kepuasan pengguna terhadap konsistensi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: design system (component library: Storybook dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — hukum Hick: keputusan melambat seiring jumlah pilihan. Unsur istilah yang menyusunnya (design system (component library: Storybook) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk design system (component library: Storybook umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dampak pengguna akhir adalah perubahan terukur pada kemudahan belajar, kecepatan penyelesaian tugas, dan aksesibilitas produk yang dipicu oleh standarisasi pola antarmuka (Nielsen, 1994).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada design system (component library: Storybook bertumpu pada pakem kelompok ini: heuristik pertama Nielsen: visibilitas status sistem. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal design system (component library: Storybook dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Audit pelanggaran aksesibilitas kritis di tiga alur utama sebelum dan sesudah pembaruan sistem. 2. Bandingkan waktu penyelesaian formulir pasca-penerapan pola validasi baru. 3. Pantau penurunan tiket keluhan pengguna terkait tombol membingungkan atau teks sulit dibaca. 4. Hubungkan setiap angka perbaikan ke rilis versi tertentu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk design system (component library: Storybook diambil kasus yang memuat design system (component library: Storybook, lalu design system (component library: Storybook dikerjakan mengikuti pakem wireframe fidelitas rendah menguji sebelum pengembangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data design system (component library: Storybook dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga design system (component library: Storybook harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Setelah menaikkan kontras teks sekunder dari 3,1:1 menjadi 4,8:1 di tingkat token, perbaikan tersebut otomatis terdistribusi ke 45 layar tanpa menyunting layar satu per satu. Latihan: petakan dua token ke dampak langsung bagi kenyamanan pengguna.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk design system (component library: Storybook. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai design system (component library: Storybook") dan subbab berikutnya ("Sejarah singkat pemahaman tentang design system (component library: Storybook") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metode riset pengguna mendalam seperti wawancara etnografi (dibahas di buku riset UX terkait).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai design system (component library: Storybook" sebagai bekal masuk; tanpa bekal itu, design system (component library: Storybook kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang design system (component library: Storybook", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan model teoretis untuk design system (component library: Storybook dengan pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguatkan bukti nilai standar WCAG 2.2 dari Bab 8 (W3C, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti pada metrik internal tim tanpa pernah memantau apakah pengalaman pengguna akhir membaik.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang design system (component library: Storybook</h3></summary>
-
+  <summary><h3>E. Dasbor Kesehatan Sistem Desain</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan metrik adopsi, stabilitas, dokumentasi, dan kepuasan menjadi satu ringkasan visual berkala.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design system (component library: Storybook secara tepat dalam rangkaian model teoretis untuk design system (component library: Storybook. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai design system (component library: Storybook — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun tata letak dasbor satu halaman yang ringkas dan dapat langsung memicu tindakan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang design system (component library: Storybook dalam model teoretis untuk design system (component library: Storybook</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Empat pilar skor kesehatan; ambang hijau kuning merah; ritme pembaruan bulanan; audiens laporan dari pimpinan hingga insinyur.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: design system (component library: Storybook dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — wireframe fidelitas rendah menguji sebelum pengembangan. Istilah penyusunnya — design system (component library: Storybook — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk design system (component library: Storybook. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dasbor kesehatan sistem desain adalah ringkasan metrik inti lintas adopsi, kualitas teknis, kesegaran dokumentasi, dan sentimen pengguna internal dalam satu pandangan terpadu (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada design system (component library: Storybook bertumpu pada pakem kelompok ini: hukum Hick: keputusan melambat seiring jumlah pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal design system (component library: Storybook dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Pilih tidak lebih dari dua metrik untuk tiap pilar kesehatan. 2. Tetapkan target realistis per kuartal beserta warna ambang. 3. Tambahkan satu kotak catatan tindakan prioritas untuk bulan berikutnya. 4. Bagikan tautan ringkasan secara rutin pada rapat tinjauan produk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk design system (component library: Storybook diambil kasus yang memuat design system (component library: Storybook, lalu design system (component library: Storybook dikerjakan mengikuti pakem ambang Doherty: respons optimal di bawah 400 ms sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data design system (component library: Storybook dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga design system (component library: Storybook harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh empat indikator: Adopsi kode 82 persen, Cacat aksesibilitas kritis 0, Kesegaran dokumentasi 88 persen, dan Kepuasan internal 4,2 dari 5. Latihan: rancang rancangan dasbor kesehatan satu halaman untuk tim Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk design system (component library: Storybook. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait design system (component library: Storybook") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam design system (component library: Storybook") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembuatan perangkat lunak BI atau integrasi gudang data perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait design system (component library: Storybook" sebagai bekal masuk; tanpa bekal itu, design system (component library: Storybook kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam design system (component library: Storybook", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan model teoretis untuk design system (component library: Storybook dengan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi alat pantau utama pada fase kematangan di Bab 18 (Kholmatova, 2017).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk puluhan grafik mentah tanpa kejelasan keputusan apa yang harus diambil bila angka menurun.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam design system (component library: Storybook</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design system (component library: Storybook secara tepat dalam rangkaian model teoretis untuk design system (component library: Storybook. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai design system (component library: Storybook — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam design system (component library: Storybook dalam model teoretis untuk design system (component library: Storybook</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: design system (component library: Storybook dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — PSSUQ mengukur kepuasan pasca pengujian usabilitas. Pembaca dikenalkan pada kosakata pokoknya — design system (component library: Storybook — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk design system (component library: Storybook, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada design system (component library: Storybook bertumpu pada pakem kelompok ini: wireframe fidelitas rendah menguji sebelum pengembangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal design system (component library: Storybook dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk design system (component library: Storybook diambil kasus yang memuat design system (component library: Storybook, lalu design system (component library: Storybook dikerjakan mengikuti pakem ambang Doherty: respons optimal di bawah 400 ms sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data design system (component library: Storybook dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga design system (component library: Storybook harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk design system (component library: Storybook. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang design system (component library: Storybook") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang design system (component library: Storybook" sebagai bekal masuk; tanpa bekal itu, design system (component library: Storybook kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk design system (component library: Storybook untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami design token: color, typography, spacing". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan model teoretis untuk design system (component library: Storybook dengan pakem heuristik pertama Nielsen: visibilitas status sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Perbandingan pendekatan dalam memahami design token: color, typography, spacing</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian design token: color, typography, spacing dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar design token: color, typography, spacing; Bukti, data, dan contoh pendukung design token: color, typography, spacing; Batas keabsahan dan kegagalan model design token: color, typography, spacing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami design token: color, typography, spacing sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Studi Kasus Industri: Tokopedia, Gojek, dan Skala Ekosistem</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkaji penerapan nyata prinsip design system pada ekosistem teknologi berskala besar di Indonesia, dengan fokus pada arsitektur token, lintas platform, dan tata kelola tim.</p>
   <details>
-  <summary><h3>A. Pengertian design token: color, typography, spacing dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Konteks Skala Ekosistem Super-App di Indonesia</h3></summary>
+  <p><strong>Catatan:</strong> Memahami tantangan unik produk digital Indonesia yang melayani beragam kelas perangkat, konektivitas, dan lini bisnis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami design token: color, typography, spacing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai design token: color — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengidentifikasi tekanan teknis dan organisasi yang mendorong lahirnya sistem desain di ekosistem multi-layanan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian design token: color dalam perbandingan pendekatan dalam memahami design token: color, typography, spacing</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Pokok spacing pada subbab ini</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Puluhan lini bisnis dalam satu aplikasi; variasi ukuran layar dan performa ponsel kelas pemula; kebutuhan konsistensi lintas tim besar; kecepatan eksperimen harian.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: design token: color, typography, spacing dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — wireframe fidelitas rendah menguji sebelum pengembangan. Unsur istilah yang menyusunnya (design token: color; typography; spacing) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami design token: color, typography, spacing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ekosistem super-app adalah platform terpadu yang menggabungkan banyak layanan berbeda seperti belanja, transportasi, dan pembayaran di bawah satu payung identitas antarmuka (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada design token: color, typography, spacing bertumpu pada pakem kelompok ini: heuristik pertama Nielsen: visibilitas status sistem. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal design token: color, typography, spacing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Petakan tantangan perangkat berlayar kecil dan jaringan fluktuatif. 2. Identifikasi komponen transaksi berisiko tinggi yang wajib seragam. 3. Pisahkan elemen merek bersama dari kebutuhan promosi musiman. 4. Dokumentasikan pelajaran adaptasi untuk tim skala menengah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami design token: color, typography, spacing diambil kasus yang memuat design token: color, lalu design token: color, typography, spacing dikerjakan mengikuti pakem hukum Hick: keputusan melambat seiring jumlah pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data design token: color dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga design token: color, typography, spacing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Di ekosistem multi-layanan, pembaruan satu warna aksi utama di lapisan token menghindarkan pengembang menyunting ratusan halaman secara terpisah. Latihan: bandingkan tantangan desain aplikasi satu fitur dengan platform lima layanan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami design token: color, typography, spacing dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas data rahasia internal perusahaan yang tidak dipublikasikan secara umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, design token: color, typography, spacing meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami design token: color, typography, spacing. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami design token: color, typography, spacing dengan pakem ambang Doherty: respons optimal di bawah 400 ms; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar design token: color, typography, spacing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami design token: color, typography, spacing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai design token: color — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami design token: color, typography, spacing</li>
-    <li>Pokok hubungan dasar design token: color pada subbab ini</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; dimensi hitung terkait: ambang Doherty: respons optimal di bawah 400 ms</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design token: color, typography, spacing sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Unsur istilah yang menyusunnya (design token: color; typography; spacing) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami design token: color, typography, spacing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design token: color, typography, spacing diringkas oleh pakem kelompok berikut: ambang Doherty: respons optimal di bawah 400 ms. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design token: color, typography, spacing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design token: color dari awal sampai akhir: rumusan soal, penerapan pakem hukum Hick: keputusan melambat seiring jumlah pilihan pada design token: color, typography, spacing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design token: color yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design token: color, typography, spacing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami design token: color, typography, spacing. Ruang subbab sebelumnya ("Pengertian design token: color, typography, spacing dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian design token: color, typography, spacing dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem wireframe fidelitas rendah menguji sebelum pengembangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design token: color, typography, spacing sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan prinsip skala produk dari Bab 1 dan multi-platform dari Bab 12 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada design token: color, typography, spacing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami design token: color, typography, spacing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ambang Doherty: respons optimal di bawah 400 ms, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyalin arsitektur raksasa super-app secara mentah ke tim rintisan berisi lima orang sehingga memicu kompleksitas berlebih.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung design token: color, typography, spacing</h3></summary>
-
+  <summary><h3>B. Pelajaran Arsitektur dari Unify (Tokopedia)</h3></summary>
+  <p><strong>Catatan:</strong> Menelaah bagaimana sistem desain Unify menyatukan bahasa antarmuka e-dagang besar pada web, Android, dan iOS.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami design token: color, typography, spacing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok design token: color tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengambil praktik terbaik penataan token, katalog komponen, dan kolaborasi desainer-pengembang dari studi publik Unify.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami design token: color, typography, spacing</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung design token: color pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; dimensi hitung terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Penyatuan katalog komponen e-dagang; konsistensi pola harga, label promo, dan tombol beli; dukungan lintas platform; penyusunan panduan pemakaian terpusat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design token: color, typography, spacing sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: hukum Hick: keputusan melambat seiring jumlah pilihan. Pembaca dikenalkan pada kosakata pokoknya — design token: color; typography; spacing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami design token: color, typography, spacing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Arsitektur sistem e-dagang terpadu adalah kerangka token dan komponen khusus yang menjaga kejelasan katalog produk, harga, dan alur pembayaran di berbagai kanal belanja (Kholmatova, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design token: color, typography, spacing diringkas oleh pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design token: color, typography, spacing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Prioritaskan komponen paling padat transaksi seperti kartu produk dan bilah checkout. 2. Standarkan hirarki angka harga asli, diskon, dan harga akhir. 3. Dokumentasikan batas panjang judul produk agar tata letak grid tetap rata. 4. Selaraskan nama varian komponen antara desain dan kode.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design token: color dari awal sampai akhir: rumusan soal, penerapan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas pada design token: color, typography, spacing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design token: color yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design token: color, typography, spacing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada halaman katalog belanja, penyeragaman komponen kartu produk memastikan pengguna langsung mengenali lokasi harga, rating, dan label pengiriman di setiap kategori. Latihan: identifikasi lima komponen wajib pada sistem desain toko daring.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami design token: color, typography, spacing. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar design token: color, typography, spacing") dan subbab berikutnya ("Batas keabsahan dan kegagalan model design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas arsitektur microservices backend atau sistem logistik gudang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar design token: color, typography, spacing" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem wireframe fidelitas rendah menguji sebelum pengembangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design token: color, typography, spacing sebagai bahan mentahnya.</p>
-
+  <p>Menguatkan pola tabel dan lokalisasi mata uang pada Bab 10 dan Bab 12 (Pickering, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjadikan setiap kampanye diskon bulanan alasan untuk mengabaikan standar kontras dan keterbacaan komponen.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model design token: color, typography, spacing</h3></summary>
-
+  <summary><h3>C. Pelajaran Sistem Multi-Merek dari Asphalt (Gojek)</h3></summary>
+  <p><strong>Catatan:</strong> Menelaah pendekatan sistem desain Asphalt yang dirancang melayani banyak produk layanan on-demand dan mitra dalam satu ekosistem.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami design token: color, typography, spacing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai design token: color — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu merancang pemisahan antara token fondasi dan lapisan merek untuk produk konsumen maupun mitra pengemudi atau pedagang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami design token: color, typography, spacing</li>
-    <li>Pokok kegagalan model design token: color pada subbab ini</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Kebutuhan keterbacaan luar ruang untuk aplikasi mitra; pemisahan warna aksen antarlayanan; katalog komponen responsif; tata kelola lintas suku produk.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design token: color, typography, spacing sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — design token: color; typography; spacing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami design token: color, typography, spacing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sistem desain multi-merek adalah arsitektur berbasis token yang memungkinkan satu fondasi komponen melayani beberapa identitas visual atau sub-produk berbeda tanpa menulis ulang logika antarmuka (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design token: color, typography, spacing diringkas oleh pakem kelompok berikut: lima pengguna cukup menemukan hampir semua masalah usabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design token: color, typography, spacing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Pisahkan token struktural seperti jarak dan tipografi dari token aksen merek. 2. Optimalkan kontras dan ukuran target sentuh untuk penggunaan satu tangan di luar ruangan. 3. Dokumentasikan kapan sebuah layanan boleh memakai warna identitasnya sendiri. 4. Uji tema setiap sub-merek pada komponen inti secara otomatis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design token: color dari awal sampai akhir: rumusan soal, penerapan pakem ambang Doherty: respons optimal di bawah 400 ms pada design token: color, typography, spacing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design token: color yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design token: color, typography, spacing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dengan arsitektur tema, aplikasi konsumen dan aplikasi mitra dapat berbagi logika tombol, formulir, serta dialog sembari mempertahankan kontras dan aksen yang sesuai konteks masing-masing. Latihan: rancang pemetaan token untuk dua sub-merek produk.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami design token: color, typography, spacing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung design token: color, typography, spacing") dan subbab berikutnya ("Pertanyaan terbuka terkait design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas strategi bisnis operasional transportasi atau regulasi kemitraan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung design token: color, typography, spacing" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design token: color, typography, spacing sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan konsep tema ganda dan token semantik pada Bab 3 hingga Bab 5 (W3C, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat salinan repositori komponen terpisah untuk setiap sub-merek sehingga perbaikan bug tidak tersebar serentak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait design token: color, typography, spacing</h3></summary>
-
+  <summary><h3>D. Menjaga Kecepatan Kampanye tanpa Mengorbankan Sistem</h3></summary>
+  <p><strong>Catatan:</strong> Mengatasi ketegangan klasik antara tim pemasaran yang butuh visual segar cepat dan tim sistem yang menjaga ketertiban.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami design token: color, typography, spacing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok design token: color tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merancang zona fleksibel atau slot kampanye yang aman di dalam kerangka komponen baku.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait design token: color dalam perbandingan pendekatan dalam memahami design token: color, typography, spacing</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Pokok spacing pada subbab ini</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; kerangka kerja terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pemisahan lapisan struktural dan lapisan ekspresif; komponen spanduk promosi terkendali; aturan kontras minimum pada latar gambar; pengarsipan aset musiman.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti design token: color, typography, spacing sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: wireframe fidelitas rendah menguji sebelum pengembangan. Unsur istilah yang menyusunnya (design token: color; typography; spacing) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami design token: color, typography, spacing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Slot ekspresif terkendali adalah area khusus pada komponen sistem yang mengizinkan variasi ilustrasi atau tema musiman sementara tombol aksi, teks inti, dan navigasi tetap mengikuti standar aksesibilitas (Kholmatova, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur design token: color, typography, spacing diringkas oleh pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi design token: color, typography, spacing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tetapkan zona mana yang boleh berganti tema musiman dan mana yang terkunci. 2. Gunakan lapisan latar gelap otomatis di balik teks putih pada spanduk foto. 3. Sediakan komponen promosi dengan beberapa templat baku. 4. Bersihkan gaya sementara segera setelah kampanye berakhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus design token: color dari awal sampai akhir: rumusan soal, penerapan pakem ambang Doherty: respons optimal di bawah 400 ms pada design token: color, typography, spacing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data design token: color yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang design token: color, typography, spacing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Selama festival belanja musiman, warna latar tajuk dapat berganti sementara ukuran font harga dan kontras tombol Bayar tetap terkunci minimal 4,5:1. Latihan: definisikan tiga aturan main bagi tim pemasaran saat memakai sistem desain.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami design token: color, typography, spacing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model design token: color, typography, spacing") dan subbab berikutnya ("Sintesis sementara mengenai design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembuatan materi iklan cetak atau video kampanye.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model design token: color, typography, spacing" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai design token: color, typography, spacing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil design token: color, typography, spacing sebagai bahan mentahnya.</p>
-
+  <p>Menyelaraskan tata kelola konflik pada Bab 15 (Norman, 2013).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menolak semua permintaan ekspresi kreatif sehingga tim pemasaran bekerja di luar sistem sepenuhnya.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai design token: color, typography, spacing</h3></summary>
-
+  <summary><h3>E. Strategi Adopsi Bertahap untuk Tim Kecil dan Menengah</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan pelajaran perusahaan besar ke skala realistis bagi studio produk dan tim rintisan di Indonesia.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan design token: color, typography, spacing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami design token: color, typography, spacing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil design token: color dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun strategi sistem desain ramping yang memberi nilai nyata sejak bulan pertama tanpa tim khusus penuh waktu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai design token: color dalam perbandingan pendekatan dalam memahami design token: color, typography, spacing</li>
-    <li>Pokok typography pada subbab ini</li>
-    <li>Pokok spacing pada subbab ini</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Fokus pada 20 persen komponen yang dipakai 80 persen layar; memanfaatkan fondasi open source yang disesuaikan tokennya; jadwal pemeliharaan ringan mingguan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah design token: color, typography, spacing, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: hukum Hick: keputusan melambat seiring jumlah pilihan. Unsur istilah yang menyusunnya (design token: color; typography; spacing) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami design token: color, typography, spacing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sistem desain ramping adalah implementasi bertahap yang memprioritaskan token inti, komponen paling sering dipakai, dan dokumentasi singkat agar tim kecil cepat menuai efisiensi (Frost, 2016).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ambang Doherty: respons optimal di bawah 400 ms. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks design token: color, typography, spacing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada design token: color, typography, spacing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Pilih lima komponen paling sering dipakai: tombol, input, kartu, modal, dan navigasi. 2. Definisikan palet warna semantik dan skala spasi dasar terlebih dahulu. 3. Dokumentasikan hanya aturan pakai penting di halaman ringkas. 4. Perluas katalog hanya ketika komponen dibutuhkan minimal dua fitur berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami design token: color, typography, spacing yang memuat design token: color: diketahui dan ditanyakan ditulis lebih dulu, pakem wireframe fidelitas rendah menguji sebelum pengembangan diterapkan pada design token: color, typography, spacing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada design token: color diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada design token: color, typography, spacing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tim berisi 8 orang lebih efektif merawat 12 komponen solid dengan adopsi 90 persen daripada membangun 80 komponen setengah matang. Latihan: susun daftar komponen fase satu untuk produk MVP Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami design token: color, typography, spacing. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait design token: color, typography, spacing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pendanaan modal ventura atau strategi akuisisi pasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait design token: color, typography, spacing" sebagai bekal masuk; tanpa bekal itu, design token: color, typography, spacing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami design token: color, typography, spacing untuk dipakai pada bab berikutnya, "Mekanisme di balik documentation)". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem lima pengguna cukup menemukan hampir semua masalah usabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi jembatan menuju peta jalan implementasi 90 hari pada Bab 18 (Mall, 2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghabiskan tiga bulan membangun sistem desain lengkap sebelum meluncurkan satu pun fitur kepada pengguna.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Etika Data, Privasi, dan Inklusi pada Komponen Produk Digital</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan standar antarmuka skala besar tidak mendorong pola manipulatif atau mengecualikan kelompok pengguna tertentu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menanamkan pagar pengaman etis pada komponen persetujuan, harga, dan pembatalan layanan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kesetaraan visual tombol terima dan tolak; kejelasan rincian biaya sebelum konfirmasi; kemudahan pembatalan langganan; keterbacaan bagi pengguna lanjut usia.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pagar pengaman etis komponen adalah aturan baku desain yang mencegah komponen sistem dipakai untuk mengaburkan biaya, memaksa persetujuan, atau mempersulit pembatalan (W3C, 2023).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan tombol batal dan tombol lanjut memiliki kejelasan ukuran dan posisi yang seimbang. 2. Tampilkan total akhir termasuk pajak dan biaya layanan di ringkasan konfirmasi. 3. Hindari kotak centang tambahan yang aktif secara bawaan tanpa persetujuan sadar. 4. Uji keterbacaan teks kecil pada layar ponsel beresolusi rendah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Komponen kotak centang persetujuan pemasaran selalu dalam status tidak tercentang secara bawaan dan teks labelnya tertulis jelas tanpa kalimat ganda negatif. Latihan: audit dua alur pembayaran populer untuk menemukan satu pola yang dapat dibuat lebih transparan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas audit kepatuhan hukum perlindungan data secara yuridis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat kualitas interaksi manusiawi dan aksesibilitas dari Bab 8 (Pickering, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjadikan tombol penolakan berstatus teks abu-abu pudar berkontras rendah agar sulit ditemukan pengguna.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Mekanisme di balik documentation)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian documentation) dan kedudukannya dalam bab ini; Mekanisme documentation) langkah demi langkah; Bukti, data, dan contoh pendukung documentation); Penerapan documentation) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik documentation) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Peta Jalan Implementasi, Evolusi, dan Masa Depan Design System</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup merangkum langkah praktis membangun sistem desain dari nol hingga matang dalam peta jalan 90 hari serta menyiapkan arsitektur terhadap perubahan teknologi antarmuka.</p>
   <details>
-  <summary><h3>A. Pengertian documentation) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tahapan Kematangan Sistem Desain</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan perjalanan organisasi dari kumpulan gaya tidak terstruktur menuju bahasa desain lintas produk yang otonom.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan documentation) secara tepat dalam rangkaian mekanisme di balik documentation). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai documentation) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mendiagnosis posisi kematangan sistem desain timnya saat ini dan langkah naik tingkat berikutnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian documentation) dalam mekanisme di balik documentation)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; dimensi hitung terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Tahap awal tanpa standar; tahap katalog komponen dasar; tahap sistem terkelola dengan token dan CI; tahap ekosistem matang dengan tata kelola dan metrik dampak.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah documentation), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: ambang Doherty: respons optimal di bawah 400 ms. Unsur istilah yang menyusunnya (documentation)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik documentation) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Model kematangan sistem desain adalah kerangka bertingkat yang menggambarkan sejauh mana token, komponen, dokumentasi, pengujian, dan tata kelola telah tertanam dalam budaya kerja produk (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: heuristik pertama Nielsen: visibilitas status sistem. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks documentation).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada documentation), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Nilai lima dimensi: token, komponen, dokumentasi, pengujian, dan tata kelola. 2. Identifikasi dimensi paling lemah sebagai prioritas kuartal ini. 3. Hindari melompat ke otomasi rumit sebelum kesepakatan penamaan selesai. 4. Tinjau ulang skor kematangan setiap enam bulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik documentation) yang memuat documentation): diketahui dan ditanyakan ditulis lebih dulu, pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas diterapkan pada documentation) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada documentation) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada documentation), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tim yang sudah memiliki 30 komponen Figma tetapi belum memiliki dokumentasi atau pengujian visual berada di tahap transisi menuju sistem terkelola. Latihan: beri skor 1 sampai 4 pada kelima dimensi untuk tim Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik documentation) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme documentation) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penilaian sertifikasi kematangan manajemen TI eksternal.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, documentation) meletakkan bekal bagi seluruh rangkaian mekanisme di balik documentation). Ke depan, hasilnya diteruskan ke "Mekanisme documentation) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem hukum Hick: keputusan melambat seiring jumlah pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme documentation) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan documentation) secara tepat dalam rangkaian mekanisme di balik documentation). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil documentation) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme documentation) langkah demi langkah dalam mekanisme di balik documentation)</li>
-    <li>Kerangka: PSSUQ mengukur kepuasan pasca pengujian usabilitas; kerangka kerja terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: documentation) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — hukum Hick: keputusan melambat seiring jumlah pilihan. Unsur istilah yang menyusunnya (documentation)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik documentation) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada documentation) bertumpu pada pakem kelompok ini: heuristik pertama Nielsen: visibilitas status sistem. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal documentation) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik documentation) diambil kasus yang memuat documentation), lalu documentation) dikerjakan mengikuti pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data documentation) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga documentation) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik documentation). Ruang subbab sebelumnya ("Pengertian documentation) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung documentation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian documentation) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, documentation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung documentation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik documentation) dengan pakem ambang Doherty: respons optimal di bawah 400 ms; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Merangkum keseluruhan bab teknis dari Bab 1 hingga Bab 17 (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada documentation), kekeliruan khas pembaca adalah tertukar antara documentation) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengukur kematangan hanya dari kecanggihan alat otomatis sementara tim masih berdebat soal nama warna dasar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung documentation)</h3></summary>
-
+  <summary><h3>B. Rencana Peluncuran 90 Hari Pertama</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan cetak biru bertahap yang realistis untuk memulai atau merapikan sistem desain tanpa menghentikan pengiriman fitur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan documentation) secara tepat dalam rangkaian mekanisme di balik documentation). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil documentation) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun jadwal bulanan berisi hasil nyata, pemilik tugas, dan tolok ukur keberhasilan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik documentation)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung documentation) pada subbab ini</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hari 1 sampai 30 audit inventaris dan token inti; Hari 31 sampai 60 lima komponen prioritas dan portal awal; Hari 61 sampai 90 pengujian, proyek percontohan, dan tata kelola ringan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: documentation) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — hukum Hick: keputusan melambat seiring jumlah pilihan. Istilah penyusunnya — documentation) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik documentation). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Proyek percontohan sistem desain adalah penerapan awal komponen dan token pada satu alur produk nyata untuk memvalidasi kelancaran kerja sebelum disebarkan ke seluruh organisasi (Frost, 2016).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada documentation) bertumpu pada pakem kelompok ini: lima pengguna cukup menemukan hampir semua masalah usabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal documentation) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Selesaikan audit antarmuka dan sepakati skala token warna serta spasi pada bulan pertama. 2. Bangun komponen paling berdampak lengkap dengan cerita Storybook pada bulan kedua. 3. Uji coba pada satu fitur aktif dan kumpulkan masukan pengembang pada bulan ketiga. 4. Publikasikan laporan hasil dan rencana kuartal berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik documentation) diambil kasus yang memuat documentation), lalu documentation) dikerjakan mengikuti pakem wireframe fidelitas rendah menguji sebelum pengembangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data documentation) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga documentation) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada akhir hari ke-90, tim menargetkan minimal satu halaman produksi berjalan penuh memakai token semantik dan lima komponen inti lulus pengujian aksesibilitas. Latihan: sesuaikan jadwal 90 hari ini dengan kapasitas jam kerja tim Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik documentation). Ruang subbab sebelumnya ("Mekanisme documentation) langkah demi langkah") dan subbab berikutnya ("Penerapan documentation) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perencanaan anggaran belanja modal perangkat keras perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme documentation) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, documentation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan documentation) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik documentation) dengan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan documentation) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan documentation) secara tepat dalam rangkaian mekanisme di balik documentation). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai documentation) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan documentation) pada kasus nyata dalam mekanisme di balik documentation)</li>
-    <li>Kerangka: hukum Hick: keputusan melambat seiring jumlah pilihan; dimensi hitung terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: documentation) dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — ambang Doherty: respons optimal di bawah 400 ms. Istilah penyusunnya — documentation) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik documentation). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada documentation) bertumpu pada pakem kelompok ini: hukum Hick: keputusan melambat seiring jumlah pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal documentation) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik documentation) diambil kasus yang memuat documentation), lalu documentation) dikerjakan mengikuti pakem heuristik pertama Nielsen: visibilitas status sistem sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data documentation) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga documentation) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik documentation) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung documentation)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan documentation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung documentation)" sebagai bekal masuk; tanpa bekal itu, documentation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan documentation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik documentation) dengan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengintegrasikan praktik Atomic Design Bab 2 dan tata kelola Bab 15 (Mall, 2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada documentation), kekeliruan khas pembaca adalah tertukar antara documentation) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencoba merombak seluruh produk lama sekaligus pada bulan pertama sehingga memicu penolakan dari tim bisnis.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan documentation)</h3></summary>
-
+  <summary><h3>C. Mengelola Migrasi Sistem Lama (Legacy) ke Sistem Baru</h3></summary>
+  <p><strong>Catatan:</strong> Menghadapi realitas bahwa mayoritas tim tidak memulai dari layar kosong melainkan dari kode dan desain warisan bertahun-tahun.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan documentation) secara tepat dalam rangkaian mekanisme di balik documentation). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok documentation) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan strategi strangler fig secara bertahap untuk mengganti komponen lama tanpa downtime.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan documentation) dalam mekanisme di balik documentation)</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pembekuan fitur baru pada komponen lama; pemetaan pengganti bertahap; pembaruan halaman paling sering diakses lebih dulu; pemantauan penurunan berkas usang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah documentation), dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: PSSUQ mengukur kepuasan pasca pengujian usabilitas. Pembaca dikenalkan pada kosakata pokoknya — documentation) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik documentation), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Migrasi bertahap strangler fig adalah pendekatan pembaruan di mana layar dan fitur baru selalu dibangun dengan sistem baru sementara bagian lama diganti sedikit demi sedikit saat tersentuh perbaikan (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks documentation).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada documentation), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Pastikan semua fitur baru wajib memakai sistem desain baru. 2. Prioritaskan halaman bernilai bisnis tinggi untuk migrasi terjadwal. 3. Bungkus atau alihkan warna lama ke token baru sebagai langkah jembatan. 4. Rayakan setiap pencapaian penghapusan blok kode usang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik documentation) yang memuat documentation): diketahui dan ditanyakan ditulis lebih dulu, pakem hukum Hick: keputusan melambat seiring jumlah pilihan diterapkan pada documentation) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada documentation) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada documentation), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika 10 persen halaman baru dibuat setiap bulan menggunakan sistem baru dan 5 halaman lama dimigrasikan per sprint, porsi kode warisan terus menyusut tanpa menghentikan rilis fitur. Latihan: buat urutan prioritas migrasi untuk lima halaman aplikasi Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik documentation) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan documentation) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik refaktorisasi basis data relasional warisan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan documentation) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, documentation) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik documentation) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem lima pengguna cukup menemukan hampir semua masalah usabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melanjutkan strategi deprecation dan codemod dari Bab 14 (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada documentation) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (wireframe fidelitas rendah menguji sebelum pengembangan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghentikan pengembangan fitur bisnis selama berbulan-bulan demi menulis ulang seluruh antarmuka dalam satu kali lompatan besar.</p>
   </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Desain Sistem: Design System dan Komponen" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Interaksi Manusia-Komputer dan Desain UX). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen sebagai benang merah bahasannya.</p>
-
   <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>D. Menyiapkan Arsitektur Menghadapi Evolusi Teknologi Antarmuka</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga agar investasi sistem desain tidak terikat mati pada satu kerangka kerja atau tren visual sesaat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mempertahankan pemisahan lapisan token netral, spesifikasi perilaku, dan implementasi kerangka kerja.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; dimensi hitung terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Format token terbuka W3C; kontrak perilaku komponen independen kerangka kerja; pemanfaatan Web Components atau adaptor; adaptasi antarmuka berbasis suara dan AI.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Portabilitas sistem desain adalah kemampuan mentransfer definisi token, prinsip aksesibilitas, dan kontrak interaksi lintas teknologi tanpa merancang ulang identitas produk dari nol (W3C, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: wireframe fidelitas rendah menguji sebelum pengembangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Simpan sumber kebenaran token dalam format data netral seperti JSON. 2. Dokumentasikan perilaku komponen dalam bahasa spesifikasi umum bukan nama hook kerangka kerja tertentu. 3. Jaga konsistensi istilah dan hirarki informasi agar mudah diterjemahkan ke antarmuka percakapan. 4. Evaluasi teknologi baru melalui uji coba terisolasi sebelum adopsi luas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem lima pengguna cukup menemukan hampir semua masalah usabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Saat tim bermigrasi dari pustaka tampilan lama ke versi baru, seluruh nilai warna, spasi, tipografi, dan pedoman aksesibilitas tetap utuh karena tersimpan terpisah dari kode tampilan. Latihan: cek satu komponen inti Anda dan tandai bagian mana yang masih terikat pada satu kerangka kerja.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pelatihan model kecerdasan buatan atau rekayasa prompt kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen dengan pakem ambang Doherty: respons optimal di bawah 400 ms; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; dimensi hitung terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: hukum Hick: keputusan melambat seiring jumlah pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem ambang Doherty: respons optimal di bawah 400 ms sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen dengan pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup lingkaran pembahasan distribusi token pada Bab 5 dan dokumentasi Bab 11 (Frost, 2016).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menanam seluruh keputusan desain langsung di dalam kode spesifik satu kerangka kerja tanpa berkas token netral.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>E. Evaluasi Akhir, Portofolio Sistem, dan Langkah Lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Menutup buku dengan panduan menyusun dokumentasi studi kasus sistem desain yang terukur serta arah pengembangan keterampilan berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu merangkum hasil pembangunan sistem desain menjadi studi kasus profesional dan menentukan bacaan lanjutan sesuai bidang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: ambang Doherty: respons optimal di bawah 400 ms; dimensi hitung terkait: heuristik pertama Nielsen: visibilitas status sistem</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Struktur studi kasus masalah-proses-dampak; penyimpanan artefak tanpa data sensitif; penghubung menuju psikologi desain dan visual lanjutan; komitmen perbaikan berkelanjutan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Studi kasus sistem desain adalah narasi terukur yang menjelaskan tantangan skala, keputusan arsitektur token serta komponen, hambatan organisasi, dan dampak akhir bagi tim serta pengguna (Mall, 2023).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: wireframe fidelitas rendah menguji sebelum pengembangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Susun latar belakang skala tim dan masalah konsistensi awal. 2. Jelaskan dua keputusan tersulit beserta alternatif yang dipertimbangkan. 3. Lampirkan metrik nyata seperti kenaikan adopsi atau penurunan cacat aksesibilitas. 4. Tutup dengan refleksi pembelajaran yang dapat diulang pada proyek berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem ambang Doherty: respons optimal di bawah 400 ms pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Format ringkasan efektif: satu paragraf konteks, tiga poin keputusan arsitektur token dan komponen, serta dua angka dampak terukur pasca-peluncuran. Latihan: susun draf kerangka studi kasus satu halaman dari proyek desain Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembahasan detail psikologi kognitif antarmuka (dibahas di Buku 17) maupun estetika visual detail (dibahas di Buku 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem hukum Hick: keputusan melambat seiring jumlah pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; kerangka kerja terkait: lima pengguna cukup menemukan hampir semua masalah usabilitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — heuristik pertama Nielsen: visibilitas status sistem. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: lima pengguna cukup menemukan hampir semua masalah usabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem hukum Hick: keputusan melambat seiring jumlah pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen dengan pakem ambang Doherty: respons optimal di bawah 400 ms; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi penutup yang menghubungkan seluruh rangkaian Interaksi Manusia-Komputer menuju Buku 17 (Kholmatova, 2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap sistem desain sebagai proyek yang selesai selamanya padahal produk dan kebutuhan pengguna terus berevolusi.</p>
   </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; dimensi hitung terkait: wireframe fidelitas rendah menguji sebelum pengembangan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: hukum Hick: keputusan melambat seiring jumlah pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem ambang Doherty: respons optimal di bawah 400 ms sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen dengan pakem wireframe fidelitas rendah menguji sebelum pengembangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: heuristik pertama Nielsen: visibilitas status sistem; kerangka kerja terkait: hukum Hick: keputusan melambat seiring jumlah pilihan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Interaksi Manusia-Komputer dan Desain UX — heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: hukum Hick: keputusan melambat seiring jumlah pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem ambang Doherty: respons optimal di bawah 400 ms sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen dengan pakem lima pengguna cukup menemukan hampir semua masalah usabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: wireframe fidelitas rendah menguji sebelum pengembangan; kerangka kerja terkait: PSSUQ mengukur kepuasan pasca pengujian usabilitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Interaksi Manusia-Komputer dan Desain UX: heuristik pertama Nielsen: visibilitas status sistem. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima pengguna cukup menemukan hampir semua masalah usabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem PSSUQ mengukur kepuasan pasca pengujian usabilitas diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: desain Sistem: Design System dan Komponen. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Interaksi Manusia-Komputer dan Desain UX. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem ambang Doherty: respons optimal di bawah 400 ms dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
