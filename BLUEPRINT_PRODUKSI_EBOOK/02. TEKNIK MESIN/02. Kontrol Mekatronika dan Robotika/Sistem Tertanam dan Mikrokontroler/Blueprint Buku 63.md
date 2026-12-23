@@ -1054,7 +1054,7 @@
   </details>
   <details>
   <summary><h3>D. Uji batas hiperbolik (Hyperbolic Bound) yang lebih ketat</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan penyempurnaan Bini–Buttazzo–Buttazzo yang melonggarkan ambang uji cukup dibanding Liu &amp; Layland tanpa iterasi rumit. (Liu &amp; Layland, 1973).</p>
+  <p><strong>Catatan:</strong> Memperkenalkan penyempurnaan Bini–Buttazzo–Buttazzo yang melonggarkan ambang uji cukup dibanding Liu &amp; Layland tanpa iterasi rumit. (Bini dkk., 2003).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Usai 8D, pembaca dapat menguji kelayakan RMS dengan perkalian sederhana ∏(U_i + 1) &lt;= 2.</p>
@@ -1075,7 +1075,7 @@
   <h4>Keterkaitan</h4>
   <p>Meneruskan 8B; mengantar ke uji eksak penuh di Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan sistem gagal saat P_H = 2,05 padahal uji hiperbolik pun bersifat sufficient (belum tentu gagal). (Liu &amp; Layland, 1973).</p>
+  <p>Menyimpulkan sistem gagal saat P_H = 2,05 padahal uji hiperbolik pun bersifat sufficient (belum tentu gagal). (Bini dkk., 2003).</p>
   </details>
   <details>
   <summary><h3>E. Deadline-Monotonic Scheduling (DMS) untuk tenggat relatif D_i &lt; T_i</h3></summary>
@@ -1149,7 +1149,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tentukan B_i maksimum untuk setiap tugas τ_i dari hasil audit critical section/PRIMASK. 2. Tambahkan B_i di suku awal rekurensi RTA. 3. Jalankan iterasi sampai konvergen atau melampaui D_i.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada τ_3 contoh 9A, jika muncul B_3 = 1 ms: R^(0)=3; R^(1)=3+1+2=6; R^(2)=3+2+2=7; R^(3)=3+2+4=9 (konvergen di 9 ms, masih &lt;= 12). Terlihat B_3 = 1 ms menaikkan R_3 sebesar 3 ms! Latihan: berapa R_2 jika B_2 = 1 ms (τ_1: C=1,T=4; τ_2: C=2,T=6)? Jawab: R^(0)=3; R^(1)=3+1=4; R^(2)=3+1=4 → R_2 = 4 ms.</p>
+  <p>Contoh: pada τ_3 contoh 9A, jika muncul B_3 = 1 ms: R^(0)=3; R^(1)=3+1+2=6; R^(2)=3+2+2=7; R^(3)=3+2+4=9; R^(4)=3+3+4=10; R^(5)=3+3+4=10 (konvergen di 10 ms, masih &lt;= 12). Terlihat B_3 = 1 ms menaikkan R_3 sebesar 4 ms! Latihan: berapa R_2 jika B_2 = 1 ms (τ_1: C=1,T=4; τ_2: C=2,T=6)? Jawab: R^(0)=3; R^(1)=3+1=4; R^(2)=3+1=4 → R_2 = 4 ms.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas 9B: blocking bare-metal terbatas; analisis rinci protokol priority ceiling RTOS berada di Buku 64.</p>
   <h4>Keterkaitan</h4>
@@ -1442,7 +1442,7 @@
   </details>
   <details>
   <summary><h3>D. Deadlock dasar: empat syarat Coffman dan pencegahannya</h3></summary>
-  <p><strong>Catatan:</strong> Membahas kondisi saling tunggu abadi (circular wait) ketika dua sumber daya dikunci dengan urutan terbalik. (MISRA, 2023).</p>
+  <p><strong>Catatan:</strong> Membahas kondisi saling tunggu abadi (circular wait) ketika dua sumber daya dikunci dengan urutan terbalik. (Coffman dkk., 1971; pencegahan bahasa C merujuk MISRA, 2023).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Usai 11D, pembaca dapat mendeteksi potensi deadlock dari urutan pengambilan kunci dan memperbaikinya lewat lock ordering.</p>
@@ -1463,7 +1463,7 @@
   <h4>Keterkaitan</h4>
   <p>Melengkapi Bab 11 sebelum melangkah ke timer dan pencuplikan waktu-nyata (Bab 12).</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengandalkan watchdog reset sebagai satu-satunya cara mengatasi deadlock pada sistem berprioritas ganda. (MISRA, 2023).</p>
+  <p>Mengandalkan watchdog reset sebagai satu-satunya cara mengatasi deadlock pada sistem berprioritas ganda. (Coffman dkk., 1971; pencegahan bahasa C merujuk MISRA, 2023).</p>
   </details>
   <details>
   <summary><h3>E. Jalur eskalasi kegagalan: dari jitter ke miss deadline</h3></summary>
@@ -1813,14 +1813,14 @@
     <li>τ_1 (P0, D=0,10): W_1 = 0,05 + 0,02 = 0,07 ms; R_1 = 0,07 + 0,01 = 0,08 ms &lt;= 0,10 ms (S_1 = +0,02 ms, LULUS).</li>
     <li>τ_2 (P1, D=1,00): W^(0) = 0,28; W^(1) = 0,28 + ceil(0,29/0,5)×0,05 = 0,33; W^(2) = 0,33 (konvergen); R_2 = 0,34 ms &lt;= 1,00 ms (S_2 = +0,66 ms, LULUS).</li>
     <li>τ_3 (P2, D=2,00): W^(0) = 0,33; W^(1) = 0,33 + 0,05 + 0,26 = 0,64; W^(2) = 0,33 + 0,10 + 0,26 = 0,69; W^(3) = 0,69; R_3 = 0,70 ms &lt;= 2,00 ms (S_3 = +1,30 ms, LULUS).</li>
-    <li>τ_4 (P3, D=5,00): W^(0) = 0,93; W^(1) = 0,93 + 0,10 + 0,26 + 0,31 = 1,60; W^(2) = 0,93 + 0,20 + 0,52 + 0,31 = 1,96; W^(3) = 0,93 + 0,25 + 0,52 + 0,31 = 2,01; W^(4) = 0,93 + 0,25 + 0,78 + 0,62 = 2,58; W^(5) = 0,93 + 0,30 + 0,78 + 0,62 = 2,63; W^(6) = 2,63; R_4 = 2,64 ms &lt;= 5,00 ms (S_4 = +2,36 ms, LULUS).</li>
+    <li>τ_4 (P3, D=5,00): W^(0) = 0,93; W^(1) = 0,93 + 0,10 + 0,26 + 0,31 = 1,60; W^(2) = 0,93 + 0,20 + 0,52 + 0,31 = 1,96; W^(3) = 0,93 + 0,20 + 0,52 + 0,31 = 1,96 (konvergen); R_4 = 1,97 ms &lt;= 5,00 ms (S_4 = +3,03 ms, LULUS).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Konvergensi RTA: titik ketika W_i^(k+1) sama persis dengan W_i^(k).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung R_i per level prioritas dari P0 ke P3. 2. Pastikan pembilang ceil menggunakan (W + J_j). 3. Tambahkan J_i di akhir untuk mendapatkan R_i dan bandingkan dengan D_i.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pengecekan τ_4 di W=2,01: ceil((2,01+0,01)/0,5)=5 (×0,05=0,25); ceil(2,02/1)=3 (×0,26=0,78); ceil(2,02/2)=2 (×0,31=0,62); total 0,93+0,25+0,78+0,62=2,58 ms. Latihan: cek iterasi berikutnya saat W=2,58! Jawab: ceil(2,59/0,5)=6 (0,30); lainnya tetap → 0,93+0,30+0,78+0,62 = 2,63 ms.</p>
+  <p>Contoh pengecekan konvergensi τ_4 di W=1,96: ceil((1,96+0,01)/0,5)=ceil(3,94)=4 (×0,05=0,20); ceil(1,97/1)=2 (×0,26=0,52); ceil(1,97/2)=1 (×0,31=0,31); total 0,93+0,20+0,52+0,31=1,96 ms (konvergen!). Latihan: hitung nilai R_4 dan slack S_4! Jawab: R_4 = 1,96 + 0,01 = 1,97 ms; S_4 = 5,00 − 1,97 = +3,03 ms.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas 14C: perhitungan aritmetika deterministik berdasarkan angka input 14A.</p>
   <h4>Keterkaitan</h4>
@@ -1851,7 +1851,7 @@
   <h4>Keterkaitan</h4>
   <p>Menerapkan ilmu Bab 2E ke studi kasus nyata.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh sistem kuat hanya karena τ_4 punya slack besar (+2,36 ms), padahal τ_1 hanya berjarak 20 µs dari kegagalan. (Yiu, 2016).</p>
+  <p>Menganggap seluruh sistem kuat hanya karena τ_4 punya slack besar (+3,03 ms), padahal τ_1 hanya berjarak 20 µs dari kegagalan. (Yiu, 2016).</p>
   </details>
   <details>
   <summary><h3>E. Rencana validasi perangkat keras untuk menutup studi kasus</h3></summary>
@@ -1870,7 +1870,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Aktifkan pencacah DWT-&gt;CYCCNT pada keempat ISR. 2. Rekam 100.000 siklus saat sistem penuh beban komunikasi + motor. 3. Bandingkan R_measured_max terhadap R_RTA dan D_i.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kriteria lulus: R_1_meas &lt;= 0,06 ms, R_2_meas &lt;= 0,34 ms, R_3_meas &lt;= 0,70 ms, R_4_meas &lt;= 2,64 ms dengan 0 kejadian deadline miss. Latihan: apa tindakan pertama jika R_2_meas = 0,48 ms (&gt; prediksi 0,34 ms)? Jawab: audit ulang apakah C_2 terukur melebihi 0,25 ms atau terdapat DMA contention/wait state tersembunyi.</p>
+  <p>Contoh kriteria lulus: R_1_meas &lt;= 0,06 ms, R_2_meas &lt;= 0,34 ms, R_3_meas &lt;= 0,70 ms, R_4_meas &lt;= 1,97 ms dengan 0 kejadian deadline miss. Latihan: apa tindakan pertama jika R_2_meas = 0,48 ms (&gt; prediksi 0,34 ms)? Jawab: audit ulang apakah C_2 terukur melebihi 0,25 ms atau terdapat DMA contention/wait state tersembunyi.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas 14E: protokol validasi tingkat laboratorium; sertifikasi keselamatan resmi memerlukan uji tambahan.</p>
   <h4>Keterkaitan</h4>
@@ -2403,8 +2403,10 @@
 <ul>
   <li>Liu, C. L., &amp; Layland, J. W. (1973). Scheduling Algorithms for Multiprogramming in a Hard-Real-Time Environment. JACM, 20(1), 46–61. https://www.cs.ru.nl/~hooman/DES/liu-layland.pdf</li>
   <li>Arm Limited. (2010). Cortex-M3 Technical Reference Manual — Nested Vectored Interrupt Controller (NVIC). https://developer.arm.com/documentation/ddi0337/e/Introduction/Components--hierarchy--and-implementation/NVIC</li>
-  <li>Yiu, J. (2016). A Beginner's Guide on Interrupt Latency and Interrupt Latency of the Arm Cortex-M Processors. Arm Community. https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-Blog/posts/beginner-guide-on-interrupt-latency-and-interrupt-latency-of-the-arm-cortex-m-processors</li>
+  <li>Yiu, J. (2016). A Beginner's Guide on Interrupt Latency of the Arm Cortex-M Processors. Arm Community. https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-Blog/posts/beginner-guide-on-interrupt-latency-and-interrupt-latency-of-the-arm-cortex-m-processors</li>
   <li>Bril, R. J., Lukkien, J. J., &amp; Verhaegh, W. F. J. (2006). Worst-Case Response Time Analysis (merujuk Joseph &amp; Pandya, 1986). TU Eindhoven. https://pure.tue.nl/ws/files/2423979/200619.pdf</li>
   <li>MISRA. (2023). MISRA C: Guidelines for the Use of the C Language in Critical Systems. https://misra.org.uk/</li>
+  <li>Bini, E., Buttazzo, G. C., &amp; Buttazzo, G. M. (2003). Rate Monotonic Analysis: The Hyperbolic Bound. IEEE Transactions on Computers, 52(7), 933–942.</li>
+  <li>Coffman, E. G., Elphick, M., &amp; Shoshani, A. (1971). System Deadlocks. ACM Computing Surveys, 3(2), 67–78.</li>
 </ul>
 </details>
