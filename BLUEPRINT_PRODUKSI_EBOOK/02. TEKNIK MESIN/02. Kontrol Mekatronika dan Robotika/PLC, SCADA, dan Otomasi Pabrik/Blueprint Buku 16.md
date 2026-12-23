@@ -818,7 +818,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan dan menerapkan menegaskan garis demarkasi antara pengenalan POU di Buku 16 dan desain modular skala besar di Buku 18 secara tepat pada konteks ringkasan batas cakupan organisasi POU menuju buku 18.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan garis demarkasi antara pengenalan POU di Buku 16 dan desain modular skala besar di Buku 18 secara tepat pada konteks ringkasan batas cakupan organisasi POU menuju buku 18.</p>
 
   <h4>Poin bahasan</h4>
   <p>Menegaskan garis demarkasi antara pengenalan POU di Buku 16 dan desain modular skala besar di Buku 18.</p>
@@ -1852,7 +1852,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan dan menerapkan mengganti pola lompatan tidak terstruktur IL dengan IF–THEN, CASE, dan pemanggilan FB bernama di ST secara tepat pada konteks konversi lompatan (jmp/jmpc), panggilan blok (cal), dan ret ke ST.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan penggantian pola lompatan tidak terstruktur IL dengan IF–THEN, CASE, dan pemanggilan FB bernama di ST secara tepat pada konteks konversi lompatan (jmp/jmpc), panggilan blok (cal), dan ret ke ST.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mengganti pola lompatan tidak terstruktur IL dengan IF–THEN, CASE, dan pemanggilan FB bernama di ST.</p>
@@ -2338,7 +2338,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan dan menerapkan mengontrol akses baca dan tulis ke variabel internal FB dengan validasi batas secara otomatis secara tepat pada konteks property (get/set) untuk validasi nilai dan perlindungan enkapsulasi.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan kontrol akses baca dan tulis ke variabel internal FB dengan validasi batas secara otomatis secara tepat pada konteks property (get/set) untuk validasi nilai dan perlindungan enkapsulasi.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mengontrol akses baca dan tulis ke variabel internal FB dengan validasi batas secara otomatis.</p>
@@ -2531,7 +2531,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan dan menerapkan membangun larik penyimpan jejak kejadian (timestamp + kode error + langkah SFC) di memori lokal terbatas secara tepat pada konteks pencatatan diagnostik lokal (ring buffer) untuk analisis pasca-kejadian.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan pembangunan larik penyimpan jejak kejadian (timestamp + kode error + langkah SFC) di memori lokal terbatas secara tepat pada konteks pencatatan diagnostik lokal (ring buffer) untuk analisis pasca-kejadian.</p>
 
   <h4>Poin bahasan</h4>
   <p>Membangun larik penyimpan jejak kejadian (timestamp + kode error + langkah SFC) di memori lokal terbatas.</p>
@@ -2609,7 +2609,7 @@
   <p>U = Σ(C_i / T_i); untuk n = 3, U_LL(3) = 77,98%; ruang sisa (headroom).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus uji kecukupan Rate Monotonic Analysis (RMA): U = Σ(C_i / T_i) dan batas Liu–Layland U_LL(n) = n · (2^(1/n) − 1). Untuk n = 3 diperoleh U_LL(3) = 77,98%; jika U ≤ U_LL(n) maka seluruh Task periodik dijamin memenuhi tenggat. Apabila U > U_LL(n), lanjutkan ke uji WCRT eksak pada Subbab 16.C. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
+  <p>Rumus uji kecukupan Rate Monotonic Analysis (RMA): U = Σ(C_i / T_i) dan batas Liu–Layland U_LL(n) = n · (2^(1/n) − 1). Untuk n = 3 diperoleh U_LL(3) = 77,98%; jika U ≤ U_LL(n) maka seluruh Task periodik dijamin memenuhi tenggat. Apabila U > U_LL(n), lanjutkan ke uji WCRT eksak pada Subbab 16.C. Rujukan: [S12] (Liu &amp; Layland 1973); [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung studi kasus terverifikasi: 0,42/2,0 (21,0%) + 1,65/10,0 (16,5%) + 6,40/50,0 (12,8%) = 50,3% ≤ 77,98% (headroom 27,68%). Latihan: tambahkan satu Task keempat (T = 20 ms, C = 2,0 ms) lalu periksa kembali total utilisasi terhadap U_LL(4) = 75,68%.</p>
@@ -2640,7 +2640,7 @@
   <p>R_i^(k+1) = C_i + Σ_{j &lt; i} ceil(R_i^(k) / T_j) · C_j; syarat lulus R_i ≤ T_i.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan iteratif WCRT (titik tetap): R_i^(0) = C_i, lalu R_i^(k+1) = C_i + Σ_{j &lt; i} ceil(R_i^(k) / T_j) · C_j hingga konvergen (R_i^(k+1) = R_i^(k)) atau melewati tenggat T_i. Syarat lolos deterministik adalah R_i ≤ T_i untuk setiap Task prioritas i. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
+  <p>Persamaan iteratif WCRT (titik tetap): R_i^(0) = C_i, lalu R_i^(k+1) = C_i + Σ_{j &lt; i} ceil(R_i^(k) / T_j) · C_j hingga konvergen (R_i^(k+1) = R_i^(k)) atau melewati tenggat T_i. Syarat lolos deterministik adalah R_i ≤ T_i untuk setiap Task prioritas i. Rujukan: [S11] (Joseph &amp; Pandya 1986); [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Verifikasi studi kasus: Task_Fast R = 0,42 ms; Task_PID R = 1,65 + ceil(2,49/2)·0,42 = 2,49 ms; Task_Seq R = 6,40 + 7·0,42 + 2·1,65 = 12,64 ms (semua ≤ T_i). Latihan: selesaikan iterasi R untuk Task_PID jika WCET Task_Fast naik dari 0,42 ms menjadi 0,70 ms.</p>
@@ -2654,6 +2654,8 @@
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan WCET sekali saja tanpa memakai fungsi ceil untuk menghitung penyelaan berulang dari Task berkecepatan tinggi.</p>
 
+    <p>Rujukan utama: [S11] (Joseph &amp; Pandya 1986); [S3] (IEC 61131-3:2013).</p>
+
   </details>
 
   <details>
@@ -2662,7 +2664,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan dan menerapkan menyisihkan porsi waktu CPU untuk HMI, diagnostik online, dan kompilasi perubahan daring tanpa mengganggu kendali secara tepat pada konteks penjadwalan tugas latar belakang (freewheeling) dan layanan komunikasi.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan penyisihan porsi waktu CPU untuk HMI, diagnostik online, dan kompilasi perubahan daring tanpa mengganggu kendali secara tepat pada konteks penjadwalan tugas latar belakang (freewheeling) dan layanan komunikasi.</p>
 
   <h4>Poin bahasan</h4>
   <p>Menyisihkan porsi waktu CPU untuk HMI, diagnostik online, dan kompilasi perubahan daring tanpa mengganggu kendali.</p>
@@ -3218,4 +3220,6 @@
   <li><strong>[S8]</strong> John, K.-H. &amp; Tiegelkamp, M. (2010), <em>IEC 61131-3: Programming Industrial Automation Systems</em> (2nd ed.), Springer.</li>
   <li><strong>[S9]</strong> PLCopen (2016), <em>PLCopen Coding Guidelines v1.0</em>, PLCopen Organization.</li>
   <li><strong>[S10]</strong> IEC 61131-4:2004, <em>Programmable controllers — Part 4: User guidelines</em>, International Electrotechnical Commission (IEC).</li>
+  <li><strong>[S11]</strong> Joseph, M., &amp; Pandya, P. (1986). Finding response times in a real-time system. <em>The Computer Journal</em>, 29(5), 390–395.</li>
+  <li><strong>[S12]</strong> Liu, C. L., &amp; Layland, J. W. (1973). Scheduling algorithms for multiprogramming in a hard-real-time environment. <em>Journal of the ACM</em>, 20(1), 46–61.</li>
 </ul>
