@@ -88,7 +88,7 @@
   <p><strong>Catatan:</strong> Subbab 1D membahas memeriksa nilai θ = 60° saat sin 120° = sin 60° = √3/2 (rujukan Abramson, 2015, Bab 9.3).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target utama 1D: menuntaskan analisis kapan sin 2θ bernilai sama dengan sin θ pada kuadran i berdasarkan θ=60°.</p>
+  <p>Target utama 1D: menuntaskan analisis kapan sin 2θ bernilai sama dengan sin θ pada kuadran I berdasarkan θ=60°.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: memeriksa nilai θ = 60° saat sin 120° = sin 60° = √3/2</li>
@@ -218,7 +218,7 @@
   <p><strong>Catatan:</strong> Subbab 2C membahas memperhatikan tanda positif sin 120° dan tanda negatif cos 120° menghasilkan sin 240° negatif (rujukan Abramson, 2015, Bab 9.3).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi yang dituju di 2C ialah pembuktian evaluasi sin 2θ di kuadran ii (θ=120°) pada sudut 120°.</p>
+  <p>Kompetensi yang dituju di 2C ialah pembuktian evaluasi sin 2θ di kuadran II (θ=120°) pada sudut 120°.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: memperhatikan tanda positif sin 120° dan tanda negatif cos 120° menghasilkan sin 240° negatif</li>
@@ -268,7 +268,7 @@
   <p><strong>Catatan:</strong> Subbab 2E membahas membuktikan perkalian dua nilai negatif sin 210° dan cos 210° memberi sin 420° positif (rujukan Abramson, 2015, Bab 9.3).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi yang dituju di 2E ialah pembuktian uji tanda sin 2θ ketika θ di kuadran iii (θ=210°) pada sudut 210°.</p>
+  <p>Kompetensi yang dituju di 2E ialah pembuktian uji tanda sin 2θ ketika θ di kuadran III (θ=210°) pada sudut 210°.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: membuktikan perkalian dua nilai negatif sin 210° dan cos 210° memberi sin 420° positif</li>
@@ -323,7 +323,7 @@
   <p><strong>Catatan:</strong> Subbab 3B membahas mengganti sin²θ dengan 1 − cos²θ agar ekspresi hanya memuat fungsi kosinus (rujukan Stewart et al., 2016, Bab 7.3).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar sanggup menerapkan substitusi pythagoras ke bentuk 2cos²θ − 1 untuk sudut θ=28° pada subbab 3B.</p>
+  <p>Pembelajar sanggup menerapkan substitusi Pythagoras ke bentuk 2cos²θ − 1 untuk sudut θ=28° pada subbab 3B.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: mengganti sin²θ dengan 1 − cos²θ agar ekspresi hanya memuat fungsi kosinus</li>
@@ -348,7 +348,7 @@
   <p><strong>Catatan:</strong> Subbab 3C membahas mengganti cos²θ dengan 1 − sin²θ sehingga hanya memuat fungsi sinus (rujukan Stewart et al., 2016, Bab 7.3).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari 3C, pembaca mampu memverifikasi substitusi pythagoras ke bentuk 1 − 2sin²θ (θ=32°).</p>
+  <p>Setelah mempelajari 3C, pembaca mampu memverifikasi substitusi Pythagoras ke bentuk 1 − 2sin²θ (θ=32°).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: mengganti cos²θ dengan 1 − sin²θ sehingga hanya memuat fungsi sinus</li>
@@ -670,7 +670,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tahap awal ambil komponen θ=150°; tahap inti operasikan identitas sinus sudut setengah yakni sin(θ/2) = ±√[(1−cos θ)/2]; tahap penutup validasi numerik (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin 75° = √[(1 − -0,8660)/2] ≈ 0,9659. Latihan: hitung pula nilai cos 75° pada sudut yang sama. Jawab latihan: ≈ 0,2588.</p>
+  <p>Contoh: sin 75° = √[(1 − (−0,8660))/2] ≈ 0,9659. Latihan: hitung pula nilai cos 75° pada sudut yang sama. Jawab latihan: ≈ 0,2588.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 5D dibatasi khusus pada penentuan tanda positif sinus 75° dari sudut kuadran II θ = 150°; konversi hasil kali ke jumlah berada pada Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -683,7 +683,7 @@
   <p><strong>Catatan:</strong> Subbab 5E membahas menunjukkan θ/2 = 120° jatuh di kuadran II sehingga kosinus bernilai negatif (rujukan Stewart et al., 2016, Bab 7.3).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar sanggup menerapkan memilih tanda cos(θ/2) saat θ berada di kuadran iii untuk sudut θ=240° pada subbab 5E.</p>
+  <p>Pembelajar sanggup menerapkan memilih tanda cos(θ/2) saat θ berada di kuadran III untuk sudut θ=240° pada subbab 5E.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: menunjukkan θ/2 = 120° jatuh di kuadran II sehingga kosinus bernilai negatif</li>
@@ -788,7 +788,7 @@
   <p><strong>Catatan:</strong> Subbab 6C membahas membuktikan hasil sin²110° tetap positif meskipun cos 220° bernilai negatif (rujukan Abramson, 2015, Bab 9.3).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 6C melatih ketepatan menghitung mengubah sin²θ pada sudut kuadran ii (θ=110°) memakai θ=110°.</p>
+  <p>Sasaran 6C melatih ketepatan menghitung mengubah sin²θ pada sudut kuadran II (θ=110°) memakai θ=110°.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: membuktikan hasil sin²110° tetap positif meskipun cos 220° bernilai negatif</li>
@@ -800,7 +800,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kerja: kumpulkan rasio sudut θ=110°, hitung rumus turun pangkat sinus (sin²θ = (1 − cos 2θ)/2), kemudian uji tandanya (Abramson, 2015, Bab 9.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin²110° = (1 − -0,7660)/2 ≈ 0,8830, cocok dengan nilai langsung 0,8830. Latihan: tentukan nilai cos²110° memakai pelengkapnya. Jawab latihan: ≈ 0,1170.</p>
+  <p>Contoh: sin²110° = (1 − (−0,7660))/2 ≈ 0,8830, cocok dengan nilai langsung 0,8830. Latihan: tentukan nilai cos²110° memakai pelengkapnya. Jawab latihan: ≈ 0,1170.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 6C dibatasi khusus pada reduksi pangkat dua sinus untuk sudut tumpul 110°; konversi hasil kali ke jumlah berada pada Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -955,7 +955,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung rasio trigonometri dasar di θ=52°. 2. Terapkan rumus turun pangkat kosinus (cos²θ = (1 + cos 2θ)/2). 3. Periksa tanda akhir kuadran (Abramson, 2015, Bab 9.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos²52° = (1 + -0,2419)/2 ≈ 0,3790, cocok dengan nilai langsung 0,3790. Latihan: hitung pula nilai sin²52° dari rumus reduksi. Jawab latihan: ≈ 0,6210.</p>
+  <p>Contoh: cos²52° = (1 + (−0,2419))/2 ≈ 0,3790, cocok dengan nilai langsung 0,3790. Latihan: hitung pula nilai sin²52° dari rumus reduksi. Jawab latihan: ≈ 0,6210.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 7D dibatasi khusus pada bukti konsistensi identitas Pythagoras memakai kedua rumus turun pangkat; konversi hasil kali ke jumlah berada pada Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -1293,9 +1293,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Satu variabel sudut uji θ=33° pada lingkaran satuan; syarat: seluruh bilangan real θ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan hitung: (i) catat nilai di θ=33°; (ii) jalankan cos 2θ = 2cos²θ − 1 sesuai identitas kosinus ganda bentuk cos; (iii) cek empat desimal (Stewart et al., 2016, Bab 7.3).</p>
+  <p>Urutan hitung: (i) catat sin 33° ≈ 0,5446 dan cos 33° ≈ 0,8387; (ii) evaluasi sin 2θ = 2 sin θ cos θ serta ketiga varian cos 2θ (cos²θ − sin²θ, 2cos²θ − 1, dan 1 − 2sin²θ); (iii) pastikan ketiganya cocok dengan sin 66° dan cos 66° hingga empat desimal (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos 66° = 2(0,8387)² − 1 ≈ 0,4067, cocok dengan cos 66° ≈ 0,4067. Latihan: hitung nilai sin²33° sebagai pelengkap Pythagoras. Jawab latihan: ≈ 0,2966.</p>
+  <p>Contoh: pada θ = 33° diperoleh sin 66° = 2(0,5446)(0,8387) ≈ 0,9135; sementara cos 66° melalui cos²33° − sin²33°, 2cos²33° − 1, dan 1 − 2sin²33° semuanya menghasilkan ≈ 0,4067. Latihan: verifikasi sin²33° + cos²33° = 1 memakai 0,5446 dan 0,8387. Jawab latihan: 0,2966 + 0,7034 = 1,0000.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 10A dibatasi khusus pada penyusunan baris pertama tabel referensi identitas sudut ganda; konversi hasil kali ke jumlah berada pada Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -1395,7 +1395,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung rasio trigonometri dasar di θ=42°. 2. Terapkan rumus turun pangkat kosinus (cos²θ = (1 + cos 2θ)/2). 3. Periksa tanda akhir kuadran (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos²42° = (1 + 0,1045)/2 ≈ 0,5523, cocok dengan nilai langsung 0,5523. Latihan: hitung pula nilai sin²42° dari rumus reduksi. Jawab latihan: ≈ 0,4477.</p>
+  <p>Contoh keputusan: (a) diketahui sin θ = 3/5 dan cos θ = 4/5 untuk mencari sin 2θ → pilih 2 sin θ cos θ; (b) diketahui cos θ saja untuk mencari cos 2θ → pilih 2cos²θ − 1; (c) ingin menurunkan pangkat cos²42° → pilih (1 + cos 84°)/2 ≈ 0,5523. Latihan: rumus mana yang paling ringkas untuk menghitung cos 2θ bila hanya sin θ yang diketahui? Jawab latihan: cos 2θ = 1 − 2sin²θ.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 10E dibatasi khusus pada bagan keputusan pemilihan identitas dari daftar rumus Buku 12; konversi hasil kali ke jumlah berada pada Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -1425,7 +1425,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung rasio trigonometri dasar di θ=40°. 2. Terapkan uji galat linearisasi (Δ = |sin 2θ − 2 sin θ|). 3. Periksa tanda akhir kuadran (Abramson, 2015, Bab 9.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai benar sin 80° ≈ 0,9848, sedangkan tebakan salah 2 sin 40° ≈ 1,2856 (galat ≈ 0,3008). Latihan: jelaskan mengapa 2 sin θ bisa melampaui satu. Jawab latihan: karena rentang 2 sin θ adalah [−2, 2], bukan [−1, 1].</p>
+  <p>Contoh: nilai benar sin 80° ≈ 0,9848, sedangkan tebakan salah 2 sin 40° ≈ 1,2856 (galat ≈ 0,3008). Latihan: hitung galat relatif antara tebakan keliru 2 sin 40° dan nilai benar sin 80°. Jawab latihan: |1,2856 − 0,9848| / 0,9848 × 100% ≈ 30,54%.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 11A dibatasi khusus pada audit kesalahan linearisasi paling sering pada fungsi sinus ganda; konversi hasil kali ke jumlah berada pada Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -1475,7 +1475,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan hitung: (i) catat nilai di θ=60°; (ii) jalankan sin²θ = (1 − cos 2θ)/2 sesuai rumus turun pangkat sinus; (iii) cek empat desimal (Abramson, 2015, Bab 9.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin²60° = (1 − -0,5000)/2 ≈ 0,7500, cocok dengan nilai langsung 0,7500. Latihan: tentukan nilai cos²60° memakai pelengkapnya. Jawab latihan: ≈ 0,2500.</p>
+  <p>Contoh: sin²60° = (1 − (−0,5000))/2 ≈ 0,7500, cocok dengan nilai langsung 0,7500. Latihan: tentukan nilai cos²60° memakai pelengkapnya. Jawab latihan: ≈ 0,2500.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 11C dibatasi khusus pada audit kesalahan hilangnya pembagi dua pada rumus reduksi sinus kuadrat; konversi hasil kali ke jumlah berada pada Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -1500,7 +1500,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mula-mula evaluasi sudut θ=220°, lalu masukkan ke identitas kosinus sudut setengah (cos(θ/2) = ±√[(1+cos θ)/2]), dan pastikan kewajaran tanda (Abramson, 2015, Bab 9.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos 110° = −√[(1 + -0,7660)/2] ≈ -0,3420. Latihan: hitung pula nilai sin 110° dan cek tandanya. Jawab latihan: ≈ 0,9397.</p>
+  <p>Contoh: cos 110° = −√[(1 + (−0,7660))/2] ≈ −0,3420. Latihan: hitung pula nilai sin 110° dan cek tandanya. Jawab latihan: ≈ 0,9397.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 11D dibatasi khusus pada koreksi penentuan tanda kuadran sudut setengah untuk θ = 220°; konversi hasil kali ke jumlah berada pada Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -1568,17 +1568,17 @@
   <p><strong>Catatan:</strong> Subbab 12A membahas menggunakan tripel Pythagoras 3-4-5 sehingga cos θ = 4/5 dan sin 2θ = 24/25 (rujukan Stewart et al., 2016, Bab 7.3).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi yang dituju di 12A ialah pembuktian evaluasi sin 2θ dari nilai sin θ = 3/5 di kuadran i pada sudut 37°.</p>
+  <p>Kompetensi yang dituju di 12A ialah pembuktian evaluasi sin 2θ dari nilai sin θ = 3/5 di kuadran I pada sudut θ ≈ 36,87°.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: menggunakan tripel Pythagoras 3-4-5 sehingga cos θ = 4/5 dan sin 2θ = 24/25</li>
-    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk θ = 37° (Stewart et al., 2016, Bab 7.3)</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk θ ≈ 36,87° (Stewart et al., 2016, Bab 7.3)</li>
     <li>Pencegahan kesalahan umum berupa lupa mencari cos θ terlebih dahulu sebelum memakai rumus sinus ganda</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen sudut bernilai θ=37° dalam derajat baku; batas sah: seluruh bilangan real θ.</p>
+  <p>Argumen sudut bernilai θ ≈ 36,87° (arcsin(3/5)) dalam derajat baku; batas sah: seluruh bilangan real θ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula evaluasi sudut θ=37°, lalu masukkan ke identitas sinus ganda (sin 2θ = 2 sin θ cos θ), dan pastikan kewajaran tanda (Stewart et al., 2016, Bab 7.3).</p>
+  <p>Mula-mula gunakan rasio eksak sin θ = 3/5 dan cos θ = 4/5 di kuadran I (θ ≈ 36,87°), lalu masukkan ke identitas sinus ganda (sin 2θ = 2 sin θ cos θ), dan pastikan kewajaran tanda (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dengan sin θ = 3/5 dan cos θ = 4/5 di kuadran I, sin 2θ = 2(3/5)(4/5) = 24/25 = 0,9600. Latihan: hitung nilai cos 2θ dari data yang sama. Jawab latihan: (4/5)² − (3/5)² = 7/25 = 0,2800.</p>
   <h4>Batas Cakupan</h4>
@@ -1593,17 +1593,17 @@
   <p><strong>Catatan:</strong> Subbab 12B membahas memperlihatkan bahwa nilai cos 2θ = 2(−4/5)² − 1 = 7/25 bernilai positif (rujukan Stewart et al., 2016, Bab 7.3).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Keberhasilan 12B tampak dari pengerjaan mandiri evaluasi cos 2θ dari cos θ=−4/5 di kuadran ii di θ=143°.</p>
+  <p>Keberhasilan 12B tampak dari pengerjaan mandiri evaluasi cos 2θ dari cos θ=−4/5 di kuadran II pada sudut θ ≈ 143,13°.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: memperlihatkan bahwa nilai cos 2θ = 2(−4/5)² − 1 = 7/25 bernilai positif</li>
-    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk θ = 143° (Stewart et al., 2016, Bab 7.3)</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk θ ≈ 143,13° (Stewart et al., 2016, Bab 7.3)</li>
     <li>Pencegahan kesalahan umum berupa menganggap cos 2θ harus negatif karena cos θ negatif</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel sudut diwakili θ=143° (satuan derajat); ketentuan: seluruh bilangan real θ.</p>
+  <p>Variabel sudut diwakili θ ≈ 143,13° (arccos(−4/5), satuan derajat); ketentuan: seluruh bilangan real θ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen θ=143°; tahap inti operasikan identitas kosinus ganda bentuk cos yakni cos 2θ = 2cos²θ − 1; tahap penutup validasi numerik (Stewart et al., 2016, Bab 7.3).</p>
+  <p>Tahap awal gunakan rasio eksak cos θ = −4/5 di kuadran II (θ ≈ 143,13°); tahap inti operasikan identitas kosinus ganda bentuk cos yakni cos 2θ = 2cos²θ − 1; tahap penutup validasi numerik (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: cos 2θ = 2(−4/5)² − 1 = 2(16/25) − 1 = 32/25 − 25/25 = 7/25 = 0,2800. Latihan: tentukan tanda sin 2θ bila sin θ = 3/5 di kuadran II. Jawab latihan: 2(3/5)(−4/5) = −24/25 = −0,9600 (negatif).</p>
   <h4>Batas Cakupan</h4>
@@ -1838,7 +1838,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada model koordinat bidang, tetapkan θ=20° dengan syarat v₀ = 20 m/s dan g = 10 m/s² (faktor 40 m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama siapkan nilai θ=20°. Kedua substitusikan R = (v₀²/g) sin 2θ (rumus jangkauan proyektil). Ketiga cocokkan tanda kuadran (Stewart et al., 2016, Bab 7.3).</p>
+  <p>Langkah pertama siapkan nilai θ=20°. Kedua substitusikan R = (v₀²/g) sin 2θ (rumus jangkauan proyektil). Ketiga periksa satuan akhir dalam meter serta kewajaran fisik R > 0 (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: R = 40·sin 40° = 40(0,6428) ≈ 25,7115 m. Latihan: hitung jangkauan bila kecepatan awal dikurangi separuh menjadi 10 m/s (faktor 10 m). Jawab latihan: ≈ 6,4279 m.</p>
   <h4>Batas Cakupan</h4>
@@ -1863,7 +1863,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Notasi memakai ukuran derajat tunggal θ (45°); ketentuan domain: v₀ = 20 m/s dan g = 10 m/s² (faktor 40 m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung rasio trigonometri dasar di θ=45°. 2. Terapkan rumus jangkauan proyektil (R = (v₀²/g) sin 2θ). 3. Periksa tanda akhir kuadran (Stewart et al., 2016, Bab 7.3).</p>
+  <p>1. Hitung rasio trigonometri dasar di θ=45°. 2. Terapkan rumus jangkauan proyektil (R = (v₀²/g) sin 2θ). 3. Periksa satuan akhir dalam meter serta kewajaran fisik R > 0 (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: R = 40·sin 90° = 40(1,0000) ≈ 40,0000 m. Latihan: hitung jangkauan bila kecepatan awal dikurangi separuh menjadi 10 m/s (faktor 10 m). Jawab latihan: ≈ 10,0000 m.</p>
   <h4>Batas Cakupan</h4>
@@ -1888,7 +1888,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada model koordinat bidang, tetapkan θ=60° dengan syarat v₀ = 20 m/s dan g = 10 m/s² (faktor 40 m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur kerja: kumpulkan rasio sudut θ=60°, hitung rumus jangkauan proyektil (R = (v₀²/g) sin 2θ), kemudian uji tandanya (Stewart et al., 2016, Bab 7.3).</p>
+  <p>Prosedur kerja: kumpulkan rasio sudut θ=60°, hitung rumus jangkauan proyektil (R = (v₀²/g) sin 2θ), kemudian periksa satuan akhir dalam meter serta kewajaran fisik R > 0 (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: R(60°) = 40 sin 120° ≈ 34,6410 m, tepat sama dengan R(30°) = 40 sin 60° ≈ 34,6410 m. Latihan: sebutkan sudut lain yang berjangkauan sama dengan 15°. Jawab latihan: 90° − 15° = 75°.</p>
   <h4>Batas Cakupan</h4>
@@ -1913,7 +1913,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Notasi memakai ukuran derajat tunggal θ (15°); ketentuan domain: v₀ = 20 m/s dan g = 10 m/s² (faktor 40 m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan hitung: (i) catat nilai di θ=15°; (ii) jalankan R = (v₀²/g) sin 2θ sesuai rumus jangkauan proyektil; (iii) cek empat desimal (Stewart et al., 2016, Bab 7.3).</p>
+  <p>Urutan hitung: (i) catat nilai di θ=15°; (ii) jalankan R = (v₀²/g) sin 2θ sesuai rumus jangkauan proyektil; (iii) periksa satuan akhir dalam meter serta kewajaran fisik R > 0 pada ketelitian empat desimal (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: R(15°) = 40·sin 30° = 40(1/2) = 20,0000 m. Latihan: berapa kecepatan awal yang dibutuhkan jika R ingin mencapai 40 m pada θ = 15°? Jawab latihan: v₀²/10 = 80 sehingga v₀ = √800 ≈ 28,2843 m/s.</p>
   <h4>Batas Cakupan</h4>
@@ -1963,7 +1963,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Notasi memakai ukuran derajat tunggal θ (40°); ketentuan domain: v₀ = 20 m/s dan g = 10 m/s² (faktor 40 m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen θ=40°; tahap inti operasikan rumus jangkauan proyektil yakni R = (v₀²/g) sin 2θ; tahap penutup validasi numerik (Stewart et al., 2016, Bab 7.3).</p>
+  <p>Tahap awal ambil komponen θ=40°; tahap inti operasikan rumus jangkauan proyektil yakni R = (v₀²/g) sin 2θ; tahap penutup verifikasi satuan akhir dalam meter serta kewajaran fisik R > 0 (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: R(40°) = 40 sin 80° ≈ 39,3923 m dan R(45°) = 40,0000 m, selisihnya hanya ≈ 0,6077 m. Latihan: bandingkan dengan selisih dari θ = 20° ke θ = 25°. Jawab latihan: 40(sin 50° − sin 40°) ≈ 4,9299 m (jauh lebih curam).</p>
   <h4>Batas Cakupan</h4>
@@ -2066,9 +2066,9 @@
     <li>Pencegahan kesalahan umum berupa menganggap pembulatan 2 desimal selalu cukup akurat untuk perkalian sudut ganda</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Digunakan satu bilangan real θ=25°; syarat berlaku: pengujian penyangkal sin 2θ ≠ 2 sin θ.</p>
+  <p>Digunakan satu bilangan real θ=25°; syarat berlaku: seluruh bilangan real θ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung rasio trigonometri dasar di θ=25°. 2. Terapkan uji galat linearisasi (Δ = |sin 2θ − 2 sin θ|). 3. Periksa tanda akhir kuadran (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>1. Hitung sin 25° dan cos 25° pada presisi 2 desimal (0,42 dan 0,91) serta 4 desimal (0,4226 dan 0,9063). 2. Evaluasi sin 50° = 2 sin 25° cos 25° pada kedua tingkat presisi (0,7644 melawan 0,7660). 3. Hitung galat absolut pembulatan Δ = |0,7644 − 0,7660| = 0,0016 (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dengan 2 desimal diperoleh sin 50° ≈ 2(0,42)(0,91) = 0,7644; dibandingkan presisi 4 desimal 0,7660, galat absolutnya ≈ 0,0016. Latihan: berapa galat relatifnya terhadap 0,7660? Jawab latihan: ≈ 0,21%.</p>
   <h4>Batas Cakupan</h4>
@@ -2125,7 +2125,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung rasio trigonometri dasar di θ=31°. 2. Terapkan identitas sinus ganda (sin 2θ = 2 sin θ cos θ). 3. Periksa tanda akhir kuadran (Abramson, 2015, Bab 9.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh bukti: (sin θ+cos θ)² = sin²θ + 2 sin θ cos θ + cos²θ = 1 + sin 2θ. Uji θ=31°: (0,5150+0,8572)² ≈ 1,8830; ruas kanan 1 + sin 62° ≈ 1,8829. Latihan: buktikan (sin θ − cos θ)². Jawab latihan: 1 − sin 2θ.</p>
+  <p>Contoh bukti: (sin θ+cos θ)² = sin²θ + 2 sin θ cos θ + cos²θ = 1 + sin 2θ. Uji θ=31°: (0,5150+0,8572)² = 1,88293284 ≈ 1,8829; ruas kanan 1 + sin 62° ≈ 1,8829. Latihan: buktikan (sin θ − cos θ)². Jawab latihan: 1 − sin 2θ.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 16A dibatasi khusus pada bukti satu ruas identitas kuadrat jumlah sinus-kosinus pada θ = 31°; konversi hasil kali ke jumlah berada pada Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -2138,17 +2138,17 @@
   <p><strong>Catatan:</strong> Subbab 16B membahas mengganti 1 − cos 2θ menjadi 2 sin²θ dan sin 2θ menjadi 2 sin θ cos θ (rujukan Abramson, 2015, Bab 9.3).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target utama 16B: menuntaskan analisis membuktikan (1 − cos 2θ)/sin 2θ = tan θ berdasarkan θ=56°.</p>
+  <p>Target utama 16B: menuntaskan analisis membuktikan (1 − cos 2θ)/sin 2θ = tan θ berdasarkan θ=28° (2θ=56°).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: mengganti 1 − cos 2θ menjadi 2 sin²θ dan sin 2θ menjadi 2 sin θ cos θ</li>
-    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk θ = 56° (Abramson, 2015, Bab 9.3)</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk θ = 28° sehingga 2θ = 56° (Abramson, 2015, Bab 9.3)</li>
     <li>Pencegahan kesalahan umum berupa salah memilih bentuk cos 2θ sehingga suku konstan 1 tidak hilang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada model koordinat bidang, tetapkan θ=56° dengan syarat 1 + cos θ ≠ 0.</p>
+  <p>Pada model koordinat bidang, tetapkan θ=28° (sehingga 2θ=56°) dengan syarat domain sin 2θ ≠ 0 dan cos θ ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur kerja: kumpulkan rasio sudut θ=56°, hitung identitas tangen sudut setengah (tan(θ/2) = sin θ/(1+cos θ)), kemudian uji tandanya (Abramson, 2015, Bab 9.3).</p>
+  <p>Prosedur kerja: mulai dari ruas kiri (1 − cos 2θ)/sin 2θ pada θ=28°, substitusi 1 − cos 2θ = 2 sin²θ dan sin 2θ = 2 sin θ cos θ, sederhanakan faktor 2 sin θ menjadi sin θ/cos θ = tan θ, lalu verifikasi numerik dengan 2θ=56° (Abramson, 2015, Bab 9.3).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh bukti: (1−cos 2θ)/sin 2θ = 2 sin²θ/(2 sin θ cos θ) = sin θ/cos θ = tan θ. Uji θ=28°: (1−cos 56°)/sin 56° ≈ 0,5317 (= tan 28°). Latihan: syarat apa yang wajib dipenuhi? Jawab latihan: sin 2θ ≠ 0.</p>
   <h4>Batas Cakupan</h4>
@@ -2213,17 +2213,17 @@
   <p><strong>Catatan:</strong> Subbab 16E membahas mengganti 1 + cos 2θ menjadi 2cos²θ sehingga pembagian langsung menghasilkan tan θ (rujukan Abramson, 2015, Bab 9.3).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 16E melatih ketepatan menghitung membuktikan sin 2θ / (1 + cos 2θ) = tan θ memakai θ=40°.</p>
+  <p>Sasaran 16E melatih ketepatan menghitung membuktikan sin 2θ / (1 + cos 2θ) = tan θ memakai θ=20° (2θ=40°).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: mengganti 1 + cos 2θ menjadi 2cos²θ sehingga pembagian langsung menghasilkan tan θ</li>
-    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk θ = 40° (Abramson, 2015, Bab 9.3)</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk θ = 20° sehingga 2θ = 40° (Abramson, 2015, Bab 9.3)</li>
     <li>Pencegahan kesalahan umum berupa memilih bentuk 1 − 2sin²θ sehingga konstanta satu justru bertambah menjadi dua</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi memakai ukuran derajat tunggal θ (40°); ketentuan domain: 1 + cos θ ≠ 0.</p>
+  <p>Notasi memakai ukuran derajat tunggal θ (20°, sehingga 2θ=40°); ketentuan domain: 1 + cos 2θ ≠ 0 (setara cos θ ≠ 0).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen θ=40°; tahap inti operasikan identitas tangen sudut setengah yakni tan(θ/2) = sin θ/(1+cos θ); tahap penutup validasi numerik (Abramson, 2015, Bab 9.3).</p>
+  <p>Tahap awal tetapkan θ=20° (2θ=40°); tahap inti substitusi 1 + cos 2θ = 2 cos²θ dan sin 2θ = 2 sin θ cos θ pada ruas kiri hingga tersederhana menjadi sin θ/cos θ = tan θ; tahap penutup validasi numerik empat desimal (Abramson, 2015, Bab 9.3).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh bukti: sin 2θ/(1+cos 2θ) = 2 sin θ cos θ/(2cos²θ) = tan θ. Uji θ=20°: sin 40°/(1+cos 40°) ≈ 0,3640 (= tan 20°). Latihan: kapan identitas ini tak terdefinisi? Jawab latihan: saat cos θ = 0.</p>
   <h4>Batas Cakupan</h4>
@@ -2343,7 +2343,7 @@
   <p><strong>Catatan:</strong> Subbab 17E membahas menentukan bahwa θ/2 = 80° masih positif di kuadran I sementara cos 160° negatif (rujukan Stewart et al., 2016, Bab 7.3).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi yang dituju di 17E ialah pembuktian uji konsistensi tanda untuk θ=160° (kuadran ii) pada sudut 160°.</p>
+  <p>Kompetensi yang dituju di 17E ialah pembuktian uji konsistensi tanda untuk θ=160° (kuadran II) pada sudut 160°.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: menentukan bahwa θ/2 = 80° masih positif di kuadran I sementara cos 160° negatif</li>
@@ -2355,7 +2355,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan hitung: (i) catat nilai di θ=160°; (ii) jalankan cos(θ/2) = ±√[(1+cos θ)/2] sesuai identitas kosinus sudut setengah; (iii) cek empat desimal (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos 80° = √[(1 + -0,9397)/2] ≈ 0,1736. Latihan: hitung pula nilai sin 80° dan cek tandanya. Jawab latihan: ≈ 0,9848.</p>
+  <p>Contoh: cos 80° = √[(1 + (−0,9397))/2] ≈ 0,1736. Latihan: hitung pula nilai sin 80° dan cek tandanya. Jawab latihan: ≈ 0,9848.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 17E dibatasi khusus pada pemeriksaan perbedaan tanda antara cos θ dan cos(θ/2) pada θ = 160°; konversi hasil kali ke jumlah berada pada Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -2498,7 +2498,7 @@
   <p><strong>Catatan:</strong> Subbab 18E membahas merangkum hubungan keluarga sudut ganda-setengah serta menyiapkan rumus konversi hasil kali ke jumlah (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari 18E, pembaca mampu memverifikasi sintesis penutup dan transisi ke buku 13 (rumus hasil kali-jumlah) (θ=15°).</p>
+  <p>Setelah mempelajari 18E, pembaca mampu memverifikasi sintesis penutup dan transisi ke Buku 13 (rumus hasil kali-jumlah) (θ=15°).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: merangkum hubungan keluarga sudut ganda-setengah serta menyiapkan rumus konversi hasil kali ke jumlah</li>
@@ -2508,9 +2508,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Digunakan satu bilangan real θ=15°; syarat berlaku: seluruh bilangan real θ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung rasio trigonometri dasar di θ=15°. 2. Terapkan rumus turun pangkat kosinus (cos²θ = (1 + cos 2θ)/2). 3. Periksa tanda akhir kuadran (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>1. Tulis kembali identitas sinus ganda sin 2θ = 2 sin θ cos θ sebagai kasus khusus A = B = θ dari pola hasil kali 2 sin A cos B. 2. Uji konsistensi numerik pada θ = 15° (2 sin 15° cos 15° = sin 30° = 0,5000). 3. Rujuk pemisahan umum A ≠ B ke Buku 13 untuk rumus konversi hasil kali ke jumlah (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos²15° = (1 + 0,8660)/2 ≈ 0,9330, cocok dengan nilai langsung 0,9330. Latihan: hitung pula nilai sin²15° dari rumus reduksi. Jawab latihan: ≈ 0,0670.</p>
+  <p>Contoh: pada A = B = 15°, bentuk 2 sin A cos B menyederhana menjadi 2 sin 15° cos 15° = sin 30° = 0,5000; kasus umum A ≠ B memerlukan rumus hasil kali-ke-jumlah sin(A+B) + sin(A−B) di Buku 13. Latihan: identitas sudut ganda mana yang muncul jika A = B pada pola cos(A+B) = cos A cos B − sin A sin B? Jawab latihan: cos 2θ = cos²θ − sin²θ.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 18E dibatasi khusus pada penegasan batas cakupan akhir Buku 12 dan pengantar menuju Buku 13; konversi hasil kali ke jumlah berada pada Buku 13.</p>
   <h4>Keterkaitan</h4>
