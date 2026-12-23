@@ -185,8 +185,8 @@
 <h4>Tujuan</h4><p>Menggunakan segitiga puncak (Rpk, Mr1) dan segitiga lembah (Rvk, Mr2) untuk memperkirakan volume material puncak yang akan aus dan volume retensi oli.</p>
 <h4>Poin bahasan</h4>
 <ul><li>Luas segitiga puncak A1 = 0,5 × Rpk × Mr1 sebagai indikator volume keausan awal</li><li>Luas segitiga lembah A2 = 0,5 × Rvk × (100% − Mr2) sebagai indikator retensi minyak V0</li><li>Konversi satuan dari %·μm menjadi mm³/cm² atau cm³/m²</li><li>Hubungan langsung V0 dengan keandalan start dingin</li></ul>
-<h4>Definisi &amp; notasi</h4><p>V0 adalah kapasitas volume retensi pelumas per satuan luas permukaan (biasanya dinyatakan dalam mm³/m² atau ml/m²). Mr1 dan Mr2 dalam satuan persen (%).</p>
-<h4>Rumus &amp; prosedur</h4><p>V0 = [Rvk × (100 − Mr2)] / 200 (satuan mm³/m² bila Rvk dalam μm; ekuivalen 0,5 × Rvk × (100 − Mr2)/100 μm). Volume puncak tereduksi: Vp = 0,5 × Rpk × (Mr1/100) μm.</p>
+<h4>Definisi &amp; notasi</h4><p>V0 adalah kapasitas volume retensi pelumas per satuan luas permukaan (dinyatakan dalam cm³/m² atau ml/m²; 1 ml/m² = 1.000 mm³/m²). Mr1 dan Mr2 dalam satuan persen (%).</p>
+<h4>Rumus &amp; prosedur</h4><p>V0 = [Rvk × (100 − Mr2)] / 200 (satuan ml/m² atau cm³/m² bila Rvk dalam μm; ekuivalen 0,5 × Rvk × (100 − Mr2)/100 μm, atau dikalikan 1.000 bila dinyatakan dalam mm³/m²). Volume puncak tereduksi: Vp = 0,5 × Rpk × (Mr1/100) μm.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Liner dengan Rvk = 1,8 μm dan Mr2 = 85% memiliki kapasitas retensi V0 = 0,5 × 1,8 × (15/100) = 0,135 μm (setara 0,135 ml/m²). Jika Mr2 dinaikkan menjadi 94% dengan Rvk tetap, V0 turun drastis ke 0,054 ml/m². Latihan: Hitung volume puncak awal yang harus dihilangkan selama running-in bila Rpk = 0,4 μm dan Mr1 = 10%.</p>
 <h4>Batas Cakupan</h4><p>Perhitungan ini adalah estimasi geometris statis 2D dari kurva Abbott-Firestone; volume oli dinamis saat kompresi film dipengaruhi tekanan dan viskositas (Buku 76).</p>
 <h4>Keterkaitan</h4><p>Mengoperasionalkan parameter Subbab 3B untuk memperkirakan umur running-in (Bab 15) dan retensi pelumas (Bab 14). Sumber: Hutchings &amp; Shipway (2017).</p>
