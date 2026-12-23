@@ -11,7 +11,8 @@
   <li><strong>[S1]</strong> IEC 60947-5-2:2019 (Ed. 4.0; EN IEC 60947-5-2:2020). <em>Low-voltage switchgear and controlgear – Part 5-2: Control circuit devices and switching elements – Proximity switches</em>. IEC, Geneva. (Definisi $S_n, S_r, S_u, S_a$, histeresis, frekuensi switching, tipe D BGS, Annex F).</li>
   <li><strong>[S2]</strong> Fraden, J. (2016). <em>Handbook of Modern Sensors: Physics, Designs, and Applications</em> (5th ed.). Springer. (ISBN 978-3-319-19303-8; prinsip fisika sensor induktif, kapasitif, Hall, ultrasonik, dan optik).</li>
   <li><strong>[S3]</strong> Bolton, W. (2015). <em>Mechatronics: Electronic Control Systems in Mechanical and Electrical Engineering</em> (6th ed.). Pearson. (ISBN 978-1-292-07668-3; sensor, pengkondisian sinyal, antarmuka sakelar, dan PLC).</li>
-  <li><strong>[S4]</strong> Accent Sensors / SICK AG Technical Reference. <em>Inductive Sensor Reduction Factor &amp; IME18-08NPSZC0S Datasheet</em>. (Faktor reduksi material baja tahan karat, kuningan, aluminium, tembaga, dan jarak aman $S_a = 0{,}81 S_n$).</li>
+  <li><strong>[S4]</strong> Accent Sensors Technical Reference. <em>Inductive Proximity Sensor Reduction Factors</em>. (Faktor reduksi material baja tahan karat austenitik, kuningan, aluminium, dan tembaga terhadap baja karbon St37).</li>
+  <li><strong>[S5]</strong> SICK AG. <em>IME18-08NPSZC0S Inductive Proximity Sensor Datasheet</em>. (Spesifikasi jarak nominal $S_n = 8\,\text{mm}$, jarak aman $S_a = 0{,}81 S_n$, keluaran PNP NO, konektor M12, dan kelas proteksi IP67).</li>
 </ul>
 
 <details>
@@ -117,7 +118,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Batas sistem: terminal keluaran sensor ke modul input digital PLC/kontroler $24\,\text{V DC}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Contoh verifikasi batas: arus beban $I_L = 24\\,\text{V} / 2{,}4\\,\text{k}\Omega = 10\\,\text{mA}$ (batas antarmuka PLC masuk cakupan Buku 43; penguat transimpedansi internal berada di luar cakupan).</p>
+  <p>Contoh verifikasi batas: arus beban $I_L = 24\,\text{V} / 2{,}4\,\text{k}\Omega = 10\,\text{mA}$ (batas antarmuka PLC masuk cakupan Buku 43; penguat transimpedansi internal berada di luar cakupan).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Tiga keputusan teknis—(a) memilih faktor reduksi aluminium, (b) memilih sensor LiDAR untuk pemetaan ruang robot, (c) menghitung frekuensi osilator LC internal → hasil: (a) Buku 43, (b) Buku 32, (c) cabang Elektronika.</p>
   <h4>Batas Cakupan</h4>
@@ -141,7 +142,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Daya beban contoh: $P_{\text{DC}} = 24\,\text{V} \times 0{,}01\,\text{A} = 0{,}24\,\text{W}$ (aman kelas SELV).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah mesin baru memakai PLC $24\,\text{V DC}$ dan memerlukan deteksi poros $200\,\text{Hz}$ → hasil: wajib **sensor $24\,\text{V DC}$** (tipe AC hanya mampu $\le 25\,\text{Hz}$).</p>
+  <p>Sebuah mesin baru memakai PLC $24\,\text{V DC}$ dan memerlukan deteksi poros $200\,\text{Hz}$ → hasil: wajib <strong>sensor $24\,\text{V DC}$</strong> (tipe AC hanya mampu $\le 25\,\text{Hz}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Rincian arus bocor sensor 2-kawat AC/DC dibahas pada Bab 9.A.</p>
   <h4>Keterkaitan</h4>
@@ -163,7 +164,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menjelaskan mengapa target logam menyerap energi medan magnet dan menurunkan amplitudo osilasi sensor.</p>
   <h4>Poin bahasan</h4>
-  <p>Kumparan inti ferit memancarkan medan magnet bolak-balik ratusan kHz; target konduktif membangkitkan arus eddy yang menimbulkan rugi daya dan meredam osilasi sehingga rangkaian pemicu (<em>trigger</em>) mengubah status keluaran. Rujukan inti: [S1] (Sec. 4–5), [S2] (Bab 8), [S4].</p>
+  <p>Kumparan inti ferit memancarkan medan magnet bolak-balik ratusan kHz; target konduktif membangkitkan arus eddy yang menimbulkan rugi daya dan meredam osilasi sehingga rangkaian pemicu (<em>trigger</em>) mengubah status keluaran. Rujukan inti: [S1] (Sec. 4–5), [S2] (Bab 8), [S4], [S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Frekuensi osilasi nominal $f_{\text{osc}}$ (kHz), permeabilitas relatif $\mu_r$, konduktivitas listrik $\sigma$ (S/m).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -185,7 +186,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung jarak kerja aman terjamin $S_{a,\text{eff}}$ menggunakan tabel faktor reduksi $k_{\text{mat}}$.</p>
   <h4>Poin bahasan</h4>
-  <p>Nilai tipikal: baja lunak St37 ($k=1{,}0$), <em>stainless</em> feritik 430 ($0{,}85\text{–}0{,}95$), <em>stainless</em> austenitik 304/316 ($0{,}70\text{–}0{,}85$), kuningan ($0{,}40\text{–}0{,}50$), aluminium ($0{,}35\text{–}0{,}45$), dan tembaga ($0{,}25\text{–}0{,}40$). Rujukan inti: [S1] (Sec. 4–5), [S2] (Bab 8), [S4].</p>
+  <p>Nilai tipikal: baja lunak St37 ($k=1{,}0$), <em>stainless</em> feritik 430 ($0{,}85\text{–}0{,}95$), <em>stainless</em> austenitik 304/316 ($0{,}70\text{–}0{,}85$), kuningan ($0{,}40\text{–}0{,}50$), aluminium ($0{,}35\text{–}0{,}45$), dan tembaga ($0{,}25\text{–}0{,}40$). Rujukan inti: [S1] (Sec. 4–5), [S2] (Bab 8), [S4], [S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Faktor reduksi material $k_{\text{mat}}$, jarak terjamin efektif $S_{a,\text{eff}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -255,7 +256,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ukuran target standar $L_{\text{std}} = \max(3S_n, d)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk sensor M18 ($d=18\\,\text{mm}$) dengan $S_n=8\\,\text{mm}$ → $L_{\text{std}} = \max(24, 18) = 24\\,\text{mm}$.</p>
+  <p>Untuk sensor M18 ($d=18\,\text{mm}$) dengan $S_n=8\,\text{mm}$ → $L_{\text{std}} = \max(24, 18) = 24\,\text{mm}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika target yang lewat hanyalah ujung baut M6 ($10\,\text{mm}$) di depan sensor M18 ($L_{\text{std}}=24\,\text{mm}$) → hasil: jarak efektif turun drastis dan harus diuji langsung di bawah $S_{a,\text{eff}}$.</p>
   <h4>Batas Cakupan</h4>
@@ -885,7 +886,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penomoran pin konektor M12 A-coded (1=BN, 2=WH, 3=BU, 4=BK).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pemeriksaan polaritas: salah pasang BN ke $0\\,\text{V}$ dan BU ke $+24\\,\text{V}$ akan ditahan dioda proteksi <em>reverse polarity</em> internal (bila tersedia).</p>
+  <p>Pemeriksaan polaritas: salah pasang BN ke $0\,\text{V}$ dan BU ke $+24\,\text{V}$ akan ditahan dioda proteksi <em>reverse polarity</em> internal (bila tersedia).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah sensor PNP 4-kawat berkonektor M12 dipasang pada modul PLC → hasil: Pin 1 (Cokelat) ke $+24\,\text{V}$, Pin 3 (Biru) ke $0\,\text{V}$, Pin 4 (Hitam) ke kanal <code>I0.0</code> (NO), Pin 2 (Putih) ke kanal <code>I0.1</code> (NC).</p>
   <h4>Batas Cakupan</h4>
@@ -951,7 +952,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Batas ambang logika IEC 61131-2 Tipe 3 ($24\,\text{V DC}$): <code>OFF</code> $\le 5\,\text{V}$, <code>ON</code> $\ge 11\,\text{V}$ ($\ge 2\,\text{mA}$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika memakai PNP dengan beban resistor pull-down $R_{\text{pd}}$: arus minimum $I = 24/R_{\text{pd}} \ge 2\\,\text{mA} \implies R_{\text{pd}} \le 12\\,\text{k}\Omega$.</p>
+  <p>Jika memakai PNP dengan beban resistor pull-down $R_{\text{pd}}$: arus minimum $I = 24/R_{\text{pd}} \ge 2\,\text{mA} \implies R_{\text{pd}} \le 12\,\text{k}\Omega$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah modul PLC Eropa memiliki terminal <code>1M</code> dihubungkan ke $0\,\text{V}$ → hasil: kartu input bersifat <em>sinking</em>, sehingga <strong>wajib memakai sensor PNP</strong>.</p>
   <h4>Batas Cakupan</h4>
@@ -1235,7 +1236,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hierarki efisiensi biaya-keandalan: logam $\to$ induktif; buram jarak jauh $\to$ fotoelektrik; bening/cairan $\to$ ultrasonik atau kapasitif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Target: tutup botol aluminium pada jarak $4\,\text{mm}$ di konveyor basah → hasil: <strong>induktif Factor 1</strong> atau **induktif $S_n=12\,\text{mm}$** ($S_{a,\text{eff}} = 0{,}81\times 12\times 0{,}4 = 3{,}89\,\text{mm}$ dengan penyesuaian jarak $\le 3{,}5\,\text{mm}$).</p>
+  <p>Target: tutup botol aluminium pada jarak $4\,\text{mm}$ di konveyor basah → hasil: <strong>induktif Factor 1</strong> atau <strong>induktif $S_n=12\,\text{mm}$</strong> ($S_{a,\text{eff}} = 0{,}81\times 12\times 0{,}4 = 3{,}89\,\text{mm}$ dengan penyesuaian jarak $\le 3{,}5\,\text{mm}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup sensor visi kamera atau pembaca kode batang.</p>
   <h4>Keterkaitan</h4>
@@ -1299,7 +1300,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Batas radius tekuk minimum kabel ($R_{\text{bend}} \approx 5d_{\text{kabel}}$ tetap, $10d_{\text{kabel}}$ dinamis).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kabel berdiameter $d_{\text{kabel}} = 5\\,\text{mm}$ pada <em>drag chain</em> dinamis → $R_{\text{bend,min}} = 50\\,\text{mm}$.</p>
+  <p>Untuk kabel berdiameter $d_{\text{kabel}} = 5\,\text{mm}$ pada <em>drag chain</em> dinamis → $R_{\text{bend,min}} = 50\,\text{mm}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sensor di mesin bubut CNC terus terkena cipratan <em>coolant</em> sintetis dan gerakan bolak-balik → hasil: ganti kabel PVC ke <strong>PUR</strong> dengan radius tekuk minimal $10d_{\text{kabel}}$.</p>
   <h4>Batas Cakupan</h4>
@@ -1321,7 +1322,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kuat medan magnet las (mT), akselerasi getaran ($g$ atau $\text{m/s}^2$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Standar ketahanan kejut/getaran tipikal IEC 60947-5-2: getaran $10\text{–}55\\,\text{Hz}$, amplitudo $1\\,\text{mm}$, kejut $30g/11\\,\text{ms}$.</p>
+  <p>Standar ketahanan kejut/getaran tipikal IEC 60947-5-2: getaran $10\text{–}55\,\text{Hz}$, amplitudo $1\,\text{mm}$, kejut $30g/11\,\text{ms}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sensor dipasang $150\,\text{mm}$ dari capit las titik $12\,\text{kA}$ → hasil: wajib memilih tipe <strong>weld-immune berlapis PTFE</strong> dan memakai pelindung mekanis dari percikan terak.</p>
   <h4>Batas Cakupan</h4>
@@ -1487,7 +1488,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jarak pisah minimum tray kabel $D_{\text{sep}}$ (cm), sudut perpotongan kabel ($90^\circ$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Praktik EMC industri: pisahkan kabel sensor dari kabel motor/VFD minimal $D_{\text{sep}} \ge 20\\,\text{cm}$ (atau gunakan sekat logam ter-grounding); bila terpaksa bersilangan, silangkan tegak lurus $90^\circ$.</p>
+  <p>Praktik EMC industri: pisahkan kabel sensor dari kabel motor/VFD minimal $D_{\text{sep}} \ge 20\,\text{cm}$ (atau gunakan sekat logam ter-grounding); bila terpaksa bersilangan, silangkan tegak lurus $90^\circ$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dua kabel sejajar sepanjang $15\,\text{m}$ berjarak $1\,\text{cm}$ menimbulkan noise palsu saat motor start → hasil: pindahkan ke <em>cable duct</em> terpisah sejauh $25\,\text{cm}$ dan gunakan kabel perisai (<em>shielded</em>).</p>
   <h4>Batas Cakupan</h4>
@@ -1553,7 +1554,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Tegangan <em>clamping</em> TVS $V_C$ (mis. $33\text{–}36\,\text{V}$ untuk sistem $24\,\text{V DC}$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan pilih TVS: tegangan <em>stand-off</em> $V_{RWM} \ge 28\text{–}30\\,\text{V}$ dan $V_C \lt U_{\max,\text{sensor}}$.</p>
+  <p>Aturan pilih TVS: tegangan <em>stand-off</em> $V_{RWM} \ge 28\text{–}30\,\text{V}$ dan $V_C \lt U_{\max,\text{sensor}}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sistem sensor $24\,\text{V DC}$ (toleransi puncak $36\,\text{V}$) → hasil: pasang TVS unidireksional dengan $V_{RWM} = 28\,\text{V}$ di dekat terminal masuk panel untuk meredam transien.</p>
   <h4>Batas Cakupan</h4>
@@ -1671,7 +1672,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan rilis BOM: $0$ item tidak terverifikasi pada kesepuluh parameter wajib.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Audit satu baris BOM <code>IME18-08NPSZC0S</code> untuk target aluminium $3\,\text{mm}$ → hasil: $S_{a,\text{eff}} = 0{,}81(8)(0{,}4) = 2{,}59\,\text{mm} \lt 3{,}0\,\text{mm}$ (<strong>REVISI</strong>: persempit celah ke $\le 2{,}4\,\text{mm}$ atau naikkan ukuran sensor).</p>
+  <p>Audit satu baris BOM sensor induktif M12 ($S_n = 4\,\text{mm}$) untuk target baja tahan karat 304 ($k_{\text{mat}} = 0{,}75$, jarak kerja $3\,\text{mm}$) → hasil: $S_{a,\text{eff}} = 0{,}81(4)(0{,}75) = 2{,}43\,\text{mm} \lt 3{,}0\,\text{mm}$ (<strong>REVISI</strong>: persempit celah ke $\le 2{,}4\,\text{mm}$ atau naikkan ukuran sensor).</p>
   <h4>Batas Cakupan</h4>
   <p>Berfungsi sebagai templat review praktis sebelum pengadaan.</p>
   <h4>Keterkaitan</h4>
@@ -1815,7 +1816,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$S_{a,\text{eff}} = 0{,}81 \, S_n \, k_{\text{mat}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sensor M30 memiliki $S_n = 15\,\text{mm}$ untuk mendeteksi tembaga ($k_{\text{mat}} = 0{,}30$) → hasil: $S_{a,\text{eff}} = 0{,}81\times 15\times 0{,}30 = 3{,}645\,\text{mm}$.</p>
+  <p>Sensor M30 memiliki $S_n = 15\,\text{mm}$ untuk mendeteksi tembaga ($k_{\text{mat}} = 0{,}30$) → hasil: $S_{a,\text{eff}} = 0{,}81\times 15\times 0{,}30 = 3{,}645\,\text{mm}$. Latihan mandiri: hitung $S_{a,\text{eff}}$ sensor M12 ($S_n = 4\,\text{mm}$) untuk target kuningan ($k_{\text{mat}} = 0{,}45$) → kunci: $0{,}81\times 4\times 0{,}45 = 1{,}46\,\text{mm}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Target memenuhi ukuran standar $L_{\text{std}}$.</p>
   <h4>Keterkaitan</h4>
@@ -1837,7 +1838,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$f_{\text{req}} = v/(w_t+w_g)$ dan $t_d = w_t/v \ge 2(t_r + T_{\text{scan}})$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Konveyor $v = 2{,}5\,\text{m/s}$, pelat $w_t = 15\,\text{mm}$, celah $w_g = 35\,\text{mm}$, $t_r = 1\,\text{ms}$, $T_{\text{scan}} = 5\,\text{ms}$ → hasil: $f_{\text{req}} = 50\,\text{Hz}$, $t_d = 6\,\text{ms} \lt 2(6) = 12\,\text{ms}$ (PLC biasa <strong>gagal</strong>, wajib <em>high-speed counter</em>).</p>
+  <p>Konveyor $v = 2{,}5\,\text{m/s}$, pelat $w_t = 15\,\text{mm}$, celah $w_g = 35\,\text{mm}$, $t_r = 1\,\text{ms}$, $T_{\text{scan}} = 5\,\text{ms}$ → hasil: $f_{\text{req}} = 50\,\text{Hz}$, $t_d = 6\,\text{ms} \lt 2(6) = 12\,\text{ms}$ (PLC biasa <strong>gagal</strong>, wajib <em>high-speed counter</em>). Latihan mandiri: jika konveyor melambat ke $v = 0{,}8\,\text{m/s}$ dengan $w_t = 20\,\text{mm}$, $w_g = 40\,\text{mm}$, $t_r = 1\,\text{ms}$, dan $T_{\text{scan}} = 4\,\text{ms}$, apakah PLC biasa cukup? → kunci: $f_{\text{req}} = 13{,}3\,\text{Hz}$, $t_d = 25\,\text{ms} \ge 2(5) = 10\,\text{ms}$ (<strong>cukup</strong>).</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi gerakan tanpa selip.</p>
   <h4>Keterkaitan</h4>
@@ -1859,7 +1860,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$P = \frac{(U_s - U_d)^2}{R_b}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sensor 2-kawat ($I_r = 1{,}5\,\text{mA}, U_d = 5\,\text{V}$) pada $24\,\text{V DC}$ menuju input PLC impedansi tinggi ($10\,\text{k}\Omega$); dipasang $R_b = 3{,}3\,\text{k}\Omega$ → hasil: $R_{\text{tot}} = 2{,}48\,\text{k}\Omega$, $U_{\text{off}} = 3{,}72\,\text{V} \lt 5\,\text{V}$, dan daya saat ON $P = 19^2/3300 = 0{,}11\,\text{W}$ (pakai resistor $0{,}5\,\text{W}$).</p>
+  <p>Sensor 2-kawat ($I_r = 1{,}5\,\text{mA}, U_d = 5\,\text{V}$) pada $24\,\text{V DC}$ menuju input PLC impedansi tinggi ($12\,\text{k}\Omega$); dipasang $R_b = 3{,}9\,\text{k}\Omega$ → hasil: $R_{\text{tot}} = 2{,}94\,\text{k}\Omega$, $U_{\text{off}} = 4{,}42\,\text{V} \lt 5\,\text{V}$, dan daya saat ON $P = 19^2/3900 = 0{,}09\,\text{W}$ (pakai resistor $0{,}5\,\text{W}$). Latihan mandiri: jika $I_r = 1{,}8\,\text{mA}$ pada $R_{\text{PLC}} = 12\,\text{k}\Omega$ dan $R_b = 3{,}3\,\text{k}\Omega$, tentukan $U_{\text{off}}$ → kunci: $R_{\text{tot}} = 2{,}59\,\text{k}\Omega$, $U_{\text{off}} = 4{,}66\,\text{V} \lt 5\,\text{V}$ (aman).</p>
   <h4>Batas Cakupan</h4>
   <p>Verifikasi nilai standar E12/E24.</p>
   <h4>Keterkaitan</h4>
@@ -1881,7 +1882,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Alarm: $\text{Fault} = \overline{X_{\text{NO}} \oplus X_{\text{NC}}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika sensor 4-kawat PNP terhubung normal saat target hadir → hasil: <code>I0.0</code> (BK/NO) $= 1$ dan <code>I0.1</code> (WH/NC) $= 0$ (XOR $= 1$, sistem sehat).</p>
+  <p>Jika sensor 4-kawat PNP terhubung normal saat target hadir → hasil: <code>I0.0</code> (BK/NO) $= 1$ dan <code>I0.1</code> (WH/NC) $= 0$ (XOR $= 1$, sistem sehat). Latihan mandiri: apa arti kondisi <code>I0.0</code> $= 0$ dan <code>I0.1</code> $= 0$ selama $200\,\text{ms}$? → kunci: XOR $= 0$, memicu alarm <em>wire-break</em> atau catu sensor putus.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada rangkaian diskret standar.</p>
   <h4>Keterkaitan</h4>
@@ -1903,7 +1904,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan checklist 10 parameter dari Bab 14.E untuk memeriksa setiap baris skematik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Skematik menampilkan sensor NPN masuk ke kartu PLC <em>common 0 V</em> → hasil: <strong>gagal baca</strong>; perbaikan: ganti ke sensor PNP atau ubah <em>common</em> kartu PLC ke $+24\,\text{V}$ (bila didukung).</p>
+  <p>Skematik menampilkan sensor NPN masuk ke kartu PLC <em>common 0 V</em> → hasil: <strong>gagal baca</strong>; perbaikan: ganti ke sensor PNP atau ubah <em>common</em> kartu PLC ke $+24\,\text{V}$ (bila didukung). Latihan mandiri: sebuah katup solenoid $24\,\text{V DC}/0{,}6\,\text{A}$ dihubungkan langsung ke output sensor (batas $200\,\text{mA}$) tanpa dioda <em>flyback</em>; sebutkan dua perbaikan wajib → kunci: (1) sisipkan relay antarmuka berkapasitas $\ge 1\,\text{A}$ dan (2) pasang dioda <em>flyback</em> (mis. 1N4007) antiparalel pada koil.</p>
   <h4>Batas Cakupan</h4>
   <p>Latihan penutup sebelum masuk ke tren modern Bab 17.</p>
   <h4>Keterkaitan</h4>
@@ -2067,9 +2068,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Toleransi ukur celah ($\pm 0{,}2\,\text{mm}$ dengan <em>feeler gauge</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria lulus SAT: $100\\%$ sensor terbaca tepat di HMI/PLC dan respons kabut/cabut kabel sesuai kondisi <em>fail-safe</em>.</p>
+  <p>Kriteria lulus SAT: $100\%$ sensor terbaca tepat di HMI/PLC dan respons kabut/cabut kabel sesuai kondisi <em>fail-safe</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji SAT sensor induktif aluminium $S_{a,\text{eff}} = 2{,}59\,\text{mm}$ menunjukkan celah aktual $2{,}2\,\text{mm}$ dan tegangan ON $22{,}5\,\text{V}$ → hasil: <strong>LULUS</strong>.</p>
+  <p>Uji SAT sensor induktif M12 untuk target kuningan ($S_n = 4\,\text{mm},\, k_{\text{mat}} = 0{,}45,\, S_{a,\text{eff}} = 1{,}46\,\text{mm}$) menunjukkan celah aktual $1{,}1\,\text{mm}$ dan tegangan ON $22{,}5\,\text{V}$ → hasil: <strong>LULUS</strong>.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada pengujian titik sensor, bukan FAT keamanan mesin penuh.</p>
   <h4>Keterkaitan</h4>
