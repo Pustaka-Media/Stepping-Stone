@@ -133,7 +133,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung tinggi efektif \(h\) apabila titik engsel lengan berada pada jarak \(e\) dari sumbu spindle.</p>
   <h4>Poin bahasan</h4><ul><li>Geometri dasar segitiga siku-siku dengan \(L\), \(r\), dan \(h\)</li><li>Koreksi offset pivot: \(h = \frac{r}{\tan\alpha}\) tetap diukur ke titik potong sumbu lengan</li><li>Langkah angkat peluncur \(s_{\mathrm{sleeve}} = 2(h_1 - h_2)\) untuk lengan simetris</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Dengan offset pivot \(e\): \(\tan\alpha = \frac{r - e}{h}\) sehingga \(h = (r - e)\cot\alpha\) (Khurmi &amp; Gupta, 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan offset pivot \(e\): tinggi geometri lengan \(h_{\mathrm{lengan}} = (r - e)\cot\alpha = L\cos\alpha\), sedangkan tinggi efektif governor (dari titik potong perpanjangan lengan atas pada sumbu spindle ke bidang pusat bola) adalah \(h = r\cot\alpha\) (Khurmi &amp; Gupta, 2005).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Gambar garis perpanjangan lengan atas hingga memotong sumbu vertikal spindle. (2) Ukur tinggi vertikal \(h\) dari titik potong tersebut ke bidang pusat bola. (3) Pastikan menggunakan \((r - e)\) bila engsel berada di sisi yang sama dari sumbu, atau \((r + e)\) bila menyilang.</p>
   <h4>Contoh &amp; latihan</h4><p>Bila panjang lengan \(L = 250\text{ mm}\), offset pivot \(e = 25\text{ mm}\), dan sudut \(\alpha = 30^\circ\), maka \(r = 25 + 250\sin 30^\circ = 150\text{ mm}\) dan tinggi efektifnya adalah \(h = \frac{150}{\tan 30^\circ} \approx 259{,}8\text{ mm}\) (bukan \(250\cos 30^\circ = 216{,}5\text{ mm}\)). Latihan: hitung putaran kerja \(N\) (rpm) governor Watt tersebut.</p>
   <h4>Batas Cakupan</h4><p>Pengaruh massa lengan atas/bawah di luar massa bola terbang dibahas singkat di catatan lanjutan 2.F (Khurmi &amp; Gupta, 2005).</p>
@@ -257,7 +257,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membedakan titik sendi penghubung \(C\), titik bola \(B\), dan pusat sesaat \(I\) pada governor Proell.</p>
   <h4>Poin bahasan</h4><ul><li>Lengan atas \(AF\) berengsel ke lengan bawah \(FC\) di titik \(C\)</li><li>Perpanjangan lengan \(CB\) yang membawa bola terbang \(B\) di atas titik \(C\)</li><li>Pemisahan antara lengan gaya berat/beban (\(CM\)) dan lengan gaya sentrifugal (\(BM\))</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jarak vertikal \(BM\) (ke bola) dan \(FM\) (ke sendi \(C\) yang ditarik beban tengah); tinggi \(h\) ke titik potong \(F\) (Khurmi &amp; Gupta, 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak vertikal \(BM\) (dari pusat bola \(B\) ke garis horizontal melalui pusat sesaat \(I\)) dan jarak vertikal \(FM\) (dari sendi \(C\) yang ditarik beban tengah ke garis acuan horizontal yang sama melalui \(I\)); tinggi efektif \(h\) diukur ke titik potong perpanjangan lengan atas pada sumbu (Khurmi &amp; Gupta, 2005).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Gambar lengan atas \(PF\), sendi \(C\), dan lengan bawah kaku \(DCB\) yang lurus atau menyudut. (2) Tarik garis horizontal dari bola \(B\) ke perpanjangan sumbu dan garis vertikal dari \(C\) ke titik \(M\). (3) Identifikasi pusat sesaat \(I\) perpotongan garis \(PC\) dan garis horizontal melalui engsel bawah \(D\).</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan menempatkan bola di atas \(C\) sejauh \(BC\), jarak lengan momen \(BM\) bertambah dibanding \(CM\), sehingga untuk gaya sentrifugal lebih kecil pun momennya tetap mampu mengangkat beban tengah \(M\). Latihan: gambarkan skema satu sisi governor Proell dan beri label titik \(P, C, D, B, I,\) dan \(M\).</p>
   <h4>Batas Cakupan</h4><p>Variasi posisi bola menyudut terhadap garis \(DC\) diuraikan lewat keseimbangan momen penuh di 4.B (Khurmi &amp; Gupta, 2005).</p>
@@ -276,7 +276,7 @@
   <h4>Contoh &amp; latihan</h4><p>Jika governor Proell memiliki \(m = 4\text{ kg}\), \(M = 20\text{ kg}\), \(q = 1\), \(h = 0{,}25\text{ m}\), \(FM = 0{,}20\text{ m}\), dan \(BM = 0{,}28\text{ m}\), maka \(\frac{FM}{BM} = \frac{5}{7}\). Dibanding Porter identik (\(N_{\mathrm{Porter}} \approx 146{,}6\text{ rpm}\)), putaran Proell turun menjadi \(N_{\mathrm{Proell}} = 146{,}6 \sqrt{5/7} \approx 123{,}9\text{ rpm}\). Latihan: hitung \(N\) bila \(BM\) diperpanjang menjadi \(0{,}32\text{ m}\).</p>
   <h4>Batas Cakupan</h4><p>Rumus berlaku pada bentuk perpanjangan vertikal lurus atau sudut umum selama proyeksi \(BM\) dan \(FM\) diukur tegak lurus gaya (Rattan, 2019).</p>
   <h4>Keterkaitan</h4><p>Perbandingan langsung terhadap rumus Porter pada Bab 3.B.</p>
-  <h4>Kesalahan umum</h4><p>Memakai rasio terbalik \(\frac{BM}{FM}\) sehingga mendapat putaran Proell lebih *tinggi* dari Porter.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rasio terbalik \(\frac{BM}{FM}\) sehingga mendapat putaran Proell lebih <em>tinggi</em> dari Porter.</p>
   </details>
 
   <details>
@@ -338,7 +338,7 @@
   <h4>Contoh &amp; latihan</h4><p>Karena pegas menekan peluncur dengan gaya ratusan hingga ribuan Newton, governor Hartnell dapat dipasang vertikal, miring, maupun horizontal dengan pengaruh gravitasi yang relatif kecil. Latihan: bila rasio lengan \(a/b = 1{,}5\), hitung gaya dorong vertikal pada peluncur saat satu bola menghasilkan \(F_c = 120\text{ N}\) (abaikan gravitasi).</p>
   <h4>Batas Cakupan</h4><p>Perhitungan tegangan geser kawat pegas heliks dan indeks pegas berada di rumpun Elemen Mesin (Rattan, 2019).</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 1.C dan 3.E. Dasar utama untuk 5.B–5.F dan Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Lupa bahwa peluncur menerima gaya tekan dari *dua* tuas bell-crank sekaligus (sehingga \(S + Mg = 2 F_{\mathrm{roller}}\)).</p>
+  <h4>Kesalahan umum</h4><p>Lupa bahwa peluncur menerima gaya tekan dari <em>dua</em> tuas bell-crank sekaligus (sehingga \(S + Mg = 2 F_{\mathrm{roller}}\)).</p>
   </details>
 
   <details>
@@ -467,7 +467,7 @@
   <h4>Poin bahasan</h4><ul><li>Syarat stabil: \(\frac{dF}{dr} &gt; \frac{F}{r}\) (intersep \(b &lt; 0\))</li><li>Syarat isokronis: \(\frac{dF}{dr} = \frac{F}{r}\) (intersep \(b = 0\))</li><li>Syarat tak stabil: \(\frac{dF}{dr} &lt; \frac{F}{r}\) (intersep \(b &gt; 0\))</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Kriteria kestabilan kurva linier \(F = ar + b\): stabil jika \(b &lt; 0\), isokronis jika \(b = 0\), tak stabil jika \(b &gt; 0\) (Rattan, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Perpanjang garis \(F(r)\) ke kiri hingga memotong sumbu vertikal \(F\) (saat \(r = 0\)). (2) Periksa tanda titik potong \(b\). (3) Pastikan pada kecepatan meningkat, radius keseimbangan \(r\) bergeser keluar secara mulus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada contoh 6.C (\(b = -121{,}25\text{ N} &lt; 0\)), bila bola terdorong sedikit ke luar pada \(\omega\) tetap, gaya pengendali \(F\) tumbuh *lebih cepat* dari gaya sentrifugal \(m\omega^2 r\), sehingga bola ditarik kembali ke posisi semula — governor **stabil**! Latihan: uji apakah garis \(F(r) = 2000r + 50\) bersifat stabil atau tidak stabil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada contoh 6.C (\(b = -121{,}25\text{ N} &lt; 0\)), bila bola terdorong sedikit ke luar pada \(\omega\) tetap, gaya pengendali \(F\) tumbuh <em>lebih cepat</em> dari gaya sentrifugal \(m\omega^2 r\), sehingga bola ditarik kembali ke posisi semula — governor <strong>stabil</strong>! Latihan: uji apakah garis \(F(r) = 2000r + 50\) bersifat stabil atau tidak stabil.</p>
   <h4>Batas Cakupan</h4><p>Untuk governor kurva non-linier (gravitasi), gunakan turunan lokal \(\frac{dF}{dr} &gt; \frac{F}{r}\) (Rattan, 2019).</p>
   <h4>Keterkaitan</h4><p>Menjadi fondasi langsung bagi Bab 8 (Kestabilan) dan Bab 9 (Isochronism).</p>
   <h4>Kesalahan umum</h4><p>Menyangka bahwa kemiringan positif \(a &gt; 0\) saja sudah menjamin kestabilan governor.</p>
@@ -491,7 +491,7 @@
 
 <details>
 <summary><h2>Bab 7: Sifat kepekaan (sensitiveness) governor</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memformalkan ukuran kepekaan (sensitiveness) governor terhadap perubahan kecepatan, membedakan dua konvensi definisi yang lazim di buku teks, serta membedakannya dari *insensitiveness* akibat gesekan.</p>
+<p><strong>Catatan:</strong> Bab ini memformalkan ukuran kepekaan (sensitiveness) governor terhadap perubahan kecepatan, membedakan dua konvensi definisi yang lazim di buku teks, serta membedakannya dari <em>insensitiveness</em> akibat gesekan.</p>
 
   <details>
   <summary><h3>A. Definisi kepekaan dan dua konvensi rumus buku teks</h3></summary>
@@ -515,7 +515,7 @@
   <h4>Poin bahasan</h4><ul><li>Normalisasi terhadap putaran kerja rata-rata \(N\)</li><li>Uji kasus Porter versus Hartnell pada \(N_{\mathrm{mean}}\) serupa</li><li>Keterkaitan antara kepekaan terlalu tinggi dan risiko hunting</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Rasio perbandingan: \(c_A = \frac{N_{2A}-N_{1A}}{N_A}\) vs. \(c_B = \frac{N_{2B}-N_{1B}}{N_B}\) (Rattan, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Hitung selisih \(\Delta N\) absolut masing-masing governor. (2) Bagi masing-masing dengan putaran rata-ratanya. (3) Gubernur dengan nilai \(c\) lebih kecil memiliki kepekaan lebih tinggi (lebih responsif terhadap variasi kecepatan kecil).</p>
-  <h4>Contoh &amp; latihan</h4><p>Governor A bekerja di \(100\text{–}106\text{ rpm}\) (\(\Delta N = 6\text{ rpm}, c_A = 5{,}83\%\)), sedangkan Governor B bekerja di \(300\text{–}312\text{ rpm}\) (\(\Delta N = 12\text{ rpm}, c_B = 3{,}92\%\)). Meskipun \(\Delta N_B\) dua kali lebih besar, Governor B sebenarnya **lebih peka**! Latihan: bandingkan kepekaan antara governor \(150\text{–}165\text{ rpm}\) dan \(400\text{–}428\text{ rpm}\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Governor A bekerja di \(100\text{–}106\text{ rpm}\) (\(\Delta N = 6\text{ rpm}, c_A = 5{,}83\%\)), sedangkan Governor B bekerja di \(300\text{–}312\text{ rpm}\) (\(\Delta N = 12\text{ rpm}, c_B = 3{,}92\%\)). Meskipun \(\Delta N_B\) dua kali lebih besar, Governor B sebenarnya <strong>lebih peka</strong>! Latihan: bandingkan kepekaan antara governor \(150\text{–}165\text{ rpm}\) dan \(400\text{–}428\text{ rpm}\).</p>
   <h4>Batas Cakupan</h4><p>Evaluasi dinamika osilasi kecepatan dibahas di Bab 8 (Rattan, 2019).</p>
   <h4>Keterkaitan</h4><p>Melatih aplikasi 7.A pada perbandingan lintas tipe governor.</p>
   <h4>Kesalahan umum</h4><p>Menilai kepekaan hanya dari selisih absolut \(N_2 - N_1\) tanpa membagi terhadap putaran rata-rata.</p>
@@ -540,13 +540,13 @@
   <p><strong>Catatan:</strong> Memisahkan konsep kepekaan desain (rentang langkah penuh) dari ketidakpekaan mekanis akibat gesekan (coefficient of insensitiveness).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung koefisien ketidakpekaan akibat gesekan \(\frac{N_+ - N_-}{N}\) pada satu posisi radius tetap.</p>
-  <h4>Poin bahasan</h4><ul><li>Sensitiveness: perubahan putaran untuk menggerakkan peluncur *seluruh* langkah \(h\)</li><li>Insensitiveness: perubahan putaran di *satu* posisi radius tetap tanpa peluncur bergerak</li><li>Rumus koefisien ketidakpekaan: \(c_f = \frac{N_+ - N_-}{N}\)</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Sensitiveness: perubahan putaran untuk menggerakkan peluncur <em>seluruh</em> langkah \(h\)</li><li>Insensitiveness: perubahan putaran di <em>satu</em> posisi radius tetap tanpa peluncur bergerak</li><li>Rumus koefisien ketidakpekaan: \(c_f = \frac{N_+ - N_-}{N}\)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Koefisien ketidakpekaan: \(c_f = \frac{N_+ - N_-}{N}\), di mana \(N_+, N_-\) adalah putaran mulai naik/turun pada \(r\) tetap (Khurmi &amp; Gupta, 2005).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Kunci posisi radius \(r\) tetap. (2) Hitung \(N_+\) (dengan \(+f\)) dan \(N_-\) (dengan \(-f\)). (3) Bagi selisih \(N_+ - N_-\) dengan putaran nominal tanpa gesekan \(N\).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada contoh Porter 3.C (\(N = 158{,}3\text{ rpm}, N_+ = 165{,}7\text{ rpm}, N_- = 150{,}6\text{ rpm}\)), koefisien ketidakpekaannya adalah \(\frac{165{,}7 - 150{,}6}{158{,}3} \approx 9{,}5\%\)! Artinya perubahan kecepatan hingga \(\pm 4{,}8\%\) tidak akan menggerakkan peluncur sama sekali. Latihan: hitung koefisien ketidakpekaan bila \(N = 200\text{ rpm}, N_+ = 206\text{ rpm},\) dan \(N_- = 194\text{ rpm}\).</p>
   <h4>Batas Cakupan</h4><p>Tindakan mengurangi gesekan pada peluncur dibahas rinci di Bab 11 dan Bab 20 (Khurmi &amp; Gupta, 2005).</p>
   <h4>Keterkaitan</h4><p>Menjembatani 3.C dan Bab 11 (Gesekan peluncur).</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan daerah mati gesekan (*insensitiveness*) dengan rentang regulasi desain (*speed droop*).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan daerah mati gesekan (<em>insensitiveness</em>) dengan rentang regulasi desain (<em>speed droop</em>).</p>
   </details>
 
   <details>
@@ -577,10 +577,10 @@
   <h4>Poin bahasan</h4><ul><li>Arti fisik keseimbangan stabil: bola kembali ke posisi semula saat diganggu</li><li>Korelasi kenaikan putaran \(N\) dengan kenaikan radius \(r\)</li><li>Perbedaan kestabilan statis versus ketidakstabilan osilatif</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Kriteria kestabilan statis: \(\frac{d\omega}{dr} &gt; 0 \iff \frac{dF}{dr} &gt; \frac{F}{r}\) (Rattan, 2019; Khurmi &amp; Gupta, 2005).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Nyatakan gaya pengendali \(F\) sebagai fungsi dari \(r\). (2) Hitung turunan \(\frac{dF}{dr}\) dan rasio \(\frac{F}{r}\). (3) Periksa bahwa \(\frac{dF}{dr} &gt; \frac{F}{r}\) di seluruh rentang kerja \(r_1 \le r \le r_2\).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk governor dengan \(F(r) = 3200r - 120\) pada \(r \in [0{,}09, 0{,}13]\), diperoleh \(\frac{dF}{dr} = 3200\text{ N/m}\), sedangkan \(\frac{F(0{,}13)}{0{,}13} = \frac{296}{0{,}13} \approx 2277\text{ N/m} &lt; 3200\), sehingga governor **stabil**. Latihan: uji kestabilan untuk \(F(r) = 1500r + 25\) pada \(r = 0{,}10\text{ m}\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk governor dengan \(F(r) = 3200r - 120\) pada \(r \in [0{,}09, 0{,}13]\), diperoleh \(\frac{dF}{dr} = 3200\text{ N/m}\), sedangkan \(\frac{F(0{,}13)}{0{,}13} = \frac{296}{0{,}13} \approx 2277\text{ N/m} &lt; 3200\), sehingga governor <strong>stabil</strong>. Latihan: uji kestabilan untuk \(F(r) = 1500r + 25\) pada \(r = 0{,}10\text{ m}\).</p>
   <h4>Batas Cakupan</h4><p>Teori kestabilan Routh-Hurwitz atau diagram Bode berada di rumpun Teori Sistem Kendali (Rattan, 2019).</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 6.D dan 7.C. Berlanjut ke fenomena hunting di 8.B.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa selama bola bergerak keluar saat \(N\) naik sedikit, governor pasti stabil terhadap gangguan kecil di *semua* radius.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bahwa selama bola bergerak keluar saat \(N\) naik sedikit, governor pasti stabil terhadap gangguan kecil di <em>semua</em> radius.</p>
   </details>
 
   <details>
@@ -619,7 +619,7 @@
   <h4>Poin bahasan</h4><ul><li>Gaya redaman viskos \(F_d = c_d \dot{s}\) hanya bekerja saat peluncur bergerak</li><li>Tidak menambah gaya gesek statis (tidak memperlebar daerah mati!)</li><li>Penyetelan katup bypass oli: terlalu tertutup membuat respons lamban</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Gaya redaman dashpot \(F_d = c_d \frac{ds}{dt}\) (N), dengan \(c_d\) koefisien redaman (N·s/m) (Khurmi &amp; Gupta, 2005).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Pasang silinder dashpot berisi oli di bawah/samping lengan peluncur. (2) Sesuaikan bukaan katup jarum agar overshoot hilang tanpa membuat transien lambat. (3) Pastikan saat \(ds/dt = 0\), gaya dashpot kembali ke nol sehingga ketepatan posisi tunak terjaga.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila sebuah mesin berbeban listrik mengalami ayunan kecepatan 3 siklus sebelum diam, menutup sedikit katup jarum dashpot menambah redaman \(c_d\) sehingga kecepatan pulih mulus tanpa melampaui target. Latihan: jelaskan perbedaan efek *dashpot* dibandingkan efek *gesekan kering* pada peluncur terhadap daerah mati kecepatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila sebuah mesin berbeban listrik mengalami ayunan kecepatan 3 siklus sebelum diam, menutup sedikit katup jarum dashpot menambah redaman \(c_d\) sehingga kecepatan pulih mulus tanpa melampaui target. Latihan: jelaskan perbedaan efek <em>dashpot</em> dibandingkan efek <em>gesekan kering</em> pada peluncur terhadap daerah mati kecepatan.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan viskositas fluida dan aliran celah anular di dalam dashpot berada di cabang Termofluida (Khurmi &amp; Gupta, 2005).</p>
   <h4>Keterkaitan</h4><p>Melengkapi pembahasan hunting (8.B) dan kontras terhadap gesekan di Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menutup rapat katup jarum dashpot sehingga peluncur mengunci dan gagal melindungi mesin dari overspeed.</p>
@@ -667,7 +667,7 @@
   <h4>Poin bahasan</h4><ul><li>Pada Watt/Porter, \(N^2 \propto 1/h\) sehingga \(N\) konstan menuntut \(h\) konstan</li><li>Saat radius \(r\) membesar pada lengan panjang tetap \(L\), \(h = \sqrt{L^2 - r^2}\) wajib mengecil</li><li>Konsep teoretis lintasan parabolik sebagai solusi isokronis gravitasi</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Konstanta kecepatan \(\iff h = \text{konstan}\); pada lintasan lingkaran \(h = \sqrt{L^2 - r^2} \neq \text{konstan}\) (Rattan, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tulis rumus \(N^2 = \frac{C}{h}\). (2) Paksa \(N\) bernilai tetap sehingga harus \(h = \text{konstan}\). (3) Tunjukkan kontradiksi terhadap lintasan lingkaran bola yang membuat \(h\) selalu berkurang saat \(r\) bertambah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Secara teoretis, bola governor gravitasi baru isokronis bila subnormal kurva lintasan bolanya konstan — sifat geometris kurva **parabola** (governor parabolik). Namun rel pemandu parabolik terlalu rumit secara mekanis. Latihan: hitung besar perubahan \(h\) pada governor Watt dari \(\alpha = 20^\circ\) ke \(\alpha = 40^\circ\) untuk membuktikan \(h\) tidak pernah konstan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Secara teoretis, bola governor gravitasi baru isokronis bila subnormal kurva lintasan bolanya konstan — sifat geometris kurva <strong>parabola</strong> (governor parabolik). Namun rel pemandu parabolik terlalu rumit secara mekanis. Latihan: hitung besar perubahan \(h\) pada governor Watt dari \(\alpha = 20^\circ\) ke \(\alpha = 40^\circ\) untuk membuktikan \(h\) tidak pernah konstan.</p>
   <h4>Batas Cakupan</h4><p>Penurunan persamaan diferensial subnormal kurva parabolik tidak dibahas penuh di buku ini (Rattan, 2019).</p>
   <h4>Keterkaitan</h4><p>Membandingkan 8.C terhadap Hartnell isokronis di 9.C.</p>
   <h4>Kesalahan umum</h4><p>Mengira memperbesar beban mati tengah \(M\) pada Porter akan membuatnya menjadi isokronis.</p>
@@ -712,7 +712,7 @@
   <h4>Contoh &amp; latihan</h4><p>Jika \(s_{\mathrm{iso}} = 8883\text{ N/m}\), memilih pegas \(s = 10000\text{ N/m}\) (\(\approx 12{,}6\%\) lebih kaku) memberi kestabilan nyata dengan rentang putaran kerja yang tetap sempit di sekitar \(300\text{ rpm}\). Latihan: tentukan nilai \(N_1\) dan \(N_2\) pada contoh 9.C bila pegas diganti menjadi \(10000\text{ N/m}\) sementara \(S_{\mathrm{mid}}\) dijaga tetap.</p>
   <h4>Batas Cakupan</h4><p>Rancangan pegas bantu Hartung/Wilson-Hartnell hanya disinggung sebagai bacaan lanjutan (Khurmi &amp; Gupta, 2005).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan 9.C ke topik effort di Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Memilih pegas sedikit *di bawah* \(s_{\mathrm{iso}}\) yang justru mendorong governor ke zona tak stabil.</p>
+  <h4>Kesalahan umum</h4><p>Memilih pegas sedikit <em>di bawah</em> \(s_{\mathrm{iso}}\) yang justru mendorong governor ke zona tak stabil.</p>
   </details>
 
   <details>
@@ -742,11 +742,11 @@
   <h4>Tujuan</h4><p>Pembaca mampu menghitung gaya angkat peluncur \(E\) ketika governor Porter mengalami kenaikan putaran \(c\) pada radius tetap.</p>
   <h4>Poin bahasan</h4><ul><li>Definisi usaha/gaya rata-rata peluncur pada perubahan kecepatan dari \(N\) ke \((1+c)N\)</li><li>Keseimbangan gaya di peluncur saat kecepatan naik mendadak</li><li>Perbedaan satuan: Effort bersatuan Newton (N), Power bersatuan Joule atau N·m (kerja per kenaikan \(c\))</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Effort Porter (\(q = 1\)): \(E = c(m + M)g\) (N), dengan fraksi kenaikan kecepatan \(c\) (Khurmi &amp; Gupta, 2005; Rattan, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung gaya beban efektif awal \(W_{\mathrm{ef}} = (m + M)g\) (untuk \(q = 1\)). (2) Gunakan rumus gaya sesaat saat \(\omega_1 = (1+c)\omega\): beban yang dibutuhkan agar seimbang adalah \((1+c)^2 W_{\mathrm{ef}} \approx (1 + 2c) W_{\mathrm{ef}}\). (3) Ambil gaya *rata-rata* selama peluncur bergerak dari nol ke seimbang: \(E = \frac{0 + 2c W_{\mathrm{ef}}}{2} = c(m+M)g\).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung gaya beban efektif awal \(W_{\mathrm{ef}} = (m + M)g\) (untuk \(q = 1\)). (2) Gunakan rumus gaya sesaat saat \(\omega_1 = (1+c)\omega\): beban yang dibutuhkan agar seimbang adalah \((1+c)^2 W_{\mathrm{ef}} \approx (1 + 2c) W_{\mathrm{ef}}\). (3) Ambil gaya <em>rata-rata</em> selama peluncur bergerak dari nol ke seimbang: \(E = \frac{0 + 2c W_{\mathrm{ef}}}{2} = c(m+M)g\).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada governor Porter (\(m = 4\text{ kg}, M = 26\text{ kg}, q = 1\)), bila putaran naik \(c = 1\% = 0{,}01\), gaya effort rata-rata peluncur adalah \(E = 0{,}01 \times 30 \times 9{,}81 \approx 2{,}94\text{ N}\). Latihan: hitung besar effort Porter tersebut bila kenaikan kecepatan mencapai \(c = 2\%\).</p>
   <h4>Batas Cakupan</h4><p>Untuk \(q \neq 1\), gunakan faktor \(\frac{m + \frac{M}{2}(1+q)}{1+q}\cdot 2\) sesuai penurunan standar (Khurmi &amp; Gupta, 2005).</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 3.B dan 7.A. Berlanjut ke daya governor di 10.B.</p>
-  <h4>Kesalahan umum</h4><p>Lupa membagi dua gaya maksimum \(2c W_{\mathrm{ef}}\) saat menghitung *effort rata-rata*.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membagi dua gaya maksimum \(2c W_{\mathrm{ef}}\) saat menghitung <em>effort rata-rata</em>.</p>
   </details>
 
   <details>
@@ -875,7 +875,7 @@
   <h4>Poin bahasan</h4><ul><li>Gejala 1: putaran tidak kembali ke nilai awal saat beban dilepas perlahan</li><li>Gejala 2: gerakan katup patah-patah (stick-slip)</li><li>Tindakan tindak lanjut: inspeksi gemuk kering (lihat Bab 20)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Batas praktis daerah mati pada generator stasioner mekanis: idealnya \(c_f &lt; 1\%\text{–}2\%\) (Khurmi &amp; Gupta, 2005).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Catat putaran saat beban naik ke \(50\%\) lalu turun kembali ke \(50\%\). (2) Bila selisih putaran melampaui toleransi \(2\%\), jadwalkan pemeriksaan peluncur. (3) Bersihkan karat/gemuk kering dan uji ulang kurva naik-turun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada genset diesel \(1500\text{ rpm}\), selisih putaran kembali sebesar \(60\text{ rpm}\) (\(4\%\)) saat beban kembali ke titik sama merupakan indikasi kuat adanya gesekan berlebih atau keausan pin di mekanisme governor. Latihan: sebutkan perbedaan gejala antara governor yang *bergesek tinggi* versus governor yang *terlalu peka*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada genset diesel \(1500\text{ rpm}\), selisih putaran kembali sebesar \(60\text{ rpm}\) (\(4\%\)) saat beban kembali ke titik sama merupakan indikasi kuat adanya gesekan berlebih atau keausan pin di mekanisme governor. Latihan: sebutkan perbedaan gejala antara governor yang <em>bergesek tinggi</em> versus governor yang <em>terlalu peka</em>.</p>
   <h4>Batas Cakupan</h4><p>Prosedur pembongkaran dan pembersihan peluncur dijelaskan pada Bab 20 (Khurmi &amp; Gupta, 2005).</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 11 dan mengantar ke Bab 12 (Kesalahan konseptual kestabilan).</p>
   <h4>Kesalahan umum</h4><p>Menyelesaikan keluhan putaran meloncat dengan mengencangkan pegas secara acak sebelum memeriksa kebersihan peluncur.</p>
@@ -909,7 +909,7 @@
   <h4>Poin bahasan</h4><ul><li>Overshoot transien akibat kelambanan respons governor dan inersia roda gila</li><li>Peran roda gila memperkecil lonjakan sesaat selama katup belum menutup</li><li>Kecepatan kembali turun dan menetap di \(N_{\mathrm{NL}}\) pada sistem stabil</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Persentase overshoot: \(\%OS = \frac{N_{\mathrm{puncak}} - N_{\mathrm{NL}}}{N_{\mathrm{NL}}} \times 100\%\) (Khurmi &amp; Gupta, 2005).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Lepas beban secara mendadak dan rekam kurva \(N(t)\). (2) Tandai puncak tertinggi \(N_{\mathrm{puncak}}\) dan nilai tunak akhir \(N_{\mathrm{NL}}\). (3) Evaluasi apakah osilasi mereda cepat menuju \(N_{\mathrm{NL}}\) atau bertahan terus (hunting).</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila beban penuh dilepas pada generator \(1500\text{ rpm}\), kecepatan sempat melonjak ke \(1650\text{ rpm}\) selama \(0{,}5\text{ s}\) lalu turun tenang dan menetap di \(1560\text{ rpm}\): overshoot transien adalah \(5{,}8\%\), droop tunak \(4{,}0\%\), dan governor tetap **stabil**. Latihan: gambarkan dua kurva \(N(t)\) yang memiliki droop sama (\(4\%\)) namun satu teredam baik dan satu mengalami hunting.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila beban penuh dilepas pada generator \(1500\text{ rpm}\), kecepatan sempat melonjak ke \(1650\text{ rpm}\) selama \(0{,}5\text{ s}\) lalu turun tenang dan menetap di \(1560\text{ rpm}\): overshoot transien adalah \(5{,}8\%\), droop tunak \(4{,}0\%\), dan governor tetap <strong>stabil</strong>. Latihan: gambarkan dua kurva \(N(t)\) yang memiliki droop sama (\(4\%\)) namun satu teredam baik dan satu mengalami hunting.</p>
   <h4>Batas Cakupan</h4><p>Analisis numerik transien governor berbasis persamaan diferensial berada di rumpun Sistem Kendali (Khurmi &amp; Gupta, 2005).</p>
   <h4>Keterkaitan</h4><p>Mengaitkan kembali Buku 52 (roda gila) dengan Bab 8.B dan 12.A.</p>
   <h4>Kesalahan umum</h4><p>Mengklaim governor rusak atau tidak stabil hanya karena terjadi satu lonjakan kecepatan singkat saat beban dilepas total.</p>
@@ -985,7 +985,7 @@
   <h4>Poin bahasan</h4><ul><li>Bola terbang \(mr\omega^2\) \(\leftrightarrow\) sensor kecepatan (speed transducer)</li><li>Pegas + kompresi awal \(c_0\) \(\leftrightarrow\) referensi kecepatan (setpoint) &amp; penguatan</li><li>Peluncur + tuas katup \(\leftrightarrow\) komparator kesalahan dan aktuator</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Diagram blok loop tertutup mekanis: Setpoint (pegas) \(\to\) Error \(\to\) Aktuator (peluncur/katup) \(\to\) Mesin (Rattan, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi besaran keluar (kecepatan poros \(N\)). (2) Lacak jalur umpan balik melalui penggerak poros ke bola terbang. (3) Cocokkan gaya pegas sebagai gaya referensi pembanding di peluncur.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada sistem kendali modern, memutar mur kompresi awal pada governor Hartnell setara secara fungsional dengan memutar potensiometer setpoint kecepatan pada panel kontrol elektronik. Latihan: pasangkan elemen `dashpot` dan `dead band gesekan` dengan istilah padanannya dalam sistem kendali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sistem kendali modern, memutar mur kompresi awal pada governor Hartnell setara secara fungsional dengan memutar potensiometer setpoint kecepatan pada panel kontrol elektronik. Latihan: pasangkan elemen <code>dashpot</code> dan <code>dead band gesekan</code> dengan istilah padanannya dalam sistem kendali.</p>
   <h4>Batas Cakupan</h4><p>Transformasi Laplace dan fungsi alih (transfer function) penuh menjadi milik rumpun Sistem Kendali (Rattan, 2019).</p>
   <h4>Keterkaitan</h4><p>Menjembatani Buku 53 dengan Bab 17 (umpan balik mekanis murni) dan mata kuliah Sistem Kendali.</p>
   <h4>Kesalahan umum</h4><p>Mengira sistem umpan balik tertutup baru muncul setelah ditemukannya elektronik digital.</p>
@@ -1075,7 +1075,7 @@
   <h4>Poin bahasan</h4><ul><li>Baris kriteria: Gaya pemulih, Rentang \(N\) praktis, Orientasi, Effort relatif, Sensitivitas</li><li>Keunggulan khusus Proell pada kecepatan menengah-rendah</li><li>Keunggulan khusus Hartnell pada kecepatan tinggi dan beban bergerak</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Matriks keputusan 4 governor inti: Watt, Porter, Proell, Hartnell (Khurmi &amp; Gupta, 2005; Rattan, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tentukan putaran kerja governor dan ruang pemasangan. (2) Saring tipe yang memenuhi orientasi (vertikal vs. bebas). (3) Bandingkan massa/ukuran serta effort untuk menetapkan pilihan akhir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila mesin stasioner berjalan vertikal di \(150\text{ rpm}\) dan menuntut kepekaan tinggi dengan massa bola ringan, **Proell** mengungguli Porter; bila berjalan di \(800\text{ rpm}\) pada posisi horizontal, **Hartnell** menjadi satu-satunya pilihan dari keempat model. Latihan: pilih tipe governor paling tepat untuk (a) mesin uap tua \(65\text{ rpm}\), (b) generator diesel \(900\text{ rpm}\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila mesin stasioner berjalan vertikal di \(150\text{ rpm}\) dan menuntut kepekaan tinggi dengan massa bola ringan, <strong>Proell</strong> mengungguli Porter; bila berjalan di \(800\text{ rpm}\) pada posisi horizontal, <strong>Hartnell</strong> menjadi satu-satunya pilihan dari keempat model. Latihan: pilih tipe governor paling tepat untuk (a) mesin uap tua \(65\text{ rpm}\), (b) generator diesel \(900\text{ rpm}\).</p>
   <h4>Batas Cakupan</h4><p>Tidak memasukkan varian lanjutan seperti governor Pickering atau Hartung (Khurmi &amp; Gupta, 2005).</p>
   <h4>Keterkaitan</h4><p>Menyatukan seluruh materi perbandingan Bab 2–5.</p>
   <h4>Kesalahan umum</h4><p>Memilih governor hanya berdasarkan kesederhanaan rumus tanpa melihat rentang putaran operasionalnya.</p>
@@ -1196,7 +1196,7 @@
   <p><strong>Catatan:</strong> Membandingkan dampak menggandakan massa bola \(m\) pada ketiga tipe governor utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memprediksi secara tepat apakah menggandakan \(m\) menaikkan, menurunkan, atau tidak mengubah putaran kerja.</p>
-  <h4>Poin bahasan</h4><ul><li>Pada Watt ideal: \(N\) **tidak bergantung** pada \(m\)</li><li>Pada Porter: menaikkan \(m\) justru **menurunkan** \(N\) (karena rasio \(\frac{m+M}{m}\) mengecil!)</li><li>Pada Hartnell: menaikkan \(m\) **menurunkan** \(N\) (karena \(\omega \propto 1/\sqrt{m}\))</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Pada Watt ideal: \(N\) <strong>tidak bergantung</strong> pada \(m\)</li><li>Pada Porter: menaikkan \(m\) justru <strong>menurunkan</strong> \(N\) (karena rasio \(\frac{m+M}{m}\) mengecil!)</li><li>Pada Hartnell: menaikkan \(m\) <strong>menurunkan</strong> \(N\) (karena \(\omega \propto 1/\sqrt{m}\))</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Watt: \(N \perp m\); Porter: \(N \propto \sqrt{1 + M/m}\); Hartnell: \(N \propto 1/\sqrt{m}\) (Rattan, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi tipe governor. (2) Substitusi \(m_{\mathrm{baru}} = k m\) ke rumus masing-masing. (3) Bandingkan putaran kerja baru terhadap awal serta catat efeknya terhadap effort.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada Porter (\(m = 2\text{ kg}, M = 18\text{ kg}, q=1\)), bila massa bola digandakan menjadi \(4\text{ kg}\), faktor \(\frac{m+M}{m}\) turun dari \(10\) menjadi \(5{,}5\), sehingga putaran kerja turun sebesar \(\sqrt{5{,}5/10} \approx 0{,}742\) (turun \(25{,}8\%\))! Latihan: hitung persentase perubahan putaran Hartnell (\(M=0\)) bila massa bola digandakan.</p>
@@ -1317,7 +1317,7 @@
   <h4>Poin bahasan</h4><ul><li>Tuas kelas-1 atau kelas-2 antara collar peluncur dan poros katup</li><li>Kompromi keuntungan mekanis: gaya lebih besar vs. langkah lebih pendek</li><li>Batas perjalanan mekanis agar katup tidak membentur dudukan keras</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Rasio penggerak: \(y_{\mathrm{katup}} = \frac{L_2}{L_1} s\) dan \(F_{\mathrm{katup}} = \frac{L_1}{L_2} F_{\mathrm{sleeve}}\) (Rattan, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Ukur panjang lengan sisi peluncur (\(L_1\)) dan sisi katup (\(L_2\)). (2) Hitung langkah katup yang dibutuhkan untuk rentang daya penuh. (3) Periksa apakah gaya di katup mencukupi untuk mengatasi gesekan gland.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk menggerakkan katup sejauh \(20\text{ mm}\) dari langkah peluncur \(30\text{ mm}\), dipakai rasio \(L_2/L_1 = 2/3\) yang sekaligus *menaikkan* gaya tersedia di katup sebesar \(1{,}5\) kali lipat! Latihan: hitung besar gaya katup dan langkah katup bila \(L_1 = 120\text{ mm}, L_2 = 180\text{ mm}, s = 20\text{ mm},\) dan \(E_{\mathrm{sleeve}} = 12\text{ N}\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk menggerakkan katup sejauh \(20\text{ mm}\) dari langkah peluncur \(30\text{ mm}\), dipakai rasio \(L_2/L_1 = 2/3\) yang sekaligus <em>menaikkan</em> gaya tersedia di katup sebesar \(1{,}5\) kali lipat! Latihan: hitung besar gaya katup dan langkah katup bila \(L_1 = 120\text{ mm}, L_2 = 180\text{ mm}, s = 20\text{ mm},\) dan \(E_{\mathrm{sleeve}} = 12\text{ N}\).</p>
   <h4>Batas Cakupan</h4><p>Geometri dudukan katup uap dan karakteristik aliran \(C_v\) berada di cabang Termofluida (Rattan, 2019).</p>
   <h4>Keterkaitan</h4><p>Memperdalam 6.B dan 10.D.</p>
   <h4>Kesalahan umum</h4><p>Memperbesar langkah katup lewat lengan \(L_2\) yang panjang tanpa menyadari bahwa gaya dorong di katup ikut menyusut.</p>
@@ -1344,8 +1344,8 @@
   <h4>Tujuan</h4><p>Pembaca dapat menelusuri arah tanda negatif (negative feedback) di seluruh loop tertutup untuk memastikan sistem mengoreksi, bukan memperparah, gangguan.</p>
   <h4>Poin bahasan</h4><ul><li>Loop koreksi negatif: \(\uparrow N \to \uparrow F_c \to \uparrow s \to \downarrow \text{bukaan katup} \to \downarrow T_e \to \downarrow N\)</li><li>Bahaya salah pasang tuas terbalik (positive feedback = runaway!)</li><li>Checklist verifikasi arah tuas sebelum mesin dinyalakan</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Rantai tanda loop: \((+) \cdot (+) \cdot (-) \cdot (+) = (-) \text{ (umpan balik negatif)}\) (Rattan, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Angkat peluncur dengan tangan saat mesin mati. (2) Pastikan katup throttle bergerak ke arah **menutup**. (3) Pastikan saat peluncur diturunkan ke batas bawah, katup **terbuka penuh**.</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu kali kesalahan memasang tuas bell-crank pada sisi berlawanan akan membalik umpan balik menjadi positif: ketika putaran naik, katup justru makin terbuka hingga mesin mengalami runaway! Latihan: tulis rantai tanda koreksi saat beban mesin *meningkat* mendadak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Angkat peluncur dengan tangan saat mesin mati. (2) Pastikan katup throttle bergerak ke arah <strong>menutup</strong>. (3) Pastikan saat peluncur diturunkan ke batas bawah, katup <strong>terbuka penuh</strong>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu kali kesalahan memasang tuas bell-crank pada sisi berlawanan akan membalik umpan balik menjadi positif: ketika putaran naik, katup justru makin terbuka hingga mesin mengalami runaway! Latihan: tulis rantai tanda koreksi saat beban mesin <em>meningkat</em> mendadak.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 17 sebelum masuk ke aplikasi turbin air kecil Bab 18 (Rattan, 2019).</p>
   <h4>Keterkaitan</h4><p>Prosedur verifikasi wajib sebelum uji coba Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Menyalakan mesin setelah perbaikan tuas tanpa terlebih dulu menguji manual arah gerak katup saat peluncur diangkat.</p>
@@ -1365,7 +1365,7 @@
   <h4>Poin bahasan</h4><ul><li>Aliran air tak termampatkan memiliki momentum besar di pipa pesat (penstock)</li><li>Risiko lonjakan tekanan apabila katup ditutup mendadak saat beban hilang</li><li>Penggunaan deflektor semburan pada turbin Pelton untuk pembuangan cepat yang aman</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Momentum aliran pipa pesat \(p \propto \rho L_{\mathrm{pipa}} \frac{\Delta v}{\Delta t}\) (konsep kualitatif) (Rattan, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi jenis turbin (impuls/Pelton atau reaksi/Francis). (2) Pastikan mekanisme governor tidak menutup penstock dalam hitungan sepersekian detik. (3) Gunakan deflektor atau dashpot redaman kuat untuk memperlambat gerak penutupan spear valve.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada turbin Pelton kecil, saat beban listrik terputus mendadak, governor lebih dulu memutar **deflektor** untuk membelokkan semburan air dari sudu tanpa menghentikan aliran pipa, lalu spear valve menutup perlahan agar pipa tidak pecah akibat water hammer. Latihan: jelaskan mengapa governor turbin air kecil wajib dilengkapi dashpot yang lebih teredam dibanding genset diesel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada turbin Pelton kecil, saat beban listrik terputus mendadak, governor lebih dulu memutar <strong>deflektor</strong> untuk membelokkan semburan air dari sudu tanpa menghentikan aliran pipa, lalu spear valve menutup perlahan agar pipa tidak pecah akibat water hammer. Latihan: jelaskan mengapa governor turbin air kecil wajib dilengkapi dashpot yang lebih teredam dibanding genset diesel.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan hidrodinamika tekanan water hammer penuh menjadi milik cabang Termofluida/Teknik Sipil (Rattan, 2019).</p>
   <h4>Keterkaitan</h4><p>Mengaitkan Bab 8.D (dashpot) dan Bab 17.D (jeda fluida) ke konteks turbin air.</p>
   <h4>Kesalahan umum</h4><p>Mengatur katup dashpot terlalu terbuka sehingga governor menutup aliran pipa air secara mendadak.</p>
@@ -1497,7 +1497,7 @@
   <h4>Poin bahasan</h4><ul><li>Komponen laporan: identitas mesin, \(N_{\mathrm{NL}}, N_{\mathrm{FL}}\), droop %, celah histeresis maks, putusan</li><li>Kriteria lulus umum: droop \(3\%\text{–}5\%\), histeresis \(&lt; 1{,}5\%\text{–}2\%\)</li><li>Tindak lanjut bila tidak lulus (serahkan ke Bab 16.F atau Bab 20)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Putusan uji: LULUS / SETEL ULANG / PERAWATAN (Khurmi &amp; Gupta, 2005).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Bandingkan droop terukur dengan spesifikasi mesin. (2) Bandingkan celah histeresis terhadap batas maksimum. (3) Cantumkan tindakan koreksi spesifik (misal bersihkan peluncur, setel \(c_0\), atau ganti pegas).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada data 19.B: *Droop \(4{,}00\%\) (lulus rentang \(3\%\text{–}5\%\)), histeresis maksimum \(4\text{ rpm}\) atau \(0{,}26\%\) (sangat baik, lulus \(&lt; 2\%\)). Governor siap beroperasi normal.* Latihan: tulis rekomendasi tindak lanjut bila hasil uji menunjukkan droop \(4{,}2\%\) namun histeresis maksimum mencapai \(48\text{ rpm}\) (\(3{,}2\%\)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada data 19.B: <em>Droop \(4{,}00\%\) (lulus rentang \(3\%\text{–}5\%\)), histeresis maksimum \(4\text{ rpm}\) atau \(0{,}26\%\) (sangat baik, lulus \(&lt; 2\%\)). Governor siap beroperasi normal.</em> Latihan: tulis rekomendasi tindak lanjut bila hasil uji menunjukkan droop \(4{,}2\%\) namun histeresis maksimum mencapai \(48\text{ rpm}\) (\(3{,}2\%\)).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 19 dan mengantar langsung ke perawatan peluncur di Bab 20 (Khurmi &amp; Gupta, 2005).</p>
   <h4>Keterkaitan</h4><p>Penutup alur pengujian sebelum masuk ke perawatan mekanis Bab 20.</p>
   <h4>Kesalahan umum</h4><p>Melaporkan hanya angka droop tanpa menyertakan nilai histeresis naik-turun.</p>
@@ -1629,7 +1629,7 @@
 
   <details>
   <summary><h3>D. Kapan beralih ke pengendali alternatif di luar buku ini</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun kriteria batas akhir di mana governor sentrifugal murni sudah tidak efektif dan teknologi lain wajib dipilih.</p>
+  <p><strong>Catatan:</strong> Menyusun kriteria batas kecepatan sangat rendah (&lt; 15–30 rpm) di mana governor sentrifugal murni wajib diganti teknologi lain (merujuk batas umum di 13.E).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengenali indikator kapan harus beralih ke governor hidrolik atau kendali kecepatan elektronik.</p>
   <h4>Poin bahasan</h4><ul><li>Putaran poros sangat rendah (&lt; 15 rpm) dengan beban torsi besar</li><li>Kebutuhan akurasi frekuensi sangat ketat (&lt; 0,5%) tanpa droop</li><li>Kebutuhan perubahan setpoint kecepatan jarak jauh atau otomatis</li></ul>
@@ -1649,7 +1649,7 @@
   <h4>Poin bahasan</h4><ul><li>Peta konsep Bab 1–21 dalam satu alur kerja desain-uji-rawat</li><li>Keterkaitan ke Buku 52 (Roda Gila) dan Buku 54 (Balancing Massa Berputar)</li><li>Daftar rujukan inti: Rattan (2019), Khurmi &amp; Gupta (2005), Uicker, Pennock, &amp; Shigley (2017)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Integrasi seri Kinematika &amp; Dinamika Mesin: Buku 52 (Roda Gila) \(\to\) Buku 53 (Governor) \(\to\) Buku 54 (Balancing) (Rattan, 2019; Khurmi &amp; Gupta, 2005; Uicker, Pennock, &amp; Shigley, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Pastikan pemahaman perbedaan roda gila dan governor (Bab 1). (2) Gunakan prosedur analitis dan grafis yang tepat untuk Watt, Porter, Proell, dan Hartnell (Bab 2–10). (3) Tutup setiap desain atau perbaikan lapangan dengan uji droop dan pemeriksaan gesekan (Bab 11, 19–20).</p>
-  <h4>Contoh &amp; latihan</h4><p>Setelah memahami pengendalian kecepatan dengan governor, tantangan dinamika mesin berikutnya adalah menyeimbangkan gaya sentrifugal tak diinginkan pada rotor berputar (balancing statik dan dinamis) yang akan dikupas penuh di **Buku 54**. Latihan: rangkum dalam 5 poin kunci persamaan dan batasan utama untuk masing-masing governor Watt, Porter, Proell, dan Hartnell.</p>
+  <h4>Contoh &amp; latihan</h4><p>Setelah memahami pengendalian kecepatan dengan governor, tantangan dinamika mesin berikutnya adalah menyeimbangkan gaya sentrifugal tak diinginkan pada rotor berputar (balancing statik dan dinamis) yang akan dikupas penuh di <strong>Buku 54</strong>. Latihan: rangkum dalam 5 poin kunci persamaan dan batasan utama untuk masing-masing governor Watt, Porter, Proell, dan Hartnell.</p>
   <h4>Batas Cakupan</h4><p>Seluruh materi balancing massa berputar dan resiprokal diserahkan ke Buku 54 dan Buku 55 (Uicker, Pennock, &amp; Shigley, 2017).</p>
   <h4>Keterkaitan</h4><p>Penutup resmi seluruh rangkaian Bab 1–21 Blueprint Buku 53.</p>
   <h4>Kesalahan umum</h4><p>Melewatkan pencatatan satuan SI dan batas asumsi (tanpa oblikuitas, tanpa massa lengan) saat merangkum hasil desain governor.</p>
