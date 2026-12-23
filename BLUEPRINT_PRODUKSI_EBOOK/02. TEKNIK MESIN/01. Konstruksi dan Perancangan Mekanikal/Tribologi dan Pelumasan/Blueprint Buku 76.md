@@ -598,7 +598,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan h(x) dari subbab A. Integrasikan persamaan h³ dp/dx = 6μUh + C sehingga p(x) = pₐ + ∫₀ˣ [6μU h(s) + C]/h(s)³ ds. Pilih C = −6μU [∫₀ᴸ h(s)⁻² ds]/[∫₀ᴸ h(s)⁻³ ds] agar ∫₀ᴸ dp/dx dx = 0. Periksa p(0) = p(L) = pₐ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk h₁ = 40 μm, h₀ = 20 μm, L = 0,10 m, μ = 0,020 Pa·s, dan U = 1,0 m/s, faktor tekanan K = 6μUL/h₀² = 30.000.000 Pa. Dengan t = h/h₀, konstanta ternormalisasi c = −4/3; tekanan relatif di lokasi t = 1,5 ialah p − pₐ = K[−1/t + (2/3)/t² + 1/3] = 1.000.000 Pa. Latihan: Untuk h₁ = 30 μm, h₀ = 15 μm, L = 0,080 m, μ = 0,015 Pa·s, dan U = 0,80 m/s, susun integral p(x) dan tentukan konstanta C dengan syarat tekanan ujung sama.</p>
+  <p>Contoh: Untuk h₁ = 40 μm, h₀ = 20 μm, L = 0,10 m, μ = 0,020 Pa·s, dan U = 1,0 m/s, faktor tekanan K = 6μUL/h₀² = 30.000.000 Pa. Dengan t = h/h₀, konstanta ternormalisasi c = −4/3; tekanan relatif di lokasi t = 1,5 ialah p − pₐ = K[1/t − (2/3)/t² − 1/3] ≈ 1.111.111 Pa (1,11 MPa). Latihan: Untuk h₁ = 30 μm, h₀ = 15 μm, L = 0,080 m, μ = 0,015 Pa·s, dan U = 0,80 m/s, susun integral p(x) dan tentukan konstanta C dengan syarat tekanan ujung sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Model mengabaikan inersia, kebocoran samping, pemanasan viskos, dan perubahan viskositas terhadap suhu. Tekanan negatif hasil solusi matematis tidak ditafsirkan sebagai tekanan tarik fluida; batas kavitasi memerlukan model tambahan.</p>
   <h4>Keterkaitan</h4>
@@ -634,13 +634,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat mengintegrasikan tekanan ukur untuk memperoleh kapasitas angkat per satuan lebar dalam N/m. Pembaca dapat menghitung gaya total untuk lebar pelat tertentu dan memeriksa konsistensi satuan.</p>
   <h4>Poin bahasan</h4>
-  <p>Tekanan ukur adalah p(x) − pₐ, sehingga kapasitas angkat per satuan lebar ialah integral tekanan ukur terhadap x. Untuk lebar pelat B, gaya angkat total sama dengan B kali kapasitas per satuan lebar. Pada baji linear dengan r = 2, solusi Reynolds memberi kapasitas per satuan lebar W′ = 0,125K L, dengan K = 6μUL/h₀². Konvensi integral tekanan sebagai daya dukung film digunakan dalam analisis pelumasan hidrodinamik (Stachowiak & Batchelor, 2014).</p>
+  <p>Tekanan ukur adalah p(x) − pₐ, sehingga kapasitas angkat per satuan lebar ialah integral tekanan ukur terhadap x. Untuk lebar pelat B, gaya angkat total sama dengan B kali kapasitas per satuan lebar. Pada baji linear dengan r = 2, solusi Reynolds memberi kapasitas per satuan lebar W′ ≈ 0,02648 K L, dengan K = 6μUL/h₀². Konvensi integral tekanan sebagai daya dukung film digunakan dalam analisis pelumasan hidrodinamik (Stachowiak & Batchelor, 2014).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>W′ adalah kapasitas angkat per satuan lebar dalam N/m; W adalah gaya angkat total dalam N; B adalah lebar pelat dalam m; p − pₐ adalah tekanan ukur dalam Pa. Karena Pa·m = N/m, integral sepanjang x menghasilkan satuan W′ yang benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung W′ = ∫₀ᴸ [p(x) − pₐ] dx. Untuk pelat berlebar B, hitung W = BW′. Pada r = 2, gunakan W′ = 0,125(6μUL/h₀²)L. Pastikan tekanan yang diintegrasikan merupakan tekanan ukur, bukan tekanan absolut.</p>
+  <p>Hitung W′ = ∫₀ᴸ [p(x) − pₐ] dx. Untuk pelat berlebar B, hitung W = BW′. Pada r = 2, gunakan W′ ≈ 0,02648(6μUL/h₀²)L. Pastikan tekanan yang diintegrasikan merupakan tekanan ukur, bukan tekanan absolut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan K = 30.000.000 Pa dan L = 0,10 m pada contoh sebelumnya, W′ = 0,125 × 30.000.000 × 0,10 = 375.000 N/m. Untuk B = 0,050 m, W = 375.000 × 0,050 = 18.750 N. Latihan: Untuk r = 2, μ = 0,018 Pa·s, U = 0,90 m/s, L = 0,080 m, h₀ = 18 μm, dan B = 0,040 m, hitung W′ dan W menggunakan rumus khusus r = 2.</p>
+  <p>Contoh: Dengan K = 30.000.000 Pa dan L = 0,10 m pada contoh sebelumnya, W′ ≈ 0,02648 × 30.000.000 × 0,10 ≈ 79.442 N/m. Untuk B = 0,050 m, W ≈ 79.442 × 0,050 ≈ 3.972 N. Latihan: Untuk r = 2, μ = 0,018 Pa·s, U = 0,90 m/s, L = 0,080 m, h₀ = 18 μm, dan B = 0,040 m, hitung W′ dan W menggunakan rumus khusus r = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus khusus numerik di atas berlaku untuk baji linear, tekanan ujung sama, dan rasio r = 2; rasio lain memerlukan integrasi profilnya sendiri. Prosedur memilih beban desain dan ukuran bantalan diserahkan kepada Buku 06.</p>
   <h4>Keterkaitan</h4>
@@ -680,9 +680,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>r adalah rasio celah tanpa satuan, r = h₁/h₀; f(r) adalah fungsi daya dukung tanpa satuan; W′ adalah kapasitas angkat per satuan lebar dalam N/m. Optimasi berarti mencari nilai r yang memaksimalkan W′ pada kondisi tetap yang telah dinyatakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk setiap nilai r, tetapkan h₁ = rh₀, susun h(x), integrasikan persamaan Reynolds dengan p(0) = p(L) = pₐ, lalu hitung W′ = ∫₀ᴸ(p − pₐ)dx. Bandingkan W′ pada rentang r yang ditetapkan atau cari akar dW′/dr = 0. Untuk r = 2, f(2) = 0,75 sehingga W′ = 0,75μUL²/h₀².</p>
+  <p>Untuk setiap nilai r, tetapkan h₁ = rh₀, susun h(x), integrasikan persamaan Reynolds dengan p(0) = p(L) = pₐ, lalu hitung W′ = ∫₀ᴸ(p − pₐ)dx. Bandingkan W′ pada rentang r yang ditetapkan atau cari akar dW′/dr = 0. Untuk r = 2, f(2) = 6 × [ln(2) − 2/3] ≈ 0,1589 sehingga W′ ≈ 0,1589μUL²/h₀².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan μ = 0,020 Pa·s, U = 1,0 m/s, L = 0,10 m, h₀ = 20 μm, dan r = 2, W′ = 0,75 × 0,020 × 1,0 × 0,10²/(0,000020)² = 375.000 N/m. Nilai ini cocok dengan hasil subbab D. Latihan: Dengan μ = 0,025 Pa·s, U = 1,2 m/s, L = 0,080 m, dan h₀ = 16 μm, hitung W′ untuk r = 2, lalu bandingkan dengan W′ pada r = 1,5 setelah memperoleh f(1,5) melalui integrasi Reynolds.</p>
+  <p>Contoh: Dengan μ = 0,020 Pa·s, U = 1,0 m/s, L = 0,10 m, h₀ = 20 μm, dan r = 2, W′ ≈ 0,1589 × 0,020 × 1,0 × 0,10²/(0,000020)² ≈ 79.442 N/m. Nilai ini cocok dengan hasil subbab D. Latihan: Dengan μ = 0,025 Pa·s, U = 1,2 m/s, L = 0,080 m, dan h₀ = 16 μm, hitung W′ untuk r = 2, lalu bandingkan dengan W′ pada r = 1,5 setelah memperoleh f(1,5) melalui integrasi Reynolds.</p>
   <h4>Batas Cakupan</h4>
   <p>Optimasi ini bersifat analitik untuk geometri baji 1D, permukaan kaku, dan kondisi batas tekanan sama; tidak menetapkan ukuran bantalan maupun rasio L/D. Pemilihan dimensi dan beban desain dibahas di Buku 06, sedangkan pelumasan grease dan grading NLGI di Buku 75.</p>
   <h4>Keterkaitan</h4>
@@ -1101,7 +1101,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk aliran lokal antara permukaan sejajar, qₛ = −h³(dp/dz)/(12μ). Langkah operasional: tentukan h dan gradien tekanan di lokasi, hitung qₛ, lalu integrasikan sepanjang lebar keliling yang relevan untuk memperoleh Qₛ dalam m³/s. Dalam pendekatan panjang, suku aksial dihilangkan; karena itu nilai Qₛ tidak boleh dianggap sebagai prediksi dari solusi tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada celah dengan h = 50 μm = 5,0 × 10⁻⁵ m, μ = 0,030 Pa·s, dan dp/dz = 1,0 × 10⁶ Pa/m, qₛ = −(5,0 × 10⁻⁵)³ × (1,0 × 10⁶)/(12 × 0,030) = −3,47 × 10⁻⁸ m²/s. Tanda negatif menunjukkan aliran menuju arah tekanan menurun; besar laju per satuan lebar adalah 3,47 × 10⁻⁸ m²/s. Latihan: hitung besar qₛ untuk h = 40 μm, μ = 0,025 Pa·s, dan dp/dz = 8,0 × 10⁵ Pa/m.</p>
+  <p>Contoh: pada celah dengan h = 50 μm = 5,0 × 10⁻⁵ m, μ = 0,030 Pa·s, dan dp/dz = 1,0 × 10⁶ Pa/m, qₛ = −(5,0 × 10⁻⁵)³ × (1,0 × 10⁶)/(12 × 0,030) = −3,47 × 10⁻⁷ m²/s. Tanda negatif menunjukkan aliran menuju arah tekanan menurun; besar laju per satuan lebar adalah 3,47 × 10⁻⁷ m²/s. Latihan: hitung besar qₛ untuk h = 40 μm, μ = 0,025 Pa·s, dan dp/dz = 8,0 × 10⁵ Pa/m.</p>
   <h4>Batas Cakupan</h4>
   <p>Persamaan aliran lokal mengasumsikan celah tipis, aliran laminar, fluida Newtonian, dan viskositas konstan. Perhitungan ini bukan prosedur pemilihan bantalan atau penentuan suplai pelumas.</p>
   <h4>Keterkaitan</h4>
@@ -1410,7 +1410,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kapiler bundar: Q = πd⁴Δp/(128μℓ). Langkah: konversi d dan ℓ ke m, gunakan μ dalam Pa·s serta Δp dalam Pa, hitung Q dalam m³/s, lalu periksa bahwa aliran berada dalam rezim laminar. Untuk orifis, pendekatan dasar Q = C_d A_o √(2Δp/ρ), dengan C_d tak berdimensi, luas orifis A_o dalam m², dan massa jenis ρ dalam kg/m³.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: d = 2,0 mm = 0,0020 m, ℓ = 0,050 m, μ = 0,030 Pa·s, dan Δp = 1,0 MPa = 1,0 × 10⁶ Pa. Q = π(0,0020)⁴(1,0 × 10⁶)/[128(0,030)(0,050)] = 2,62 × 10⁻¹⁰ m³/s. Latihan: kapiler memiliki d = 1,5 mm, ℓ = 0,040 m, μ = 0,025 Pa·s, dan Δp = 0,80 MPa; hitung Q dengan asumsi aliran laminar.</p>
+  <p>Contoh: d = 2,0 mm = 0,0020 m, ℓ = 0,050 m, μ = 0,030 Pa·s, dan Δp = 1,0 MPa = 1,0 × 10⁶ Pa. Q = π(0,0020)⁴(1,0 × 10⁶)/[128(0,030)(0,050)] = 2,62 × 10⁻⁴ m³/s. Latihan: kapiler memiliki d = 1,5 mm, ℓ = 0,040 m, μ = 0,025 Pa·s, dan Δp = 0,80 MPa; hitung Q dengan asumsi aliran laminar.</p>
   <h4>Batas Cakupan</h4>
   <p>Persamaan kapiler mengasumsikan fluida Newtonian, aliran laminar berkembang penuh, suhu dan viskositas konstan, serta tidak ada rugi masuk yang berarti. Pemilihan dimensi pembatas untuk bantalan tertentu dan pemodelan jaringan saluran lengkap bukan bagian dari prosedur desain dalam subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -1514,13 +1514,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menghitung lebar setengah kontak a dan tekanan puncak p₀ dari beban per satuan panjang, R′, dan E′. Pembaca dapat memeriksa dimensi hasil dan membedakan lebar penuh 2a dari setengah lebar a.</p>
   <h4>Poin bahasan</h4>
-  <p>Untuk kontak garis elastis Hertz, setengah lebar kontak ialah a = √(4wR′/(πE′)), sedangkan lebar penuh pita ialah 2a. Tekanan sepanjang lebar mengikuti distribusi elips dan mencapai puncak p₀ = 2w/(πa), dengan w beban per satuan panjang dalam N/m. Bila w = 10.000 N/m, R′ = 0,010 m, dan E′ = 115 GPa, hasilnya a ≈ 1,05 × 10⁻⁴ m dan p₀ ≈ 60,5 MPa. Model Hertz kontak garis dan batas penerapannya dibahas dalam literatur tribologi (Hamrock dkk., 2004).</p>
+  <p>Untuk kontak garis elastis Hertz, setengah lebar kontak ialah a = √(4wR′/(πE′)), sedangkan lebar penuh pita ialah 2a. Tekanan sepanjang lebar mengikuti distribusi elips dan mencapai puncak p₀ = 2w/(πa), dengan w beban per satuan panjang dalam N/m. Bila w = 10.000 N/m, R′ = 0,010 m, dan E′ = 115 GPa, hasilnya a ≈ 3,33 × 10⁻⁵ m dan p₀ ≈ 191,3 MPa. Model Hertz kontak garis dan batas penerapannya dibahas dalam literatur tribologi (Hamrock dkk., 2004).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>a adalah setengah lebar bidang kontak dalam m; 2a adalah lebar penuh dalam m; w = W/L adalah beban per satuan panjang dalam N/m; p₀ adalah tekanan puncak Hertz dalam Pa; R′ dalam m dan E′ dalam Pa. Distribusi tekanan ideal pada koordinat melintang x ialah p(x) = p₀√(1 − x²/a²) untuk −a ≤ x ≤ a.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung a = √(4wR′/(πE′)), lalu hitung lebar penuh 2a dan p₀ = 2w/(πa). Pemeriksaan: w memiliki satuan N/m; wR′/E′ berdimensi m²; p₀ berdimensi N/m² = Pa. Model menganggap silinder panjang, elastis, dan tanpa efek ujung yang dominan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: w = 10.000 N/m, R′ = 0,010 m, dan E′ = 115 × 10⁹ Pa. Maka a = √[(4 × 10.000 × 0,010)/(π × 115 × 10⁹)] = 1,051 × 10⁻⁴ m = 105,1 μm; lebar penuh 2a = 210,2 μm. Tekanan puncak p₀ = 2 × 10.000/[π × 1,051 × 10⁻⁴] = 60,6 × 10⁶ Pa = 60,6 MPa. Latihan: Hitung a, 2a, dan p₀ untuk w = 8.000 N/m, R′ = 0,012 m, dan E′ = 100 GPa.</p>
+  <p>Contoh: w = 10.000 N/m, R′ = 0,010 m, dan E′ = 115 × 10⁹ Pa. Maka a = √[(4 × 10.000 × 0,010)/(π × 115 × 10⁹)] = 3,33 × 10⁻⁵ m = 33,3 μm; lebar penuh 2a = 66,5 μm. Tekanan puncak p₀ = 2 × 10.000/[π × 3,327 × 10⁻⁵] ≈ 191,3 × 10⁶ Pa = 191,3 MPa. Latihan: Hitung a, 2a, dan p₀ untuk w = 8.000 N/m, R′ = 0,012 m, dan E′ = 100 GPa.</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus ini mengandaikan kontak garis yang panjang dibandingkan lebarnya, bahan homogen elastis linier, dan tidak adanya deformasi plastis. Pengaruh film pelumas terhadap bentuk kontak dibahas melalui EHL, bukan dengan mengubah tekanan Hertz secara langsung.</p>
   <h4>Keterkaitan</h4>
@@ -1698,7 +1698,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung E′ dari 1/E′ = (1 − ν₁²)/E₁ + (1 − ν₂²)/E₂. Hitung U = η₀u_m/(E′R), G = αE′, dan W = w/(E′R); lalu hitung H_min = 2,65U^0,70G^0,54W^−0,13 dan h_min = RH_min. Periksa konsistensi satuan sebelum substitusi: U, G, W tidak berdimensi dan h_min harus dalam m.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ambil R = 0,010 m, E′ = 1,15 × 10¹¹ Pa, η₀ = 0,040 Pa·s, u_m = 1,0 m/s, α = 2,0 × 10⁻⁸ Pa⁻¹, dan w = 1,0 × 10⁵ N/m. Diperoleh U = 3,48 × 10⁻¹¹, G = 2,30 × 10³, W = 8,70 × 10⁻⁵; substitusi memberi H_min ≈ 1,05 × 10⁻⁵ dan h_min ≈ 1,05 × 10⁻⁷ m = 0,105 μm. Latihan: gunakan R = 0,008 m, E′ = 1,00 × 10¹¹ Pa, η₀ = 0,030 Pa·s, u_m = 2,0 m/s, α = 1,8 × 10⁻⁸ Pa⁻¹, dan w = 8,0 × 10⁴ N/m; tentukan U, G, W, dan h_min.</p>
+  <p>Contoh: ambil R = 0,010 m, E′ = 1,15 × 10¹¹ Pa, η₀ = 0,040 Pa·s, u_m = 1,0 m/s, α = 2,0 × 10⁻⁸ Pa⁻¹, dan w = 1,0 × 10⁵ N/m. Diperoleh U = 3,48 × 10⁻¹¹, G = 2,30 × 10³, W = 8,70 × 10⁻⁵; substitusi memberi H_min ≈ 2,79 × 10⁻⁵ dan h_min ≈ 2,79 × 10⁻⁷ m = 0,279 μm. Latihan: gunakan R = 0,008 m, E′ = 1,00 × 10¹¹ Pa, η₀ = 0,030 Pa·s, u_m = 2,0 m/s, α = 1,8 × 10⁻⁸ Pa⁻¹, dan w = 8,0 × 10⁴ N/m; tentukan U, G, W, dan h_min.</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus ini merupakan korelasi untuk kontak garis, bukan rumus kontak titik, dan tidak dengan sendirinya menghitung distribusi tekanan atau deformasi lokal lengkap. Efek kenaikan suhu, kelaparan pelumas, kekasaran, serta perilaku non-Newtonian perlu dianalisis terpisah.</p>
   <h4>Keterkaitan</h4>
@@ -1719,7 +1719,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung E′ = [ (1 − ν₁²)/E₁ + (1 − ν₂²)/E₂ ]⁻¹, U = η₀u_m/(E′R), G = αE′, dan W = F/(E′R²). Untuk film minimum, hitung h_min = R × 3,63U^0,68G^0,49W^−0,073[1 − exp(−0,68k)]; untuk film pusat, ganti faktor korelasi dengan 2,69U^0,67G^0,53W^−0,067[1 − 0,61 exp(−0,73k)].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ambil R = 0,010 m, E′ = 1,15 × 10¹¹ Pa, η₀ = 0,040 Pa·s, u_m = 0,50 m/s, α = 2,0 × 10⁻⁸ Pa⁻¹, F = 1,00 × 10³ N, dan k = 1. Diperoleh U = 1,74 × 10⁻¹¹, G = 2,30 × 10³, W = 8,70 × 10⁻⁵; rumus film minimum memberi h_min ≈ 0,22 μm dan rumus film pusat memberi h_c ≈ 0,30 μm. Latihan: gunakan R = 0,006 m, E′ = 1,00 × 10¹¹ Pa, η₀ = 0,025 Pa·s, u_m = 1,2 m/s, α = 1,5 × 10⁻⁸ Pa⁻¹, F = 600 N, dan k = 1,5; hitung h_min dan h_c.</p>
+  <p>Contoh: ambil R = 0,010 m, E′ = 1,15 × 10¹¹ Pa, η₀ = 0,040 Pa·s, u_m = 0,50 m/s, α = 2,0 × 10⁻⁸ Pa⁻¹, F = 1,00 × 10³ N, dan k = 1. Diperoleh U = 1,74 × 10⁻¹¹, G = 2,30 × 10³, W = 8,70 × 10⁻⁵; rumus film minimum memberi h_min ≈ 0,076 μm dan rumus film pusat memberi h_c ≈ 0,133 μm. Latihan: gunakan R = 0,006 m, E′ = 1,00 × 10¹¹ Pa, η₀ = 0,025 Pa·s, u_m = 1,2 m/s, α = 1,5 × 10⁻⁸ Pa⁻¹, F = 600 N, dan k = 1,5; hitung h_min dan h_c.</p>
   <h4>Batas Cakupan</h4>
   <p>Korelasi ini tidak menggantikan penyelesaian medan tekanan atau deformasi untuk geometri kompleks dan kondisi transien. Nilai k dan jari-jari efektif harus ditetapkan dari geometri kontak, bukan dipilih untuk mencocokkan hasil.</p>
   <h4>Keterkaitan</h4>
@@ -1782,7 +1782,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan bahan dan hitung E′ = [ (1 − ν₁²)/E₁ + (1 − ν₂²)/E₂ ]⁻¹; tentukan R_x, F, η₀, α, dan u_m. Untuk kontak titik, hitung U = η₀u_m/(E′R_x), G = αE′, W = F/(E′R_x²), lalu h_min dari korelasi Hamrock–Dowson; hitung σ = √(σ₁² + σ₂²) dan λ = h_min/σ. Untuk kontak garis, gunakan w dalam N/m dan korelasi Dowson–Higginson.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh bantalan bola: gunakan h_min = 0,22 μm dari contoh kontak titik subbab B dan kekasaran RMS σ₁ = 0,08 μm serta σ₂ = 0,10 μm. Kekasaran komposit σ = √(0,08² + 0,10²) μm = 0,128 μm; maka λ = 0,22/0,128 ≈ 1,72. Nilai ini menunjukkan film hanya sekitar 1,72 kali kekasaran komposit, bukan bukti bahwa seluruh kontak selalu terpisah. Latihan: untuk pasangan gigi dengan h_min = 0,35 μm, σ₁ = 0,12 μm, dan σ₂ = 0,16 μm, hitung σ dan λ; nyatakan pula data geometri serta beban yang diperlukan untuk menghitung h_min dari awal.</p>
+  <p>Contoh bantalan bola: gunakan h_min = 0,076 μm dari contoh kontak titik subbab B dan kekasaran RMS σ₁ = 0,08 μm serta σ₂ = 0,10 μm. Kekasaran komposit σ = √(0,08² + 0,10²) μm = 0,128 μm; maka λ = 0,076/0,128 ≈ 0,59. Nilai ini menunjukkan film hanya sekitar 0,59 kali kekasaran komposit, bukan bukti bahwa seluruh kontak selalu terpisah. Latihan: untuk pasangan gigi dengan h_min = 0,35 μm, σ₁ = 0,12 μm, dan σ₂ = 0,16 μm, hitung σ dan λ; nyatakan pula data geometri serta beban yang diperlukan untuk menghitung h_min dari awal.</p>
   <h4>Batas Cakupan</h4>
   <p>Contoh numerik merupakan estimasi berdasarkan korelasi dan data yang disederhanakan; beban roda gigi atau bantalan nyata dapat berubah sepanjang siklus dan pada tiap elemen gelinding. Prosedur memilih ukuran bantalan, menghitung kapasitas beban, serta memilih rasio L/D termasuk cakupan Buku 06.</p>
   <h4>Keterkaitan</h4>
