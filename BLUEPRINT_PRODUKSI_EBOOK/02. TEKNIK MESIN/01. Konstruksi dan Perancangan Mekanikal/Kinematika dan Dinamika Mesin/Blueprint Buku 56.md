@@ -77,7 +77,7 @@
   <h4>Poin bahasan</h4><p>Mekanisme 1-DOF dengan 1 input torsi dan 1 beban luar selalu solvable secara unik.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk n batang bergerak: total persamaan = 3n; tiap pin memberi 2 variabel (F_x, F_y), tiap slider tanpa gesekan memberi 1 gaya normal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung jumlah batang bergerak n. Langkah 2: jumlahkan variabel di seluruh sambungan dan torsi input T_2. Langkah 3: pastikan jumlah variabel = 3n.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme slider-crank memiliki 3 batang bergerak (9 persamaan), 3 pin (6 variabel), 1 slider normal (1), momen geser nol -> 1 torsi + 1 gaya torak diketahui (total 8 atau 9 sesuai yang dicari). Latihan: bila ada 12 variabel untuk 3 batang, apa artinya (kunci: statis tak tentu, perlu analisis elastisitas).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme slider-crank ideal memiliki 8 persamaan bebas (karena persamaan momen piston menjadi 0 = 0 bila gaya normal dinding melewati pusat pin torak tanpa offset) dengan 8 variabel tak diketahui: 6 komponen pin (F_12, F_32, F_43), 1 gaya normal dinding, dan 1 torsi input T_12. Latihan: bila ada 12 variabel untuk 3 batang, apa artinya (kunci: statis tak tentu, perlu analisis elastisitas).</p>
   <h4>Batas Cakupan</h4><p>Fokus mekanisme planar ideal 1-DOF.</p>
   <h4>Keterkaitan</h4><p>Cek konsistensi sebelum menyusun matriks Bab 5. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Langsung menyusun persamaan tanpa mengecek apakah jumlah variabel cocok dengan 3n.</p>
@@ -217,7 +217,7 @@
   <h4>Poin bahasan</h4><p>Daya total input + beban luar + daya inersia = 0.</p>
   <h4>Definisi &amp; notasi</h4><p>T_12 omega_2 + sum(F_ext . v - m a_G . v_G) + sum(T_ext omega - I_G alpha omega) = 0.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung percepatan pusat massa dan percepatan sudut tiap batang. Langkah 2: hitung suku inersia dan produk titiknya dengan kecepatan. Langkah 3: selesaikan T_12.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: metode ini memberi cara paling cepat memverifikasi kolom T_12 hasil matriks 9x9 di Bab 8! Latihan: apakah tanda suku -m a_G . v_G selalu negatif bila benda sedang dipercepat (kunci: ya, karena energi kinetik sedang bertambah).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila satu beban luar F_ext = 200 N melawan v = 0,5 m/s (-100 W), inersia m a_G . v_G = +40 W, dan I_G alpha omega = +10 W pada omega_2 = 10 rad/s, maka T_12 = (100 + 40 + 10)/10 = 15,0 N.m. Latihan: apakah tanda suku -m a_G . v_G selalu negatif bila benda sedang dipercepat (kunci: ya, karena energi kinetik sedang bertambah).</p>
   <h4>Batas Cakupan</h4><p>Tidak memberikan gaya bantalan.</p>
   <h4>Keterkaitan</h4><p>Alat validasi wajib kode Python dinamik. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Lupa menyertakan suku rotasi -I_G alpha omega ketika memeriksa torsi input batang berat.</p>
@@ -318,7 +318,7 @@
   <h4>Poin bahasan</h4><p>R_ij adalah vektor dari pusat massa G_i menuju pin j; perkalian silang 2D: R_x F_y - R_y F_x.</p>
   <h4>Definisi &amp; notasi</h4><p>sum F_x = m a_Gx; sum F_y = m a_Gy; sum (R_x F_y - R_y F_x) + T = I_G alpha.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: definisikan vektor posisi R dari G ke tiap pin di koordinat global. Langkah 2: tulis jumlah gaya x dan y. Langkah 3: tulis jumlah momen terhadap G.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk batang 2 dengan pin O_2 (R_12) dan A (R_32), momen terhadap G_2 adalah (R_12x F_12y - R_12y F_12x) + (R_32x F_32y - R_32y F_32x) + T_12 = I_2 alpha_2. Latihan: mengapa memakai pusat massa G lebih rapi daripada pin acak (kunci: mencegah suku silang m a_G x R muncul di persamaan momen).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila R_12 = (-0,05, 0) m, R_32 = (0,05, 0) m, F_12y = -100 N, F_32y = +100 N, dan I_2 alpha_2 = 2,0 N.m, maka momen (-0,05)(-100) + (0,05)(100) + T_12 = 2,0 -> T_12 = -8,0 N.m. Latihan: mengapa memakai pusat massa G lebih rapi daripada pin acak (kunci: mencegah suku silang m a_G x R muncul di persamaan momen).</p>
   <h4>Batas Cakupan</h4><p>Fokus mekanisme planar 2D.</p>
   <h4>Keterkaitan</h4><p>Standar industri analisis gaya modern (Norton). Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Salah mengurangkan arah vektor posisi R (dari pin ke G bukan dari G ke pin) sehingga tanda momen terbalik.</p>
@@ -344,7 +344,7 @@
   <h4>Poin bahasan</h4><p>Tiga baris teratas untuk batang 2, tiga baris tengah untuk batang 3, tiga baris bawah untuk batang 4.</p>
   <h4>Definisi &amp; notasi</h4><p>[A]{x} = {b} -> {x} = [A]^-1 {b}.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: isi baris gaya dengan koefisien +1 atau -1. Langkah 2: isi baris momen dengan komponen -R_y dan +R_x. Langkah 3: kumpulkan semua suku inersia dan beban luar di {b}.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada baris 1 (sum F_x batang 2), koefisiennya [1, 0, 1, 0, 0, 0, 0, 0, 0] dan b_1 = m_2 a_G2x - F_ext2x. Latihan: apakah determinan [A] bergantung pada posisi sudut engkol theta_2 (kunci: ya, karena vektor lengan R berubah di setiap sudut).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada baris 1 (sum F_x batang 2), koefisiennya [1, 0, 1, 0, 0, 0, 0, 0, 0]; bila m_2 = 1,2 kg, a_G2x = -20 m/s^2, dan F_ext2x = 10 N, maka b_1 = (1,2)(-20) - 10 = -34,0 N. Latihan: apakah determinan [A] bergantung pada posisi sudut engkol theta_2 (kunci: ya, karena vektor lengan R berubah di setiap sudut).</p>
   <h4>Batas Cakupan</h4><p>Tidak memerlukan penurunan manual inversi 9x9; selesaikan dengan numpy.linalg.solve atau spreadsheet.</p>
   <h4>Keterkaitan</h4><p>Metode baku buku teks Norton Bab 11. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Memindahkan gaya eksternal ke ruas kanan {b} tanpa membalik tandanya.</p>
@@ -694,7 +694,7 @@
   <h4>Poin bahasan</h4><p>Titik terberat selalu saat scissor lift mulai terangkat dari posisi paling datar.</p>
   <h4>Definisi &amp; notasi</h4><p>F_silinder bergantung kuat pada 1/tan(theta) untuk susunan silinder horizontal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan sudut minimum theta_min di posisi terbawah. Langkah 2: hitung gaya angkat memakai kerja virtual atau FBD. Langkah 3: cek beban geser pin tengah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk mengangkat beban 5.000 N pada satu tahap sudut 15 deg dengan susunan simetris dorong tengah, gaya horizontal melonjak tajam dibanding posisi 45 deg. Latihan: pada sudut berapa gaya dorong silinder paling kritis (kunci: saat posisi paling rendah/datar).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk mengangkat beban W = 5.000 N dengan satu tahap scissor lift dorong horizontal di tengah (rasio virtual W / tan theta), pada sudut 15 deg dibutuhkan gaya dorong 5.000 / tan(15 deg) = 18.660 N, sedangkan pada 45 deg hanya 5.000 N. Latihan: pada sudut berapa gaya dorong silinder paling kritis (kunci: saat posisi paling rendah/datar).</p>
   <h4>Batas Cakupan</h4><p>Analisis satu tahap statik ideal.</p>
   <h4>Keterkaitan</h4><p>Aplikasi praktis alat angkat industri. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
   <h4>Kesalahan umum</h4><p>Memilih ukuran silinder berdasarkan gaya di ketinggian kerja tengah, bukan posisi terendah.</p>
@@ -834,7 +834,7 @@
   <h4>Poin bahasan</h4><p>m_cw r_cw = m_2 r_G2; menghilangkan gaya goyang dari batang 2 penuh.</p>
   <h4>Definisi &amp; notasi</h4><p>Cukup menggunakan rumus keseimbangan statik satu bidang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan m_2 dan jarak r_G2. Langkah 2: pasang bobot penyeimbang di sisi lawan O_2. Langkah 3: ulangi analisis matriks untuk melihat penurunan F_shaking.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menyeimbangkan batang 2 saja sering memotong 30-50% gaya goyang tanpa kerumitan bobot pada batang 4. Latihan: berapa gaya goyang dari batang 2 jika pusat massanya tepat di O_2 (kunci: 0 N).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila batang 2 bermassa m_2 = 1,5 kg dengan r_G2 = 0,08 m, penambahan counterweight pada jari-jari lawan r_cw = 0,04 m membutuhkan m_cw = (1,5 * 0,08) / 0,04 = 3,0 kg agar gaya goyang batang 2 tepat 0 N. Latihan: berapa gaya goyang dari batang 2 jika pusat massanya tepat di O_2 (kunci: 0 N).</p>
   <h4>Batas Cakupan</h4><p>Pendekatan praktis industri.</p>
   <h4>Keterkaitan</h4><p>Penghubung dengan Buku 54. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Lupa memutakhirkan nilai I_2 baru ke dalam kode matriks setelah menambah counterweight.</p>
@@ -878,7 +878,7 @@
   <h4>Poin bahasan</h4><p>Rocker 4 vertikal 0,40 m, gaya kerja horizontal 600 N di tengah (0,20 m), coupler horizontal di ujung atas.</p>
   <h4>Definisi &amp; notasi</h4><p>sum M_O4 = 0 -> F_34 * 0,40 = 600 * 0,20.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ambil momen di engsel O_4. Langkah 2: selesaikan F_34. Langkah 3: hitung reaksi F_14 dari sum F = 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: F_34 = 300 N; F_14 = 300 N berlawanan arah (sejajar horizontal). Gaya terbagi rata karena beban tepat di tengah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_34 = 300 N; F_14 = 300 N berlawanan arah (sejajar horizontal). Gaya terbagi rata karena beban tepat di tengah. Latihan mandiri: berapa F_34 bila beban 600 N digeser ke jarak 0,30 m dari O_4 (kunci: 450 N).</p>
   <h4>Batas Cakupan</h4><p>Beban statik murni.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 1.C-1.D. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Lupa membagi lengan momen 0,20 / 0,40 sehingga menulis F_34 = 600 N.</p>
@@ -891,7 +891,7 @@
   <h4>Poin bahasan</h4><p>Sub-kasus A: F_12(A) = 240 N @ 0 deg; sub-kasus B: F_12(B) = 180 N @ 90 deg.</p>
   <h4>Definisi &amp; notasi</h4><p>F_tot = hypot(F_x, F_y); theta = atan2(F_y, F_x).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jumlahkan komponen x (240 N) dan y (180 N). Langkah 2: hitung hipotenusa dan sudut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: F_12 = 300 N pada sudut 36,9 deg (segitiga Pythagoras 3-4-5!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_12 = 300 N pada sudut 36,9 deg (segitiga Pythagoras 3-4-5!). Latihan mandiri: hitung magnitudo bila F_12(A) = 120 N @ 0 deg dan F_12(B) = 90 N @ 90 deg (kunci: 150 N).</p>
   <h4>Batas Cakupan</h4><p>Sistem linear tanpa gesekan.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 2.B. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan 240 + 180 = 420 N secara skalar.</p>
@@ -904,7 +904,7 @@
   <h4>Poin bahasan</h4><p>omega_2 = 15 rad/s, gaya beban F_3 = 500 N dengan v_3 = 0,6 m/s (sudut 120 deg terhadap v_3).</p>
   <h4>Definisi &amp; notasi</h4><p>T_2 * omega_2 + F_3 * v_3 * cos(120 deg) = 0.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung daya beban 500 * 0,6 * (-0,5) = -150 W. Langkah 2: bagi +150 W oleh omega_2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: T_2 = 150 / 15 = 10,0 N.m searah omega_2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: T_2 = 150 / 15 = 10,0 N.m searah omega_2. Latihan mandiri: hitung T_2 jika omega_2 = 30 rad/s dengan daya beban sama (kunci: 5,0 N.m).</p>
   <h4>Batas Cakupan</h4><p>Efisiensi ideal 100%.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 3.A. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan cos(120 deg) = -0,5 sehingga mendapat T_2 = 20 N.m.</p>
@@ -917,7 +917,7 @@
   <h4>Poin bahasan</h4><p>Gaya dorong vertikal 200 N pada toggle simetris.</p>
   <h4>Definisi &amp; notasi</h4><p>F_taut = F_in / (2 sin alpha).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung sin(4 deg) = 0,06976. Langkah 2: bagi 200 dengan 2 * 0,06976.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: F_taut = 1.434 N; keuntungan mekanis MA = 7,17 kali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_taut = 1.434 N; keuntungan mekanis MA = 7,17 kali. Latihan mandiri: hitung F_taut pada alpha = 10 deg (kunci: 576 N).</p>
   <h4>Batas Cakupan</h4><p>Pin ideal tanpa gesekan.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 10.A. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Lupa faktor 2 di penyebut untuk dua tautan simetris.</p>
@@ -930,7 +930,7 @@
   <h4>Poin bahasan</h4><p>n = 5 batang bergerak, 7 pin (tiap pin 2 variabel), 1 torsi input diketahui.</p>
   <h4>Definisi &amp; notasi</h4><p>Total persamaan = 3n = 15; total variabel = 7*2 + 1 = 15.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung jumlah batang bergerak (total - 1 rangka). Langkah 2: hitung semua reaksi sambungan + torsi dicari.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: 15 persamaan = 15 variabel, sehingga dapat dipecahkan secara unik (statis tertentu).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: 15 persamaan = 15 variabel, sehingga dapat dipecahkan secara unik (statis tertentu). Latihan mandiri: berapa persamaan untuk mekanisme 4 batang planar (kunci: 9 persamaan).</p>
   <h4>Batas Cakupan</h4><p>Tinjauan planar ideal.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 1.E. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Ikut menghitung rangka tetap (ground) sebagai batang bergerak sehingga mendapat 18 persamaan.</p>
@@ -948,7 +948,7 @@
   <h4>Poin bahasan</h4><p>m = 3,0 kg, L = 0,40 m, r_G = 0,20 m, omega = 10 rad/s, alpha = 25 rad/s^2.</p>
   <h4>Definisi &amp; notasi</h4><p>I_G = m L^2/12 = 0,04 kg.m^2; I_O = 0,16 kg.m^2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung a_Gn = 20 m/s^2 dan a_Gt = 5 m/s^2. Langkah 2: hitung F_in, F_it, dan |F_i|. Langkah 3: hitung T_O = I_O alpha dan h = I_G alpha / |F_i|.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: F_in = 60 N, F_it = 15 N, |F_i| = 61,85 N; T_O = 4,0 N.m; offset h = 1,0 / 61,85 = 16,2 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_in = 60 N, F_it = 15 N, |F_i| = 61,85 N; T_O = 4,0 N.m; offset h = 1,0 / 61,85 = 16,2 mm. Latihan mandiri: hitung T_O bila alpha naik menjadi 50 rad/s^2 (kunci: 8,0 N.m).</p>
   <h4>Batas Cakupan</h4><p>Bidang horizontal tanpa gravitasi.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 4.A-4.C. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Memakai I_O = 0,16 bukan I_G = 0,04 saat menghitung jarak offset h.</p>
@@ -961,7 +961,7 @@
   <h4>Poin bahasan</h4><p>Diameter torak 80 mm (A = 50,27 cm^2), p_gas = 4,0 MPa, m_rec = 0,50 kg, r = 0,04 m, l = 0,16 m, n = 3.000 rpm.</p>
   <h4>Definisi &amp; notasi</h4><p>F_gas = p * A; F_in = m_rec r omega^2 (1 + 1/lambda).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung F_gas = 4e6 * 50,27e-4 = 20.106 N. Langkah 2: hitung F_in = 0,50 * 0,04 * 314,16^2 * 1,25 = 2.467 N. Langkah 3: kurangkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: F_net = 20.106 - 2.467 = 17.639 N menekan ke bawah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_net = 20.106 - 2.467 = 17.639 N menekan ke bawah. Latihan mandiri: hitung F_in bila putaran turun separuh ke 1.500 rpm (kunci: 617 N).</p>
   <h4>Batas Cakupan</h4><p>Tepat di TMA (0 deg).</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 6.A. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Salah mengonversi MPa dan cm^2 sehingga F_gas meleset faktor 100 atau 1.000.</p>
@@ -974,7 +974,7 @@
   <h4>Poin bahasan</h4><p>r = 0,04 m, l = 0,16 m (r/l = 0,25), F_net = 10.000 N.</p>
   <h4>Definisi &amp; notasi</h4><p>sin(phi) = 0,25 * sin(45 deg) = 0,1768 -> phi = 10,18 deg.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cari sudut phi. Langkah 2: bagi F_net dengan cos(phi). Langkah 3: kalikan dengan tan(phi).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: F_rod = 10.000 / cos(10,18) = 10.160 N; F_wall = 10.000 * tan(10,18) = 1.796 N.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_rod = 10.000 / cos(10,18) = 10.160 N; F_wall = 10.000 * tan(10,18) = 1.796 N. Latihan mandiri: hitung F_wall jika F_net = 5.000 N pada sudut phi sama (kunci: 898 N).</p>
   <h4>Batas Cakupan</h4><p>Abaikan gesekan cincin torak.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 6.B. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan sudut engkol 45 deg langsung untuk F_wall alih-alih sudut batang phi.</p>
@@ -987,7 +987,7 @@
   <h4>Poin bahasan</h4><p>F_rod = 10.160 N, r = 0,04 m, theta + phi = 55,18 deg.</p>
   <h4>Definisi &amp; notasi</h4><p>T_crank = F_rod * r * sin(theta + phi).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jumlahkan theta + phi. Langkah 2: kalikan F_rod * r * sin(55,18).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: T_crank = 10.160 * 0,04 * 0,8210 = 333,7 N.m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: T_crank = 10.160 * 0,04 * 0,8210 = 333,7 N.m. Latihan mandiri: hitung T_crank bila jari-jari engkol r = 0,05 m dengan F_rod dan sudut sama (kunci: 417,1 N.m).</p>
   <h4>Batas Cakupan</h4><p>Satu silinder sesaat.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 6.C. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Mengalikan F_net * r * cos(theta) sehingga keliru proyeksi lengannya.</p>
@@ -1000,7 +1000,7 @@
   <h4>Poin bahasan</h4><p>omega = 12 rad/s, alpha = 40 rad/s^2, I_O = 0,25 kg.m^2, beban luar T_L = -15 N.m.</p>
   <h4>Definisi &amp; notasi</h4><p>T_in * omega + T_L * omega - I_O * alpha * omega = 0.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: coret omega (karena tak nol). Langkah 2: hitung T_in = I_O alpha - T_L.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: T_in = (0,25 * 40) + 15 = 25,0 N.m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: T_in = (0,25 * 40) + 15 = 25,0 N.m. Latihan mandiri: hitung T_in bila alpha = 0 (kecepatan konstan) (kunci: 15,0 N.m).</p>
   <h4>Batas Cakupan</h4><p>Sistem satu derajat kebebasan rotasi.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 3.D. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
   <h4>Kesalahan umum</h4><p>Mengurangkan beban luar T_L dari torsi inersia sehingga hasil menjadi terlalu kecil.</p>
@@ -1018,7 +1018,7 @@
   <h4>Poin bahasan</h4><p>R_23 = (-0,10, -0,05) m; R_43 = (0,10, 0,05) m; pakai variabel F_32 dan F_43.</p>
   <h4>Definisi &amp; notasi</h4><p>sum M_G3 = (R_23 x (-F_32)) + (R_43 x F_43) = I_3 alpha_3.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ganti F_23 = -F_32. Langkah 2: uraikan perkalian silang 2D. Langkah 3: kumpulkan koefisien di baris ke-6.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: +0,05 F_32x - 0,10 F_32y - 0,05 F_43x + 0,10 F_43y = I_3 alpha_3.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: -0,05 F_32x + 0,10 F_32y - 0,05 F_43x + 0,10 F_43y = I_3 alpha_3. Latihan mandiri: apa tanda koefisien F_32y bila R_23x berubah dari -0,10 menjadi +0,10 (kunci: -0,10 F_32y).</p>
   <h4>Batas Cakupan</h4><p>Tanpa gaya luar pada batang 3.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 5.C. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Salah membalik tanda R_23 x (-F_32).</p>
@@ -1031,7 +1031,7 @@
   <h4>Poin bahasan</h4><p>F = [200, 300, 1.000, 500] N pada interval sudut sama.</p>
   <h4>Definisi &amp; notasi</h4><p>F_avg = [(200^3 + 300^3 + 1000^3 + 500^3) / 4]^(1/3).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pangkat tiga setiap angka. Langkah 2: rata-ratakan. Langkah 3: tarik akar pangkat tiga.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: (8e6 + 27e6 + 1e9 + 125e6)/4 = 290e6 -> F_avg = 661,9 N (bandingkan dengan rata-rata biasa 500 N!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: (8e6 + 27e6 + 1e9 + 125e6)/4 = 290e6 -> F_avg = 661,9 N (bandingkan dengan rata-rata biasa 500 N!). Latihan mandiri: hitung F_avg bila seluruh 4 beban bernilai sama 500 N (kunci: 500,0 N).</p>
   <h4>Batas Cakupan</h4><p>Untuk bantalan bola (eksponen p = 3).</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 8.A. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Memakai rata-rata aritmetika biasa 500 N sehingga umur bantalan dihitung 2,3 kali terlalu lama.</p>
@@ -1044,7 +1044,7 @@
   <h4>Poin bahasan</h4><p>F_12 = (420, -180) N; F_14 = (-120, 580) N.</p>
   <h4>Definisi &amp; notasi</h4><p>F_shaking = -(F_12 + F_14).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jumlahkan komponen x dan y. Langkah 2: balik tandanya untuk gaya yang diterima fondasi. Langkah 3: hitung magnitudo.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: F_12 + F_14 = (300, 400) N -> F_shaking = (-300, -400) N (magnitudo 500 N @ 233,1 deg).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_12 + F_14 = (300, 400) N -> F_shaking = (-300, -400) N (magnitudo 500 N @ 233,1 deg). Latihan mandiri: berapa F_shaking bila F_14 = -F_12 (kunci: 0 N).</p>
   <h4>Batas Cakupan</h4><p>Tidak ada beban luar tambahan pada rangka.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 8.D. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Lupa membalik tanda negatif saat mengubah gaya rangka-pada-batang menjadi batang-pada-rangka.</p>
@@ -1057,7 +1057,7 @@
   <h4>Poin bahasan</h4><p>F_34 maks = 3.200 N pada sambungan garpu ganda.</p>
   <h4>Definisi &amp; notasi</h4><p>V = F_maks / 2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: bagi F_maks dengan dua bidang geser. Langkah 2: catat untuk perhitungan tegangan di Buku 07.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: V = 1.600 N per penampang geser.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: V = 1.600 N per penampang geser. Latihan mandiri: berapa gaya geser bila sambungan berupa geser tunggal (kunci: 3.200 N).</p>
   <h4>Batas Cakupan</h4><p>Asumsi pembagian beban simetris pada kedua telinga garpu.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 8.C. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Melupakan faktor 2 sehingga memilih diameter pin terlalu besar atau salah asumsi tunggal pada clevis.</p>
@@ -1070,7 +1070,7 @@
   <h4>Poin bahasan</h4><p>Diameter pin 30 mm (r_pin = 15 mm), mu = 0,12, panjang lengan 180 mm.</p>
   <h4>Definisi &amp; notasi</h4><p>r_f = mu * r_pin.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung r_f. Langkah 2: bandingkan dengan panjang lengan efektif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: r_f = 0,12 * 15 = 1,8 mm (sekitar 1,0% dari panjang lengan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: r_f = 0,12 * 15 = 1,8 mm (sekitar 1,0% dari panjang lengan). Latihan mandiri: hitung r_f jika mu turun menjadi 0,06 (pelumasan lebih baik) (kunci: 0,9 mm).</p>
   <h4>Batas Cakupan</h4><p>Pendekatan gesekan kering sederhana.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 7.D. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan diameter pin bukan jari-jari pin dalam rumus r_f = mu * r_pin.</p>
@@ -1114,7 +1114,7 @@
   <h4>Poin bahasan</h4><p>Luas area di atas rata-rata = energi lebih untuk roda gila (Buku 57).</p>
   <h4>Definisi &amp; notasi</h4><p>T_avg = mean(T_12(theta)); daya rata-rata P_avg = T_avg * omega_2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: plot T_12 terhadap sudut engkol 0-360 deg. Langkah 2: hitung nilai rata-rata T_avg dan puncak absolut T_maks. Langkah 3: tandai rasio T_maks / T_avg.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme cepat sering memiliki T_maks lima kali lebih besar dari T_avg; roda gila meredam lonjakan ini agar motor tetap kecil. Latihan: apa makna jika T_12 bernilai negatif pada sebagian sudut (kunci: mekanisme sedang melepaskan energi kinetik kembali ke poros).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila T_12(theta) memiliki T_maks = 75 N.m sementara T_avg = 15 N.m pada omega_2 = 20 rad/s, daya rata-rata motor hanya P_avg = 15 * 20 = 300 W, jauh di bawah daya puncak sesaat 1.500 W. Latihan: apa makna jika T_12 bernilai negatif pada sebagian sudut (kunci: mekanisme sedang melepaskan energi kinetik kembali ke poros).</p>
   <h4>Batas Cakupan</h4><p>Perhitungan ukuran roda gila berada di Buku 57.</p>
   <h4>Keterkaitan</h4><p>Jembatan ke dinamika roda gila. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
   <h4>Kesalahan umum</h4><p>Memilih motor hanya dari daya rata-rata tanpa memeriksa torsi puncak.</p>
