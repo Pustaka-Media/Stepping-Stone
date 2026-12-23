@@ -8,8 +8,8 @@
   <summary><h3>A. Lingkaran yang tidak memotong diri</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Lingkaran yang tidak memotong diri pada gagasan kurva tertutup sederhana: Definisi kurva tertutup sederhana γ: S^1 → R^2 yang kontinu dan injektif</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Lingkaran yang tidak memotong diri pada gagasan kurva tertutup sederhana: Definisi kurva tertutup sederhana γ: S^1 → R^2 yang kontinu dan injektif.</p>
-  <h4>Poin bahasan</h4><p>Definisi kurva tertutup sederhana γ: S^1 → R^2 yang kontinu dan injektif. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §61–63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Definisi kurva tertutup sederhana γ: S^1 → R^2 yang kontinu dan injektif.</p>
+  <h4>Poin bahasan</h4><p>Definisi kurva tertutup sederhana γ: S^1 → R^2 yang kontinu dan injektif (Munkres, 2000, Ch. 10 §61–63).</p>
   <h4>Definisi &amp; notasi</h4><p>Kurva Jordan C = γ(S^1) dengan γ: [0,1] → R^2 kontinu, γ(0)=γ(1), dan γ injektif pada [0,1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa dua syarat: tertutup (titik awal = akhir) dan sederhana (tidak ada t_1 ≠ t_2 di [0,1) dengan γ(t_1)=γ(t_2)).</p>
   <h4>Contoh &amp; latihan</h4><p>Lingkaran x^2+y^2=1 dan keliling persegi adalah kurva Jordan; kurva angka delapan tidak sederhana karena memotong diri di pusat. Latihan: Apakah ruas garis tertutup kurva tertutup sederhana? Kunci: bukan, tidak kembali ke awal tanpa menelusuri ulang.</p>
@@ -21,8 +21,8 @@
   <summary><h3>B. Contoh kasus</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Contoh kasus pada gagasan kurva tertutup sederhana: Membandingkan lingkaran, elips, segitiga, dan kurva berpotongan (angka 8)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Membandingkan lingkaran, elips, segitiga, dan kurva berpotongan (angka 8).</p>
-  <h4>Poin bahasan</h4><p>Membandingkan lingkaran, elips, segitiga, dan kurva berpotongan (angka 8). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §61–63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Membandingkan lingkaran, elips, segitiga, dan kurva berpotongan (angka 8).</p>
+  <h4>Poin bahasan</h4><p>Membandingkan lingkaran, elips, segitiga, dan kurva berpotongan (angka 8) (Munkres, 2000, Ch. 10 §61–63).</p>
   <h4>Definisi &amp; notasi</h4><p>Poligon sederhana (segitiga, segi lima) dan elips homeomorfik dengan S^1; angka delapan bukan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji injektivitas parametrisasi pada selang setengah terbuka [0,1).</p>
   <h4>Contoh &amp; latihan</h4><p>γ(t) = (cos 2πt, sin 2πt) membentuk lingkaran satuan; γ(t) = (sin 2πt, sin 4πt) adalah lemniskat/angka delapan yang memotong diri di (0,0) saat t=0 dan t=0,5. Latihan: Apakah keliling huruf L tertutup sederhana? Kunci: ya, poligon sederhana.</p>
@@ -34,8 +34,8 @@
   <summary><h3>C. Memeriksa hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Memeriksa hasil pada gagasan kurva tertutup sederhana: Verifikasi kekompakan dan keterbatasan kurva Jordan di bidang R^2</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Verifikasi kekompakan dan keterbatasan kurva Jordan di bidang R^2.</p>
-  <h4>Poin bahasan</h4><p>Verifikasi kekompakan dan keterbatasan kurva Jordan di bidang R^2. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §61–63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Verifikasi kekompakan dan keterbatasan kurva Jordan di bidang R^2.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi kekompakan dan keterbatasan kurva Jordan di bidang R^2 (Munkres, 2000, Ch. 10 §61–63).</p>
   <h4>Definisi &amp; notasi</h4><p>Karena S^1 kompak dan γ kontinu, citra C = γ(S^1) kompak (tertutup dan terbatas di R^2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan C selalu termuat di dalam suatu cakram terbuka B(0, R) berjari-jari cukup besar.</p>
   <h4>Contoh &amp; latihan</h4><p>Elips x^2/9 + y^2/4 = 1 termuat penuh di dalam B(0, 4). Latihan: Apakah parabola y = x^2 kurva Jordan? Kunci: bukan, tidak terbatas dan tidak tertutup.</p>
@@ -47,8 +47,8 @@
   <summary><h3>D. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Menyimpulkan pada gagasan kurva tertutup sederhana: Perbedaan sifat topologis sederhana vs kehalusan diferensial (sudut tajam)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Perbedaan sifat topologis sederhana vs kehalusan diferensial (sudut tajam).</p>
-  <h4>Poin bahasan</h4><p>Perbedaan sifat topologis sederhana vs kehalusan diferensial (sudut tajam). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §61–63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Perbedaan sifat topologis sederhana vs kehalusan diferensial (sudut tajam).</p>
+  <h4>Poin bahasan</h4><p>Perbedaan sifat topologis sederhana vs kehalusan diferensial (sudut tajam) (Munkres, 2000, Ch. 10 §61–63).</p>
   <h4>Definisi &amp; notasi</h4><p>Teorema Jordan hanya membutuhkan kekontinuan, bukan keterdiferensialan; kurva bersudut tajam (segitiga) tetap sah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bedakan syarat topologis (C^0) dari syarat kalkulus vektor (C^1).</p>
   <h4>Contoh &amp; latihan</h4><p>Keliling segitiga sama sisi dan lingkaran satuan identik secara topologis meski segitiga punya 3 titik tak terdiferensialkan. Latihan: Apakah kurva Koch (fraktal tertutup sederhana) merupakan kurva Jordan? Kunci: ya, kontinu dan tanpa potong-diri.</p>
@@ -60,8 +60,8 @@
   <summary><h3>E. Latihan memeriksa pemisahan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Latihan memeriksa pemisahan pada gagasan kurva tertutup sederhana: Latihan menguji apakah 3 sketsa kurva (spiral, bintang berujung lima tertutup, pentagram) sederhana</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Latihan menguji apakah 3 sketsa kurva (spiral, bintang berujung lima tertutup, pentagram) sederhana.</p>
-  <h4>Poin bahasan</h4><p>Latihan menguji apakah 3 sketsa kurva (spiral, bintang berujung lima tertutup, pentagram) sederhana. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §61–63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Latihan menguji apakah 3 sketsa kurva (spiral, bintang berujung lima tertutup, pentagram) sederhana.</p>
+  <h4>Poin bahasan</h4><p>Latihan menguji apakah 3 sketsa kurva (spiral, bintang berujung lima tertutup, pentagram) sederhana (Munkres, 2000, Ch. 10 §61–63).</p>
   <h4>Definisi &amp; notasi</h4><p>Keliling bintang luar adalah sederhana; pentagram yang menyilang di dalam tidak sederhana.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung apakah ada titik potong diri sebelum memeriksa pemisahan bidang.</p>
   <h4>Contoh &amp; latihan</h4><p>Keliling bintang luar membagi bidang menjadi tepat 2 komponen; pentagram membagi bidang menjadi lebih dari 2 daerah. Latihan: Berapa banyak daerah tertutup terbatas di dalam kurva angka delapan? Kunci: tepat 2 daerah.</p>
@@ -73,8 +73,8 @@
   <summary><h3>F. Memeriksa lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab F. Memeriksa lilitan pada gagasan kurva tertutup sederhana: Pengantar intuisi arah putaran lintasan (berlawanan jarum jam +1 vs searah -1)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Pengantar intuisi arah putaran lintasan (berlawanan jarum jam +1 vs searah -1).</p>
-  <h4>Poin bahasan</h4><p>Pengantar intuisi arah putaran lintasan (berlawanan jarum jam +1 vs searah -1). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Pengantar intuisi arah putaran lintasan (berlawanan jarum jam +1 vs searah -1).</p>
+  <h4>Poin bahasan</h4><p>Pengantar intuisi arah putaran lintasan (berlawanan jarum jam +1 vs searah -1) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Orientasi positif (CCW) berlawanan arah jarum jam; orientasi negatif (CW) searah jarum jam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan arah gerak t dari 0 menuju 1 di sepanjang kurva.</p>
   <h4>Contoh &amp; latihan</h4><p>γ(t) = (cos 2πt, sin 2πt) berputar CCW (+1); γ(t) = (cos 2πt, -sin 2πt) berputar CW (-1). Latihan: Arah mana yang dilalui γ(t) = (sin 2πt, cos 2πt)? Kunci: searah jarum jam (CW, -1).</p>
@@ -90,8 +90,8 @@
   <summary><h3>A. Contoh kasus</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Contoh kasus pada teorema kurva jordan: Pernyataan formal Teorema Kurva Jordan pada lingkaran, elips, dan poligon tak konveks</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Contoh kasus pada teorema kurva Jordan: Pernyataan formal Teorema Kurva Jordan pada lingkaran, elips, dan poligon tak konveks.</p>
-  <h4>Poin bahasan</h4><p>Pernyataan formal Teorema Kurva Jordan pada lingkaran, elips, dan poligon tak konveks. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Pernyataan formal Teorema Kurva Jordan pada lingkaran, elips, dan poligon tak konveks.</p>
+  <h4>Poin bahasan</h4><p>Pernyataan formal Teorema Kurva Jordan pada lingkaran, elips, dan poligon tak konveks (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Jika C ⊂ R^2 homeomorfik S^1, maka R^2 \ C tepat punya 2 komponen terbuka terhubung: satu terbatas (dalam) dan satu tak terbatas (luar), dengan batas bersama C.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji pemisahan: setiap lintasan kontinu dari titik dalam ke titik luar wajib memotong C.</p>
   <h4>Contoh &amp; latihan</h4><p>Lingkaran satuan memisahkan {‖x‖ kurang dari 1} (terbatas) dan {‖x‖ lebih dari 1} (tak terbatas), keduanya berbatas C = {‖x‖ = 1}. Latihan: Apakah kedua komponen tersebut bersifat terbuka? Kunci: ya, karena C tertutup di R^2.</p>
@@ -103,8 +103,8 @@
   <summary><h3>B. Memeriksa hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Memeriksa hasil pada teorema kurva jordan: Perbedaan sifat komponen di R^2 vs di torus T^2 (contoh tandingan pemisahan)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Perbedaan sifat komponen di R^2 vs di torus T^2 (contoh tandingan pemisahan).</p>
-  <h4>Poin bahasan</h4><p>Perbedaan sifat komponen di R^2 vs di torus T^2 (contoh tandingan pemisahan). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Perbedaan sifat komponen di R^2 vs di torus T^2 (contoh tandingan pemisahan).</p>
+  <h4>Poin bahasan</h4><p>Perbedaan sifat komponen di R^2 vs di torus T^2 (contoh tandingan pemisahan) (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Pada torus T^2, lingkaran meridian adalah kurva tertutup sederhana yang TIDAK memisahkan torus (T^2 \ C tetap terhubung).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek apakah komplemen tetap terhubung lintasan.</p>
   <h4>Contoh &amp; latihan</h4><p>Memotong torus sepanjang satu meridian membuka torus menjadi silinder (tetap 1 komponen terhubung). Latihan: Apakah lingkaran ekuator memisahkan bola S^2? Kunci: ya, menjadi belahan utara dan selatan (karena S^2 ≅ R^2 ∪ {∞}).</p>
@@ -116,8 +116,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada teorema kurva jordan: Peran batas bersama ∂U_in = ∂U_out = C pada kurva Jordan</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Peran batas bersama ∂U_in = ∂U_out = C pada kurva Jordan.</p>
-  <h4>Poin bahasan</h4><p>Peran batas bersama ∂U_in = ∂U_out = C pada kurva Jordan. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Peran batas bersama ∂U_in = ∂U_out = C pada kurva Jordan.</p>
+  <h4>Poin bahasan</h4><p>Peran batas bersama ∂U_in = ∂U_out = C pada kurva Jordan (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Setiap titik di kurva C merupakan titik batas sekaligus bagi daerah dalam dan daerah luar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Buktikan setiap cakram terbuka kecil di sekitar p ∈ C memuat titik dari U_in maupun U_out.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk lingkaran satuan, setiap bola kecil di sekitar (1,0) memuat titik berjari-jari kurang dari 1 dan lebih dari 1. Latihan: Mungkinkah sebuah kurva Jordan hanya memiliki satu komponen komplemen? Kunci: tidak di R^2.</p>
@@ -129,8 +129,8 @@
   <summary><h3>D. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Mencatat hasil pada teorema kurva jordan: Format catatan sifat pemisahan kurva di R^2</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Format catatan sifat pemisahan kurva di R^2.</p>
-  <h4>Poin bahasan</h4><p>Format catatan sifat pemisahan kurva di R^2. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Format catatan sifat pemisahan kurva di R^2.</p>
+  <h4>Poin bahasan</h4><p>Format catatan sifat pemisahan kurva di R^2 (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Format: Kurva C | Sederhana? | Komponen R^2 \ C | Terbatas | Tak terbatas.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai tegas bila kurva gagal sederhana.</p>
   <h4>Contoh &amp; latihan</h4><p>Elips: Ya | 2 komponen | interior elips | eksterior elips. Angka 8: Tidak | 3 komponen | 2 lobus | luar. Latihan: Lengkapi untuk segmen garis [0,1]×{0}. Kunci: Tidak (tidak tertutup) | 1 komponen | - | R^2 \ segmen.</p>
@@ -142,8 +142,8 @@
   <summary><h3>E. Memeriksa lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Memeriksa lilitan pada teorema kurva jordan: Hubungan awal pemisahan dengan angka lilit (0 di luar, ±1 di dalam)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Hubungan awal pemisahan dengan angka lilit (0 di luar, ±1 di dalam).</p>
-  <h4>Poin bahasan</h4><p>Hubungan awal pemisahan dengan angka lilit (0 di luar, ±1 di dalam). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Hubungan awal pemisahan dengan angka lilit (0 di luar, ±1 di dalam).</p>
+  <h4>Poin bahasan</h4><p>Hubungan awal pemisahan dengan angka lilit (0 di luar, ±1 di dalam) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk kurva Jordan, angka lilit W(C, p) konstan di tiap komponen: 0 di daerah luar dan +1 atau -1 di daerah dalam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan angka lilit sebagai detektor otomatis titik dalam vs luar.</p>
   <h4>Contoh &amp; latihan</h4><p>Titik (0,0) terhadap lingkaran satuan CCW memiliki W = +1 (dalam); titik (2,0) memiliki W = 0 (luar). Latihan: Berapa W di titik (0,0) jika lingkaran berputar searah jarum jam (CW)? Kunci: -1 (tetap di dalam).</p>
@@ -159,8 +159,8 @@
   <summary><h3>A. Contoh kasus</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Contoh kasus pada bagian dalam dan luar: Metode ray casting (menghitung banyak perpotongan sinar dengan kurva)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Contoh kasus pada bagian dalam dan luar: Metode ray casting (menghitung banyak perpotongan sinar dengan kurva).</p>
-  <h4>Poin bahasan</h4><p>Metode ray casting (menghitung banyak perpotongan sinar dengan kurva). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Metode ray casting (menghitung banyak perpotongan sinar dengan kurva).</p>
+  <h4>Poin bahasan</h4><p>Metode ray casting (menghitung banyak perpotongan sinar dengan kurva) (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Tarik sinar dari titik uji p menuju tak hingga tanpa melalui titik sudut/singgung: jumlah potong ganjil ⇒ dalam; genap ⇒ luar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan sinar horizontal ke arah +∞ dan catat semua titik potong terhadap rusuk poligon.</p>
   <h4>Contoh &amp; latihan</h4><p>Persegi [0,4]×[0,4]: titik (1,2) ditarik sinar ke kanan memotong x=4 tepat 1 kali (ganjil → dalam). Titik (-1,2) memotong x=0 dan x=4 (2 kali, genap → luar). Latihan: Uji titik (5,2). Kunci: 0 kali potong (genap → luar).</p>
@@ -172,8 +172,8 @@
   <summary><h3>B. Memeriksa hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Memeriksa hasil pada bagian dalam dan luar: Penanganan khusus saat sinar menyentuh titik sudut atau berimpit rusuk</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Penanganan khusus saat sinar menyentuh titik sudut atau berimpit rusuk.</p>
-  <h4>Poin bahasan</h4><p>Penanganan khusus saat sinar menyentuh titik sudut atau berimpit rusuk. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Penanganan khusus saat sinar menyentuh titik sudut atau berimpit rusuk.</p>
+  <h4>Poin bahasan</h4><p>Penanganan khusus saat sinar menyentuh titik sudut atau berimpit rusuk (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Ubah sudut sinar sedikit (perturbasi kecil) atau gunakan aturan setengah-terbuka (t ∈ [y_min, y_max)) pada tiap rusuk.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan satu konvensi konsisten agar tidak terjadi hitungan ganda.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika sinar y=2 menyentuh puncak segitiga di (3,2) dari bawah tanpa menyeberanginya, dihitung 0 atau 2 potong (genap). Latihan: Mengapa lebih aman sedikit memiringkan sinar? Kunci: menghindari kasus singgung sudut.</p>
@@ -185,8 +185,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada bagian dalam dan luar: Perbedaan topologis antara komponen terbatas (dalam) dan tak terbatas (luar)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Perbedaan topologis antara komponen terbatas (dalam) dan tak terbatas (luar).</p>
-  <h4>Poin bahasan</h4><p>Perbedaan topologis antara komponen terbatas (dalam) dan tak terbatas (luar). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Perbedaan topologis antara komponen terbatas (dalam) dan tak terbatas (luar).</p>
+  <h4>Poin bahasan</h4><p>Perbedaan topologis antara komponen terbatas (dalam) dan tak terbatas (luar) (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Komponen luar selalu memuat komplemen cakram besar {‖x‖ lebih dari R}; komponen dalam selalu termuat penuh di dalam cakram tersebut.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika dapat menarik lintasan tanpa memotong C menuju titik sangat jauh (‖x‖ lebih dari R), titik pasti di luar.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk poligon berbentuk labirin rumit, aturan ray casting ganjil/genap jauh lebih andal dibanding menebak secara visual. Latihan: Apakah setiap titik di dalam kurva Jordan selalu dapat dicapai dari titik dalam lain? Kunci: ya (terhubung lintasan).</p>
@@ -198,8 +198,8 @@
   <summary><h3>D. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Mencatat hasil pada bagian dalam dan luar: Format tabel pengujian titik dengan metode ray casting</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Format tabel pengujian titik dengan metode ray casting.</p>
-  <h4>Poin bahasan</h4><p>Format tabel pengujian titik dengan metode ray casting. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Format tabel pengujian titik dengan metode ray casting.</p>
+  <h4>Poin bahasan</h4><p>Format tabel pengujian titik dengan metode ray casting (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Kolom: Titik Uji | Arah Sinar | Banyak Potong | Paritas | Status.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat apabila sinar sempat digeser dari horizontal untuk menghindari sudut.</p>
   <h4>Contoh &amp; latihan</h4><p>(1,2) | +x | 1 | Ganjil | Dalam. (-1,2) | +x | 2 | Genap | Luar. Latihan: Tambahkan baris (2,5) untuk persegi [0,4]×[0,4]. Kunci: +x | 0 | Genap | Luar.</p>
@@ -211,8 +211,8 @@
   <summary><h3>E. Latihan memeriksa pemisahan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Latihan memeriksa pemisahan pada bagian dalam dan luar: Latihan menentukan status 4 titik terhadap poligon berbentuk huruf U sederhana</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Latihan menentukan status 4 titik terhadap poligon berbentuk huruf U sederhana.</p>
-  <h4>Poin bahasan</h4><p>Latihan menentukan status 4 titik terhadap poligon berbentuk huruf U sederhana. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Latihan menentukan status 4 titik terhadap poligon berbentuk huruf U sederhana.</p>
+  <h4>Poin bahasan</h4><p>Latihan menentukan status 4 titik terhadap poligon berbentuk huruf U sederhana (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Poligon U dengan teluk di tengah: titik di dalam teluk sebenarnya berada di LUAR kurva.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan sinar +x dari tiap titik menuju ∞.</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah titik di cekungan tengah huruf U jika ditarik sinar ke atas memotong 0 kali (luar), atau jika ditarik sinar ke kanan memotong 2 kali (dinding dalam dan dinding luar → genap, luar). Latihan: Mengapa titik di dalam lengan kiri huruf U memotong 3 kali ke kanan? Kunci: ganjil (tetap dalam).</p>
@@ -228,8 +228,8 @@
   <summary><h3>A. Contoh kasus</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Contoh kasus pada tafsiran teorema pada bidang: Teorema Jordan-Schoenflies: tidak hanya memisahkan, interiornya homeomorfik cakram terbuka</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Contoh kasus pada tafsiran teorema pada bidang: Teorema Jordan-Schoenflies: tidak hanya memisahkan, interiornya homeomorfik cakram terbuka.</p>
-  <h4>Poin bahasan</h4><p>Teorema Jordan-Schoenflies: tidak hanya memisahkan, interiornya homeomorfik cakram terbuka. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Teorema Jordan-Schoenflies: tidak hanya memisahkan, interiornya homeomorfik cakram terbuka.</p>
+  <h4>Poin bahasan</h4><p>Teorema Jordan-Schoenflies: tidak hanya memisahkan, interiornya homeomorfik cakram terbuka (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Di R^2, daerah dalam setiap kurva Jordan dapat diregangkan secara homeomorfik menjadi cakram terbuka D^2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan dengan R^3 (bola bertanduk Alexander sebagai contoh tandingan Schoenflies di dimensi 3).</p>
   <h4>Contoh &amp; latihan</h4><p>Interior bintang, huruf U, dan spiral tertutup semuanya homeomorfik dengan cakram terbuka {(x,y): x^2+y^2 kurang dari 1}. Latihan: Apakah teorema pemisahan Jordan-Brouwer tetap berlaku di R^3? Kunci: ya, bola S^2 memisahkan R^3 menjadi 2 komponen.</p>
@@ -241,8 +241,8 @@
   <summary><h3>B. Memeriksa hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Memeriksa hasil pada tafsiran teorema pada bidang: Hubungan dengan teka-teki tiga utilitas (K_{3,3}) secara intuitif di bidang</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Hubungan dengan teka-teki tiga utilitas (K_{3,3}) secara intuitif di bidang.</p>
-  <h4>Poin bahasan</h4><p>Hubungan dengan teka-teki tiga utilitas (K_{3,3}) secara intuitif di bidang. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Hubungan dengan teka-teki tiga utilitas (K_{3,3}) secara intuitif di bidang.</p>
+  <h4>Poin bahasan</h4><p>Hubungan dengan teka-teki tiga utilitas (K_{3,3}) secara intuitif di bidang (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Setiap upaya menggambar siklus tertutup dalam graf memisahkan bidang dan membatasi jalur penghubung sisanya.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai apakah lintasan tersisa terpaksa menyeberang batas C.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika 2 titik berada di komponen berbeda (dalam vs luar), mustahil menghubungkannya tanpa memotong kurva Jordan. Latihan: Topik penuh ketidakplanaran graf K_5 dan K_{3,3} diserahkan ke buku mana? Kunci: Matematika Diskrit Buku 22.</p>
@@ -254,8 +254,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada tafsiran teorema pada bidang: Peran Teorema Jordan sebagai jembatan menuju Invarian Domain</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Peran Teorema Jordan sebagai jembatan menuju Invarian Domain.</p>
-  <h4>Poin bahasan</h4><p>Peran Teorema Jordan sebagai jembatan menuju Invarian Domain. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 2.2).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Peran Teorema Jordan sebagai jembatan menuju Invarian Domain.</p>
+  <h4>Poin bahasan</h4><p>Peran Teorema Jordan sebagai jembatan menuju Invarian Domain (Hatcher, 2002, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Pemetaan kontinu injektif menjaga sifat pemisahan lokal dan tidak dapat meremas ruang terbuka 2D menjadi 1D.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan intuisi pemisahan untuk memotivasi Bab 5.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika sebuah cakram terbuka dipetakan kontinu dan injektif ke R^2, bayangan lingkarannya tetap memisahkan titik pusat dari luar. Latihan: Apakah fungsi f(x,y) = (x,0) injektif? Kunci: tidak, meruntuhkan bidang menjadi garis.</p>
@@ -267,8 +267,8 @@
   <summary><h3>D. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Mencatat hasil pada tafsiran teorema pada bidang: Ringkasan perbandingan sifat Jordan di R^1, R^2, dan R^3</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Ringkasan perbandingan sifat Jordan di R^1, R^2, dan R^3.</p>
-  <h4>Poin bahasan</h4><p>Ringkasan perbandingan sifat Jordan di R^1, R^2, dan R^3. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Ringkasan perbandingan sifat Jordan di R^1, R^2, dan R^3.</p>
+  <h4>Poin bahasan</h4><p>Ringkasan perbandingan sifat Jordan di R^1, R^2, dan R^3 (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>R^1 \ S^0 = R \ {-1,1} (3 komponen); R^2 \ S^1 (2 komponen); R^3 \ S^2 (2 komponen).</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat selalu dimensi ruang ambien dan dimensi bola pemisah (n-1).</p>
   <h4>Contoh &amp; latihan</h4><p>Satu titik (misalnya {0}) memisahkan R^1 menjadi 2 sinar terbuka, dan S^0 = {-1, 1} memisahkan R^1 menjadi 3 komponen; lingkaran S^1 memisahkan R^2; bola S^2 memisahkan R^3. Latihan: Apakah lingkaran S^1 memisahkan R^3? Kunci: tidak, kita dapat 'melompat' mengitarinya.</p>
@@ -280,8 +280,8 @@
   <summary><h3>E. Latihan memeriksa pemisahan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Latihan memeriksa pemisahan pada tafsiran teorema pada bidang: Latihan menentukan apakah dua titik di R^2 dipisahkan oleh kurva C</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Latihan menentukan apakah dua titik di R^2 dipisahkan oleh kurva C.</p>
-  <h4>Poin bahasan</h4><p>Latihan menentukan apakah dua titik di R^2 dipisahkan oleh kurva C. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Latihan menentukan apakah dua titik di R^2 dipisahkan oleh kurva C.</p>
+  <h4>Poin bahasan</h4><p>Latihan menentukan apakah dua titik di R^2 dipisahkan oleh kurva C (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Gunakan sifat komponen terhubung: p dan q terpisah oleh C jika salah satunya dalam dan lainnya luar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji paritas ray casting untuk p dan untuk q; bila berbeda, mereka terpisah oleh C.</p>
   <h4>Contoh &amp; latihan</h4><p>Terhadap persegi [0,2]×[0,2], p=(1,1) (ganjil) dan q=(3,1) (genap) pasti terpisah oleh keliling persegi. Latihan: Bagaimana dengan p=(1,1) dan q=(1, 1,5)? Kunci: sama-sama ganjil (tidak terpisah).</p>
@@ -293,8 +293,8 @@
   <summary><h3>F. Memeriksa lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab F. Memeriksa lilitan pada tafsiran teorema pada bidang: Uji konsistensi: dua titik di komponen sama wajib memiliki angka lilit identik</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Uji konsistensi: dua titik di komponen sama wajib memiliki angka lilit identik.</p>
-  <h4>Poin bahasan</h4><p>Uji konsistensi: dua titik di komponen sama wajib memiliki angka lilit identik. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Uji konsistensi: dua titik di komponen sama wajib memiliki angka lilit identik.</p>
+  <h4>Poin bahasan</h4><p>Uji konsistensi: dua titik di komponen sama wajib memiliki angka lilit identik (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Fungsi p ↦ W(γ, p) bernilai konstan pada setiap komponen terhubung R^2 \ γ.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa bahwa angka lilit tidak pernah melompat tanpa menyeberangi kurva γ.</p>
   <h4>Contoh &amp; latihan</h4><p>Semua titik luar persegi punya W = 0; semua titik dalam punya W = +1 (untuk CCW). Latihan: Jika W(γ, p) = +1 dan W(γ, q) = 0, apakah ada lintasan dari p ke q tanpa memotong γ? Kunci: tidak ada.</p>
@@ -310,8 +310,8 @@
   <summary><h3>A. Contoh kasus</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Contoh kasus pada invarian domain: Pernyataan formal: jika U ⊂ R^n terbuka dan f: U → R^n kontinu injektif, maka f(U) terbuka di R^n</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Contoh kasus pada invarian domain: Pernyataan formal: jika U ⊂ R^n terbuka dan f: U → R^n kontinu injektif, maka f(U) terbuka di R^n.</p>
-  <h4>Poin bahasan</h4><p>Pernyataan formal: jika U ⊂ R^n terbuka dan f: U → R^n kontinu injektif, maka f(U) terbuka di R^n. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 2.2).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Pernyataan formal: jika U ⊂ R^n terbuka dan f: U → R^n kontinu injektif, maka f(U) terbuka di R^n.</p>
+  <h4>Poin bahasan</h4><p>Pernyataan formal: jika U ⊂ R^n terbuka dan f: U → R^n kontinu injektif, maka f(U) terbuka di R^n (Hatcher, 2002, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Akibat utama: f adalah homeomorfisme dari U ke citranya f(U) (Invariance of Domain).</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji ketiga syarat hipotesis: U terbuka di R^n, f kontinu, dan f injektif.</p>
   <h4>Contoh &amp; latihan</h4><p>Fungsi f(x,y) = (x^3, y^3) pada R^2 terbuka, kontinu, dan injektif → citranya f(R^2) = R^2 terbuka (homeomorfisme). Latihan: Apakah f(x,y) = (x, y^2) memenuhi hipotesis? Kunci: tidak (gagal injektif karena f(x,1)=f(x,-1)).</p>
@@ -323,8 +323,8 @@
   <summary><h3>B. Memeriksa hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Memeriksa hasil pada invarian domain: Akibat ketidaksamaan dimensi: R^m tidak homeomorfik dengan R^n jika m ≠ n</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Akibat ketidaksamaan dimensi: R^m tidak homeomorfik dengan R^n jika m ≠ n.</p>
-  <h4>Poin bahasan</h4><p>Akibat ketidaksamaan dimensi: R^m tidak homeomorfik dengan R^n jika m ≠ n. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 2.2).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Akibat ketidaksamaan dimensi: R^m tidak homeomorfik dengan R^n jika m ≠ n.</p>
+  <h4>Poin bahasan</h4><p>Akibat ketidaksamaan dimensi: R^m tidak homeomorfik dengan R^n jika m ≠ n (Hatcher, 2002, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Andaikan m kurang dari n dan terdapat homeomorfisme R^n ≅ R^m; sisipkan ke R^n lewat R^m × {0} → citranya tak terbuka (kontradiksi).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan Invarian Domain sebagai bukti ringkas bahwa dimensi adalah invarian topologis.</p>
   <h4>Contoh &amp; latihan</h4><p>R^2 dan R^3 tidak pernah homeomorfik meskipun keduanya memiliki kardinalitas titik yang sama (|R^2| = |R^3| = 𝔠). Latihan: Apakah selang terbuka (0,1) dapat homeomorfik dengan cakram terbuka D^2? Kunci: tidak (dimensi 1 ≠ 2).</p>
@@ -336,8 +336,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada invarian domain: Peran Invarian Domain pada ketetapan batas manifold (titik dalam ≠ titik batas)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Peran Invarian Domain pada ketetapan batas manifold (titik dalam ≠ titik batas).</p>
-  <h4>Poin bahasan</h4><p>Peran Invarian Domain pada ketetapan batas manifold (titik dalam ≠ titik batas). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 2.2).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Peran Invarian Domain pada ketetapan batas manifold (titik dalam ≠ titik batas).</p>
+  <h4>Poin bahasan</h4><p>Peran Invarian Domain pada ketetapan batas manifold (titik dalam ≠ titik batas) (Hatcher, 2002, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Suatu titik dalam (lingkungan ≅ R^n) tidak dapat dipetakan homeomorfik ke titik batas (lingkungan ≅ H^n).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan argumen Invarian Domain untuk melindungi definisi permukaan berbatas Bab 3 (Buku 29).</p>
   <h4>Contoh &amp; latihan</h4><p>Cakram terbuka tidak dapat ditanam kontinu injektif ke setengah-bidang H^2 jika titik pusatnya jatuh tepat di garis batas y=0. Latihan: Apa konsekuensi praktis bagi silinder? Kunci: garis batas atas dan bawah tidak pernah bergeser ke tengah oleh homeomorfisme.</p>
@@ -349,8 +349,8 @@
   <summary><h3>D. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Mencatat hasil pada invarian domain: Format pengecekan 3 syarat Invarian Domain untuk suatu fungsi f</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Format pengecekan 3 syarat Invarian Domain untuk suatu fungsi f.</p>
-  <h4>Poin bahasan</h4><p>Format pengecekan 3 syarat Invarian Domain untuk suatu fungsi f. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 2.2).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Format pengecekan 3 syarat Invarian Domain untuk suatu fungsi f.</p>
+  <h4>Poin bahasan</h4><p>Format pengecekan 3 syarat Invarian Domain untuk suatu fungsi f (Hatcher, 2002, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Checklist: Domain U terbuka? | f kontinu? | f injektif? | Dimensi domain = dimensi kodomain?</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai tegas bila salah satu dari keempat syarat gagal.</p>
   <h4>Contoh &amp; latihan</h4><p>f: (0,1) → R^2, f(t) = (t,0): terbuka, kontinu, injektif, tetapi dimensi 1 ≠ 2 sehingga citra tidak terbuka di R^2. Latihan: Cek g: R → R, g(x) = e^x. Kunci: seluruh 4 syarat terpenuhi → citra (0, ∞) terbuka di R.</p>
@@ -362,8 +362,8 @@
   <summary><h3>E. Memeriksa lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Memeriksa lilitan pada invarian domain: Hubungan ketiadaan pemetaan injektif dengan perilaku angka lilit cakram</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Hubungan ketiadaan pemetaan injektif dengan perilaku angka lilit cakram.</p>
-  <h4>Poin bahasan</h4><p>Hubungan ketiadaan pemetaan injektif dengan perilaku angka lilit cakram. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 2.2).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Hubungan ketiadaan pemetaan injektif dengan perilaku angka lilit cakram.</p>
+  <h4>Poin bahasan</h4><p>Hubungan ketiadaan pemetaan injektif dengan perilaku angka lilit cakram (Hatcher, 2002, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Peta kontinu dari cakram D^2 ke R^2 tidak dapat hanya menyisakan lingkaran batas tanpa mengisi interiornya.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan ide pemetaan batas S^1 → R^2 \ {p} yang tidak bisa meluas kontinu ke cakram D^2 jika W ≠ 0.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika γ(S^1) melilit titik p sebanyak +1 kali, setiap perluasan kontinu ke cakram D^2 wajib mengenai titik p minimal satu kali. Latihan: Apakah γ(t) = (cos 2πt, sin 2πt) bisa meluas kontinu ke D^2 tanpa mengenai (0,0)? Kunci: tidak mungkin.</p>
@@ -379,8 +379,8 @@
   <summary><h3>A. Contoh kasus</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Contoh kasus pada tafsiran invarian domain: Membandingkan f(x) = x^2 (tidak injektif), g(x) = x^3 (homeomorfisme), dan kurva pengisi ruang Peano</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Contoh kasus pada tafsiran invarian domain: Membandingkan f(x) = x^2 (tidak injektif), g(x) = x^3 (homeomorfisme), dan kurva pengisi ruang Peano.</p>
-  <h4>Poin bahasan</h4><p>Membandingkan f(x) = x^2 (tidak injektif), g(x) = x^3 (homeomorfisme), dan kurva pengisi ruang Peano. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 2.2).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Membandingkan f(x) = x^2 (tidak injektif), g(x) = x^3 (homeomorfisme), dan kurva pengisi ruang Peano.</p>
+  <h4>Poin bahasan</h4><p>Membandingkan f(x) = x^2 (tidak injektif), g(x) = x^3 (homeomorfisme), dan kurva pengisi ruang Peano (Hatcher, 2002, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Kurva Peano memetakan [0,1] secara kontinu dan surjektif ke [0,1]^2, namun gagal injektif sehingga tidak melanggar Invarian Domain.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tunjukkan syarat mana dari Invarian Domain yang dilanggar oleh tiap contoh tandingan.</p>
   <h4>Contoh &amp; latihan</h4><p>Peta f(x) = x^2 pada (-1,1) menghasilkan [0,1) yang tidak terbuka di R (gagal injektif). Latihan: Mengapa kurva pengisi ruang Peano tidak membuktikan R^1 ≅ R^2? Kunci: tidak injektif.</p>
@@ -392,8 +392,8 @@
   <summary><h3>B. Memeriksa hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Memeriksa hasil pada tafsiran invarian domain: Uji mengapa domain wajib terbuka (bukan tertutup [0,1])</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Uji mengapa domain wajib terbuka (bukan tertutup [0,1]).</p>
-  <h4>Poin bahasan</h4><p>Uji mengapa domain wajib terbuka (bukan tertutup [0,1]). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 2.2).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Uji mengapa domain wajib terbuka (bukan tertutup [0,1]).</p>
+  <h4>Poin bahasan</h4><p>Uji mengapa domain wajib terbuka (bukan tertutup [0,1]) (Hatcher, 2002, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Jika domain adalah selang tertutup [0,1] dan f(x) = x, citranya [0,1] tidak terbuka di R.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu periksa apakah titik batas masuk ke dalam domain U.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada f(x) = 2x dengan domain (0,1), citranya (0,2) terbuka; jika domain [0,1], citranya [0,2] tidak terbuka. Latihan: Berapa citra f(x) = x^3 untuk U = (-2, 2)? Kunci: (-8, 8) (terbuka di R).</p>
@@ -405,8 +405,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada tafsiran invarian domain: Peran Invarian Domain sebagai penjamin bahwa dua ruang beda dimensi tak dapat ditukar</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Peran Invarian Domain sebagai penjamin bahwa dua ruang beda dimensi tak dapat ditukar.</p>
-  <h4>Poin bahasan</h4><p>Peran Invarian Domain sebagai penjamin bahwa dua ruang beda dimensi tak dapat ditukar. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 2.2).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Peran Invarian Domain sebagai penjamin bahwa dua ruang beda dimensi tak dapat ditukar.</p>
+  <h4>Poin bahasan</h4><p>Peran Invarian Domain sebagai penjamin bahwa dua ruang beda dimensi tak dapat ditukar (Hatcher, 2002, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Dimensi topologis n bersifat kekal terhadap segala homeomorfisme.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan sebagai prinsip verifikasi cepat saat memodelkan ruang.</p>
   <h4>Contoh &amp; latihan</h4><p>Segala transformasi kontinu bolak-balik pada citra 2D (R^2) tidak pernah bisa meruntuhkannya menjadi kurva 1D tanpa kehilangan injektivitas. Latihan: Apakah S^1 dan S^2 dapat homeomorfik? Kunci: tidak (dimensi lokal 1 ≠ 2).</p>
@@ -418,8 +418,8 @@
   <summary><h3>D. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Mencatat hasil pada tafsiran invarian domain: Tabel perbandingan 3 sifat peta kontinu: injektif, terbuka, homeomorfisme lokal</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Tabel perbandingan 3 sifat peta kontinu: injektif, terbuka, homeomorfisme lokal.</p>
-  <h4>Poin bahasan</h4><p>Tabel perbandingan 3 sifat peta kontinu: injektif, terbuka, homeomorfisme lokal. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 2.2).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Tabel perbandingan 3 sifat peta kontinu: injektif, terbuka, homeomorfisme lokal.</p>
+  <h4>Poin bahasan</h4><p>Tabel perbandingan 3 sifat peta kontinu: injektif, terbuka, homeomorfisme lokal (Hatcher, 2002, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Di R^n → R^n (U terbuka): kontinu + injektif ⇒ terbuka ⇒ homeomorfisme ke citra.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat implikasi searah ini dalam satu blok referensi.</p>
   <h4>Contoh &amp; latihan</h4><p>f(x,y) = (x+y, x-y): determinan = -2 ≠ 0 (injektif, kontinu) ⇒ otomatis memetakan himpunan terbuka ke himpunan terbuka. Latihan: Bagaimana dengan f(x,y) = (x,0)? Kunci: tidak injektif sehingga gagal.</p>
@@ -431,8 +431,8 @@
   <summary><h3>E. Latihan memeriksa pemisahan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Latihan memeriksa pemisahan pada tafsiran invarian domain: Latihan menguji apakah tiga peta R^2 → R^2 mempertahankan himpunan terbuka</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Latihan menguji apakah tiga peta R^2 → R^2 mempertahankan himpunan terbuka.</p>
-  <h4>Poin bahasan</h4><p>Latihan menguji apakah tiga peta R^2 → R^2 mempertahankan himpunan terbuka. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 2.2).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Latihan menguji apakah tiga peta R^2 → R^2 mempertahankan himpunan terbuka.</p>
+  <h4>Poin bahasan</h4><p>Latihan menguji apakah tiga peta R^2 → R^2 mempertahankan himpunan terbuka (Hatcher, 2002, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Peta 1: rotasi 90°; Peta 2: pencerminan; Peta 3: proyeksi ke sumbu x.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa injektivitas masing-masing peta.</p>
   <h4>Contoh &amp; latihan</h4><p>Peta 1 dan 2 injektif kontinu (mempertahankan terbuka dan pemisahan kurva Jordan); Peta 3 tidak injektif (tidak memisahkan titik vertikal). Latihan: Apakah dilatasi f(x,y) = (3x, 3y) memenuhi Invarian Domain? Kunci: ya (homeomorfisme).</p>
@@ -448,8 +448,8 @@
   <summary><h3>A. Contoh kasus</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Contoh kasus pada angka lilit kurva terhadap titik: Definisi angka lilit sebagai total perubahan sudut (dalam kelipatan 2π) saat kurva mengelilingi titik p</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Contoh kasus pada angka lilit kurva terhadap titik: Definisi angka lilit sebagai total perubahan sudut (dalam kelipatan 2π) saat kurva mengelilingi titik p.</p>
-  <h4>Poin bahasan</h4><p>Definisi angka lilit sebagai total perubahan sudut (dalam kelipatan 2π) saat kurva mengelilingi titik p. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Definisi angka lilit sebagai total perubahan sudut (dalam kelipatan 2π) saat kurva mengelilingi titik p.</p>
+  <h4>Poin bahasan</h4><p>Definisi angka lilit sebagai total perubahan sudut (dalam kelipatan 2π) saat kurva mengelilingi titik p (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk kurva tertutup γ: [0,1] → R^2 \ {p}, tulis (γ(t)-p)/‖γ(t)-p‖ = (cos θ(t), sin θ(t)); maka W(γ, p) = [θ(1) - θ(0)] / (2π) ∈ Z.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung sudut awal θ(0), ikuti perubahan kontinu θ(t) hingga t=1, lalu bagi selisihnya dengan 2π.</p>
   <h4>Contoh &amp; latihan</h4><p>Lingkaran γ(t) = (cos 2πt, sin 2πt) terhadap p=(0,0): θ(0)=0, θ(1)=2π → W = 1. Untuk γ_2(t) = (cos 4πt, sin 4πt): θ(1)=4π → W = 2. Latihan: Hitung W untuk γ(t) = (cos(-6πt), sin(-6πt)). Kunci: W = -3.</p>
@@ -461,8 +461,8 @@
   <summary><h3>B. Memeriksa hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Memeriksa hasil pada angka lilit kurva terhadap titik: Mengapa W(γ, p) wajib berupa bilangan bulat (Z) untuk setiap kurva tertutup</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Mengapa W(γ, p) wajib berupa bilangan bulat (Z) untuk setiap kurva tertutup.</p>
-  <h4>Poin bahasan</h4><p>Mengapa W(γ, p) wajib berupa bilangan bulat (Z) untuk setiap kurva tertutup. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Mengapa W(γ, p) wajib berupa bilangan bulat (Z) untuk setiap kurva tertutup.</p>
+  <h4>Poin bahasan</h4><p>Mengapa W(γ, p) wajib berupa bilangan bulat (Z) untuk setiap kurva tertutup (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Karena γ(1) = γ(0), vektor arah kembali ke posisi awal sehingga θ(1) - θ(0) harus kelipatan bulat 2π.</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi: jika hasil perhitungan memberi angka 0,73 atau 1,5, pasti kurva tidak tertutup atau sudut meloncat.</p>
   <h4>Contoh &amp; latihan</h4><p>Kurva setengah lingkaran θ: 0 → π bukan kurva tertutup sehingga bukan angka lilit yang sah (Δθ/2π = 0,5). Latihan: Mengapa titik p tidak boleh berada di atas kurva γ? Kunci: vektor γ(t)-p menjadi nol sehingga sudut tak terdefinisi.</p>
@@ -474,8 +474,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada angka lilit kurva terhadap titik: Peran angka lilit sebagai pendeteksi orientasi, jumlah putaran, dan posisi titik</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Peran angka lilit sebagai pendeteksi orientasi, jumlah putaran, dan posisi titik.</p>
-  <h4>Poin bahasan</h4><p>Peran angka lilit sebagai pendeteksi orientasi, jumlah putaran, dan posisi titik. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Peran angka lilit sebagai pendeteksi orientasi, jumlah putaran, dan posisi titik.</p>
+  <h4>Poin bahasan</h4><p>Peran angka lilit sebagai pendeteksi orientasi, jumlah putaran, dan posisi titik (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Tanda W menunjukkan arah (positif CCW, negatif CW); |W| menunjukkan banyak lilitan bersih mengelilingi p.</p>
   <h4>Rumus &amp; prosedur</h4><p>W = 0 berarti tidak ada lilitan bersih (bisa di luar, atau melilit sekali ke kiri dan sekali ke kanan).</p>
   <h4>Contoh &amp; latihan</h4><p>Kurva angka delapan mengelilingi lobus kiri CCW (+1) dan lobus kanan CW (-1): titik di tengah lobus kiri punya W=+1, lobus kanan W=-1, luar W=0. Latihan: Apakah W=0 menjamin kurva tidak mengitari p sama sekali pada kurva non-sederhana? Kunci: tidak selalu, bisa +1 dan -1 saling meniadakan.</p>
@@ -487,8 +487,8 @@
   <summary><h3>D. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Mencatat hasil pada angka lilit kurva terhadap titik: Format catatan angka lilit W(γ, p) dengan titik pusat dan arah lintasan</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Format catatan angka lilit W(γ, p) dengan titik pusat dan arah lintasan.</p>
-  <h4>Poin bahasan</h4><p>Format catatan angka lilit W(γ, p) dengan titik pusat dan arah lintasan. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Format catatan angka lilit W(γ, p) dengan titik pusat dan arah lintasan.</p>
+  <h4>Poin bahasan</h4><p>Format catatan angka lilit W(γ, p) dengan titik pusat dan arah lintasan (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Format: Kurva γ | Titik p | θ(0) → θ(1) | Δθ | W(γ, p).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu periksa bahwa p ∉ γ sebelum mencatat.</p>
   <h4>Contoh &amp; latihan</h4><p>γ(t)=(cos 4πt, sin 4πt) | (0,0) | 0 → 4π | 4π | +2. Latihan: Catat untuk lingkaran jari-jari 1 CCW terhadap titik p=(3,0). Kunci: θ kembali ke awal (Δθ=0) | W = 0.</p>
@@ -500,8 +500,8 @@
   <summary><h3>E. Latihan memeriksa pemisahan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Latihan memeriksa pemisahan pada angka lilit kurva terhadap titik: Latihan memeriksa pergerakan sudut pada persegi mengelilingi pusatnya (0,0)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Latihan memeriksa pergerakan sudut pada persegi mengelilingi pusatnya (0,0).</p>
-  <h4>Poin bahasan</h4><p>Latihan memeriksa pergerakan sudut pada persegi mengelilingi pusatnya (0,0). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Latihan memeriksa pergerakan sudut pada persegi mengelilingi pusatnya (0,0).</p>
+  <h4>Poin bahasan</h4><p>Latihan memeriksa pergerakan sudut pada persegi mengelilingi pusatnya (0,0) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Persegi dengan sudut (1,1), (-1,1), (-1,-1), (1,-1) mengelilingi (0,0) berlawanan jarum jam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jumlahkan perubahan sudut Δθ dari tiap sisi: masing-masing menyumbang +π/2.</p>
   <h4>Contoh &amp; latihan</h4><p>Keempat sisi menyumbang 4 × (+π/2) = +2π → W = +1. Latihan: Berapa perubahan sudut satu sisi segitiga sama sisi CCW terhadap pusatnya? Kunci: +2π/3 (total 3 × 2π/3 = 2π → W = +1).</p>
@@ -513,8 +513,8 @@
   <summary><h3>F. Memeriksa lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab F. Memeriksa lilitan pada angka lilit kurva terhadap titik: Uji invarian translasi: W(γ, p) = W(γ - p, 0)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Uji invarian translasi: W(γ, p) = W(γ - p, 0).</p>
-  <h4>Poin bahasan</h4><p>Uji invarian translasi: W(γ, p) = W(γ - p, 0). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Uji invarian translasi: W(γ, p) = W(γ - p, 0).</p>
+  <h4>Poin bahasan</h4><p>Uji invarian translasi: W(γ, p) = W(γ - p, 0) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Menggeser kurva dan titik p oleh vektor yang sama tidak mengubah perubahan sudut.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sederhanakan titik uji menjadi titik asal (0,0) dengan mengurangkan p dari setiap titik γ(t).</p>
   <h4>Contoh &amp; latihan</h4><p>Lingkaran berpusat di (5,2) jari-jari 3 CCW terhadap p=(5,2) identik dengan lingkaran pusat (0,0) terhadap (0,0) → W=+1. Latihan: Bagaimana terhadap p=(5,6)? Kunci: jarak 4 lebih dari 3 → p di luar → W = 0.</p>
@@ -530,8 +530,8 @@
   <summary><h3>A. Contoh kasus</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Contoh kasus pada menghitung angka lilit: Metode penyeberangan sinar berarah (signed ray crossing) untuk kurva poligon tertutup</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Contoh kasus pada menghitung angka lilit: Metode penyeberangan sinar berarah (signed ray crossing) untuk kurva poligon tertutup.</p>
-  <h4>Poin bahasan</h4><p>Metode penyeberangan sinar berarah (signed ray crossing) untuk kurva poligon tertutup. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Metode penyeberangan sinar berarah (signed ray crossing) untuk kurva poligon tertutup.</p>
+  <h4>Poin bahasan</h4><p>Metode penyeberangan sinar berarah (signed ray crossing) untuk kurva poligon tertutup (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Tarik sinar +x dari p: setiap penyeberangan kurva dari bawah ke atas menyumbang +1; dari atas ke bawah menyumbang -1; jumlahnya tepat W(γ, p).</p>
   <h4>Rumus &amp; prosedur</h4><p>Beri bobot +1 untuk naik menyeberangi y = p_y (di sebelah kanan p_x) dan -1 untuk turun.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lingkaran ganda CCW mengelilingi (0,0), sinar +x dipotong dari bawah ke atas tepat 2 kali → W = +1 + 1 = +2. Latihan: Jika satu lilitan CCW diikuti satu lilitan CW, berapa W? Kunci: +1 + (-1) = 0.</p>
@@ -543,8 +543,8 @@
   <summary><h3>B. Memeriksa hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Memeriksa hasil pada menghitung angka lilit: Verifikasi bahwa hasil penyeberangan sinar cocok dengan metode perubahan sudut Δθ/2π</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Verifikasi bahwa hasil penyeberangan sinar cocok dengan metode perubahan sudut Δθ/2π.</p>
-  <h4>Poin bahasan</h4><p>Verifikasi bahwa hasil penyeberangan sinar cocok dengan metode perubahan sudut Δθ/2π. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Verifikasi bahwa hasil penyeberangan sinar cocok dengan metode perubahan sudut Δθ/2π.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi bahwa hasil penyeberangan sinar cocok dengan metode perubahan sudut Δθ/2π (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Kedua metode (signed ray crossing dan Δθ/2π) wajib menghasilkan bilangan bulat identik untuk kurva yang sama.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan salah satu sebagai cek silang terhadap yang lain.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada persegi CCW: sinar +x memotong sisi kanan dari bawah ke atas 1 kali (W=+1); Δθ = 4 × π/2 = 2π (W=+1). Cocok! Latihan: Cek ulang untuk persegi CW. Kunci: sinar -1; Δθ = -2π (W=-1).</p>
@@ -556,8 +556,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada menghitung angka lilit: Keunggulan metode penyeberangan sinar bertanda untuk kurva bersimpul banyak</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Keunggulan metode penyeberangan sinar bertanda untuk kurva bersimpul banyak.</p>
-  <h4>Poin bahasan</h4><p>Keunggulan metode penyeberangan sinar bertanda untuk kurva bersimpul banyak. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Keunggulan metode penyeberangan sinar bertanda untuk kurva bersimpul banyak.</p>
+  <h4>Poin bahasan</h4><p>Keunggulan metode penyeberangan sinar bertanda untuk kurva bersimpul banyak (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk kurva rumit yang melilit berkali-kali, menjumlahkan +1/-1 pada satu sinar jauh lebih cepat daripada menjumlah sudut tiap segmen.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih sinar yang tidak melewati titik potong diri atau sudut poligon.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika sinar +x dipotong 3 kali naik dan 1 kali turun, langsung diperoleh W = 3 - 1 = +2. Latihan: Bagaimana bila 2 kali naik dan 4 kali turun? Kunci: W = 2 - 4 = -2.</p>
@@ -569,8 +569,8 @@
   <summary><h3>D. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Mencatat hasil pada menghitung angka lilit: Format tabel jejak penyeberangan sinar (urutan t, arah potong, kontribusi, jumlah berjalan)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Format tabel jejak penyeberangan sinar (urutan t, arah potong, kontribusi, jumlah berjalan).</p>
-  <h4>Poin bahasan</h4><p>Format tabel jejak penyeberangan sinar (urutan t, arah potong, kontribusi, jumlah berjalan). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Format tabel jejak penyeberangan sinar (urutan t, arah potong, kontribusi, jumlah berjalan).</p>
+  <h4>Poin bahasan</h4><p>Format tabel jejak penyeberangan sinar (urutan t, arah potong, kontribusi, jumlah berjalan) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Kolom: Potong ke- | Titik potong | Arah (naik/turun) | Skor | W berjalan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi tidak ada perpotongan di sisi kiri (x kurang dari p_x) yang ikut dihitung.</p>
   <h4>Contoh &amp; latihan</h4><p>Potong 1: (1,0) | naik | +1 | +1. Potong 2: (2,0) | turun | -1 | 0. Latihan: Tambahkan potong ke-3 di (3,0) naik. Kunci: skor +1 | W akhir = +1.</p>
@@ -582,8 +582,8 @@
   <summary><h3>E. Memeriksa lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Memeriksa lilitan pada menghitung angka lilit: Uji balik dengan membalik arah kurva γ^{-1}: W(γ^{-1}, p) = -W(γ, p)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Uji balik dengan membalik arah kurva γ^{-1}: W(γ^{-1}, p) = -W(γ, p).</p>
-  <h4>Poin bahasan</h4><p>Uji balik dengan membalik arah kurva γ^{-1}: W(γ^{-1}, p) = -W(γ, p). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Uji balik dengan membalik arah kurva γ^{-1}: W(γ^{-1}, p) = -W(γ, p).</p>
+  <h4>Poin bahasan</h4><p>Uji balik dengan membalik arah kurva γ^{-1}: W(γ^{-1}, p) = -W(γ, p) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Menelusuri kurva dengan arah terbalik mengubah seluruh +1 menjadi -1 dan sebaliknya.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan sifat pembalikan ini sebagai cek kesalahan cepat.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika W(γ, p) = +3, maka kurva kebalikannya γ^{-1} wajib menghasilkan W(γ^{-1}, p) = -3. Latihan: Bagaimana jika W(γ, p) = 0? Kunci: tetap 0.</p>
@@ -599,8 +599,8 @@
   <summary><h3>A. Contoh kasus</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Contoh kasus pada sifat angka lilit: Aditivitas sambungan lintasan: W(γ_1 * γ_2, p) = W(γ_1, p) + W(γ_2, p)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Contoh kasus pada sifat angka lilit: Aditivitas sambungan lintasan: W(γ_1 * γ_2, p) = W(γ_1, p) + W(γ_2, p).</p>
-  <h4>Poin bahasan</h4><p>Aditivitas sambungan lintasan: W(γ_1 * γ_2, p) = W(γ_1, p) + W(γ_2, p). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Aditivitas sambungan lintasan: W(γ_1 * γ_2, p) = W(γ_1, p) + W(γ_2, p).</p>
+  <h4>Poin bahasan</h4><p>Aditivitas sambungan lintasan: W(γ_1 * γ_2, p) = W(γ_1, p) + W(γ_2, p) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk dua loop di titik pangkal yang sama, angka lilit gabungan adalah jumlah angka lilit masing-masing.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung W tiap loop lalu jumlahkan secara aljabar (perhatikan tanda).</p>
   <h4>Contoh &amp; latihan</h4><p>Loop 1 (CCW, W=+1) disambung loop 2 (CCW, W=+2) memberi W = +3; disambung loop 3 (CW, W=-2) memberi W = +1. Latihan: Jika W(γ_1)=+2 dan W(γ_2)=-2, berapa W(γ_1*γ_2)? Kunci: 0.</p>
@@ -612,8 +612,8 @@
   <summary><h3>B. Memeriksa hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Memeriksa hasil pada sifat angka lilit: Invariansi homotopi: mengubah kurva secara kontinu tanpa melewati p menjaga W tetap</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Invariansi homotopi: mengubah kurva secara kontinu tanpa melewati p menjaga W tetap.</p>
-  <h4>Poin bahasan</h4><p>Invariansi homotopi: mengubah kurva secara kontinu tanpa melewati p menjaga W tetap. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Invariansi homotopi: mengubah kurva secara kontinu tanpa melewati p menjaga W tetap.</p>
+  <h4>Poin bahasan</h4><p>Invariansi homotopi: mengubah kurva secara kontinu tanpa melewati p menjaga W tetap (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Dua loop γ_0 ≃ γ_1 di dalam R^2 \ {p} wajib memiliki W(γ_0, p) = W(γ_1, p).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah deformasi kontinu melintasi titik p; jika tidak, W tak mungkin berubah.</p>
   <h4>Contoh &amp; latihan</h4><p>Lingkaran jari-jari 1 dapat dikecilkan menjadi jari-jari 0,1 atau diperbesar ke 10 tanpa melewati (0,0), sehingga W tetap +1. Latihan: Mungkinkah mendistorsi lingkaran CCW (W=+1) menjadi lingkaran CW (W=-1) di R^2 \ {(0,0)}? Kunci: tidak mungkin tanpa melewati (0,0).</p>
@@ -625,8 +625,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada sifat angka lilit: Kekonstanan lokal: W konstan di setiap komponen terhubung R^2 \ γ dan bernilai 0 di komponen tak terbatas</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Kekonstanan lokal: W konstan di setiap komponen terhubung R^2 \ γ dan bernilai 0 di komponen tak terbatas.</p>
-  <h4>Poin bahasan</h4><p>Kekonstanan lokal: W konstan di setiap komponen terhubung R^2 \ γ dan bernilai 0 di komponen tak terbatas. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Kekonstanan lokal: W konstan di setiap komponen terhubung R^2 \ γ dan bernilai 0 di komponen tak terbatas.</p>
+  <h4>Poin bahasan</h4><p>Kekonstanan lokal: W konstan di setiap komponen terhubung R^2 \ γ dan bernilai 0 di komponen tak terbatas (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Pada komponen luar tak terbatas, titik uji dapat ditarik ke jarak tak hingga sehingga sinar tak pernah memotong kurva (W = 0).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan sifat ini untuk membagi bidang menjadi wilayah-wilayah berlabel bilangan bulat.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada dua lingkaran konsentris CCW (r=1 dan r=2): daerah luar r lebih dari 2 punya W=0; cincin 1 kurang dari r kurang dari 2 punya W=+1; inti r kurang dari 1 punya W=+2. Latihan: Apa nilai W di luar cakram sangat besar yang memuat seluruh γ? Kunci: selalu 0.</p>
@@ -638,8 +638,8 @@
   <summary><h3>D. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Mencatat hasil pada sifat angka lilit: Menyusun daftar 4 sifat aljabar angka lilit dalam satu blok referensi</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Menyusun daftar 4 sifat aljabar angka lilit dalam satu blok referensi.</p>
-  <h4>Poin bahasan</h4><p>Menyusun daftar 4 sifat aljabar angka lilit dalam satu blok referensi. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Menyusun daftar 4 sifat aljabar angka lilit dalam satu blok referensi.</p>
+  <h4>Poin bahasan</h4><p>Menyusun daftar 4 sifat aljabar angka lilit dalam satu blok referensi (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>1) W ∈ Z; 2) W(γ_1*γ_2)=W(γ_1)+W(γ_2); 3) W(γ^{-1})=-W(γ); 4) Invarian homotopi di R^2\{p}.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai tegas bahwa semua sifat hanya berlaku saat p ∉ γ.</p>
   <h4>Contoh &amp; latihan</h4><p>Keempat sifat memperlihatkan peta [γ] ↦ W(γ, p) adalah homomorfisme grup π_1(R^2 \ {p}) → Z. Latihan: Berapa nilai W(kurva konstan p_0, p) bila p_0 ≠ p? Kunci: 0.</p>
@@ -651,8 +651,8 @@
   <summary><h3>E. Latihan memeriksa pemisahan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Latihan memeriksa pemisahan pada sifat angka lilit: Latihan melabeli nilai W di tiap wilayah dua lingkaran konsentris berlawanan arah</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Latihan melabeli nilai W di tiap wilayah dua lingkaran konsentris berlawanan arah.</p>
-  <h4>Poin bahasan</h4><p>Latihan melabeli nilai W di tiap wilayah dua lingkaran konsentris berlawanan arah. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Latihan melabeli nilai W di tiap wilayah dua lingkaran konsentris berlawanan arah.</p>
+  <h4>Poin bahasan</h4><p>Latihan melabeli nilai W di tiap wilayah dua lingkaran konsentris berlawanan arah (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Lingkaran luar r=3 (CCW, +1) dan lingkaran dalam r=1 (CW, -1) saling disambung.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan perubahan +1/-1 setiap kali menyeberangi batas lingkaran dari luar ke dalam.</p>
   <h4>Contoh &amp; latihan</h4><p>Luar (‖x‖ lebih dari 3): W = 0. Cincin (1 sampai 3): W = +1. Dalam (‖x‖ kurang dari 1): W = +1 + (-1) = 0! Latihan: Jika keduanya CCW, berapa W di dalam ‖x‖ kurang dari 1? Kunci: +2.</p>
@@ -668,8 +668,8 @@
   <summary><h3>A. Contoh kasus</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Contoh kasus pada pemakaian angka lilit: Bukti ringkas Teorema Dasar Aljabar memakai angka lilit citra polinomial</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Contoh kasus pada pemakaian angka lilit: Bukti ringkas Teorema Dasar Aljabar memakai angka lilit citra polinomial.</p>
-  <h4>Poin bahasan</h4><p>Bukti ringkas Teorema Dasar Aljabar memakai angka lilit citra polinomial. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Bukti ringkas Teorema Dasar Aljabar memakai angka lilit citra polinomial.</p>
+  <h4>Poin bahasan</h4><p>Bukti ringkas Teorema Dasar Aljabar memakai angka lilit citra polinomial (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk polinomial p(z) = z^n + a_{n-1}z^{n-1} + ... + a_0 (n ≥ 1), saat |z|=R sangat besar, citra p(Re^{it}) melilit titik asal sebanyak n kali (W = n ≠ 0).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika p tidak punya akar, citra dapat diciutkan kontinu ke konstanta p(0) (W = 0), kontradiksi dengan W = n.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk p(z) = z^3 + 1, pada |z| = 100 suku z^3 mendominasi sehingga W = +3 (≠ 0), membuktikan ada akar kompleks. Latihan: Mengapa argumen ini gagal pada polinomial konstan p(z) = 5? Kunci: n = 0 sehingga W = 0.</p>
@@ -681,8 +681,8 @@
   <summary><h3>B. Memeriksa hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Memeriksa hasil pada pemakaian angka lilit: Syarat dominasi suku utama |z|^n lebih dari |a_{n-1}z^{n-1} + ... + a_0|</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Syarat dominasi suku utama |z|^n lebih dari |a_{n-1}z^{n-1} + ... + a_0|.</p>
-  <h4>Poin bahasan</h4><p>Syarat dominasi suku utama |z|^n lebih dari |a_{n-1}z^{n-1} + ... + a_0|. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Syarat dominasi suku utama |z|^n lebih dari |a_{n-1}z^{n-1} + ... + a_0|.</p>
+  <h4>Poin bahasan</h4><p>Syarat dominasi suku utama |z|^n lebih dari |a_{n-1}z^{n-1} + ... + a_0| (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Pilih R = 1 + |a_{n-1}| + ... + |a_0| agar suku utama z^n pasti mendominasi di seluruh lingkaran |z| = R.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung R eksplisit dari koefisien polinomial untuk menjamin W(p(C_R), 0) = n.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk p(z) = z^2 + 3z + 2: pilih R = 1 + 3 + 2 = 6; di |z|=6, |z^2|=36 lebih dari |3z+2| ≤ 20. Latihan: Hitung batas R untuk p(z) = z^3 - 2z + 4. Kunci: R = 1 + 2 + 4 = 7.</p>
@@ -694,8 +694,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada pemakaian angka lilit: Peran angka lilit dalam membuktikan Teorema Titik Tetap Brouwer di cakram D^2</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Peran angka lilit dalam membuktikan Teorema Titik Tetap Brouwer di cakram D^2.</p>
-  <h4>Poin bahasan</h4><p>Peran angka lilit dalam membuktikan Teorema Titik Tetap Brouwer di cakram D^2. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Peran angka lilit dalam membuktikan Teorema Titik Tetap Brouwer di cakram D^2.</p>
+  <h4>Poin bahasan</h4><p>Peran angka lilit dalam membuktikan Teorema Titik Tetap Brouwer di cakram D^2 (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Jika ada peta f: D^2 → D^2 tanpa titik tetap, sinar dari f(x) ke x mendefinisikan retraksi D^2 → S^1 yang memetakan W=1 (batas) ke W=0 (cakram terkerut), kontradiksi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rangkai tiga langkah: anggap tak ada titik tetap → bangun retraksi → kontradiksi angka lilit.</p>
   <h4>Contoh &amp; latihan</h4><p>Pemetaan kontinu mana pun dari cakram tertutup D^2 ke dirinya sendiri wajib punya minimal satu titik x dengan f(x) = x. Latihan: Apakah hal sama berlaku pada cakram terbuka? Kunci: tidak selalu (misal translasi/penggeseran di dalam cakram).</p>
@@ -707,8 +707,8 @@
   <summary><h3>D. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Mencatat hasil pada pemakaian angka lilit: Format ringkasan aplikasi angka lilit pada bukti kontradiksi</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Format ringkasan aplikasi angka lilit pada bukti kontradiksi.</p>
-  <h4>Poin bahasan</h4><p>Format ringkasan aplikasi angka lilit pada bukti kontradiksi. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Format ringkasan aplikasi angka lilit pada bukti kontradiksi.</p>
+  <h4>Poin bahasan</h4><p>Format ringkasan aplikasi angka lilit pada bukti kontradiksi (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Tiga kolom: Teorema | Angka Lilit di Batas | Kontradiksi bila Gagal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat dengan jelas ruang yang mengecualikan titik asal.</p>
   <h4>Contoh &amp; latihan</h4><p>Teorema Dasar Aljabar | W = n ≠ 0 | W = 0 bila tanpa akar. Latihan: Lengkapi untuk Teorema Titik Tetap Brouwer di D^2. Kunci: W = 1 (identitas S^1) | W = 0 (retraksi dari D^2).</p>
@@ -720,8 +720,8 @@
   <summary><h3>E. Latihan memeriksa pemisahan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Latihan memeriksa pemisahan pada pemakaian angka lilit: Latihan singkat memverifikasi tidak adanya retraksi D^2 → S^1</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Latihan singkat memverifikasi tidak adanya retraksi D^2 → S^1.</p>
-  <h4>Poin bahasan</h4><p>Latihan singkat memverifikasi tidak adanya retraksi D^2 → S^1. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Latihan singkat memverifikasi tidak adanya retraksi D^2 → S^1.</p>
+  <h4>Poin bahasan</h4><p>Latihan singkat memverifikasi tidak adanya retraksi D^2 → S^1 (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Retraksi r: D^2 → S^1 memenuhi r(x) = x untuk x ∈ S^1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kontradiksi: pada S^1 angka lilit = 1, tetapi di dalam D^2 kurva S^1 dapat diciutkan ke titik (W = 0).</p>
   <h4>Contoh &amp; latihan</h4><p>Tidak ada pemetaan kontinu r: D^2 → S^1 yang menahan batas S^1 tetap. Latihan: Apakah retraksi S^1 → {1} mungkin ada? Kunci: ya, peta konstan r(x) = 1 kontinu.</p>
@@ -733,8 +733,8 @@
   <summary><h3>F. Memeriksa lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab F. Memeriksa lilitan pada pemakaian angka lilit: Uji angka lilit pada titik di atas cakram (tidak nol di mana pun)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Uji angka lilit pada titik di atas cakram (tidak nol di mana pun).</p>
-  <h4>Poin bahasan</h4><p>Uji angka lilit pada titik di atas cakram (tidak nol di mana pun). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Uji angka lilit pada titik di atas cakram (tidak nol di mana pun).</p>
+  <h4>Poin bahasan</h4><p>Uji angka lilit pada titik di atas cakram (tidak nol di mana pun) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Setiap peta kontinu S^1 → R^2 \ {0} yang meluas ke D^2 → R^2 \ {0} wajib memiliki W = 0.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan sifat ini sebagai uji cepat keberadaan nol (akar).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika batas suatu kotak menghasilkan W(f(∂Kotak), 0) = +1, maka pasti terdapat minimal satu titik nol f(z) = 0 di dalam kotak tersebut. Latihan: Jika W = 0, apakah pasti tidak ada akar di dalam? Kunci: tidak pasti (bisa ada akar +1 dan -1 saling meniadakan).</p>
@@ -750,8 +750,8 @@
   <summary><h3>A. Kolom kurva</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Kolom kurva pada tabel kurva dan lilitan: Standarisasi penamaan kurva, parametrisasi, dan orientasi arah</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Kolom kurva pada tabel kurva dan lilitan: Standarisasi penamaan kurva, parametrisasi, dan orientasi arah.</p>
-  <h4>Poin bahasan</h4><p>Standarisasi penamaan kurva, parametrisasi, dan orientasi arah. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Standarisasi penamaan kurva, parametrisasi, dan orientasi arah.</p>
+  <h4>Poin bahasan</h4><p>Standarisasi penamaan kurva, parametrisasi, dan orientasi arah (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Kolom: Kurva | Sederhana? | Arah | Komponen R^2 \ C.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pisahkan kurva sederhana dari kurva yang memotong diri.</p>
   <h4>Contoh &amp; latihan</h4><p>Lingkaran satuan, elips, persegi (sederhana); lingkaran ganda, angka 8 (tak sederhana). Latihan: Sebutkan kolom wajib untuk menentukan tanda W. Kunci: arah lintasan (CCW/CW).</p>
@@ -763,8 +763,8 @@
   <summary><h3>B. Kolom angka lilit</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Kolom angka lilit pada tabel kurva dan lilitan: Menampilkan W untuk titik dalam spesifik dan titik luar</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Menampilkan W untuk titik dalam spesifik dan titik luar.</p>
-  <h4>Poin bahasan</h4><p>Menampilkan W untuk titik dalam spesifik dan titik luar. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Menampilkan W untuk titik dalam spesifik dan titik luar.</p>
+  <h4>Poin bahasan</h4><p>Menampilkan W untuk titik dalam spesifik dan titik luar (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Kolom: Titik Uji | W(γ, p) | Status (Dalam/Luar/Lobus).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu tulis W = 0 untuk titik di komponen luar tak terbatas.</p>
   <h4>Contoh &amp; latihan</h4><p>Lingkaran ganda CCW: (0,0) → +2; (2,0) → 0. Angka 8: lobus kiri → +1; lobus kanan → -1. Latihan: Mengapa titik pada kurva tidak dimasukkan? Kunci: angka lilit tak terdefinisi di p ∈ γ.</p>
@@ -776,9 +776,9 @@
   <summary><h3>C. Contoh pengisian</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Contoh pengisian pada tabel kurva dan lilitan: Tabel referensi 6 baris kurva utama</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Tabel referensi 6 baris kurva utama.</p>
-  <h4>Poin bahasan</h4><p>Tabel referensi 6 baris kurva utama. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
-  <h4>Definisi &amp; notasi</h4><p>Lingkaran CCW (Ya, 2 komp, p=0→+1); Lingkaran CW (Ya, 2 komp, p=0→-1); Persegi CCW (Ya, 2 komp, pusat→+1); Lingkaran 2× CCW (Tidak, 2 komp, p=0→+2); Angka 8 (Tidak, 3 komp, lobus→+1/-1); Garis lurus tertutup? (Tidak, 1 komp, tidak berlaku).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Tabel referensi 6 baris kurva utama.</p>
+  <h4>Poin bahasan</h4><p>Tabel referensi 6 baris kurva utama (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lingkaran CCW (Ya, 2 komp, p=0→+1); Lingkaran CW (Ya, 2 komp, p=0→-1); Persegi CCW (Ya, 2 komp, pusat→+1); Lingkaran 2× CCW (Tidak, 2 komp, p=0→+2); Angka 8 (Tidak, 3 komp, lobus→+1/-1); Ruas garis bolak-balik (Tidak sederhana, 1 komponen, W tidak terdefinisi pada ruas).</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi setiap baris terhadap Teorema Jordan.</p>
   <h4>Contoh &amp; latihan</h4><p>Seluruh 3 kurva sederhana tepat membagi bidang menjadi 2 komponen dengan |W|=1 di dalam dan 0 di luar. Latihan: Tambahkan baris lingkaran 3× CW. Kunci: Tidak | 2 komp | p=0→-3 | luar→0.</p>
   <h4>Batas Cakupan</h4><p>Tabel referensi utama.</p>
@@ -789,8 +789,8 @@
   <summary><h3>D. Memeriksa hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Memeriksa hasil pada tabel kurva dan lilitan: Audit konsistensi antara kolom sederhana dan kolom jumlah komponen</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Audit konsistensi antara kolom sederhana dan kolom jumlah komponen.</p>
-  <h4>Poin bahasan</h4><p>Audit konsistensi antara kolom sederhana dan kolom jumlah komponen. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Audit konsistensi antara kolom sederhana dan kolom jumlah komponen.</p>
+  <h4>Poin bahasan</h4><p>Audit konsistensi antara kolom sederhana dan kolom jumlah komponen (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Setiap baris berlabel 'Ya' (kurva Jordan) wajib memiliki tepat 2 komponen dan W ∈ {-1, 0, +1}.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek silang seluruh baris tabel.</p>
   <h4>Contoh &amp; latihan</h4><p>Tiga baris 'Ya' semuanya memiliki 2 komponen dan W = ±1 di dalam, 0 di luar. Latihan: Jika suatu baris berlabel 'Ya' tetapi punya 3 komponen, apa yang salah? Kunci: kurva tersebut memotong diri (bukan sederhana).</p>
@@ -802,8 +802,8 @@
   <summary><h3>E. Memeriksa lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Memeriksa lilitan pada tabel kurva dan lilitan: Aturan baca cepat: arah terbalik ⇒ ganti tanda kolom W</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Aturan baca cepat: arah terbalik ⇒ ganti tanda kolom W.</p>
-  <h4>Poin bahasan</h4><p>Aturan baca cepat: arah terbalik ⇒ ganti tanda kolom W. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Aturan baca cepat: arah terbalik ⇒ ganti tanda kolom W.</p>
+  <h4>Poin bahasan</h4><p>Aturan baca cepat: arah terbalik ⇒ ganti tanda kolom W (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Gunakan sifat pembalikan Bab 8E agar tabel tak perlu menduplikasi setiap kurva CW dan CCW.</p>
   <h4>Rumus &amp; prosedur</h4><p>Beri catatan kaki: membalik parametrisasi t ↦ 1-t mengubah tanda W.</p>
   <h4>Contoh &amp; latihan</h4><p>Dari baris Persegi CCW (W=+1), langsung diperoleh Persegi CW (W=-1). Latihan: Bagaimana dengan jumlah komponen saat arah dibalik? Kunci: tidak berubah (tetap 2).</p>
@@ -819,8 +819,8 @@
   <summary><h3>A. Menganggap setiap kurva tertutup sederhana</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Menganggap setiap kurva tertutup sederhana pada kesalahan umum kurva jordan: Membedakan kurva tertutup (γ(0)=γ(1)) dari kurva tertutup sederhana (injektif)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Menganggap setiap kurva tertutup sederhana pada kesalahan umum kurva Jordan: Membedakan kurva tertutup (γ(0)=γ(1)) dari kurva tertutup sederhana (injektif).</p>
-  <h4>Poin bahasan</h4><p>Membedakan kurva tertutup (γ(0)=γ(1)) dari kurva tertutup sederhana (injektif). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §61–63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Membedakan kurva tertutup (γ(0)=γ(1)) dari kurva tertutup sederhana (injektif).</p>
+  <h4>Poin bahasan</h4><p>Membedakan kurva tertutup (γ(0)=γ(1)) dari kurva tertutup sederhana (injektif) (Munkres, 2000, Ch. 10 §61–63).</p>
   <h4>Definisi &amp; notasi</h4><p>Angka delapan dan lingkaran ganda sama-sama tertutup tetapi bukan sederhana.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah terdapat t_1 ≠ t_2 di [0,1) dengan γ(t_1) = γ(t_2).</p>
   <h4>Contoh &amp; latihan</h4><p>γ(t) = (cos 4πt, sin 4πt) tertutup tetapi melalui setiap titik 2 kali (tidak sederhana). Latihan: Apa dampak memakai Teorema Jordan pada kurva angka 8? Kunci: salah menaksir jumlah komponen (sebenarnya 3, bukan 2).</p>
@@ -832,8 +832,8 @@
   <summary><h3>B. Salah menentukan sisi dalam</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Salah menentukan sisi dalam pada kesalahan umum kurva jordan: Mengoreksi jebakan visual kotak pembatas dan sudut singgung pada ray casting</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Mengoreksi jebakan visual kotak pembatas dan sudut singgung pada ray casting.</p>
-  <h4>Poin bahasan</h4><p>Mengoreksi jebakan visual kotak pembatas dan sudut singgung pada ray casting. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Mengoreksi jebakan visual kotak pembatas dan sudut singgung pada ray casting.</p>
+  <h4>Poin bahasan</h4><p>Mengoreksi jebakan visual kotak pembatas dan sudut singgung pada ray casting (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Titik di dalam cekungan kurva berbentuk U atau spiral sering salah ditebak sebagai titik dalam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan metode ray casting ganjil/genap atau angka lilit W ≠ 0 secara konsisten.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada huruf U, titik di tengah cekungan berjarak dekat ke dinding tetapi tetap di komponen luar (0 atau 2 potongan sinar). Latihan: Bagaimana menghindari galat titik sudut pada ray casting? Kunci: geser sedikit arah sinar atau gunakan aturan setengah-terbuka.</p>
@@ -845,8 +845,8 @@
   <summary><h3>C. Mengabaikan arah lintasan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Mengabaikan arah lintasan pada kesalahan umum kurva jordan: Mengoreksi salah tanda pada penyeberangan sinar dan penghitungan angka lilit</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Mengoreksi salah tanda pada penyeberangan sinar dan penghitungan angka lilit.</p>
-  <h4>Poin bahasan</h4><p>Mengoreksi salah tanda pada penyeberangan sinar dan penghitungan angka lilit. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Mengoreksi salah tanda pada penyeberangan sinar dan penghitungan angka lilit.</p>
+  <h4>Poin bahasan</h4><p>Mengoreksi salah tanda pada penyeberangan sinar dan penghitungan angka lilit (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Dua penyeberangan ke kanan (1 naik, 1 turun) menghasilkan W = 0 (bukan 2!).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu beri panah arah di seluruh segmen kurva sebelum menghitung W.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika kedua lilitan berlawanan arah, angka lilit bersihnya 0 meski kurva mengelilingi titik dua kali. Latihan: Kapan paritas ganjil/genap ray casting masih sama dengan paritas W? Kunci: selalu (karena +1 ≡ -1 mod 2).</p>
@@ -858,8 +858,8 @@
   <summary><h3>D. Cara memperbaiki</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Cara memperbaiki pada kesalahan umum kurva jordan: Checklist tiga langkah koreksi cepat untuk masalah kurva Jordan dan lilitan</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Checklist tiga langkah koreksi cepat untuk masalah kurva Jordan dan lilitan.</p>
-  <h4>Poin bahasan</h4><p>Checklist tiga langkah koreksi cepat untuk masalah kurva Jordan dan lilitan. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Checklist tiga langkah koreksi cepat untuk masalah kurva Jordan dan lilitan.</p>
+  <h4>Poin bahasan</h4><p>Checklist tiga langkah koreksi cepat untuk masalah kurva Jordan dan lilitan (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Langkah: (1) uji kesederhanaan (potong-diri); (2) beri panah arah; (3) hitung W dengan 2 metode (sudut dan sinar bertanda).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ulangi perhitungan bila kedua metode tidak menghasilkan bilangan bulat sama.</p>
   <h4>Contoh &amp; latihan</h4><p>Checklist ini langsung menangkap kesalahan angka 8 maupun lupa tanda minus CW. Latihan: Apa yang harus dicek bila diperoleh W = 1,5? Kunci: kurva belum tertutup atau sudut melompat 2π.</p>
@@ -871,8 +871,8 @@
   <summary><h3>E. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Mencatat hasil pada kesalahan umum kurva jordan: Log audit koreksi kesalahan penentuan sisi dalam dan angka lilit</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Log audit koreksi kesalahan penentuan sisi dalam dan angka lilit.</p>
-  <h4>Poin bahasan</h4><p>Log audit koreksi kesalahan penentuan sisi dalam dan angka lilit. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Log audit koreksi kesalahan penentuan sisi dalam dan angka lilit.</p>
+  <h4>Poin bahasan</h4><p>Log audit koreksi kesalahan penentuan sisi dalam dan angka lilit (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Format: Kurva/Titik | Klaim Salah | Akar Masalah | Hasil Benar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sertakan jejak penyeberangan bertanda (+1/-1).</p>
   <h4>Contoh &amp; latihan</h4><p>Log: Angka 8, luar | W=+2 | Tidak menghitung tanda -1 | W=+1-1=0. Latihan: Mengapa jejak +1/-1 perlu disimpan? Kunci: memudahkan verifikasi rekan sejawat.</p>
@@ -888,8 +888,8 @@
   <summary><h3>A. Soal lingkaran</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Soal lingkaran pada latihan pemisahan bidang: Menguji 4 titik terhadap lingkaran (x-2)^2 + (y+1)^2 = 9</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Soal lingkaran pada latihan pemisahan bidang: Menguji 4 titik terhadap lingkaran (x-2)^2 + (y+1)^2 = 9.</p>
-  <h4>Poin bahasan</h4><p>Menguji 4 titik terhadap lingkaran (x-2)^2 + (y+1)^2 = 9. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Menguji 4 titik terhadap lingkaran (x-2)^2 + (y+1)^2 = 9.</p>
+  <h4>Poin bahasan</h4><p>Menguji 4 titik terhadap lingkaran (x-2)^2 + (y+1)^2 = 9 (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Titik dalam jika d^2 kurang dari 9; pada kurva jika d^2 = 9; luar jika d^2 lebih dari 9.</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan koordinat titik uji ke persamaan kuadrat jarak.</p>
   <h4>Contoh &amp; latihan</h4><p>p=(2,1): 0+4=4 (dalam). q=(5,-1): 9+0=9 (tepat di kurva, W tak terdefinisi). r=(-2,-1): 16+0=16 (luar). Latihan: Uji s=(0,0). Kunci: 4+1=5 (dalam).</p>
@@ -901,8 +901,8 @@
   <summary><h3>B. Soal elips</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Soal elips pada latihan pemisahan bidang: Menguji 3 titik terhadap elips x^2/16 + y^2/4 = 1</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Menguji 3 titik terhadap elips x^2/16 + y^2/4 = 1.</p>
-  <h4>Poin bahasan</h4><p>Menguji 3 titik terhadap elips x^2/16 + y^2/4 = 1. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Menguji 3 titik terhadap elips x^2/16 + y^2/4 = 1.</p>
+  <h4>Poin bahasan</h4><p>Menguji 3 titik terhadap elips x^2/16 + y^2/4 = 1 (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Dalam jika x^2/16 + y^2/4 kurang dari 1; luar jika lebih dari 1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung nilai ruas kiri secara pecahan atau desimal.</p>
   <h4>Contoh &amp; latihan</h4><p>p=(2,1): 4/16 + 1/4 = 0,5 (dalam). q=(4,1): 16/16 + 1/4 = 1,25 (luar). Latihan: Uji r=(0,2). Kunci: 0 + 4/4 = 1 (tepat di kurva).</p>
@@ -914,8 +914,8 @@
   <summary><h3>C. Soal campuran</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Soal campuran pada latihan pemisahan bidang: Uji titik terhadap gabungan persegi berbatas tak konveks dengan ray casting</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Uji titik terhadap gabungan persegi berbatas tak konveks dengan ray casting.</p>
-  <h4>Poin bahasan</h4><p>Uji titik terhadap gabungan persegi berbatas tak konveks dengan ray casting. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Uji titik terhadap gabungan persegi berbatas tak konveks dengan ray casting.</p>
+  <h4>Poin bahasan</h4><p>Uji titik terhadap gabungan persegi berbatas tak konveks dengan ray casting (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Kombinasikan uji persamaan dan sinar horizontal +x.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan tidak ada sinar menyentuh sudut.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada daerah berbentuk huruf L [0,4]×[0,4] \ (2,4]×(2,4]: titik (3,3) berada di luar (0 potongan ke +x); titik (1,3) di dalam (1 potongan di x=2). Latihan: Uji titik (1,1). Kunci: memotong di x=4 (1 kali, ganjil → dalam).</p>
@@ -927,8 +927,8 @@
   <summary><h3>D. Pembahasan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Pembahasan pada latihan pemisahan bidang: Pembahasan lengkap dan cek silang jarak/ray casting Subbab A–C</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Pembahasan lengkap dan cek silang jarak/ray casting Subbab A–C.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan lengkap dan cek silang jarak/ray casting Subbab A–C. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Pembahasan lengkap dan cek silang jarak/ray casting Subbab A–C.</p>
+  <h4>Poin bahasan</h4><p>Pembahasan lengkap dan cek silang jarak/ray casting Subbab A–C (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Verifikasi substitusi titik batas (d^2 = 9, elips = 1) agar tidak salah digolongkan dalam/luar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis ulang setiap ketaksamaan secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada Subbab A, q=(5,-1) tepat di lingkaran sehingga tidak masuk komponen dalam maupun luar. Latihan: Mengapa titik (3,3) huruf L dapat juga dicek dengan sinar +y? Kunci: memotong 0 kali (tetap genap → luar).</p>
@@ -940,8 +940,8 @@
   <summary><h3>E. Latihan memeriksa pemisahan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Latihan memeriksa pemisahan pada latihan pemisahan bidang: Latihan mencari lintasan kontinu dari dua titik luar yang mengelilingi kurva</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Latihan mencari lintasan kontinu dari dua titik luar yang mengelilingi kurva.</p>
-  <h4>Poin bahasan</h4><p>Latihan mencari lintasan kontinu dari dua titik luar yang mengelilingi kurva. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Latihan mencari lintasan kontinu dari dua titik luar yang mengelilingi kurva.</p>
+  <h4>Poin bahasan</h4><p>Latihan mencari lintasan kontinu dari dua titik luar yang mengelilingi kurva (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Setiap dua titik di komponen luar selalu terhubung oleh lintasan di luar kurva.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih jalur melalui lingkaran besar {‖x‖ = R} yang memuat seluruh kurva.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk lingkaran satuan, (-2,0) dan (2,0) dihubungkan setengah lingkaran berjari-jari 2 di bagian atas tanpa memotong C. Latihan: Bisakah (-2,0) dihubungkan ke (0,0) tanpa memotong lingkaran satuan? Kunci: tidak mungkin.</p>
@@ -953,8 +953,8 @@
   <summary><h3>F. Memeriksa lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab F. Memeriksa lilitan pada latihan pemisahan bidang: Cocokkan hasil dalam/luar Subbab A–C dengan angka lilit W (CCW)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Cocokkan hasil dalam/luar Subbab A–C dengan angka lilit W (CCW).</p>
-  <h4>Poin bahasan</h4><p>Cocokkan hasil dalam/luar Subbab A–C dengan angka lilit W (CCW). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Cocokkan hasil dalam/luar Subbab A–C dengan angka lilit W (CCW).</p>
+  <h4>Poin bahasan</h4><p>Cocokkan hasil dalam/luar Subbab A–C dengan angka lilit W (CCW) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Dalam ⇒ W = +1; luar ⇒ W = 0; pada kurva ⇒ tak terdefinisi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi paritas W cocok dengan paritas ray casting.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk (2,1) lingkaran: W=+1; (5,-1): tak terdefinisi; (-2,-1): W=0. Latihan: Untuk (1,3) huruf L berarah CCW, berapa W? Kunci: +1.</p>
@@ -970,8 +970,8 @@
   <summary><h3>A. Soal satu lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Soal satu lilitan pada latihan angka lilit: Menghitung W untuk lingkaran dan persegi orientasi CCW vs CW</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Soal satu lilitan pada latihan angka lilit: Menghitung W untuk lingkaran dan persegi orientasi CCW vs CW.</p>
-  <h4>Poin bahasan</h4><p>Menghitung W untuk lingkaran dan persegi orientasi CCW vs CW. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Menghitung W untuk lingkaran dan persegi orientasi CCW vs CW.</p>
+  <h4>Poin bahasan</h4><p>Menghitung W untuk lingkaran dan persegi orientasi CCW vs CW (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Gunakan Δθ/2π untuk γ(t) = (cos 2πt, sin 2πt) dan versi terbaliknya.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek nilai θ di t = 0, 1/4, 1/2, 3/4, dan 1.</p>
   <h4>Contoh &amp; latihan</h4><p>CCW: θ = 0 → π/2 → π → 3π/2 → 2π (W=+1). CW: 0 → -π/2 → -π → -3π/2 → -2π (W=-1). Latihan: Berapa W untuk γ(t) = (2 + cos 2πt, sin 2πt) terhadap titik asal (0,0)? Kunci: titik asal di luar (jarak 2 lebih dari 1) → W = 0.</p>
@@ -983,8 +983,8 @@
   <summary><h3>B. Soal lilitan berlawanan arah</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Soal lilitan berlawanan arah pada latihan angka lilit: Menghitung W pada kurva yang memutar +2 kali lalu -3 kali terhadap p</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Menghitung W pada kurva yang memutar +2 kali lalu -3 kali terhadap p.</p>
-  <h4>Poin bahasan</h4><p>Menghitung W pada kurva yang memutar +2 kali lalu -3 kali terhadap p. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Menghitung W pada kurva yang memutar +2 kali lalu -3 kali terhadap p.</p>
+  <h4>Poin bahasan</h4><p>Menghitung W pada kurva yang memutar +2 kali lalu -3 kali terhadap p (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Aditivitas loop memberi W_total = W_1 + W_2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jumlahkan dengan tanda positif dan negatif secara cermat.</p>
   <h4>Contoh &amp; latihan</h4><p>Putaran +2 lalu -3 menghasilkan W = +2 + (-3) = -1 (lilitan bersih 1 kali searah jarum jam). Latihan: Bagaimana jika +2 lalu -2? Kunci: W = 0.</p>
@@ -996,8 +996,8 @@
   <summary><h3>C. Soal campuran</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Soal campuran pada latihan angka lilit: Menghitung W dari jejak 5 penyeberangan sinar +x berturut-turut: naik, naik, turun, naik, turun</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Menghitung W dari jejak 5 penyeberangan sinar +x berturut-turut: naik, naik, turun, naik, turun.</p>
-  <h4>Poin bahasan</h4><p>Menghitung W dari jejak 5 penyeberangan sinar +x berturut-turut: naik, naik, turun, naik, turun. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Menghitung W dari jejak 5 penyeberangan sinar +x berturut-turut: naik, naik, turun, naik, turun.</p>
+  <h4>Poin bahasan</h4><p>Menghitung W dari jejak 5 penyeberangan sinar +x berturut-turut: naik, naik, turun, naik, turun (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Terjemahkan naik = +1, turun = -1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jumlahkan seluruh skor secara berurutan.</p>
   <h4>Contoh &amp; latihan</h4><p>+1 + 1 - 1 + 1 - 1 = +1. Latihan: Tentukan nilai W bila urutannya turun, turun, naik, turun. Kunci: -1 - 1 + 1 - 1 = -2.</p>
@@ -1009,8 +1009,8 @@
   <summary><h3>D. Pembahasan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Pembahasan pada latihan angka lilit: Verifikasi dua arah seluruh soal Subbab A–C</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Verifikasi dua arah seluruh soal Subbab A–C.</p>
-  <h4>Poin bahasan</h4><p>Verifikasi dua arah seluruh soal Subbab A–C. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Verifikasi dua arah seluruh soal Subbab A–C.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi dua arah seluruh soal Subbab A–C (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Pastikan setiap jawaban berupa bilangan bulat dan konsisten dengan arah net.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji balik sifat pembalikan: membalik urutan membalik tanda.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada Subbab C, membalik seluruh arah (3 turun, 2 naik) memberi W = -1 (tepat lawan dari +1). Latihan: Cek ulang γ(t) = (2 + cos 2πt, sin 2πt) terhadap p=(2,0). Kunci: tepat di pusat → W = +1.</p>
@@ -1022,8 +1022,8 @@
   <summary><h3>E. Memeriksa lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Memeriksa lilitan pada latihan angka lilit: Uji titik dekat kurva vs jauh untuk memastikan kekonstanan lokal</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Uji titik dekat kurva vs jauh untuk memastikan kekonstanan lokal.</p>
-  <h4>Poin bahasan</h4><p>Uji titik dekat kurva vs jauh untuk memastikan kekonstanan lokal. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Uji titik dekat kurva vs jauh untuk memastikan kekonstanan lokal.</p>
+  <h4>Poin bahasan</h4><p>Uji titik dekat kurva vs jauh untuk memastikan kekonstanan lokal (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Pergeseran kecil titik p tanpa menyeberangi kurva tak boleh mengubah W.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji p=(0,0) dan p=(0,5; 0) terhadap lingkaran satuan CCW.</p>
   <h4>Contoh &amp; latihan</h4><p>Keduanya tetap di dalam sehingga keduanya memberi W = +1. Latihan: Jika p bergeser dari (0,5; 0) ke (1,5; 0), apa yang berubah? Kunci: menyeberangi kurva di x=1 sehingga W melompat dari +1 ke 0.</p>
@@ -1039,8 +1039,8 @@
   <summary><h3>A. Membaca data</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Membaca data pada soal cerita memutuskan titik di dalam: Membaca koordinat pagar poligon sederhana 5 titik dan lokasi sensor uji</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Membaca data pada soal cerita memutuskan titik di dalam: Membaca koordinat pagar poligon sederhana 5 titik dan lokasi sensor uji.</p>
-  <h4>Poin bahasan</h4><p>Membaca koordinat pagar poligon sederhana 5 titik dan lokasi sensor uji. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Membaca koordinat pagar poligon sederhana 5 titik dan lokasi sensor uji.</p>
+  <h4>Poin bahasan</h4><p>Membaca koordinat pagar poligon sederhana 5 titik dan lokasi sensor uji (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Pagar: (0,0) → (6,0) → (6,4) → (3,2) → (0,4) → (0,0) (CCW, berbentuk rumah/lembah V di atas). Sensor: A=(2,2), B=(3,3), C=(5,1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan pagar membentuk poligon tertutup sederhana dan beri panah arah CCW.</p>
   <h4>Contoh &amp; latihan</h4><p>Titik (3,2) membentuk lekukan ke dalam (poligon tak konveks). Latihan: Mengapa bounding box [0,6]×[0,4] tidak cukup untuk sensor B=(3,3)? Kunci: (3,3) berada di lekukan atas (luar pagar).</p>
@@ -1052,11 +1052,11 @@
   <summary><h3>B. Menghitung lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Menghitung lilitan pada soal cerita memutuskan titik di dalam: Menjalankan metode sinar horizontal +x bertanda dari sensor A, B, dan C</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Menjalankan metode sinar horizontal +x bertanda dari sensor A, B, dan C.</p>
-  <h4>Poin bahasan</h4><p>Menjalankan metode sinar horizontal +x bertanda dari sensor A, B, dan C. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Menjalankan metode sinar horizontal +x bertanda dari sensor A, B, dan C.</p>
+  <h4>Poin bahasan</h4><p>Menjalankan metode sinar horizontal +x bertanda dari sensor A, B, dan C (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Uji setiap rusuk pagar terhadap ketinggian y sensor di sebelah kanan x sensor.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat rusuk yang terpotong dan arah naiknya (+1) atau turunnya (-1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sensor A=(2,2): sinar ke kanan mengenai sudut (3,2) sehingga geser sedikit ke y=2,1 → memotong rusuk (3,2)→(0,4) tidak (kiri), rusuk (6,4)→(3,2) turun (-1), dan rusuk (6,0)→(6,4) naik (+1)? Periksa: dari (2,2,1) ke kanan memotong (3,2)→(6,4) turun (-1) dan (6,0)→(6,4) naik (+1) → W = -1+1 = 0? Cek geometri: (2,2) tepat berada di sisi kiri garis (0,4)-(3,2) (di y=2,1 garis bernilai x=2,85 lebih dari 2) sehingga memotong 3 rusuk: (0,4)→(3,2) turun (-1) di x=2,85, (3,2)→(6,4) naik (+1)? Bukan, arah CCW: (0,0)→(6,0)→(6,4)→(3,2)→(0,4)→(0,0). Maka di y=2,1: rusuk (3,2)→(0,4) bergerak naik (-1→tunggu y naik = +1!), (6,4)→(3,2) bergerak turun (-1), dan (6,0)→(6,4) bergerak naik (+1) → jumlah +1 - 1 + 1 = +1 (DALAM.).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sensor A=(2,2): sinar digeser sedikit ke y=2,1 untuk menghindari sudut (3,2), lalu memotong 3 rusuk di kanan x=2: (1) rusuk (3,2)→(0,4) di x=2,85 naik (+1); (2) rusuk (6,4)→(3,2) di x=3,15 turun (-1); (3) rusuk (6,0)→(6,4) di x=6 naik (+1), sehingga W = +1 - 1 + 1 = +1 (dalam). Latihan: Hitung W untuk sensor D=(1,1) pada sinar +x. Kunci: hanya memotong rusuk (6,0)→(6,4) naik (+1), maka W = +1 (dalam).</p>
   <h4>Batas Cakupan</h4><p>Pengujian geometris teliti.</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 8A–D.</p>
   <h4>Kesalahan umum</h4><p>Salah tanda naik/turun karena tidak mengikuti urutan panah CCW pagar.</p>
@@ -1065,8 +1065,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada soal cerita memutuskan titik di dalam: Menentukan status akhir ketiga sensor A, B, dan C</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Menentukan status akhir ketiga sensor A, B, dan C.</p>
-  <h4>Poin bahasan</h4><p>Menentukan status akhir ketiga sensor A, B, dan C. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Menentukan status akhir ketiga sensor A, B, dan C.</p>
+  <h4>Poin bahasan</h4><p>Menentukan status akhir ketiga sensor A, B, dan C (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Sensor A=(2,2): W = +1 (di dalam). Sensor B=(3,3): di y=3, rusuk (6,4)→(3,2) turun (-1) dan (6,0)→(6,4) naik (+1) → W = 0 (di luar lekukan!). Sensor C=(5,1): di y=1, hanya memotong (6,0)→(6,4) naik (+1) → W = +1 (di dalam).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis keputusan jelas untuk masing-masing sensor.</p>
   <h4>Contoh &amp; latihan</h4><p>Status akhir: A = dalam (aktif), B = luar (abaikan), C = dalam (aktif). Latihan: Uji sensor D=(7,2). Kunci: 0 potongan → W = 0 (luar).</p>
@@ -1078,8 +1078,8 @@
   <summary><h3>D. Memeriksa</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Memeriksa pada soal cerita memutuskan titik di dalam: Cek silang dengan metode ray casting tanpa tanda (paritas ganjil/genap)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Cek silang dengan metode ray casting tanpa tanda (paritas ganjil/genap).</p>
-  <h4>Poin bahasan</h4><p>Cek silang dengan metode ray casting tanpa tanda (paritas ganjil/genap). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Cek silang dengan metode ray casting tanpa tanda (paritas ganjil/genap).</p>
+  <h4>Poin bahasan</h4><p>Cek silang dengan metode ray casting tanpa tanda (paritas ganjil/genap) (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>A: 3 potong (ganjil → dalam). B: 2 potong (genap → luar). C: 1 potong (ganjil → dalam).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan paritas cocok 100% dengan nilai |W|.</p>
   <h4>Contoh &amp; latihan</h4><p>Ketiga sensor cocok penuh antara kedua metode (A: 3 ganjil & +1; B: 2 genap & 0; C: 1 ganjil & +1). Latihan: Apa keuntungan angka lilit dibanding ray casting biasa bila pagar punya dua lapisan? Kunci: angka lilit membedakan jumlah lapisan lilitan.</p>
@@ -1091,8 +1091,8 @@
   <summary><h3>E. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Mencatat hasil pada soal cerita memutuskan titik di dalam: Mendokumentasikan laporan geofencing dalam satu tabel ringkas</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Mendokumentasikan laporan geofencing dalam satu tabel ringkas.</p>
-  <h4>Poin bahasan</h4><p>Mendokumentasikan laporan geofencing dalam satu tabel ringkas. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Mendokumentasikan laporan geofencing dalam satu tabel ringkas.</p>
+  <h4>Poin bahasan</h4><p>Mendokumentasikan laporan geofencing dalam satu tabel ringkas (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Kolom: Sensor | Koordinat | Potongan Sinar | W | Status.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cantumkan juga catatan arah orientasi pagar (CCW).</p>
   <h4>Contoh &amp; latihan</h4><p>Tabel memuat A (dalam, W=+1), B (luar, W=0), C (dalam, W=+1). Latihan: Jika urutan daftar titik pagar dibalik (CW), apa yang berubah? Kunci: tanda W menjadi -1 untuk A dan C, namun status dalam/luar tetap sama.</p>
@@ -1108,8 +1108,8 @@
   <summary><h3>A. Contoh pembanding</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Contoh pembanding pada menaksir angka lilit dari gambar: Membandingkan dua gambar tampak mirip namun berbeda arah panah</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Contoh pembanding pada menaksir angka lilit dari gambar: Membandingkan dua gambar tampak mirip namun berbeda arah panah.</p>
-  <h4>Poin bahasan</h4><p>Membandingkan dua gambar tampak mirip namun berbeda arah panah. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Membandingkan dua gambar tampak mirip namun berbeda arah panah.</p>
+  <h4>Poin bahasan</h4><p>Membandingkan dua gambar tampak mirip namun berbeda arah panah (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Dua lingkaran konsentris searah (+2) vs berlawanan arah (0).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cari tanda panah dulu sebelum melabeli wilayah.</p>
   <h4>Contoh &amp; latihan</h4><p>Selalu mulai dari komponen terluar (W=0), lalu melompat +1 atau -1 tiap melintasi segmen berpanah. Latihan: Jika dari wilayah luar (W=0) Anda melintas masuk ke sisi kiri panah kurva, berapa W wilayah baru? Kunci: +1.</p>
@@ -1121,8 +1121,8 @@
   <summary><h3>B. Memeriksa kewajaran</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Memeriksa kewajaran pada menaksir angka lilit dari gambar: Aturan aturan-tangan-kanan: melintasi garis ke kiri arah panah menaikkan W sebesar +1</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Aturan aturan-tangan-kanan: melintasi garis ke kiri arah panah menaikkan W sebesar +1.</p>
-  <h4>Poin bahasan</h4><p>Aturan aturan-tangan-kanan: melintasi garis ke kiri arah panah menaikkan W sebesar +1. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Aturan aturan-tangan-kanan: melintasi garis ke kiri arah panah menaikkan W sebesar +1.</p>
+  <h4>Poin bahasan</h4><p>Aturan aturan-tangan-kanan: melintasi garis ke kiri arah panah menaikkan W sebesar +1 (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Berjalan mengikuti panah: wilayah di sebelah KIRI Anda memiliki W lebih tinggi (+1) dibanding wilayah di sebelah KANAN Anda.</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan aturan lompatan ΔW = ±1 pada setiap sisi yang berbatasan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lingkaran CCW, sisi dalam selalu di sebelah kiri arah gerak → W_dalam = W_luar + 1 = +1. Pada lingkaran CW, sisi dalam di sebelah kanan → W_dalam = W_luar - 1 = -1. Latihan: Cek apakah aturan ini berlaku juga di sudut persegi. Kunci: ya, di seluruh kurva mulus maupun poligon.</p>
@@ -1134,8 +1134,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada menaksir angka lilit dari gambar: Memeriksa konsistensi label W di sekitar setiap titik potong diri (simpul)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Memeriksa konsistensi label W di sekitar setiap titik potong diri (simpul).</p>
-  <h4>Poin bahasan</h4><p>Memeriksa konsistensi label W di sekitar setiap titik potong diri (simpul). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Memeriksa konsistensi label W di sekitar setiap titik potong diri (simpul).</p>
+  <h4>Poin bahasan</h4><p>Memeriksa konsistensi label W di sekitar setiap titik potong diri (simpul) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Di sekitar setiap titik silang sederhana, 4 wilayah berurutan harus membentuk pola (k, k+1, k, k-1) atau (k, k+1, k+2, k+1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika penjumlahan melingkar kembali ke wilayah awal tidak kembali ke angka sama, pasti ada salah label.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada kurva angka 8, di sekitar simpul tengah keempat label adalah (0, +1, 0, -1): konsisten (+1, -1, -1, +1 kembali ke 0). Latihan: Apakah pola (0, +1, +2, +1) sah di sekitar satu silang? Kunci: ya (muncul pada dua lilitan searah).</p>
@@ -1147,8 +1147,8 @@
   <summary><h3>D. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Mencatat hasil pada menaksir angka lilit dari gambar: Menyusun daftar pasangan (Nomor Wilayah, W) terurut dari luar ke dalam</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Menyusun daftar pasangan (Nomor Wilayah, W) terurut dari luar ke dalam.</p>
-  <h4>Poin bahasan</h4><p>Menyusun daftar pasangan (Nomor Wilayah, W) terurut dari luar ke dalam. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Menyusun daftar pasangan (Nomor Wilayah, W) terurut dari luar ke dalam.</p>
+  <h4>Poin bahasan</h4><p>Menyusun daftar pasangan (Nomor Wilayah, W) terurut dari luar ke dalam (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Selalu beri kode W_0 untuk komponen luar tak terbatas.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan W_0 = 0 tertulis tegas.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh angka 8: R_0 (luar) = 0; R_1 (lobus kiri) = +1; R_2 (lobus kanan) = -1. Latihan: Jika satu kurva punya 4 wilayah, minimal berapa wilayah yang berlabel 0? Kunci: minimal 1 (wilayah terluar).</p>
@@ -1160,8 +1160,8 @@
   <summary><h3>E. Latihan memeriksa pemisahan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Latihan memeriksa pemisahan pada menaksir angka lilit dari gambar: Latihan memverifikasi setiap pasangan wilayah yang berbatasan selalu berselisih |ΔW| = 1</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Latihan memverifikasi setiap pasangan wilayah yang berbatasan selalu berselisih |ΔW| = 1.</p>
-  <h4>Poin bahasan</h4><p>Latihan memverifikasi setiap pasangan wilayah yang berbatasan selalu berselisih |ΔW| = 1. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Latihan memverifikasi setiap pasangan wilayah yang berbatasan selalu berselisih |ΔW| = 1.</p>
+  <h4>Poin bahasan</h4><p>Latihan memverifikasi setiap pasangan wilayah yang berbatasan selalu berselisih |ΔW| = 1 (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Dua wilayah yang berbagi satu busur sederhana tidak mungkin berselisih 0 atau 2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek seluruh batas bersebelahan pada sketsa berlabel.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lingkaran ganda CCW: luar (0) berbatas cincin (+1) selisih 1; cincin (+1) berbatas inti (+2) selisih 1. Latihan: Jika satu busur tunggal memisahkan wilayah 0 dan +2, apa artinya? Kunci: busur tersebut dilalui kurva 2 kali berimpit (multiplisitas 2).</p>
@@ -1173,8 +1173,8 @@
   <summary><h3>F. Memeriksa lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab F. Memeriksa lilitan pada menaksir angka lilit dari gambar: Verifikasi bahwa nilai |W| terbesar tidak melebihi jumlah maksimum perpotongan sinar</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Verifikasi bahwa nilai |W| terbesar tidak melebihi jumlah maksimum perpotongan sinar.</p>
-  <h4>Poin bahasan</h4><p>Verifikasi bahwa nilai |W| terbesar tidak melebihi jumlah maksimum perpotongan sinar. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Verifikasi bahwa nilai |W| terbesar tidak melebihi jumlah maksimum perpotongan sinar.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi bahwa nilai |W| terbesar tidak melebihi jumlah maksimum perpotongan sinar (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>|W(γ, p)| ≤ banyak potongan sinar dari p ke ∞.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan batas atas ini untuk menangkap salah hitung cepat.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika sebuah sinar memotong kurva tepat 3 kali, nilai W yang mungkin hanya {-3, -1, +1, +3}. Latihan: Mungkinkah mendapat W = +2 bila sinar memotong 3 kali? Kunci: mustahil (beda paritas.).</p>
@@ -1190,8 +1190,8 @@
   <summary><h3>A. Contoh kasus</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Contoh kasus pada kurva dan pemisahan: Membandingkan kurva sederhana (W ∈ {0, ±1}) vs kurva bersimpul ganda (W dapat mencapai ±2, ±3, ...)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Contoh kasus pada kurva dan pemisahan: Membandingkan kurva sederhana (W ∈ {0, ±1}) vs kurva bersimpul ganda (W dapat mencapai ±2, ±3, ...).</p>
-  <h4>Poin bahasan</h4><p>Membandingkan kurva sederhana (W ∈ {0, ±1}) vs kurva bersimpul ganda (W dapat mencapai ±2, ±3, ...). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Membandingkan kurva sederhana (W ∈ {0, ±1}) vs kurva bersimpul ganda (W dapat mencapai ±2, ±3, ...).</p>
+  <h4>Poin bahasan</h4><p>Membandingkan kurva sederhana (W ∈ {0, ±1}) vs kurva bersimpul ganda (W dapat mencapai ±2, ±3, ...) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Kunci pembeda: pada kurva Jordan sederhana, |W| maksimum tepat 1; munculnya |W| ≥ 2 langsung membuktikan kurva memotong diri.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan nilai |W| sebagai detektor kesederhanaan (tapi tidak sebaliknya.).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika ditemukan satu wilayah berlabel W = +2, kurva pasti bukan kurva Jordan sederhana. Latihan: Apakah fakta semua wilayah berlabel W ∈ {0, +1, -1} menjamin kurva pasti sederhana? Kunci: tidak (angka 8 hanya punya {0, +1, -1} tetapi tetap tidak sederhana.).</p>
@@ -1203,8 +1203,8 @@
   <summary><h3>B. Memeriksa hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Memeriksa hasil pada kurva dan pemisahan: Hubungan jumlah komponen m pada kurva dengan s silang sederhana (pola Euler planar)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Hubungan jumlah komponen m pada kurva dengan s silang sederhana (pola Euler planar).</p>
-  <h4>Poin bahasan</h4><p>Hubungan jumlah komponen m pada kurva dengan s silang sederhana (pola Euler planar). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Hubungan jumlah komponen m pada kurva dengan s silang sederhana (pola Euler planar).</p>
+  <h4>Poin bahasan</h4><p>Hubungan jumlah komponen m pada kurva dengan s silang sederhana (pola Euler planar) (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Kurva tertutup dengan s silang sederhana (tiap silang berderajat 4) memiliki V = s, E = 2s sehingga F = E - V + 2 = s + 2 wilayah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus cepat F = s + 2 untuk mengecek gambar kurva bersimpul.</p>
   <h4>Contoh &amp; latihan</h4><p>Angka 8 (s = 1 silang): F = 1 + 2 = 3 wilayah (luar + 2 lobus). Kurva 2 silang: F = 4 wilayah. Latihan: Berapa banyak wilayah pada kurva tertutup dengan s = 3 silang sederhana? Kunci: F = 5 wilayah.</p>
@@ -1216,8 +1216,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada kurva dan pemisahan: Perpaduan tiga konsep besar Buku 30: pemisahan Jordan, Invarian Domain, dan angka lilit</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Perpaduan tiga konsep besar Buku 30: pemisahan Jordan, Invarian Domain, dan angka lilit.</p>
-  <h4>Poin bahasan</h4><p>Perpaduan tiga konsep besar Buku 30: pemisahan Jordan, Invarian Domain, dan angka lilit. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Munkres, 2000, Ch. 10 §63).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Perpaduan tiga konsep besar Buku 30: pemisahan Jordan, Invarian Domain, dan angka lilit.</p>
+  <h4>Poin bahasan</h4><p>Perpaduan tiga konsep besar Buku 30: pemisahan Jordan, Invarian Domain, dan angka lilit (Munkres, 2000, Ch. 10 §63).</p>
   <h4>Definisi &amp; notasi</h4><p>Pemisahan menjamin daerah dalam/luar; Invarian Domain menjamin kekekalan dimensi; angka lilit mengkuantifikasi orientasi dan jumlah putaran.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rangkum peran masing-masing dalam satu kalimat kunci.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terpadu: lingkaran satuan CCW memiliki 2 komponen (Jordan) dengan W=0 di luar dan W=+1 di dalam, dan di bawah peta kontinu injektif f(x,y)=(2x,y) interior terbukanya tetap terbuka (Invarian Domain). Latihan: Alat mana yang membuktikan lingkaran satuan tak bisa diciutkan di R^2\{0}? Kunci: angka lilit (W=+1 ≠ 0).</p>
@@ -1229,8 +1229,8 @@
   <summary><h3>D. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Mencatat hasil pada kurva dan pemisahan: Menyusun peta konsep satu halaman hubungan Jordan, Invarian Domain, dan W</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Menyusun peta konsep satu halaman hubungan Jordan, Invarian Domain, dan W.</p>
-  <h4>Poin bahasan</h4><p>Menyusun peta konsep satu halaman hubungan Jordan, Invarian Domain, dan W. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Menyusun peta konsep satu halaman hubungan Jordan, Invarian Domain, dan W.</p>
+  <h4>Poin bahasan</h4><p>Menyusun peta konsep satu halaman hubungan Jordan, Invarian Domain, dan W (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Hubungan: S^1 ↪ R^2 → 2 komponen (Jordan) → W ∈ {0, ±1} → deteksi lokasi & derajat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai tegas batas cakupan ke Buku 31 (Homologi) dan Buku 10 Aljabar (Cauchy).</p>
   <h4>Contoh &amp; latihan</h4><p>Peta konsep ini memandu pemilihan alat: butuh dalam/luar (ray casting), butuh bukti beda dimensi (Invarian Domain), butuh hitung lilitan/akar (angka lilit). Latihan: Alat mana yang paling tepat membuktikan R^2 ≇ R^3? Kunci: Invarian Domain (Bab 5B).</p>
@@ -1242,8 +1242,8 @@
   <summary><h3>E. Memeriksa lilitan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Memeriksa lilitan pada kurva dan pemisahan: Uji komprehensif: paritas ray casting + aturan tangan kanan + rumus F = s + 2</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Uji komprehensif: paritas ray casting + aturan tangan kanan + rumus F = s + 2.</p>
-  <h4>Poin bahasan</h4><p>Uji komprehensif: paritas ray casting + aturan tangan kanan + rumus F = s + 2. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Uji komprehensif: paritas ray casting + aturan tangan kanan + rumus F = s + 2.</p>
+  <h4>Poin bahasan</h4><p>Uji komprehensif: paritas ray casting + aturan tangan kanan + rumus F = s + 2 (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Tiga uji saling menguatkan pada setiap sketsa kurva bersimpul.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan ketiga angka konsisten 100%.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada kurva angka 8: s=1 → F=3; wilayah (0, +1, -1); paritas sesuai dengan jumlah potong sinar. Latihan: Jika ada kurva s=2 silang, berapa nilai |W| maksimum yang mungkin? Kunci: umumnya hingga 2 (atau 3 tergantung pola).</p>
@@ -1259,8 +1259,8 @@
   <summary><h3>A. Membaca data</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab A. Membaca data pada kajian kasus kurva bersimpul ganda: Mendeskripsikan kurva tertutup bersimpul s = 2 (dua putaran CCW saling terkait seperti siput/limaçon berlubang dalam)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: </strong> Fokus subbab A. Membaca data pada kajian kasus kurva bersimpul ganda: Mendeskripsikan kurva tertutup bersimpul s = 2 (dua putaran CCW saling terkait seperti siput/limaçon berlubang dalam).</p>
-  <h4>Poin bahasan</h4><p>Mendeskripsikan kurva tertutup bersimpul s = 2 (dua putaran CCW saling terkait seperti siput/limaçon berlubang dalam). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan memverifikasi Mendeskripsikan kurva tertutup bersimpul s = 2 (dua putaran CCW saling terkait seperti siput/limaçon berlubang dalam).</p>
+  <h4>Poin bahasan</h4><p>Mendeskripsikan kurva tertutup bersimpul s = 2 (dua putaran CCW saling terkait seperti siput/limaçon berlubang dalam) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Gunakan model kurva tertutup skema s = 2 silang sederhana yang terdiri atas 1 putaran besar luar dan 2 lobus dalam saling terpisah dengan orientasi CCW.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat s = 2 silang transversal, arah panah CCW di seluruh segmen, dan komponen terluar R_0.</p>
   <h4>Contoh &amp; latihan</h4><p>Rumus F = s + 2 = 2 + 2 = 4 wilayah total (R_0 luar, R_1 pita tengah, R_2 lobus kiri, R_3 lobus kanan). Latihan: Apakah kurva ini kurva Jordan sederhana? Kunci: bukan (memiliki 2 titik potong diri).</p>
@@ -1272,8 +1272,8 @@
   <summary><h3>B. Menganalisis</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab B. Menganalisis pada kajian kasus kurva bersimpul ganda: Melabeli keempat wilayah R_0, R_1, R_2, R_3 menggunakan aturan tangan kanan dan ray casting</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Melabeli keempat wilayah R_0, R_1, R_2, R_3 menggunakan aturan tangan kanan dan ray casting.</p>
-  <h4>Poin bahasan</h4><p>Melabeli keempat wilayah R_0, R_1, R_2, R_3 menggunakan aturan tangan kanan dan ray casting. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Melabeli keempat wilayah R_0, R_1, R_2, R_3 menggunakan aturan tangan kanan dan ray casting.</p>
+  <h4>Poin bahasan</h4><p>Melabeli keempat wilayah R_0, R_1, R_2, R_3 menggunakan aturan tangan kanan dan ray casting (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Mulai dari R_0 = 0; menyeberangi dinding luar CCW masuk ke R_1 (+1); menyeberangi lobus kiri CCW masuk ke R_2 (+2); lobus kanan CCW masuk ke R_3 (+2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek silang dengan menarik sinar horizontal dari dalam R_2: memotong 2 rusuk naik CCW → W = +2.</p>
   <h4>Contoh &amp; latihan</h4><p>Di sekitar setiap simpul, keempat wilayah berurutan (0, +1, +2, +1) yang konsisten (+1, +1, -1, -1 kembali ke 0). Latihan: Jika lobus kanan ternyata memutar CW, berapa nilai W di R_3? Kunci: +1 + (-1) = 0.</p>
@@ -1285,8 +1285,8 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab C. Menyimpulkan pada kajian kasus kurva bersimpul ganda: Menyusun simpulan sifat pemisahan dan jumlah lilitan bersih pada keempat wilayah</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Menyusun simpulan sifat pemisahan dan jumlah lilitan bersih pada keempat wilayah.</p>
-  <h4>Poin bahasan</h4><p>Menyusun simpulan sifat pemisahan dan jumlah lilitan bersih pada keempat wilayah. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Menyusun simpulan sifat pemisahan dan jumlah lilitan bersih pada keempat wilayah.</p>
+  <h4>Poin bahasan</h4><p>Menyusun simpulan sifat pemisahan dan jumlah lilitan bersih pada keempat wilayah (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>R_0 = luar (0); R_1 = terlilit sekali (+1); R_2 dan R_3 = terlilit ganda (+2). Tidak ada dua wilayah berbeda yang dapat dihubungkan tanpa menyeberangi kurva.</p>
   <h4>Rumus &amp; prosedur</h4><p>Nyatakan batas maksimum |W| = 2 dan kaitannya dengan ketidaksederhanaan kurva.</p>
   <h4>Contoh &amp; latihan</h4><p>Bukti tegas: keberadaan W = +2 langsung membuktikan kurva tidak sederhana, dan selisih |ΔW| = 1 pada setiap busur tunggal mengonfirmasi keabsahan pelabelan. Latihan: Apakah membalik arah seluruh kurva mengubah nilai F = 4? Kunci: tidak, hanya tanda W menjadi -1 dan -2.</p>
@@ -1298,8 +1298,8 @@
   <summary><h3>D. Menyusun laporan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab D. Menyusun laporan pada kajian kasus kurva bersimpul ganda: Menyusun ringkasan teknis satu halaman kajian kasus kurva bersimpul ganda</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Menyusun ringkasan teknis satu halaman kajian kasus kurva bersimpul ganda.</p>
-  <h4>Poin bahasan</h4><p>Menyusun ringkasan teknis satu halaman kajian kasus kurva bersimpul ganda. Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Menyusun ringkasan teknis satu halaman kajian kasus kurva bersimpul ganda.</p>
+  <h4>Poin bahasan</h4><p>Menyusun ringkasan teknis satu halaman kajian kasus kurva bersimpul ganda (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Isi laporan: jumlah silang s=2, total wilayah F=4, tabel (Wilayah, W, Sifat), cek konsistensi silang, dan catatan arah panah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis dalam format siap baca tanpa menggantung pada gambar warna.</p>
   <h4>Contoh &amp; latihan</h4><p>Tabel laporan: R_0 (0, luar), R_1 (+1, selapis), R_2 (+2, ganda), R_3 (+2, ganda). Latihan: Sebutkan 2 cek wajib yang tercantum di laporan ini. Kunci: F = s + 2 dan pola (k, k+1, k+2, k+1) di sekitar simpul.</p>
@@ -1311,8 +1311,8 @@
   <summary><h3>E. Mencatat hasil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab E. Mencatat hasil pada kajian kasus kurva bersimpul ganda: Menutup Blueprint Buku 30 dengan arsip lengkap dan jembatan ke Homologi (Buku 31)</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menjelaskan dan menerapkan pokok bahasan: Menutup Blueprint Buku 30 dengan arsip lengkap dan jembatan ke Homologi (Buku 31).</p>
-  <h4>Poin bahasan</h4><p>Menutup Blueprint Buku 30 dengan arsip lengkap dan jembatan ke Homologi (Buku 31). Penjelasan dilengkapi syarat berlaku serta contoh konkret (Hatcher, 2002, Ch. 1.1).</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menerapkan Menutup Blueprint Buku 30 dengan arsip lengkap dan jembatan ke Homologi (Buku 31).</p>
+  <h4>Poin bahasan</h4><p>Menutup Blueprint Buku 30 dengan arsip lengkap dan jembatan ke Homologi (Buku 31) (Hatcher, 2002, Ch. 1.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Arsip: 18 bab, 96 subbab, seluruh pemisahan bidang, Invarian Domain, dan angka lilit terverifikasi, rujukan Munkres (2000, Ch. 10) dan Hatcher (2002, Ch. 1.1 & 2.2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kelanjutan Rumpun 07: Buku 31 (Homologi Singular dan Simplicial: Konsep dan Sifat).</p>
   <h4>Contoh &amp; latihan</h4><p>Alat angka lilit dan pemisahan dimensi-2 di Buku 30 menjadi motivasi langsung membangun grup homologi H_n untuk segala dimensi di Buku 31. Latihan: Konsep aljabar apa di Buku 31 yang memperumum gagasan 'lubang' pada angka lilit? Kunci: grup homologi H_1 (siklus dibagi batas).</p>
