@@ -22,7 +22,7 @@
 <summary><h2>Bab 1: Arsitektur dan Keunggulan Sistem Elektro-Pneumatik</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memetakan pemisahan jalur sinyal listrik dan jalur daya udara terkompresi dalam sistem otomasi mesin modern.</p>
   <details>
-  <summary><h3>1.1 Pembagian Domain Sinyal Listrik dan Daya Pneumatik</h3></summary>
+  <summary><h3>A. Pembagian Domain Sinyal Listrik dan Daya Pneumatik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengidentifikasi peran sinyal 24 VDC sebagai pemroses logika dan udara terkompresi sebagai penggerak beban mekanis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi peran sinyal 24 VDC sebagai pemroses logika dan udara terkompresi sebagai penggerak beban mekanis.</p>
@@ -35,7 +35,7 @@
   <h4>Kesalahan umum</h4><p>Mencampur jalur suplai daya udara bertekanan dengan kotak terminal listrik berisiko kondensasi.</p>
   </details>
   <details>
-  <summary><h3>1.2 Standar Tegangan Kendali Industri 24 VDC</h3></summary>
+  <summary><h3>B. Standar Tegangan Kendali Industri 24 VDC</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan alasan pemilihan tegangan searah 24 VDC ekstra rendah untuk keselamatan operator dan keandalan koil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan alasan pemilihan tegangan searah 24 VDC ekstra rendah untuk keselamatan operator dan keandalan koil.</p>
@@ -48,7 +48,7 @@
   <h4>Kesalahan umum</h4><p>Mengabaikan faktor cadangan arus catu daya saat beberapa solenoid dan sensor menyala serentak.</p>
   </details>
   <details>
-  <summary><h3>1.3 Struktur Diagram Sirkuit Ganda: Pneumatik dan Listrik</h3></summary>
+  <summary><h3>C. Struktur Diagram Sirkuit Ganda: Pneumatik dan Listrik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membaca keterkaitan penandaan kode koil solenoid pada diagram listrik dengan katup pengarah di diagram pneumatik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membaca keterkaitan penandaan kode koil solenoid pada diagram listrik dengan katup pengarah di diagram pneumatik.</p>
@@ -61,26 +61,26 @@
   <h4>Kesalahan umum</h4><p>Memberi nama berbeda pada koil listrik dan katup pneumatiknya sehingga pelacakan gangguan sulit.</p>
   </details>
   <details>
-  <summary><h3>1.4 Catu Daya Switch-Mode (SMPS) dan Proteksi Sekering</h3></summary>
+  <summary><h3>D. Catu Daya Switch-Mode (SMPS) dan Proteksi Sekering</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih ukuran catu daya 24 VDC dan pemutus arus untuk mencegah kerusakan akibat hubung singkat sensor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih ukuran catu daya 24 VDC dan pemutus arus untuk mencegah kerusakan akibat hubung singkat sensor.</p>
   <h4>Poin bahasan</h4><p>Catu daya SMPS modern menawarkan regulasi tegangan stabil terhadap lonjakan tegangan jaringan. Pemasangan MCB kurva B/C atau sekering kaca membatasi arus apabila kabel sensor terjepit rangka mesin.</p>
   <h4>Definisi &amp; notasi</h4><p>Beban proteksi I_fuse ditetapkan sekitar 125%–150% dari arus beban kontinu maksimum cabang (Parr, 2011).</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_PSU &gt;= 1,3 · sum(I_beban_maks).</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_PSU ≥ 1,3 · sum(I_beban_maks).</p>
   <h4>Contoh &amp; latihan</h4><p>Rangkaian dengan beban total 3,2 A memerlukan SMPS minimal 4,2 A sehingga dipilih unit standar 5 A (120 W). Latihan: hitung kapasitas minimum PSU jika beban total 6,5 A.</p>
   <h4>Batas Cakupan</h4><p>Pemilihan dasar proteksi panel; perhitungan arus hubung singkat jaringan gedung di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Menjamin stabilitas pembacaan sensor proximity pada Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan seluruh sensor dan solenoid ke satu sekering besar tanpa pemisahan jalur.</p>
   </details>
   <details>
-  <summary><h3>1.5 Perbedaan Kontrol Langsung vs Kontrol Relay</h3></summary>
+  <summary><h3>E. Perbedaan Kontrol Langsung vs Kontrol Relay</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan kapan sakelar manual boleh memicu koil solenoid langsung dan kapan wajib melewati relay bantu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kapan sakelar manual boleh memicu koil solenoid langsung dan kapan wajib melewati relay bantu.</p>
   <h4>Poin bahasan</h4><p>Sakelar tombol berdaya kontak cukup mampu mengaktifkan satu solenoid kecil langsung. Namun jika satu sinyal harus memicu banyak koil, melakukan fungsi latching, atau mengisolasi tegangan berbeda, relay wajib dipakai.</p>
   <h4>Definisi &amp; notasi</h4><p>Kontrol tak langsung memakai relay (K) untuk mengalihkan arus beban koil dan menjalankan logika elektrik (Prede &amp; Scholz, 2002).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan beban kontak: I_solenoid &lt;= 0,7 · I_rating_sakelar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan beban kontak: I_solenoid ≤ 0,7 · I_rating_sakelar.</p>
   <h4>Contoh &amp; latihan</h4><p>Sensor reed switch dengan rating 100 mA tidak boleh memutus langsung solenoid 24 VDC 250 mA sehingga harus menggerakkan relay bantu 20 mA terlebih dahulu. Latihan: sebutkan dua alasan lain memakai relay antara sensor dan solenoid.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada perancangan elektro-pneumatik dasar.</p>
   <h4>Keterkaitan</h4><p>Berlanjut ke pembahasan relay ladder pada Bab 6 dan Bab 7.</p>
@@ -92,7 +92,7 @@
 <summary><h2>Bab 2: Katup Solenoid AC dan DC serta Karakteristik Kumparan</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengulas cara kerja solenoid penggerak katup, perbedaan listrik AC vs DC, serta proteksi lonjakan induktif.</p>
   <details>
-  <summary><h3>2.1 Prinsip Elektromagnetik dan Tipe Direct vs Pilot-Operated</h3></summary>
+  <summary><h3>A. Prinsip Elektromagnetik dan Tipe Direct vs Pilot-Operated</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan katup solenoid kerja langsung untuk aliran kecil dan tipe pilot untuk laju aliran besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan katup solenoid kerja langsung untuk aliran kecil dan tipe pilot untuk laju aliran besar.</p>
@@ -105,7 +105,7 @@
   <h4>Kesalahan umum</h4><p>Memakai katup pilot-operated internal pada jalur vakum yang tidak memiliki tekanan dorong pilot.</p>
   </details>
   <details>
-  <summary><h3>2.2 Perbandingan Karakteristik Solenoid AC vs DC</h3></summary>
+  <summary><h3>B. Perbandingan Karakteristik Solenoid AC vs DC</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis arus inrush, kebisingan dengung, dan ketahanan macet antara koil AC dan koil DC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis arus inrush, kebisingan dengung, dan ketahanan macet antara koil AC dan koil DC.</p>
@@ -118,7 +118,7 @@
   <h4>Kesalahan umum</h4><p>Memasang tegangan 24 VDC ke koil 24 VAC yang memiliki resistansi DC rendah sehingga langsung terbakar.</p>
   </details>
   <details>
-  <summary><h3>2.3 Lonjakan Tegangan Balik (Inductive Kickback) dan Dioda Flyback</h3></summary>
+  <summary><h3>C. Lonjakan Tegangan Balik (Inductive Kickback) dan Dioda Flyback</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mencegah kerusakan kontak relay dan transistor PLC akibat tegangan induktif saat solenoid dimatikan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah kerusakan kontak relay dan transistor PLC akibat tegangan induktif saat solenoid dimatikan.</p>
@@ -131,7 +131,7 @@
   <h4>Kesalahan umum</h4><p>Memasang dioda flyback terbalik polaritas sehingga langsung mengalami hubung singkat saat solenoid hidup.</p>
   </details>
   <details>
-  <summary><h3>2.4 Peredam RC Snubber dan Varistor (MOV) pada Koil AC</h3></summary>
+  <summary><h3>D. Peredam RC Snubber dan Varistor (MOV) pada Koil AC</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih rangkaian penekan surja yang sesuai untuk solenoid tegangan bolak-balik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih rangkaian penekan surja yang sesuai untuk solenoid tegangan bolak-balik.</p>
@@ -144,7 +144,7 @@
   <h4>Kesalahan umum</h4><p>Mengabaikan rating arus bocor kecil RC snubber yang kadang menahan input PLC AC tetap menyala.</p>
   </details>
   <details>
-  <summary><h3>2.5 Konektor DIN 43650, Manual Override, dan Rating IP65</h3></summary>
+  <summary><h3>E. Konektor DIN 43650, Manual Override, dan Rating IP65</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menetapkan standar pemasangan konektor tahan percikan air dan fungsi tombol uji mekanis pada bodi katup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan standar pemasangan konektor tahan percikan air dan fungsi tombol uji mekanis pada bodi katup.</p>
@@ -162,7 +162,7 @@
 <summary><h2>Bab 3: Sakelar Mekanis dan Limit Switch Industri</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengulas sensor kontak mekanis seperti tombol tekan, selektor, dan limit switch untuk deteksi posisi benda.</p>
   <details>
-  <summary><h3>3.1 Kontak Normally Open (NO), Normally Closed (NC), dan Changeover</h3></summary>
+  <summary><h3>A. Kontak Normally Open (NO), Normally Closed (NC), dan Changeover</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih konfigurasi kontak yang tepat untuk fungsi start, stop aman (fail-safe), dan pembalikan sinyal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih konfigurasi kontak yang tepat untuk fungsi start, stop aman (fail-safe), dan pembalikan sinyal.</p>
@@ -175,7 +175,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan kontak NO pada fungsi tombol Stop sehingga mesin tidak bisa dihentikan saat kabel terlepas.</p>
   </details>
   <details>
-  <summary><h3>3.2 Limit Switch Mekanis dan Mekanisme Snap-Action</h3></summary>
+  <summary><h3>B. Limit Switch Mekanis dan Mekanisme Snap-Action</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami keunggulan perpindahan kontak cepat (snap-action) guna mengurangi busur listrik dan getaran kontak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami keunggulan perpindahan kontak cepat (snap-action) guna mengurangi busur listrik dan getaran kontak.</p>
@@ -188,7 +188,7 @@
   <h4>Kesalahan umum</h4><p>Menabrakkan ujung cam lurus tegak lurus ke rol limit switch tanpa sudut miring pemandu.</p>
   </details>
   <details>
-  <summary><h3>3.3 Fenomena Contact Bounce dan Mitigasinya</h3></summary>
+  <summary><h3>C. Fenomena Contact Bounce dan Mitigasinya</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali pantulan mikroskopis pelat kontak mekanis yang memicu hitungan ganda pada counter atau logika cepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali pantulan mikroskopis pelat kontak mekanis yang memicu hitungan ganda pada counter atau logika cepat.</p>
@@ -201,7 +201,7 @@
   <h4>Kesalahan umum</h4><p>Memakai limit switch mekanis murah untuk menghitung botol pada konveyor berkecepatan 10 unit per detik.</p>
   </details>
   <details>
-  <summary><h3>3.4 Sakelar Selektor, Push Button Indikator, dan Penataan Panel</h3></summary>
+  <summary><h3>D. Sakelar Selektor, Push Button Indikator, dan Penataan Panel</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Merancang antarmuka tombol yang jelas dan ergonomi warna sesuai kebiasaan keselamatan industri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang antarmuka tombol yang jelas dan ergonomi warna sesuai kebiasaan keselamatan industri.</p>
@@ -214,7 +214,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan tombol merah untuk memulai siklus kerja dan hijau untuk mematikan mesin.</p>
   </details>
   <details>
-  <summary><h3>3.5 Beban Kontak Induktif vs Resistif (Rating DC-13 / AC-15)</h3></summary>
+  <summary><h3>E. Beban Kontak Induktif vs Resistif (Rating DC-13 / AC-15)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih sakelar berdasarkan kemampuan memutus beban induktif solenoid tanpa kontak lengket terbakar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih sakelar berdasarkan kemampuan memutus beban induktif solenoid tanpa kontak lengket terbakar.</p>
@@ -232,7 +232,7 @@
 <summary><h2>Bab 4: Sensor Proximity: Reed, Induktif, dan Kapasitif</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengulas prinsip fisika, jarak deteksi, serta batasan aplikasi sensor non-kontak untuk otomasi elektro-pneumatik.</p>
   <details>
-  <summary><h3>4.1 Sensor Reed Switch untuk Deteksi Magnet Silinder</h3></summary>
+  <summary><h3>A. Sensor Reed Switch untuk Deteksi Magnet Silinder</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengidentifikasi batas aplikasi, polaritas LED, dan proteksi beban untuk sensor magnet mekanis dua kawat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi batas aplikasi, polaritas LED, dan proteksi beban untuk sensor magnet mekanis dua kawat.</p>
@@ -245,7 +245,7 @@
   <h4>Kesalahan umum</h4><p>Merangkai seri beberapa sensor reed ber-LED tanpa memeriksa batas tegangan kerja minimum relay.</p>
   </details>
   <details>
-  <summary><h3>4.2 Sensor Proximity Induktif untuk Target Logam</h3></summary>
+  <summary><h3>B. Sensor Proximity Induktif untuk Target Logam</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung jarak deteksi efektif berdasarkan jenis logam target (baja lunak vs aluminium/kuningan).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung jarak deteksi efektif berdasarkan jenis logam target (baja lunak vs aluminium/kuningan).</p>
@@ -258,7 +258,7 @@
   <h4>Kesalahan umum</h4><p>Menyetel jarak target aluminium tepat pada angka katalog baja S_n sehingga deteksi gagal.</p>
   </details>
   <details>
-  <summary><h3>4.3 Sensor Proximity Kapasitif untuk Logam dan Non-Logam</h3></summary>
+  <summary><h3>C. Sensor Proximity Kapasitif untuk Logam dan Non-Logam</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerapkan sensor kapasitif untuk mendeteksi plastik, kaca, serbuk, atau tinggi permukaan cairan melalui dinding tipis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan sensor kapasitif untuk mendeteksi plastik, kaca, serbuk, atau tinggi permukaan cairan melalui dinding tipis.</p>
@@ -271,7 +271,7 @@
   <h4>Kesalahan umum</h4><p>Memasang sensor kapasitif terlalu peka sehingga tetesan embun atau uap debu terus menyalakan sinyal.</p>
   </details>
   <details>
-  <summary><h3>4.4 Pemasangan Flush (Shielded) vs Non-Flush (Unshielded)</h3></summary>
+  <summary><h3>D. Pemasangan Flush (Shielded) vs Non-Flush (Unshielded)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan zona bebas logam di sekeliling kepala sensor agar tidak memicu aktif sendiri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan zona bebas logam di sekeliling kepala sensor agar tidak memicu aktif sendiri.</p>
@@ -284,14 +284,14 @@
   <h4>Kesalahan umum</h4><p>Menanam sensor non-flush rata di lubang pelat besi sehingga sensor selalu berstatus ON permanen.</p>
   </details>
   <details>
-  <summary><h3>4.5 Pengukuran Frekuensi Switching Maksimum</h3></summary>
+  <summary><h3>E. Pengukuran Frekuensi Switching Maksimum</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memastikan respons sensor cukup cepat untuk menangkap objek yang melintas dengan kecepatan tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan respons sensor cukup cepat untuk menangkap objek yang melintas dengan kecepatan tinggi.</p>
   <h4>Poin bahasan</h4><p>Setiap sensor elektronik memiliki batas frekuensi sakelar maksimum f_max dalam Hz. Jika waktu tempuh objek melewati zona aktif terlalu singkat, sinyal sensor tidak sempat naik penuh sebelum objek menghilang.</p>
   <h4>Definisi &amp; notasi</h4><p>Durasi sinyal aktif minimal t_on harus lebih besar dari setengah periode frekuensi maksimum sensor (Prede &amp; Scholz, 2002).</p>
-  <h4>Rumus &amp; prosedur</h4><p>t_on = L_target / v_target &gt;= 1 / (2 · f_max).</p>
-  <h4>Contoh &amp; latihan</h4><p>Target lebar 10 mm melaju 2 m/s hanya berada di depan sensor selama 5 ms sehingga butuh sensor dengan f_max &gt;= 100 Hz (aman pakai 500 Hz). Latihan: hitung t_on jika target 20 mm melaju 4 m/s.</p>
+  <h4>Rumus &amp; prosedur</h4><p>t_on = L_target / v_target ≥ 1 / (2 · f_max).</p>
+  <h4>Contoh &amp; latihan</h4><p>Target lebar 10 mm melaju 2 m/s hanya berada di depan sensor selama 5 ms sehingga butuh sensor dengan f_max ≥ 100 Hz (aman pakai 500 Hz). Latihan: hitung t_on jika target 20 mm melaju 4 m/s.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan respons dinamis sensor digital.</p>
   <h4>Keterkaitan</h4><p>Penting untuk sinkronisasi dengan input PLC pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Memakai sensor kapasitif lambat (10 Hz) untuk mendeteksi gigi roda berputar cepat.</p>
@@ -302,7 +302,7 @@
 <summary><h2>Bab 5: Koneksi 2-Kawat, 3-Kawat PNP vs NPN, dan Antarmuka Sinyal</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menuntaskan pemahaman polaritas wiring sensor modern agar bebas kesalahan sambung pada relay maupun PLC.</p>
   <details>
-  <summary><h3>5.1 Kode Warna Kabel Standar Industri (IEC 60947-5-2)</h3></summary>
+  <summary><h3>A. Kode Warna Kabel Standar Industri (IEC 60947-5-2)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghafalkan dan memverifikasi fungsi kabel cokelat, biru, hitam, dan putih pada sensor 3-kawat dan 4-kawat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghafalkan dan memverifikasi fungsi kabel cokelat, biru, hitam, dan putih pada sensor 3-kawat dan 4-kawat.</p>
@@ -315,7 +315,7 @@
   <h4>Kesalahan umum</h4><p>Menganggap kabel hitam selalu bermakna ground/negatif seperti pada kabel listrik rumah tangga DC.</p>
   </details>
   <details>
-  <summary><h3>5.2 Prinsip Sensor PNP (Sourcing Output)</h3></summary>
+  <summary><h3>B. Prinsip Sensor PNP (Sourcing Output)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan aliran arus keluar dari kabel sinyal hitam menuju beban yang terhubung ke 0 VDC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan aliran arus keluar dari kabel sinyal hitam menuju beban yang terhubung ke 0 VDC.</p>
@@ -328,7 +328,7 @@
   <h4>Kesalahan umum</h4><p>Menghubungkan kabel hitam sensor PNP langsung ke +24 VDC untuk menguji sehingga transistor rusak.</p>
   </details>
   <details>
-  <summary><h3>5.3 Prinsip Sensor NPN (Sinking Output)</h3></summary>
+  <summary><h3>C. Prinsip Sensor NPN (Sinking Output)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan aliran arus masuk dari beban yang terhubung ke +24 VDC menuju kabel sinyal hitam ke 0 VDC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan aliran arus masuk dari beban yang terhubung ke +24 VDC menuju kabel sinyal hitam ke 0 VDC.</p>
@@ -341,7 +341,7 @@
   <h4>Kesalahan umum</h4><p>Menganggap semua sensor 3-kawat identik sehingga membeli tipe NPN untuk panel PNP.</p>
   </details>
   <details>
-  <summary><h3>5.4 Sensor 2-Kawat dan Arus Bocor (Leakage Current)</h3></summary>
+  <summary><h3>D. Sensor 2-Kawat dan Arus Bocor (Leakage Current)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memeriksa tegangan jatuh dan arus sisa sensor 2-kawat agar tidak memicu beban sensitif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa tegangan jatuh dan arus sisa sensor 2-kawat agar tidak memicu beban sensitif.</p>
@@ -354,7 +354,7 @@
   <h4>Kesalahan umum</h4><p>Memasang sensor 2-kawat secara paralel untuk fungsi OR yang menggandakan arus bocor.</p>
   </details>
   <details>
-  <summary><h3>5.5 Konversi Logika Sinyal dan Isolasi Menggunakan Optocoupler/Relay</h3></summary>
+  <summary><h3>E. Konversi Logika Sinyal dan Isolasi Menggunakan Optocoupler/Relay</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengatasi ketidakcocokan antara sensor NPN dengan input PNP menggunakan relay antara atau modul konverter.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengatasi ketidakcocokan antara sensor NPN dengan input PNP menggunakan relay antara atau modul konverter.</p>
@@ -372,7 +372,7 @@
 <summary><h2>Bab 6: Relay Elektromagnetik dan Dasar Diagram Tangga (Ladder)</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengajarkan prinsip kerja relay, penomoran terminal standar, dan penyusunan fungsi logika AND/OR/NOT pada ladder diagram.</p>
   <details>
-  <summary><h3>6.1 Anatomi Relay, Koil, dan Kontak Bantu</h3></summary>
+  <summary><h3>A. Anatomi Relay, Koil, dan Kontak Bantu</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami perpindahan magnetik armatur yang membuka kontak NC dan menutup kontak NO secara bersamaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami perpindahan magnetik armatur yang membuka kontak NC dan menutup kontak NO secara bersamaan.</p>
@@ -385,7 +385,7 @@
   <h4>Kesalahan umum</h4><p>Menghubungkan +24 VDC ke A1 dan juga ke A2 sehingga relay tidak mendapat beda potensial.</p>
   </details>
   <details>
-  <summary><h3>6.2 Tata Letak Diagram Tangga (Relay Ladder Diagram)</h3></summary>
+  <summary><h3>B. Tata Letak Diagram Tangga (Relay Ladder Diagram)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun rel suplai vertikal dan anak tangga (rung) horizontal berurutan dari kiri ke kanan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun rel suplai vertikal dan anak tangga (rung) horizontal berurutan dari kiri ke kanan.</p>
@@ -398,7 +398,7 @@
   <h4>Kesalahan umum</h4><p>Menaruh kontak sakelar di sisi kanan koil (antara koil dan 0 V) yang menyulitkan pelacakan tegangan.</p>
   </details>
   <details>
-  <summary><h3>6.3 Logika AND (Seri) dan OR (Paralel)</h3></summary>
+  <summary><h3>C. Logika AND (Seri) dan OR (Paralel)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerjemahkan syarat kendali dua tombol atau salah satu tombol ke dalam susunan kontak seri dan paralel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan syarat kendali dua tombol atau salah satu tombol ke dalam susunan kontak seri dan paralel.</p>
@@ -411,7 +411,7 @@
   <h4>Kesalahan umum</h4><p>Melupakan kurung logika sehingga syarat pintu tertutup terlewati saat memakai tombol kedua.</p>
   </details>
   <details>
-  <summary><h3>6.4 Logika NOT (Kontak NC) dan Penggabungan Syarat</h3></summary>
+  <summary><h3>D. Logika NOT (Kontak NC) dan Penggabungan Syarat</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan kontak normally closed untuk memutus aliran ketika sensor kondisi penghambat aktif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan kontak normally closed untuk memutus aliran ketika sensor kondisi penghambat aktif.</p>
@@ -424,7 +424,7 @@
   <h4>Kesalahan umum</h4><p>Memakai kontak NC fisik dari sensor tanpa memastikan apakah sensor tersebut fail-safe saat kabel putus.</p>
   </details>
   <details>
-  <summary><h3>6.5 Deteksi Dini Beban Induktif dan Waktu Tunda Relay</h3></summary>
+  <summary><h3>E. Deteksi Dini Beban Induktif dan Waktu Tunda Relay</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan waktu tarik (pick-up) dan lepas (drop-out) relay yang memengaruhi urutan transisi cepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan waktu tarik (pick-up) dan lepas (drop-out) relay yang memengaruhi urutan transisi cepat.</p>
@@ -442,7 +442,7 @@
 <summary><h2>Bab 7: Rangkaian Pengunci (Latching) dan Fungsi Timer Listrik</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menyusun rangkaian memori elektrik (self-holding) untuk kontrol tombol sesaat serta timer ON/OFF-delay.</p>
   <details>
-  <summary><h3>7.1 Rangkaian Self-Holding (Latching) Dominan-Reset</h3></summary>
+  <summary><h3>A. Rangkaian Self-Holding (Latching) Dominan-Reset</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Merancang rangkaian pengunci agar beban tetap menyala setelah tombol Start dilepas dan mati saat Stop ditekan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang rangkaian pengunci agar beban tetap menyala setelah tombol Start dilepas dan mati saat Stop ditekan.</p>
@@ -455,7 +455,7 @@
   <h4>Kesalahan umum</h4><p>Menaruh tombol Stop di dalam cabang paralel Start sehingga gagal mematikan koil bila Start tertahan.</p>
   </details>
   <details>
-  <summary><h3>7.2 Rangkaian Latching Dominan-Set dan Kapan Dihindari</h3></summary>
+  <summary><h3>B. Rangkaian Latching Dominan-Set dan Kapan Dihindari</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan struktur pengunci dominan-Set untuk aplikasi peringatan dan risikonya pada penggerak mekanis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan struktur pengunci dominan-Set untuk aplikasi peringatan dan risikonya pada penggerak mekanis.</p>
@@ -468,7 +468,7 @@
   <h4>Kesalahan umum</h4><p>Salah memasang tombol Reset di sisi dalam cabang Start tanpa sengaja menciptakan dominan-Set.</p>
   </details>
   <details>
-  <summary><h3>7.3 Timer Listrik ON-Delay (Tunda Hidup)</h3></summary>
+  <summary><h3>C. Timer Listrik ON-Delay (Tunda Hidup)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerapkan relay waktu ON-delay untuk jeda penekanan benda kerja atau urutan tunda start.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan relay waktu ON-delay untuk jeda penekanan benda kerja atau urutan tunda start.</p>
@@ -481,7 +481,7 @@
   <h4>Kesalahan umum</h4><p>Mengirim pulsa sesaat ke timer ON-delay tanpa menguncinya terlebih dahulu.</p>
   </details>
   <details>
-  <summary><h3>7.4 Timer Listrik OFF-Delay (Tunda Mati)</h3></summary>
+  <summary><h3>D. Timer Listrik OFF-Delay (Tunda Mati)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menahan beban tetap aktif selama waktu tertentu setelah sinyal perintah utama padam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menahan beban tetap aktif selama waktu tertentu setelah sinyal perintah utama padam.</p>
@@ -494,7 +494,7 @@
   <h4>Kesalahan umum</h4><p>Memakai timer OFF-delay tanpa mengetahui bahwa beberapa model membutuhkan suplai daya kontinu terpisah.</p>
   </details>
   <details>
-  <summary><h3>7.5 Menghitung Siklus dengan Electrical Counter</h3></summary>
+  <summary><h3>E. Menghitung Siklus dengan Electrical Counter</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengintegrasikan penghitung elektrik (counter) untuk menghentikan mesin otomatis setelah N buah produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengintegrasikan penghitung elektrik (counter) untuk menghentikan mesin otomatis setelah N buah produk.</p>
@@ -512,7 +512,7 @@
 <summary><h2>Bab 8: Wiring Diagram, Penomoran Kabel, dan Interlock Listrik</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengajarkan perbedaan diagram skematik dan diagram pengawatan panel serta penerapan interlock pencegah konflik.</p>
   <details>
-  <summary><h3>8.1 Membedakan Schematic Diagram vs Wiring Diagram</h3></summary>
+  <summary><h3>A. Membedakan Schematic Diagram vs Wiring Diagram</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan diagram skematik untuk memahami logika kerja dan wiring diagram untuk pekerjaan perakitan panel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan diagram skematik untuk memahami logika kerja dan wiring diagram untuk pekerjaan perakitan panel.</p>
@@ -525,7 +525,7 @@
   <h4>Kesalahan umum</h4><p>Menumpuk empat kawat dalam satu lubang terminal baut hingga salah satunya mudah lepas karena getaran.</p>
   </details>
   <details>
-  <summary><h3>8.2 Interlock Listrik Antar Arah (Mutual Exclusion)</h3></summary>
+  <summary><h3>B. Interlock Listrik Antar Arah (Mutual Exclusion)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mencegah dua solenoid berlawanan (misal 1M1 maju dan 1M2 mundur) aktif bersamaan pada katup 5/2 bistabil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah dua solenoid berlawanan (misal 1M1 maju dan 1M2 mundur) aktif bersamaan pada katup 5/2 bistabil.</p>
@@ -538,7 +538,7 @@
   <h4>Kesalahan umum</h4><p>Melupakan kontak NC silang pada dua arah gerak yang bisa dipicu secara manual bersamaan.</p>
   </details>
   <details>
-  <summary><h3>8.3 Interlock Berbasis Posisi untuk Gerak Bersyarat</h3></summary>
+  <summary><h3>C. Interlock Berbasis Posisi untuk Gerak Bersyarat</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengunci pergerakan satu silinder sampai silinder lain berada di posisi aman yang terdeteksi sensor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengunci pergerakan satu silinder sampai silinder lain berada di posisi aman yang terdeteksi sensor.</p>
@@ -551,7 +551,7 @@
   <h4>Kesalahan umum</h4><p>Menghilangkan syarat sensor posisi dari cabang interlock demi mempercepat laju siklus secara berisiko.</p>
   </details>
   <details>
-  <summary><h3>8.4 Memilih Ukuran Penampang Kabel dan Kode Warna Kawat</h3></summary>
+  <summary><h3>D. Memilih Ukuran Penampang Kabel dan Kode Warna Kawat</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menetapkan luas penampang tembaga berdasarkan arus beban dan konvensi warna kabel kontrol 24 VDC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan luas penampang tembaga berdasarkan arus beban dan konvensi warna kabel kontrol 24 VDC.</p>
@@ -564,7 +564,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan kawat tipis 0,25 mm^2 untuk jarak 20 m sehingga tegangan di ujung koil jatuh di bawah ambang tarik.</p>
   </details>
   <details>
-  <summary><h3>8.5 Pengaturan Cable Duct, Grounding Pelindung, dan Pemisahan EMI</h3></summary>
+  <summary><h3>E. Pengaturan Cable Duct, Grounding Pelindung, dan Pemisahan EMI</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjaga kestabilan sinyal sensor dari induksi motor AC dengan memisahkan rute kabel daya dan sinyal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjaga kestabilan sinyal sensor dari induksi motor AC dengan memisahkan rute kabel daya dan sinyal.</p>
@@ -582,7 +582,7 @@
 <summary><h2>Bab 9: Rangkaian Dasar Kontrol Silinder Tunggal dan Ganda</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menyusun diagram elektro-pneumatik dasar untuk menggerakkan silinder kerja tunggal dan ganda dengan tombol maupun sensor.</p>
   <details>
-  <summary><h3>9.1 Kontrol Langsung Silinder Kerja Tunggal (3/2 Solenoid)</h3></summary>
+  <summary><h3>A. Kontrol Langsung Silinder Kerja Tunggal (3/2 Solenoid)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghubungkan satu tombol NO secara langsung ke koil solenoid katup 3/2 NC kembali pegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan satu tombol NO secara langsung ke koil solenoid katup 3/2 NC kembali pegas.</p>
@@ -595,7 +595,7 @@
   <h4>Kesalahan umum</h4><p>Memakai katup 3/2 bistabil padahal silinder harus otomatis kembali saat tombol dilepas.</p>
   </details>
   <details>
-  <summary><h3>9.2 Kontrol Tak Langsung Silinder Kerja Ganda (5/2 Monostabil)</h3></summary>
+  <summary><h3>B. Kontrol Tak Langsung Silinder Kerja Ganda (5/2 Monostabil)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengendalikan katup 5/2 pegas kembali memakai relay bantu dan pengunci self-holding.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengendalikan katup 5/2 pegas kembali memakai relay bantu dan pengunci self-holding.</p>
@@ -608,7 +608,7 @@
   <h4>Kesalahan umum</h4><p>Menghubungkan tombol Start sesaat langsung ke koil 5/2 monostabil sehingga silinder hanya menyentak sedikit lalu balik.</p>
   </details>
   <details>
-  <summary><h3>9.3 Kontrol Silinder Kerja Ganda dengan Katup 5/2 Bistabil</h3></summary>
+  <summary><h3>C. Kontrol Silinder Kerja Ganda dengan Katup 5/2 Bistabil</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan dua koil (1M1 maju dan 1M2 mundur) untuk menghasilkan gerakan bolak-balik sekali tekan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan dua koil (1M1 maju dan 1M2 mundur) untuk menghasilkan gerakan bolak-balik sekali tekan.</p>
@@ -621,7 +621,7 @@
   <h4>Kesalahan umum</h4><p>Menekan tombol Start terus-menerus sementara silinder telah mencapai 1S2 sehingga kedua koil aktif bersamaan.</p>
   </details>
   <details>
-  <summary><h3>9.4 Penghentian Tengah Langkah Menggunakan Katup 5/3</h3></summary>
+  <summary><h3>D. Penghentian Tengah Langkah Menggunakan Katup 5/3</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Merancang rangkaian tombol tiga posisi (Maju, Berhenti Tengah, Mundur) dengan katup 5/3 closed center.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang rangkaian tombol tiga posisi (Maju, Berhenti Tengah, Mundur) dengan katup 5/3 closed center.</p>
@@ -634,7 +634,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan pengunci latching pada tombol Maju dan Mundur katup 5/3 tanpa proteksi batas ujung.</p>
   </details>
   <details>
-  <summary><h3>9.5 Menambahkan Jeda Waktu di Ujung Langkah (Dwell Control)</h3></summary>
+  <summary><h3>E. Menambahkan Jeda Waktu di Ujung Langkah (Dwell Control)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengombinasikan sensor ujung depan 1S2 dengan timer ON-delay untuk menahan langkah tekan selama beberapa detik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengombinasikan sensor ujung depan 1S2 dengan timer ON-delay untuk menahan langkah tekan selama beberapa detik.</p>
@@ -652,7 +652,7 @@
 <summary><h2>Bab 10: Urutan Elektro-Pneumatik: A+ B+ A− B− dengan Sensor</h2></summary>
 <p><strong>Catatan:</strong> Bab ini merakit sistem sekuensial otomatis dua silinder menggunakan umpan balik sensor magnet dan logika relay.</p>
   <details>
-  <summary><h3>10.1 Pemetaan Tabel Langkah dan Kondisi Sensor</h3></summary>
+  <summary><h3>A. Pemetaan Tabel Langkah dan Kondisi Sensor</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun tabel keadaan posisi silinder dan sensor aktif pada setiap tahapan urutan A+ B+ A− B−.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun tabel keadaan posisi silinder dan sensor aktif pada setiap tahapan urutan A+ B+ A− B−.</p>
@@ -665,7 +665,7 @@
   <h4>Kesalahan umum</h4><p>Langsung menyambung kabel tanpa membuat tabel transisi dan pemeriksaan tabrakan mekanis.</p>
   </details>
   <details>
-  <summary><h3>10.2 Implementasi Langsung Tanpa Memori Relay (Bistabil)</h3></summary>
+  <summary><h3>B. Implementasi Langsung Tanpa Memori Relay (Bistabil)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghubungkan sinyal sensor langsung ke koil solenoid katup 5/2 bistabil pada siklus A+ B+ A− B−.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan sinyal sensor langsung ke koil solenoid katup 5/2 bistabil pada siklus A+ B+ A− B−.</p>
@@ -678,7 +678,7 @@
   <h4>Kesalahan umum</h4><p>Membiarkan 1S1 terhubung terus ke 2M2 saat awal start sehingga menekan 2M1 pada langkah berikutnya terhalang.</p>
   </details>
   <details>
-  <summary><h3>10.3 Penambahan Selektor Mode Tunggal vs Otomatis Kontinu</h3></summary>
+  <summary><h3>C. Penambahan Selektor Mode Tunggal vs Otomatis Kontinu</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengintegrasikan sakelar pemilih mode dan relay jalan agar siklus dapat dihentikan bersih di akhir putaran.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengintegrasikan sakelar pemilih mode dan relay jalan agar siklus dapat dihentikan bersih di akhir putaran.</p>
@@ -691,7 +691,7 @@
   <h4>Kesalahan umum</h4><p>Memasang tombol Stop langsung memutus tegangan seluruh sensor sehingga silinder berhenti menggantung di tengah benda.</p>
   </details>
   <details>
-  <summary><h3>10.4 Pengawatan Indikator Status Langkah dan Reset Awal</h3></summary>
+  <summary><h3>D. Pengawatan Indikator Status Langkah dan Reset Awal</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menambahkan lampu indikator posisi pangkal dan tombol inisialisasi (Home) sebelum mesin boleh start.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menambahkan lampu indikator posisi pangkal dan tombol inisialisasi (Home) sebelum mesin boleh start.</p>
@@ -704,7 +704,7 @@
   <h4>Kesalahan umum</h4><p>Menjalankan siklus otomatis tanpa memeriksa apakah lampu atau sensor Ready sudah benar-benar aktif.</p>
   </details>
   <details>
-  <summary><h3>10.5 Menghindari Efek Sinyal Palsu di Posisi Awal</h3></summary>
+  <summary><h3>E. Menghindari Efek Sinyal Palsu di Posisi Awal</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memutus jalur awal pemicu 2M2 dengan kontak NC atau syarat langkah agar saat power ON tidak terjadi konflik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memutus jalur awal pemicu 2M2 dengan kontak NC atau syarat langkah agar saat power ON tidak terjadi konflik.</p>
@@ -722,7 +722,7 @@
 <summary><h2>Bab 11: Rangkaian Kaskade Elektrik dan Pengendalian Multi-Silinder</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menyajikan metode pembagian grup menggunakan relay bantu untuk mengatasi tabrakan sinyal pada urutan elektro-pneumatik kompleks.</p>
   <details>
-  <summary><h3>11.1 Pembagian Urutan Elektro-Pneumatik ke dalam Grup</h3></summary>
+  <summary><h3>A. Pembagian Urutan Elektro-Pneumatik ke dalam Grup</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengelompokkan langkah kerja sehingga tidak ada satu huruf silinder pun muncul dua kali dalam grup yang sama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengelompokkan langkah kerja sehingga tidak ada satu huruf silinder pun muncul dua kali dalam grup yang sama.</p>
@@ -735,7 +735,7 @@
   <h4>Kesalahan umum</h4><p>Menempatkan A+ dan A− di grup relay yang sama sehingga sinyal tetap saling bertabrakan.</p>
   </details>
   <details>
-  <summary><h3>11.2 Rangkaian Kaskade Elektrik 2 Grup</h3></summary>
+  <summary><h3>B. Rangkaian Kaskade Elektrik 2 Grup</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan satu relay latching dominan-Reset untuk membagi rel kendali menjadi Bus I dan Bus II.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan satu relay latching dominan-Reset untuk membagi rel kendali menjadi Bus I dan Bus II.</p>
@@ -748,7 +748,7 @@
   <h4>Kesalahan umum</h4><p>Menghubungkan kedua koil solenoid arah berlawanan ke satu bus yang sama tanpa kontak K1.</p>
   </details>
   <details>
-  <summary><h3>11.3 Rangkaian Kaskade Elektrik 3 Grup</h3></summary>
+  <summary><h3>C. Rangkaian Kaskade Elektrik 3 Grup</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Merangkai dua relay pengunci berurutan untuk membentuk tiga jalur tegangan terpisah tanpa drop tekanan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkai dua relay pengunci berurutan untuk membentuk tiga jalur tegangan terpisah tanpa drop tekanan.</p>
@@ -761,7 +761,7 @@
   <h4>Kesalahan umum</h4><p>Memakai relay dengan rating kontak terlalu kecil sehingga melengkung saat menanggung beberapa koil solenoid sekaligus.</p>
   </details>
   <details>
-  <summary><h3>11.4 Metode Rantai Langkah (Step-Chain / Sequencer Relay)</h3></summary>
+  <summary><h3>D. Metode Rantai Langkah (Step-Chain / Sequencer Relay)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Merancang rangkaian satu relay per langkah untuk kemudahan modifikasi dan pelacakan gangguan lewat lampu LED relay.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang rangkaian satu relay per langkah untuk kemudahan modifikasi dan pelacakan gangguan lewat lampu LED relay.</p>
@@ -774,7 +774,7 @@
   <h4>Kesalahan umum</h4><p>Melupakan pemutus langkah berikutnya (NOT K_(i+1)) sehingga seluruh relay menyala bersamaan sampai ujung siklus.</p>
   </details>
   <details>
-  <summary><h3>11.5 Integrasi Pengulangan Langkah (A+ B+ A− B+ A− B−)</h3></summary>
+  <summary><h3>E. Integrasi Pengulangan Langkah (A+ B+ A− B+ A− B−)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menangani gerakan silinder yang mengulang langkahnya dua kali dalam satu siklus produksi menggunakan relay memori.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menangani gerakan silinder yang mengulang langkahnya dua kali dalam satu siklus produksi menggunakan relay memori.</p>
@@ -787,7 +787,7 @@
   <h4>Kesalahan umum</h4><p>Menghubungkan satu sensor batas langsung ke dua cabang koil berbeda tanpa gerbang relay langkah.</p>
   </details>
   <details>
-  <summary><h3>11.6 Kontrol Multi-Silinder dengan Timer Transisi</h3></summary>
+  <summary><h3>F. Kontrol Multi-Silinder dengan Timer Transisi</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyisipkan waktu tunda jeda proses di antara dua langkah kerja dalam rangkaian step-chain.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyisipkan waktu tunda jeda proses di antara dua langkah kerja dalam rangkaian step-chain.</p>
@@ -805,7 +805,7 @@
 <summary><h2>Bab 12: Antarmuka Sinyal ke PLC dan Pemetaan I/O Dasar</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membahas penyambungan fisik sensor proximity dan solenoid elektro-pneumatik menuju modul input dan output PLC.</p>
   <details>
-  <summary><h3>12.1 Arsitektur Modul Digital Input (DI) dan Digital Output (DO)</h3></summary>
+  <summary><h3>A. Arsitektur Modul Digital Input (DI) dan Digital Output (DO)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami peran isolasi optocoupler di dalam modul PLC dalam melindungi prosesor dari lonjakan tegangan lapangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami peran isolasi optocoupler di dalam modul PLC dalam melindungi prosesor dari lonjakan tegangan lapangan.</p>
@@ -818,7 +818,7 @@
   <h4>Kesalahan umum</h4><p>Melupakan koneksi terminal common (COM / M) pada kartu input atau output PLC.</p>
   </details>
   <details>
-  <summary><h3>12.2 Kesesuaian Sensor PNP/NPN terhadap Mode Sink/Source PLC</h3></summary>
+  <summary><h3>B. Kesesuaian Sensor PNP/NPN terhadap Mode Sink/Source PLC</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memastikan polaritas terminal common modul DI PLC selaras dengan tipe sensor di lapangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan polaritas terminal common modul DI PLC selaras dengan tipe sensor di lapangan.</p>
@@ -831,7 +831,7 @@
   <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan polaritas common per grup kanal pada kartu PLC campuran.</p>
   </details>
   <details>
-  <summary><h3>12.3 Output PLC Tipe Relay vs Transistor (DC)</h3></summary>
+  <summary><h3>C. Output PLC Tipe Relay vs Transistor (DC)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih jenis kartu DO yang tepat berdasarkan kecepatan switching, jenis beban AC/DC, dan umur pakai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih jenis kartu DO yang tepat berdasarkan kecepatan switching, jenis beban AC/DC, dan umur pakai.</p>
@@ -844,7 +844,7 @@
   <h4>Kesalahan umum</h4><p>Memakai DO transistor DC untuk menyalakan langsung koil solenoid 220 VAC.</p>
   </details>
   <details>
-  <summary><h3>12.4 Pemetaan Alamat I/O (I/O Allocation Table)</h3></summary>
+  <summary><h3>D. Pemetaan Alamat I/O (I/O Allocation Table)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun tabel daftar alokasi alamat input/output sebelum proses pengawatan dan pemrograman dimulai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun tabel daftar alokasi alamat input/output sebelum proses pengawatan dan pemrograman dimulai.</p>
@@ -857,7 +857,7 @@
   <h4>Kesalahan umum</h4><p>Menghubungkan kabel terlebih dahulu lalu membuat pemetaan alamat setelah mesin selesai dirakit.</p>
   </details>
   <details>
-  <summary><h3>12.5 Prosedur Uji I/O (I/O Check) Sebelum Pengoperasian</h3></summary>
+  <summary><h3>E. Prosedur Uji I/O (I/O Check) Sebelum Pengoperasian</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memverifikasi setiap sinyal sensor dan solenoid secara individual sebelum logika program diaktifkan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi setiap sinyal sensor dan solenoid secara individual sebelum logika program diaktifkan.</p>
@@ -875,7 +875,7 @@
 <summary><h2>Bab 13: Safety Interlock Dasar: Two-Hand dan Guard Interlock</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengulas pengantar rangkaian pengaman elektro-pneumatik untuk kontrol dua tangan dan sakelar pelindung pintu.</p>
   <details>
-  <summary><h3>13.1 Prinsip Dasar Two-Hand Control Elektrik</h3></summary>
+  <summary><h3>A. Prinsip Dasar Two-Hand Control Elektrik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan syarat pengamanan kedua tombol serentak dalam batas 0,5 s menggunakan relay pengaman khusus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan syarat pengamanan kedua tombol serentak dalam batas 0,5 s menggunakan relay pengaman khusus.</p>
@@ -888,7 +888,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan dua tombol NO seri biasa di program PLC standar sebagai pengganti sistem kontrol dua tangan.</p>
   </details>
   <details>
-  <summary><h3>13.2 Guard/Door Interlock Switch Mekanis dan Magnetik</h3></summary>
+  <summary><h3>B. Guard/Door Interlock Switch Mekanis dan Magnetik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghubungkan sakelar pengaman pintu untuk memutus daya solenoid katup saat pelindung mesin dibuka.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan sakelar pengaman pintu untuk memutus daya solenoid katup saat pelindung mesin dibuka.</p>
@@ -901,7 +901,7 @@
   <h4>Kesalahan umum</h4><p>Hanya memasang limit switch biasa tanpa kontak positive-opening pada pintu pelindung berbahaya.</p>
   </details>
   <details>
-  <summary><h3>13.3 Konsep Katup Dump Elektro-Pneumatik saat Stop Darurat</h3></summary>
+  <summary><h3>C. Konsep Katup Dump Elektro-Pneumatik saat Stop Darurat</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memutus suplai udara dan membuang tekanan terperangkap segera ketika rangkaian E-stop diaktifkan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memutus suplai udara dan membuang tekanan terperangkap segera ketika rangkaian E-stop diaktifkan.</p>
@@ -914,7 +914,7 @@
   <h4>Kesalahan umum</h4><p>Memakai katup dump tipe NO sehingga saat kabel E-stop putus, tekanan udara tetap terhubung.</p>
   </details>
   <details>
-  <summary><h3>13.4 Prinsip Positif-Guided Contacts pada Relay Keselamatan</h3></summary>
+  <summary><h3>D. Prinsip Positif-Guided Contacts pada Relay Keselamatan</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengetahui alasan kontak NO dan NC pada relay pengaman terhubung secara mekanis kaku.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengetahui alasan kontak NO dan NC pada relay pengaman terhubung secara mekanis kaku.</p>
@@ -927,7 +927,7 @@
   <h4>Kesalahan umum</h4><p>Mengganti relay keselamatan rusak di panel dengan relay soket standar demi menghemat biaya.</p>
   </details>
   <details>
-  <summary><h3>13.5 Batasan Program PLC Standar vs Rangkaian Hardwired</h3></summary>
+  <summary><h3>E. Batasan Program PLC Standar vs Rangkaian Hardwired</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan fungsi logika produksi yang boleh di PLC dari fungsi penghentian darurat yang wajib terisolasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan fungsi logika produksi yang boleh di PLC dari fungsi penghentian darurat yang wajib terisolasi.</p>
@@ -945,7 +945,7 @@
 <summary><h2>Bab 14: Integrasi Sensor Tekanan dan Sakelar Vakum Elektrik</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengulas pembacaan kondisi tekanan udara dan vakum sebagai syarat listrik dalam rangkaian otomatis.</p>
   <details>
-  <summary><h3>14.1 Sakelar Tekanan (Pressure Switch) Mekanis vs Elektronik</h3></summary>
+  <summary><h3>A. Sakelar Tekanan (Pressure Switch) Mekanis vs Elektronik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih sakelar tekanan untuk memberi izin start hanya saat tekanan suplai sudah mencapai ambang kerja aman.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih sakelar tekanan untuk memberi izin start hanya saat tekanan suplai sudah mencapai ambang kerja aman.</p>
@@ -958,7 +958,7 @@
   <h4>Kesalahan umum</h4><p>Membiarkan mesin terus memproduksi dengan tekanan jatuh yang membuat silinder gagal menjepit sempurna.</p>
   </details>
   <details>
-  <summary><h3>14.2 Pemakaian Sakelar Vakum pada Aplikasi Pick-and-Place</h3></summary>
+  <summary><h3>B. Pemakaian Sakelar Vakum pada Aplikasi Pick-and-Place</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan konfirmasi hisap vakum (vacuum switch) sebelum lengan pemindah mulai mengangkat beban.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan konfirmasi hisap vakum (vacuum switch) sebelum lengan pemindah mulai mengangkat beban.</p>
@@ -971,20 +971,20 @@
   <h4>Kesalahan umum</h4><p>Memakai timer tunda tetap 0,5 s tanpa vacuum switch sehingga barang sering jatuh saat cup aus.</p>
   </details>
   <details>
-  <summary><h3>14.3 Penyetelan Histeresis dan Window Comparator</h3></summary>
+  <summary><h3>C. Penyetelan Histeresis dan Window Comparator</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mencegah sinyal berkedip cepat (chattering) saat tekanan berada di sekitar titik ambang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah sinyal berkedip cepat (chattering) saat tekanan berada di sekitar titik ambang.</p>
   <h4>Poin bahasan</h4><p>Sensor tekanan digital menyediakan pengaturan histeresis (selisih titik nyala dan mati) maupun mode jendela (window mode) yang aktif hanya bila tekanan berada di antara batas bawah dan batas atas.</p>
   <h4>Definisi &amp; notasi</h4><p>Histeresis H = |p_ON - p_OFF| menstabilkan sinyal dari getaran gelombang tekanan saat katup berpindah (Prede &amp; Scholz, 2002).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Window mode aktif bila p_low &lt;= p_aktual &lt;= p_high.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Window mode aktif bila p_low ≤ p_aktual ≤ p_high.</p>
   <h4>Contoh &amp; latihan</h4><p>Penjepit plastik tipis membutuhkan tekanan dalam jendela 3,0–3,5 bar; di bawah 3,0 bar barang lepas, di atas 3,5 bar barang retak. Latihan: tentukan rentang histeresis aman untuk menjaga suplai 6,0 bar agar tidak sering berkedip.</p>
   <h4>Batas Cakupan</h4><p>Konfigurasi dasar sakelar tekanan digital.</p>
   <h4>Keterkaitan</h4><p>Mendukung stabilitas logika relay dan input PLC.</p>
   <h4>Kesalahan umum</h4><p>Memasang sakelar tekanan terlalu dekat dengan port buang katup yang tekanannya berdenyut keras.</p>
   </details>
   <details>
-  <summary><h3>14.4 Integrasi Pengaman Tekanan Rendah pada Rangkaian Start</h3></summary>
+  <summary><h3>D. Integrasi Pengaman Tekanan Rendah pada Rangkaian Start</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun kabel interlock tekanan agar mesin menolak start apabila keran suplai udara masih tertutup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun kabel interlock tekanan agar mesin menolak start apabila keran suplai udara masih tertutup.</p>
@@ -997,7 +997,7 @@
   <h4>Kesalahan umum</h4><p>Menaruh kontak pressure switch hanya di lampu indikator tanpa memutus jalur kontrol siklus.</p>
   </details>
   <details>
-  <summary><h3>14.5 Pengenalan Transduser Tekanan Analog (4–20 mA / 0–10 V)</h3></summary>
+  <summary><h3>E. Pengenalan Transduser Tekanan Analog (4–20 mA / 0–10 V)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali sinyal analog kontinu untuk pemantauan tren tekanan dan deteksi dini kebocoran lewat PLC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali sinyal analog kontinu untuk pemantauan tren tekanan dan deteksi dini kebocoran lewat PLC.</p>
@@ -1015,7 +1015,7 @@
 <summary><h2>Bab 15: Studi Kasus Terpadu: Stasiun Pemilah dan Pengepres Otomatis</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menggabungkan sensor, relay, timer, dan katup solenoid ke dalam satu rancangan stasiun kerja elektro-pneumatik utuh.</p>
   <details>
-  <summary><h3>15.1 Spesifikasi Proses dan Tata Letak Aktuator</h3></summary>
+  <summary><h3>A. Spesifikasi Proses dan Tata Letak Aktuator</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Merumuskan alur kerja benda masuk, deteksi logam vs non-logam, penjepitan, dan pembuangan otomatis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan alur kerja benda masuk, deteksi logam vs non-logam, penjepitan, dan pembuangan otomatis.</p>
@@ -1028,7 +1028,7 @@
   <h4>Kesalahan umum</h4><p>Langsung menggambar kabel sebelum memastikan ruang langkah silinder A dan B bebas bertabrakan.</p>
   </details>
   <details>
-  <summary><h3>15.2 Pemilihan Sensor dan Katup Berdasarkan Fungsi</h3></summary>
+  <summary><h3>B. Pemilihan Sensor dan Katup Berdasarkan Fungsi</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun daftar komponen (BOM) meliputi sensor induktif, reed switch, dan katup 5/2 solenoid.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun daftar komponen (BOM) meliputi sensor induktif, reed switch, dan katup 5/2 solenoid.</p>
@@ -1041,7 +1041,7 @@
   <h4>Kesalahan umum</h4><p>Memakai sensor induktif S_n = 2 mm untuk mendeteksi benda aluminium pada jarak celah 2 mm.</p>
   </details>
   <details>
-  <summary><h3>15.3 Diagram Tangga Lengkap dengan Timer dan Interlock</h3></summary>
+  <summary><h3>C. Diagram Tangga Lengkap dengan Timer dan Interlock</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Merancang rangkaian kontrol step-chain lengkap beserta timer tahan tekan 1,2 s dan lampu status.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang rangkaian kontrol step-chain lengkap beserta timer tahan tekan 1,2 s dan lampu status.</p>
@@ -1054,7 +1054,7 @@
   <h4>Kesalahan umum</h4><p>Melupakan proteksi pintu terbuka sehingga mesin tetap mengepres saat operator memperbaiki rel.</p>
   </details>
   <details>
-  <summary><h3>15.4 Tata Letak Panel Kontrol dan Perhitungan Catu Daya</h3></summary>
+  <summary><h3>D. Tata Letak Panel Kontrol dan Perhitungan Catu Daya</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan kapasitas SMPS 24 VDC, ukuran rel DIN, dan pemisahan terminal tegangan daya serta sensor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kapasitas SMPS 24 VDC, ukuran rel DIN, dan pemisahan terminal tegangan daya serta sensor.</p>
@@ -1067,7 +1067,7 @@
   <h4>Kesalahan umum</h4><p>Menjejali boks panel sempit tanpa menyisakan ruang ventilasi bagi catu daya SMPS.</p>
   </details>
   <details>
-  <summary><h3>15.5 Simulasi Alur Sinyal dan Pengujian Beban Bertahap</h3></summary>
+  <summary><h3>E. Simulasi Alur Sinyal dan Pengujian Beban Bertahap</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memverifikasi skenario gagal (benda macet, tekanan turun, pintu dibuka) sebelum serah terima mesin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi skenario gagal (benda macet, tekanan turun, pintu dibuka) sebelum serah terima mesin.</p>
@@ -1080,7 +1080,7 @@
   <h4>Kesalahan umum</h4><p>Menyatakan stasiun selesai hanya setelah satu kali percobaan normal berhasil.</p>
   </details>
   <details>
-  <summary><h3>15.6 Analisis Optimasi Waktu Siklus Stasiun</h3></summary>
+  <summary><h3>F. Analisis Optimasi Waktu Siklus Stasiun</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengidentifikasi langkah mana yang membatasi throughput dan cara mempercepat tanpa mengorbankan keselamatan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi langkah mana yang membatasi throughput dan cara mempercepat tanpa mengorbankan keselamatan.</p>
@@ -1098,7 +1098,7 @@
 <summary><h2>Bab 16: Instalasi, Grounding, dan Persiapan Commissioning Elektro-Pneumatik</h2></summary>
 <p><strong>Catatan:</strong> Bab ini merangkum praktik pemasangan fisik kabel, sensor, dan pemeriksaan awal sebelum sistem dijalankan penuh.</p>
   <details>
-  <summary><h3>16.1 Pemasangan Kabel Drag Chain untuk Bagian Bergerak</h3></summary>
+  <summary><h3>A. Pemasangan Kabel Drag Chain untuk Bagian Bergerak</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih kabel fleksibel dan radius tekuk yang tepat bagi sensor pada lengan atau carriage yang terus bergerak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih kabel fleksibel dan radius tekuk yang tepat bagi sensor pada lengan atau carriage yang terus bergerak.</p>
@@ -1111,7 +1111,7 @@
   <h4>Kesalahan umum</h4><p>Mengikat erat kabel dengan cable tie di dalam lengkungan drag chain sehingga tidak bisa menekuk bebas.</p>
   </details>
   <details>
-  <summary><h3>16.2 Pemeriksaan Kontinuitas dan Tahanan Isolasi Awal</h3></summary>
+  <summary><h3>B. Pemeriksaan Kontinuitas dan Tahanan Isolasi Awal</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan multimeter sebelum listrik dinyalakan untuk mendeteksi hubung singkat atau salah sambung polaritas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan multimeter sebelum listrik dinyalakan untuk mendeteksi hubung singkat atau salah sambung polaritas.</p>
@@ -1124,7 +1124,7 @@
   <h4>Kesalahan umum</h4><p>Langsung menyalakan daya panel baru sambil berharap proteksi MCB selalu cukup cepat menyelamatkan PLC.</p>
   </details>
   <details>
-  <summary><h3>16.3 Penyetelan Posisi Sensor di Bawah Tekanan Kerja</h3></summary>
+  <summary><h3>C. Penyetelan Posisi Sensor di Bawah Tekanan Kerja</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memverifikasi titik aktif sensor posisi saat silinder benar-benar menyentuh ujung langkah mekanisnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi titik aktif sensor posisi saat silinder benar-benar menyentuh ujung langkah mekanisnya.</p>
@@ -1137,7 +1137,7 @@
   <h4>Kesalahan umum</h4><p>Mengandalkan kedipan LED sejenak saat tes manual lambat sebagai tanda aman operasi cepat.</p>
   </details>
   <details>
-  <summary><h3>16.4 Proteksi Lingkungan: Debu, Cipratan Air, dan Getaran</h3></summary>
+  <summary><h3>D. Proteksi Lingkungan: Debu, Cipratan Air, dan Getaran</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyesuaikan gland kabel, klem M12, dan kelas IP kotak panel terhadap kondisi ruang produksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyesuaikan gland kabel, klem M12, dan kelas IP kotak panel terhadap kondisi ruang produksi.</p>
@@ -1150,7 +1150,7 @@
   <h4>Kesalahan umum</h4><p>Memasukkan kabel dari sisi atas kotak panel tanpa gland kedap air di lingkungan lembap.</p>
   </details>
   <details>
-  <summary><h3>16.5 Daftar Periksa Serah Terima Panel Elektro-Pneumatik</h3></summary>
+  <summary><h3>E. Daftar Periksa Serah Terima Panel Elektro-Pneumatik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyiapkan berkas dokumentasi lengkap agar tim pemeliharaan mudah merawat mesin di masa depan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyiapkan berkas dokumentasi lengkap agar tim pemeliharaan mudah merawat mesin di masa depan.</p>
@@ -1168,7 +1168,7 @@
 <summary><h2>Bab 17: Diagnosis Terstruktur Rangkaian Elektro-Pneumatik</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengajarkan pemisahan cepat antara kerusakan listrik, sensor, koil solenoid, atau mekanis pneumatik.</p>
   <details>
-  <summary><h3>17.1 Aturan Emas Pemisahan Domain: Listrik vs Pneumatik</h3></summary>
+  <summary><h3>A. Aturan Emas Pemisahan Domain: Listrik vs Pneumatik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan tombol manual override dan LED konektor solenoid untuk membelah area pencarian masalah menjadi dua.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan tombol manual override dan LED konektor solenoid untuk membelah area pencarian masalah menjadi dua.</p>
@@ -1181,7 +1181,7 @@
   <h4>Kesalahan umum</h4><p>Membongkar silinder atau katup saat masalah sebenarnya hanya kabel sensor yang terputus.</p>
   </details>
   <details>
-  <summary><h3>17.2 Pemeriksaan Tegangan Multimeter dan Drop Tegangan</h3></summary>
+  <summary><h3>B. Pemeriksaan Tegangan Multimeter dan Drop Tegangan</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengukur tegangan suplai 24 VDC di terminal sensor dan solenoid saat beban aktif untuk mendeteksi sambungan longgar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur tegangan suplai 24 VDC di terminal sensor dan solenoid saat beban aktif untuk mendeteksi sambungan longgar.</p>
@@ -1194,7 +1194,7 @@
   <h4>Kesalahan umum</h4><p>Mengukur tegangan hanya pada terminal keluar SMPS tanpa memeriksa terminal langsung di ujung solenoid.</p>
   </details>
   <details>
-  <summary><h3>17.3 Diagnostik Kerusakan Sensor Proximity dan Reed Switch</h3></summary>
+  <summary><h3>C. Diagnostik Kerusakan Sensor Proximity dan Reed Switch</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan sensor mati, posisi magnet bergeser, dan kabel putus di dalam isolasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan sensor mati, posisi magnet bergeser, dan kabel putus di dalam isolasi.</p>
@@ -1207,7 +1207,7 @@
   <h4>Kesalahan umum</h4><p>Langsung mengganti sensor mahal tanpa memeriksa apakah braket penahan logam hanya bergeser 2 mm.</p>
   </details>
   <details>
-  <summary><h3>17.4 Diagnosis Koil Solenoid Terbakar, Macet, dan Dengung AC</h3></summary>
+  <summary><h3>D. Diagnosis Koil Solenoid Terbakar, Macet, dan Dengung AC</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengukur tahanan kumparan (Ohm) guna memastikan koil putus, hubung singkat, atau sehat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur tahanan kumparan (Ohm) guna memastikan koil putus, hubung singkat, atau sehat.</p>
@@ -1220,7 +1220,7 @@
   <h4>Kesalahan umum</h4><p>Mengukur resistansi koil ketika tegangan 24 VDC masih tersambung sehingga merusak multimeter.</p>
   </details>
   <details>
-  <summary><h3>17.5 Diagnosis Gangguan Intermiten dan Interferensi EMI</h3></summary>
+  <summary><h3>E. Diagnosis Gangguan Intermiten dan Interferensi EMI</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Melacak kesalahan acak yang muncul hanya sesekali akibat kabel goyang, baut kendor, atau lonjakan induktif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melacak kesalahan acak yang muncul hanya sesekali akibat kabel goyang, baut kendor, atau lonjakan induktif.</p>
@@ -1238,7 +1238,7 @@
 <summary><h2>Bab 18: Pemeliharaan Preventif Sistem Elektro-Pneumatik</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menyusun jadwal perawatan berkala agar komponen listrik, sensor, dan katup tetap awet serta bebas henti mendadak.</p>
   <details>
-  <summary><h3>18.1 Pemeriksaan Visual dan Termal Panel Kendali</h3></summary>
+  <summary><h3>A. Pemeriksaan Visual dan Termal Panel Kendali</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mendeteksi panas berlebih pada catu daya, relay, dan konektor solenoid sebelum memicu kerusakan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendeteksi panas berlebih pada catu daya, relay, dan konektor solenoid sebelum memicu kerusakan.</p>
@@ -1251,7 +1251,7 @@
   <h4>Kesalahan umum</h4><p>Membiarkan pintu boks panel terbuka terus-menerus selama shift produksi untuk &#x27;mendinginkan&#x27; komponen.</p>
   </details>
   <details>
-  <summary><h3>18.2 Verifikasi Berkala Fungsi Safety Interlock dan E-Stop</h3></summary>
+  <summary><h3>B. Verifikasi Berkala Fungsi Safety Interlock dan E-Stop</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menguji tombol berhenti darurat dan sakelar pintu secara terjadwal untuk memastikan perlindungan tetap bekerja.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguji tombol berhenti darurat dan sakelar pintu secara terjadwal untuk memastikan perlindungan tetap bekerja.</p>
@@ -1264,7 +1264,7 @@
   <h4>Kesalahan umum</h4><p>Tidak pernah menguji tombol E-stop selama bertahun-tahun karena takut mengganggu target produksi.</p>
   </details>
   <details>
-  <summary><h3>18.3 Pengelolaan Suku Cadang Kritis Elektro-Pneumatik</h3></summary>
+  <summary><h3>C. Pengelolaan Suku Cadang Kritis Elektro-Pneumatik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun daftar suku cadang cepat aus agar perbaikan kerusakan dapat selesai dalam satu shift.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun daftar suku cadang cepat aus agar perbaikan kerusakan dapat selesai dalam satu shift.</p>
@@ -1277,7 +1277,7 @@
   <h4>Kesalahan umum</h4><p>Hanya memesan sensor proximity tipe khusus saat mesin sudah terlanjur berhenti beroperasi.</p>
   </details>
   <details>
-  <summary><h3>18.4 Pencatatan Riwayat Gangguan (Logbook Pemeliharaan)</h3></summary>
+  <summary><h3>D. Pencatatan Riwayat Gangguan (Logbook Pemeliharaan)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis pola kegagalan berulang memakai catatan tanggal, gejala, akar masalah, dan tindakan koreksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis pola kegagalan berulang memakai catatan tanggal, gejala, akar masalah, dan tindakan koreksi.</p>
@@ -1290,7 +1290,7 @@
   <h4>Kesalahan umum</h4><p>Membuang tiket kerusakan tanpa mencatat apakah akar penyebabnya benar-benar selesai.</p>
   </details>
   <details>
-  <summary><h3>18.5 Kalibrasi dan Verifikasi Ulang Sensor Tekanan serta Timer</h3></summary>
+  <summary><h3>E. Kalibrasi dan Verifikasi Ulang Sensor Tekanan serta Timer</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memastikan pembacaan angka tekanan digital dan waktu tahan proses tetap sesuai toleransi kualitas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan pembacaan angka tekanan digital dan waktu tahan proses tetap sesuai toleransi kualitas.</p>
@@ -1308,7 +1308,7 @@
 <summary><h2>Bab 19: Efisiensi Energi dan Pengurangan Konsumsi Daya Kontrol</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengulas strategi praktis menghemat energi listrik solenoid dan meminimalkan udara terbuang pada mesin otomatis.</p>
   <details>
-  <summary><h3>19.1 Penghematan Daya Koil dengan Solenoid Berdaya Rendah</h3></summary>
+  <summary><h3>A. Penghematan Daya Koil dengan Solenoid Berdaya Rendah</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih katup pilot-operated modern berdaya 1 W hingga 1,5 W dibanding model lama 4–6 W.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih katup pilot-operated modern berdaya 1 W hingga 1,5 W dibanding model lama 4–6 W.</p>
@@ -1321,20 +1321,20 @@
   <h4>Kesalahan umum</h4><p>Memakai solenoid direct-acting besar padahal versi pilot hemat energi sudah mencukupi.</p>
   </details>
   <details>
-  <summary><h3>19.2 Mematikan Udara Suplai Saat Mode Standby (Auto Shut-Off)</h3></summary>
+  <summary><h3>B. Mematikan Udara Suplai Saat Mode Standby (Auto Shut-Off)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan timer idle di panel untuk menutup katup suplai utama mesin ketika tidak ada produk masuk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan timer idle di panel untuk menutup katup suplai utama mesin ketika tidak ada produk masuk.</p>
   <h4>Poin bahasan</h4><p>Jika mesin otomatis berhenti menunggu pasokan bahan selama 15 menit, kebocoran kecil pada fitting dan katup tetap menguras udara kompresor. Timer idle memutus dump/isolasi valve otomatis setelah batas waktu tanpa aktivitas.</p>
   <h4>Definisi &amp; notasi</h4><p>Pengurangan jam bertekanan (pressurized idle hours) langsung memangkas energi bocor kompresor (Parr, 2011).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Syarat auto-shutoff: t_idle &gt;= 10–15 menit dan semua silinder berada di posisi aman parkir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat auto-shutoff: t_idle ≥ 10–15 menit dan semua silinder berada di posisi aman parkir.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lini dengan jam istirahat dan tunggu bahan 3 jam per hari, pemutusan udara standby memangkas kehilangan bocor harian hampir 15%–20%. Latihan: hal apa yang wajib diperiksa sebelum mematikan udara otomatis pada mesin vertikal?</p>
   <h4>Batas Cakupan</h4><p>Otomasi hemat energi tingkat mesin.</p>
   <h4>Keterkaitan</h4><p>Terhubung dengan fungsi auto dump valve Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Memutus suplai udara otomatis saat mesin masih menjepit benda kerja berbahaya.</p>
   </details>
   <details>
-  <summary><h3>19.3 Sensor Deteksi Aliran Udara dan Kebocoran Cabang</h3></summary>
+  <summary><h3>C. Sensor Deteksi Aliran Udara dan Kebocoran Cabang</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memanfaatkan flow switch elektronik untuk mendeteksi anomali pemakaian udara akibat selang robek.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memanfaatkan flow switch elektronik untuk mendeteksi anomali pemakaian udara akibat selang robek.</p>
@@ -1347,7 +1347,7 @@
   <h4>Kesalahan umum</h4><p>Mengabaikan lonjakan kebocoran selang baru hanya karena kompresor masih sanggup menopangnya.</p>
   </details>
   <details>
-  <summary><h3>19.4 Pemakaian Katup Bistabil vs Monostabil Ditinjau dari Daya</h3></summary>
+  <summary><h3>D. Pemakaian Katup Bistabil vs Monostabil Ditinjau dari Daya</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan pemakaian listrik antara mempertahankan sinyal koil monostabil dengan pulsa sesaat bistabil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan pemakaian listrik antara mempertahankan sinyal koil monostabil dengan pulsa sesaat bistabil.</p>
@@ -1360,7 +1360,7 @@
   <h4>Kesalahan umum</h4><p>Memilih bistabil demi hemat listrik pada aplikasi yang mewajibkan kembali otomatis saat listrik padam.</p>
   </details>
   <details>
-  <summary><h3>19.5 Evaluasi Total Biaya Siklus Hidup (TCO) Sistem Otomasi</h3></summary>
+  <summary><h3>E. Evaluasi Total Biaya Siklus Hidup (TCO) Sistem Otomasi</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari bahwa biaya energi listrik dan udara terkompresi jauh melampaui harga pembelian awal katup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari bahwa biaya energi listrik dan udara terkompresi jauh melampaui harga pembelian awal katup.</p>
@@ -1378,7 +1378,7 @@
 <summary><h2>Bab 20: Ringkasan Integrasi dan Jembatan ke Sistem Otomasi Lanjutan</h2></summary>
 <p><strong>Catatan:</strong> Bab penutup menyatukan batas kompetensi elektro-pneumatik dasar dan memetakan arah lanjutan ke PLC, keselamatan ISO, dan robotika.</p>
   <details>
-  <summary><h3>20.1 Matriks Perbandingan Pneumatik Murni vs Elektro-Pneumatik</h3></summary>
+  <summary><h3>A. Matriks Perbandingan Pneumatik Murni vs Elektro-Pneumatik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan keunggulan waktu respons, fleksibilitas modifikasi, biaya, dan batas penggunaan kedua teknologi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan keunggulan waktu respons, fleksibilitas modifikasi, biaya, dan batas penggunaan kedua teknologi.</p>
@@ -1391,20 +1391,20 @@
   <h4>Kesalahan umum</h4><p>Memasang solenoid non-ATEX biasa di ruangan berisi gas mudah meledak.</p>
   </details>
   <details>
-  <summary><h3>20.2 Kapan Beralih dari Panel Relay ke PLC</h3></summary>
+  <summary><h3>B. Kapan Beralih dari Panel Relay ke PLC</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan ambang kompleksitas jumlah I/O, timer, dan kebutuhan diagnosa untuk transisi ke kontroler PLC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan ambang kompleksitas jumlah I/O, timer, dan kebutuhan diagnosa untuk transisi ke kontroler PLC.</p>
   <h4>Poin bahasan</h4><p>Saat jumlah relay, timer, dan interlock melebihi sekitar 8–10 unit, biaya perakitan kabel dan kesulitan pelacakan gangguan mulai melampaui harga sebuah micro-PLC modern. PLC memungkinkan perubahan urutan lewat laptop tanpa melepas kabel.</p>
   <h4>Definisi &amp; notasi</h4><p>Batas titik impas (crossover point) antara logika relay dan PLC makin turun seiring murahnya micro-PLC (Parr, 2011).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria pindah ke PLC: &gt;= 12 titik I/O, butuh modifikasi urutan rutin, atau perlu komunikasi data/SCADA.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kriteria pindah ke PLC: ≥ 12 titik I/O, butuh modifikasi urutan rutin, atau perlu komunikasi data/SCADA.</p>
   <h4>Contoh &amp; latihan</h4><p>Penambahan satu langkah jeda dan satu penghitung otomatis pada mesin PLC cukup mengubah beberapa baris program tanpa membeli relay timer tambahan atau melubangi panel. Latihan: sebutkan satu kondisi saat panel relay masih lebih praktis daripada PLC.</p>
   <h4>Batas Cakupan</h4><p>Jembatan konseptual menuju rumpun PLC, SCADA, dan Otomasi Pabrik.</p>
   <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Memaksakan merakit 35 relay dan 10 timer fisik di dalam panel besar untuk tugas yang terus berubah.</p>
   </details>
   <details>
-  <summary><h3>20.3 Pengenalan Bus Komunikasi Katup (Valve Island / Fieldbus)</h3></summary>
+  <summary><h3>C. Pengenalan Bus Komunikasi Katup (Valve Island / Fieldbus)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenal blok manifold katup modern yang terhubung ke PLC lewat satu kabel jaringan komunikasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal blok manifold katup modern yang terhubung ke PLC lewat satu kabel jaringan komunikasi.</p>
@@ -1417,7 +1417,7 @@
   <h4>Kesalahan umum</h4><p>Memasang valve island di area tanpa perlindungan IP yang sesuai untuk debu atau percikan.</p>
   </details>
   <details>
-  <summary><h3>20.4 Kesiapan Transisi ke Keselamatan Mesin ISO 4413/4414</h3></summary>
+  <summary><h3>D. Kesiapan Transisi ke Keselamatan Mesin ISO 4413/4414</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengidentifikasi batas cakupan elektro-pneumatik dasar sebelum mendalami standar keselamatan dan LOTO di Buku 12.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi batas cakupan elektro-pneumatik dasar sebelum mendalami standar keselamatan dan LOTO di Buku 12.</p>
@@ -1430,7 +1430,7 @@
   <h4>Kesalahan umum</h4><p>Menganggap pemahaman interlock dasar Bab 13 sudah menggantikan analisis risiko keselamatan ISO 13849-1:2023.</p>
   </details>
   <details>
-  <summary><h3>20.5 Evaluasi Akhir Mandiri Rangkaian Elektro-Pneumatik</h3></summary>
+  <summary><h3>E. Evaluasi Akhir Mandiri Rangkaian Elektro-Pneumatik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun checklist kompetensi integrasi sebelum teknisi atau pelajar melangkah ke proyek otomasi pabrik nyata.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun checklist kompetensi integrasi sebelum teknisi atau pelajar melangkah ke proyek otomasi pabrik nyata.</p>
