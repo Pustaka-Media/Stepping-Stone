@@ -64,7 +64,7 @@
   <h4>Tujuan</h4><p>Memilih konfigurasi pengkabelan transmitter analog sesuai kebutuhan daya perangkat.</p>
   <h4>Poin bahasan</h4><p>Transmitter loop-powered (2-kawat); referensi common bersama (3-kawat); catu daya terpisah (4-kawat); polaritas sink/source kartu analog.</p>
   <h4>Definisi &amp; notasi</h4><p>Loop-Powered (2-Wire): transmitter mengambil daya operasinya dari arus 4 mA yang sama dengan sinyal pengukuran.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Syarat tegangan kepatuhan: V_psu &amp;gt;= V_tx_min + (0,020 A x (R_kabel + R_input)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat tegangan kepatuhan: V_psu &gt;= V_tx_min + (0,020 A x (R_kabel + R_input)).</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan PSU 24 VDC, R_input 250 Ohm, dan R_kabel 50 Ohm, tegangan tersisa di transmitter saat 20 mA adalah 24 - (0,02 x 300) = 18 V. Latihan: hitung resistansi kabel maksimum jika V_tx_min = 12 V.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas tata letak kabel panel daya tiga fasa.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan sifat fisik sinyal ke input kartu PLC di Bab 3. Sumber: Petruzella (2023), ed. ke-6, Bab 2; ANSI/ISA-50.00.01.</p>
@@ -74,12 +74,12 @@
   <p><strong>Catatan:</strong> Orientasi</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan posisi fungsional PLC terhadap rantai pengukuran dan teori kendali lanjutan.</p>
-  <h4>Poin bahasan</h4><p>Pembedaan ranah Buku 19 (penskalaan, wire-break, PID level PLC) vs Buku 44 (akuisisi data &amp;amp; Nyquist) vs Teori Sistem Kendali.</p>
+  <h4>Poin bahasan</h4><p>Pembedaan ranah Buku 19 (penskalaan, wire-break, PID level PLC) vs Buku 44 (akuisisi data &amp; Nyquist) vs Teori Sistem Kendali.</p>
   <h4>Definisi &amp; notasi</h4><p>PV (Process Variable): nilai aktual besaran proses yang diukur transmitter dan dikonversi PLC ke satuan teknik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur fungsional: Sensor -&gt; Loop 4-20 mA -&gt; Kartu ADC -&gt; Raw Count -&gt; Scaling PV -&gt; Blok PID -&gt; DAC -&gt; Aktuator.</p>
   <h4>Contoh &amp; latihan</h4><p>Menempatkan deteksi kabel putus di PLC sebagai bagian dari Buku 19, sementara analisis spektrum noise berada di Buku 44. Latihan: sebutkan 3 topik di luar cakupan Buku 19.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas DCS detail (Buku 21) atau analisis sinyal Fourier (bidang 01 Matematika).</p>
-  <h4>Keterkaitan</h4><p>Mengunci orientasi agar seluruh bab fokus pada praktik PLC. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Mengunci orientasi agar seluruh bab fokus pada praktik PLC. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp; 14.</p>
   </details>
 </details>
 <details>
@@ -90,9 +90,9 @@
   <p><strong>Catatan:</strong> Standar</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi batas sinyal valid dan sinyal gangguan sesuai rekomendasi NAMUR NE 43.</p>
-  <h4>Poin bahasan</h4><p>Batas valid 3,8-20,5 mA; zona underrange gagal (&amp;lt;= 3,6 mA); zona overrange gagal (&amp;gt;= 21,0 mA); margin kalibrasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>NAMUR NE 43: rekomendasi industri yang memisahkan sinyal proses sah (3,8..20,5 mA) dari sinyal kegagalan instrumen (&amp;lt;= 3,6 mA atau &amp;gt;= 21,0 mA).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Status sinyal: Valid jika 3,8 &amp;lt;= I &amp;lt;= 20,5 mA; Fail-Low jika I &amp;lt;= 3,6 mA; Fail-High jika I &amp;gt;= 21,0 mA.</p>
+  <h4>Poin bahasan</h4><p>Batas valid 3,8-20,5 mA; zona underrange gagal (&lt;= 3,6 mA); zona overrange gagal (&gt;= 21,0 mA); margin kalibrasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>NAMUR NE 43: rekomendasi industri yang memisahkan sinyal proses sah (3,8..20,5 mA) dari sinyal kegagalan instrumen (&lt;= 3,6 mA atau &gt;= 21,0 mA).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Status sinyal: Valid jika 3,8 &lt;= I &lt;= 20,5 mA; Fail-Low jika I &lt;= 3,6 mA; Fail-High jika I &gt;= 21,0 mA.</p>
   <h4>Contoh &amp; latihan</h4><p>Transmitter suhu mendeteksi RTD putus lalu memaksa arus ke 3,2 mA sehingga PLC memicu alarm sensor rusak. Latihan: klasifikasikan pembacaan 3,5 mA, 3,9 mA, 20,3 mA, dan 21,5 mA.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas protokol HART digital atau diagnostik SIL perangkat.</p>
   <h4>Keterkaitan</h4><p>Menerapkan keunggulan live-zero dari Bab 1B ke logika alarm. Sumber: NAMUR NE 43; Petruzella (2023), ed. ke-6, Bab 2.</p>
@@ -105,10 +105,10 @@
   <h4>Tujuan</h4><p>Menulis logika deteksi kabel putus, hubung singkat, dan nilai di luar rentang di program PLC.</p>
   <h4>Poin bahasan</h4><p>Bit diagnostik hardware modul; ambang perangkat lunak berbasis raw count; debounce timer untuk mencegah false alarm.</p>
   <h4>Definisi &amp; notasi</h4><p>Wire-Break Fault: kondisi arus mendekati 0 mA akibat konduktor putus, terminal longgar, atau sekring loop putus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>bWireBreak := (iRaw &amp;lt; iMinValidRaw) AND TON(IN := TRUE, PT := T#200MS).Q.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kartu Siemens nominal 0..27648, arus 3,6 mA setara raw sekitar -691; ambang fail-low dipasang pada raw &amp;lt;= -691. Latihan: hitung raw untuk 3,6 mA dan 21,0 mA pada kartu 0..27648.</p>
+  <h4>Rumus &amp; prosedur</h4><p>bWireBreak := (iRaw &lt; iMinValidRaw) AND TON(IN := TRUE, PT := T#200MS).Q.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kartu Siemens nominal 0..27648, arus 3,6 mA setara raw sekitar -691; ambang fail-low dipasang pada raw &lt;= -691. Latihan: hitung raw untuk 3,6 mA dan 21,0 mA pada kartu 0..27648.</p>
   <h4>Batas Cakupan</h4><p>Bukan perbaikan listrik fisik atau pelacakan kabel menggunakan TDR.</p>
-  <h4>Keterkaitan</h4><p>Mengandalkan struktur modul diagnostik dan watchdog di Buku 18. Sumber: NAMUR NE 43; John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Mengandalkan struktur modul diagnostik dan watchdog di Buku 18. Sumber: NAMUR NE 43; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
   <details>
   <summary><h3>C. Pemilihan Fail-Safe Upscale vs Downscale</h3></summary>
@@ -129,7 +129,7 @@
   <h4>Tujuan</h4><p>Menambah deteksi sekunder untuk transmitter yang macet pada satu nilai di dalam rentang 4-20 mA.</p>
   <h4>Poin bahasan</h4><p>Pemeriksaan selisih absolut |PV(k) - PV(k-1)|; timer stagnansi; batas slew-rate maksimum (lompatan mustahil).</p>
   <h4>Definisi &amp; notasi</h4><p>Frozen Signal: kegagalan diam saat transmitter tetap mengirim mis. 12 mA konstan padahal proses berubah aktif.</p>
-  <h4>Rumus &amp; prosedur</h4><p>bRateFault := ABS(rPV - rPV_prev) / rDt &amp;gt; rMaxRate; jika TRUE tahan nilai aman dan aktifkan peringatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>bRateFault := ABS(rPV - rPV_prev) / rDt &gt; rMaxRate; jika TRUE tahan nilai aman dan aktifkan peringatan.</p>
   <h4>Contoh &amp; latihan</h4><p>Suhu tangki 500 L tidak mungkin melonjak 40 C dalam 100 ms; PLC menandai spike tersebut sebagai anomali sinyal. Latihan: rancang ambang rate-of-change untuk pompa sentrifugal.</p>
   <h4>Batas Cakupan</h4><p>Bukan model deteksi anomali berbasis pembelajaran mesin.</p>
   <h4>Keterkaitan</h4><p>Melengkapi diagnostik NAMUR NE 43 pada zona dalam rentang valid. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
@@ -144,7 +144,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Aturan praktis: hubungkan shield kabel 4-20 mA ke earth hanya pada satu ujung (biasanya panel PLC) dan isolasi ujung transmitter.</p>
   <h4>Contoh &amp; latihan</h4><p>Memisahkan kabel sensor dari kabel motor 400 VAC sejauh minimal 30 cm menghilangkan fluktuasi 0,3 mA pada grafik PV. Latihan: buat checklist instalasi 5 butir untuk kabel analog baru.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup perancangan sistem penangkal petir atau EMC pabrik lengkap.</p>
-  <h4>Keterkaitan</h4><p>Menutup aspek kualitas sinyal fisik sebelum konversi ADC Bab 3. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp;amp; 13.</p>
+  <h4>Keterkaitan</h4><p>Menutup aspek kualitas sinyal fisik sebelum konversi ADC Bab 3. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp; 13.</p>
   </details>
 </details>
 <details>
@@ -183,9 +183,9 @@
   <h4>Poin bahasan</h4><p>Representasi signed INT (-27648..+27648) vs unsigned UINT; right-justified vs left-justified pada register 16-bit.</p>
   <h4>Definisi &amp; notasi</h4><p>Bipolar Input: kanal analog yang mampu mengukur sinyal positif maupun negatif terhadap referensi nol volt.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada format signed 16-bit, bit paling kiri (MSB) menandakan tanda negatif (two's complement).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sensor torsi -10..+10 V memberikan raw -27648 pada -10 V, 0 pada 0 V, dan +27648 pada +10 V. Latihan: tentukan nilai raw untuk +2,5 V pada kartu bipolar 0..27648.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sensor torsi -10..+10 V memberikan raw -27648 pada -10 V, 0 pada 0 V, dan +27648 pada +10 V. Latihan: tentukan nilai raw untuk +2,5 V pada kartu bipolar -10..+10 V dengan rentang raw -27648..+27648.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas aritmatika titik tetap (fixed-point) tingkat perakitan.</p>
-  <h4>Keterkaitan</h4><p>Beririsan dengan konversi tipe data INT ke REAL pada Bab 4. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp;amp; 3.</p>
+  <h4>Keterkaitan</h4><p>Beririsan dengan konversi tipe data INT ke REAL pada Bab 4. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp; 3.</p>
   </details>
   <details>
   <summary><h3>D. Waktu Konversi Modul dan Filter Perangkat Keras</h3></summary>
@@ -209,7 +209,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Raw_Out = Raw_Min + (u_pct / 100.0) x (Raw_Max - Raw_Min), dengan u_pct di-clamp pada [0,0; 100,0].</p>
   <h4>Contoh &amp; latihan</h4><p>Perintah bukaan katup 65% pada kartu Siemens 4-20 mA ditulis sebagai INT 17971 (0,65 x 27648). Latihan: hitung nilai raw DAC dan arus keluaran untuk perintah 25%, 50%, dan 80%.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup elektronika inverter PWM di dalam VFD.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan tahap akhir keluaran blok PID pada Bab 9-12. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan tahap akhir keluaran blok PID pada Bab 9-12. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp; 14.</p>
   </details>
 </details>
 <details>
@@ -221,7 +221,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan rumus konversi dua arah antara raw count, persen span, dan satuan teknik (LRV-URV).</p>
   <h4>Poin bahasan</h4><p>Normalisasi ke [0..1]; penskalaan ke [LRV..URV]; unscaling untuk output DAC; pemakaian tipe REAL agar tidak terpotong.</p>
-  <h4>Definisi &amp; notasi</h4><p>LRV &amp;amp; URV: Lower Range Value (nilai teknik pada 4 mA/0%) dan Upper Range Value (nilai teknik pada 20 mA/100%).</p>
+  <h4>Definisi &amp; notasi</h4><p>LRV &amp; URV: Lower Range Value (nilai teknik pada 4 mA/0%) dan Upper Range Value (nilai teknik pada 20 mA/100%).</p>
   <h4>Rumus &amp; prosedur</h4><p>PV = LRV + ((Raw - Raw_Min) / (Raw_Max - Raw_Min)) x (URV - LRV); hindari pembagian bulat dengan konversi REAL terlebih dahulu.</p>
   <h4>Contoh &amp; latihan</h4><p>Sensor tekanan 0-10 bar (raw 0..27648) membaca raw 16589 -&gt; PV = 0 + (16589/27648) x 10 = 6,00 bar. Latihan: hitung PV untuk sensor -50..+150 C saat raw = 6912.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk hubungan sensor-ke-besaran yang linear.</p>
@@ -235,8 +235,8 @@
   <h4>Tujuan</h4><p>Menulis fungsi penskalaan reusable dalam Structured Text (ST) yang aman dari pembagian nol.</p>
   <h4>Poin bahasan</h4><p>Pola NORM_X dan SCALE_X; guard jika Raw_Max == Raw_Min; parameter opsional clamping [LRV..URV].</p>
   <h4>Definisi &amp; notasi</h4><p>Clamping: pembatasan keluaran PV agar tidak melampaui batas wajar akibat noise kecil di dekat 0% atau 100%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>rSpan := rRawMax - rRawMin; jika ABS(rSpan) &amp;lt; 1e-6 maka kembalikan bError := TRUE; else rNorm := (rRaw - rRawMin) / rSpan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pemanggilan `FC_Scale(rRaw := INT_TO_REAL(iRaw), rInMin := 0.0, rInMax := 27648.0, rOutMin := 0.0, rOutMax := 100.0)` menghasilkan persentase akurat. Latihan: tambahkan output `bOverrange` saat rNorm &amp;gt; 1,02.</p>
+  <h4>Rumus &amp; prosedur</h4><p>rSpan := rRawMax - rRawMin; jika ABS(rSpan) &lt; 1e-6 maka kembalikan bError := TRUE; else rNorm := (rRaw - rRawMin) / rSpan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pemanggilan `FC_Scale(rRaw := INT_TO_REAL(iRaw), rInMin := 0.0, rInMax := 27648.0, rOutMin := 0.0, rOutMax := 100.0)` menghasilkan persentase akurat. Latihan: tambahkan output `bOverrange` saat rNorm &gt; 1,02.</p>
   <h4>Batas Cakupan</h4><p>Sintaks grafis spesifik vendor bervariasi tetapi rumus intinya identik.</p>
   <h4>Keterkaitan</h4><p>Menggunakan prinsip FC murni dan defensive coding dari Buku 18. Sumber: IEC 61131-3:2025; Petruzella (2023), ed. ke-6, Bab 2.</p>
   </details>
@@ -262,7 +262,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika nilai berada di luar batas fisik yang masuk akal atau bFault = TRUE maka tahan PV aman dan hentikan integrasi PID.</p>
   <h4>Contoh &amp; latihan</h4><p>Menamai `rTempReactor_degC` mencegah teknisi mengira nilai dalam Fahrenheit. Latihan: buat daftar 5 aturan penamaan tag analog beserta satuannya.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas standar manajemen mutu kalibrasi ISO/IEC 17025.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan standar penamaan Buku 18 pada variabel proses analog. Sumber: PLCopen Coding Guidelines v1.0; John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan standar penamaan Buku 18 pada variabel proses analog. Sumber: PLCopen Coding Guidelines v1.0; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
   <details>
   <summary><h3>E. Studi Kasus Penskalaan Multi-Sensor dalam Satu Stasiun</h3></summary>
@@ -274,7 +274,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Satu panggilan `FB_AnalogInput` memproses setiap sensor dari nilai INT mentah menjadi UDT siap pakai untuk HMI dan PID.</p>
   <h4>Contoh &amp; latihan</h4><p>Empat sensor tangki pencampur berbagi definisi `FB_AnalogInput` dengan konfigurasi UDT masing-masing. Latihan: rancang daftar field `UDT_AnalogIn` minimal 10 anggota.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup desain grafis HMI (dibahas pada buku HMI/SCADA rumpun ini).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan penskalaan linear ke pemrosesan non-linear Bab 5. Sumber: Petruzella (2023), ed. ke-6, Bab 2; John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan penskalaan linear ke pemrosesan non-linear Bab 5. Sumber: Petruzella (2023), ed. ke-6, Bab 2; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
   <details>
   <summary><h3>F. Verifikasi Tabel Kalibrasi 5-Titik di PLC</h3></summary>
@@ -283,7 +283,7 @@
   <h4>Tujuan</h4><p>Memeriksa kelurusan penskalaan analog pada 5 titik uji standar (0%, 25%, 50%, 75%, 100%).</p>
   <h4>Poin bahasan</h4><p>Injeksi arus 4, 8, 12, 16, dan 20 mA; pencatatan raw count dan PV aktual; perhitungan galat persen span.</p>
   <h4>Definisi &amp; notasi</h4><p>5-Point Calibration Check: verifikasi lapangan yang memastikan linieritas dan offset kartu ADC serta rumus penskalaan sudah tepat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Galat (%) = ((PV_baca - PV_ideal) / (URV - LRV)) x 100%; target lulus komisioning umumnya &amp;lt;= +/- 0,25% span.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Galat (%) = ((PV_baca - PV_ideal) / (URV - LRV)) x 100%; target lulus komisioning umumnya &lt;= +/- 0,25% span.</p>
   <h4>Contoh &amp; latihan</h4><p>Sensor 0-10 bar diuji pada 8 mA (2,5 bar), 12 mA (5,0 bar), dan 16 mA (7,5 bar). Latihan: hitung persen galat jika pembacaan pada 12 mA adalah 5,02 bar.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan sertifikat kalibrasi laboratorium terakreditasi.</p>
   <h4>Keterkaitan</h4><p>Melengkapi validasi multi-sensor Bab 4E sebelum masuk non-linear Bab 5. Sumber: Petruzella (2023), ed. ke-6, Bab 2.</p>
@@ -300,10 +300,10 @@
   <h4>Tujuan</h4><p>Mengonversi sinyal tekanan diferensial (orifice plate) menjadi laju alir menggunakan akar kuadrat.</p>
   <h4>Poin bahasan</h4><p>Hubungan Q berbanding lurus dengan akar delta-P; low-flow cutoff untuk mencegah noise sekitar nol; larangan double square-root.</p>
   <h4>Definisi &amp; notasi</h4><p>Square-Root Extraction: transformasi Q = Q_max x sqrt(fraksi_DP) ketika transmitter belum melakukan ekstraksi akar internal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>f = MAX(0.0, (I - 4.0) / 16.0); jika f &amp;lt; f_cutoff maka Q = 0.0; else Q = Q_max x SQRT(f).</p>
+  <h4>Rumus &amp; prosedur</h4><p>f = MAX(0.0, (I - 4.0) / 16.0); jika f &lt; f_cutoff maka Q = 0.0; else Q = Q_max x SQRT(f).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada sinyal DP 12 mA (f = 0,5), aliran aktual adalah sqrt(0,5) = 70,71% dari Q_max, bukan 50%. Latihan: hitung aliran pada 5 mA, 8 mA, dan 16 mA untuk Q_max = 120 m3/jam.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perancangan geometri orifice plate ISO 5167.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi penskalaan linear Bab 4 dengan kasus aliran industri paling umum. Sumber: Petruzella (2023), ed. ke-6, Bab 2; DYAII Scaling Guide.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi penskalaan linear Bab 4 dengan kasus aliran industri paling umum. Sumber: Petruzella (2023), ed. ke-6, Bab 2; Dynamic Automation Scaling Guide.</p>
   <h4>Kesalahan umum</h4><p>Melakukan ekstraksi akar di PLC padahal transmitter DP sudah disetel ke mode keluaran square-root (double root).</p>
   </details>
   <details>
@@ -313,10 +313,10 @@
   <h4>Tujuan</h4><p>Melinearisasi tangki berpenampang tidak seragam (silinder horizontal/kerucut) dengan tabel titik di PLC.</p>
   <h4>Poin bahasan</h4><p>Array pasangan (x_i, y_i) terurut menaik; pencarian interval aktif; interpolasi linear antar dua titik terdekat.</p>
   <h4>Definisi &amp; notasi</h4><p>Piecewise Linear Lookup: pendekatan kurva non-linear dengan serangkaian segmen garis lurus berurutan yang mudah dihitung PLC.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk x_i &amp;lt;= x &amp;lt;= x_{i+1}: y = y_i + ((x - x_i) / (x_{i+1} - x_i)) x (y_{i+1} - y_i).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk x_i &lt;= x &lt;= x_{i+1}: y = y_i + ((x - x_i) / (x_{i+1} - x_i)) x (y_{i+1} - y_i).</p>
   <h4>Contoh &amp; latihan</h4><p>Tangki bahan bakar horizontal memakai 11 titik kalibrasi level-ke-liter; level 1,25 m diinterpolasi di antara titik 1,0 m dan 1,5 m. Latihan: hitung volume terinterpolasi pada x = 1,25 m jika (1,0; 800 L) dan (1,5; 1450 L).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas regresi polinomial orde tinggi atau splines kubik.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan struktur array/UDT dari Buku 18 untuk perhitungan cepat. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan struktur array/UDT dari Buku 18 untuk perhitungan cepat. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
   <details>
   <summary><h3>C. Pemrosesan Termokopel dan RTD secara Fungsional</h3></summary>
@@ -337,7 +337,7 @@
   <h4>Tujuan</h4><p>Menghilangkan akumulasi aliran palsu (totalizer drift) akibat noise kecil saat pompa berhenti.</p>
   <h4>Poin bahasan</h4><p>Penetapan ambang cutoff 1-3% dari span; pemakaian hysteresis kecil agar pembacaan tidak berkedip di ambang.</p>
   <h4>Definisi &amp; notasi</h4><p>Low-Flow Cutoff: aturan perangkat lunak yang memaksa laju alir ke nol saat sinyal DP berada di bawah ambang kebisingan dasar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika f &amp;lt;= 0,01 (mis. 4,16 mA) paksa Q = 0,0; buka kembali hanya jika f &amp;gt;= 0,015.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika f &lt;= 0,01 (mis. 4,16 mA) paksa Q = 0,0; buka kembali hanya jika f &gt;= 0,015.</p>
   <h4>Contoh &amp; latihan</h4><p>Mencegah totalizer air bertambah 20 L semalam ketika katup sudah tertutup rapat namun sinyal bergetar di 4,05 mA. Latihan: hitung arus batas cutoff 2% pada 4-20 mA.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku pada sinyal aliran yang tidak mengukur kebocoran mikro.</p>
   <h4>Keterkaitan</h4><p>Melindungi integritas totalizer pada subbab 5E. Sumber: Petruzella (2023), ed. ke-6, Bab 2.</p>
@@ -350,9 +350,9 @@
   <h4>Poin bahasan</h4><p>Pemilihan satuan dt sesuai task; risiko kehilangan presisi REAL pada angka besar (gunakan LREAL atau dual-counter).</p>
   <h4>Definisi &amp; notasi</h4><p>Precision Loss (Float): penambahan angka sangat kecil (mis. 0,001 L) ke totalizer REAL besar (mis. 1.000.000 L) berhenti menambah karena batas mantissa 24-bit.</p>
   <h4>Rumus &amp; prosedur</h4><p>dV = Q_Lps x (dt_ms / 1000.0); pisahkan penghitung fraksi `rFrac` (0..1000 L) dan penghitung integer `diTotal_m3`.</p>
-  <h4>Contoh &amp; latihan</h4><p>Setiap kali `rFrac &amp;gt;= 1000.0`, kurangi 1000.0 dan naikkan `diTotal_m3 := diTotal_m3 + 1`. Latihan: hitung volume 1 jam untuk laju 2,5 L/s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Setiap kali `rFrac &gt;= 1000.0`, kurangi 1000.0 dan naikkan `diTotal_m3 := diTotal_m3 + 1`. Latihan: hitung volume 1 jam untuk laju 2,5 L/s.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan flow computer bersertifikat Custody Transfer.</p>
-  <h4>Keterkaitan</h4><p>Menutup bagian penskalaan sebelum masuk filtering ringan Bab 6. Sumber: IEC 61131-3:2025; John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian penskalaan sebelum masuk filtering ringan Bab 6. Sumber: IEC 61131-3:2025; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
 </details>
 <details>
@@ -375,7 +375,7 @@
   <p><strong>Catatan:</strong> Algoritma</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan filter orde satu ringan yang hanya membutuhkan satu variabel memori state.</p>
-  <h4>Poin bahasan</h4><p>Faktor smoothing alpha (0 &amp;lt; alpha &amp;lt;= 1); hubungan konstanta waktu tau dengan periode scan dt; perilaku step response.</p>
+  <h4>Poin bahasan</h4><p>Faktor smoothing alpha (0 &lt; alpha &lt;= 1); hubungan konstanta waktu tau dengan periode scan dt; perilaku step response.</p>
   <h4>Definisi &amp; notasi</h4><p>EMA (Exponential Moving Average): filter digital orde satu yang memberi bobot lebih besar pada pembacaan terbaru dan meluruhkan riwayat secara eksponensial.</p>
   <h4>Rumus &amp; prosedur</h4><p>y[k] = y[k-1] + alpha x (x[k] - y[k-1]), dengan alpha = dt / (tau + dt).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika dt = 0,1 s dan tau = 0,9 s maka alpha = 0,1; perubahan step PV mencapai ~63,2% setelah 0,9 s. Latihan: hitung alpha untuk dt = 0,05 s dan tau = 0,45 s.</p>
@@ -392,7 +392,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk N = 3 sampel (a, b, c): urutkan menjadi (min, mid, max) lalu ambil mid sebagai nilai valid.</p>
   <h4>Contoh &amp; latihan</h4><p>Deret level tangki [50, 51, 98, 51, 52] menghasilkan median 51 saat terjadi spike 98 akibat interferensi kontaktor. Latihan: hitung rata-rata vs median pada deret tersebut.</p>
   <h4>Batas Cakupan</h4><p>Kurang efektif jika gangguan bertahan lebih dari separuh ukuran jendela.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi filter EMA 6B untuk lingkungan industri berisik. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi filter EMA 6B untuk lingkungan industri berisik. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
   <details>
   <summary><h3>D. Alarm Batas HH, H, L, LL dengan Deadband</h3></summary>
@@ -401,7 +401,7 @@
   <h4>Tujuan</h4><p>Membangun logika alarm empat tingkat untuk variabel proses dengan deadband anti-chattering.</p>
   <h4>Poin bahasan</h4><p>Pemisahan peringatan (H/L) dan batas kritis (HH/LL); hysteresis/deadband reset; delay on-timer alarm.</p>
   <h4>Definisi &amp; notasi</h4><p>Deadband Alarm: selisih ambang antara titik pengaktifan alarm dan titik pembersihan alarm agar tidak berkedip saat PV berada tepat di batas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alarm H aktif jika PV &amp;gt;= SP_H selama t_delay; Alarm H reset hanya jika PV &amp;lt;= SP_H - Deadband.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alarm H aktif jika PV &gt;= SP_H selama t_delay; Alarm H reset hanya jika PV &lt;= SP_H - Deadband.</p>
   <h4>Contoh &amp; latihan</h4><p>Alarm suhu tinggi aktif pada 80,0 C (delay 2 s) dan baru pulih saat suhu turun di bawah 78,0 C (deadband 2,0 C). Latihan: rancang ambang HH/H/L/LL untuk tangki 0-100%.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup tata kelola rasionalisasi alarm ISA-18.2 skala pabrik.</p>
   <h4>Keterkaitan</h4><p>Memakai struktur alarm terpusat dari Buku 18 Bab 16. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
@@ -442,11 +442,11 @@
   <h4>Tujuan</h4><p>Mengimplementasikan kendali bang-bang sederhana untuk proses termal atau level berinersia besar.</p>
   <h4>Poin bahasan</h4><p>Zona mati/hysteresis; osilasi alamiah di sekitar SP; perlindungan umur kontak relay/kontaktor.</p>
   <h4>Definisi &amp; notasi</h4><p>Hysteresis Kendali: lebar pita di sekitar SP tempat output mempertahankan status sebelumnya untuk mencegah switching cepat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pemanas: ON jika PV &amp;lt;= SP - H/2; OFF jika PV &amp;gt;= SP + H/2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pemanas: ON jika PV &lt;= SP - H/2; OFF jika PV &gt;= SP + H/2.</p>
   <h4>Contoh &amp; latihan</h4><p>SP = 70 C dengan hysteresis 4 C: pemanas menyala di bawah 68 C dan mati di atas 72 C. Latihan: tulis logika ST kendali ON/OFF pompa pengisian tangki antara 30% dan 80%.</p>
   <h4>Batas Cakupan</h4><p>Kurang cocok untuk proses yang menuntut kestabilan presisi tinggi.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan keterbatasan ON/OFF yang memotivasi pemakaian PID. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan pembanding sederhana PV &amp;lt; SP tanpa hysteresis sehingga kontaktor menggetar cepat (chattering) hingga rusak.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan pembanding sederhana PV &lt; SP tanpa hysteresis sehingga kontaktor menggetar cepat (chattering) hingga rusak.</p>
   </details>
   <details>
   <summary><h3>C. Waktu Siklus Minimum dan Proteksi Aktuator Diskret</h3></summary>
@@ -458,7 +458,7 @@
   <h4>Rumus &amp; prosedur</h4><p>bAllowStart := NOT bIsRunning AND TON_MinOff.Q; bAllowStop := bIsRunning AND TON_MinOn.Q.</p>
   <h4>Contoh &amp; latihan</h4><p>Kompresor pendingin diberi minimum OFF time 180 detik agar tekanan refrigeran sempat seimbang sebelum start ulang. Latihan: gabungkan logika hysteresis 7B dengan minimum OFF time.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perancangan starter soft-start atau VFD.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi keandalan kontrol ON/OFF sebelum kendali kontinu. Sumber: Petruzella (2023), ed. ke-6, Bab 7 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi keandalan kontrol ON/OFF sebelum kendali kontinu. Sumber: Petruzella (2023), ed. ke-6, Bab 7 &amp; 14.</p>
   </details>
   <details>
   <summary><h3>D. Kapan Memilih ON/OFF vs PID di Proyek Otomasi</h3></summary>
@@ -479,7 +479,7 @@
   <h4>Tujuan</h4><p>Menjembatani keluaran PID kontinu (0-100%) ke aktuator diskret (SSR pemanas) menggunakan duty cycle.</p>
   <h4>Poin bahasan</h4><p>Periode PWM lambat (1-10 s untuk SSR pemanas); perhitungan T_on = (u / 100) x T_pwm; batas minimum pulsa.</p>
   <h4>Definisi &amp; notasi</h4><p>Time-Proportioned Control: teknik menyalakan dan mematikan output digital dalam periode tetap dengan rasio ON sebanding nilai output PID.</p>
-  <h4>Rumus &amp; prosedur</h4><p>T_on = (CLAMP(u_pct, 0, 100) / 100.0) x T_pwm; output TRUE selama waktu siklus lokal &amp;lt; T_on.</p>
+  <h4>Rumus &amp; prosedur</h4><p>T_on = (CLAMP(u_pct, 0, 100) / 100.0) x T_pwm; output TRUE selama waktu siklus lokal &lt; T_on.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan T_pwm = 4 s dan output PID 35%, SSR pemanas ON selama 1,4 s lalu OFF selama 2,6 s. Latihan: hitung T_on untuk keluaran PID 20%, 60%, dan 85% pada T_pwm = 10 s.</p>
   <h4>Batas Cakupan</h4><p>Hindari periode cepat di bawah 1 s untuk relay mekanik.</p>
   <h4>Keterkaitan</h4><p>Menjadi opsi aktuasi penting bagi blok PID Bab 8-10. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
@@ -531,10 +531,10 @@
   <h4>Tujuan</h4><p>Mencegah kejenuhan akumulator integral ketika aktuator mencapai batas 0% atau 100%.</p>
   <h4>Poin bahasan</h4><p>Penyebab windup (katup sudah penuh tapi error masih ada); metode clamping/conditional integration; back-calculation ringkas.</p>
   <h4>Definisi &amp; notasi</h4><p>Integral Windup: penumpukan nilai integral berlebihan saat output tersaturasi sehingga sistem mengalami overshoot parah saat setpoint tercapai.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Conditional integration: hentikan penambahan u_I jika (u_total &amp;gt;= u_max AND e &amp;gt; 0) OR (u_total &amp;lt;= u_min AND e &amp;lt; 0).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Conditional integration: hentikan penambahan u_I jika (u_total &gt;= u_max AND e &gt; 0) OR (u_total &lt;= u_min AND e &lt; 0).</p>
   <h4>Contoh &amp; latihan</h4><p>Saat tangki masih kosong, katup sudah 100% terbuka; anti-windup membekukan integral agar tidak menumpuk hingga tangki meluap. Latihan: tulis 4 baris logika ST conditional integration.</p>
   <h4>Batas Cakupan</h4><p>Analisis kestabilan anti-windup matematis di luar cakupan Buku 19.</p>
-  <h4>Keterkaitan</h4><p>Wajib dipasang di setiap blok PI/PID yang dipakai di produksi. Sumber: Petruzella (2023), ed. ke-6, Bab 14; John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Wajib dipasang di setiap blok PI/PID yang dipakai di produksi. Sumber: Petruzella (2023), ed. ke-6, Bab 14; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan akumulator integral terus bertambah tanpa batas selama aktuator tertahan di 100%.</p>
   </details>
   <details>
@@ -612,7 +612,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika PV turun di bawah SP pada pemanas dan CO justru turun, berarti konfigurasi Direct/Reverse terbalik.</p>
   <h4>Contoh &amp; latihan</h4><p>Uji kering menunjukkan error +2 C menaikkan output pemanas dari 40% ke 44% (sesuai Kp = 2,0). Latihan: buat 4 skenario uji simulasi untuk `FB_PID_Simple`.</p>
   <h4>Batas Cakupan</h4><p>Bukan pengujian keselamatan fungsional penuh.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pintu masuk menuju prosedur mode &amp;amp; bumpless transfer di Bab 10. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pintu masuk menuju prosedur mode &amp; bumpless transfer di Bab 10. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
 </details>
 <details>
@@ -625,10 +625,10 @@
   <h4>Tujuan</h4><p>Memetakan mode kerja standar blok PID di lantai produksi (Manual, Auto, Track/Hold, Fault).</p>
   <h4>Poin bahasan</h4><p>Perbedaan kontrol operator (Manual) vs kontrol loop tertutup (Auto); mode Override/Tracking untuk interlock keselamatan.</p>
   <h4>Definisi &amp; notasi</h4><p>Operating Mode: status kendali blok PID yang menentukan apakah nilai keluaran berasal dari input operator atau dari algoritma PID.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prioritas mode aman: Fault/Safety Override &amp;gt; Manual &amp;gt; Auto.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prioritas mode aman: Fault/Safety Override &gt; Manual &gt; Auto.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat operator menekan tombol Manual di HMI, keluaran katup mengikuti `rManVal` sambil tetap diproteksi batas 0..100%. Latihan: buat tabel transisi mode antara Manual, Auto, dan Fault.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas tata letak grafis faceplate HMI.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan implementasi FB_PID Bab 9 ke pengoperasian pabrik. Sumber: Petruzella (2023), ed. ke-6, Bab 14; John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan implementasi FB_PID Bab 9 ke pengoperasian pabrik. Sumber: Petruzella (2023), ed. ke-6, Bab 14; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
   <details>
   <summary><h3>B. Bumpless Transfer dari Manual ke Auto</h3></summary>
@@ -638,7 +638,7 @@
   <h4>Poin bahasan</h4><p>Inisialisasi akumulator integral I := u_man - u_P; penyelarasan PV/SP saat transisi; hasil keluaran mulus tanpa sentakan.</p>
   <h4>Definisi &amp; notasi</h4><p>Bumpless Transfer: perpindahan mode kendali yang menjaga nilai output tepat sama sesaat sebelum dan sesudah tombol Auto ditekan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selama mode Manual: u_I := u_man - (Kp x e); saat pindah ke Auto, nilai total output mulai persis di u_man.</p>
-  <h4>Contoh &amp; latihan</h4><p>Operator menyetel bukaan katup manual 42%; ketika beralih ke Auto pada e = +1%, integral otomatis disetel ke 40% sehingga katup tidak melonjak. Latihan: hitung nilai inisialisasi u_I jika u_man = 60%, Kp = 2,5, dan e = -2%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Operator menyetel bukaan katup manual 42%; ketika beralih ke Auto pada e = +1% (dengan Kp = 2,0), integral otomatis disetel ke 40% sehingga katup tidak melonjak. Latihan: hitung nilai inisialisasi u_I jika u_man = 60%, Kp = 2,5, dan e = -2%.</p>
   <h4>Batas Cakupan</h4><p>Hanya mencakup mekanisme dasar di level PLC.</p>
   <h4>Keterkaitan</h4><p>Syarat wajib pengalaman operasi yang aman di ruang kontrol. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mengosongkan akumulator integral ke 0 setiap pindah ke Auto sehingga katup langsung menutup/melonjak drastis.</p>
@@ -650,7 +650,7 @@
   <h4>Tujuan</h4><p>Menghindari hentakan akibat perbedaan besar antara SP dan PV saat start-up atau perubahan resep.</p>
   <h4>Poin bahasan</h4><p>SP mengikuti PV selama Manual (SP := PV); batas laju naik/turun SP (ramp rate EU/detik) saat Auto.</p>
   <h4>Definisi &amp; notasi</h4><p>Setpoint Tracking: teknik menyamakan SP dengan PV saat berada di mode Manual sehingga error bernilai nol tepat ketika Auto diaktifkan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Delta_max = rRampRate x dt; jika |SP_target - SP_aktif| &amp;gt; Delta_max maka geser SP_aktif bertahap sebesar Delta_max per siklus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Delta_max = rRampRate x dt; jika |SP_target - SP_aktif| &gt; Delta_max maka geser SP_aktif bertahap sebesar Delta_max per siklus.</p>
   <h4>Contoh &amp; latihan</h4><p>Pemanas reaktor membatasi laju kenaikan SP pada 0,5 C/detik agar tidak memicu thermal shock. Latihan: hitung waktu yang dibutuhkan untuk menaikkan SP dari 30 C ke 90 C dengan ramp 0,25 C/detik.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup penjadwalan profil resep batch ISA-88 penuh.</p>
   <h4>Keterkaitan</h4><p>Melengkapi bumpless transfer 10B untuk start-up mulus. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
@@ -674,10 +674,10 @@
   <h4>Tujuan</h4><p>Mencatat setiap perubahan SP, mode, atau parameter Kp/Ti/Td untuk kemudahan investigasi gangguan.</p>
   <h4>Poin bahasan</h4><p>Pendeteksian tepi perubahan nilai; pembatasan hak akses operator vs insinyur di HMI; backup nilai tuning aktif.</p>
   <h4>Definisi &amp; notasi</h4><p>Audit Trail Parameter: catatan waktu dan nilai lama/baru ketika parameter kendali dimodifikasi di lantai produksi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Catat event hanya saat |param_baru - param_lama| &amp;gt; epsilon untuk menghindari spam log.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat event hanya saat |param_baru - param_lama| &gt; epsilon untuk menghindari spam log.</p>
   <h4>Contoh &amp; latihan</h4><p>Perubahan Kp dari 1,8 menjadi 3,2 tercatat dengan stempel waktu sebelum lonjakan osilasi terjadi. Latihan: daftarkan 6 parameter PID yang wajib dicatat perubahannya.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan sistem kontrol perubahan dokumen teknik formal.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan operasional Bab 10 dengan penjadwalan eksekusi PID Bab 11. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan operasional Bab 10 dengan penjadwalan eksekusi PID Bab 11. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 8.</p>
   </details>
 </details>
 <details>
@@ -693,7 +693,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika dt berubah 20% akibat beban jaringan, suku integral berubah 20% lebih cepat/lambat dan suku derivatif melonjak tajam.</p>
   <h4>Contoh &amp; latihan</h4><p>Memindahkan PID suhu dari main scan (15-45 ms) ke cyclic interrupt 200 ms langsung menstabilkan keluaran katup. Latihan: jelaskan efek pada suku D jika dt tiba-tiba menyempit separuh.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penjadwalan real-time kernel RTOS internal CPU.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan disiplin task dan prioritas Buku 18 Bab 7. Sumber: IEC 61131-3:2025, Klausa 6.7; Petruzella (2023), ed. ke-6, Bab 5 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan disiplin task dan prioritas Buku 18 Bab 7. Sumber: IEC 61131-3:2025, Klausa 6.7; Petruzella (2023), ed. ke-6, Bab 5 &amp; 14.</p>
   <h4>Kesalahan umum</h4><p>Memanggil blok PID dengan konstanta dt hardcoded di dalam main loop yang waktu scan-nya tidak tetap.</p>
   </details>
   <details>
@@ -703,7 +703,7 @@
   <h4>Tujuan</h4><p>Menentukan interval eksekusi PID yang memadai tanpa membebani CPU secara berlebihan.</p>
   <h4>Poin bahasan</h4><p>Panduan praktis: tekanan/aliran cepat (50-200 ms); level sedang (200-500 ms); suhu/pH lambat (500-2000 ms); selaras waktu konversi ADC.</p>
   <h4>Definisi &amp; notasi</h4><p>Sampling Appropriateness: pemilihan interval Ts sekitar 1/10 hingga 1/20 konstanta waktu dominan proses tanpa melampaui kecepatan pembaruan modul ADC.</p>
-  <h4>Rumus &amp; prosedur</h4><p>T_s_valid &amp;gt;= max(T_konversi_ADC, T_batas_CPU) dan sekitar 0,05..0,10 x tau_proses.</p>
+  <h4>Rumus &amp; prosedur</h4><p>T_s_valid &gt;= max(T_konversi_ADC, T_batas_CPU) dan sekitar 0,05..0,10 x tau_proses.</p>
   <h4>Contoh &amp; latihan</h4><p>Oven dengan konstanta waktu 60 s cukup memakai Ts = 1000 ms (1 s), jauh menghemat beban CPU dibanding 10 ms. Latihan: rekomendasikan Ts untuk 4 jenis loop proses.</p>
   <h4>Batas Cakupan</h4><p>Teori pemilihan frekuensi cuplik Nyquist formal berada di Buku 44.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan waktu konversi modul analog Bab 3D ke penjadwalan CPU. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
@@ -718,7 +718,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Beban (%) = (n_loop x t_eksekusi_per_loop / T_s) x 100%.</p>
   <h4>Contoh &amp; latihan</h4><p>10 loop PID dengan waktu eksekusi 0,3 ms pada task 100 ms hanya memakai 3% kapasitas task tersebut. Latihan: hitung beban jika semua loop dipindahkan ke task 10 ms.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas optimasi paralelisme multi-core tingkat firmware.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi audit waktu eksekusi dari Buku 18 Bab 16D. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi audit waktu eksekusi dari Buku 18 Bab 16D. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 4.</p>
   </details>
   <details>
   <summary><h3>D. Sinkronisasi Data Antar Task (PV, SP, dan Output DAC)</h3></summary>
@@ -756,9 +756,9 @@
   <h4>Poin bahasan</h4><p>Pemicu otomatis ke Manual/Safe Output saat sensor gagal; penguncian alarm agar operator sadar; blokir kembali ke Auto sebelum sensor sehat.</p>
   <h4>Definisi &amp; notasi</h4><p>Sensor Fault Fallback: pengalihan kendali otomatis dari loop tertutup ke nilai keluaran aman saat umpan balik PV tidak valid.</p>
   <h4>Rumus &amp; prosedur</h4><p>bAutoPermit := NOT bWireBreak AND NOT bRangeFault AND NOT bSafetyTrip; jika FALSE paksa u_out := rSafeOut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat kabel RTD putus (raw &amp;lt; -691), katup pemanas otomatis menutup ke 0% dan HMI memunculkan banner `Sensor Fault`. Latihan: rancang tabel perilaku gagal untuk 3 loop berbeda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat kabel RTD putus (raw &lt; -691), katup pemanas otomatis menutup ke 0% dan HMI memunculkan banner `Sensor Fault`. Latihan: rancang tabel perilaku gagal untuk 3 loop berbeda.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan interlock keras terpisah untuk proteksi ledakan/tekanan tinggi.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan diagnostik Bab 2 dengan mode kontrol Bab 10. Sumber: NAMUR NE 43; Petruzella (2023), ed. ke-6, Bab 13 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan diagnostik Bab 2 dengan mode kontrol Bab 10. Sumber: NAMUR NE 43; Petruzella (2023), ed. ke-6, Bab 13 &amp; 14.</p>
   </details>
   <details>
   <summary><h3>B. Deteksi Saturasi Aktuator Berkepanjangan</h3></summary>
@@ -767,7 +767,7 @@
   <h4>Tujuan</h4><p>Mengidentifikasi kondisi output PID tertahan di 0% atau 100% dalam waktu lama.</p>
   <h4>Poin bahasan</h4><p>Timer saturasi (mis. 60 s); indikasi pompa kurang kapasitas, katup macet, atau setpoint tidak realistis.</p>
   <h4>Definisi &amp; notasi</h4><p>Sustained Saturation Alarm: peringatan dini bahwa loop kendali telah kehilangan kendali karena aktuator mentok di batas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>bSatAlarm := TON(IN := (u_out &amp;gt;= 99.5 OR u_out &amp;lt;= 0.5) AND bAutoMode, PT := tSatLimit).Q.</p>
+  <h4>Rumus &amp; prosedur</h4><p>bSatAlarm := TON(IN := (u_out &gt;= 99.5 OR u_out &lt;= 0.5) AND bAutoMode, PT := tSatLimit).Q.</p>
   <h4>Contoh &amp; latihan</h4><p>Output katup uap bertahan 100% selama 5 menit namun suhu tetap 10 C di bawah SP -&gt; memicu alarm kemungkinan suplai uap kurang. Latihan: tentukan tSatLimit untuk loop level vs loop suhu.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas diagnosis kebocoran fisik pipa.</p>
   <h4>Keterkaitan</h4><p>Melengkapi pengawasan aktif terhadap anti-windup Bab 8D. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
@@ -779,10 +779,10 @@
   <h4>Tujuan</h4><p>Memberi peringatan dini saat variabel proses menyimpang terlalu jauh dari setpoint.</p>
   <h4>Poin bahasan</h4><p>Ambang deviasi absolut; delay agar perubahan SP normal tidak langsung memicu alarm; pemisahan Warning vs Trip.</p>
   <h4>Definisi &amp; notasi</h4><p>Deviation Alarm: alarm berbasis selisih |SP - PV| yang mendeteksi gangguan beban besar sebelum PV mencapai batas HH/LL.</p>
-  <h4>Rumus &amp; prosedur</h4><p>bDevAlarm := TON(IN := bAutoMode AND (ABS(SP - PV) &amp;gt; rDevLimit), PT := tDevDelay).Q.</p>
-  <h4>Contoh &amp; latihan</h4><p>Loop suhu dengan SP 75 C memicu peringatan jika |75 - PV| &amp;gt; 5 C selama lebih dari 30 detik. Latihan: bedakan fungsi Deviation Alarm vs High/Low Alarm Bab 6D.</p>
+  <h4>Rumus &amp; prosedur</h4><p>bDevAlarm := TON(IN := bAutoMode AND (ABS(SP - PV) &gt; rDevLimit), PT := tDevDelay).Q.</p>
+  <h4>Contoh &amp; latihan</h4><p>Loop suhu dengan SP 75 C memicu peringatan jika |75 - PV| &gt; 5 C selama lebih dari 30 detik. Latihan: bedakan fungsi Deviation Alarm vs High/Low Alarm Bab 6D.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan strategi kendali adaptif lanjutan.</p>
-  <h4>Keterkaitan</h4><p>Menambah lapisan keandalan pada pengoperasian Auto. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Menambah lapisan keandalan pada pengoperasian Auto. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp; 14.</p>
   </details>
   <details>
   <summary><h3>D. Indikator Kinerja Dasar Loop untuk Pemantauan HMI</h3></summary>
@@ -791,7 +791,7 @@
   <h4>Tujuan</h4><p>Menampilkan metrik ringkas yang memudahkan operator menilai kesehatan loop kendali.</p>
   <h4>Poin bahasan</h4><p>Waktu dalam mode Auto (%); error rata-rata absolut sederhana; jumlah intervensi manual; tren SP, PV, dan CO satu grafik.</p>
   <h4>Definisi &amp; notasi</h4><p>Loop Health Snapshot: kumpulan metrik ringan di PLC untuk membantu tim pemeliharaan mengenali loop yang mulai berosilasi atau sering di-manual-kan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Auto_Ratio (%) = (t_auto / t_total_run) x 100%; loop sehat umumnya beroperasi di Auto &amp;gt; 90% waktu produksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Auto_Ratio (%) = (t_auto / t_total_run) x 100%; loop sehat umumnya beroperasi di Auto &gt; 90% waktu produksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika satu loop hanya 25% waktu di Auto, itu tanda kuat adanya masalah sensor, aktuator, atau parameter tuning yang perlu ditinjau. Latihan: daftarkan 5 elemen wajib faceplate PID di HMI.</p>
   <h4>Batas Cakupan</h4><p>Bukan platform analytics performa kontrol pabrik berbasis cloud.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan data status rapi untuk integrasi HMI/SCADA buku berikutnya. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
@@ -803,7 +803,7 @@
   <h4>Tujuan</h4><p>Membandingkan perintah output analog CO ke katup dengan sinyal umpan balik posisi katup (jika ada).</p>
   <h4>Poin bahasan</h4><p>Selisih |CO - ValvePosFB|; timer deteksi macet (stiction/stuck); alarm mismatch posisi.</p>
   <h4>Definisi &amp; notasi</h4><p>Command-Feedback Mismatch: perbedaan signifikan antara perintah keluaran PLC dan posisi aktual aktuator setelah waktu gerak terlampaui.</p>
-  <h4>Rumus &amp; prosedur</h4><p>bValveFault := TON(IN := ABS(rCmd_pct - rPosFB_pct) &amp;gt; 5.0, PT := T#5S).Q.</p>
+  <h4>Rumus &amp; prosedur</h4><p>bValveFault := TON(IN := ABS(rCmd_pct - rPosFB_pct) &gt; 5.0, PT := T#5S).Q.</p>
   <h4>Contoh &amp; latihan</h4><p>PLC memerintahkan bukaan katup 60% tetapi feedback posisi tetap di 12% selama 5 detik sehingga memicu alarm `Valve Stuck`. Latihan: hitung toleransi mismatch jika resolusi katup +/- 2%.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku pada katup/aktuator yang dilengkapi transmitter posisi.</p>
   <h4>Keterkaitan</h4><p>Menutup lapisan diagnostik loop lengkap sebelum panduan penalaan praktis Bab 13. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
@@ -817,7 +817,7 @@
   <p><strong>Catatan:</strong> Keselamatan</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan proses, sensor, dan operator siap sebelum menguji respons open-loop untuk mencari parameter awal.</p>
-  <h4>Poin bahasan</h4><p>Pastikan mode Manual; sinyal PV stabil &amp;amp; sudah terkalibrasi; batas alarm aktif; koordinasi dengan operator lapangan.</p>
+  <h4>Poin bahasan</h4><p>Pastikan mode Manual; sinyal PV stabil &amp; sudah terkalibrasi; batas alarm aktif; koordinasi dengan operator lapangan.</p>
   <h4>Definisi &amp; notasi</h4><p>Open-Loop Step Test: menaikkan output manual sebesar langkah kecil (mis. +5% hingga +10%) dan merekam respons PV terhadap waktu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Persyaratan uji: tunggu hingga PV tunak sebelum memulai step agar perubahan yang terukur murni berasal dari input uji.</p>
   <h4>Contoh &amp; latihan</h4><p>Operator menaikkan katup uap dari 30% ke 35% dan merekam kenaikan suhu setiap 1 detik hingga stabil di nilai baru. Latihan: buat checklist kesiapan 5 butir sebelum step test.</p>
@@ -887,14 +887,14 @@
   <h4>Rumus &amp; prosedur</h4><p>Resolusi 16-bit (0..27648): 1 m = 6912 raw count; 1 mm = 6,91 raw count (memadai untuk kendali level).</p>
   <h4>Contoh &amp; latihan</h4><p>Pemetaan `%IW64` -&gt; `FB_AnalogInput_Level` -&gt; `FB_PID_Level` -&gt; `FC_Unscale` -&gt; `%QW64` (katup). Latihan: hitung arus keluaran dan raw count pada level 1,2 m dan 3,0 m.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup perhitungan NPSH pompa atau ukuran pipa (bidang mekanika fluida).</p>
-  <h4>Keterkaitan</h4><p>Menerapkan arsitektur sinyal Bab 1-4 pada kasus nyata. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan arsitektur sinyal Bab 1-4 pada kasus nyata. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp; 14.</p>
   </details>
   <details>
   <summary><h3>B. Konfigurasi Penskalaan, Filter, dan Alarm Wire-Break</h3></summary>
   <p><strong>Catatan:</strong> Implementasi</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan penskalaan linear 0..4,0 m beserta filter ringan dan proteksi kabel putus NAMUR NE 43.</p>
-  <h4>Poin bahasan</h4><p>Parameter LRV 0,0 m, URV 4,0 m; filter EMA tau 0,5 s untuk meredam riak permukaan air; ambang wire-break raw &amp;lt;= -691.</p>
+  <h4>Poin bahasan</h4><p>Parameter LRV 0,0 m, URV 4,0 m; filter EMA tau 0,5 s untuk meredam riak permukaan air; ambang wire-break raw &lt;= -691.</p>
   <h4>Definisi &amp; notasi</h4><p>Wave Ripple Damping: filter ringan untuk mencegah riak permukaan tangki diteruskan sebagai gerakan katup yang melelahkan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Alarm level: LL = 0,4 m, L = 0,8 m, H = 3,2 m, HH = 3,6 m (deadband 0,08 m).</p>
   <h4>Contoh &amp; latihan</h4><p>Saat kabel sensor putus, `bWireBreak := TRUE` dalam 200 ms dan katup pengisian langsung ditutup ke 0%. Latihan: hitung raw count untuk ambang L, H, dan HH.</p>
@@ -932,10 +932,10 @@
   <h4>Tujuan</h4><p>Menyusun urutan uji penerimaan (FAT/SAT) loop level dari kalibrasi hingga gangguan beban.</p>
   <h4>Poin bahasan</h4><p>Uji injeksi 4-12-20 mA; uji kabel putus; uji step Manual-Auto; uji perubahan SP; uji respons gangguan beban.</p>
   <h4>Definisi &amp; notasi</h4><p>Loop Verification Checklist: bukti terukur bahwa seluruh rantai analog dan PID bekerja sesuai desain sebelum produksi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria lulus: akurasi PV &amp;lt;= +/- 0,5% span di 3 titik uji, wire-break aktif &amp;lt; 0,5 s, bumpless delta &amp;lt; 0,5% output.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kriteria lulus: akurasi PV &lt;= +/- 0,5% span di 3 titik uji, wire-break aktif &lt; 0,5 s, bumpless delta &lt; 0,5% output.</p>
   <h4>Contoh &amp; latihan</h4><p>Pengujian injeksi 12,0 mA menunjukkan tepat 2,00 m di HMI dan 50% pada raw span. Latihan: susun tabel hasil uji 5 skenario untuk komisioning tangki.</p>
   <h4>Batas Cakupan</h4><p>Bukan sertifikasi uji hidrostati tangki.</p>
-  <h4>Keterkaitan</h4><p>Menjadi teladan untuk studi kasus termal di Bab 15. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Menjadi teladan untuk studi kasus termal di Bab 15. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp; 14.</p>
   </details>
   <details>
   <summary><h3>F. Evaluasi Efisiensi Aktuator dan Pencegahan Keausan Katup</h3></summary>
@@ -964,7 +964,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Rentang 0-200 C pada raw 0..27648: 1 C = 138,24 raw count; akurasi penskalaan memadai untuk stabilitas +/- 0,5 C.</p>
   <h4>Contoh &amp; latihan</h4><p>Sinyal `rTemp_degC` diumpankan ke `FB_PID_Temp` (mode PID), lalu keluaran 0-100% dikirim ke `FB_PWM_Slow` untuk SSR. Latihan: hitung arus keluaran transmitter pada suhu 50 C, 125 C, dan 180 C.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup perpindahan panas radiasi/konveksi ruang oven.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi studi kasus level Bab 14 dengan proses lambat yang memanfaatkan suku D. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi studi kasus level Bab 14 dengan proses lambat yang memanfaatkan suku D. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp; 14.</p>
   </details>
   <details>
   <summary><h3>B. Konfigurasi PID dengan Suku Derivatif Terfilter</h3></summary>
@@ -1000,7 +1000,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika bWireBreak OR bOverTempHH OR bEStop maka paksa u_out = 0% dan SSR = FALSE.</p>
   <h4>Contoh &amp; latihan</h4><p>Pemanasan dari 25 C ke 145 C berjalan mulus dalam 120 s lewat ramp otomatis 1,0 C/s. Latihan: tulis kondisi interlock reset pasca kejadian Over-Temp HH.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan thermostat pengaman mekanis independen.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 10C dan Bab 12A pada proses termal nyata. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 10C dan Bab 12A pada proses termal nyata. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp; 14.</p>
   </details>
   <details>
   <summary><h3>E. Evaluasi Tren Respons dan Dokumentasi Komisioning</h3></summary>
@@ -1009,7 +1009,7 @@
   <h4>Tujuan</h4><p>Mengevaluasi grafik SP, PV, dan CO pada uji pemanasan penuh dan gangguan pembukaan pintu oven.</p>
   <h4>Poin bahasan</h4><p>Pengukuran overshoot (%), waktu menetap (settling time), dan error tunak; pencatatan parameter final di repositori.</p>
   <h4>Definisi &amp; notasi</h4><p>Acceptance Metric: angka kinerja terukur hasil komisioning untuk acuan pemeliharaan tahunan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Overshoot (%) = ((PV_max - SP) / (SP - PV_awal)) x 100%; target praktis &amp;lt; 3% untuk oven presisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Overshoot (%) = ((PV_max - SP) / (SP - PV_awal)) x 100%; target praktis &lt; 3% untuk oven presisi.</p>
   <h4>Contoh &amp; latihan</h4><p>Hasil uji menunjukkan overshoot 1,6% dan error tunak +/- 0,3 C pada SP 150 C. Latihan: hitung persen overshoot jika PV_awal = 25 C, SP = 125 C, dan PV_max = 129 C.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup pemetaan keseragaman suhu 9-titik (TUS) standar dirgantara.</p>
   <h4>Keterkaitan</h4><p>Menutup studi kasus utama sebelum bahasan troubleshooting lapangan Bab 16. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
@@ -1028,7 +1028,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika injeksi 12,0 mA di terminal kartu menghasilkan PV 50% tepat, maka kartu dan program PLC sehat -&gt; periksa kabel/transmitter.</p>
   <h4>Contoh &amp; latihan</h4><p>Pembacaan macet 0% ternyata disebabkan sekring suplai 24 VDC loop putus, bukan kerusakan blok skala. Latihan: urutkan 5 langkah diagnosis saat PV terbaca 100% terus-menerus.</p>
   <h4>Batas Cakupan</h4><p>Wajib mematuhi prosedur keselamatan listrik pabrik saat menyentuh panel.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan pemahaman hardware Bab 1-3 dan software Bab 4. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp;amp; 13.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan pemahaman hardware Bab 1-3 dan software Bab 4. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp; 13.</p>
   </details>
   <details>
   <summary><h3>B. Menangani Gejala Noise, Lonjakan, dan Drift</h3></summary>
@@ -1037,10 +1037,10 @@
   <h4>Tujuan</h4><p>Membedakan noise elektromagnetik, masalah pentanahan, dan drift kalibrasi sensor.</p>
   <h4>Poin bahasan</h4><p>Pola riak periodik 50/60 Hz vs lonjakan acak saat motor start; pemeriksaan grounding shield satu sisi; verifikasi drift nol.</p>
   <h4>Definisi &amp; notasi</h4><p>Signal Drift: pergeseran bertahap titik nol atau gain sensor seiring waktu atau perubahan suhu lingkungan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji drift: ukur arus saat proses berada di nol nyata; jika selisih &amp;gt; 0,08 mA (&amp;gt; 0,5% span) jadwalkan kalibrasi ulang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji drift: ukur arus saat proses berada di nol nyata; jika selisih &gt; 0,08 mA (&gt; 0,5% span) jadwalkan kalibrasi ulang.</p>
   <h4>Contoh &amp; latihan</h4><p>Lonjakan PV tiap kali konveyor besar menyala teratasi setelah memisahkan jalur kabel analog dari kabel VFD. Latihan: klasifikasikan 4 pola gangguan grafik ke kemungkinan akar masalah.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan analisis osiloskop kualitas daya listrik.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan praktik grounding Bab 2E dengan filter Bab 6. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp;amp; 13.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan praktik grounding Bab 2E dengan filter Bab 6. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp; 13.</p>
   </details>
   <details>
   <summary><h3>C. Mengenali Masalah Mekanis Katup (Stiction dan Deadband)</h3></summary>
@@ -1064,7 +1064,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi berurutan: Raw -&gt; Tipe REAL -&gt; LRV/URV -&gt; Flag Fault -&gt; Arah Direct/Reverse -&gt; Nilai dt aktual.</p>
   <h4>Contoh &amp; latihan</h4><p>Menemukan bahwa blok `PID_Compact` berjalan pada OB1 (scan bervariasi) alih-alih OB30 (cyclic 100 ms) langsung menyelesaikan osilasi aneh. Latihan: audit 1 contoh kode skala terhadap 6 bug umum.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup audit keamanan siber PLC.</p>
-  <h4>Keterkaitan</h4><p>Merangkum seluruh peringatan kesalahan umum Bab 1-12. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3; Petruzella (2023), ed. ke-6, Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh peringatan kesalahan umum Bab 1-12. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
   <details>
   <summary><h3>E. Prosedur Eskalasi dan Dokumentasi Perbaikan Lapangan</h3></summary>
@@ -1076,7 +1076,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Setiap modifikasi parameter PID atau ambang alarm di lapangan wajib disinkronkan kembali ke repositori utama.</p>
   <h4>Contoh &amp; latihan</h4><p>Catatan tiket menyebutkan: 'Ganti resistor beban 250 Ohm rusak pada AI2; verifikasi injeksi 4/12/20 mA OK'. Latihan: tulis format laporan perbaikan loop 6 kolom.</p>
   <h4>Batas Cakupan</h4><p>Bukan sistem manajemen pemeliharaan terkomputerisasi (CMMS) skala penuh.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan disiplin kontrol versi dan rekonsiliasi Buku 18 Bab 12. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan disiplin kontrol versi dan rekonsiliasi Buku 18 Bab 12. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 8.</p>
   </details>
 </details>
 <details>
@@ -1092,18 +1092,18 @@
   <h4>Rumus &amp; prosedur</h4><p>Setiap loop baru cukup menginstansiasi 1 `UDT_LoopCfg`, 1 `FB_AnalogInput`, dan 1 `FB_PID_Loop`.</p>
   <h4>Contoh &amp; latihan</h4><p>Pabrik dengan 24 tangki memakai satu definisi pustaka standar dengan parameter LRV/URV dan SP terpisah per instansi. Latihan: rancang struktur folder pustaka `Lib_ProcessControl`.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup arsitektur DCS skala kilang penuh (Buku 21).</p>
-  <h4>Keterkaitan</h4><p>Menerapkan konsep pustaka standar Buku 18 Bab 13 pada kontrol analog. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3 &amp;amp; 8.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan konsep pustaka standar Buku 18 Bab 13 pada kontrol analog. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3 &amp; 8.</p>
   </details>
   <details>
   <summary><h3>B. Penamaan Tag Instrumentasi Mengacu Pola ISA-5.1</h3></summary>
   <p><strong>Catatan:</strong> Standar</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjaga konsistensi nama tag analog dan PID agar mudah dipetakan ke diagram P&amp;amp;ID pabrik.</p>
+  <h4>Tujuan</h4><p>Menjaga konsistensi nama tag analog dan PID agar mudah dipetakan ke diagram P&amp;ID pabrik.</p>
   <h4>Poin bahasan</h4><p>Kode huruf fungsi (PT, TT, LT, FT, PIC, TIC, LIC, FIC); sufiks arah (_PV, _SP, _CO, _RAW); korelasi dengan daftar I/O.</p>
-  <h4>Definisi &amp; notasi</h4><p>P&amp;amp;ID Tagging: konvensi penamaan simbolik yang menghubungkan instrumen fisik di lapangan langsung ke nama tag PLC dan HMI.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Format: &amp;lt;Area&amp;gt;_&amp;lt;KodeISA&amp;gt;&amp;lt;Nomor&amp;gt;_&amp;lt;Sufiks&amp;gt;, mis. `T01_LT101_PV` atau `R02_TIC204_CO`.</p>
+  <h4>Definisi &amp; notasi</h4><p>P&amp;ID Tagging: konvensi penamaan simbolik yang menghubungkan instrumen fisik di lapangan langsung ke nama tag PLC dan HMI.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Format: &lt;Area&gt;_&lt;KodeISA&gt;&lt;Nomor&gt;_&lt;Sufiks&gt;, mis. `T01_LT101_PV` atau `R02_TIC204_CO`.</p>
   <h4>Contoh &amp; latihan</h4><p>Tag `P01_PT102_PV` langsung dipahami teknisi sebagai nilai terukur pemancar tekanan nomor 102 di area P01. Latihan: buat nama tag standar untuk 4 instrumen pada tangki pencampur.</p>
-  <h4>Batas Cakupan</h4><p>Hanya mengadaptasi pola penamaan dasar untuk PLC; tidak membahas simbol grafis P&amp;amp;ID lengkap.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mengadaptasi pola penamaan dasar untuk PLC; tidak membahas simbol grafis P&amp;ID lengkap.</p>
   <h4>Keterkaitan</h4><p>Memperluas standar penamaan variabel Buku 18 Bab 6 ke dunia proses. Sumber: ANSI/ISA-5.1; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
   <details>
@@ -1131,7 +1131,7 @@
   <h4>Keterkaitan</h4><p>Menyiapkan jembatan rapi menuju buku HMI/SCADA berikutnya. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
   <details>
-  <summary><h3>E. Checklist Pengujian Regresi Pustaka Analog &amp;amp; PID</h3></summary>
+  <summary><h3>E. Checklist Pengujian Regresi Pustaka Analog &amp; PID</h3></summary>
   <p><strong>Catatan:</strong> Kualitas</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan revisi pustaka analog atau PID tidak merusak kinerja loop pada proyek lama.</p>
@@ -1140,7 +1140,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Seluruh 8 kasus uji wajib berstatus PASS sebelum menaikkan versi SemVer pustaka.</p>
   <h4>Contoh &amp; latihan</h4><p>Perubahan penambahan filter median opsional pada `FB_AnalogInput` lulus seluruh uji regresi v1.3.0. Latihan: buat daftar 6 kasus uji wajib untuk `FB_PID_Loop`.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup uji beban jaringan SCADA penuh.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan kontrol kualitas Buku 18 Bab 11 &amp;amp; 13 pada ranah sinyal kontinu. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 7 &amp;amp; 8.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan kontrol kualitas Buku 18 Bab 11 &amp; 13 pada ranah sinyal kontinu. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 7 &amp; 8.</p>
   </details>
 </details>
 <details>
@@ -1156,7 +1156,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Kualitas Loop = Validitas Sinyal (Bab 1-3) + Akurasi Skala (Bab 4-6) + Implementasi PID Aman (Bab 7-12) + Komisioning Disiplin (Bab 13-16).</p>
   <h4>Contoh &amp; latihan</h4><p>Diagram alur satu halaman menjadi lembar acuan tim teknik saat merancang panel kontrol proses baru. Latihan: gambar peta alur lengkap satu loop favorit Anda.</p>
   <h4>Batas Cakupan</h4><p>Ringkasan konseptual tanpa menambah standar atau rumus baru.</p>
-  <h4>Keterkaitan</h4><p>Merangkum Bab 1 hingga Bab 17 sebagai acuan praktis. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp;amp; 14; NAMUR NE 43.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 1 hingga Bab 17 sebagai acuan praktis. Sumber: Petruzella (2023), ed. ke-6, Bab 2 &amp; 14; NAMUR NE 43.</p>
   </details>
   <details>
   <summary><h3>B. Checklist Kesiapan Komisioning Loop Analog dan PID</h3></summary>
@@ -1168,7 +1168,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Seluruh butir keselamatan (wire-break, interlock keras, batas output) wajib 100% LULUS sebelum mode Auto dibuka.</p>
   <h4>Contoh &amp; latihan</h4><p>Checklist 12 butir ditandatangani sebelum uji coba tangki pencampur dan pemanas oven. Latihan: adaptasikan checklist ke kebutuhan proyek Anda.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan sertifikasi keselamatan fungsional pihak ketiga.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan standar mutu seluruh bab Buku 19. Sumber: Petruzella (2023), ed. ke-6, Bab 2, 13 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan standar mutu seluruh bab Buku 19. Sumber: Petruzella (2023), ed. ke-6, Bab 2, 13 &amp; 14.</p>
   </details>
   <details>
   <summary><h3>C. Panduan Ringkas Operator dan Teknisi Pemeliharaan</h3></summary>
@@ -1180,7 +1180,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur aman: (1) amankan proses, (2) pindah Manual bila perlu, (3) periksa penyebab di alarm, (4) reset hanya setelah kondisi normal.</p>
   <h4>Contoh &amp; latihan</h4><p>Operator mengenali bahwa nilai PV berkedip merah berarti `Sensor Fault` (kabel putus), bukan proses benar-benar dingin. Latihan: tulis panduan 5 baris untuk kondisi `Valve Stuck`.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup pelatihan mekanik/instrumentasi lanjutan.</p>
-  <h4>Keterkaitan</h4><p>Memaksimalkan keandalan operasional di ruang kontrol. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Memaksimalkan keandalan operasional di ruang kontrol. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp; 14.</p>
   </details>
   <details>
   <summary><h3>D. Rekomendasi Eksperimen Mandiri dengan Simulator PLC</h3></summary>
@@ -1192,14 +1192,14 @@
   <h4>Rumus &amp; prosedur</h4><p>Model diskret orde satu sederhana: PV[k] = PV[k-1] + (dt / tau) x (K x CO[k-1] - PV[k-1]).</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan menjalankan `FB_SimTank` (K = 1,0, tau = 20 s) bersama `FB_PID_Simple` pada task 100 ms, seluruh fitur bumpless dan anti-windup dapat diamati langsung. Latihan: tambahkan noise kecil +/- 0,2% untuk melihat efek filter EMA.</p>
   <h4>Batas Cakupan</h4><p>Bukan pengganti perangkat lunak simulasi proses dinamis industri penuh.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan teknik mocking dari Buku 18 Bab 11B. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 7; Petruzella (2023), ed. ke-6, Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan teknik mocking dari Buku 18 Bab 11B. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 7; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
   <details>
   <summary><h3>E. Peta Transisi Menuju Buku 20 dan Rumpun Terkait</h3></summary>
   <p><strong>Catatan:</strong> Transisi</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengarahkan pembaca menuju topik lanjutan komunikasi industri, HMI/SCADA, DCS (Buku 21), atau teori kendali penuh.</p>
-  <h4>Poin bahasan</h4><p>Perbedaan cakupan Buku 19 (PID dalam PLC) vs Buku 20 (langkah berikutnya pada otomasi pabrik), Buku 44 (akuisisi data &amp;amp; Nyquist), dan Teori Sistem Kendali.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan cakupan Buku 19 (PID dalam PLC) vs Buku 20 (langkah berikutnya pada otomasi pabrik), Buku 44 (akuisisi data &amp; Nyquist), dan Teori Sistem Kendali.</p>
   <h4>Definisi &amp; notasi</h4><p>Learning Pathway: panduan memilih bacaan lanjutan sesuai fokus pekerjaan (integrator panel, insinyur proses, atau perancang kontrol).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kuasai fondasi Buku 18-19 sebelum melangkah ke integrasi jaringan, DCS, atau analisis domain frekuensi.</p>
   <h4>Contoh &amp; latihan</h4><p>Pembaca yang ingin mendalami penalaan kaskade dan stabilitas Bode diarahkan ke rumpun Teori Sistem Kendali; yang ingin merancang rantai sensor analog diarahkan ke Buku 44. Latihan: tentukan 2 topik prioritas belajar berikutnya.</p>
@@ -1210,6 +1210,7 @@
 
 <h2>Daftar Pustaka</h2>
 <ul>
+<li>ANSI/ISA-5.1. <em>Instrumentation Symbols and Identification</em>.</li>
 <li>ANSI/ISA-50.00.01 / IEC 60381-1:1982. <em>Analogue signals for process control systems (4-20 mA)</em>.</li>
 <li>Bolton, W. (2015). <em>Programmable Logic Controllers</em> (ed. ke-6). Newnes / Elsevier.</li>
 <li>Dynamic Automation GmbH. <em>4-20 mA Scaling Reference Guide (IEC/Siemens Raw Count)</em>. https://www.dynamic-automation.de/en/4-20ma-scaling</li>
