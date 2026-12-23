@@ -45,7 +45,7 @@
     <li>Pencarian titik puncak resultan lokal di antara titik kunci.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Metode penjumlahan ordinat (graphical addition) memplot y₁ dan y₂ dengan garis tipis lalu menempatkan titik resultan pada tinggi y₁(tᵢ) + y₂(tᵢ) untuk setiap absis sampel tᵢ. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 6.1 & 7.6).</p>
+  <p>Metode penjumlahan ordinat (graphical addition) memplot y₁ dan y₂ dengan garis tipis lalu menempatkan titik resultan pada tinggi y₁(tᵢ) + y₂(tᵢ) untuk setiap absis sampel tᵢ. Sumber: (Ling, Sanny, & Moebs, 2016), University Physics Volume 1 (OpenStax, Bab 16.5) untuk prinsip superposisi; tabel titik kunci fungsi sinusoidal merujuk (Abramson, 2021), Precalculus 2e (OpenStax, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tentukan periode bersama T (kelipatan persekutuan terkecil T₁ dan T₂). 2. Buat tabel kolom t, y₁(t), y₂(t), dan y₁(t)+y₂(t) untuk minimal 9 titik dari 0 hingga T. 3. Plot pasangan (t, y_res) lalu hubungkan dengan kurva halus.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -70,7 +70,7 @@
     <li>Contoh kasus non-periodik (kuasi-periodik) seperti sin t + sin(√2 t).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika y₁ berperiode T₁ dan y₂ berperiode T₂ dengan rasio rasional T₁/T₂ = p/q (pecahan sederhana), maka jumlah y₁ + y₂ bersifat periodik dengan periode fundamental paling besar T = q·T₁ = p·T₂. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 6.1 & 7.6).</p>
+  <p>Jika y₁ berperiode T₁ dan y₂ berperiode T₂ dengan rasio rasional T₁/T₂ = p/q (pecahan sederhana), maka jumlah y₁ + y₂ bersifat periodik dengan periode fundamental (periode positif terkecil) T = q·T₁ = p·T₂. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 6.1 & 7.6).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung T₁ = 2π/|B₁| dan T₂ = 2π/|B₂|. 2. Hitung rasio T₁/T₂ dan sederhanakan ke pecahan bilangan bulat p/q. 3. Jika p/q rasional, kalikan T = q·T₁ = p·T₂. 4. Jika rasio irasional, nyatakan fungsi bersifat kuasi-periodik.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2351,7 +2351,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung RMSE model tunggal P₁(t). 2. Hitung RMSE model dua harmonik P₂(t). 3. Hitung persentase reduksi galat = [(RMSE₁ − RMSE₂)/RMSE₁] × 100%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila RMSE₁ = 11,2 MW turun menjadi RMSE₂ = 2,8 MW, reduksi galat mencapai 75%! Latihan: Hitung P₂(t) pada t = 3, 9, 15, dan 19 jam.</p>
+  <p>Contoh: Pada empat titik sampel sintetis (t, P_obs): (3, 64 MW), (9, 82 MW), (15, 106 MW), dan (19, 146 MW), model tunggal menghasilkan P₁(t) = (80,00; 65,36; 120,00; 140,00) MW dengan galat kuadrat = (256,00; 276,89; 196,00; 36,00) sehingga RMSE₁ = √(764,89/4) ≈ 13,83 MW. Model dua harmonik menghasilkan P₂(t) = (65,00; 80,36; 105,00; 147,50) MW dengan galat kuadrat = (1,00; 2,69; 1,00; 2,25) sehingga RMSE₂ = √(6,94/4) ≈ 1,32 MW, menurunkan galat sebesar (13,83 − 1,32)/13,83 × 100% ≈ 90,5%. Latihan: Tambahkan titik t = 12 jam (P_obs = 91 MW) dan hitung ulang RMSE₁, RMSE₂, serta persentase penurunannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Model dua harmonik masih dapat meleset pada lonjakan beban mendadak akibat cuaca ekstrem.</p>
   <h4>Keterkaitan</h4>
@@ -2376,7 +2376,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tentukan tingkat beban dasar dari minimum model. 2. Identifikasi jam masuk dan keluar ambang 120 MW. 3. Hitung total jam beban puncak per hari.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di antara t = 16:30 dan 21:30 beban berada di atas 120 MW, menuntut kapasitas cadangan tambahan selama 5 jam tiap malam. Latihan: Tentukan berapa jam dalam sehari konsumsi berada di bawah 85 MW.</p>
+  <p>Contoh: Evaluasi numerik terhadap P₂(t) = 100 + 40 cos((π/12)(t − 19)) + 15 cos((π/6)(t − 9)) menunjukkan beban melewati ambang 120 MW pada t ≈ 16,41 (pukul 16:24) hingga t ≈ 23,45 (pukul 23:27), dengan nilai di t = 16:30 sebesar 121,13 MW, puncak t = 19:00 sebesar 147,50 MW, dan t = 21:30 masih 146,22 MW; kapasitas cadangan tambahan diperlukan sekitar 7 jam 3 menit (7,05 jam) tiap malam. Latihan: Tentukan interval dan durasi dalam sehari ketika P₂(t) berada di bawah 85 MW.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memasukkan faktor ekonomi tarif listrik atau hari libur akhir pekan.</p>
   <h4>Keterkaitan</h4>
