@@ -46,20 +46,20 @@
   <details>
   <summary><h3>B. Penampang bidang dengan bola: lingkaran sebagai irisan</h3></summary>
 
-  <p><strong>Catatan:</strong> Membuktikan bahwa setiap irisan bidang datar yang memotong bola dengan jarak d dari pusat (0 ≤ d &lt; R) berupa lingkaran berjari-jari r = √(R² − d²).</p>
+  <p><strong>Catatan:</strong> Membuktikan bahwa setiap irisan bidang datar yang memotong bola dengan jarak d dari pusat (0 ≤ d < R) berupa lingkaran berjari-jari r = √(R² − d²).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Capaian belajar: menerapkan prinsip 'Penampang bidang dengan bola' terhadap kasus berbasis Hitung d = |ax_0 + by_0 + cz_0 + D| / √(a² + b² + c²).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membuktikan bahwa setiap irisan bidang datar yang memotong bola dengan jarak d dari pusat (0 ≤ d &lt; R) berupa lingkaran berjari-jari r = √(R² − d²). Urutan sajian meliputi konsep, perumusan Hitung d = |ax_0 + by_0 + cz_0 + D| / √(a² + b² + c²), dan uji angka.</p>
+  <p>Membuktikan bahwa setiap irisan bidang datar yang memotong bola dengan jarak d dari pusat (0 ≤ d < R) berupa lingkaran berjari-jari r = √(R² − d²). Urutan sajian meliputi konsep, perumusan Hitung d = |ax_0 + by_0 + cz_0 + D| / √(a² + b² + c²), dan uji angka.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika bidang P berjarak d dari O (d &lt; R), jari-jari lingkaran irisan adalah r = √(R² − d²).</p>
+  <p>Jika bidang P berjarak d dari O (d < R), jari-jari lingkaran irisan adalah r = √(R² − d²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Hitung d = |ax_0 + by_0 + cz_0 + D| / √(a² + b² + c²). Langkah 2: jika d &lt; R hitung r = √(R² − d²).</p>
+  <p>Langkah 1: Hitung d = |ax_0 + by_0 + cz_0 + D| / √(a² + b² + c²). Langkah 2: jika d < R hitung r = √(R² − d²).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bidang z = 3 memotong bola x² + y² + z² = 25 (R = 5) dengan d = 3, menghasilkan lingkaran berjari-jari r = √(25 − 9) = 4. Latihan cek: verifikasi kembali hasil 1B dengan identitas sferis pasangan.</p>
@@ -82,13 +82,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan persoalan 'Koordinat sferis dan titik pada permukaan bola' secara analitis menggunakan x = R cos φ cos λ, y = R cos φ sin λ, z = R sin φ dengan −π/2 ≤ φ ≤ π/2 dan −π &lt; λ ≤ π.</p>
+  <p>Kompetensi akhir: menyelesaikan persoalan 'Koordinat sferis dan titik pada permukaan bola' secara analitis menggunakan x = R cos φ cos λ, y = R cos φ sin λ, z = R sin φ dengan −π/2 ≤ φ ≤ π/2 dan −π < λ ≤ π.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menuliskan konversi posisi titik di bola memakai lintang φ (atau kolatitude θ) dan bujur λ. Diskusi menggabungkan teori x = R cos φ cos λ, y = R cos φ sin λ, z = R sin φ dengan −π/2 ≤ φ ≤ π/2 dan −π &lt; λ ≤ π dengan verifikasi numerik.</p>
+  <p>Menuliskan konversi posisi titik di bola memakai lintang φ (atau kolatitude θ) dan bujur λ. Diskusi menggabungkan teori x = R cos φ cos λ, y = R cos φ sin λ, z = R sin φ dengan −π/2 ≤ φ ≤ π/2 dan −π < λ ≤ π dengan verifikasi numerik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>x = R cos φ cos λ, y = R cos φ sin λ, z = R sin φ dengan −π/2 ≤ φ ≤ π/2 dan −π &lt; λ ≤ π.</p>
+  <p>x = R cos φ cos λ, y = R cos φ sin λ, z = R sin φ dengan −π/2 ≤ φ ≤ π/2 dan −π < λ ≤ π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Gunakan tanda positif untuk lintang utara dan bujur timur. Langkah 2: verifikasi x² + y² + z² = R².</p>
@@ -142,14 +142,14 @@
   <details>
   <summary><h3>E. Perbedaan geometri sferis dari geometri bidang Euclidean</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengontraskan sifat dasar: tidak ada garis sejajar di bola, jumlah sudut segitiga &gt; 180°, dan semua garis kembali ke titik asal.</p>
+  <p><strong>Catatan:</strong> Mengontraskan sifat dasar: tidak ada garis sejajar di bola, jumlah sudut segitiga > 180°, dan semua garis kembali ke titik asal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Sasaran subbab: menurunkan hasil 'Perbedaan geometri sferis dari geometri bidang Euclidean' lalu memverifikasinya lewat Pada bola, peran 'garis lurus' dimainkan oleh lingkaran besar sehingga setiap dua garis pasti berpotongan di dua titik antipodal.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Mengontraskan sifat dasar: tidak ada garis sejajar di bola, jumlah sudut segitiga &gt; 180°, dan semua garis kembali ke titik asal. Materi menyoroti syarat Pada bola, peran 'garis lurus' dimainkan oleh lingkaran besar sehingga setiap dua garis pasti berpotongan di dua titik antipodal serta penerapannya.</p>
+  <p>Mengontraskan sifat dasar: tidak ada garis sejajar di bola, jumlah sudut segitiga > 180°, dan semua garis kembali ke titik asal. Materi menyoroti syarat Pada bola, peran 'garis lurus' dimainkan oleh lingkaran besar sehingga setiap dua garis pasti berpotongan di dua titik antipodal serta penerapannya.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada bola, peran 'garis lurus' dimainkan oleh lingkaran besar sehingga setiap dua garis pasti berpotongan di dua titik antipodal.</p>
@@ -428,7 +428,7 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Ubah c menjadi θ = 2 arcsin(c / (2R)), lalu kalikan dengan R untuk memperoleh panjang busur. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada bola satuan, dua titik berjarak tali busur c = √2 memenuhi sin(θ/2) = √2/2 ⇒ θ = π/2 (90°), sedangkan panjang busur π/2 ≈ 1,5708 &gt; 1,4142. Tantangan singkat: bandingkan keluaran 'Hubungan jarak sferis dengan panjang tali busur Euclidean' saat ukuran sudut diperkecil separuhnya.</p>
+  <p>Pada bola satuan, dua titik berjarak tali busur c = √2 memenuhi sin(θ/2) = √2/2 ⇒ θ = π/2 (90°), sedangkan panjang busur π/2 ≈ 1,5708 > 1,4142. Tantangan singkat: bandingkan keluaran 'Hubungan jarak sferis dengan panjang tali busur Euclidean' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada geometri bola dasar Bab 3 ('Hubungan jarak sferis dengan panjang tali busur Euclidean'); segitiga Eulerian mulai Bab 6.</p>
@@ -844,7 +844,7 @@
 <details>
 <summary><h2>Bab 6: Segitiga Sferis: Definisi, Syarat Sah, dan Antipodal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini mendefinisikan segitiga sferis Eulerian (setiap sisi &lt; π, setiap sudut &lt; π) beserta pengenalannya terhadap segitiga pelengkap.</p>
+<p><strong>Catatan:</strong> Bab ini mendefinisikan segitiga sferis Eulerian (setiap sisi < π, setiap sudut < π) beserta pengenalannya terhadap segitiga pelengkap.</p>
 
   <details>
   <summary><h3>A. Definisi segitiga sferis ABC yang sah (Eulerian)</h3></summary>
@@ -859,7 +859,7 @@
   <p>Menetapkan segitiga sferis sebagai irisan 3 belahan bola tertutup yang dibatasi busur minor lingkaran besar penghubung 3 titik tak segaris-besar. Urutan sajian meliputi konsep, perumusan Pastikan ketiga titik tidak berada pada satu lingkaran besar yang sama dan tidak ada pasangan antipodal, dan uji angka.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Sisi a = d_S(B, C), b = d_S(C, A), c = d_S(A, B) dengan 0 &lt; a, b, c &lt; π dan 0 &lt; A, B, C &lt; π.</p>
+  <p>Sisi a = d_S(B, C), b = d_S(C, A), c = d_S(A, B) dengan 0 < a, b, c < π dan 0 < A, B, C < π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Pastikan ketiga titik tidak berada pada satu lingkaran besar yang sama dan tidak ada pasangan antipodal. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -977,20 +977,20 @@
   <details>
   <summary><h3>E. Segitiga sferis degenerat dan non-Eulerian (peringatan)</h3></summary>
 
-  <p><strong>Catatan:</strong> Membedakan segitiga Eulerian (sisi, sudut &lt; π) dari segitiga refleks yang jarang dipakai pada penyelesaian standar.</p>
+  <p><strong>Catatan:</strong> Membedakan segitiga Eulerian (sisi, sudut < π) dari segitiga refleks yang jarang dipakai pada penyelesaian standar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan kebenaran 'Segitiga sferis degenerat dan non-Eulerian (peringatan)' serta mengecek syarat Jika ada sisi &gt; π, gunakan busur minor 2π − s sebagai gantinya agar masuk konvensi standar.</p>
+  <p>Indikator tuntas: membuktikan kebenaran 'Segitiga sferis degenerat dan non-Eulerian (peringatan)' serta mengecek syarat Jika ada sisi > π, gunakan busur minor 2π − s sebagai gantinya agar masuk konvensi standar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membedakan segitiga Eulerian (sisi, sudut &lt; π) dari segitiga refleks yang jarang dipakai pada penyelesaian standar. Poin kunci berawal dari identifikasi besaran pada Jika ada sisi &gt; π, gunakan busur minor 2π − s sebagai gantinya agar masuk konvensi standar.</p>
+  <p>Membedakan segitiga Eulerian (sisi, sudut < π) dari segitiga refleks yang jarang dipakai pada penyelesaian standar. Poin kunci berawal dari identifikasi besaran pada Jika ada sisi > π, gunakan busur minor 2π − s sebagai gantinya agar masuk konvensi standar.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Segitiga dengan satu sisi ≥ π atau satu titik di busur antara dua lainnya disebut non-Eulerian atau degenerat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Jika ada sisi &gt; π, gunakan busur minor 2π − s sebagai gantinya agar masuk konvensi standar. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
+  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Jika ada sisi > π, gunakan busur minor 2π − s sebagai gantinya agar masuk konvensi standar. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tiga titik (0°, 0°), (0°, 90°), dan (0°, 180°) semuanya di khatulistiwa sehingga gagal membentuk segitiga sferis sejati. Uji mandiri: modifikasi satu sudut atau sisi pada 'Segitiga sferis degenerat dan non-Eulerian (peringatan)', lalu hitung ulang.</p>
@@ -1020,16 +1020,16 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi: menguji hubungan 'Konstruksi segitiga kutub A'B'C' dari ABC' dari d_S(A, A') &lt; π/2, d_S(B, B') &lt; π/2, d_S(C, C') &lt; π/2.</p>
+  <p>Target kompetensi: menguji hubungan 'Konstruksi segitiga kutub A'B'C' dari ABC' dari d_S(A, A') < π/2, d_S(B, B') < π/2, d_S(C, C') < π/2.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mendefinisikan A' sebagai kutub lingkaran besar BC yang berada di belahan bola yang sama dengan A (dan serupa untuk B', C'). Penekanan hitungan di Untuk segitiga tri-kuadranal A(1,0,0), B(0,1,0), C(0,0,1), segitiga kutubnya berimpit tepat dengan dirinya sendiri (swadual!).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>d_S(A, A') &lt; π/2, d_S(B, B') &lt; π/2, d_S(C, C') &lt; π/2.</p>
+  <p>d_S(A, A') < π/2, d_S(B, B') < π/2, d_S(C, C') < π/2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Hitung A' = (B × C) / ||B × C|| dengan tanda dipilih sehingga A · A' &gt; 0. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
+  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Hitung A' = (B × C) / ||B × C|| dengan tanda dipilih sehingga A · A' > 0. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk segitiga tri-kuadranal A(1,0,0), B(0,1,0), C(0,0,1), segitiga kutubnya berimpit tepat dengan dirinya sendiri (swadual!). Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
@@ -1112,23 +1112,23 @@
   <details>
   <summary><h3>D. Bukti batas jumlah sudut (180° hingga 540°) lewat segitiga kutub</h3></summary>
 
-  <p><strong>Catatan:</strong> Menggunakan pertidaksamaan sisi 0 &lt; a' + b' + c' &lt; 2π pada segitiga kutub untuk membuktikan 180° &lt; A + B + C &lt; 540°.</p>
+  <p><strong>Catatan:</strong> Menggunakan pertidaksamaan sisi 0 < a' + b' + c' < 2π pada segitiga kutub untuk membuktikan 180° < A + B + C < 540°.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Capaian belajar: menerapkan prinsip 'Bukti batas jumlah sudut (180° hingga 540°) lewat segitiga kutub' terhadap kasus berbasis Tambahkan ketiga persamaan a' = π − A lalu pindah ruas.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menggunakan pertidaksamaan sisi 0 &lt; a' + b' + c' &lt; 2π pada segitiga kutub untuk membuktikan 180° &lt; A + B + C &lt; 540°. Urutan sajian meliputi konsep, perumusan Tambahkan ketiga persamaan a' = π − A lalu pindah ruas, dan uji angka.</p>
+  <p>Menggunakan pertidaksamaan sisi 0 < a' + b' + c' < 2π pada segitiga kutub untuk membuktikan 180° < A + B + C < 540°. Urutan sajian meliputi konsep, perumusan Tambahkan ketiga persamaan a' = π − A lalu pindah ruas, dan uji angka.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>0 &lt; (π − A) + (π − B) + (π − C) &lt; 2π ⇔ π &lt; A + B + C &lt; 3π.</p>
+  <p>0 < (π − A) + (π − B) + (π − C) < 2π ⇔ π < A + B + C < 3π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Tambahkan ketiga persamaan a' = π − A lalu pindah ruas. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena π &lt; A + B + C &lt; 3π, segitiga dengan jumlah sudut 270° (tri-kuadranal) atau bahkan 400° sangat mungkin terjadi di permukaan bola!. Latihan cek: verifikasi kembali hasil 7D dengan identitas sferis pasangan.</p>
+  <p>Karena π < A + B + C < 3π, segitiga dengan jumlah sudut 270° (tri-kuadranal) atau bahkan 400° sangat mungkin terjadi di permukaan bola!. Latihan cek: verifikasi kembali hasil 7D dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 7D ('Bukti batas jumlah sudut (180° hingga 540°) lewat segitiga kutub'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
@@ -1187,19 +1187,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menjelaskan Ketidaksamaan segitiga sferis memakai acuan 0 &lt; a, b, c &lt; π.</p>
+  <p>Pembaca sanggup menjelaskan Ketidaksamaan segitiga sferis memakai acuan 0 < a, b, c < π.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menurunkan ketidaksamaan sisi langsung dari ketidaksamaan metrik jarak sferis (Bab 3E). Pokok bahasan berpusat pada 0 &lt; a, b, c &lt; π.</p>
+  <p>Menurunkan ketidaksamaan sisi langsung dari ketidaksamaan metrik jarak sferis (Bab 3E). Pokok bahasan berpusat pada 0 < a, b, c < π.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>0 &lt; a, b, c &lt; π; a + b &gt; c, b + c &gt; a, c + a &gt; b.</p>
+  <p>0 < a, b, c < π; a + b > c, b + c > a, c + a > b.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Uji ketiga pasang jumlah sisi harus lebih besar dari sisi ketiga. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sisi (40°, 50°, 100°) GAGAL membentuk segitiga sferis karena 40° + 50° = 90° &lt; 100°. Sisi (60°, 70°, 80°) LOLOS. Soal cepat: ganti data numerik 'Ketidaksamaan segitiga sferis' ke kuadran berbeda dan periksa tanda hasilnya.</p>
+  <p>Sisi (40°, 50°, 100°) GAGAL membentuk segitiga sferis karena 40° + 50° = 90° < 100°. Sisi (60°, 70°, 80°) LOLOS. Soal cepat: ganti data numerik 'Ketidaksamaan segitiga sferis' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 8A ('Ketidaksamaan segitiga sferis'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
@@ -1219,19 +1219,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab: menurunkan hasil 'Batas keliling segitiga sferis (antara 0 dan 2π)' lalu memverifikasinya lewat 0 &lt; a + b + c &lt; 2π (360°).</p>
+  <p>Sasaran subbab: menurunkan hasil 'Batas keliling segitiga sferis (antara 0 dan 2π)' lalu memverifikasinya lewat 0 < a + b + c < 2π (360°).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membuktikan bahwa jumlah panjang ketiga sisi segitiga sferis selalu kurang dari satu lingkaran besar penuh (360°). Materi menyoroti syarat 0 &lt; a + b + c &lt; 2π (360°) serta penerapannya.</p>
+  <p>Membuktikan bahwa jumlah panjang ketiga sisi segitiga sferis selalu kurang dari satu lingkaran besar penuh (360°). Materi menyoroti syarat 0 < a + b + c < 2π (360°) serta penerapannya.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>0 &lt; a + b + c &lt; 2π (360°).</p>
+  <p>0 < a + b + c < 2π (360°).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Jumlahkan a + b + c. Langkah 2: gunakan sifat perpanjangan dua sisi hingga bertemu di titik antipodal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tiga sisi (130°, 130°, 130°) memenuhi ketidaksamaan segitiga 130 + 130 &gt; 130, tetapi GAGAL karena kelilingnya 390° &gt; 360°!. Tantangan singkat: bandingkan keluaran 'Batas keliling segitiga sferis (antara 0 dan 2π)' saat ukuran sudut diperkecil separuhnya.</p>
+  <p>Tiga sisi (130°, 130°, 130°) memenuhi ketidaksamaan segitiga 130 + 130 > 130, tetapi GAGAL karena kelilingnya 390° > 360°!. Tantangan singkat: bandingkan keluaran 'Batas keliling segitiga sferis (antara 0 dan 2π)' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 8B ('Batas keliling segitiga sferis (antara 0 dan 2π)'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
@@ -1240,30 +1240,30 @@
   <p>Penghubung 8A ke 8C (Van Brummelen, 2013, Bab 4).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan prosedural 'Batas keliling segitiga sferis (antara 0 dan 2π)': salah memetakan posisi komponen di dalam 0 &lt; a + b + c &lt; 2π (360°).</p>
+  <p>Kesilapan prosedural 'Batas keliling segitiga sferis (antara 0 dan 2π)': salah memetakan posisi komponen di dalam 0 < a + b + c < 2π (360°).</p>
 
   </details>
 
   <details>
   <summary><h3>C. Ketidaksamaan sudut hasil dualitas segitiga kutub</h3></summary>
 
-  <p><strong>Catatan:</strong> Menerapkan ketidaksamaan sisi pada segitiga kutub untuk memperoleh syarat A + B − C &lt; π.</p>
+  <p><strong>Catatan:</strong> Menerapkan ketidaksamaan sisi pada segitiga kutub untuk memperoleh syarat A + B − C < π.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan kebenaran 'Ketidaksamaan sudut hasil dualitas segitiga kutub' serta mengecek syarat Substitusi a' = π − A ke a' + b' &gt; c' menghasilkan π − A + π − B &gt; π − C ⇔ A + B − C &lt; π.</p>
+  <p>Indikator tuntas: membuktikan kebenaran 'Ketidaksamaan sudut hasil dualitas segitiga kutub' serta mengecek syarat Substitusi a' = π − A ke a' + b' > c' menghasilkan π − A + π − B > π − C ⇔ A + B − C < π.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menerapkan ketidaksamaan sisi pada segitiga kutub untuk memperoleh syarat A + B − C &lt; π. Poin kunci berawal dari identifikasi besaran pada Substitusi a' = π − A ke a' + b' &gt; c' menghasilkan π − A + π − B &gt; π − C ⇔ A + B − C &lt; π.</p>
+  <p>Menerapkan ketidaksamaan sisi pada segitiga kutub untuk memperoleh syarat A + B − C < π. Poin kunci berawal dari identifikasi besaran pada Substitusi a' = π − A ke a' + b' > c' menghasilkan π − A + π − B > π − C ⇔ A + B − C < π.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk semua sudut: A + B + C &gt; π, A + B + C &lt; 3π, dan A + B &lt; π + C.</p>
+  <p>Untuk semua sudut: A + B + C > π, A + B + C < 3π, dan A + B < π + C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Substitusi a' = π − A ke a' + b' &gt; c' menghasilkan π − A + π − B &gt; π − C ⇔ A + B − C &lt; π. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
+  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Substitusi a' = π − A ke a' + b' > c' menghasilkan π − A + π − B > π − C ⇔ A + B − C < π. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sudut (170°, 170°, 10°) memenuhi 180° &lt; 350° &lt; 540°, tetapi GAGAL karena 170° + 170° − 10° = 330° &gt; 180°!. Uji mandiri: modifikasi satu sudut atau sisi pada 'Ketidaksamaan sudut hasil dualitas segitiga kutub', lalu hitung ulang.</p>
+  <p>Sudut (170°, 170°, 10°) memenuhi 180° < 350° < 540°, tetapi GAGAL karena 170° + 170° − 10° = 330° > 180°!. Uji mandiri: modifikasi satu sudut atau sisi pada 'Ketidaksamaan sudut hasil dualitas segitiga kutub', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 8C ('Ketidaksamaan sudut hasil dualitas segitiga kutub'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
@@ -1272,24 +1272,24 @@
   <p>Penghubung 8B ke 8D (Todhunter, 2025, Bab 4).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan sering terjadi: mencampur satuan derajat dan radian saat mengolah Untuk semua sudut: A + B + C &gt; π, A + B + C &lt; 3π, dan A + B &lt; π + C.</p>
+  <p>Kekeliruan sering terjadi: mencampur satuan derajat dan radian saat mengolah Untuk semua sudut: A + B + C > π, A + B + C < 3π, dan A + B < π + C.</p>
 
   </details>
 
   <details>
   <summary><h3>D. Hubungan urutan sisi dan sudut berhadapan</h3></summary>
 
-  <p><strong>Catatan:</strong> Membuktikan bahwa dalam segitiga sferis berlaku a &gt; b ⇔ A &gt; B dan a = b ⇔ A = B (segitiga sama kaki).</p>
+  <p><strong>Catatan:</strong> Membuktikan bahwa dalam segitiga sferis berlaku a > b ⇔ A > B dan a = b ⇔ A = B (segitiga sama kaki).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Target kompetensi: menguji hubungan 'Hubungan urutan sisi dan sudut berhadapan' dari a = b ⇔ A = B.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membuktikan bahwa dalam segitiga sferis berlaku a &gt; b ⇔ A &gt; B dan a = b ⇔ A = B (segitiga sama kaki). Penekanan hitungan di Jika suatu segitiga sferis memiliki dua sisi sama panjang 75° dan 75°, kedua sudut di hadapannya pasti sama besar.</p>
+  <p>Membuktikan bahwa dalam segitiga sferis berlaku a > b ⇔ A > B dan a = b ⇔ A = B (segitiga sama kaki). Penekanan hitungan di Jika suatu segitiga sferis memiliki dua sisi sama panjang 75° dan 75°, kedua sudut di hadapannya pasti sama besar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>a = b ⇔ A = B; a &gt; b ⇔ A &gt; B.</p>
+  <p>a = b ⇔ A = B; a > b ⇔ A > B.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Gunakan simetri lipat untuk sama kaki dan ketidaksamaan sisi untuk kasus tak sama. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -1321,13 +1321,13 @@
   <p>Menyusun checklist cepat untuk menolak tripel sisi atau tripel sudut yang mustahil sebelum melakukan perhitungan panjang. Bahasan merinci peran Jalankan ketiga cek secara berurutan pada setiap soal baru pada segitiga terkait.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Cek (SSS): 0 &lt; s_i &lt; 180°, jumlah 2 &gt; ketiga, total &lt; 360°. Cek (AAA): 0 &lt; θ_i &lt; 180°, total ∈ (180°, 540°), θ_i + θ_j − θ_k &lt; 180°.</p>
+  <p>Cek (SSS): 0 < s_i < 180°, jumlah 2 > ketiga, total < 360°. Cek (AAA): 0 < θ_i < 180°, total ∈ (180°, 540°), θ_i + θ_j − θ_k < 180°.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Jalankan ketiga cek secara berurutan pada setiap soal baru. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tripel sudut (100°, 110°, 120°): total = 330° ∈ (180°, 540°), dan 110 + 120 − 100 = 130° &lt; 180° ⇒ VALID!. Praktik langsung: selesaikan satu kasus baru bertema 'Daftar periksa validitas 3 sisi dan 3 sudut' memakai tiga desimal.</p>
+  <p>Tripel sudut (100°, 110°, 120°): total = 330° ∈ (180°, 540°), dan 110 + 120 − 100 = 130° < 180° ⇒ VALID!. Praktik langsung: selesaikan satu kasus baru bertema 'Daftar periksa validitas 3 sisi dan 3 sudut' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 8E ('Daftar periksa validitas 3 sisi dan 3 sudut'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
@@ -1336,7 +1336,7 @@
   <p>Penutup Bab 8 menuju Bab 9 (Lebihan Sferis (Spherical Excess) dan Teorema Girard) (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas 'Daftar periksa validitas 3 sisi dan 3 sudut': mengabaikan syarat domain Cek (SSS): 0 &lt; s_i &lt; 180°, jumlah 2 &gt; ketiga, total &lt; 360°. Cek (AAA): 0 &lt; θ_i &lt; 180°, total ∈ (180°, 540°), θ_i + θ_j − θ_k &lt; 180°.</p>
+  <p>Jebakan khas 'Daftar periksa validitas 3 sisi dan 3 sudut': mengabaikan syarat domain Cek (SSS): 0 < s_i < 180°, jumlah 2 > ketiga, total < 360°. Cek (AAA): 0 < θ_i < 180°, total ∈ (180°, 540°), θ_i + θ_j − θ_k < 180°.</p>
 
   </details>
 
@@ -1360,7 +1360,7 @@
   <p>Mendefinisikan spherical excess E sebagai kelebihan jumlah ketiga sudut segitiga sferis dari 180° (π radian). Inti teknis: Selalu konversikan E_deg ke radian dengan E = E_deg · (π / 180) sebelum menghitung luas.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>E = A + B + C − π (radian), atau E_deg = A + B + C − 180°; rentang 0 &lt; E &lt; 2π.</p>
+  <p>E = A + B + C − π (radian), atau E_deg = A + B + C − 180°; rentang 0 < E < 2π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Selalu konversikan E_deg ke radian dengan E = E_deg · (π / 180) sebelum menghitung luas. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -1649,16 +1649,16 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menerapkan prinsip 'Latihan perhitungan luas poligon sferis' terhadap kasus berbasis Cek batas bawah θ &gt; (n − 2)π / n (sudut poligon Euclidean).</p>
+  <p>Capaian belajar: menerapkan prinsip 'Latihan perhitungan luas poligon sferis' terhadap kasus berbasis Cek batas bawah θ > (n − 2)π / n (sudut poligon Euclidean).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menerapkan rumus E_n pada segilima dan segienam sferis beraturan. Urutan sajian meliputi konsep, perumusan Cek batas bawah θ &gt; (n − 2)π / n (sudut poligon Euclidean), dan uji angka.</p>
+  <p>Menerapkan rumus E_n pada segilima dan segienam sferis beraturan. Urutan sajian meliputi konsep, perumusan Cek batas bawah θ > (n − 2)π / n (sudut poligon Euclidean), dan uji angka.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk poligon beraturan n-sisi bersudut θ: Luas = R²(nθ − (n − 2)π).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Cek batas bawah θ &gt; (n − 2)π / n (sudut poligon Euclidean). Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
+  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Cek batas bawah θ > (n − 2)π / n (sudut poligon Euclidean). Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Pada segilima sferis beraturan bersudut 112° (lebih dari 108°), E_5 = 560° − 540° = 20° = π/9 rad. Latihan cek: verifikasi kembali hasil 10E dengan identitas sferis pasangan.</p>
@@ -1684,14 +1684,14 @@
   <details>
   <summary><h3>A. Segitiga sama sisi sferis (a = b = c)</h3></summary>
 
-  <p><strong>Catatan:</strong> Menjelaskan bahwa pada segitiga sama sisi sferis, A = B = C &gt; 60° dan sudut meningkat seiring panjang sisi.</p>
+  <p><strong>Catatan:</strong> Menjelaskan bahwa pada segitiga sama sisi sferis, A = B = C > 60° dan sudut meningkat seiring panjang sisi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Kompetensi akhir: menyelesaikan persoalan 'Segitiga sama sisi sferis (a = b = c)' secara analitis menggunakan Untuk a = b = c, berlaku cos A = cos a / (1 + cos a). Pendekatan sisi kecil dalam radian adalah A ≈ π/3 + a²/(4√3) rad.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan bahwa pada segitiga sama sisi sferis, A = B = C &gt; 60° dan sudut meningkat seiring panjang sisi. Diskusi menggabungkan teori Untuk a = b = c, berlaku cos A = cos a / (1 + cos a). Pendekatan sisi kecil dalam radian adalah A ≈ π/3 + a²/(4√3) rad dengan verifikasi numerik.</p>
+  <p>Menjelaskan bahwa pada segitiga sama sisi sferis, A = B = C > 60° dan sudut meningkat seiring panjang sisi. Diskusi menggabungkan teori Untuk a = b = c, berlaku cos A = cos a / (1 + cos a). Pendekatan sisi kecil dalam radian adalah A ≈ π/3 + a²/(4√3) rad dengan verifikasi numerik.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk a = b = c, berlaku cos A = cos a / (1 + cos a). Pendekatan sisi kecil dalam radian adalah A ≈ π/3 + a²/(4√3) rad; dalam derajat menjadi A ≈ 60° + (180/π)·a²/(4√3)° (dengan a dalam radian).</p>
@@ -1761,7 +1761,7 @@
   <p>1 sudut 90° (normal); 2 sudut 90° (birektangular, dua sisi 90°); 3 sudut 90° (trirektangular, semua sisi 90°).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Pastikan 180° &lt; A + B + C &lt; 540° tetap terpenuhi pada ketiga jenis. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
+  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Pastikan 180° < A + B + C < 540° tetap terpenuhi pada ketiga jenis. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Segitiga (khatulistiwa 0°, khatulistiwa 40°T, kutub utara) adalah birektangular: A = B = 90°, C = 40°, a = b = 90°, c = 40°. Tantangan singkat: bandingkan keluaran 'Segitiga siku-siku sferis (satu, dua, atau tiga sudut 90°)' saat ukuran sudut diperkecil separuhnya.</p>
@@ -1919,16 +1919,16 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menerapkan prinsip 'Teorema Legendre (pratinjau koreksi kelengkungan)' terhadap kasus berbasis Gunakan koreksi Legendre bila sisi segitiga &lt; 200 km di Bumi.</p>
+  <p>Capaian belajar: menerapkan prinsip 'Teorema Legendre (pratinjau koreksi kelengkungan)' terhadap kasus berbasis Gunakan koreksi Legendre bila sisi segitiga < 200 km di Bumi.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Memperkenalkan aturan praktis survei geodesi: kurangi tiap sudut segitiga sferis kecil sebesar E/3 lalu hitung sebagai segitiga datar. Urutan sajian meliputi konsep, perumusan Gunakan koreksi Legendre bila sisi segitiga &lt; 200 km di Bumi, dan uji angka.</p>
+  <p>Memperkenalkan aturan praktis survei geodesi: kurangi tiap sudut segitiga sferis kecil sebesar E/3 lalu hitung sebagai segitiga datar. Urutan sajian meliputi konsep, perumusan Gunakan koreksi Legendre bila sisi segitiga < 200 km di Bumi, dan uji angka.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>A' = A − E/3, B' = B − E/3, C' = C − E/3 memenuhi A' + B' + C' = 180°.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Gunakan koreksi Legendre bila sisi segitiga &lt; 200 km di Bumi. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
+  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Gunakan koreksi Legendre bila sisi segitiga < 200 km di Bumi. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bila segitiga geodesi memiliki sudut A = 60°00'03'', B = 60°00'03'', C = 60°00'03'', maka E = 9'' sehingga sudut datar ekuivalennya adalah masing-masing 60°00'00''. Latihan cek: verifikasi kembali hasil 12C dengan identitas sferis pasangan.</p>
@@ -2356,13 +2356,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi: menguji hubungan 'Lingkaran dalam (incircle) dan jari-jari sudut r' dari Pusat lingkaran dalam I berada di dalam segitiga dengan 0 &lt; r &lt; π/2.</p>
+  <p>Target kompetensi: menguji hubungan 'Lingkaran dalam (incircle) dan jari-jari sudut r' dari Pusat lingkaran dalam I berada di dalam segitiga dengan 0 < r < π/2.</p>
 
   <h4>Poin bahasan</h4>
   <p>Menjelaskan perpotongan ketiga garis bagi sudut segitiga sferis yang berjarak sferis sama r dari ketiga sisinya. Penekanan hitungan di Untuk segitiga tri-kuadranal (90°, 90°, 90°), pusat I berada di (1/√3, 1/√3, 1/√3) sehingga cos r = √(2/3) dan r ≈ 35,26°.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pusat lingkaran dalam I berada di dalam segitiga dengan 0 &lt; r &lt; π/2.</p>
+  <p>Pusat lingkaran dalam I berada di dalam segitiga dengan 0 < r < π/2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Tarik busur tegak lurus dari I ke sisi a, b, c. Langkah 2: ketiganya memiliki panjang sudut r.</p>
@@ -2493,10 +2493,10 @@
   <p>n = (B − A) × (C − A); O_s = n/||n||; R_s = arccos(O_s · A).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Pastikan memilih arah ±n yang memberi O_s · A &gt; 0. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
+  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Pastikan memilih arah ±n yang memberi O_s · A > 0. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk A(1,0,0), B(0,1,0), C(0,0,1): B − A = (−1,1,0), C − A = (−1,0,1), sehingga n = (1,1,1) dan cos R_s = 1/√3 ⇒ R_s ≈ 54,74°. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
+  <p>Ambil tiga titik non-ortogonal A(1, 0, 0), B(0, 1, 0), dan C(1/√3, 1/√3, 1/√3) di bola satuan. Vektor AB = (−1, 1, 0) dan AC = (1/√3 − 1, 1/√3, 1/√3). Normal n = AB × AC menghasilkan pusat lingkaran luar O_c ≈ (0,69475; 0,69475; −0,18616). Maka cos R_s = O_c · A ≈ 0,69475 sehingga jari-jari sudut lingkaran luar adalah R_s ≈ 45,99°. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 15E ('Latihan mencari pusat lingkaran luar dari 3 titik di bola'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
@@ -2505,7 +2505,7 @@
   <p>Penutup Bab 15 menuju Bab 16 (Proyeksi Datar dan Visualisasi Bola (Ringkas)) (Smart &amp; Green, 1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspada pada 'Latihan mencari pusat lingkaran luar dari 3 titik di bola': keliru memilih tanda ± ketika mengevaluasi Pastikan memilih arah ±n yang memberi O_s · A &gt; 0.</p>
+  <p>Waspada pada 'Latihan mencari pusat lingkaran luar dari 3 titik di bola': keliru memilih tanda ± ketika mengevaluasi Pastikan memilih arah ±n yang memberi O_s · A > 0.</p>
 
   </details>
 
@@ -2523,13 +2523,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menjelaskan Proyeksi gnomonik memakai acuan Titik (x, y, z) dengan z &gt; 0 diproyeksikan ke (x/z, y/z) pada bidang z = 1.</p>
+  <p>Pembaca sanggup menjelaskan Proyeksi gnomonik memakai acuan Titik (x, y, z) dengan z > 0 diproyeksikan ke (x/z, y/z) pada bidang z = 1.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan proyeksi dari pusat bola O ke bidang singgung sehingga setiap lingkaran besar terpetakan menjadi garis lurus. Pokok bahasan berpusat pada Titik (x, y, z) dengan z &gt; 0 diproyeksikan ke (x/z, y/z) pada bidang z = 1.</p>
+  <p>Menjelaskan proyeksi dari pusat bola O ke bidang singgung sehingga setiap lingkaran besar terpetakan menjadi garis lurus. Pokok bahasan berpusat pada Titik (x, y, z) dengan z > 0 diproyeksikan ke (x/z, y/z) pada bidang z = 1.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Titik (x, y, z) dengan z &gt; 0 diproyeksikan ke (x/z, y/z) pada bidang z = 1.</p>
+  <p>Titik (x, y, z) dengan z > 0 diproyeksikan ke (x/z, y/z) pada bidang z = 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Keunggulan utama: rute terpendek tampak sebagai garis lurus, tetapi sudut dan luas mengalami distorsi besar. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -2583,14 +2583,14 @@
   <details>
   <summary><h3>C. Mengapa semua peta datar mendistorsi bola?</h3></summary>
 
-  <p><strong>Catatan:</strong> Menyatakan secara intuitif bahwa karena kelengkungan bola positif (E &gt; 0), tidak ada peta datar yang sekaligus menjaga jarak, sudut, dan luas.</p>
+  <p><strong>Catatan:</strong> Menyatakan secara intuitif bahwa karena kelengkungan bola positif (E > 0), tidak ada peta datar yang sekaligus menjaga jarak, sudut, dan luas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Indikator tuntas: membuktikan kebenaran 'Mengapa semua peta datar mendistorsi bola?' serta mengecek syarat Pilih proyeksi sesuai keperluan: gnomonik untuk rute, stereografis untuk sudut, Mercator untuk arah kompas tetap.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menyatakan secara intuitif bahwa karena kelengkungan bola positif (E &gt; 0), tidak ada peta datar yang sekaligus menjaga jarak, sudut, dan luas. Poin kunci berawal dari identifikasi besaran pada Pilih proyeksi sesuai keperluan: gnomonik untuk rute, stereografis untuk sudut, Mercator untuk arah kompas tetap.</p>
+  <p>Menyatakan secara intuitif bahwa karena kelengkungan bola positif (E > 0), tidak ada peta datar yang sekaligus menjaga jarak, sudut, dan luas. Poin kunci berawal dari identifikasi besaran pada Pilih proyeksi sesuai keperluan: gnomonik untuk rute, stereografis untuk sudut, Mercator untuk arah kompas tetap.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Distorsi peta tak terhindarkan (akibat Teorema Egregium Gauss).</p>
@@ -2686,20 +2686,20 @@
   <details>
   <summary><h3>A. Memakai A + B + C = 180° pada bola</h3></summary>
 
-  <p><strong>Catatan:</strong> Meluruskan bahwa pada bola jumlah sudut selalu STRICT &gt; 180° dan &lt; 540°.</p>
+  <p><strong>Catatan:</strong> Meluruskan bahwa pada bola jumlah sudut selalu STRICT > 180° dan < 540°.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Keterampilan utama: merangkai langkah 'Memakai A + B + C = 180° pada bola' mulai dari 180° &lt; A + B + C &lt; 540° sampai hasil akhir.</p>
+  <p>Keterampilan utama: merangkai langkah 'Memakai A + B + C = 180° pada bola' mulai dari 180° < A + B + C < 540° sampai hasil akhir.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Meluruskan bahwa pada bola jumlah sudut selalu STRICT &gt; 180° dan &lt; 540°. Inti teknis: Selalu cek lebihan sferis E = A + B + C − 180° &gt; 0.</p>
+  <p>Meluruskan bahwa pada bola jumlah sudut selalu STRICT > 180° dan < 540°. Inti teknis: Selalu cek lebihan sferis E = A + B + C − 180° > 0.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>180° &lt; A + B + C &lt; 540°.</p>
+  <p>180° < A + B + C < 540°.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Selalu cek lebihan sferis E = A + B + C − 180° &gt; 0. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
+  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Selalu cek lebihan sferis E = A + B + C − 180° > 0. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Mencoba mencari C = 180° − A − B saat A = 100° dan B = 90° menghasilkan sudut negatif yang mustahil!. Tugas pembaca: kerjakan versi terbalik dari contoh 17A untuk mencari besaran asal.</p>
@@ -2863,7 +2863,7 @@
   <p>Memetakan seluruh hasil Buku 20 yang langsung menjadi prasyarat Buku 21 (Napier) dan Buku 22 (Hukum Kosinus/Sinus). Poin kunci berawal dari identifikasi besaran pada Pastikan batas cakupan antar buku tetap bersih tanpa pengulangan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Segitiga kutub → aturan dualitas; jarak sferis sudut pusat → sisi a, b, c; E &gt; 0 → pemeriksaan konsistensi.</p>
+  <p>Segitiga kutub → aturan dualitas; jarak sferis sudut pusat → sisi a, b, c; E > 0 → pemeriksaan konsistensi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Pastikan batas cakupan antar buku tetap bersih tanpa pengulangan. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
@@ -2921,19 +2921,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus penguasaan: membedakan sifat 'Latihan sintesis 2' dan konsekuensi numeriknya pada Cek pertidaksamaan 0 &lt; a' + b' + c' &lt; 360°.</p>
+  <p>Fokus penguasaan: membedakan sifat 'Latihan sintesis 2' dan konsekuensi numeriknya pada Cek pertidaksamaan 0 < a' + b' + c' < 360°.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Soal konstruksi penuh segitiga kutub dari 3 sudut/sisi dan verifikasi a' + A = 180°. Bahasan merinci peran Cek pertidaksamaan 0 &lt; a' + b' + c' &lt; 360° pada segitiga terkait.</p>
+  <p>Soal konstruksi penuh segitiga kutub dari 3 sudut/sisi dan verifikasi a' + A = 180°. Bahasan merinci peran Cek pertidaksamaan 0 < a' + b' + c' < 360° pada segitiga terkait.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>a' = π − A, b' = π − B, c' = π − C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Cek pertidaksamaan 0 &lt; a' + b' + c' &lt; 360°. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
+  <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Cek pertidaksamaan 0 < a' + b' + c' < 360°. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika ABC memiliki A = 80°, B = 95°, C = 115°, maka a' = 100°, b' = 85°, c' = 65° (total = 250° &lt; 360°, valid!). Praktik langsung: selesaikan satu kasus baru bertema 'Latihan sintesis 2' memakai tiga desimal.</p>
+  <p>Jika ABC memiliki A = 80°, B = 95°, C = 115°, maka a' = 100°, b' = 85°, c' = 65° (total = 250° < 360°, valid!). Praktik langsung: selesaikan satu kasus baru bertema 'Latihan sintesis 2' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 18C ('Latihan sintesis 2'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
