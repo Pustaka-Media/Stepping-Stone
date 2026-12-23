@@ -2,23 +2,24 @@
 
 <h2>Identitas Buku</h2>
 
-- **Bidang**: 02. TEKNIK MESIN
-- **Cabang**: 01. Konstruksi dan Perancangan Mekanikal
-- **Rumpun**: Kinematika dan Dinamika Mesin
-- **Nomor Buku**: 48
-- **Judul Buku**: *Empat Batang, Seribu Gerak: Mekanisme Taut dan Metode Instant Center*
-- **Jenis Dokumen**: Blueprint Produksi Buku (bukan naskah jadi)
-- **Target Pembaca**: Mahasiswa Teknik Mesin tingkat dasar-menengah, teknisi perancangan mekanikal, dan praktisi otomasi industri.
-- **Prasyarat**: Pemahaman dasar trigonometri, vektor planar, serta pengenalan posisi, kecepatan, dan percepatan mekanisme (Buku 47).
-- **Satuan & Konvensi**: Satuan SI (`mm`, `m`, `rad/s`, `rad/s²`, `m/s`, `m/s²`, `N`, `N·m`, dan derajat `°` untuk sudut geometri mekanisme).
-- **Struktur**: 20 Bab, 103 Subbab, 103 Brief lengkap (8 label baku berurutan: 7 wajib + 1 opsional).
-- **Variasi Rumpun**: Buku 47 = 18 Bab | Buku 48 = 20 Bab | Buku 49 = 18 Bab.
+<ul>
+  <li><strong>Bidang</strong>: 02. TEKNIK MESIN</li>
+  <li><strong>Cabang</strong>: 01. Konstruksi dan Perancangan Mekanikal</li>
+  <li><strong>Rumpun</strong>: Kinematika dan Dinamika Mesin</li>
+  <li><strong>Nomor Buku</strong>: 48</li>
+  <li><strong>Judul Buku</strong>: <em>Empat Batang, Seribu Gerak: Mekanisme Taut dan Metode Instant Center</em></li>
+  <li><strong>Jenis Dokumen</strong>: Blueprint Produksi Buku (bukan naskah jadi)</li>
+  <li><strong>Target Pembaca</strong>: Mahasiswa Teknik Mesin tingkat dasar-menengah, teknisi perancangan mekanikal, dan praktisi otomasi industri.</li>
+  <li><strong>Prasyarat</strong>: Pemahaman dasar trigonometri, vektor planar, serta pengenalan posisi, kecepatan, dan percepatan mekanisme (Buku 47).</li>
+  <li><strong>Satuan &amp; Konvensi</strong>: Satuan SI (<code>mm</code>, <code>m</code>, <code>rad/s</code>, <code>rad/s²</code>, <code>m/s</code>, <code>m/s²</code>, <code>N</code>, <code>N·m</code>, dan derajat <code>°</code> untuk sudut geometri mekanisme).</li>
+  <li><strong>Struktur</strong>: 20 Bab, 103 Subbab, 103 Brief lengkap (8 label baku berurutan: 7 wajib + 1 opsional).</li>
+  <li><strong>Variasi Rumpun</strong>: Buku 47 = 18 Bab | Buku 48 = 20 Bab | Buku 49 = 18 Bab.</li>
+</ul>
 
 <h2>Tujuan &amp; Ruang Lingkup Buku</h2>
 
-Buku ini membangun fondasi utuh analisis dan sintesis mekanisme empat batang planar (<em>four-bar linkage</em>) beserta metode pusat sesaat kecepatan (<em>instant center</em> / IC). Pembaca dibimbing mulai dari verifikasi derajat kebebasan (Kutzbach), klasifikasi Hukum Grashof dan inversi rangka, evaluasi sudut transmisi minimum (γ<sub>min</sub>) dan posisi toggle, teorema Kennedy–Aronhold serta peta enam pusat sesaat, sintesis grafis dua hingga tiga kedudukan, hingga studi kasus mekanisme wiper, engsel pintu, suspensi <em>double-wishbone</em>, kemudi Ackermann, dan pengunci <em>toggle</em> industri.
-
-Fokus kendali mutu Teknik Mesin mencakup prinsip rekayasa mekanisme, pemilihan material awal dan toleransi pin/bushing, konsistensi satuan SI, kondisi operasi lingkungan, analisis keselamatan titik jepit (<em>pinch point</em>) beserta pelindung mekanis (<em>guarding</em>), serta penegasan batas antara metode grafis kertas manual dan pemodelan CAD/dinamika mesin lanjutan.
+<p>Buku ini membangun fondasi utuh analisis dan sintesis mekanisme empat batang planar (<em>four-bar linkage</em>) beserta metode pusat sesaat kecepatan (<em>instant center</em> / IC). Pembaca dibimbing mulai dari verifikasi derajat kebebasan (Kutzbach), klasifikasi Hukum Grashof dan inversi rangka, evaluasi sudut transmisi minimum (γ<sub>min</sub>) dan posisi toggle, teorema Kennedy–Aronhold serta peta enam pusat sesaat, sintesis grafis dua hingga tiga kedudukan, hingga studi kasus mekanisme wiper, engsel pintu, suspensi <em>double-wishbone</em>, kemudi Ackermann, dan pengunci <em>toggle</em> industri.</p>
+<p>Fokus kendali mutu Teknik Mesin mencakup prinsip rekayasa mekanisme, pemilihan material awal dan toleransi pin/bushing, konsistensi satuan SI, kondisi operasi lingkungan, analisis keselamatan titik jepit (<em>pinch point</em>) beserta pelindung mekanis (<em>guarding</em>), serta penegasan batas antara metode grafis kertas manual dan pemodelan CAD/dinamika mesin lanjutan.</p>
 
 <h2>Daftar Bab Buku 48</h2>
 
@@ -1247,7 +1248,7 @@ Fokus kendali mutu Teknik Mesin mencakup prinsip rekayasa mekanisme, pemilihan m
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara geometris mengapa sudut sapuan maju (cutting/advance stroke) membutuhkan putaran engkol lebih besar daripada langkah balik (return stroke).</p>
   <h4>Poin bahasan</h4><p>Perbandingan posisi ekstrem inner/outer dead center yang tidak berjarak 180° pada putaran engkol ketika garis perpanjangan engkol dan batang penghubung tidak kolinear terhadap sumbu gerak tetap; sudut ketidakseimbangan δ.</p>
-  <h4>Definisi &amp; notasi</h4><p>α + β = 360°; δ = |α − β| = |180° − β| · 2 (atau β = 180° − δ, α = 180° + δ).</p>
+  <h4>Definisi &amp; notasi</h4><p>α + β = 360°; δ = |α − β| / 2 = |180° − β| (sehingga β = 180° − δ dan α = 180° + δ, serta sudut selisih α − β = 2δ).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gambar lingkaran engkol berpusat di O₂ dengan jari-jari L₂. 2. Tandai dua posisi ekstrem B₁ dan B₂ rocker pada busur berpusat O₄ dengan jari-jari L₄. 3. Tarik garis lurus O₂B₁ dan O₂B₂ hingga memotong lingkaran engkol di A₁ dan A₂. 4. Ukur sudut putaran engkol maju α dan balik β (Myszka, 2012).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: jika langkah potong maju memerlukan α = 210° putaran engkol dan langkah balik kosong hanya memerlukan β = 150°, maka sudut ketidakseimbangan adalah δ = 30°. Waktu maju 1,40 kali lebih lama dibanding waktu balik tanpa mengubah kecepatan motor! Latihan: periksa apakah crank-rocker segaris dengan O₂B₁ dan O₂B₂ simetris memiliki δ = 0° (Q = 1).</p>
   <h4>Batas Cakupan</h4><p>Mekanisme quick-return tipe slotting/Whitworth menggunakan sendi geser dibahas dalam buku Slider-Crank dan Inversi (Buku 49).</p>
@@ -1463,7 +1464,9 @@ Fokus kendali mutu Teknik Mesin mencakup prinsip rekayasa mekanisme, pemilihan m
 
 <h2>Daftar Pustaka Utama</h2>
 
-- Myszka, D. H. (2012, ©2011). <em>Machines and Mechanisms: Applied Kinematic Analysis</em> (4th ed.). Pearson. ISBN 978-0-13-215780-3. (Bab 1–2 mobilitas dan empat batang; Bab 4–6 posisi, kecepatan, dan metode pusat sesaat; Bab 7 analisis grafis dan batas keakuratan).
-- Norton, R. L. (2020). <em>Design of Machinery: An Introduction to the Synthesis and Analysis of Mechanisms and Machines</em> (6th ed.). McGraw-Hill Higher Education. ISBN 978-1-260-11331-0. (Bab 2 sintesis dan Grashof; Bab 3–4 sintesis grafis dan posisi; Bab 6 kecepatan dan metode instant center; studi kasus dan keselamatan titik jepit).
-- Uicker, J. J., Jr., Pennock, G. R., &amp; Shigley, J. E. (2017). <em>Theory of Machines and Mechanisms</em> (5th ed.). Oxford University Press. ISBN 978-0-19-026450-5 (cetak 978-0-19-026448-2). (Bab 1–3 kinematika, inversi, teorema Kennedy-Aronhold; Bab 17 suspensi/kemudi dan transmisi gaya mekanisme).
-- Waldron, K. J., Kinzel, G. L., &amp; Agrawal, S. K. (2016). <em>Kinematics, Dynamics, and Design of Machinery</em> (3rd ed.). John Wiley &amp; Sons. ISBN 978-1-118-93328-2. (Bab 1–4 topologi tautan, mekanisme enam batang Watt dan Stephenson, sintesis posisi/motion generation, dan evaluasi toleransi praktis).
+<ul>
+  <li>Myszka, D. H. (2012, ©2011). <em>Machines and Mechanisms: Applied Kinematic Analysis</em> (4th ed.). Pearson. ISBN 978-0-13-215780-3. (Bab 1–2 mobilitas dan empat batang; Bab 4–6 posisi, kecepatan, dan metode pusat sesaat; Bab 7 analisis grafis dan batas keakuratan).</li>
+  <li>Norton, R. L. (2020). <em>Design of Machinery: An Introduction to the Synthesis and Analysis of Mechanisms and Machines</em> (6th ed.). McGraw-Hill Higher Education. ISBN 978-1-260-11331-0. (Bab 2 sintesis dan Grashof; Bab 3–4 sintesis grafis dan posisi; Bab 6 kecepatan dan metode instant center; studi kasus dan keselamatan titik jepit).</li>
+  <li>Uicker, J. J., Jr., Pennock, G. R., &amp; Shigley, J. E. (2017). <em>Theory of Machines and Mechanisms</em> (5th ed.). Oxford University Press. ISBN 978-0-19-026450-5 (cetak 978-0-19-026448-2). (Bab 1–3 kinematika, inversi, teorema Kennedy-Aronhold; Bab 17 suspensi/kemudi dan transmisi gaya mekanisme).</li>
+  <li>Waldron, K. J., Kinzel, G. L., &amp; Agrawal, S. K. (2016). <em>Kinematics, Dynamics, and Design of Machinery</em> (3rd ed.). John Wiley &amp; Sons. ISBN 978-1-118-93328-2. (Bab 1–4 topologi tautan, mekanisme enam batang Watt dan Stephenson, sintesis posisi/motion generation, dan evaluasi toleransi praktis).</li>
+</ul>
