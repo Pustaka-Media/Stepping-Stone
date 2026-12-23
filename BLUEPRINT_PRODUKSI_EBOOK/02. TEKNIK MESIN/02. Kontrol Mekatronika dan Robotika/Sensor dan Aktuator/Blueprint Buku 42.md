@@ -417,7 +417,7 @@
   <h4>Poin bahasan</h4><p>Pada tangki cairan panas, rangka baja memuai mendatar beberapa milimeter. Jika kaki load cell diikat kaku tanpa dudukan geser (<em>self-aligning</em>), gaya dorong termal masuk ke bodi sel sebagai error besar.</p>
   <h4>Definisi &amp; notasi</h4><p>Ekspansi linier <code>ΔL = α × L × ΔT</code>, dengan <code>α_baja ≈ 12×10⁻⁶ /°C</code> (Doebelin, 2003).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Diameter tangki <code>L = 3,0 m</code>, suhu naik <code>ΔT = 60 °C</code>. 2. <code>ΔL = 12×10⁻⁶ × 3.000 × 60 = 2,16 mm</code>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pergeseran 2,16 mm sudah cukup untuk menekuk sel balok geser dan merusak akurasi hingga puluhan kilogram tanpa mounting assembly yang tepat. Latihan: hitung pemuaian dek jembatan baja panjang <code>18 m</code> pada <code>ΔT = 25 °C</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pergeseran 2,16 mm sudah cukup untuk menekuk sel balok geser dan merusak akurasi hingga puluhan kilogram tanpa mounting assembly yang tepat. Latihan: hitung pemuaian pipa baja panjang <code>12 m</code> pada <code>ΔT = 30 °C</code>.</p>
   <h4>Batas Cakupan</h4><p>Jembatan menuju perangkat mounting Bab 13.</p>
   <h4>Keterkaitan</h4><p>Diterapkan pada jembatan timbang Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menyangga tangki air panas 90 °C langsung menggunakan baut rigid tanpa <em>ball-cup</em> atau <em>rocker pin</em>.</p>
@@ -529,8 +529,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memaksimalkan sensitivitas geser puntir murni sambil menolak gangguan lentur dan tarikan aksial.</p>
   <h4>Poin bahasan</h4><p>Puntiran murni menciptakan tegangan tarik dan tekan utama pada sudut <strong>±45°</strong> terhadap sumbu poros. Memasang empat gauge pada sudut ±45° membentuk jembatan penuh berkepekaan 4× lipat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Regangan geser utama pada permukaan poros pejal diameter <code>d</code>: <code>ε_45 = (16 × T) / (π × d³ × G)</code>, dengan <code>G</code> modulus geser (Pa) (Doebelin, 2003).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Poros baja <code>G = 80 GPa</code>, <code>d = 0,04 m</code>, <code>T = 200 N·m</code>. 2. Hitung <code>ε_45 ≈ (3.200) / (π × 6,4×10⁻⁵ × 80×10⁹) ≈ 199 µε</code>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Regangan normal utama pada sudut ±45° di permukaan poros pejal diameter <code>d</code>: <code>ε_45 = γ / 2 = (8 × T) / (π × d³ × G)</code>, dengan <code>γ</code> regangan geser (rad) dan <code>G</code> modulus geser (Pa) (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Poros baja <code>G = 80 GPa</code>, <code>d = 0,04 m</code>, <code>T = 200 N·m</code>. 2. Hitung <code>ε_45 = (8 × 200) / (π × 6,4×10⁻⁵ × 80×10⁹) ≈ 99,5 µε</code> per gauge.</p>
   <h4>Contoh &amp; latihan</h4><p>Semakin besar diameter poros untuk torsi yang sama, semakin kecil regangan yang timbul (sebanding <code>1/d³</code>), sehingga sensor torsi presisi sering memiliki bagian tengah yang diperkecil. Latihan: apa akibatnya jika satu gauge melenceng dari sudut 45°?</p>
   <h4>Batas Cakupan</h4><p>Fisika dasar transduser torsi poros.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 2 dan Bab 3.</p>
