@@ -595,7 +595,7 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Hitung arccos(K_1 · K_2) untuk memperoleh sudut potong secara langsung. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ambil bidang khatulistiwa z = 0 dengan kutub utara K_1 = (0, 0, 1) dan bidang meridian y = x dengan kutub K_2 = (−1/√2, 1/√2, 0), atau bidang miring dengan normal K_2 = (0, sin 40°, cos 40°). Maka cos(d_S(K_1, K_2)) = K_1 · K_2 = cos 40°, sehingga jarak kutub-ke-kutub d_S(K_1, K_2) = 40°, tepat sama dengan sudut sferis 40° di antara kedua lingkaran besar. Latihan cek: verifikasi kembali hasil 4C dengan identitas sferis pasangan.</p>
+  <p>Ambil bidang khatulistiwa z = 0 dengan kutub utara K_1 = (0, 0, 1) dan bidang miring bersudut 40° dengan kutub K_2 = (0, sin 40°, cos 40°). Maka cos(d_S(K_1, K_2)) = K_1 · K_2 = cos 40°, sehingga jarak kutub-ke-kutub d_S(K_1, K_2) = 40°, tepat sama dengan sudut sferis 40° di antara kedua bidang. Latihan cek: verifikasi kembali hasil 4C dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada geometri bola dasar Bab 4 ('Jarak kutub-ke-kutub sama dengan sudut sferis'); segitiga Eulerian mulai Bab 6.</p>
@@ -868,7 +868,7 @@
   <p>Segitiga tri-kuadranal: A(1, 0, 0), B(0, 1, 0), C(0, 0, 1) memiliki sisi a = b = c = 90° dan sudut A = B = C = 90°. Latihan cek: verifikasi kembali hasil 6A dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 6A: Definisi segitiga sferis ABC yang sah (Eulerian); tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 6A ('Definisi segitiga sferis ABC yang sah (Eulerian)'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 5 (Bulan Sabit Sferis (Lune) dan Luasnya) ke 6B (Todhunter, 2025, Bab 3).</p>
@@ -900,7 +900,7 @@
   <p>Jika A di khatulistiwa 0°, B di khatulistiwa 60°T, dan C di kutub utara, maka c = 60°, a = 90°, b = 90°, sudut C = 60°, A = B = 90°. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 6B: teori bola 'Konvensi penamaan sisi berhadapan dengan sudut'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 6B ('Konvensi penamaan sisi berhadapan dengan sudut'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 6A ke 6C (Van Brummelen, 2013, Bab 3).</p>
@@ -932,7 +932,7 @@
   <p>Tiga bidang koordinat x = 0, y = 0, z = 0 membagi bola menjadi 8 oktan yang masing-masing adalah segitiga siku-siku tri-kuadranal. Soal cepat: ganti data numerik 'Tiga lingkaran besar membentuk 8 segitiga sferis' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 6C berhenti di 'Tiga lingkaran besar membentuk 8 segitiga sferis'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 6C ('Tiga lingkaran besar membentuk 8 segitiga sferis'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 6B ke 6D (Todhunter, 2025, Bab 3).</p>
@@ -964,7 +964,7 @@
   <p>Jika ABC memiliki sisi (60°, 70°, 80°), segitiga kolunar terhadap A memiliki sisi (60°, 110°, 100°). Tantangan singkat: bandingkan keluaran 'Segitiga pelengkap (colunar triangle)' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 6D: 'Segitiga pelengkap (colunar triangle)'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 6D ('Segitiga pelengkap (colunar triangle)'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 6C ke 6E (Todhunter, 2025, Bab 3).</p>
@@ -996,7 +996,7 @@
   <p>Tiga titik (0°, 0°), (0°, 90°), dan (0°, 180°) semuanya di khatulistiwa sehingga gagal membentuk segitiga sferis sejati. Uji mandiri: modifikasi satu sudut atau sisi pada 'Segitiga sferis degenerat dan non-Eulerian (peringatan)', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 6E hanya 'Segitiga sferis degenerat dan non-Eulerian (peringatan)'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 6E ('Segitiga sferis degenerat dan non-Eulerian (peringatan)'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 6 menuju Bab 7 (Segitiga Kutub (Polar Triangle) dan Dualitas) (Van Brummelen, 2013, Bab 3).</p>
@@ -1035,7 +1035,7 @@
   <p>Untuk segitiga tri-kuadranal A(1,0,0), B(0,1,0), C(0,0,1), segitiga kutubnya berimpit tepat dengan dirinya sendiri (swadual!). Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 7A hanya 'Konstruksi segitiga kutub A'B'C' dari ABC'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 7A ('Konstruksi segitiga kutub A'B'C' dari ABC'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 6 (Segitiga Sferis: Definisi, Syarat Sah, dan Antipodal) ke 7B (Todhunter, 2025, Bab 4).</p>
@@ -1067,7 +1067,7 @@
   <p>Ambil segitiga tri-kuadranal ABC dengan A = (1, 0, 0), B = (0, 1, 0), dan C = (0, 0, 1). Kutub sisi BC di sisi A adalah A' = B × C = (1, 0, 0), B' = C × A = (0, 1, 0), C' = A × B = (0, 0, 1). Menghitung ulang polar dari A'B'C' memberi A'' = B' × C' = (1, 0, 0) = A, B'' = B, C'' = C, memverifikasi teorema timbal-balik secara eksak. Praktik langsung: selesaikan satu kasus baru bertema 'Teorema timbal-balik' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 7B: Teorema timbal-balik; tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 7B ('Teorema timbal-balik'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 7A ke 7C (Van Brummelen, 2013, Bab 4).</p>
@@ -1099,7 +1099,7 @@
   <p>Jika segitiga ABC memiliki sudut A = 70°, B = 80°, C = 90°, maka sisi segitiga kutubnya adalah a' = 110°, b' = 100°, c' = 90°!. Tugas pembaca: kerjakan versi terbalik dari contoh 7C untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 7C: teori bola 'Hubungan suplemen'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 7C ('Hubungan suplemen'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 7B ke 7D (Todhunter, 2025, Bab 4).</p>
@@ -1131,7 +1131,7 @@
   <p>Karena π &lt; A + B + C &lt; 3π, segitiga dengan jumlah sudut 270° (tri-kuadranal) atau bahkan 400° sangat mungkin terjadi di permukaan bola!. Latihan cek: verifikasi kembali hasil 7D dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 7D berhenti di 'Bukti batas jumlah sudut (180° hingga 540°) lewat segitiga kutub'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 7D ('Bukti batas jumlah sudut (180° hingga 540°) lewat segitiga kutub'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 7C ke 7E (Van Brummelen, 2013, Bab 4).</p>
@@ -1163,7 +1163,7 @@
   <p>Jika A(1,0,0), B(0,1,0), dan C(0, 1/√2, 1/√2) (b = 90°, c = 90°, a = 45°), maka A' = (1, 0, 0), B' = (0, 1/√2, −1/√2), C' = (0, 0, 1); terlihat a' = d_S(B', C') = 135° = 180° − 45° = 180° − A!. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 7E: 'Contoh perhitungan lengkap segitiga kutub dari koordinat vektor'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 7E ('Contoh perhitungan lengkap segitiga kutub dari koordinat vektor'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 7 menuju Bab 8 (Pertidaksamaan Sisi dan Sudut Segitiga Sferis) (Green, 1985, Bab 1–2).</p>
@@ -1202,7 +1202,7 @@
   <p>Sisi (40°, 50°, 100°) GAGAL membentuk segitiga sferis karena 40° + 50° = 90° &lt; 100°. Sisi (60°, 70°, 80°) LOLOS. Soal cepat: ganti data numerik 'Ketidaksamaan segitiga sferis' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 8A: 'Ketidaksamaan segitiga sferis'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 8A ('Ketidaksamaan segitiga sferis'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 7 (Segitiga Kutub (Polar Triangle) dan Dualitas) ke 8B (Todhunter, 2025, Bab 4).</p>
@@ -1234,7 +1234,7 @@
   <p>Tiga sisi (130°, 130°, 130°) memenuhi ketidaksamaan segitiga 130 + 130 &gt; 130, tetapi GAGAL karena kelilingnya 390° &gt; 360°!. Tantangan singkat: bandingkan keluaran 'Batas keliling segitiga sferis (antara 0 dan 2π)' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 8B hanya 'Batas keliling segitiga sferis (antara 0 dan 2π)'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 8B ('Batas keliling segitiga sferis (antara 0 dan 2π)'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 8A ke 8C (Van Brummelen, 2013, Bab 4).</p>
@@ -1266,7 +1266,7 @@
   <p>Sudut (170°, 170°, 10°) memenuhi 180° &lt; 350° &lt; 540°, tetapi GAGAL karena 170° + 170° − 10° = 330° &gt; 180°!. Uji mandiri: modifikasi satu sudut atau sisi pada 'Ketidaksamaan sudut hasil dualitas segitiga kutub', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 8C: Ketidaksamaan sudut hasil dualitas segitiga kutub; tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 8C ('Ketidaksamaan sudut hasil dualitas segitiga kutub'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 8B ke 8D (Todhunter, 2025, Bab 4).</p>
@@ -1298,7 +1298,7 @@
   <p>Jika suatu segitiga sferis memiliki dua sisi sama panjang 75° dan 75°, kedua sudut di hadapannya pasti sama besar. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 8D: teori bola 'Hubungan urutan sisi dan sudut berhadapan'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 8D ('Hubungan urutan sisi dan sudut berhadapan'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 8C ke 8E (Van Brummelen, 2013, Bab 4).</p>
@@ -1330,7 +1330,7 @@
   <p>Tripel sudut (100°, 110°, 120°): total = 330° ∈ (180°, 540°), dan 110 + 120 − 100 = 130° &lt; 180° ⇒ VALID!. Praktik langsung: selesaikan satu kasus baru bertema 'Daftar periksa validitas 3 sisi dan 3 sudut' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 8E berhenti di 'Daftar periksa validitas 3 sisi dan 3 sudut'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 8E ('Daftar periksa validitas 3 sisi dan 3 sudut'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 8 menuju Bab 9 (Lebihan Sferis (Spherical Excess) dan Teorema Girard) (Green, 1985, Bab 1–2).</p>
@@ -1369,7 +1369,7 @@
   <p>Untuk segitiga tri-kuadranal (90°, 90°, 90°), E = 270° − 180° = 90° = π/2 rad. Tugas pembaca: kerjakan versi terbalik dari contoh 9A untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 9A berhenti di 'Definisi lebihan sferis E = A + B + C − π'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 9A ('Definisi lebihan sferis E = A + B + C − π'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 8 (Pertidaksamaan Sisi dan Sudut Segitiga Sferis) ke 9B (Van Brummelen, 2013, Bab 5).</p>
@@ -1401,7 +1401,7 @@
   <p>Substitusi E = π/2 pada segitiga tri-kuadranal memberi Luas = R²(π/2) = πR²/2, tepat 1/8 dari luas total bola 4πR²!. Latihan cek: verifikasi kembali hasil 9B dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 9B: 'Bukti elegan Teorema Girard memakai enam lune'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 9B ('Bukti elegan Teorema Girard memakai enam lune'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 9A ke 9C (Todhunter, 2025, Bab 5).</p>
@@ -1433,7 +1433,7 @@
   <p>Segitiga kecil dengan lebihan sudut hanya E = 1' = 1/60° ≈ 2,9089 × 10⁻⁴ rad sudah memiliki luas ≈ 11.807 km². Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 9C hanya 'Luas segitiga sferis pada bola Bumi (skala kecil vs besar)'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 9C ('Luas segitiga sferis pada bola Bumi (skala kecil vs besar)'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 9B ke 9D (Green, 1985, Bab 1–2).</p>
@@ -1465,7 +1465,7 @@
   <p>Tidak ada segitiga sferis Eulerian yang memiliki luas melebihi setengah permukaan bola (2πR²). Soal cepat: ganti data numerik 'Menghitung batas lebihan sferis E dari 0 hingga 2π' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 9D: Menghitung batas lebihan sferis E dari 0 hingga 2π; tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 9D ('Menghitung batas lebihan sferis E dari 0 hingga 2π'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 9C ke 9E (Van Brummelen, 2013, Bab 5).</p>
@@ -1497,7 +1497,7 @@
   <p>Untuk A = 72°30', B = 64°15', C = 53°15': A + B + C = 190° ⇒ E = 10° = π/18 rad ≈ 0,174533 rad. Pada bola R = 10 cm, luas = 100 × 0,174533 ≈ 17,45 cm². Tantangan singkat: bandingkan keluaran 'Contoh perhitungan terpadu lebihan sferis dan luas' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 9E: teori bola 'Contoh perhitungan terpadu lebihan sferis dan luas'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 9E ('Contoh perhitungan terpadu lebihan sferis dan luas'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 9 menuju Bab 10 (Poligon Sferis dan Generalisasi Teorema Girard) (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -1536,7 +1536,7 @@
   <p>Sebuah segiempat sferis dengan keempat sudut 100° memiliki E_4 = 400° − 360° = 40° = 2π/9 rad ≈ 0,6981 rad, sehingga luasnya ≈ 0,6981 R². Uji mandiri: modifikasi satu sudut atau sisi pada 'Pembagian poligon sferis n-sisi menjadi n − 2 segitiga', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 10A: teori bola 'Pembagian poligon sferis n-sisi menjadi n − 2 segitiga'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 10A ('Pembagian poligon sferis n-sisi menjadi n − 2 segitiga'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 9 (Lebihan Sferis (Spherical Excess) dan Teorema Girard) ke 10B (Todhunter, 2025, Bab 5).</p>
@@ -1568,7 +1568,7 @@
   <p>Suatu daerah lintang-bujur di antara 0°U dan 45°U memang membentuk sudut 90° di khatulistiwa, tetapi sisi atasnya (45°U) adalah lingkaran kecil, bukan lingkaran besar!. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 10B berhenti di 'Kasus khusus segiempat sferis dan bujur sangkar sferis'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 10B ('Kasus khusus segiempat sferis dan bujur sangkar sferis'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 10A ke 10C (Van Brummelen, 2013, Bab 5).</p>
@@ -1600,7 +1600,7 @@
   <p>Jika lima sudut luar sebuah segilima sferis semuanya 60° (π/3), maka ∑ β_i = 5π/3 dan luas = R²(2π − 5π/3) = (π/3)R². Praktik langsung: selesaikan satu kasus baru bertema 'Hubungan poligon sferis dengan sudut luar' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 10C: 'Hubungan poligon sferis dengan sudut luar'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 10C ('Hubungan poligon sferis dengan sudut luar'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 10B ke 10D (Van Brummelen, 2013, Bab 5).</p>
@@ -1632,7 +1632,7 @@
   <p>Pada tetrahedron beraturan, tiap sudut segitiga sferisnya 120° ⇒ E = 180° = π; 4 × π = 4π!. Tugas pembaca: kerjakan versi terbalik dari contoh 10D untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 10D hanya 'Cacat sudut polihedra dan kaitan dengan bola'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 10D ('Cacat sudut polihedra dan kaitan dengan bola'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 10C ke 10E (Van Brummelen, 2013, Bab 5).</p>
@@ -1664,7 +1664,7 @@
   <p>Pada segilima sferis beraturan bersudut 112° (lebih dari 108°), E_5 = 560° − 540° = 20° = π/9 rad. Latihan cek: verifikasi kembali hasil 10E dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 10E: Latihan perhitungan luas poligon sferis; tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 10E ('Latihan perhitungan luas poligon sferis'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 10 menuju Bab 11 (Segitiga Sferis di Berbagai Posisi Khusus) (Todhunter, 2025, Bab 5).</p>
@@ -1703,7 +1703,7 @@
   <p>Untuk segitiga sama sisi bersisi a = 60° (π/3 rad), cos A = (1/2) / (3/2) = 1/3 sehingga A = arccos(1/3) ≈ 70,53° (≈ 1,2310 rad), lebih besar dari 60°. Pendekatan radian untuk a = 0,2 rad memberi A ≈ 1,0472 + 0,04/6,9282 ≈ 1,0530 rad (≈ 60,33°). Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 11A: Segitiga sama sisi sferis (a = b = c); tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 11A ('Segitiga sama sisi sferis (a = b = c)'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 10 (Poligon Sferis dan Generalisasi Teorema Girard) ke 11B (Todhunter, 2025, Bab 6).</p>
@@ -1735,7 +1735,7 @@
   <p>Setiap segitiga sama kaki sferis dapat dipecah menjadi dua segitiga siku-siku identik (siap untuk Buku 21!). Soal cepat: ganti data numerik 'Segitiga sama kaki sferis dan simetri garis bagi' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 11B: teori bola 'Segitiga sama kaki sferis dan simetri garis bagi'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 11B ('Segitiga sama kaki sferis dan simetri garis bagi'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 11A ke 11C (Todhunter, 2025, Bab 6).</p>
@@ -1767,7 +1767,7 @@
   <p>Segitiga (khatulistiwa 0°, khatulistiwa 40°T, kutub utara) adalah birektangular: A = B = 90°, C = 40°, a = b = 90°, c = 40°. Tantangan singkat: bandingkan keluaran 'Segitiga siku-siku sferis (satu, dua, atau tiga sudut 90°)' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 11C berhenti di 'Segitiga siku-siku sferis (satu, dua, atau tiga sudut 90°)'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 11C ('Segitiga siku-siku sferis (satu, dua, atau tiga sudut 90°)'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 11B ke 11D (Van Brummelen, 2013, Bab 6).</p>
@@ -1799,7 +1799,7 @@
   <p>Setiap segitiga dengan satu titik di kutub utara dan dua titik lain di khatulistiwa bersifat birektangular sekaligus bi-kuadranal. Uji mandiri: modifikasi satu sudut atau sisi pada 'Segitiga kuadranal (satu sisi tepat 90°)', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 11D: 'Segitiga kuadranal (satu sisi tepat 90°)'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 11D ('Segitiga kuadranal (satu sisi tepat 90°)'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 11C ke 11E (Todhunter, 2025, Bab 6).</p>
@@ -1831,7 +1831,7 @@
   <p>Pada segitiga tri-kuadranal, C = 90° tetapi A + B = 180° (bukan 90°!). Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 11E hanya 'Ringkasan batas nilai sudut pada segitiga siku-siku'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 11E ('Ringkasan batas nilai sudut pada segitiga siku-siku'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 11 menuju Bab 12 (Batas Geometris Datar (R → ∞) dan Aproksimasi Lokal) (Van Brummelen, 2013, Bab 6).</p>
@@ -1870,7 +1870,7 @@
   <p>Untuk segitiga bersisi s = 10 km di Bumi (R = 6.371 km), s/R ≈ 0,00157 rad sehingga sin(s/R) dan s/R cocok sampai 6 angka di belakang koma!. Praktik langsung: selesaikan satu kasus baru bertema 'Skala sudut pusat a = s_a / R saat R → ∞' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 12A hanya 'Skala sudut pusat a = s_a / R saat R → ∞'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 12A ('Skala sudut pusat a = s_a / R saat R → ∞'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 11 (Segitiga Sferis di Berbagai Posisi Khusus) ke 12B (Green, 1985, Bab 1–2).</p>
@@ -1902,7 +1902,7 @@
   <p>Segitiga sama sisi 1 km² di Bumi memiliki lebihan sudut E ≈ 1 / (6371)² ≈ 2,46 × 10⁻⁸ rad ≈ 0,0051 detik busur — jauh di bawah batas alat ukur biasa. Tugas pembaca: kerjakan versi terbalik dari contoh 12B untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 12B: Konvergensi jumlah sudut ke 180° dan E → 0; tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 12B ('Konvergensi jumlah sudut ke 180° dan E → 0'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 12A ke 12C (Van Brummelen, 2013, Bab 6).</p>
@@ -1934,7 +1934,7 @@
   <p>Bila segitiga geodesi memiliki sudut A = 60°00'03'', B = 60°00'03'', C = 60°00'03'', maka E = 9'' sehingga sudut datar ekuivalennya adalah masing-masing 60°00'00''. Latihan cek: verifikasi kembali hasil 12C dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 12C: teori bola 'Teorema Legendre (pratinjau koreksi kelengkungan)'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 12C ('Teorema Legendre (pratinjau koreksi kelengkungan)'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 12B ke 12D (Todhunter, 2025, Bab 6).</p>
@@ -1966,7 +1966,7 @@
   <p>Pada s = 1.000 km (s/R ≈ 0,157), galat relatif rumus datar ≈ 0,41%. Pada s = 5.000 km (antar-benua), s/R ≈ 0,785 sehingga geometri datar gagal total (~10% galat)!. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 12D berhenti di 'Kapan geometri datar mulai gagal secara signifikan?'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 12D ('Kapan geometri datar mulai gagal secara signifikan?'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 12C ke 12E (Green, 1985, Bab 1–2).</p>
@@ -1998,7 +1998,7 @@
   <p>Segitiga survei dengan luas 1.000 km² memiliki lebihan sferis E ≈ 206.265 × 1.000 / 4,059 × 10⁷ ≈ 5,08''. Soal cepat: ganti data numerik 'Contoh perhitungan koreksi kelengkungan geodesi' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 12E: 'Contoh perhitungan koreksi kelengkungan geodesi'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 12E ('Contoh perhitungan koreksi kelengkungan geodesi'): segitiga sferis/kutub di Buku 20; Napier di Buku 21 dan oblik di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 12 menuju Bab 13 (Kekongruenan Segitiga Sferis) (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -2037,7 +2037,7 @@
   <p>Di permukaan bola, dua segitiga yang merupakan bayangan cermin satu sama lain (seperti di belahan utara dan selatan) sama luas tetapi tidak dapat digeser langsung tanpa keluar dari bola. Tantangan singkat: bandingkan keluaran 'Kriteria SSS, SAS, dan ASA pada bola' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 13A: 'Kriteria SSS, SAS, dan ASA pada bola'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 13A ('Kriteria SSS, SAS, dan ASA pada bola'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 12 (Batas Geometris Datar (R → ∞) dan Aproksimasi Lokal) ke 13B (Todhunter, 2025, Bab 7).</p>
@@ -2069,7 +2069,7 @@
   <p>Satu-satunya segitiga sama sisi sferis yang memiliki ketiga sudut 90° adalah segitiga bersisi 90° (tak mungkin bersisi 45° atau 120°!). Uji mandiri: modifikasi satu sudut atau sisi pada 'Fakta unik', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 13B hanya 'Fakta unik'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 13B ('Fakta unik'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 13A ke 13C (Van Brummelen, 2013, Bab 7).</p>
@@ -2101,7 +2101,7 @@
   <p>Jika dua segitiga sferis memiliki sudut identik, lebihan sudut E-nya sama sehingga luasnya R²E wajib persis sama!. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 13C: Mengapa kesebangunan gagal pada bola?; tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 13C ('Mengapa kesebangunan gagal pada bola?'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 13B ke 13D (Van Brummelen, 2013, Bab 7).</p>
@@ -2133,7 +2133,7 @@
   <p>Segitiga ABC dan segitiga antipodalnya A'B'C' selalu kongruen simetris (enantiomorf), memiliki luas sama, namun det = −det. Praktik langsung: selesaikan satu kasus baru bertema 'Kongruen langsung vs simetris (pencerminan)' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 13D: teori bola 'Kongruen langsung vs simetris (pencerminan)'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 13D ('Kongruen langsung vs simetris (pencerminan)'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 13C ke 13E (Todhunter, 2025, Bab 7).</p>
@@ -2165,7 +2165,7 @@
   <p>Segitiga tri-kuadranal sama dengan bayangan cerminnya sendiri; segitiga dengan sisi (50°, 60°, 70°) tidak dapat digeser menutupi cerminnya di permukaan bola. Tugas pembaca: kerjakan versi terbalik dari contoh 13E untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 13E berhenti di 'Latihan penentuan jenis kekongruenan'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 13E ('Latihan penentuan jenis kekongruenan'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 13 menuju Bab 14 (Koordinat Geografis dan Istilah Dasar Bola Bumi) (Green, 1985, Bab 1–2).</p>
@@ -2204,7 +2204,7 @@
   <p>Titik di Banda Aceh (~5,55°U, 95,32°T) memiliki kolatitude 90° − 5,55° = 84,45° dari kutub utara. Latihan cek: verifikasi kembali hasil 14A dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 14A berhenti di 'Khatulistiwa, kutub, dan meridian sebagai lingkaran besar'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 14A ('Khatulistiwa, kutub, dan meridian sebagai lingkaran besar'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 13 (Kekongruenan Segitiga Sferis) ke 14B (Green, 1985, Bab 1–2).</p>
@@ -2236,7 +2236,7 @@
   <p>Pada khatulistiwa (φ = 0°), 1° bujur ≈ 111,19 km; pada lintang 60°U (cos 60° = 0,5), 1° bujur hanya ≈ 55,60 km!. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 14B: 'Paralel lintang sebagai lingkaran kecil'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 14B ('Paralel lintang sebagai lingkaran kecil'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 14A ke 14C (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -2268,7 +2268,7 @@
   <p>Untuk A di khatulistiwa (0°, 0°) dan B di (0°, 90°T), segitiga PAB adalah tri-kuadranal dengan PA = 90°, PB = 90°, dan ∠APB = 90°. Soal cepat: ganti data numerik 'Membentuk segitiga kutub P-A-B dari dua kota' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 14C hanya 'Membentuk segitiga kutub P-A-B dari dua kota'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 14C ('Membentuk segitiga kutub P-A-B dari dua kota'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 14B ke 14D (Van Brummelen, 2013, Bab 7).</p>
@@ -2300,7 +2300,7 @@
   <p>Kota A (10°U, 100°T) dan B (20°S, 100°T) berada di meridian sama, sehingga jarak sferisnya tepat 30° = 1.800 mil laut ≈ 3.335,8 km. Tantangan singkat: bandingkan keluaran 'Selisih lintang dan bujur sebagai sudut pusat' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 14D: Selisih lintang dan bujur sebagai sudut pusat; tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 14D ('Selisih lintang dan bujur sebagai sudut pusat'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 14C ke 14E (Green, 1985, Bab 1–2).</p>
@@ -2332,7 +2332,7 @@
   <p>Kesalahan model bola dibanding ellipsoid untuk jarak besar umumnya kurang dari 0,5% — cukup akurat untuk pemahaman awal. Uji mandiri: modifikasi satu sudut atau sisi pada 'Latihan singkat model bola vs ellipsoid Bumi (batas asumsi)', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 14E: teori bola 'Latihan singkat model bola vs ellipsoid Bumi (batas asumsi)'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 14E ('Latihan singkat model bola vs ellipsoid Bumi (batas asumsi)'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 14 menuju Bab 15 (Lingkaran Dalam dan Lingkaran Luar Segitiga Sferis) (Green, 1985, Bab 1–2).</p>
@@ -2371,7 +2371,7 @@
   <p>Untuk segitiga tri-kuadranal (90°, 90°, 90°), pusat I berada di (1/√3, 1/√3, 1/√3) sehingga cos r = √(2/3) dan r ≈ 35,26°. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 15A: teori bola 'Lingkaran dalam (incircle) dan jari-jari sudut r'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 15A ('Lingkaran dalam (incircle) dan jari-jari sudut r'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 14 (Koordinat Geografis dan Istilah Dasar Bola Bumi) ke 15B (Todhunter, 2025, Bab 8).</p>
@@ -2403,7 +2403,7 @@
   <p>Untuk segitiga tri-kuadranal A(1,0,0), B(0,1,0), C(0,0,1), pusat lingkaran luar adalah (1/√3, 1/√3, 1/√3) sehingga cos R_s = 1/√3 dan R_s ≈ 54,74° (perhatikan r + R_s = 90°!). Praktik langsung: selesaikan satu kasus baru bertema 'Lingkaran luar (circumcircle) dan jari-jari sudut R_s' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 15B berhenti di 'Lingkaran luar (circumcircle) dan jari-jari sudut R_s'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 15B ('Lingkaran luar (circumcircle) dan jari-jari sudut R_s'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 15A ke 15C (Todhunter, 2025, Bab 8).</p>
@@ -2435,7 +2435,7 @@
   <p>Uji numerik dari Bab 15A–B: 35,26° + 54,74° = 90,00° — cocok sempurna!. Tugas pembaca: kerjakan versi terbalik dari contoh 15C untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 15C: 'Dualitas r + R'_s = 90° via segitiga kutub'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 15C ('Dualitas r + R'_s = 90° via segitiga kutub'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 15B ke 15D (Todhunter, 2025, Bab 8).</p>
@@ -2464,10 +2464,10 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Gunakan konstruksi garis bagi sudut luar. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada segitiga sama sisi bersisi a = 60° dengan sudut A = 70,53° (s = 90°), segitiga kolunar memiliki sudut komplemen π − A = 109,47° dan sisi b_1 = c_1 = 120°. Menggunakan rumus jari-jari lingkaran dalam tan r_a = sin(s − b) tan(A/2) diperoleh tan r_a = sin 30° · tan 35,264° = 0,5 · 0,70711 = 0,35355 sehingga jari-jari lingkaran singgung luar r_a ≈ 19,47°. Latihan cek: verifikasi kembali hasil 15D dengan identitas sferis pasangan.</p>
+  <p>Pada segitiga sama sisi bersisi a = 60° dengan sudut A = 70,53° (semi-perimeter s = 90°), segitiga kolunar memiliki sudut suplemen π − A = 109,47° dan semi-perimeter s_1 = π − (s − a) = 150°. Jari-jari lingkaran singgung luar r_a memenuhi tan r_a = sin s · tan(A/2) = sin 90° · tan 35,264° = 0,70711 ⇒ r_a ≈ 35,26° (sebagai pembanding, jari-jari lingkaran dalam adalah tan r = sin(s − a) tan(A/2) = 0,35355 ⇒ r ≈ 19,47°). Latihan cek: verifikasi kembali hasil 15D dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 15D hanya 'Titik tinggi dan lingkaran singgung luar (pratinjau)'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 15D ('Titik tinggi dan lingkaran singgung luar (pratinjau)'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 15C ke 15E (Todhunter, 2025, Bab 8).</p>
@@ -2499,7 +2499,7 @@
   <p>Untuk A(1,0,0), B(0,1,0), C(0,0,1): B − A = (−1,1,0), C − A = (−1,0,1), sehingga n = (1,1,1) dan cos R_s = 1/√3 ⇒ R_s ≈ 54,74°. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 15E: Latihan mencari pusat lingkaran luar dari 3 titik di bola; tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 15E ('Latihan mencari pusat lingkaran luar dari 3 titik di bola'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 15 menuju Bab 16 (Proyeksi Datar dan Visualisasi Bola (Ringkas)) (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -2538,7 +2538,7 @@
   <p>Titik (0, 0, 1) jatuh ke (0, 0), sedangkan titik pada lintang 45°U (z = 1/√2) jatuh ke jarak 1 dari pusat peta. Soal cepat: ganti data numerik 'Proyeksi gnomonik' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 16A: Proyeksi gnomonik; tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 16A ('Proyeksi gnomonik'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 15 (Lingkaran Dalam dan Lingkaran Luar Segitiga Sferis) ke 16B (Van Brummelen, 2013, Bab 8).</p>
@@ -2570,7 +2570,7 @@
   <p>Khatulistiwa (z = 0) dipetakan tetap menjadi lingkaran satuan X² + Y² = 1; kutub utara (0, 0, 1) jatuh tepat ke (0, 0). Tantangan singkat: bandingkan keluaran 'Proyeksi stereografis' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 16B: teori bola 'Proyeksi stereografis'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 16B ('Proyeksi stereografis'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 16A ke 16C (Van Brummelen, 2013, Bab 8).</p>
@@ -2602,7 +2602,7 @@
   <p>Pada peta Mercator, Greenland tampak sebesar Afrika padahal luas aslinya hanya sekitar 1/14 luas Afrika!. Uji mandiri: modifikasi satu sudut atau sisi pada 'Mengapa semua peta datar mendistorsi bola?', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 16C berhenti di 'Mengapa semua peta datar mendistorsi bola?'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 16C ('Mengapa semua peta datar mendistorsi bola?'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 16B ke 16D (Green, 1985, Bab 1–2).</p>
@@ -2634,7 +2634,7 @@
   <p>Pada peta datar, rute terpendek melengkung ke arah kutub. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 16D: 'Kurva rhumb line (loksodrom) vs lingkaran besar'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 16D ('Kurva rhumb line (loksodrom) vs lingkaran besar'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 16C ke 16E (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -2666,7 +2666,7 @@
   <p>Bayangan A(1,0,0) → (1,0); B(0,1,0) → (0,1); C(0,0,1) → (0,0). Ketiga segmen/busur di peta bertemu dengan sudut tepat 90°!. Praktik langsung: selesaikan satu kasus baru bertema 'Latihan konversi proyeksi stereografis 3 titik' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 16E hanya 'Latihan konversi proyeksi stereografis 3 titik'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 16E ('Latihan konversi proyeksi stereografis 3 titik'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 16 menuju Bab 17 (Kesalahan Umum dalam Geometri Sferis) (Van Brummelen, 2013, Bab 8).</p>
@@ -2705,7 +2705,7 @@
   <p>Mencoba mencari C = 180° − A − B saat A = 100° dan B = 90° menghasilkan sudut negatif yang mustahil!. Tugas pembaca: kerjakan versi terbalik dari contoh 17A untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 17A hanya 'Memakai A + B + C = 180° pada bola'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 17A ('Memakai A + B + C = 180° pada bola'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 16 (Proyeksi Datar dan Visualisasi Bola (Ringkas)) ke 17B (Van Brummelen, 2013, Bab 9).</p>
@@ -2737,7 +2737,7 @@
   <p>Di lintang 60°U, rute paralel bujur 180° lebih panjang sekitar 50% dibanding rute melintasi kutub utara. Latihan cek: verifikasi kembali hasil 17B dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 17B: Mengira jarak paralel lintang adalah jarak terpendek; tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 17B ('Mengira jarak paralel lintang adalah jarak terpendek'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 17A ke 17C (Green, 1985, Bab 1–2).</p>
@@ -2769,7 +2769,7 @@
   <p>Pada R = 1 dan E = 90° (tri-kuadranal), memakai derajat menghasilkan 90 (salah besar, luas seluruh bola saja 4π ≈ 12,57!), bukan π/2 ≈ 1,571. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 17C: teori bola 'Lupa mengubah E ke radian saat menghitung luas'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 17C ('Lupa mengubah E ke radian saat menghitung luas'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 17B ke 17D (Todhunter, 2025, Bab 8).</p>
@@ -2801,7 +2801,7 @@
   <p>Jangan pernah menulis sin(500 km); tulis sin(500/6371 rad) = sin(4,497°). Soal cepat: ganti data numerik 'Menukar sisi a (sudut) dengan panjang busur fisik s_a' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 17D berhenti di 'Menukar sisi a (sudut) dengan panjang busur fisik s_a'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 17D ('Menukar sisi a (sudut) dengan panjang busur fisik s_a'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 17C ke 17E (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -2833,7 +2833,7 @@
   <p>Bandingkan dua segitiga sama sisi pada bola satuan: Segitiga 1 bersisi a = 60° memiliki sudut A = arccos(1/3) ≈ 70,53° dan lebihan sferis E_1 = 3(70,53°) − 180° = 31,59° (luas ≈ 0,5513 sr). Segitiga 2 bersisi a = 90° memiliki sudut A = 90° dan E_2 = 90° (luas ≈ 1,5708 sr). Jadi AAA tidak mungkin menghasilkan dua segitiga berukuran berbeda pada bola yang sama. Tantangan singkat: bandingkan keluaran 'Mengira dua segitiga dengan sudut sama (AAA) boleh beda ukuran' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 17E: 'Mengira dua segitiga dengan sudut sama (AAA) boleh beda ukuran'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 17E ('Mengira dua segitiga dengan sudut sama (AAA) boleh beda ukuran'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 17 menuju Bab 18 (Latihan Sintesis dan Transisi ke Buku 21–22) (Van Brummelen, 2013, Bab 9).</p>
@@ -2872,7 +2872,7 @@
   <p>Di Buku 21, segitiga siku-siku C = 90° akan diselesaikan cepat dengan lingkaran Napier; di Buku 22, segitiga oblik diselesaikan dengan hukum kosinus dan sinus sferis. Uji mandiri: modifikasi satu sudut atau sisi pada 'Peta hubungan Buku 20 ke Buku 21 dan 22', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 18A: 'Peta hubungan Buku 20 ke Buku 21 dan 22'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 18A ('Peta hubungan Buku 20 ke Buku 21 dan 22'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 17 (Kesalahan Umum dalam Geometri Sferis) ke 18B (Van Brummelen, 2013, Bab 9).</p>
@@ -2904,7 +2904,7 @@
   <p>Diberikan P(1,0,0) dan Q(0, 1/√2, 1/√2) di S²: P · Q = 0 sehingga θ = 90° (π/2), normal bidang n = (0, −1/√2, 1/√2), dan kedua kutubnya adalah ±n. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan khusus 18B hanya 'Latihan sintesis 1'; oblik penuh milik Buku 22.</p>
+  <p>Lingkup 18B ('Latihan sintesis 1'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 18A ke 18C (Green, 1985, Bab 1–2).</p>
@@ -2936,7 +2936,7 @@
   <p>Jika ABC memiliki A = 80°, B = 95°, C = 115°, maka a' = 100°, b' = 85°, c' = 65° (total = 250° &lt; 360°, valid!). Praktik langsung: selesaikan satu kasus baru bertema 'Latihan sintesis 2' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 18C: Latihan sintesis 2; tidak merambah Bab 6+ atau Buku 21.</p>
+  <p>Lingkup 18C ('Latihan sintesis 2'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 18B ke 18D (Todhunter, 2025, Bab 8).</p>
@@ -2968,7 +2968,7 @@
   <p>Segitiga sferis dengan sudut (90°, 60°, 60°) memiliki E = 30° = π/6 rad, sehingga luasnya tepat πR²/6 (1/24 dari luas total bola!). Tugas pembaca: kerjakan versi terbalik dari contoh 18D untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 18D: teori bola 'Latihan sintesis 3'; haversine dikaji di Buku 23.</p>
+  <p>Lingkup 18D ('Latihan sintesis 3'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 18C ke 18E (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -3000,7 +3000,7 @@
   <p>Tripel (120°, 120°, 120°) punya keliling 360° sehingga DEGENERAT (berada pada satu lingkaran besar penuh!). Latihan cek: verifikasi kembali hasil 18E dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 18E berhenti di 'Latihan sintesis 4'; hukum Napier di Buku 21.</p>
+  <p>Lingkup 18E ('Latihan sintesis 4'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 18D ke 18F (Todhunter, 2025, Bab 8).</p>
@@ -3032,7 +3032,7 @@
   <p>(1) 'Dua lingkaran besar berbeda berpotongan di tepat dua titik antipodal' (Benar). (2) 'Segitiga sferis dapat memiliki tiga sudut 90°' (Benar). (3) 'Dua segitiga sferis dengan AAA sama selalu kongruen pada bola yang sama' (Benar). (4) 'Luas lune 90° adalah πR²/2' (Benar). (5) 'Di luar khatulistiwa, busur paralel adalah jalur terpendek' (Salah). Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tegas pada 18F: 'Uji diagnostik akhir'; astronomi bola disisihkan ke Buku 24.</p>
+  <p>Lingkup 18F ('Uji diagnostik akhir'): sintesis geometri sferis murni; navigasi/astronomi di Buku 23–24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Buku 20; prasyarat Buku 21 (Aturan Napier dan Segitiga Siku-Siku Sferis) (Van Brummelen, 2013, Bab 9).</p>
