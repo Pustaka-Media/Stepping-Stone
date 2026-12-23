@@ -77,7 +77,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah klasifikasi: (1) periksa apakah variabel bebas $t$ kontinu atau diskrit ($k$); (2) periksa apakah nilai fungsi dapat mengambil bilangan riil kontinu atau hanya himpunan tingkat berhingga; (3) tentukan alat analisis (Laplace untuk analog, transformasi-Z untuk waktu-diskrit linier).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Keluaran sakelar termo-mekanis (on/off) kontinu dalam waktu namun bernilai diskrit $\{0, 1\}$. Keluaran pencuplik ideal dengan $T_s = 0{',01'}\text{ s}$ tanpa kuantisasi bernilai kontinu namun diskrit dalam waktu. Latihan: klasifikasikan sinyal encoder kuadratur yang dibaca tiap $5\text{ ms}$ dan jelaskan sumber diskretisasinya.</p>
+  <p>Keluaran sakelar termo-mekanis (on/off) kontinu dalam waktu namun bernilai diskrit $\{0, 1\}$. Keluaran pencuplik ideal dengan $T_s = 0{,01}\text{ s}$ tanpa kuantisasi bernilai kontinu namun diskrit dalam waktu. Latihan: klasifikasikan sinyal encoder kuadratur yang dibaca tiap $5\text{ ms}$ dan jelaskan sumber diskretisasinya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan analisis derau kuantisasi stokastik ditunda hingga Bab 16; pemrosesan sinyal audio atau citra tidak termasuk cakupan.</p>
   <h4>Keterkaitan</h4>
@@ -119,7 +119,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur lima tahap: (1) turunkan $G(s)$ beserta tunda fisik $\theta$; (2) pilih $T_s$ awal dari bandwidth atau waktu naik; (3) hitung $G(z)$ dengan ZOH atau rancang $C(s)$ lalu petakan ke $D(z)$; (4) uji kutub loop tertutup $|z_i| < 1$ dan margin fasa; (5) evaluasi kuantisasi dan beban komputasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada sistem posisi motor DC dengan waktu naik target $t_r = 0{',2'}\text{ s}$, pemilihan awal $T_s \approx t_r / 20 = 0{',01'}\text{ s}$ ($f_s = 100\text{ Hz}$) memberikan titik awal yang aman untuk simulasi sebelum verifikasi efek tunda ZOH. Latihan: urutkan kembali tahapan desain bila terjadi osilasi tak terduga saat pengujian perangkat keras dan sebutkan parameter pertama yang harus diaudit.</p>
+  <p>Pada sistem posisi motor DC dengan waktu naik target $t_r = 0{,2}\text{ s}$, pemilihan awal $T_s \approx t_r / 20 = 0{,01}\text{ s}$ ($f_s = 100\text{ Hz}$) memberikan titik awal yang aman untuk simulasi sebelum verifikasi efek tunda ZOH. Latihan: urutkan kembali tahapan desain bila terjadi osilasi tak terduga saat pengujian perangkat keras dan sebutkan parameter pertama yang harus diaudit.</p>
   <h4>Batas Cakupan</h4>
   <p>Tahapan ini bersifat kerangka metodologis tingkat buku; derivasi matematis tiap tahap diuraikan pada Bab 2 sampai Bab 18.</p>
   <h4>Keterkaitan</h4>
@@ -145,7 +145,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah pemodelan: (1) pastikan sinyal $x(t)$ kontinu pada setiap titik $t=kT_s$; (2) kalikan dengan deret impuls periodik $T_s$; (3) ambil transformasi Laplace satu sisi $X^*(s) = \sum_{k=0}^{\infty}x(kT_s)e^{-kT_s s}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk sinyal sinus $x(t) = 2\sin(2\pi \cdot 5 t)$ yang dicuplik pada $f_s = 50\text{ Hz}$ ($T_s = 0{',02'}\text{ s}$), empat cuplikan pertama ($k=0,1,2,3$) adalah $x[0]=0$, $x[1]=2\sin(0{',2'}\pi) \approx 1{',176'}$, $x[2]=2\sin(0{',4'}\pi) \approx 1{',902'}$, dan $x[3]=2\sin(0{',6'}\pi) \approx 1{',902'}$. Latihan: hitung $x[4]$ dan $x[5]$ serta tentukan jumlah cuplikan per satu periode penuh sinus.</p>
+  <p>Untuk sinyal sinus $x(t) = 2\sin(2\pi \cdot 5 t)$ yang dicuplik pada $f_s = 50\text{ Hz}$ ($T_s = 0{,02}\text{ s}$), empat cuplikan pertama ($k=0,1,2,3$) adalah $x[0]=0$, $x[1]=2\sin(0{,2}\pi) \approx 1{,176}$, $x[2]=2\sin(0{,4}\pi) \approx 1{,902}$, dan $x[3]=2\sin(0{,6}\pi) \approx 1{,902}$. Latihan: hitung $x[4]$ dan $x[5]$ serta tentukan jumlah cuplikan per satu periode penuh sinus.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rangkaian sakelar sampel-dan-tahan (track-and-hold) tingkat transistor yang menjadi ranah elektronika analog.</p>
   <h4>Keterkaitan</h4>
@@ -187,7 +187,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) tentukan frekuensi komponen tertinggi yang bermakna $f_{\text{maks}}$ (termasuk harmonik gangguan penting); (2) hitung batas bawah mutlak $f_s > 2f_{\text{maks}}$; (3) pada kasus tepat $f_s = 2f_{\text{maks}}$, perhatikan risiko cuplikan nol jika fasa awal $0$ rad pada $\sin(\omega t)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika sinyal sinus $f = 50\text{ Hz}$ dicuplik tepat pada $f_s = 100\text{ Hz}$ dengan fasa nol, seluruh cuplikan bernilai $\sin(k\pi) = 0$ sehingga sinyal tampak hilang. Untuk sinyal getaran maksimum $120\text{ Hz}$, syarat Nyquist ketat menuntut $f_s > 240\text{ Hz}$ (mis. dipilih $f_s = 1000\text{ Hz}$ untuk desain kendali). Latihan: tentukan laju Nyquist dan rentang $f_s$ praktis untuk loop suhu dengan bandwidth $0{',05'}\text{ Hz}$.</p>
+  <p>Jika sinyal sinus $f = 50\text{ Hz}$ dicuplik tepat pada $f_s = 100\text{ Hz}$ dengan fasa nol, seluruh cuplikan bernilai $\sin(k\pi) = 0$ sehingga sinyal tampak hilang. Untuk sinyal getaran maksimum $120\text{ Hz}$, syarat Nyquist ketat menuntut $f_s > 240\text{ Hz}$ (mis. dipilih $f_s = 1000\text{ Hz}$ untuk desain kendali). Latihan: tentukan laju Nyquist dan rentang $f_s$ praktis untuk loop suhu dengan bandwidth $0{,05}\text{ Hz}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Rekonstruksi sinc ideal bersifat non-kausal sehingga hanya menjadi acuan teoretis; sistem nyata memakai ZOH (Bab 3).</p>
   <h4>Keterkaitan</h4>
@@ -255,7 +255,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah derivasi: (1) respons impuls ZOH adalah $h(t) = 1(t) - 1(t - T_s)$; (2) ambil transformasi Laplace untuk memperoleh $G_{\text{ZOH}}(s) = \frac{1}{s} - \frac{e^{-sT_s}}{s} = \frac{1 - e^{-sT_s}}{s}$; (3) kalikan dengan plant $G_p(s)$ dalam pemodelan ekuivalen diskrit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $T_s = 0{',05'}\text{ s}$, jika urutan perintah DAC adalah $u[0]=1{',0'}\text{ V}$, $u[1]=2{',5'}\text{ V}$, dan $u[2]=2{',0'}\text{ V}$, maka $u_a(t)$ bernilai konstan $1{',0'}\text{ V}$ pada $[0; 0{',05'})$ s, $2{',5'}\text{ V}$ pada $[0{',05'}; 0{',10'})$ s, dan $2{',0'}\text{ V}$ pada $[0{',10'}; 0{',15'})$ s. Latihan: tuliskan ekspresi domain waktu $u_a(t)$ memakai kombinasi fungsi tangga satuan $1(t - kT_s)$.</p>
+  <p>Pada $T_s = 0{,05}\text{ s}$, jika urutan perintah DAC adalah $u[0]=1{,0}\text{ V}$, $u[1]=2{,5}\text{ V}$, dan $u[2]=2{,0}\text{ V}$, maka $u_a(t)$ bernilai konstan $1{,0}\text{ V}$ pada $[0; 0{,05})$ s, $2{,5}\text{ V}$ pada $[0{,05}; 0{,10})$ s, dan $2{,0}\text{ V}$ pada $[0{,10}; 0{,15})$ s. Latihan: tuliskan ekspresi domain waktu $u_a(t)$ memakai kombinasi fungsi tangga satuan $1(t - kT_s)$.</p>
   <h4>Batas Cakupan</h4>
   <p>ZOH dimodelkan tanpa waktu naik (*slew rate*) maupun lonjakan transien (*glitch*) DAC analog.</p>
   <h4>Keterkaitan</h4>
@@ -276,9 +276,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur hitung lag fasa: (1) hitung $\omega_c T_s$ dalam radian; (2) lag fasa ZOH murni adalah $\phi_{\text{ZOH}}(\omega_c) = -\frac{\omega_c T_s}{2}$ rad atau $-\frac{\omega_c T_s}{2}\cdot\frac{180^\circ}{\pi}$ derajat; (3) periksa apakah $|\phi_{\text{ZOH}}| \le 5^\circ$–$15^\circ$ sesuai anggaran margin fasa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk loop dengan frekuensi crossover $\omega_c = 10\text{ rad/s}$ dan $T_s = 0{',02'}\text{ s}$, $\omega_c T_s = 0{',2'}\text{ rad}$, sehingga lag fasa ZOH adalah $-0{',1'}\text{ rad} = -5{',73'}^\circ$. Nilai magnitudo ternormalisasi $\sin(0{',1'})/0{',1'} \approx 0{',9983'}$. Latihan: hitung lag fasa ZOH dan rasio magnitudo bila $T_s$ diperbesar lima kali menjadi $0{',10'}\text{ s}$.</p>
+  <p>Untuk loop dengan frekuensi crossover $\omega_c = 10\text{ rad/s}$ dan $T_s = 0{,02}\text{ s}$, $\omega_c T_s = 0{,2}\text{ rad}$, sehingga lag fasa ZOH adalah $-0{,1}\text{ rad} = -5{,73}^\circ$. Nilai magnitudo ternormalisasi $\sin(0{,1})/0{,1} \approx 0{,9983}$. Latihan: hitung lag fasa ZOH dan rasio magnitudo bila $T_s$ diperbesar lima kali menjadi $0{,10}\text{ s}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pendekatan $e^{-sT_s/2}$ akurat untuk $\omega \ll \omega_s$ (lazimnya $\omega T_s < 0{',5'}\text{ rad}$); di dekat $\omega_s$, redaman magnitudo sinc wajib dihitung eksak.</p>
+  <p>Pendekatan $e^{-sT_s/2}$ akurat untuk $\omega \ll \omega_s$ (lazimnya $\omega T_s < 0{,5}\text{ rad}$); di dekat $\omega_s$, redaman magnitudo sinc wajib dihitung eksak.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi dasar anggaran margin fasa pada Bab 13 dan aturan pemilihan $T_s$ pada Bab 14; merujuk Franklin, Powell, & Workman (1998) Bab 3.</p>
   <h4>Kesalahan umum</h4>
@@ -297,7 +297,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah evaluasi komparatif: (1) bandingkan fungsi alih $G_{\text{FOH}}(s) = \frac{1+T_s s}{T_s s^2}(1-e^{-sT_s})^2$ terhadap $G_{\text{ZOH}}(s)$; (2) amati efek lonjakan saat terjadi perubahan tangga tajam (overshoot rekonstruksi pada FOH); (3) periksa lag fasa total di pita kendali.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketika sinyal perintah melonjak dari $0$ ke $1$ pada $k=1$, ZOH tetap di $1{',0'}$ sepanjang $[T_s, 2T_s)$, sedangkan FOH kausal merambat linier dari $1{',0'}$ menuju $2{',0'}$ sehingga memperbesar *overshoot* aktuator sebelum dikoreksi di $k=2$. Latihan: hitung nilai keluaran FOH pada $t = 1{',5'}T_s$ untuk urutan $u[0]=0$, $u[1]=1$, $u[2]=1$.</p>
+  <p>Ketika sinyal perintah melonjak dari $0$ ke $1$ pada $k=1$, ZOH tetap di $1{,0}$ sepanjang $[T_s, 2T_s)$, sedangkan FOH kausal merambat linier dari $1{,0}$ menuju $2{,0}$ sehingga memperbesar *overshoot* aktuator sebelum dikoreksi di $k=2$. Latihan: hitung nilai keluaran FOH pada $t = 1{,5}T_s$ untuk urutan $u[0]=0$, $u[1]=1$, $u[2]=1$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya sebagai pembanding konseptual; seluruh pemodelan diskrit pada Bab 7–18 menggunakan ZOH.</p>
   <h4>Keterkaitan</h4>
@@ -318,7 +318,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur verifikasi: (1) periksa apakah pole plant berresonansi dekat $f_s/2$ atau kelipatan $f_s$; (2) evaluasi keluaran $y(t)$ pada grid waktu lebih rapat (mis. $T_s/10$) dalam simulasi; (3) periksa besarnya ayunan sinyal kontrol $u[k]$ akibat ZOH.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika komponen gangguan berbentuk $\sin(2\pi f_s t)$, nilai pada titik sampling selalu $\sin(2\pi k) = 0$ sehingga grafik diskrit terlihat rata $0$, sementara aktuator mengalami beban bolak-balik penuh. Latihan: berikan contoh frekuensi osilasi tak teramati jika $T_s = 0{',02'}\text{ s}$ dan jelaskan cara mendeteksinya di laboratorium.</p>
+  <p>Jika komponen gangguan berbentuk $\sin(2\pi f_s t)$, nilai pada titik sampling selalu $\sin(2\pi k) = 0$ sehingga grafik diskrit terlihat rata $0$, sementara aktuator mengalami beban bolak-balik penuh. Latihan: berikan contoh frekuensi osilasi tak teramati jika $T_s = 0{,02}\text{ s}$ dan jelaskan cara mendeteksinya di laboratorium.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis analitik *modified Z-transform* lengkap tidak diturunkan di subbab ini; pengantar singkatnya muncul di Bab 13.</p>
   <h4>Keterkaitan</h4>
@@ -339,7 +339,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) tetapkan $\omega_c$ target (rad/s); (2) hitung $\phi_{aa}(\omega_c) = -\arctan(\omega_c/\omega_{aa})$ untuk filter orde-1; (3) hitung $\phi_{\text{ZOH}}(\omega_c) = -\frac{\omega_c T_s}{2}\cdot\frac{180^\circ}{\pi}$; (4) jumlahkan dan bandingkan terhadap cadangan margin fasa desain.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan $\omega_c = 10\text{ rad/s}$, $T_s = 0{',02'}\text{ s}$, dan filter orde-1 berfrekuensi potong $f_{aa} = 15\text{ Hz}$ ($\omega_{aa} \approx 94{',25'}\text{ rad/s}$), didapat $\phi_{\text{ZOH}} \approx -5{',73'}^\circ$ dan $\phi_{aa} \approx -6{',06'}^\circ$, sehingga total lag antarmuka $\phi_{\text{int}} \approx -11{',79'}^\circ$. Latihan: hitung ulang total lag bila $T_s$ dipangkas menjadi $0{',01'}\text{ s}$ tanpa mengubah filter.</p>
+  <p>Dengan $\omega_c = 10\text{ rad/s}$, $T_s = 0{,02}\text{ s}$, dan filter orde-1 berfrekuensi potong $f_{aa} = 15\text{ Hz}$ ($\omega_{aa} \approx 94{,25}\text{ rad/s}$), didapat $\phi_{\text{ZOH}} \approx -5{,73}^\circ$ dan $\phi_{aa} \approx -6{,06}^\circ$, sehingga total lag antarmuka $\phi_{\text{int}} \approx -11{,79}^\circ$. Latihan: hitung ulang total lag bila $T_s$ dipangkas menjadi $0{,01}\text{ s}$ tanpa mengubah filter.</p>
   <h4>Batas Cakupan</h4>
   <p>Belum menyertakan tunda komputasi perangkat lunak $z^{-1}$ yang akan dihitung tersendiri pada Bab 13.</p>
   <h4>Keterkaitan</h4>
@@ -365,7 +365,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur evaluasi: (1) substitusi $k = 0,1,2,\ldots,5$; (2) amati perilaku magnitudo $|a^k|$: meluruh menuju $0$ bila $|a|<1$, konstan bila $a=1$, berosilasi berganti tanda bila $a<0$, dan tumbuh tanpa batas bila $|a|>1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $x[k] = (0{',8'})^k 1[k]$, lima sampel pertama adalah $1{',000'}$, $0{',800'}$, $0{',640'}$, $0{',512'}$, dan $0{',410'}$. Untuk $y[k] = (-0{',8'})^k 1[k]$, tandanya bergantian positif-negatif dengan amplop peluruhan sama. Latihan: hitung $x[k]$ untuk $k=0..4$ jika $x[k] = (0{',5'})^{k-1}1[k-1]$.</p>
+  <p>Untuk $x[k] = (0{,8})^k 1[k]$, lima sampel pertama adalah $1{,000}$, $0{,800}$, $0{,640}$, $0{,512}$, dan $0{,410}$. Untuk $y[k] = (-0{,8})^k 1[k]$, tandanya bergantian positif-negatif dengan amplop peluruhan sama. Latihan: hitung $x[k]$ untuk $k=0..4$ jika $x[k] = (0{,5})^{k-1}1[k-1]$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sinyal stokastik derau putih Gaussian terperinci; hanya sinyal deterministik untuk analisis kendali dasar.</p>
   <h4>Keterkaitan</h4>
@@ -386,7 +386,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penyelesaian rekursif: (1) isolasi $y[k] = -\sum_{i=1}^n a_i y[k-i] + \sum_{j=0}^m b_j u[k-j]$; (2) tetapkan kondisi awal $y[-1],\ldots,y[-n]$ dan $u[-1],\ldots,u[-m]$; (3) hitung bertahap untuk $k=0,1,2,\ldots$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sistem orde-1 $y[k] = 0{',7'}y[k-1] + 0{',3'}u[k]$ dengan $y[-1]=0$ dan masukan tangga $u[k]=1[k]$ menghasilkan: $y[0]=0{',300'}$, $y[1]=0{',510'}$, $y[2]=0{',657'}$, $y[3]=0{',760'}$, dan nilai tunak $y(\infty) = 0{',3'}/(1-0{',7'}) = 1{',000'}$. Latihan: hitung $y[0..3]$ jika $u[k] = 2\cdot 1[k]$ dan $y[-1] = 0{',5'}$.</p>
+  <p>Sistem orde-1 $y[k] = 0{,7}y[k-1] + 0{,3}u[k]$ dengan $y[-1]=0$ dan masukan tangga $u[k]=1[k]$ menghasilkan: $y[0]=0{,300}$, $y[1]=0{,510}$, $y[2]=0{,657}$, $y[3]=0{,760}$, dan nilai tunak $y(\infty) = 0{,3}/(1-0{,7}) = 1{,000}$. Latihan: hitung $y[0..3]$ jika $u[k] = 2\cdot 1[k]$ dan $y[-1] = 0{,5}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas LCCDE linier tak-ubah waktu; persamaan beda nonlinier atau adaptif berada di luar cakupan Buku 77.</p>
   <h4>Keterkaitan</h4>
@@ -407,7 +407,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) cari akar $r_i$ dari persamaan karakteristik; (2) susun $y_h[k] = \sum C_i r_i^k$; (3) tebak bentuk $y_p[k]$ sesuai jenis masukan ($u[k]$ konstan $\Rightarrow$ $y_p$ konstan); (4) jumlahkan $y[k]=y_h[k]+y_p[k]$ dan selesaikan $C_i$ menggunakan $y[0]$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $y[k] - 0{',7'}y[k-1] = 0{',3'}\cdot 1[k]$ dengan $y[-1]=0$: akar $r=0{',7'}$, sehingga $y_h[k]=C(0{',7'})^k$. Nilai partikular $y_p - 0{',7'}y_p = 0{',3'} \Rightarrow y_p = 1$. Dari $y[0]=0{',3'}=C+1$, didapat $C=-0{',7'}$, maka $y[k] = 1 - (0{',7'})^{k+1}$ untuk $k\ge 0$. Latihan: verifikasi rumus tertutup tersebut pada $k=2$ dan $k=3$.</p>
+  <p>Pada $y[k] - 0{,7}y[k-1] = 0{,3}\cdot 1[k]$ dengan $y[-1]=0$: akar $r=0{,7}$, sehingga $y_h[k]=C(0{,7})^k$. Nilai partikular $y_p - 0{,7}y_p = 0{,3} \Rightarrow y_p = 1$. Dari $y[0]=0{,3}=C+1$, didapat $C=-0{,7}$, maka $y[k] = 1 - (0{,7})^{k+1}$ untuk $k\ge 0$. Latihan: verifikasi rumus tertutup tersebut pada $k=2$ dan $k=3$.</p>
   <h4>Batas Cakupan</h4>
   <p>Penyelesaian orde tinggi secara manual cepat menjadi rumit; untuk orde $\ge 2$ gunakan transformasi-Z pada Bab 5–6.</p>
   <h4>Keterkaitan</h4>
@@ -428,7 +428,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur tabel: (1) tulis deret $g[0], g[1], g[2], \ldots$; (2) untuk tiap $k$, balik urutan $u$ dan kalikan pasangan berindeks jumlah $k$; (3) jumlahkan hasil kali.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika $g = [1, 0{',5'}, 0{',25'}]$ dan masukan $u = [2, 1, 0]$, maka $y[0] = 1\cdot 2 = 2{',0'}$, $y[1] = 1\cdot 1 + 0{',5'}\cdot 2 = 2{',0'}$, dan $y[2] = 1\cdot 0 + 0{',5'}\cdot 1 + 0{',25'}\cdot 2 = 1{',0'}$. Latihan: hitung $y[3]$ dan $y[4]$ untuk deret tersebut.</p>
+  <p>Jika $g = [1, 0{,5}, 0{,25}]$ dan masukan $u = [2, 1, 0]$, maka $y[0] = 1\cdot 2 = 2{,0}$, $y[1] = 1\cdot 1 + 0{,5}\cdot 2 = 2{,0}$, dan $y[2] = 1\cdot 0 + 0{,5}\cdot 1 + 0{,25}\cdot 2 = 1{,0}$. Latihan: hitung $y[3]$ dan $y[4]$ untuk deret tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma konvolusi cepat FFT (ranah DSP pada Bidang 01 dan 04).</p>
   <h4>Keterkaitan</h4>
@@ -449,7 +449,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) tempatkan simpul penjumlah untuk $y[k]$; (2) tarik cabang mundur melalui rantai tunda $z^{-1}$ dengan pengali $-a_i$; (3) tarik cabang umpan maju dari $u[k]$ melalui tunda $z^{-1}$ dengan pengali $b_j$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Filter orde-1 $y[k] = 0{',8'}y[k-1] + 0{',2'}u[k-1]$ membutuhkan dua register tunda terpisah pada bentuk langsung I (satu untuk $u[k-1]$, satu untuk $y[k-1]$), tetapi dapat disederhanakan menjadi satu register status pada bentuk kanonik. Latihan: gambar struktur aliran data bentuk langsung untuk PID diskrit orde-1.</p>
+  <p>Filter orde-1 $y[k] = 0{,8}y[k-1] + 0{,2}u[k-1]$ membutuhkan dua register tunda terpisah pada bentuk langsung I (satu untuk $u[k-1]$, satu untuk $y[k-1]$), tetapi dapat disederhanakan menjadi satu register status pada bentuk kanonik. Latihan: gambar struktur aliran data bentuk langsung untuk PID diskrit orde-1.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis sensitivitas kuantisasi topologi paralel/kaskade hanya disentuh ringkas di Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -475,7 +475,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) substitusi rumus $x[k]$ ke dalam deret; (2) bila berbentuk deret geometri $\sum_{k=0}^{\infty}(az^{-1})^k$, gunakan rumus jumlah tertutup $\frac{1}{1-az^{-1}} = \frac{z}{z-a}$ dengan syarat $|az^{-1}|<1$ atau $|z|>|a|$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $x[k] = (0{',6'})^k 1[k]$, diperoleh $X(z) = \sum_{k=0}^{\infty} (0{',6'}z^{-1})^k = \frac{1}{1 - 0{',6'}z^{-1}} = \frac{z}{z - 0{',6'}}$ dengan $|z| > 0{',6'}$. Latihan: hitung $X(z)$ untuk deret berhingga $x = [3, 0, -1, 2]$ dan tentukan lokasi kutubnya.</p>
+  <p>Untuk $x[k] = (0{,6})^k 1[k]$, diperoleh $X(z) = \sum_{k=0}^{\infty} (0{,6}z^{-1})^k = \frac{1}{1 - 0{,6}z^{-1}} = \frac{z}{z - 0{,6}}$ dengan $|z| > 0{,6}$. Latihan: hitung $X(z)$ untuk deret berhingga $x = [3, 0, -1, 2]$ dan tentukan lokasi kutubnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada transformasi-Z satu sisi (kausal); transformasi-Z dua sisi untuk sinyal non-kausal tidak diperlukan dalam kendali waktu-nyata.</p>
   <h4>Keterkaitan</h4>
@@ -496,7 +496,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) cari semua kutub $p_i$ (akar penyebut $X(z)$); (2) tentukan $R = \max_i |p_i|$; (3) nyatakan ROC $|z| > R$; (4) periksa apakah lingkaran satuan $|z|=1$ terletak di dalam ROC (ya jika dan hanya jika $R < 1$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $X(z) = \frac{z}{z - 0{',8'}}$, ROC adalah $|z| > 0{',8'}$ sehingga mencakup $|z|=1$ (stabil). Untuk $X(z) = \frac{z}{z - 1{',2'}}$, ROC adalah $|z| > 1{',2'}$ sehingga tidak mencakup $|z|=1$ (tumbuh tanpa batas). Latihan: tentukan ROC dari $X(z) = \frac{z}{(z-0{',5'})(z+0{',9'})}$ dan simpulkan kestabilannya.</p>
+  <p>Untuk $X(z) = \frac{z}{z - 0{,8}}$, ROC adalah $|z| > 0{,8}$ sehingga mencakup $|z|=1$ (stabil). Untuk $X(z) = \frac{z}{z - 1{,2}}$, ROC adalah $|z| > 1{,2}$ sehingga tidak mencakup $|z|=1$ (tumbuh tanpa batas). Latihan: tentukan ROC dari $X(z) = \frac{z}{(z-0{,5})(z+0{,9})}$ dan simpulkan kestabilannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas ROC berbentuk cincin (*annulus*) yang hanya muncul pada sinyal dua sisi non-kausal.</p>
   <h4>Keterkaitan</h4>
@@ -517,7 +517,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) identifikasi parameter fisik ($\alpha$, $\omega$, $T_s$); (2) hitung konstanta numerik $e^{-\alpha T_s}$, $\sin(\omega T_s)$, atau $\cos(\omega T_s)$ terlebih dahulu dengan kalkulator/Python; (3) substitusi ke bentuk standar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $x(t) = e^{-2t}$ yang dicuplik pada $T_s = 0{',1'}\text{ s}$, $e^{-\alpha T_s} = e^{-0{',2'}} \approx 0{',8187'}$, sehingga $X(z) = \frac{z}{z - 0{',8187'}}$. Untuk $\sin(10t)$ pada $T_s = 0{',1'}\text{ s}$, $\omega T_s = 1\text{ rad}$ sehingga $X(z) = \frac{0{',8415'}z}{z^2 - 1{',0806'}z + 1}$. Latihan: tuliskan $X(z)$ bagi $x(t) = 3e^{-5t}$ dengan $T_s = 0{',05'}\text{ s}$.</p>
+  <p>Untuk $x(t) = e^{-2t}$ yang dicuplik pada $T_s = 0{,1}\text{ s}$, $e^{-\alpha T_s} = e^{-0{,2}} \approx 0{,8187}$, sehingga $X(z) = \frac{z}{z - 0{,8187}}$. Untuk $\sin(10t)$ pada $T_s = 0{,1}\text{ s}$, $\omega T_s = 1\text{ rad}$ sehingga $X(z) = \frac{0{,8415}z}{z^2 - 1{,0806}z + 1}$. Latihan: tuliskan $X(z)$ bagi $x(t) = 3e^{-5t}$ dengan $T_s = 0{,05}\text{ s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembuktian penurunan setiap pasangan sinus/kosinus dari identitas Euler disajikan ringkas; daftar penuh pasangan lanjutan merujuk buku referensi.</p>
   <h4>Keterkaitan</h4>
@@ -538,7 +538,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur mengubah LCCDE ke fungsi alih: (1) terapkan $\mathcal{Z}\{\cdot\}$ pada setiap suku; (2) bila kondisi awal nol, ganti $y[k-i]$ dengan $z^{-i}Y(z)$ dan $u[k-j]$ dengan $z^{-j}U(z)$; (3) faktorkan dan bagi $G(z) = Y(z)/U(z)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Persamaan $y[k] - 0{',5'}y[k-1] = u[k] + 0{',2'}u[k-1]$ dengan kondisi awal nol berubah menjadi $(1 - 0{',5'}z^{-1})Y(z) = (1 + 0{',2'}z^{-1})U(z)$, sehingga $G(z) = \frac{1 + 0{',2'}z^{-1}}{1 - 0{',5'}z^{-1}} = \frac{z + 0{',2'}}{z - 0{',5'}}$. Latihan: selesaikan $Y(z)$ bila $y[-1]=2$ dan $u[k]=0$.</p>
+  <p>Persamaan $y[k] - 0{,5}y[k-1] = u[k] + 0{,2}u[k-1]$ dengan kondisi awal nol berubah menjadi $(1 - 0{,5}z^{-1})Y(z) = (1 + 0{,2}z^{-1})U(z)$, sehingga $G(z) = \frac{1 + 0{,2}z^{-1}}{1 - 0{,5}z^{-1}} = \frac{z + 0{,2}}{z - 0{,5}}$. Latihan: selesaikan $Y(z)$ bila $y[-1]=2$ dan $u[k]=0$.</p>
   <h4>Batas Cakupan</h4>
   <p>Sifat skala frekuensi dan diferensiasi kompleks dalam $z$ hanya dibahas seperlunya untuk pasangan landai.</p>
   <h4>Keterkaitan</h4>
@@ -559,7 +559,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) periksa seluruh kutub $(z-1)X(z)$; (2) jika ada kutub $|p_i| \ge 1$, hentikan dan nyatakan nilai tunak tidak ada/berosilasi; (3) jika semua $|p_i| < 1$, evaluasi limit saat $z \to 1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $X(z) = \frac{0{',3'}z}{(z-1)(z-0{',7'})}$, maka $(z-1)X(z) = \frac{0{',3'}z}{z-0{',7'}}$ yang hanya memiliki kutub di $z=0{',7'}$ ($|0{',7'}|<1$). Nilai awal $x[0] = \lim_{z\to\infty} X(z) = 0$ dan nilai akhir $x[\infty] = \frac{0{',3'}\cdot 1}{1 - 0{',7'}} = 1{',0'}$. Latihan: uji mengapa teorema nilai akhir tidak boleh diterapkan pada $X(z) = \frac{z}{z+1}$ meski substitusi $z=1$ memberi angka $0{',5'}$.</p>
+  <p>Untuk $X(z) = \frac{0{,3}z}{(z-1)(z-0{,7})}$, maka $(z-1)X(z) = \frac{0{,3}z}{z-0{,7}}$ yang hanya memiliki kutub di $z=0{,7}$ ($|0{,7}|<1$). Nilai awal $x[0] = \lim_{z\to\infty} X(z) = 0$ dan nilai akhir $x[\infty] = \frac{0{,3}\cdot 1}{1 - 0{,7}} = 1{,0}$. Latihan: uji mengapa teorema nilai akhir tidak boleh diterapkan pada $X(z) = \frac{z}{z+1}$ meski substitusi $z=1$ memberi angka $0{,5}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak berlaku untuk sinyal periodik murni (sinus tak teredam) yang terus berosilasi.</p>
   <h4>Keterkaitan</h4>
@@ -585,7 +585,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) pastikan derajat pembilang $\le$ penyebut; (2) bagi kedua ruas dengan $z$ untuk membentuk $X(z)/z$; (3) cari residu $A_i = \left[(z-p_i)\frac{X(z)}{z}\right]_{z=p_i}$; (4) kalikan kembali dengan $z$ lalu transformasi balik memakai tabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $X(z) = \frac{0{',3'}z}{(z-1)(z-0{',7'})}$: $\frac{X(z)}{z} = \frac{0{',3'}}{(z-1)(z-0{',7'})} = \frac{1}{z-1} - \frac{1}{z-0{',7'}}$. Dengan mengalikan $z$ diperoleh $x[k] = 1 - (0{',7'})^k$ untuk $k\ge 0$. Latihan: lakukan inversi untuk $X(z) = \frac{0{',5'}z}{(z-1)(z-0{',5'})}$ dan periksa $x[0], x[1], x[2]$.</p>
+  <p>Untuk $X(z) = \frac{0{,3}z}{(z-1)(z-0{,7})}$: $\frac{X(z)}{z} = \frac{0{,3}}{(z-1)(z-0{,7})} = \frac{1}{z-1} - \frac{1}{z-0{,7}}$. Dengan mengalikan $z$ diperoleh $x[k] = 1 - (0{,7})^k$ untuk $k\ge 0$. Latihan: lakukan inversi untuk $X(z) = \frac{0{,5}z}{(z-1)(z-0{,5})}$ dan periksa $x[0], x[1], x[2]$.</p>
   <h4>Batas Cakupan</h4>
   <p>Untuk sistem orde $\ge 4$, perhitungan manual residu berisiko salah; disarankan verifikasi dengan perangkat komputasi (mis. Python/MATLAB).</p>
   <h4>Keterkaitan</h4>
@@ -606,7 +606,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) tulis kutub sebagai $r = \sqrt{a^2+b^2}$ dan $\theta = \text{atan2}(b, a)$ (rad); (2) hitung satu residu kompleks $A_1$; (3) susun $x[k] = 2|A_1| r^k \cos(k\theta + \angle A_1)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika sepasang kutub berada di $z = 0{',6'} \pm j0{',6'}$, maka $r = \sqrt{0{',36'}+0{',36'}} \approx 0{',8485'}$ dan $\theta = \pi/4\text{ rad}$ ($45^\circ$). Artinya respons meluruh sebesar $0{',8485'}$ tiap cuplikan dan menyelesaikan satu siklus osilasi penuh tiap $2\pi/(\pi/4) = 8$ cuplikan. Latihan: tentukan $r$, $\theta$, dan jumlah cuplikan per siklus untuk kutub $z = 0{',5'} \pm j0{',5'}\sqrt{3}$.</p>
+  <p>Jika sepasang kutub berada di $z = 0{,6} \pm j0{,6}$, maka $r = \sqrt{0{,36}+0{,36}} \approx 0{,8485}$ dan $\theta = \pi/4\text{ rad}$ ($45^\circ$). Artinya respons meluruh sebesar $0{,8485}$ tiap cuplikan dan menyelesaikan satu siklus osilasi penuh tiap $2\pi/(\pi/4) = 8$ cuplikan. Latihan: tentukan $r$, $\theta$, dan jumlah cuplikan per siklus untuk kutub $z = 0{,5} \pm j0{,5}\sqrt{3}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik optimasi numerik akar polinomial orde tinggi.</p>
   <h4>Keterkaitan</h4>
@@ -627,7 +627,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) bagi pembilang dengan penyebut berurutan dari suku pangkat tertinggi $z$ (atau terendah $z^{-1}$); (2) catat tiap koefisien hasil bagi sebagai $x[k]$; (3) berhenti setelah jumlah sampel yang diinginkan tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $X(z) = \frac{0{',3'}z^{-1}}{1 - 1{',7'}z^{-1} + 0{',7'}z^{-2}}$, pembagian panjang menghasilkan $0 + 0{',3'}z^{-1} + 0{',51'}z^{-2} + 0{',657'}z^{-3} + \cdots$, sehingga $x[0]=0$, $x[1]=0{',30'}$, $x[2]=0{',51'}$, $x[3]=0{',657'}$. Latihan: hitung sampai $x[4]$ dan bandingkan dengan nilai dari rumus tertutup pada Bab 6A.</p>
+  <p>Untuk $X(z) = \frac{0{,3}z^{-1}}{1 - 1{,7}z^{-1} + 0{,7}z^{-2}}$, pembagian panjang menghasilkan $0 + 0{,3}z^{-1} + 0{,51}z^{-2} + 0{,657}z^{-3} + \cdots$, sehingga $x[0]=0$, $x[1]=0{,30}$, $x[2]=0{,51}$, $x[3]=0{,657}$. Latihan: hitung sampai $x[4]$ dan bandingkan dengan nilai dari rumus tertutup pada Bab 6A.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menghasilkan rumus bentuk tertutup sehingga tidak bisa dipakai langsung untuk analisis tunak $k\to\infty$.</p>
   <h4>Keterkaitan</h4>
@@ -648,7 +648,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur baca cepat: (1) periksa radius $r = |p|$ ($<1$ meluruh, $=1$ bertahan, $>1$ tumbuh); (2) periksa sudut $\theta = \angle p$ ($0^\circ$ monoton, $180^\circ$ berganti tanda tiap cuplikan, $0<|\theta|<180^\circ$ sinusoida).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kutub di $z = -0{',8'}$ tetap stabil karena $|-0{',8'}|<1$, tetapi responsnya berosilasi bolak-balik di frekuensi $f_s/2$ (*ringing*) sehingga umumnya dihindari pada pengendali aktuator mekanis. Sebaliknya, kutub di $z = +0{',8'}$ meluruh halus tanpa osilasi. Latihan: sketsakan bentuk respons untuk kutub di $z=0{',5'}$, $z=1{',0'}$, $z=-0{',5'}$, dan $z=1{',1'}$.</p>
+  <p>Kutub di $z = -0{,8}$ tetap stabil karena $|-0{,8}|<1$, tetapi responsnya berosilasi bolak-balik di frekuensi $f_s/2$ (*ringing*) sehingga umumnya dihindari pada pengendali aktuator mekanis. Sebaliknya, kutub di $z = +0{,8}$ meluruh halus tanpa osilasi. Latihan: sketsakan bentuk respons untuk kutub di $z=0{,5}$, $z=1{,0}$, $z=-0{,5}$, dan $z=1{,1}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mengkaji pengaruh lokasi kutub; efek lokasi nol (zero) terhadap lonjakan awal diulas pada konteks desain kompensator Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -669,7 +669,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur identifikasi: (1) faktorkan pembilang $G(z)$; (2) cek apakah ada akar dengan $|z_0| \ge 1$; (3) bila ya, jangan membatalkan nol tersebut dengan kutub pengendali karena akan menimbulkan kutub tak stabil pada loop dalam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Diskretisasi ZOH dari plant orde-2 $1/s^2$ menghasilkan nol sampling di $z = -1$ yang terletak tepat pada lingkaran satuan. Jika pengendali mencoba membatalkan nol di $z=-1$, timbul osilasi *ringing* yang tak teredam. Latihan: periksa apakah $G(z) = \frac{z - 1{',2'}}{(z-0{',5'})(z-0{',8'})}$ termasuk fase-minimum atau bukan.</p>
+  <p>Diskretisasi ZOH dari plant orde-2 $1/s^2$ menghasilkan nol sampling di $z = -1$ yang terletak tepat pada lingkaran satuan. Jika pengendali mencoba membatalkan nol di $z=-1$, timbul osilasi *ringing* yang tak teredam. Latihan: periksa apakah $G(z) = \frac{z - 1{,2}}{(z-0{,5})(z-0{,8})}$ termasuk fase-minimum atau bukan.</p>
   <h4>Batas Cakupan</h4>
   <p>Teknik perancangan kontrol invers *non-minimum phase* tingkat lanjut berada di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -695,7 +695,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) pastikan semua kondisi awal $y[-i]=0, u[-j]=0$; (2) transformasi-Z setiap suku; (3) nyatakan dalam pangkat positif $z$ untuk melihat kutub/nol atau pangkat negatif $z^{-1}$ untuk implementasi rekursif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Fungsi alih $G(z) = \frac{0{',2'}z + 0{',1'}}{z^2 - 1{',3'}z + 0{',4'}}$ memiliki orde $n=2$, derajat pembilang $m=1$ (kausal murni), nol di $z = -0{',5'}$, dan kutub di $z = 0{',5'}$ serta $z = 0{',8'}$. Latihan: ubah $G(z)$ tersebut menjadi persamaan beda rekursif.</p>
+  <p>Fungsi alih $G(z) = \frac{0{,2}z + 0{,1}}{z^2 - 1{,3}z + 0{,4}}$ memiliki orde $n=2$, derajat pembilang $m=1$ (kausal murni), nol di $z = -0{,5}$, dan kutub di $z = 0{,5}$ serta $z = 0{,8}$. Latihan: ubah $G(z)$ tersebut menjadi persamaan beda rekursif.</p>
   <h4>Batas Cakupan</h4>
   <p>Model ruang keadaan diskrit $(A_d, B_d, C_d, D_d)$ dibahas terpisah pada Buku 75 dan Buku 78.</p>
   <h4>Keterkaitan</h4>
@@ -737,7 +737,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) untuk $1/s$, hitung $(1-z^{-1})\mathcal{Z}\{1/s^2\} = \frac{z-1}{z}\cdot\frac{T_s z}{(z-1)^2} = \frac{T_s}{z-1}$; (2) untuk $1/s^2$, gunakan pasangan $\mathcal{Z}\{t^2/2\} = \frac{T_s^2 z(z+1)}{2(z-1)^3}$ lalu kalikan $(z-1)/z$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk aktuator posisi linear tanpa gesekan $G_p(s) = \frac{10}{s^2}$ dengan $T_s = 0{',05'}\text{ s}$, maka $T_s^2/2 = 0{',00125'}$ sehingga $G(z) = \frac{0{',0125'}(z+1)}{(z-1)^2}$. Perhatikan bahwa nol $z = -1$ muncul secara alami akibat sifat ZOH. Latihan: hitung $G(z)$ untuk plant $G_p(s) = \frac{4}{s(s+2)}$ dengan $T_s = 0{',1'}\text{ s}$ melalui pecahan parsial.</p>
+  <p>Untuk aktuator posisi linear tanpa gesekan $G_p(s) = \frac{10}{s^2}$ dengan $T_s = 0{,05}\text{ s}$, maka $T_s^2/2 = 0{,00125}$ sehingga $G(z) = \frac{0{,0125}(z+1)}{(z-1)^2}$. Perhatikan bahwa nol $z = -1$ muncul secara alami akibat sifat ZOH. Latihan: hitung $G(z)$ untuk plant $G_p(s) = \frac{4}{s(s+2)}$ dengan $T_s = 0{,1}\text{ s}$ melalui pecahan parsial.</p>
   <h4>Batas Cakupan</h4>
   <p>Plant orde dua teredam kurang (*underdamped*) diselesaikan dengan pola pecahan parsial pasangan sinus/kosinus teredam Bab 5C.</p>
   <h4>Keterkaitan</h4>
@@ -805,7 +805,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pemeriksaan: (1) pastikan tidak ada pembatalan kutub-nol tak stabil (yang menyembunyikan ketidakstabilan internal); (2) cari seluruh akar $A(z)=0$; (3) verifikasi $\max_i |z_i| < 1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sistem $T(z) = \frac{0{',5'}z}{(z-0{',9'})(z+0{',6'})}$ stabil karena $|0{',9'}|<1$ dan $|-0{',6'}|<1$. Sebaliknya $T(z) = \frac{z}{(z-1)^2}$ tak stabil karena memiliki kutub berulang di $|z|=1$ sehingga respons impulsnya tumbuh linier $k$. Latihan: klasifikasikan kestabilan $T(z) = \frac{z}{z^2+1}$ (kutub sederhana di $\pm j$).</p>
+  <p>Sistem $T(z) = \frac{0{,5}z}{(z-0{,9})(z+0{,6})}$ stabil karena $|0{,9}|<1$ dan $|-0{,6}|<1$. Sebaliknya $T(z) = \frac{z}{(z-1)^2}$ tak stabil karena memiliki kutub berulang di $|z|=1$ sehingga respons impulsnya tumbuh linier $k$. Latihan: klasifikasikan kestabilan $T(z) = \frac{z}{z^2+1}$ (kutub sederhana di $\pm j$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kestabilan Lyapunov untuk sistem nonlinier (dibahas pada Buku 80).</p>
   <h4>Keterkaitan</h4>
@@ -826,7 +826,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur uji cepat: (1) pastikan $a_n > 0$ (jika negatif, kalikan $-1$ seluruh polinomial); (2) hitung $P(1)$ dan cek $>0$; (3) hitung $(-1)^n P(-1)$ dan cek $>0$; (4) cek $|a_0| < a_n$. Jika salah satu gagal, sistem pasti tidak stabil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $P(z) = z^2 - 1{',2'}z + 0{',5'}$ ($n=2$): $a_2 = 1 > 0$; $P(1) = 1 - 1{',2'} + 0{',5'} = 0{',3'} > 0$; $(-1)^2 P(-1) = 1 + 1{',2'} + 0{',5'} = 2{',7'} > 0$; $|a_0| = 0{',5'} < 1$. Karena $n=2$, sistem pasti stabil. Latihan: uji kestabilan $P(z) = z^2 - 0{',8'}z - 1{',1'}$.</p>
+  <p>Untuk $P(z) = z^2 - 1{,2}z + 0{,5}$ ($n=2$): $a_2 = 1 > 0$; $P(1) = 1 - 1{,2} + 0{,5} = 0{,3} > 0$; $(-1)^2 P(-1) = 1 + 1{,2} + 0{,5} = 2{,7} > 0$; $|a_0| = 0{,5} < 1$. Karena $n=2$, sistem pasti stabil. Latihan: uji kestabilan $P(z) = z^2 - 0{,8}z - 1{,1}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Untuk orde $n \ge 3$, lulus syarat perlu cepat belum menjamin stabilitas sehingga wajib dilanjutkan dengan tabel Jury (Bab 8C).</p>
   <h4>Keterkaitan</h4>
@@ -847,7 +847,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur orde-3: (1) uji $P(1)>0$; (2) uji $-P(-1)>0$; (3) uji $|a_0| < a_3$; (4) hitung $b_0 = a_0^2 - a_3^2$ dan $b_2 = a_0 a_2 - a_3 a_1$, lalu uji $|b_0| > |b_2|$. Sistem stabil jika dan hanya jika keempat syarat terpenuhi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji $P(z) = z^3 - 0{',5'}z^2 + 0{',2'}z - 0{',05'}$: $P(1) = 0{',65'}>0$; $-P(-1) = -(-1 - 0{',5'} - 0{',2'} - 0{',05'}) = 1{',75'}>0$; $|-0{',05'}|<1$; $b_0 = (-0{',05'})^2 - 1^2 = -0{',9975'}$; $b_2 = (-0{',05'})(0{',2'}) - (1)(-0{',5'}) = 0{',49'}$. Karena $|b_0|=0{',9975'} > |b_2|=0{',49'}$, seluruh akar berada di dalam $|z|<1$ (stabil). Latihan: uji $P(z) = z^3 + 0{',5'}z^2 + 0{',8'}z + 0{',6'}$.</p>
+  <p>Uji $P(z) = z^3 - 0{,5}z^2 + 0{,2}z - 0{,05}$: $P(1) = 0{,65}>0$; $-P(-1) = -(-1 - 0{,5} - 0{,2} - 0{,05}) = 1{,75}>0$; $|-0{,05}|<1$; $b_0 = (-0{,05})^2 - 1^2 = -0{,9975}$; $b_2 = (-0{,05})(0{,2}) - (1)(-0{,5}) = 0{,49}$. Karena $|b_0|=0{,9975} > |b_2|=0{,49}$, seluruh akar berada di dalam $|z|<1$ (stabil). Latihan: uji $P(z) = z^3 + 0{,5}z^2 + 0{,8}z + 0{,6}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Untuk orde $n \ge 5$, jumlah baris tabel Jury membesar; dalam praktik rekayasa disarankan memakai uji transformasi bilinear (Bab 8D) atau komputasi akar langsung.</p>
   <h4>Keterkaitan</h4>
@@ -868,7 +868,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) substitusi $z = (1+w)/(1-w)$ ke $P(z)=0$; (2) kalikan seluruh persamaan dengan $(1-w)^n$ untuk mendapatkan polinomial $Q(w)$ dalam $w$; (3) susun tabel Routh–Hurwitz biasa; (4) sistem stabil jika tidak ada perubahan tanda pada kolom pertama tabel Routh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $P(z) = z^2 - 0{',5'}z + 0{',2'}$: substitusi memberi $(1+w)^2 - 0{',5'}(1+w)(1-w) + 0{',2'}(1-w)^2 = 1{',7'}w^2 + 1{',6'}w + 0{',7'} = 0$. Semua koefisien orde-2 bertanda positif, sehingga seluruh akar di $\text{Re}(w)<0$ (stabil). Latihan: uji $P(z) = z^2 - 1{',5'}z + 0{',8'}$ memakai bidang-$w$.</p>
+  <p>Untuk $P(z) = z^2 - 0{,5}z + 0{,2}$: substitusi memberi $(1+w)^2 - 0{,5}(1+w)(1-w) + 0{,2}(1-w)^2 = 1{,7}w^2 + 1{,6}w + 0{,7} = 0$. Semua koefisien orde-2 bertanda positif, sehingga seluruh akar di $\text{Re}(w)<0$ (stabil). Latihan: uji $P(z) = z^2 - 1{,5}z + 0{,8}$ memakai bidang-$w$.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis detail respons frekuensi Bode di bidang-$w'$ hanya disinggung ringkas sebagai variasi konvensi $w = \frac{2}{T_s}\frac{z-1}{z+1}$.</p>
   <h4>Keterkaitan</h4>
@@ -910,13 +910,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) tetapkan batas peluruhan $\tau_{\text{maks}}$ lalu hitung $\rho = e^{-T_s/\tau_{\text{maks}}}$; (2) substitusi $z = \rho\tilde{z}$ ke dalam $P(z)$; (3) uji apakah semua akar $\tilde{z}$ berada di dalam lingkaran satuan menggunakan kriteria Jury.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $T_s = 0{',1'}\text{ s}$, untuk menjamin semua modus meluruh dengan konstanta waktu $\tau \le 0{',5'}\text{ s}$, dibutuhkan $\rho = e^{-0{',1'}/0{',5'}} = e^{-0{',2'}} \approx 0{',8187'}$. Untuk $P(z) = z - 0{',75'}$, karena $0{',75'} < 0{',8187'}$, syarat kestabilan relatif terpenuhi. Latihan: substitusi $z = 0{',8'}\tilde{z}$ ke $P(z) = z^2 - 0{',9'}z + 0{',2'}$ dan uji kestabilannya.</p>
+  <p>Pada $T_s = 0{,1}\text{ s}$, untuk menjamin semua modus meluruh dengan konstanta waktu $\tau \le 0{,5}\text{ s}$, dibutuhkan $\rho = e^{-0{,1}/0{,5}} = e^{-0{,2}} \approx 0{,8187}$. Untuk $P(z) = z - 0{,75}$, karena $0{,75} < 0{,8187}$, syarat kestabilan relatif terpenuhi. Latihan: substitusi $z = 0{,8}\tilde{z}$ ke $P(z) = z^2 - 0{,9}z + 0{,2}$ dan uji kestabilannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis *structured singular value* $\mu$ atau *robust stability* $H_\infty$ (dialihkan ke Buku 78).</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan kestabilan aljabar Bab 8 dengan spesifikasi *settling time* di Bab 9; merujuk Fadali & Visioli (2020) Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerima sistem dengan kutub di $z = 0{',99'}$ sebagai desain layak hanya karena lulus uji $|z|<1$, padahal responsnya sangat lambat dan rentan terhadap kesalahan pembulatan.</p>
+  <p>Menerima sistem dengan kutub di $z = 0{,99}$ sebagai desain layak hanya karena lulus uji $|z|<1$, padahal responsnya sangat lambat dan rentan terhadap kesalahan pembulatan.</p>
   </details>
 </details>
 
@@ -951,15 +951,15 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung jumlah cuplikan selama satu waktu naik $t_r$ dan satu periode osilasi teredam $T_d$.</p>
   <h4>Poin bahasan</h4>
-  <p>Estimasi $t_r \approx 1{',8'}/\omega_n$; periode osilasi $T_d = 2\pi/\omega_d$; jumlah cuplikan per siklus osilasi $N_d = 2\pi/\theta$.</p>
+  <p>Estimasi $t_r \approx 1{,8}/\omega_n$; periode osilasi $T_d = 2\pi/\omega_d$; jumlah cuplikan per siklus osilasi $N_d = 2\pi/\theta$.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio kerapatan cuplikan $N_r = t_r / T_s$ menyatakan berapa kali pengendali memperbarui sinyal kontrol selama transien utama.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) hitung $\omega_n$ dan $\omega_d$ dari target desain; (2) hitung $N_d = 2\pi/(\omega_d T_s)$; (3) pastikan $N_d \ge 10$–$20$ cuplikan/siklus (atau $\theta \le 18^\circ$–$36^\circ$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk sistem pada Bab 9A ($\omega_n \approx 3{',384'}\text{ rad/s}$, $\omega_d \approx 2{',729'}\text{ rad/s}$, $T_s = 0{',1'}\text{ s}$), waktu naik $t_r \approx 1{',8'}/3{',384'} \approx 0{',532'}\text{ s}$ ($N_r \approx 5{',3}$ cuplikan) dan $N_d = 2\pi/0{',2729'} \approx 23{',0}$ cuplikan per siklus osilasi. Latihan: evaluasi apakah $T_s = 0{',05'}\text{ s}$ lebih baik untuk kehalusan $N_r$.</p>
+  <p>Untuk sistem pada Bab 9A ($\omega_n \approx 3{,384}\text{ rad/s}$, $\omega_d \approx 2{,729}\text{ rad/s}$, $T_s = 0{,1}\text{ s}$), waktu naik $t_r \approx 1{,8}/3{,384} \approx 0{,532}\text{ s}$ ($N_r \approx 5{,3}$ cuplikan) dan $N_d = 2\pi/0{,2729} \approx 23{,0}$ cuplikan per siklus osilasi. Latihan: evaluasi apakah $T_s = 0{,05}\text{ s}$ lebih baik untuk kehalusan $N_r$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Konstanta $1{',8'}/\omega_n$ merupakan pendekatan baku untuk $\zeta \approx 0{',5}$–$0{',7}$; untuk redaman sangat kecil gunakan kurva akurat orde-2.</p>
+  <p>Konstanta $1{,8}/\omega_n$ merupakan pendekatan baku untuk $\zeta \approx 0{,5}$–$0{,7}$; untuk redaman sangat kecil gunakan kurva akurat orde-2.</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi Bab 9A dan memberi justifikasi kuantitatif aturan pemilihan $T_s$ di Bab 14; merujuk Franklin, Powell, & Workman (1998) Bab 8.</p>
   <h4>Kesalahan umum</h4>
@@ -978,7 +978,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) pastikan sistem loop tertutup stabil ($|z_i|<1$); (2) hitung $K_p = \lim_{z\to 1} D(z)G(z)$; (3) hitung $e_{ss} = 1/(1+K_p)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk sistem Tipe 0 dengan $L(z) = \frac{0{',8'}}{z - 0{',6'}}$ (kutub loop tertutup $z = -0{',2'}$, stabil), $K_p = \frac{0{',8'}}{1 - 0{',6'}} = 2{',0}$, sehingga $e_{ss,\text{step}} = \frac{1}{1+2} = 0{',333}$ ($33{',3}\%$). Latihan: hitung $K_p$ dan $e_{ss}$ bila penguatan digandakan menjadi $L(z) = \frac{1{',6'}}{z - 0{',6'}}$ (periksa kestabilan dulu!).</p>
+  <p>Untuk sistem Tipe 0 dengan $L(z) = \frac{0{,8}}{z - 0{,6}}$ (kutub loop tertutup $z = -0{,2}$, stabil), $K_p = \frac{0{,8}}{1 - 0{,6}} = 2{,0}$, sehingga $e_{ss,\text{step}} = \frac{1}{1+2} = 0{,333}$ ($33{,3}\%$). Latihan: hitung $K_p$ dan $e_{ss}$ bila penguatan digandakan menjadi $L(z) = \frac{1{,6}}{z - 0{,6}}$ (periksa kestabilan dulu!).</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus $e_{ss} = 1/(1+K_p)$ mengasumsikan umpan balik satuan ($H=1$) dan kestabilan loop tertutup sudah diverifikasi.</p>
   <h4>Keterkaitan</h4>
@@ -999,7 +999,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) pastikan loop tertutup stabil; (2) tentukan tipe sistem; (3) kalikan $L(z)$ dengan $(z-1)/T_s$ untuk $K_v$ atau $(z-1)^2/T_s^2$ untuk $K_a$; (4) evaluasi limit saat $z \to 1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Plant Tipe 1 $L(z) = \frac{0{',2'}}{z-1} \cdot \frac{0{',5'}}{z-0{',8'}}$ pada $T_s = 0{',1'}\text{ s}$ memberi $K_v = \frac{1}{0{',1'}}\cdot\frac{0{',1'}}{1-0{',8'}} = 5{',0'}\text{ s}^{-1}$, sehingga galat tunak terhadap landai satuan adalah $e_{ss,\text{ramp}} = 0{',20'}$. Latihan: hitung $K_v$ dan $e_{ss,\text{ramp}}$ jika $T_s = 0{',05'}\text{ s}$ dan koefisien pembilang berubah proporsional.</p>
+  <p>Plant Tipe 1 $L(z) = \frac{0{,2}}{z-1} \cdot \frac{0{,5}}{z-0{,8}}$ pada $T_s = 0{,1}\text{ s}$ memberi $K_v = \frac{1}{0{,1}}\cdot\frac{0{,1}}{1-0{,8}} = 5{,0}\text{ s}^{-1}$, sehingga galat tunak terhadap landai satuan adalah $e_{ss,\text{ramp}} = 0{,20}$. Latihan: hitung $K_v$ dan $e_{ss,\text{ramp}}$ jika $T_s = 0{,05}\text{ s}$ dan koefisien pembilang berubah proporsional.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memperhitungkan gangguan beban (*load disturbance*) terpisah; prinsip serupa diterapkan pada fungsi alih $E(z)/W(z)$.</p>
   <h4>Keterkaitan</h4>
@@ -1020,7 +1020,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur evaluasi: (1) bandingkan $\%OS$ dan $t_s$ simulasi diskrit terhadap target kontinu; (2) jika $\Delta\phi_m$ melebihi $10^\circ$–$15^\circ$, perkecil $T_s$ atau beralih ke desain langsung bidang-$z$ (Bab 15).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah loop analog dengan margin fasa $50^\circ$ dan $\omega_c = 12\text{ rad/s}$ akan kehilangan sekitar $17{',2'}^\circ$ margin fasa jika dicuplik terlalu lambat pada $T_s = 0{',05'}\text{ s}$ (sisa $32{',8'}^\circ$, menyebabkan *overshoot* melonjak). Dengan menurunkan $T_s$ ke $0{',01'}\text{ s}$, kehilangan margin fasa turun menjadi hanya $3{',4'}^\circ$. Latihan: tentukan $T_s$ maksimum agar kehilangan margin fasa akibat ZOH tidak melampaui $6^\circ$ pada $\omega_c = 25\text{ rad/s}$.</p>
+  <p>Sebuah loop analog dengan margin fasa $50^\circ$ dan $\omega_c = 12\text{ rad/s}$ akan kehilangan sekitar $17{,2}^\circ$ margin fasa jika dicuplik terlalu lambat pada $T_s = 0{,05}\text{ s}$ (sisa $32{,8}^\circ$, menyebabkan *overshoot* melonjak). Dengan menurunkan $T_s$ ke $0{,01}\text{ s}$, kehilangan margin fasa turun menjadi hanya $3{,4}^\circ$. Latihan: tentukan $T_s$ maksimum agar kehilangan margin fasa akibat ZOH tidak melampaui $6^\circ$ pada $\omega_c = 25\text{ rad/s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis tunda komputasi penuh ($z^{-1}$) dan *deadtime* proses ($z^{-d}$) dikaji lengkap pada Bab 13.</p>
   <h4>Keterkaitan</h4>
@@ -1046,7 +1046,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) substitusi $s = (z-1)/T_s$ ke dalam $C(s)$; (2) sederhanakan menjadi rasio polinomial $D(z)$; (3) periksa seluruh kutub $z_i = 1 + T_s p_i$ apakah memenuhi $|z_i| < 1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Filter stabil $C(s) = \frac{10}{s + 10}$ (kutub $p = -10$) didiskretkan dengan *forward Euler*: $D(z) = \frac{10T_s}{z - (1 - 10T_s)}$. Kutub tetap di dalam $|z|<1$ hanya jika $|1 - 10T_s| < 1$, yakni $T_s < 0{',2'}\text{ s}$. Pada $T_s = 0{',25'}\text{ s}$, kutub jatuh di $z = -1{',5'}$ (tak stabil!). Latihan: cari batas maksimum $T_s$ agar $C(s) = \frac{20}{s+20}$ tetap stabil dengan *forward Euler*.</p>
+  <p>Filter stabil $C(s) = \frac{10}{s + 10}$ (kutub $p = -10$) didiskretkan dengan *forward Euler*: $D(z) = \frac{10T_s}{z - (1 - 10T_s)}$. Kutub tetap di dalam $|z|<1$ hanya jika $|1 - 10T_s| < 1$, yakni $T_s < 0{,2}\text{ s}$. Pada $T_s = 0{,25}\text{ s}$, kutub jatuh di $z = -1{,5}$ (tak stabil!). Latihan: cari batas maksimum $T_s$ agar $C(s) = \frac{20}{s+20}$ tetap stabil dengan *forward Euler*.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak disarankan untuk mendiskretkan kutub cepat pada sistem kendali industri karena rentan tidak stabil bila $T_s$ agak besar.</p>
   <h4>Keterkaitan</h4>
@@ -1061,13 +1061,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menurunkan $D(z)$ menggunakan $s = \frac{z-1}{T_s z}$ dan membuktikan sifat pemetaan stabil tanpa syarat.</p>
   <h4>Poin bahasan</h4>
-  <p>Substitusi $s = (z-1)/(T_s z)$; pemetaan setengah-bidang kiri ke lingkaran berpusat di $(0{',5'}, 0)$ berjari-jari $0{',5'}$ di dalam $|z|<1$; sifat teredam berlebih pada frekuensi tinggi.</p>
+  <p>Substitusi $s = (z-1)/(T_s z)$; pemetaan setengah-bidang kiri ke lingkaran berpusat di $(0{,5}, 0)$ berjari-jari $0{,5}$ di dalam $|z|<1$; sifat teredam berlebih pada frekuensi tinggi.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Aproksimasi *backward Euler*: $s \approx \frac{z - 1}{T_s z} = \frac{1 - z^{-1}}{T_s}$, berasal dari $\dot{x}(kT_s) \approx \frac{x[k]-x[k-1]}{T_s}$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) substitusi $s = (1-z^{-1})/T_s$ ke dalam $C(s)$; (2) kalikan pembilang dan penyebut dengan $T_s$ hingga rapi; (3) periksa kutub $z_i = \frac{1}{1 - T_s p_i}$ yang selalu berada di dalam lingkaran satuan untuk $\text{Re}(p_i)<0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Filter $C(s) = \frac{10}{s + 10}$ dengan $T_s = 0{',1'}\text{ s}$ menjadi $D(z) = \frac{10}{\frac{1-z^{-1}}{0{',1'}} + 10} = \frac{1}{2 - z^{-1}} = \frac{0{',5'}z}{z - 0{',5'}}$. Bahkan pada $T_s = 0{',25'}\text{ s}$, kutub tetap aman di $z = 1/(1+2{',5'}) \approx 0{',286'}$. Latihan: diskretkan $C(s) = \frac{1}{s+5}$ untuk $T_s = 0{',05'}\text{ s}$ dengan *backward Euler*.</p>
+  <p>Filter $C(s) = \frac{10}{s + 10}$ dengan $T_s = 0{,1}\text{ s}$ menjadi $D(z) = \frac{10}{\frac{1-z^{-1}}{0{,1}} + 10} = \frac{1}{2 - z^{-1}} = \frac{0{,5}z}{z - 0{,5}}$. Bahkan pada $T_s = 0{,25}\text{ s}$, kutub tetap aman di $z = 1/(1+2{,5}) \approx 0{,286}$. Latihan: diskretkan $C(s) = \frac{1}{s+5}$ untuk $T_s = 0{,05}\text{ s}$ dengan *backward Euler*.</p>
   <h4>Batas Cakupan</h4>
   <p>Meski selalu stabil, akurasi frekuensi pada mendekati $\omega_s/4$ lebih rendah daripada metode Tustin (Bab 10C).</p>
   <h4>Keterkaitan</h4>
@@ -1151,7 +1151,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur seleksi: (1) untuk filter *notch*/resonansi presisi $\rightarrow$ Tustin + *prewarping*; (2) untuk kompensator lead/lag umum $\rightarrow$ Tustin atau MPZ; (3) untuk PID dasar sederhana dengan $f_s$ tinggi $\rightarrow$ *backward Euler* (atau trapesium untuk integral); (4) hindari *forward Euler* kecuali $T_s$ sangat kecil dan sudah dicek kestabilannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada frekuensi crossover $\omega_c = 15\text{ rad/s}$ dengan $f_s = 20\text{ Hz}$ ($\omega_s \approx 125{',7'}\text{ rad/s}$), rasio $\omega_s/\omega_c \approx 8{',4}$ berada di zona rendah sehingga emulasi kehilangan keakuratan; tindakan tepat adalah menaikkan $f_s$ minimal ke $50$–$100\text{ Hz}$ atau memakai desain langsung bidang-$z$ (Bab 15). Latihan: pilih metode emulasi terbaik untuk (a) filter *notch* $40\text{ Hz}$ pada $f_s = 200\text{ Hz}$, dan (b) integrator PID murni pada $f_s = 100\text{ Hz}$.</p>
+  <p>Pada frekuensi crossover $\omega_c = 15\text{ rad/s}$ dengan $f_s = 20\text{ Hz}$ ($\omega_s \approx 125{,7}\text{ rad/s}$), rasio $\omega_s/\omega_c \approx 8{,4}$ berada di zona rendah sehingga emulasi kehilangan keakuratan; tindakan tepat adalah menaikkan $f_s$ minimal ke $50$–$100\text{ Hz}$ atau memakai desain langsung bidang-$z$ (Bab 15). Latihan: pilih metode emulasi terbaik untuk (a) filter *notch* $40\text{ Hz}$ pada $f_s = 200\text{ Hz}$, dan (b) integrator PID murni pada $f_s = 100\text{ Hz}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Perbandingan numerik terperinci menggunakan kurva Bode digital penuh ditunda pada tahap penulisan naskah atau perangkat simulasi.</p>
   <h4>Keterkaitan</h4>
@@ -1287,7 +1287,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur implementasi: (1) hitung $\Delta u[k]$ dari tiga galat terakhir; (2) tambahkan ke nilai aktual aktuator $u[k-1]$; (3) batasi hasil di antara $[u_{\min}, u_{\max}]$; (4) simpan nilai tersaturasi tersebut sebagai $u[k-1]$ untuk siklus berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Melanjutkan parameter Bab 11A ($q_0=4,58$, $q_1=-7,00$, $q_2=2,50$) dengan $e[0]=1,0$, $e[1]=0,6$, $e[2]=0,2$, dan $u[1]=0,33$. Diperoleh $\Delta u[2] = 4,58(0,2) + (-7,00)(0,6) + (2,50)(1,0) = -0,78$, sehingga $u[2] = 0,33 + (-0,78) = -0,46$ (identik dengan hasil posisional Bab 11A). Latihan: hitung $\Delta u[3]$ dan $u[3]$ bila $e[3] = 0{,}0$.</p>
+  <p>Melanjutkan parameter Bab 11A ($q_0=4,580$, $q_1=-7,000$, $q_2=2,500$) dengan $e[0]=1,0$, $e[1]=0,6$, $e[2]=0,2$, dan $u[1]=0,328$. Diperoleh $\Delta u[2] = 4,580(0,2) + (-7,000)(0,6) + (2,500)(1,0) = -0,784$, sehingga $u[2] = 0,328 + (-0,784) = -0,456$ (identik dengan hasil posisional Bab 11A; tiga desimal ditampilkan agar tidak tampak selisih pembulatan). Latihan: hitung $\Delta u[3]$ dan $u[3]$ bila $e[3] = 0{,}0$.</p>
   <h4>Batas Cakupan</h4>
   <p>Apabila digunakan tanpa suku integral ($K_i = 0$), bentuk kecepatan tidak memiliki referensi absolut sehingga membutuhkan kehati-hatian terhadap *offset* titik kerja.</p>
   <h4>Keterkaitan</h4>
@@ -1369,7 +1369,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada PID dua derajat kebebasan (2-DOF), suku proporsional ditulis $P[k] = K_p(b\,r[k] - y[k])$ dan derivatif $D[k]$ menggunakan $-y[k]$; pada mode manual, akumulator disetel ke $I[k] = u_{\text{man}}[k] - K_p(b\,r[k] - y[k])$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah *bumpless transfer*: (1) saat mode manual aktif, perbarui $I[k]$ setiap siklus agar $P[k] + I[k] = u_{\text{man}}[k]$ dan setel $D[k] = 0$; (2) ketika operator beralih ke otomatis, sinyal kendali awal tepat sama dengan $u_{\text{man}}[k]$ tanpa lompatan; (3) terapkan $b < 1$ (misalnya $b = 0{',5'}$) untuk meredam *overshoot* akibat perubahan setpoint.</p>
+  <p>Langkah *bumpless transfer*: (1) saat mode manual aktif, perbarui $I[k]$ setiap siklus agar $P[k] + I[k] = u_{\text{man}}[k]$ dan setel $D[k] = 0$; (2) ketika operator beralih ke otomatis, sinyal kendali awal tepat sama dengan $u_{\text{man}}[k]$ tanpa lompatan; (3) terapkan $b < 1$ (misalnya $b = 0{,5}$) untuk meredam *overshoot* akibat perubahan setpoint.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Saat mode manual, keluaran $u_{\text{man}} = 35\%$, $r = 50\,^\circ\text{C}$, $y = 48\,^\circ\text{C}$, $K_p = 3\,\%/^\circ\text{C}$, dan $b = 0{,}5$. Suku proporsional bernilai $P = 3(0{,}5 \cdot 50 - 48) = -69\%$, sehingga pelacakan menyetel $I = 35 - (-69) = 104\%$. Pada saat perpindahan ke otomatis, $u = P + I = 35\%$ secara persis. Latihan: hitung nilai $I$ saat $b = 1{,}0$ dan bandingkan risiko kejutannya.</p>
   <h4>Batas Cakupan</h4>
@@ -1397,7 +1397,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah pemodelan: (1) identifikasi total tunda fisik transportasi $\theta_p$ dan tunda komputasi $t_c$; (2) hitung $d = \theta / T_s$; (3) kalikan fungsi alih ZOH plant tanpa tunda $G(z)$ dengan faktor $z^{-d}$; (4) evaluasi dampak penurunan margin fasa pada frekuensi *crossover* $\omega_c$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah ban berjalan memiliki tunda transportasi $\theta = 0,25\text{ s}$ dan dicuplik pada $T_s = 0,05\text{ s}$, sehingga $d = 4$. Fungsi alih diskrit menjadi $G_d(z) = z^{-4} G(z)$, menambahkan $5$ kutub di $z=0$. Pada $\omega_c = 1,5\text{ rad/s}$, tunda ini mengurangi margin fasa sebesar $\Delta\phi = \omega_c \theta = 21,5^\circ$. Latihan: hitung besar kehilangan margin fasa bila panjang ban berjalan digandakan.</p>
+  <p>Sebuah ban berjalan memiliki tunda transportasi $\theta = 0,25\text{ s}$ dan dicuplik pada $T_s = 0,05\text{ s}$, sehingga $d = 5$. Fungsi alih diskrit menjadi $G_d(z) = z^{-5} G(z)$, menambahkan $5$ kutub di $z=0$. Pada $\omega_c = 1,5\text{ rad/s}$, tunda ini mengurangi margin fasa sebesar $\Delta\phi = \omega_c \theta = 21,5^\circ$. Latihan: hitung besar kehilangan margin fasa bila panjang ban berjalan digandakan.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku eksak untuk tunda konstan kelipatan bulat $T_s$; tunda pecahan dibahas pada Bab 13B.</p>
   <h4>Keterkaitan</h4>
@@ -1424,7 +1424,7 @@
   <h4>Keterkaitan</h4>
   <p>Memperluas hasil ZOH Bab 3C–D dan menjadi dasar kompensasi akurat pada Bab 13D; merujuk Franklin, Powell, & Workman (1998) Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membulatkan paksa $\theta$ ke kelipatan $T_s$ terdekat saat $\theta/T_s$ kecil (misalnya $1{',4'}$ dibulatkan menjadi $1$), yang menyebabkan galat fasa besar di dekat $\omega_c$.</p>
+  <p>Membulatkan paksa $\theta$ ke kelipatan $T_s$ terdekat saat $\theta/T_s$ kecil (misalnya $1{,4}$ dibulatkan menjadi $1$), yang menyebabkan galat fasa besar di dekat $\omega_c$.</p>
   </details>
   <details>
   <summary><h3>C. Dampak Tunda terhadap Kestabilan dan Batas Margin Fasa</h3></summary>
@@ -1481,7 +1481,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur mitigasi: (1) ukur waktu eksekusi terburuk (*worst-case execution time*, WCET) algoritma; (2) tahan nilai $u[k]$ di register penyangga lalu kirim ke DAC tepat pada tepi timer siklus berikutnya; (3) perhitungkan tambahan tunda konstan $z^{-1}$ tersebut secara eksplisit dalam desain $D(z)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika waktu komputasi bervariasi antara $0{',1'}\text{ ms}$ hingga $0{',6'}\text{ ms}$ pada loop $T_s = 1{',0'}\text{ ms}$, pengiriman langsung ke DAC menimbulkan *jitter* $0{',5'}\text{ ms}$. Dengan menahan keluaran hingga tepat $t = (k+1)T_s$, *jitter* turun mendekati nol dengan konsekuensi tunda tetap $1{',0'}\text{ ms}$ yang sudah diketahui sejak awal desain. Latihan: hitung tambahan kehilangan fasa akibat tunda $1{',0'}\text{ ms}$ tersebut pada $\omega_c = 10\text{ rad/s}$.</p>
+  <p>Jika waktu komputasi bervariasi antara $0{,1}\text{ ms}$ hingga $0{,6}\text{ ms}$ pada loop $T_s = 1{,0}\text{ ms}$, pengiriman langsung ke DAC menimbulkan *jitter* $0{,5}\text{ ms}$. Dengan menahan keluaran hingga tepat $t = (k+1)T_s$, *jitter* turun mendekati nol dengan konsekuensi tunda tetap $1{,0}\text{ ms}$ yang sudah diketahui sejak awal desain. Latihan: hitung tambahan kehilangan fasa akibat tunda $1{,0}\text{ ms}$ tersebut pada $\omega_c = 10\text{ rad/s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Implementasi teknis interupsi timer atau RTOS berada pada rumpun Sistem Tertanam dan Mikrokontroler.</p>
   <h4>Keterkaitan</h4>
@@ -1547,9 +1547,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ketika $a T_s \ll 1$, nilai kutub $z = e^{-aT_s} \approx 1 - aT_s$ berada sangat dekat dengan lingkaran satuan $|z|=1$, sehingga galat pembulatan kecil pada koefisien berpotensi mendorong kutub keluar lingkaran satuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji kewajaran batas bawah $T_s$: (1) periksa apakah $a T_s \ge 0{',01'}$ untuk kutub paling lambat plant; (2) periksa rasio derau kuantisasi terhadap resolusi diferensial $K_d \Delta_y / T_s$; (3) verifikasi bahwa beban eksekusi $t_c / T_s$ tidak melebihi anggaran CPU (lazimnya $\le 50\text{--}70\%$).</p>
+  <p>Uji kewajaran batas bawah $T_s$: (1) periksa apakah $a T_s \ge 0{,01}$ untuk kutub paling lambat plant; (2) periksa rasio derau kuantisasi terhadap resolusi diferensial $K_d \Delta_y / T_s$; (3) verifikasi bahwa beban eksekusi $t_c / T_s$ tidak melebihi anggaran CPU (lazimnya $\le 50\text{--}70\%$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Misalkan kutub lambat plant termal $a = 0{,}01\text{ s}^{-1}$ ($	au = 100\text{ s}$). Jika dicuplik terlalu cepat pada $T_s = 0{,}001\text{ s}$ ($1\text{ kHz}$), maka $z = e^{-0{,}00001} \approx 0{,}999990$, membutuhkan presisi koefisien melampaui format *single-precision* bila dikombinasikan dengan kutub cepat. Sementara jika $T_s = 1\text{ s}$, $z \approx 0{,}9900$ jauh lebih aman secara numerik. Latihan: hitung besar lonjakan akibat $1\text{ LSB}$ derau ADC sebesar $0{,}01\,^\circ\text{C}$ pada $K_d = 5$ bila $T_s = 0{,}01\text{ s}$ vs $T_s = 1{,}0\text{ s}$.</p>
+  <p>Misalkan kutub lambat plant termal $a = 0{,}01\text{ s}^{-1}$ ($\tau = 100\text{ s}$). Jika dicuplik terlalu cepat pada $T_s = 0{,}001\text{ s}$ ($1\text{ kHz}$), maka $z = e^{-0{,}00001} \approx 0{,}999990$, membutuhkan presisi koefisien melampaui format *single-precision* bila dikombinasikan dengan kutub cepat. Sementara jika $T_s = 1\text{ s}$, $z \approx 0{,}9900$ jauh lebih aman secara numerik. Latihan: hitung besar lonjakan akibat $1\text{ LSB}$ derau ADC sebesar $0{,}01\,^\circ\text{C}$ pada $K_d = 5$ bila $T_s = 0{,}01\text{ s}$ vs $T_s = 1{,}0\text{ s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis panjang kata *fixed-point* dan standar *floating-point* dibahas lengkap pada Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -1570,7 +1570,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah pengecekan perangkat keras: (1) pastikan $T_s \ge T_{\text{sensor}}$ (waktu konversi/pembaruan sensor); (2) pastikan frekuensi potong filter anti-aliasing tidak terlalu dekat dengan $\omega_b$ (jaga $f_{\text{aa}} \ge 5 f_b$); (3) cocokkan $T_s$ terhadap kemampuan respons aktuator mekanik atau periode *cycle* pemanas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah sensor suhu digital memiliki waktu konversi internal $T_{\text{sensor}} = 750\text{ ms}$. Menjalankan loop PID pada $T_s = 100\text{ ms}$ hanya membaca nilai basi tujuh kali berturut-turut sehingga derivatif berdenyut tidak teratur setiap $8$ siklus. Solusinya adalah menyelaraskan $T_s \ge 1{',0'}\text{ s}$. Latihan: tentukan rentang $f_{\text{aa}}$ yang cocok jika $f_b = 2\text{ Hz}$ dan $f_s = 50\text{ Hz}$.</p>
+  <p>Sebuah sensor suhu digital memiliki waktu konversi internal $T_{\text{sensor}} = 750\text{ ms}$. Menjalankan loop PID pada $T_s = 100\text{ ms}$ hanya membaca nilai basi tujuh kali berturut-turut sehingga derivatif berdenyut tidak teratur setiap $8$ siklus. Solusinya adalah menyelaraskan $T_s \ge 1{,0}\text{ s}$. Latihan: tentukan rentang $f_{\text{aa}}$ yang cocok jika $f_b = 2\text{ Hz}$ dan $f_s = 50\text{ Hz}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pemilihan komponen sensor dan filter aktif spesifik tidak dibahas di buku ini (lihat rumpun Instrumentasi / Elektronika).</p>
   <h4>Keterkaitan</h4>
@@ -1591,7 +1591,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur iterasi akhir: (1) tentukan kelas aplikasi pada matriks; (2) periksa batas $f_s = (20\text{--}40)f_b$; (3) periksa rasio $\theta/T_s$, $aT_s$, dan anggaran waktu CPU; (4) dokumentasikan alasan teknis pemilihan $T_s$ final sebelum masuk ke tahap desain $D(z)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rentang acuan tipikal: suhu/termal $T_s = 0{',5'}\text{--}10\text{ s}$ ($f_s = 0{',1'}\text{--}2\text{ Hz}$); level/aliran/tekanan $T_s = 0{',1'}\text{--}1{',0'}\text{ s}$; posisi servo mekanik $T_s = 1\text{--}10\text{ ms}$; arus/torsi motor listrik $T_s = 50\text{--}200\,\mu\text{s}$. Latihan: petakan dua sistem baru—kendali kelembapan ruang uji dan suspensi aktif kendaraan—ke rentang $T_s$ dan jenis pengendali yang sesuai.</p>
+  <p>Rentang acuan tipikal: suhu/termal $T_s = 0{,5}\text{--}10\text{ s}$ ($f_s = 0{,1}\text{--}2\text{ Hz}$); level/aliran/tekanan $T_s = 0{,1}\text{--}1{,0}\text{ s}$; posisi servo mekanik $T_s = 1\text{--}10\text{ ms}$; arus/torsi motor listrik $T_s = 50\text{--}200\,\mu\text{s}$. Latihan: petakan dua sistem baru—kendali kelembapan ruang uji dan suspensi aktif kendaraan—ke rentang $T_s$ dan jenis pengendali yang sesuai.</p>
   <h4>Batas Cakupan</h4>
   <p>Rentang ini bersifat pedoman awal rekayasa dan wajib divalidasi kembali lewat model plant spesifik.</p>
   <h4>Keterkaitan</h4>
@@ -1617,7 +1617,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur keputusan: (1) periksa rasio $\omega_s/\omega_c$; (2) jika $\omega_s/\omega_c \ge 25$ dan tanpa tunda besar, emulasi umumnya memadai; (3) jika $\omega_s/\omega_c < 15$ atau terdapat target penetapan waktu berhingga (*deadbeat*), gunakan desain langsung bidang-$z$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah sistem optik memiliki $\omega_c = 10\text{ rad/s}$ namun kamera sensor hanya bekerja pada $f_s = 15\text{ Hz}$ ($\omega_s \approx 94{',2'}\text{ rad/s}$), sehingga rasio $\omega_s/\omega_c \approx 9{',4}$. Emulasi Tustin mengalami distorsi fasa signifikan; desain langsung memakai model $G(z)$ eksak mempertahankan margin kestabilan yang diinginkan. Latihan: sebutkan satu keunggulan dan satu kelemahan desain langsung ketika $T_s$ harus diubah di lapangan.</p>
+  <p>Sebuah sistem optik memiliki $\omega_c = 10\text{ rad/s}$ namun kamera sensor hanya bekerja pada $f_s = 15\text{ Hz}$ ($\omega_s \approx 94{,2}\text{ rad/s}$), sehingga rasio $\omega_s/\omega_c \approx 9{,4}$. Emulasi Tustin mengalami distorsi fasa signifikan; desain langsung memakai model $G(z)$ eksak mempertahankan margin kestabilan yang diinginkan. Latihan: sebutkan satu keunggulan dan satu kelemahan desain langsung ketika $T_s$ harus diubah di lapangan.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan sintesis LQR/pole-placement ruang keadaan diskrit dialihkan ke Buku 75 dan Buku 78.</p>
   <h4>Keterkaitan</h4>
@@ -1659,7 +1659,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur empat langkah: (1) tentukan kutub sasaran $z_d$ dari Bab 15B; (2) hitung sudut defisit $\phi_c = 180^\circ - \angle G(z_d)$; (3) pilih nol $z_0$ (misalnya meniadakan kutub lambat plant $z_0 = p_1$) lalu hitung kutub $p_0$ sehingga $\angle(z_d - z_0) - \angle(z_d - p_0) = \phi_c$; (4) hitung $K_c = \frac{|z_d - p_0|}{|z_d - z_0||G(z_d)|}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Misalkan $G(z) = \frac{0{,}2}{z - 0{,}8}$ dengan $z_d = 0{,}4 + j0{,}2$. Dari sudut plant $\angle(z_d - 0{,}8) = \angle(-0{,}4 + j0{,}2) \approx 153,4^\circ$, defisit sudut menuju $180^\circ$ adalah $\phi_c \approx -26,6^\circ$ (lead positif bila $z_0$ di kanan $p_0$). Jika dipilih $z_0 = 0{,}8$ untuk membatalkan kutub plant dan kutub kompensator di $p_0 = 0{,}4$, maka $\angle(z_d - p_0) = 90^\circ$ tidak mencapai $180^\circ$; oleh sebab itu untuk $G(z)$ orde-1 ini gunakan $p_0$ lebih kiri dari $\text{Re}(z_d)$ dan verifikasi syarat sudut $180^\circ$ beserta $|D(z_d)G(z_d)|=1$. Latihan: untuk $G(z) = \frac{0{,}2}{z(z-0{,}8)}$, pilih $z_0 = 0{,}8$ dan tentukan lokasi $p_0$ agar *root locus* melewati $z_d = 0{,}4 + j0{,}4$.</p>
+  <p>Misalkan plant integrator $G(z) = \frac{0{,}2}{(z - 1)(z - 0{,}8)}$ dengan kutub sasaran $z_d = 0{,}4 + j0{,}4$ ($|z_d| \approx 0,566 < 1$). Pilih nol kompensator $z_0 = 0{,}8$ untuk meniadakan kutub lambat plant, sehingga tersisa $D(z)G(z) = \frac{0{,}2 K_c}{(z - 1)(z - p_0)}$. Sudut dari kutub $z=1$ adalah $\angle(z_d - 1) = \angle(-0{,}6 + j0{,}4) \approx 146,31^\circ$. Agar memenuhi syarat sudut $-180^\circ$, diperlukan $\angle(z_d - p_0) = 180^\circ - 146,31^\circ = 33,69^\circ$, yang menghasilkan $p_0 = 0{,}4 - \frac{0{,}4}{\tan(33,69^\circ)} = -0,20$ (stabil karena $|p_0| < 1$). Dari syarat magnitudo diperoleh $K_c = \frac{|z_d - 1|\,|z_d - p_0|}{0{,}2} \approx 2,600$. Pengendali lengkapnya adalah $D(z) = 2,600\frac{z - 0{,}8}{z + 0{,}2}$. Latihan: verifikasi bahwa $|D(z_d)G(z_d)| = 1{,}000$ dan hitung kutub loop tertutup ketiga bila $z_0$ digeser sedikit ke $0{,}78$.</p>
   <h4>Batas Cakupan</h4>
   <p>Untuk kompensator lag diskrit, desain dilakukan dengan pendekatan serupa namun menempatkan $p_0$ dan $z_0$ sangat dekat dengan $z = 1$ (lihat Buku 76).</p>
   <h4>Keterkaitan</h4>
@@ -1686,7 +1686,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjadi landasan langsung pembahasan pengendali *deadbeat* pada Bab 15E; merujuk Franklin, Powell, & Workman (1998) Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membatalkan nol ZOH yang berada di luar lingkaran satuan (misalnya $z = -2{',3'}$) dengan kutub $D(z)$, yang memicu osilasi internal tak terbatas.</p>
+  <p>Membatalkan nol ZOH yang berada di luar lingkaran satuan (misalnya $z = -2{,3}$) dengan kutub $D(z)$, yang memicu osilasi internal tak terbatas.</p>
   </details>
   <details>
   <summary><h3>E. Kendali Deadbeat dan Risiko Osilasi Antarsampel</h3></summary>
@@ -1723,7 +1723,7 @@
   <h4>Poin bahasan</h4>
   <p>Rentang skala penuh $V_{\text{FS}}$; langkah kuantisasi $\Delta = V_{\text{FS}}/2^b$; distribusi galat seragam $[-\Delta/2, \Delta/2]$; variansi $\sigma_q^2 = \Delta^2/12$ dan aproksimasi SQNR.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk ADC/DAC $b$-bit dengan rentang $V_{\text{FS}}$ (V), lebar satu LSB adalah $\Delta = V_{\text{FS}}/2^b$ (V). Model derau aditif memiliki variansi $\sigma_q^2 = \Delta^2/12$ (V$^2$) dan SQNR sinus skala penuh $\text{SQNR} \approx 6{',02'}\,b + 1{',76'}$ (dB).</p>
+  <p>Untuk ADC/DAC $b$-bit dengan rentang $V_{\text{FS}}$ (V), lebar satu LSB adalah $\Delta = V_{\text{FS}}/2^b$ (V). Model derau aditif memiliki variansi $\sigma_q^2 = \Delta^2/12$ (V$^2$) dan SQNR sinus skala penuh $\text{SQNR} \approx 6{,02}\,b + 1{,76}$ (dB).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur evaluasi kuantisasi sensor: (1) tentukan $V_{\text{FS}}$ dan jumlah bit efektif (ENOB atau $b$) ADC; (2) hitung $\Delta$ dalam satuan fisik proses (misalnya $^\circ\text{C}$ atau rad); (3) bandingkan $\Delta$ terhadap target akurasi kendali; (4) pastikan $\Delta$ minimal $10$ kali lebih kecil dari toleransi tunak yang diinginkan.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1765,9 +1765,9 @@
   <h4>Poin bahasan</h4>
   <p>Format *fixed-point* Q-notation (contoh Q15, Q31); format *floating-point* `binary32` (*single*, $24$-bit *significand*) dan `binary64` (*double*, $53$-bit *significand*) sesuai IEEE Std 754-2019; *epsilon* mesin.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menurut IEEE Std 754-2019, `binary32` menyediakan rentang dinamis sangat lebar ($\sim 10^{\pm 38}$) dengan presisi relatif $\approx 2^{-24} \approx 5{',96'} \times 10^{-8}$, sedangkan `binary64` memiliki presisi $\approx 2^{-53} \approx 1{',11'} \times 10^{-16}$. Format Q15 bertanda memiliki resolusi tetap $2^{-15} \approx 3{',05'} \times 10^{-5}$ pada rentang $[-1, 1 - 2^{-15}]$.</p>
+  <p>Menurut IEEE Std 754-2019, `binary32` menyediakan rentang dinamis sangat lebar ($\sim 10^{\pm 38}$) dengan presisi relatif $\approx 2^{-24} \approx 5{,96} \times 10^{-8}$, sedangkan `binary64` memiliki presisi $\approx 2^{-53} \approx 1{,11} \times 10^{-16}$. Format Q15 bertanda memiliki resolusi tetap $2^{-15} \approx 3{,05} \times 10^{-5}$ pada rentang $[-1, 1 - 2^{-15}]$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah seleksi format: (1) jika prosesor memiliki FPU (*floating-point unit*), utamakan `binary32` untuk algoritma umum dan `binary64` untuk akumulator integral berdurasi panjang atau $aT_s < 0{',01'}$; (2) jika memakai MCU tanpa FPU pada $f_s$ tinggi (misalnya kendali arus $20\text{ kHz}$), gunakan *fixed-point* dengan penskalaan ketat agar terhindar dari *overflow*.</p>
+  <p>Langkah seleksi format: (1) jika prosesor memiliki FPU (*floating-point unit*), utamakan `binary32` untuk algoritma umum dan `binary64` untuk akumulator integral berdurasi panjang atau $aT_s < 0{,01}$; (2) jika memakai MCU tanpa FPU pada $f_s$ tinggi (misalnya kendali arus $20\text{ kHz}$), gunakan *fixed-point* dengan penskalaan ketat agar terhindar dari *overflow*.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada format *fixed-point* Q15, perkalian dua bilangan menghasilkan Q30 yang wajib digeser kanan $15$ bit dan ditampung pada akumulator $32$-bit atau $64$-bit. Bila akumulator hanya $16$-bit, nilai $0{,}8 + 0{,}5 = 1{,}3$ mengalami *wrap-around* menjadi negatif dan membalik arah kendali seketika. Pada `binary32` IEEE Std 754-2019, risiko *wrap-around* ini hilang karena eksponen dinamis. Latihan: tentukan apakah `binary32` cukup untuk menjumlahkan $10^7$ cuplikan galat sebesar $10^{-4}$ tanpa kehilangan akurasi.</p>
   <h4>Batas Cakupan</h4>
@@ -1790,7 +1790,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur diagnosis dan mitigasi: (1) amati apakah osilasi terjadi hanya saat galat sangat kecil ($\pm 1\text{--}2\text{ LSB}$) dan tidak membesar; (2) periksa apakah peningkatan bit pecahan pada akumulator internal menghentikannya; (3) terapkan *deadband* kecil pada galat ($e = 0$ bila $|e| < e_{\text{db}}$) jika aktuator mekanik sensitif terhadap keausan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada sistem katup bermotor dengan resolusi umpan balik $0{',1'}$ unit dan toleransi mekanik $0{',2'}$ unit, galat kecil $\pm 0{',1'}$ memicu gerakan bolak-balik motor setiap beberapa siklus (*hunting*). Penambahan *deadband* $e_{\text{db}} = 0{',25'}$ unit mematikan osilasi dan memperpanjang umur aktuator. Latihan: jelaskan mengapa *deadband* yang terlalu lebar justru memperbesar galat tunak sistem.</p>
+  <p>Pada sistem katup bermotor dengan resolusi umpan balik $0{,1}$ unit dan toleransi mekanik $0{,2}$ unit, galat kecil $\pm 0{,1}$ memicu gerakan bolak-balik motor setiap beberapa siklus (*hunting*). Penambahan *deadband* $e_{\text{db}} = 0{,25}$ unit mematikan osilasi dan memperpanjang umur aktuator. Latihan: jelaskan mengapa *deadband* yang terlalu lebar justru memperbesar galat tunak sistem.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis fungsi pendeskripsi (*describing function*) untuk sistem nonlinier umum dialihkan ke Buku 80.</p>
   <h4>Keterkaitan</h4>
@@ -1915,7 +1915,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun tabel respons *fail-safe* untuk putusnya kabel sensor, kejenuhan aktuator berkepanjangan, dan macetnya komputasi (*watchdog timeout*).</p>
   <h4>Poin bahasan</h4>
-  <p>Deteksi *out-of-range* sensor ($< 3{',6'}\text{ mA}$ atau $> 21\text{ mA}$ pada $4\text{--}20\text{ mA}$); deteksi *stuck sensor*; *watchdog timer* perangkat keras; status keluaran aman (*fail-open* / *fail-closed*).</p>
+  <p>Deteksi *out-of-range* sensor ($< 3{,6}\text{ mA}$ atau $> 21\text{ mA}$ pada $4\text{--}20\text{ mA}$); deteksi *stuck sensor*; *watchdog timer* perangkat keras; status keluaran aman (*fail-open* / *fail-closed*).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Keadaan aman (*safe state*) berbeda menurut proses fisik: pada pemanas listrik adalah daya $0\%$ (*fail-off*), sedangkan pada katup pendingin reaktor eksotermis umumnya terbuka penuh (*fail-open*).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1945,7 +1945,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Model kecepatan kontinu: $G_m(s) = \frac{2,0}{0,1s + 1}$ ((rad/s)/V); model ZOH diskrit: $G_m(z) = \frac{b_m}{z - p_m}$ dengan $p_m = e^{-T_s/\tau_m}$ dan $b_m = K_m(1 - p_m)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemodelan: (1) tetapkan target waktu naik loop tertutup (misalnya $t_r \le 0{',1'}\text{ s}$); (2) pilih $T_s = 0{',01'}\text{ s}$ ($f_s = 100\text{ Hz}$, memenuhi $\tau_m/10$); (3) hitung $p_m$ dan $b_m$; (4) periksa penguatan DC $G_m(1) = b_m/(1 - p_m) = K_m$.</p>
+  <p>Langkah pemodelan: (1) tetapkan target waktu naik loop tertutup (misalnya $t_r \le 0{,1}\text{ s}$); (2) pilih $T_s = 0{,01}\text{ s}$ ($f_s = 100\text{ Hz}$, memenuhi $\tau_m/10$); (3) hitung $p_m$ dan $b_m$; (4) periksa penguatan DC $G_m(1) = b_m/(1 - p_m) = K_m$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $K_m = 2,0\text{ (rad/s)/V}$, $\tau_m = 0,1\text{ s}$, dan $T_s = 0,01\text{ s}$: $p_m = e^{-0{,}1} \approx 0,9048$ dan $b_m = 2,0(1 - 0,9048) \approx 0,1903$. Jadi $G_m(z) = \frac{0,1903}{z - 0,9048}$, dan penguatan DC $G_m(1) = 2,00$. Latihan: hitung ulang $p_m$ dan $b_m$ apabila $T_s$ diperbesar menjadi $0{,}02\text{ s}$.</p>
   <h4>Batas Cakupan</h4>
@@ -1966,7 +1966,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pengendali proporsional awal $u[k] = K_p e[k]$ menempatkan kutub di $z = p_m - K_p b_m$; penambahan suku integral $K_i T_s / (1 - z^{-1})$ menjamin galat kecepatan tunak nol pada beban konstan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah desain: (1) uji penguatan proporsional awal $K_p = 2{',5'}$ untuk melihat perpindahan kutub; (2) tambahkan suku integral dengan $T_i \approx \tau_m = 0{',1'}\text{ s}$ ($K_i = K_p / T_i = 25\text{ s}^{-1}$) untuk membatalkan kutub lambat; (3) periksa batas tegangan jangkar $\pm 24\text{ V}$ dan terapkan *back-calculation* dengan $T_t = T_i$.</p>
+  <p>Langkah desain: (1) uji penguatan proporsional awal $K_p = 2{,5}$ untuk melihat perpindahan kutub; (2) tambahkan suku integral dengan $T_i \approx \tau_m = 0{,1}\text{ s}$ ($K_i = K_p / T_i = 25\text{ s}^{-1}$) untuk membatalkan kutub lambat; (3) periksa batas tegangan jangkar $\pm 24\text{ V}$ dan terapkan *back-calculation* dengan $T_t = T_i$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan pengendali P saja sebesar $K_p = 2,5$, kutub loop tertutup berpindah dari $z = 0,9048$ ke $z = 0,9048 - 2,5(0,1903) \approx 0,4290$ (stabil dan lebih cepat). Jika ditambah integral $K_i = 25\text{ s}^{-1}$ ($K_i T_s = 0{,}25$), perubahan mendadak referensi $+10\text{ rad/s}$ menghasilkan lonjakan awal $u[0] = (2{,}5 + 0{,}25)(10) = 27{,}5\text{ V}$, yang melampaui batas $+24\text{ V}$ sehingga anti-windup langsung aktif. Latihan: hitung besar koreksi *back-calculation* pada $k=0$ bila $K_b = 10\text{ s}^{-1}$.</p>
   <h4>Batas Cakupan</h4>
@@ -1983,11 +1983,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih periode sampling yang sesuai untuk proses termal dan menyusun model $G_{\text{th}}(z)$ lengkap dengan faktor tunda $z^{-d}$.</p>
   <h4>Poin bahasan</h4>
-  <p>Konstanta waktu termal $\tau_{\text{th}} = 20\text{ s}$, tunda $\theta = 2\text{ s}$, penguatan $K_{\text{th}} = 1{',5'}\,^\circ\text{C}/\%$; pemilihan $T_s = 1{',0'}\text{ s}$ ($d = 2$).</p>
+  <p>Konstanta waktu termal $\tau_{\text{th}} = 20\text{ s}$, tunda $\theta = 2\text{ s}$, penguatan $K_{\text{th}} = 1{,5}\,^\circ\text{C}/\%$; pemilihan $T_s = 1{,0}\text{ s}$ ($d = 2$).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Model termal kontinu: $G_{\text{th}}(s) = \frac{1,5 e^{-2s}}{20s + 1}$ ($^\circ\text{C}/\%$); model diskrit: $G_{\text{th}}(z) = z^{-2} \frac{b_{\text{th}}}{z - p_{\text{th}}}$ dengan $d = 2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemodelan: (1) pastikan $T_s = 1{',0'}\text{ s}$ memenuhi aturan $\tau/20 \le T_s \le \tau/10$ serta cukup lambat untuk menghindari derau diferensial; (2) hitung $p_{\text{th}} = e^{-T_s/\tau_{\text{th}}}$ dan $b_{\text{th}} = K_{\text{th}}(1 - p_{\text{th}})$; (3) sertakan faktor tunda $z^{-2}$.</p>
+  <p>Langkah pemodelan: (1) pastikan $T_s = 1{,0}\text{ s}$ memenuhi aturan $\tau/20 \le T_s \le \tau/10$ serta cukup lambat untuk menghindari derau diferensial; (2) hitung $p_{\text{th}} = e^{-T_s/\tau_{\text{th}}}$ dan $b_{\text{th}} = K_{\text{th}}(1 - p_{\text{th}})$; (3) sertakan faktor tunda $z^{-2}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $T_s = 1,0\text{ s}$, diperoleh $p_{\text{th}} = e^{-1/20} \approx 0,9512$ dan $b_{\text{th}} = 1,5(1 - 0,9512) \approx 0,0732$. Fungsi alih diskrit menjadi $G_{\text{th}}(z) = z^{-2}\frac{0,0732}{z - 0,9512}$. Latihan: hitung galat model bila tunda ternyata bertambah $0{,}5\text{ s}$ akibat pergeseran posisi sensor (gunakan konsep Bab 13B).</p>
   <h4>Batas Cakupan</h4>
@@ -2008,7 +2008,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan batas bawah $u_{\min} = 0\%$ dan atas $u_{\max} = 100\%$, *heating-only* tidak dapat menyerap kalor sehingga *overshoot* sangat lama pulih; oleh sebab itu bobot setpoint $b < 1$ dan *anti-windup* sangat vital.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan: (1) tetapkan parameter awal (misalnya $K_p = 4{',0'}\,\%/^\circ\text{C}$, $T_i = 16\text{ s}$, $T_d = 1{',0'}\text{ s}$, $N = 10$); (2) hitung $T_t = \sqrt{T_i T_d} = 4{',0'}\text{ s}$ ($K_b = 0{',25'}\text{ s}^{-1}$); (3) terapkan *derivative on measurement* agar lonjakan setpoint $+30\,^\circ\text{C}$ tidak menghentak daya; (4) verifikasi respons terhadap batas $0\text{--}100\%$.</p>
+  <p>Langkah penerapan: (1) tetapkan parameter awal (misalnya $K_p = 4{,0}\,\%/^\circ\text{C}$, $T_i = 16\text{ s}$, $T_d = 1{,0}\text{ s}$, $N = 10$); (2) hitung $T_t = \sqrt{T_i T_d} = 4{,0}\text{ s}$ ($K_b = 0{,25}\text{ s}^{-1}$); (3) terapkan *derivative on measurement* agar lonjakan setpoint $+30\,^\circ\text{C}$ tidak menghentak daya; (4) verifikasi respons terhadap batas $0\text{--}100\%$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $K_p = 4{,}0$, $T_i = 16\text{ s}$, $T_d = 1{,}0\text{ s}$, $N = 10$, dan $T_s = 1{,}0\text{ s}$: koefisien filter derivatif $\alpha = 1/(1 + 10) \approx 0,091$ dan pengali $\beta = (4 \cdot 1 \cdot 10)/11 \approx 3,64$. Pada suhu awal $25\,^\circ\text{C}$ menuju $80\,^\circ\text{C}$, galat $+55\,^\circ\text{C}$ mendorong $u_{\text{raw}} > 100\%$, sehingga *back-calculation* segera menahan akumulator integral. Latihan: hitung nilai $K_i T_s$ dan bandingkan pengaruh $b = 0{,}5$ terhadap $u_{\text{raw}}$ awal.</p>
   <h4>Batas Cakupan</h4>
@@ -2029,9 +2029,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Indikator pembanding utama meliputi rasio tunda terhadap konstanta waktu ($\theta/\tau$), laju sampling ($f_s$), dan simetri batas aktuator ($[-24, +24]\text{ V}$ vs $[0, 100]\%$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah sintesis komparatif: (1) bandingkan $\theta/\tau$ (motor $\approx 0$, termal $= 0{',1'}$); (2) bandingkan $T_s$ (motor $10\text{ ms}$ vs termal $1\text{ s}$, berbeda faktor $100\times$); (3) sesuaikan pilihan platform dan teknik perlindungan (*anti-windup*, *safe state*).</p>
+  <p>Langkah sintesis komparatif: (1) bandingkan $\theta/\tau$ (motor $\approx 0$, termal $= 0{,1}$); (2) bandingkan $T_s$ (motor $10\text{ ms}$ vs termal $1\text{ s}$, berbeda faktor $100\times$); (3) sesuaikan pilihan platform dan teknik perlindungan (*anti-windup*, *safe state*).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Motor DC: $T_s = 10\text{ ms}$, platform MCU ber-FPU, risiko utama saturasi arus dan derau kecepatan. Ruang termal: $T_s = 1{',0'}\text{ s}$, platform PLC (*cyclic interrupt*), risiko utama *windup* satu arah dan kabel sensor putus (*fail-off*). Latihan: klasifikasikan sistem kendali tekanan pompa hidraulik ($	au = 0{',3'}\text{ s}$, $	heta = 0{',05'}\text{ s}$) di antara kedua kasus tersebut.</p>
+  <p>Motor DC: $T_s = 10\text{ ms}$, platform MCU ber-FPU, risiko utama saturasi arus dan derau kecepatan. Ruang termal: $T_s = 1{,0}\text{ s}$, platform PLC (*cyclic interrupt*), risiko utama *windup* satu arah dan kabel sensor putus (*fail-off*). Latihan: klasifikasikan sistem kendali tekanan pompa hidraulik ($\tau = 0{,3}\text{ s}$, $\theta = 0{,05}\text{ s}$) di antara kedua kasus tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membandingkan dua arsitektur SISO linier dasar; sistem MIMO terkopel dialihkan ke Buku 78.</p>
   <h4>Keterkaitan</h4>
@@ -2055,7 +2055,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Uji polaritas benar apabila kenaikan perintah manual positif $+\Delta u$ menggerakkan keluaran proses $+\Delta y$ (untuk *direct-acting plant*), sehingga galat $e = r - y$ menghasilkan umpan balik negatif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan enam langkah aman: (1) uji sakelar batas dan *emergency stop* tanpa daya penuh; (2) ukur dan pastikan polaritas sensor/aktuator di mode manual; (3) ukur waktu eksekusi $t_c$ serta konfirmasi $t_c < 0{',7'} T_s$; (4) jalankan uji langkah kecil untuk memvalidasi model $K$, $\tau$, $\theta$; (5) aktifkan mode otomatis mulai dari $K_p$ rendah tanpa D/I; (6) tambahkan I lalu D secara bertahap.</p>
+  <p>Urutan enam langkah aman: (1) uji sakelar batas dan *emergency stop* tanpa daya penuh; (2) ukur dan pastikan polaritas sensor/aktuator di mode manual; (3) ukur waktu eksekusi $t_c$ serta konfirmasi $t_c < 0{,7} T_s$; (4) jalankan uji langkah kecil untuk memvalidasi model $K$, $\tau$, $\theta$; (5) aktifkan mode otomatis mulai dari $K_p$ rendah tanpa D/I; (6) tambahkan I lalu D secara bertahap.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada komisioning pemanas baru, kenaikan daya manual $10\%$ yang justru diikuti penurunan bacaan suhu menandakan kabel polaritas sensor terbalik. Menutup loop otomatis pada kondisi ini menciptakan umpan balik positif yang langsung memacu pemanas ke $100\%$. Latihan: susun daftar empat parameter yang wajib dicatat selama uji langkah terbuka.</p>
   <h4>Batas Cakupan</h4>
@@ -2120,7 +2120,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pengerjaan mandiri: (1) selesaikan tanpa melihat catatan untuk mengidentifikasi celah konsep; (2) periksa langkah aljabar dan tanda eksponen; (3) verifikasi setiap nilai akhir menggunakan kalkulator atau skrip Python.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh paket soal ringkas: (1) hitung frekuensi alias untuk sinyal $65\text{ Hz}$ yang dicuplik pada $f_s = 100\text{ Hz}$ (target: $35\text{ Hz}$); (2) hitung $G(z)$ ZOH dari $G(s) = 4/(s+2)$ pada $T_s = 0{',1'}\text{ s}$; (3) uji kestabilan $P(z) = z^2 - 1{',2'}z + 0{',5'} = 0$ memakai kriteria Jury; (4) terapkan Tustin pada $C(s) = 1/(s+4)$ dengan $T_s = 0{',1'}\text{ s}$. Latihan: kerjakan keempat soal dan tuliskan interpretasi kestabilannya.</p>
+  <p>Contoh paket soal ringkas: (1) hitung frekuensi alias untuk sinyal $65\text{ Hz}$ yang dicuplik pada $f_s = 100\text{ Hz}$ (target: $35\text{ Hz}$); (2) hitung $G(z)$ ZOH dari $G(s) = 4/(s+2)$ pada $T_s = 0{,1}\text{ s}$; (3) uji kestabilan $P(z) = z^2 - 1{,2}z + 0{,5} = 0$ memakai kriteria Jury; (4) terapkan Tustin pada $C(s) = 1/(s+4)$ dengan $T_s = 0{,1}\text{ s}$. Latihan: kerjakan keempat soal dan tuliskan interpretasi kestabilannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Kunci jawaban penuh dan pembahasan bertahap panjang disiapkan pada tahap penulisan naskah akhir buku.</p>
   <h4>Keterkaitan</h4>
@@ -2141,7 +2141,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur evaluasi: (1) periksa satuan setiap parameter terlebih dahulu; (2) pastikan semua batasan praktis (saturasi, tunda, bit ADC) ikut dihitung; (3) cantumkan satu rekomendasi rekayasa konkret beserta alasannya di akhir setiap jawaban.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh paket soal terapan: (1) sebuah plant berbandwidth $\omega_b = 4\text{ rad/s}$ memiliki tunda $\theta = 0{',15'}\text{ s}$; tentukan rentang $T_s$ dan kehilangan margin fasa pada $\omega_c = 4\text{ rad/s}$; (2) hitung $q_0, q_1, q_2$ untuk $K_p = 3$, $K_i = 6$, $K_d = 0{',15'}$, $T_s = 0{',05'}\text{ s}$; (3) hitung resolusi dan SQNR ideal ADC $14$-bit pada rentang $0\text{--}10\text{ V}$. Latihan: selesaikan ketiga soal dan validasi hasil numeriknya.</p>
+  <p>Contoh paket soal terapan: (1) sebuah plant berbandwidth $\omega_b = 4\text{ rad/s}$ memiliki tunda $\theta = 0{,15}\text{ s}$; tentukan rentang $T_s$ dan kehilangan margin fasa pada $\omega_c = 4\text{ rad/s}$; (2) hitung $q_0, q_1, q_2$ untuk $K_p = 3$, $K_i = 6$, $K_d = 0{,15}$, $T_s = 0{,05}\text{ s}$; (3) hitung resolusi dan SQNR ideal ADC $14$-bit pada rentang $0\text{--}10\text{ V}$. Latihan: selesaikan ketiga soal dan validasi hasil numeriknya.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup soal pemrograman bahasa C/Python maupun diagram tangga PLC demi mempertahankan batas cakupan Buku 77.</p>
   <h4>Keterkaitan</h4>
