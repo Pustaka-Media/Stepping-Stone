@@ -578,6 +578,38 @@
 
   </details>
 
+  <details>
+  <summary><h3>F. Penanganan benda kerja berpori dan permukaan kasar dengan vakum</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyesuaikan pemilihan generator vakum berdebit tinggi dan bibir mangkuk berbusa agar kebocoran udara pada kardus bergelombang atau kayu tidak memicu kegagalan angkat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan laju alir kebocoran (leakage flow) pada benda kedap versus benda berpori, pemilihan foam gripper berlobang banyak, serta kenaikan faktor keamanan S menjadi 2,5–3,0.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Q_bocor (debit kebocoran udara, L/menit); ΔP_kerja (tekanan vakum efektif saat terangkat, kPa); faktor keamanan benda berpori S = 2,5–3,0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lakukan uji angkat sampel aktual untuk mengukur penurunan tekanan vakum saat diangkat. 2. Gunakan ejektor aliran tinggi atau foam gripper berkatup periksa mikro agar lubang tidak tertutup tetap mempertahankan vakum.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Kardus bergelombang bekas menyerap kebocoran udara 4 kali lebih tinggi dari pelat kaca; menaikkan faktor keamanan dari 2,0 ke 3,0 dan mengganti mangkuk Ø50 mm ke foam gripper memulihkan keandalan angkat hingga 99,8%.</p>
+  <p><strong>Latihan:</strong> Jelaskan mengapa pemakaian katup satu arah (check valve) mikro pada setiap port foam gripper penting saat mengangkat kotak yang hanya menutup 60% luas bantalan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mencakup pemilihan praktis vakum permukaan berpori; tidak membahas teori aliran gas bertekanan rendah di dalam pori material.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan pembahasan mangkuk vakum Bab 3.A–D untuk kasus kemasan kardus yang digunakan pada studi palletizing Bab 13. Rujukan: [S10] Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung kapasitas angkat kardus berpori memakai nilai vakum maksimum pompa saat saluran tertutup rapat (dead-head vacuum), bukan tekanan vakum aktual saat terjadi kebocoran permukaan.</p>
+
+  </details>
+
 </details>
 
 <details>
@@ -1450,7 +1482,7 @@
   <p>1. Pilih resolusi sesuai bagian tubuh yang berpotensi masuk. 2. Pastikan operator tidak bisa berdiri di antara tirai cahaya dan robot tanpa terdeteksi. 3. Pasang tombol reset di luar pagar dengan pandangan penuh ke seluruh isi sel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Stasiun konveyor palet masuk dilengkapi tirai cahaya berpasangan dengan dua pasang sensor muting bersilangan sehingga hanya palet persegi berkecepatan kon conveyor yang diizinkan melintas tanpa memicu stop sel.</p>
+  <p><strong>Contoh:</strong> Stasiun konveyor palet masuk dilengkapi tirai cahaya berpasangan dengan dua pasang sensor muting bersilangan sehingga hanya palet persegi berkecepatan konveyor yang diizinkan melintas tanpa memicu stop sel.</p>
   <p><strong>Latihan:</strong> Sebutkan dua perbedaan operasional antara zona peringatan (warning zone) dan zona pengaman (protective zone) pada pemindai laser area.</p>
 
   <h4>Batas Cakupan</h4>
@@ -1484,7 +1516,7 @@
   <p>Menggunakan pendekatan tegak lurus standar ISO 13855; cek kondisi khusus jika pendekatan paralel atau jangkauan melangkahi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>S = K · T + C. Untuk pendekatan tegak lurus dengan tirai cahaya resolusi 14 mm hingga 40 mm, K = 1.600 mm/s (atau 2.000 mm/s bila S di bawah 500 mm) dan C = 8 · (d − 14) mm.</p>
+  <p>S = K · T + C. Hitung awal dengan K = 2.000 mm/s; apabila hasil S melebihi 500 mm, hitung ulang menggunakan K = 1.600 mm/s (nilai minimum akhir S tetap 500 mm), dengan C = 8 · (d − 14) mm untuk resolusi d = 14–40 mm.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p><strong>Contoh:</strong> Dengan waktu respons tirai cahaya 20 ms, relay keselamatan 30 ms, waktu henti penuh robot 190 ms (total T = 0,240 s), dan resolusi tirai d = 30 mm (C = 8 × (30 − 14) = 128 mm): S = 1.600 × 0,240 + 128 = 512,0 mm.</p>
@@ -1535,6 +1567,38 @@
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Performance Level (PL) ISO 13849-1 dan konsep robot kolaboratif (ISO/TS 15066) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Zona keselamatan dinamis (Speed and Separation Monitoring / SSM)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan prinsip perlambatan otomatis kecepatan robot berdasarkan jarak aktual operator yang terpantau pemindai laser area tanpa harus selalu menghentikan sel secara penuh.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pembagian zona hijau (kecepatan penuh), zona kuning (kecepatan aman berkurang), dan zona merah (henti aman); perhitungan jarak pemisahan pelindung Sp(t).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>SSM (Speed and Separation Monitoring); Sp(t) jarak pemisahan pelindung minimum; v_h kecepatan pendekatan manusia (m/s); T_r waktu reaksi sistem; T_s waktu berhenti robot.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ukur waktu henti robot pada dua tingkat kecepatan (100% dan 30%). 2. Petakan zona peringatan kuning yang menurunkan kecepatan secara terkendali sebelum operator sempat mencapai zona merah.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan menurunkan kecepatan robot ke 25% saat operator melangkah di jarak 1,8 m (zona kuning), laju produksi turun sementara namun sel terhindar dari siklus stop-start penuh ketika operator hanya berjalan melintasi lorong.</p>
+  <p><strong>Latihan:</strong> Sebutkan satu keuntungan produktivitas dan satu tantangan pemeliharaan dari penerapan SSM menggunakan pemindai laser lantai dibanding pagar baja permanen.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengantar konseptual operasi SSM; perhitungan lengkap jarak berhenti adaptif merujuk pada ISO/TS 15066:2016 dan ISO 10218-2:2025.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan perhitungan jarak aman statis ISO 13855 pada Bab 8.D dengan pengamanan fleksibel robot kolaboratif pada Bab 8.E. Rujukan: [S3] Bagian 5.5; [S2b] Klausul 5.10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan pemindai laser lantai terlalu rendah atau dekat debu/serpihan logam sehingga pantulan palsu terus-menerus memicu perlambatan yang tidak perlu dan menggoda operator mematikan sensor.</p>
 
   </details>
 
@@ -3060,7 +3124,7 @@
   <p>1. Jumlahkan seluruh biaya investasi awal hingga serah terima SAT (jangan hanya harga unit robot). 2. Kurangkan biaya perawatan tahunan dari penghematan kotor tahunan. 3. Hitung titik impas dalam satuan tahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Unit robot polos sering kali hanya menyumbang 30%–45% dari total biaya sel jadi; sisa 55%–70% berasal dari end-effector, jig, pagar pengaman, sistem visi, pemasangan, dan pengujian integrasi.</p>
+  <p><strong>Contoh:</strong> Untuk investasi total sel CAPEX = Rp1,20 miliar (manipulator Rp480 juta atau 40%, efektor/jig/pagar/integrasi Rp720 juta atau 60%) dengan penghematan tahunan bersih Rp480 juta/tahun, Payback Period sederhana = 1,20 / 0,48 = 2,50 tahun (30 bulan) dan ROI tahunan sederhana = 40%.</p>
   <p><strong>Latihan:</strong> Mengapa hanya membandingkan harga beli manipulator robot tanpa memasukkan biaya end-effector dan sistem pengaman dapat menyebabkan kesalahan anggaran proyek yang besar?</p>
 
   <h4>Batas Cakupan</h4>
@@ -3488,7 +3552,7 @@
   <p>1. Periksa edisi standar yang disyaratkan pada kontrak proyek pelanggan dan otoritas setempat. 2. Perbarui templat penilaian risiko dan daftar periksa FAT agar selaras dengan transisi edisi 2025.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Penerapan ISO 10218:2025 menghilangkan kebingungan pemisahan antara aturan robot industri biasa dan kobod karena seluruh persyaratan gaya kontak PFL kini diselaraskan langsung di dalam satu rangkaian standar.</p>
+  <p><strong>Contoh:</strong> Penerapan ISO 10218:2025 menghilangkan kebingungan pemisahan antara aturan robot industri biasa dan cobot karena seluruh persyaratan gaya kontak PFL kini diselaraskan langsung di dalam satu rangkaian standar.</p>
   <p><strong>Latihan:</strong> Mengapa penting mencantumkan tahun edisi standar (misalnya 2011 atau 2025) di dalam spesifikasi kebutuhan teknis proyek sel robot baru?</p>
 
   <h4>Batas Cakupan</h4>
@@ -3655,12 +3719,15 @@
 <h2>Daftar Pustaka</h2>
 
 <ul>
-  <li><strong>[S1]</strong> ISO 10218-1:2011 / ISO 10218-1:2025 — <em>Robots and robotic devices — Safety requirements for industrial robots — Part 1: Robots</em>. International Organization for Standardization.</li>
-  <li><strong>[S2]</strong> ISO 10218-2:2011 / ISO 10218-2:2025 — <em>Robots and robotic devices — Safety requirements for industrial robots — Part 2: Robot systems and integration</em>. International Organization for Standardization.</li>
+  <li><strong>[S1a]</strong> ISO 10218-1:2011 — <em>Robots and robotic devices — Safety requirements for industrial robots — Part 1: Robots</em>. International Organization for Standardization.</li>
+  <li><strong>[S1b]</strong> ISO 10218-1:2025 — <em>Robotics — Safety requirements — Part 1: Industrial robots</em>. International Organization for Standardization.</li>
+  <li><strong>[S2a]</strong> ISO 10218-2:2011 — <em>Robots and robotic devices — Safety requirements for industrial robots — Part 2: Robot systems and integration</em>. International Organization for Standardization.</li>
+  <li><strong>[S2b]</strong> ISO 10218-2:2025 — <em>Robotics — Safety requirements — Part 2: Industrial robot applications and robot cells</em>. International Organization for Standardization.</li>
   <li><strong>[S3]</strong> ISO/TS 15066:2016 — <em>Robots and robotic devices — Collaborative robots</em>. International Organization for Standardization.</li>
   <li><strong>[S4]</strong> ISO 9409-1:2004 — <em>Manipulating industrial robots — Mechanical interfaces — Part 1: Plates</em>. International Organization for Standardization.</li>
   <li><strong>[S5]</strong> ISO 9283:1998 — <em>Manipulating industrial robots — Performance criteria and related test methods</em>. International Organization for Standardization.</li>
-  <li><strong>[S6]</strong> ISO 13855:2010 / ISO 13855:2024 — <em>Safety of machinery — Positioning of safeguards with respect to the approach speeds of parts of the human body</em>. International Organization for Standardization.</li>
+  <li><strong>[S6a]</strong> ISO 13855:2010 — <em>Safety of machinery — Positioning of safeguards with respect to the approach speeds of parts of the human body</em>. International Organization for Standardization.</li>
+  <li><strong>[S6b]</strong> ISO 13855:2024 — <em>Safety of machinery — Positioning of safeguards with respect to the approach of parts of the human body</em>. International Organization for Standardization.</li>
   <li><strong>[S7]</strong> ISO 13849-1:2023 — <em>Safety of machinery — Safety-related parts of control systems — Part 1: General principles for design</em>. International Organization for Standardization.</li>
   <li><strong>[S8]</strong> Craig, J. J. (2018). <em>Introduction to Robotics: Mechanics and Control</em> (4th ed.). Pearson.</li>
   <li><strong>[S9]</strong> Siciliano, B., Sciavicco, L., Villani, L., & Oriolo, G. (2009). <em>Robotics: Modelling, Planning and Control</em>. Springer.</li>
