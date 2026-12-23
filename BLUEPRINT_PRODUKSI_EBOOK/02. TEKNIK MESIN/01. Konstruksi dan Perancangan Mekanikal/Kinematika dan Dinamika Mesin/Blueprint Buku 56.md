@@ -2,4948 +2,1287 @@
 
 <h2>Daftar Bab Buku 56</h2>
 
-<p><strong>Batas Cakupan:</strong> Analisis gaya pada mekanisme: metode superposisi grafis dan analitik; prinsip D'Alembert untuk sistem dinamis; gaya inersia dan momen inersia batang penghubung; analisis gaya pada mekanisme taut dan slider-crank; perbandingan metode grafis dan analitik; aplikasi pada perhitungan beban bantalan dan sambungan. Gaya sendi yang dihitung di sini menjadi masukan beban; pemilihan bantalan, ulir, dan sambungan tetap di Buku 02, 06, dan 07 (Konstruksi dan Perancangan Mekanikal). TIDAK membahas analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi).</p>
+<p><strong>Bidang:</strong> 02. TEKNIK MESIN | <strong>Cabang:</strong> 01. Konstruksi dan Perancangan Mekanikal | <strong>Rumpun:</strong> Kinematika dan Dinamika Mesin | <strong>Buku:</strong> 56</p>
+
+<p><strong>Batas Cakupan Buku:</strong> Buku ini membahas analisis gaya statik dan dinamik pada mekanisme planar: diagram benda bebas tiap batang, batang dua dan tiga gaya, metode superposisi grafis, metode kerja virtual, prinsip D'Alembert (gaya inersia dan kopel inersia beserta garis aksi offset), metode matriks analitik Newton-Euler 9x9 untuk empat batang, analisis gaya slider-crank (gas + inersia), perbandingan grafis vs. analitik, lingkaran gesek dasar, ekstraksi beban bantalan dan sambungan pin, mekanisme toggle dan quick-return, serta pengantar balancing gaya goyang tautan. Gaya sendi yang dihitung menjadi masukan beban bagi pemilihan bantalan, ulir, dan sambungan di Buku 02, 06, dan 07. Buku ini secara tegas <strong>tidak</strong> membahas analisis multi-body dinamik mendalam (milik Buku 58), tidak membahas perhitungan tegangan FEA (milik rumpun Gambar Teknik, CAD, dan Simulasi), dan tidak membahas rincian pemilihan ukuran bantalan atau las.</p>
+
+<p><strong>Daftar Rujukan Utama:</strong></p>
+<ul>
+<li>Norton, R. L. (2020). <em>Design of Machinery: An Introduction to the Synthesis and Analysis of Mechanisms and Machines</em> (ed. ke-6). McGraw-Hill Education. (Bab 10 &amp; 11).</li>
+<li>Uicker, J. J., Pennock, G. R., &amp; Shigley, J. E. (2016). <em>Theory of Machines and Mechanisms</em> (ed. ke-5). Oxford University Press. (Bab 11-13).</li>
+<li>Beer, F. P., Johnston, E. R., Cornwell, P. J., Self, B. P., &amp; Sanghi, S. (2020). <em>Vector Mechanics for Engineers: Dynamics</em> (ed. ke-12, SI Units). McGraw-Hill. (Bab 16).</li>
+</ul>
+
 
 <details>
-<summary><h2>Bab 1: Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang; Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang; Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang; Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Dasar Analisis Gaya Statik pada Mekanisme</h2></summary>
+<p><strong>Catatan:</strong> Membangun fondasi pemisahan diagram benda bebas, syarat kesetimbangan planar, dan klasifikasi batang.</p>
   <details>
-  <summary><h3>A. Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Pengertian Analisis Gaya Statik vs. Dinamik</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kapan gaya inersia dapat diabaikan dibanding beban eksternal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: alasan kandidat gugur, batas putaran katalog, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang yang memuat analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Ke depan, hasilnya diteruskan ke "Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan syarat keberlakuan analisis statik dan analisis dinamik pada mekanisme mesin.</p>
+  <h4>Poin bahasan</h4><p>Bandingkan m*a_G terhadap gaya kerja F_ext; mesin lambat/beban berat vs mesin cepat/ringan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Statik: sum F = 0 dan sum M = 0 (massa/percepatan diabaikan). Dinamik: sum F = m a_G dan sum M_G = I_G alpha.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung percepatan puncak dari kinematika. Langkah 2: kalikan dengan massa batang untuk estimasi m a_G. Langkah 3: bila m a_G < 5% gaya kerja, analisis statik cukup.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dongkrak ulir tangan bekerja sangat lambat sehingga gaya inersia nyaris nol; mesin cetak kecepatan tinggi wajib dianalisis dinamik. Latihan: bila gaya kerja 2.000 N dan gaya inersia 300 N, analisis mana yang wajib dipakai (kunci: dinamik, karena 15% > 5%).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis multi-body 3D (milik Buku 58) ataupun FEA (milik CAD & Simulasi).</p>
+  <h4>Keterkaitan</h4><p>Membuka rangkaian gaya sendi Buku 56. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan asumsi statik pada mekanisme berkecepatan tinggi sehingga beban bantalan terhitung terlalu rendah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Diagram Benda Bebas (FBD) Tiap Batang Mekanisme</h3></summary>
+  <p><strong>Catatan:</strong> Mengisolasi setiap taut dari sambungannya untuk menampakkan gaya dalam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: pemeriksaan orde besaran, rumus perkiraan kasar, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menggambar FBD lengkap untuk batang biner, terner, dan rangka tetap dengan konvensi aksi-reaksi Newton ketiga.</p>
+  <h4>Poin bahasan</h4><p>Tiga persamaan skalar planar per batang bergerak; F_23 = -F_32; notasi subskrip 'oleh pada'.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_ij adalah gaya yang dikerjakan batang i pada batang j; berlaku F_ij = -F_ji.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pisahkan tiap batang bergerak dari pin dan rangka. Langkah 2: ganti setiap pin dengan dua komponen tak diketahui F_x dan F_y. Langkah 3: tambahkan gaya luar, berat, dan torsi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme empat batang memiliki 3 batang bergerak (2, 3, 4), sehingga menghasilkan 3 x 3 = 9 persamaan skalar untuk 9 variabel tak diketahui (8 komponen pin + 1 torsi input). Latihan: berapa total persamaan statik planar untuk satu batang bebas (kunci: 3 persamaan).</p>
+  <h4>Batas Cakupan</h4><p>Sambungan pin ideal tanpa gesekan pada pemodelan dasar.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan wajib seluruh bab Buku 56. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menghilangkan tanda negatif aksi-reaksi saat memindahkan gaya pin dari satu FBD ke FBD batang tetangga.</p>
   </details>
-
   <details>
-  <summary><h3>C. Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Batang Dua Gaya (Two-Force Member)</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan arah garis kerja gaya dari dua sendi pin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: pembacaan alat ukur, satuan tertukar, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa gaya pada batang dua gaya selalu segaris dengan garis hubung kedua pinnya.</p>
+  <h4>Poin bahasan</h4><p>Syarat tanpa beban tengah dan tanpa torsi luar; batang lurus maupun melengkung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika hanya dua pin bekerja pada batang biner tanpa torsi: F_A = -F_B dan keduanya kolinear sepanjang garis AB.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa apakah ada gaya atau torsi di luar kedua pin. Langkah 2: jika tidak ada, tarik garis lurus penghubung kedua pin. Langkah 3: arah gaya pada pin pasti berada di sepanjang garis tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: coupler batang 3 pada mekanisme empat batang tanpa beban luar merupakan batang dua gaya; jumlah variabel di kedua pin menyusut dari 4 menjadi 1 magnitudo. Latihan: apakah lengan engkol bertorsi input termasuk batang dua gaya (kunci: tidak, karena ada torsi luar).</p>
+  <h4>Batas Cakupan</h4><p>Tidak berlaku bila berat sendiri atau gaya inersia batang diperhitungkan.</p>
+  <h4>Keterkaitan</h4><p>Alat penyederhanaan terkuat dalam statika mekanisme. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengira batang melengkung dua gaya memiliki garis kerja mengikuti lengkungan batang, padahal tetap garis lurus AB.</p>
   </details>
-
   <details>
-  <summary><h3>D. Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Batang Tiga Gaya (Three-Force Member) dan Titik Konkuren</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan syarat kesetimbangan momen agar tiga garis kerja berpotongan di satu titik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: biaya dan ketersediaan, rekaman alasan teknis, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang yang memuat analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menemukan arah gaya ketiga yang belum diketahui menggunakan titik perpotongan (konkuren) dua gaya lain.</p>
+  <h4>Poin bahasan</h4><p>Jika dua gaya berpotongan di titik P, garis kerja gaya ketiga wajib lewat titik P; kasus khusus sejajar.</p>
+  <h4>Definisi &amp; notasi</h4><p>sum M_P = 0 memaksa lengan momen gaya ketiga terhadap P sama dengan nol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: perpanjang garis kerja dua gaya yang arahnya sudah diketahui hingga bertemu di P. Langkah 2: hubungkan titik aplikasi gaya ketiga ke P. Langkah 3: tutup segitiga gaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada lengan ayun (rocker) dengan gaya coupler F_34 diketahui arahnya dan gaya kerja luar F_ext diketahui arahnya, garis kerja reaksi rangka F_14 wajib menuju titik temu keduanya. Latihan: bagaimana jika dua gaya sejajar (kunci: gaya ketiga wajib sejajar pula).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada batang dengan tepat tiga gaya tanpa torsi murni.</p>
+  <h4>Keterkaitan</h4><p>Dasar metode grafis statik. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba memakai titik konkuren ketika terdapat torsi murni T pada batang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Hitung Jumlah Variabel Tak Diketahui dan Keterpecahan</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan sistem mekanisme statis tertentu (determinate) sebelum berhitung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: sudut tekan (derajat), putaran poros (rpm), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang diambil kasus yang memuat analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi, lalu analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mencocokkan jumlah persamaan kesetimbangan (3n) dengan jumlah gaya/torsi tak diketahui.</p>
+  <h4>Poin bahasan</h4><p>Mekanisme 1-DOF dengan 1 input torsi dan 1 beban luar selalu solvable secara unik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk n batang bergerak: total persamaan = 3n; tiap pin memberi 2 variabel (F_x, F_y), tiap slider tanpa gesekan memberi 1 gaya normal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung jumlah batang bergerak n. Langkah 2: jumlahkan variabel di seluruh sambungan dan torsi input T_2. Langkah 3: pastikan jumlah variabel = 3n.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme slider-crank memiliki 3 batang bergerak (9 persamaan), 3 pin (6 variabel), 1 slider normal (1), momen geser nol -> 1 torsi + 1 gaya torak diketahui (total 8 atau 9 sesuai yang dicari). Latihan: bila ada 12 variabel untuk 3 batang, apa artinya (kunci: statis tak tentu, perlu analisis elastisitas).</p>
+  <h4>Batas Cakupan</h4><p>Fokus mekanisme planar ideal 1-DOF.</p>
+  <h4>Keterkaitan</h4><p>Cek konsistensi sebelum menyusun matriks Bab 5. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menyusun persamaan tanpa mengecek apakah jumlah variabel cocok dengan 3n.</p>
   </details>
-
   <details>
-  <summary><h3>F. Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>F. Peta Urutan Belajar dan Batas Cakupan Buku</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan panduan navigasi 18 bab analisis gaya statik dan dinamik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: asumsi beban statis ekivalen, rentang putaran operasi, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memetakan alur belajar dari statik dasar, superposisi, D'Alembert, matriks analitik, hingga beban bantalan.</p>
+  <h4>Poin bahasan</h4><p>Tiga blok: statik & grafis (Bab 1-4), matriks & D'Alembert (Bab 5-9), slider-crank, empat batang, beban bantalan & soal (Bab 10-18).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi konsisten: F_ij (gaya dari i ke j), F_i (gaya inersia), T_i (kopel inersia), T_12 (torsi input dari rangka ke batang 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: kuasai FBD dan superposisi statik. Langkah 2: terapkan prinsip D'Alembert. Langkah 3: bandingkan metode grafis dan analitik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: hasil gaya pin F_12 dan F_14 dari buku ini menjadi input beban untuk memilih ukuran bantalan di Buku 02. Latihan: sebutkan buku lanjutan untuk analisis FEA tegangan (kunci: rumpun Gambar Teknik, CAD, dan Simulasi).</p>
+  <h4>Batas Cakupan</h4><p>Peta konseptual buku.</p>
+  <h4>Keterkaitan</h4><p>Membuka keseluruhan materi Buku 56. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mencoba memilih ukuran bantalan sebelum menyelesaikan gaya puncak dinamis sepanjang siklus 360 derajat.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pengulangan hitung bila margin tipis, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang yang memuat analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang untuk dipakai pada bab berikutnya, "Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analisis Gaya Statik Mekanisme dengan Diagram Benda Bebas Tiap Batang: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak; Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak; Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak; Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Prinsip Superposisi Grafis untuk Analisis Gaya</h2></summary>
+<p><strong>Catatan:</strong> Memecah masalah multi-beban menjadi beberapa sub-kasus sederhana yang dapat dijumlahkan secara vektor.</p>
   <details>
-  <summary><h3>A. Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Konsep Linearitas dan Prinsip Superposisi Gaya</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa efek dari beberapa gaya eksternal boleh dianalisis satu per satu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Pada akhir subbab, pembaca sanggup membedakan metode Superposisi Grafis untuk Gaya Sendi dari gaya Penggerak: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk metode Superposisi Grafis untuk Gaya Sendi</li>
-    <li>Pokok gaya Penggerak pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: kemudahan pasang dan ganti, tanggal serta pemberi persetujuan, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (metode Superposisi Grafis untuk Gaya Sendi; gaya Penggerak: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus metode Superposisi Grafis untuk Gaya Sendi dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data metode Superposisi Grafis untuk Gaya Sendi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Ke depan, hasilnya diteruskan ke "Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan keabsahan superposisi pada mekanisme benda kaku linear tanpa gesekan Coulomb.</p>
+  <h4>Poin bahasan</h4><p>Sub-kasus hanya satu beban aktif pada satu waktu; penjumlahan vektor hasil akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_total = sum(F_k) dan T_total = sum(T_k) untuk seluruh k beban eksternal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: sisakan satu beban luar aktif, nolkan beban lain. Langkah 2: selesaikan seluruh gaya sendi untuk sub-kasus tersebut. Langkah 3: ulangi untuk beban berikutnya lalu jumlahkan secara vektor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika empat batang diberi beban luar di batang 3 dan torsi beban di batang 4, selesaikan masing-masing terpisah lalu jumlahkan F_12 = F_12(A) + F_12(B). Latihan: kapan superposisi tidak sah dipakai (kunci: saat terdapat gesekan kering non-linear yang bergantung pada magnitudo gaya normal).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada sambungan ideal tanpa gesekan atau dengan gesekan kental linear.</p>
+  <h4>Keterkaitan</h4><p>Inti metode klasik grafis. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan superposisi ketika mekanisme memiliki rem atau gesekan kering tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Langkah Superposisi pada Mekanisme Empat Batang Berbeban Ganda</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah dua beban simultan menjadi dua sub-masalah batang dua dan tiga gaya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai metode Superposisi Grafis untuk Gaya Sendi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk metode Superposisi Grafis untuk Gaya Sendi</li>
-    <li>Pokok gaya Penggerak pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: diameter nominal (mm), putaran poros (rpm), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (metode Superposisi Grafis untuk Gaya Sendi; gaya Penggerak: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak yang memuat metode Superposisi Grafis untuk Gaya Sendi: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada metode Superposisi Grafis untuk Gaya Sendi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyelesaikan F_12, F_23, F_34, F_14, dan T_12 pada mekanisme empat batang dengan beban di coupler dan rocker.</p>
+  <h4>Poin bahasan</h4><p>Sub-kasus A: hanya beban coupler aktif (batang 4 menjadi dua gaya? tidak jika ada torsi, atau nolkan T_4). Sub-kasus B: hanya T_4 aktif.</p>
+  <h4>Definisi &amp; notasi</h4><p>T_12 = T_12(A) + T_12(B).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: analisis sub-kasus A (F_3 aktif, T_4 = 0). Langkah 2: analisis sub-kasus B (T_4 aktif, F_3 = 0). Langkah 3: jumlahkan seluruh vektor reaksi pin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika sub-kasus A memberi F_12(A) = 200 N @ 0 deg dan sub-kasus B memberi F_12(B) = 150 N @ 90 deg, total F_12 = 250 N @ 36,9 deg. Latihan: bolehkah kedua magnitudo dijumlahkan langsung 200 + 150 = 350 N (kunci: tidak, wajib penjumlahan vektor).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk analisis satu posisi sesaat.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi langsung Bab 2.A. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan magnitudo gaya antar sub-kasus secara skalar tanpa memperhatikan perbedaan sudut.</p>
   </details>
-
   <details>
-  <summary><h3>C. Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Poligon Gaya Tertutup untuk Batang Tiga Gaya</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan magnitudo dua gaya yang arahnya telah diketahui.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai metode Superposisi Grafis untuk Gaya Sendi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk metode Superposisi Grafis untuk Gaya Sendi</li>
-    <li>Pokok gaya Penggerak pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, asumsi beban statis ekivalen, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — metode Superposisi Grafis untuk Gaya Sendi; gaya Penggerak: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak yang memuat metode Superposisi Grafis untuk Gaya Sendi: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada metode Superposisi Grafis untuk Gaya Sendi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menggambar segitiga gaya skala untuk mencari besar gaya dari titik konkuren.</p>
+  <h4>Poin bahasan</h4><p>Penjumlahan ujung ke pangkal; panjang segmen proporsional dengan Newton.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_A + F_B + F_ext = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: gambar vektor diketahui F_ext sesuai skala. Langkah 2: tarik garis sejajar arah F_A dari pangkal dan garis sejajar F_B dari ujung. Langkah 3: ukur panjang kedua sisi pertemuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada segitiga siku-siku dengan F_ext = 300 N horizontal dan sudut F_A 60 deg dari horizontal, besar F_A = 300 / cos 60 = 600 N dan F_B = 519,6 N vertikal. Latihan: apa makna jika segitiga tidak tertutup (kunci: arah gaya atau tanda belum seimbang).</p>
+  <h4>Batas Cakupan</h4><p>Ketelitian terbatas oleh skala gambar manual (kecuali memakai CAD).</p>
+  <h4>Keterkaitan</h4><p>Teknik grafis standar. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Salah menentukan urutan tanda panah sehingga gaya reaksi terbalik 180 derajat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Menggabungkan Gaya Statik dan Gaya Inersia lewat Superposisi</h3></summary>
+  <p><strong>Catatan:</strong> Menjadikan analisis dinamik semudah statik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil metode Superposisi Grafis untuk Gaya Sendi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk metode Superposisi Grafis untuk Gaya Sendi</li>
-    <li>Pokok gaya Penggerak pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, data beban dan putaran, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — metode Superposisi Grafis untuk Gaya Sendi; gaya Penggerak: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus metode Superposisi Grafis untuk Gaya Sendi dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data metode Superposisi Grafis untuk Gaya Sendi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya inersia dinamik lahir dari percepatan tiap batang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memperlakukan setiap gaya inersia D'Alembert sebagai beban eksternal tambahan dalam superposisi.</p>
+  <h4>Poin bahasan</h4><p>Satu sub-kasus untuk beban luar kerja, sub-kasus terpisah untuk inersia tiap batang.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_pin,din = F_pin,stat + F_pin,inersia.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: selesaikan beban luar tanpa inersia. Langkah 2: nolkan beban luar, selesaikan inersia tiap batang. Langkah 3: jumlahkan seluruh hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mesin press cepat, sub-kasus inersia membantu insinyur melihat porsi beban bantalan yang berasal dari kecepatan saja. Latihan: apakah superposisi ini sah untuk kecepatan konstan maupun berubah (kunci: ya, selama posisi mekanisme tetap sama).</p>
+  <h4>Batas Cakupan</h4><p>Pengantar konseptual menuju Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani statika ke dinamika. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur nilai percepatan dari sudut engkol yang berbeda saat menjumlahkan sub-kasus.</p>
   </details>
-
   <details>
-  <summary><h3>E. Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Ringkasan Kelebihan dan Batas Superposisi Grafis</h3></summary>
+  <p><strong>Catatan:</strong> Menilai kapan superposisi grafis masih berguna di era komputer.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai metode Superposisi Grafis untuk Gaya Sendi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk metode Superposisi Grafis untuk Gaya Sendi</li>
-    <li>Pokok gaya Penggerak pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: pembulatan ke arah aman, catatan kaki tabel, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — metode Superposisi Grafis untuk Gaya Sendi; gaya Penggerak: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak yang memuat metode Superposisi Grafis untuk Gaya Sendi: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada metode Superposisi Grafis untuk Gaya Sendi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal metode Superposisi Grafis untuk Gaya Sendi dan Gaya Penggerak untuk dipakai pada bab berikutnya, "Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan kejelasan intuisi fisis grafis vs. kecepatan hitung matriks analitik.</p>
+  <h4>Poin bahasan</h4><p>Cepat untuk 1 posisi cek cepat; lambat untuk 360 posisi siklus penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus baru; evaluasi metode.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: gunakan grafis/CAD untuk memvalidasi satu posisi kunci. Langkah 2: gunakan matriks Python/spreadsheet untuk siklus penuh 0-360 deg.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pengecekan satu posisi grafis di atas kertas sering langsung mengungkap salah tanda minus di kode Python. Latihan: sebutkan satu keunggulan utama metode superposisi grafis (kunci: memberi intuisi visual arah garis kerja gaya tiap sendi).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke metode kerja virtual dan matriks. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan gambar grafis berulang kali untuk 360 sudut sehingga memicu akumulasi galat skala.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan; Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan; Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan; Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Metode Kerja Virtual untuk Torsi Input Cepat</h2></summary>
+<p><strong>Catatan:</strong> Menghitung torsi penggerak atau keuntungan mekanis tanpa mencari gaya reaksi pin dalam.</p>
   <details>
-  <summary><h3>A. Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Prinsip Kerja Virtual dan Daya Virtual</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan fakta bahwa reaksi pin ideal tidak melakukan kerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip D'Alembert dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk prinsip D'Alembert</li>
-    <li>Pokok gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, ukuran akhir siap gambar, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (prinsip D'Alembert; gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan diambil kasus yang memuat prinsip D'Alembert, lalu prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip D'Alembert dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Ke depan, hasilnya diteruskan ke "Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara prinsip D'Alembert dan gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan hubungan daya input sama dengan jumlah daya beban luar pada mekanisme ideal.</p>
+  <h4>Poin bahasan</h4><p>Vektor gaya F dan kecepatan v; produk titik F . v dan T * omega.</p>
+  <h4>Definisi &amp; notasi</h4><p>T_in * omega_in + sum(F_ext . v) + sum(T_ext * omega) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: selesaikan analisis kecepatan dari kinematika. Langkah 2: hitung daya tiap beban luar (F . v atau T omega). Langkah 3: bagi total negatifnya dengan omega_in untuk memperoleh T_in.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: empat batang dengan omega_2 = 10 rad/s, omega_4 = 4 rad/s, dan torsi beban T_4 = -25 N.m memerlukan torsi input T_2 = 10,0 N.m. Latihan: mengapa reaksi pin F_12 dan F_23 tidak muncul dalam persamaan daya (kunci: karena pasangan aksi-reaksi pada titik kecepatan sama saling menghapus kerja).</p>
+  <h4>Batas Cakupan</h4><p>Hanya memberi torsi input/output; tidak memberi gaya pin bantalan.</p>
+  <h4>Keterkaitan</h4><p>Alat cek cepat hasil analisis gaya Bab 5. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan gaya reaksi pin diam atau dalam ke dalam persamaan daya virtual.</p>
   </details>
-
   <details>
-  <summary><h3>B. Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Menghitung Keuntungan Mekanis (Mechanical Advantage)</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan rasio gaya keluaran terhadap masukan dengan rasio kecepatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip D'Alembert dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk prinsip D'Alembert</li>
-    <li>Pokok gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan pada subbab ini</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: baris beban terdekat, satuan kepala kolom, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — prinsip D'Alembert; gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip D'Alembert dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip D'Alembert yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan keuntungan mekanis sesaat MA dari rasio kecepatan sudut atau linear.</p>
+  <h4>Poin bahasan</h4><p>MA = F_out / F_in = v_in / v_out (efisiensi 100%).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika v_out mendekati nol (posisi toggle), MA melonjak sangat tinggi secara teoretis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung v_in dan v_out sesaat. Langkah 2: ambil rasio v_in / v_out. Langkah 3: kalikan dengan efisiensi mekanis bila ada gesekan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mekanisme penjepit (toggle clamp), v_out = 0,02 m/s saat v_in = 0,40 m/s sehingga MA = 20 kali lipat. Latihan: apa kelemahan mekanis posisi toggle yang terlalu dekat singularitas (kunci: gaya pin membengkak sangat besar dan rentan selip/kunci).</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan elastisitas rangka.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi langsung kerja virtual. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan keuntungan mekanis konstan sepanjang langkah gerak mekanisme.</p>
   </details>
-
   <details>
-  <summary><h3>C. Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Tanda Positif dan Negatif dalam Produk Titik Daya</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah salah tanda pada torsi penggerak (motor vs rem).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip D'Alembert — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk prinsip D'Alembert</li>
-    <li>Pokok gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: margin terhadap beban puncak, faktor keamanan akibat gagal, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — prinsip D'Alembert; gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip D'Alembert dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip D'Alembert yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan apakah gaya luar menambah energi ke sistem atau menyerap energi.</p>
+  <h4>Poin bahasan</h4><p>Searah kecepatan = daya positif (penggerak); berlawanan = daya negatif (beban).</p>
+  <h4>Definisi &amp; notasi</h4><p>F . v = |F| |v| cos(alpha).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa sudut antara vektor F dan v. Langkah 2: bila lancip (< 90 deg) tandai positif; bila tumpul (> 90 deg) tandai negatif. Langkah 3: jumlahkan aljabar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gaya beban 400 N melawan arah gerak torak v = 1,5 m/s (sudut 180 deg) memberi daya -600 W sehingga motor wajib menyuplai +600 W. Latihan: berapa daya bila gaya 400 N tegak lurus kecepatan (kunci: 0 W).</p>
+  <h4>Batas Cakupan</h4><p>Fokus konsistensi tanda.</p>
+  <h4>Keterkaitan</h4><p>Menghindari salah arah torsi T_12. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan nilai magnitudo F*v tanpa memeriksa apakah gaya searah atau melawan kecepatan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Menyertakan Daya Inersia dalam Kerja Virtual</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas cek daya ke kasus dinamik penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Pada akhir subbab, pembaca sanggup membedakan prinsip D'Alembert dari gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk prinsip D'Alembert</li>
-    <li>Pokok gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: pola kegagalan tipikal, pola kegagalan tipikal, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (prinsip D'Alembert; gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip D'Alembert dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip D'Alembert yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memasukkan suku -m a_G . v_G dan -I_G alpha * omega ke persamaan daya virtual.</p>
+  <h4>Poin bahasan</h4><p>Daya total input + beban luar + daya inersia = 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>T_12 omega_2 + sum(F_ext . v - m a_G . v_G) + sum(T_ext omega - I_G alpha omega) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung percepatan pusat massa dan percepatan sudut tiap batang. Langkah 2: hitung suku inersia dan produk titiknya dengan kecepatan. Langkah 3: selesaikan T_12.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: metode ini memberi cara paling cepat memverifikasi kolom T_12 hasil matriks 9x9 di Bab 8! Latihan: apakah tanda suku -m a_G . v_G selalu negatif bila benda sedang dipercepat (kunci: ya, karena energi kinetik sedang bertambah).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memberikan gaya bantalan.</p>
+  <h4>Keterkaitan</h4><p>Alat validasi wajib kode Python dinamik. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menyertakan suku rotasi -I_G alpha omega ketika memeriksa torsi input batang berat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Ringkasan Peran Kerja Virtual sebagai Validator</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan metode kerja virtual sebagai pengecek silang cepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip D'Alembert tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk prinsip D'Alembert</li>
-    <li>Pokok gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ukuran pasang dan suaian, ketersediaan suku cadang, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (prinsip D'Alembert; gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan yang memuat prinsip D'Alembert: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip D'Alembert diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan kapan menggunakan kerja virtual vs. FBD lengkap.</p>
+  <h4>Poin bahasan</h4><p>Kerja virtual = cari T_in cepat & verifikasi hasil FBD; FBD/matriks = cari semua beban bantalan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus tambahan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: selesaikan matriks FBD untuk seluruh gaya sendi dan T_12. Langkah 2: hitung ulang T_12 dengan kerja virtual. Langkah 3: pastikan kedua angka cocok persis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: selisih T_12 matriks dan kerja virtual kurang dari 0,01% memastikan tidak ada salah tanda dalam 9 persamaan. Latihan: sebutkan besaran apa yang tidak bisa diperoleh dari kerja virtual sederhana (kunci: gaya reaksi pin bantalan).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan metode energi ke dinamika. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan metode kerja virtual ketika perancang justru membutuhkan nilai beban radial pin bantalan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Pada akhir subbab, pembaca sanggup membedakan prinsip D'Alembert dari gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk prinsip D'Alembert</li>
-    <li>Pokok gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, pemeriksaan orde besaran, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — prinsip D'Alembert; gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan yang memuat prinsip D'Alembert: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip D'Alembert diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan untuk dipakai pada bab berikutnya, "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip D'Alembert dan Gaya Inersia sebagai Gaya Semu pada Batang Berpercepatan: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum; Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum; Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum; Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Prinsip D'Alembert dan Gaya Inersia</h2></summary>
+<p><strong>Catatan:</strong> Mengubah masalah dinamika Newton-Euler menjadi masalah kesetimbangan statik semu.</p>
   <details>
-  <summary><h3>A. Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Gaya Inersia dan Kopel Inersia (Kinetostatika)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan gaya efektif terbalik -m a_G dan kopel terbalik -I_G alpha.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gaya Inersia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk gaya Inersia</li>
-    <li>Pokok momen Inersia Batang Penghubung dalam Gerak Bidang Umum pada subbab ini</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: pola kegagalan tipikal, bunyi tidak normal, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — gaya Inersia; momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum diambil kasus yang memuat gaya Inersia, lalu gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gaya Inersia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Ke depan, hasilnya diteruskan ke "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menulis persamaan kesetimbangan dinamik dalam bentuk D'Alembert.</p>
+  <h4>Poin bahasan</h4><p>F_i = -m a_G; T_i = -I_G alpha; kesetimbangan semu sum(F + F_i) = 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>sum F_ext + (-m a_G) = 0; sum M_G,ext + (-I_G alpha) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan vektor percepatan pusat massa a_G dan percepatan sudut alpha. Langkah 2: gambar vektor F_i berlawanan arah a_G. Langkah 3: gambar kopel T_i berlawanan arah alpha.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: batang m = 2,0 kg, r_G = 0,15 m, omega = 20 rad/s, alpha = 50 rad/s^2 memiliki a_Gn = 60,0 m/s^2 dan a_Gt = 7,5 m/s^2 sehingga F_in = 120 N dan F_it = 15 N ke arah berlawanan. Latihan: berapakah kopel inersia bila I_G = 0,0150 kg.m^2 (kunci: 0,75 N.m berlawanan alpha).</p>
+  <h4>Batas Cakupan</h4><p>Wajib menggunakan momen inersia terhadap pusat massa I_G (bukan pin sembarang) pada persamaan momen di G.</p>
+  <h4>Keterkaitan</h4><p>Inti konseptual seluruh analisis dinamik Buku 56. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menggambar arah gaya inersia searah percepatan a_G padahal D'Alembert wajib berlawanan arah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Garis Aksi Offset Gaya Inersia (h = I_G alpha / F_i)</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan gaya F_i dan kopel T_i menjadi satu vektor tunggal yang digeser.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gaya Inersia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk gaya Inersia</li>
-    <li>Pokok momen Inersia Batang Penghubung dalam Gerak Bidang Umum pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: ketersediaan suku cadang, syarat pelumasan awal, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — gaya Inersia; momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum yang memuat gaya Inersia: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gaya Inersia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung jarak geser tegak lurus h agar metode grafis tiga gaya tetap dapat dipakai.</p>
+  <h4>Poin bahasan</h4><p>Pergeseran garis aksi sejajar sehingga menciptakan momen yang sama dengan T_i.</p>
+  <h4>Definisi &amp; notasi</h4><p>h = |T_i| / |F_i| = (I_G |alpha|) / (m |a_G|).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung magnitudo F_i dan T_i. Langkah 2: hitung h = |T_i| / |F_i|. Langkah 3: geser F_i sejajar menjauhi G sejauh h ke sisi yang menghasilkan momen searah T_i.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada data Subbab 4.A, |F_i| = 120,9 N dan |T_i| = 0,75 N.m, memberi jarak offset h = 6,2 mm dari G. Latihan: apa yang terjadi pada h jika alpha = 0 (kecepatan sudut konstan) (kunci: h = 0, garis aksi melewati tepat di G).</p>
+  <h4>Batas Cakupan</h4><p>Digunakan khusus pada metode grafis.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan D'Alembert ke grafis tiga gaya. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menggeser garis aksi F_i ke sisi yang salah sehingga menghasilkan momen searah alpha alih-alih melawannya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Analisis Satu Batang Berputar Murni pada Sumbu Tetap</h3></summary>
+  <p><strong>Catatan:</strong> Kasus paling sederhana kinetostatika sebelum masuk mekanisme majemuk.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Pada akhir subbab, pembaca sanggup membedakan gaya Inersia dari momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk gaya Inersia</li>
-    <li>Pokok momen Inersia Batang Penghubung dalam Gerak Bidang Umum pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: pemeriksaan orde besaran, keputusan terima atau hitung ulang, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — gaya Inersia; momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gaya Inersia dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gaya Inersia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung torsi poros T_12 dan gaya bantalan F_12 pada satu lengan berputar.</p>
+  <h4>Poin bahasan</h4><p>Teorema sumbu sejajar I_O = I_G + m r_G^2; gaya bantalan normal dan tangensial.</p>
+  <h4>Definisi &amp; notasi</h4><p>T_12 = I_O alpha (bila tanpa beban luar).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung a_Gn = r_G omega^2 dan a_Gt = r_G alpha. Langkah 2: hitung reaksi F_12 = m a_G. Langkah 3: hitung T_12 = I_O alpha (atau dari momen di O).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: batang ramping L = 0,30 m, m = 2,0 kg diputar di ujung O dengan alpha = 50 rad/s^2 memiliki I_O = 0,060 kg.m^2 sehingga butuh T_12 = 3,00 N.m. Latihan: hitung gaya sentrifugal bantalan O pada omega = 20 rad/s (kunci: 120 N).</p>
+  <h4>Batas Cakupan</h4><p>Abaikan berat statik untuk contoh ini; tambahkan F_y = +mg bila vertikal.</p>
+  <h4>Keterkaitan</h4><p>Langkah awal kinetostatika. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Memakai I_G di rumus T_12 = I alpha terhadap poros O tanpa menerapkan teorema sumbu sejajar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Menghitung Pusat Massa dan Momen Inersia Batang</h3></summary>
+  <p><strong>Catatan:</strong> Menyiapkan parameter fisik batang sebelum menghitung gaya inersia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gaya Inersia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk gaya Inersia</li>
-    <li>Pokok momen Inersia Batang Penghubung dalam Gerak Bidang Umum pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, diameter dalam dan luar tertukar, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — gaya Inersia; momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum yang memuat gaya Inersia: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gaya Inersia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyeimbangan (balancing) menekan gaya gemetar mesin); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung I_G untuk batang segmen majemuk memakai teorema sumbu sejajar.</p>
+  <h4>Poin bahasan</h4><p>I_total = sum(I_Gi + m_i d_i^2); satuan wajib kg.m^2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batang seragam ramping: I_G = m L^2 / 12; cakram silinder: I_G = m R^2 / 2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pecah batang rumit menjadi bentuk geometri sederhana (persegi, silinder). Langkah 2: cari pusat massa gabungan G. Langkah 3: terapkan teorema sumbu sejajar ke G.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk batang baja 2 kg, L = 0,30 m, I_G = 2 * 0,09 / 12 = 0,015 kg.m^2. Latihan: hitung I_O terhadap salah satu ujungnya (kunci: 0,015 + 2 * 0,15^2 = 0,060 kg.m^2).</p>
+  <h4>Batas Cakupan</h4><p>Pada praktiknya nilai ini sering diambil langsung dari perangkat lunak CAD.</p>
+  <h4>Keterkaitan</h4><p>Data masukan wajib analisis dinamik. Sumber: Beer, Johnston, Cornwell, Self, & Sanghi (2020), Vector Mechanics for Engineers: Dynamics, ed. ke-12, Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan satuan g.mm^2 tanpa mengonversi ke kg.m^2 (faktor 10^-9!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Ringkasan Langkah Transformasi ke Kinetostatika</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan aturan tanda sebelum membangun sistem persamaan penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gaya Inersia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk gaya Inersia</li>
-    <li>Pokok momen Inersia Batang Penghubung dalam Gerak Bidang Umum pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: penentu akhir suku cadang, biaya dan ketersediaan, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (gaya Inersia; momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gaya Inersia dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gaya Inersia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan setiap batang bergerak memiliki tiga besaran: a_Gx, a_Gy, dan alpha.</p>
+  <h4>Poin bahasan</h4><p>Notasi konsisten: F_i = (-m a_Gx, -m a_Gy), T_i = -I_G alpha.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sistem siap dipecahkan baik dengan metode grafis (Bab 2) maupun matriks (Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: selesaikan kinematika untuk seluruh posisi theta. Langkah 2: hitung F_i dan T_i tiap batang. Langkah 3: jalankan penyelesaian gaya sendi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan 3 batang bergerak pada empat batang, tersedia 9 input kinetik (a_Gx, a_Gy, alpha untuk batang 2, 3, 4). Latihan: kapan gaya inersia nol meski kecepatan besar (kunci: pada pusat massa yang percepatan totalnya nol).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke metode analitik matriks. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan langkah kinematika percepatan pusat massa sebelum membangun vektor ruas kanan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gaya Inersia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk gaya Inersia</li>
-    <li>Pokok momen Inersia Batang Penghubung dalam Gerak Bidang Umum pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: modul atau diametral pitch, jari-jari fillet (mm), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — gaya Inersia; momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum diambil kasus yang memuat gaya Inersia, lalu gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gaya Inersia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gaya Inersia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk gaya Inersia</li>
-    <li>Pokok momen Inersia Batang Penghubung dalam Gerak Bidang Umum pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: beban kerja terukur, beban kerja terukur, faktor beban aplikasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — gaya Inersia; momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum yang memuat gaya Inersia: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gaya Inersia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gaya Inersia dan Momen Inersia Batang Penghubung dalam Gerak Bidang Umum untuk dipakai pada bab berikutnya, "Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik; Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik; Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik; Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Metode Matriks Analitik untuk Mekanisme Empat Batang</h2></summary>
+<p><strong>Catatan:</strong> Menyusun sembilan persamaan linear Newton-Euler dalam bentuk matriks A x = b siap komputer.</p>
   <details>
-  <summary><h3>A. Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Penulisan Tiga Persamaan Newton-Euler per Batang</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan persamaan komponen x, y, dan momen terhadap pusat massa G.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: arah beban terbalik, pemeriksaan sebelum rakit, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik. Ke depan, hasilnya diteruskan ke "Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menuliskan persamaan kesetimbangan dinamik untuk batang 2, 3, dan 4 dengan notasi vektor posisi R.</p>
+  <h4>Poin bahasan</h4><p>R_ij adalah vektor dari pusat massa G_i menuju pin j; perkalian silang 2D: R_x F_y - R_y F_x.</p>
+  <h4>Definisi &amp; notasi</h4><p>sum F_x = m a_Gx; sum F_y = m a_Gy; sum (R_x F_y - R_y F_x) + T = I_G alpha.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: definisikan vektor posisi R dari G ke tiap pin di koordinat global. Langkah 2: tulis jumlah gaya x dan y. Langkah 3: tulis jumlah momen terhadap G.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk batang 2 dengan pin O_2 (R_12) dan A (R_32), momen terhadap G_2 adalah (R_12x F_12y - R_12y F_12x) + (R_32x F_32y - R_32y F_32x) + T_12 = I_2 alpha_2. Latihan: mengapa memakai pusat massa G lebih rapi daripada pin acak (kunci: mencegah suku silang m a_G x R muncul di persamaan momen).</p>
+  <h4>Batas Cakupan</h4><p>Fokus mekanisme planar 2D.</p>
+  <h4>Keterkaitan</h4><p>Standar industri analisis gaya modern (Norton). Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Salah mengurangkan arah vektor posisi R (dari pin ke G bukan dari G ke pin) sehingga tanda momen terbalik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Menyusun Vektor Variabel Tak Diketahui {x}</h3></summary>
+  <p><strong>Catatan:</strong> Mengurutkan sembilan variabel skalar agar matriks koefisien terstruktur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: syarat pembatal keputusan, tanggal serta pemberi persetujuan, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mendefinisikan vektor {x} = [F_12x, F_12y, F_32x, F_32y, F_43x, F_43y, F_14x, F_14y, T_12]^T.</p>
+  <h4>Poin bahasan</h4><p>Memanfaatkan hukum ketiga Newton (F_23 = -F_32 dan F_34 = -F_43) untuk memangkas variabel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tepat 9 persamaan dan 9 variabel untuk satu mekanisme empat batang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pilih satu arah baku untuk tiap pasangan pin internal (mis. F_32 dan F_43). Langkah 2: gunakan tanda minus di FBD batang pasangan. Langkah 3: susun kolom ke-9 untuk T_12.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: F_23x pada batang 3 langsung diganti -F_32x sehingga tidak butuh variabel baru. Latihan: mengapa T_12 hanya muncul pada persamaan momen batang 2 (kunci: karena torsi motor penggerak bekerja langsung pada batang input 2).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada empat batang 1-DOF dengan torsi input di batang 2.</p>
+  <h4>Keterkaitan</h4><p>Langkah kunci penyusunan kode. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menulis F_23 dan F_32 sebagai dua variabel bebas terpisah tanpa memasukkan hubungan negatifnya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Struktur Matriks Koefisien [A] 9x9 dan Vektor Ruas Kanan {b}</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan posisi koefisien 1, -1, dan lengan R ke matriks blok.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), jari-jari fillet (mm), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik yang memuat analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun matriks [A] dan memindahkan seluruh suku diketahui (m a_G, I_G alpha, beban luar) ke vektor {b}.</p>
+  <h4>Poin bahasan</h4><p>Tiga baris teratas untuk batang 2, tiga baris tengah untuk batang 3, tiga baris bawah untuk batang 4.</p>
+  <h4>Definisi &amp; notasi</h4><p>[A]{x} = {b} -> {x} = [A]^-1 {b}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: isi baris gaya dengan koefisien +1 atau -1. Langkah 2: isi baris momen dengan komponen -R_y dan +R_x. Langkah 3: kumpulkan semua suku inersia dan beban luar di {b}.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada baris 1 (sum F_x batang 2), koefisiennya [1, 0, 1, 0, 0, 0, 0, 0, 0] dan b_1 = m_2 a_G2x - F_ext2x. Latihan: apakah determinan [A] bergantung pada posisi sudut engkol theta_2 (kunci: ya, karena vektor lengan R berubah di setiap sudut).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memerlukan penurunan manual inversi 9x9; selesaikan dengan numpy.linalg.solve atau spreadsheet.</p>
+  <h4>Keterkaitan</h4><p>Metode baku buku teks Norton Bab 11. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Memindahkan gaya eksternal ke ruas kanan {b} tanpa membalik tandanya.</p>
   </details>
-
   <details>
-  <summary><h3>D. Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Validasi Numerik Solusi Matriks dengan Kerja Virtual</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan tidak ada bug indeks pada matriks 9x9.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: rentang putaran operasi, faktor beban aplikasi, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik yang memuat analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi hasil T_12 dari {x} terhadap rumus daya virtual Subbab 3.D.</p>
+  <h4>Poin bahasan</h4><p>Selisih mutlak |T_12,matriks - T_12,daya| harus mendekati nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Substitusi balik [A]{x} - {b} = {0} wajib diperiksa pula.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jalankan solver linear. Langkah 2: hitung residu vektor [A]{x} - {b}. Langkah 3: cek ulang T_12 memakai persamaan daya virtual.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika residu < 10^-10 dan T_12 cocok sampai 4 angka desimal, solusi sah secara numerik. Latihan: apa yang terjadi jika determinan [A] nol di suatu sudut (kunci: mekanisme berada di posisi toggle/singular).</p>
+  <h4>Batas Cakupan</h4><p>Praktik baik komputasi rekayasa.</p>
+  <h4>Keterkaitan</h4><p>Penjamin mutu simulasi numerik. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mempercayai output angka solver tanpa memeriksa residu atau cek daya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Ekstraksi Magnitudo, Sudut, dan Beban Puncak Sepanjang Siklus</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah keluaran 360 posisi menjadi grafik desain siap pakai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, pembulatan ukuran ke standar, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik yang memuat analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik untuk dipakai pada bab berikutnya, "Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analisis Gaya Dinamik Mekanisme Taut Empat Batang secara Analitik: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung F_ij = hypot(F_ijx, F_ijy) dan mencari nilai maksimum absolut untuk pemilihan bantalan.</p>
+  <h4>Poin bahasan</h4><p>Pola loop 0-360 deg tiap 1 atau 5 derajat; identifikasi sudut beban puncak.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_maks = max(F_ij(theta_2)) untuk theta_2 dalam [0, 360 deg].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ulangi penyelesaian [A]{x} = {b} untuk satu putaran penuh. Langkah 2: hitung magnitudo tiap pin. Langkah 3: catat F_maks, F_rata-rata, dan T_maks.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sering kali gaya puncak pin terjadi bukan saat beban kerja maksimum, melainkan saat percepatan puncak engkol. Latihan: mengapa memilih bantalan hanya dari posisi theta_2 = 0 deg berbahaya (kunci: beban puncak bisa 3 kali lebih besar di sudut lain).</p>
+  <h4>Batas Cakupan</h4><p>Input langsung ke Buku 02 (bantalan) dan Buku 07 (sambungan pin).</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke perancangan elemen mesin. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan sudut posisi beban puncak sehingga salah memprediksi umur bantalan gelinding.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol; Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol; Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol; Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Analisis Gaya Mekanisme Slider-Crank Dinamik</h2></summary>
+<p><strong>Catatan:</strong> Memadukan gaya tekanan gas dan gaya inersia torak menjadi gaya batang hubung, dinding silinder, dan torsi engkol.</p>
   <details>
-  <summary><h3>A. Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Gaya Bersih Torak: Gabungan Gaya Gas dan Inersia</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan gaya aksial bersih yang bekerja pada pena torak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Pada akhir subbab, pembaca sanggup membedakan analisis Gaya Engkol Peluncur: Gaya Samping Torak dari momen Engkol: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk analisis Gaya Engkol Peluncur: Gaya Samping Torak</li>
-    <li>Pokok momen Engkol pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, batas tegangan izin, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — analisis Gaya Engkol Peluncur: Gaya Samping Torak; momen Engkol: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol yang memuat analisis Gaya Engkol Peluncur: Gaya Samping Torak: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis Gaya Engkol Peluncur: Gaya Samping Torak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Ke depan, hasilnya diteruskan ke "Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung F_net = F_gas - F_in sepanjang langkah kerja.</p>
+  <h4>Poin bahasan</h4><p>Arah positif menuju sumbu engkol; tekanan gas selalu mendorong torak ke bawah.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_in = m_rec r omega^2 [cos theta + cos(2 theta)/lambda]; F_net = F_gas - F_in.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung F_gas = p_gas * A_piston. Langkah 2: hitung gaya inersia bolak-balik F_in. Langkah 3: kurangkan F_in dari F_gas sesuai arah positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: di TMA (theta = 0 deg) dengan r = 0,05 m, l = 0,20 m, m_rec = 0,60 kg, n = 1.800 rpm, percepatan puncak adalah 2.221 m/s^2 sehingga F_in = 1.332 N. Latihan: pada langkah isap/buang saat F_gas kecil, apa yang mendominasi F_net di putaran tinggi (kunci: gaya inersia F_in).</p>
+  <h4>Batas Cakupan</h4><p>Fokus satu silinder segaris (inline slider-crank).</p>
+  <h4>Keterkaitan</h4><p>Aplikasi klasik mesin torak dan kompresor. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan gaya gas dan gaya inersia di TMA saat langkah ekspansi padahal gaya inersia menarik torak ke atas (mengurangi gaya bersih ke engkol).</p>
   </details>
-
   <details>
-  <summary><h3>B. Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Gaya Tekan Dinding Silinder (Normal) dan Gaya Batang Hubung</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan F_net berdasarkan sudut kemiringan batang hubung phi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis Gaya Engkol Peluncur: Gaya Samping Torak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk analisis Gaya Engkol Peluncur: Gaya Samping Torak</li>
-    <li>Pokok momen Engkol pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: margin terhadap batas izin, pemeriksaan satuan tiap langkah, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — analisis Gaya Engkol Peluncur: Gaya Samping Torak; momen Engkol: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol diambil kasus yang memuat analisis Gaya Engkol Peluncur: Gaya Samping Torak, lalu analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis Gaya Engkol Peluncur: Gaya Samping Torak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara analisis Gaya Engkol Peluncur: Gaya Samping Torak dan momen Engkol: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung F_rod sepanjang sumbu batang dan gaya samping F_wall pada dinding silinder.</p>
+  <h4>Poin bahasan</h4><p>sin(phi) = (r/l) sin(theta); F_rod = F_net / cos(phi); F_wall = F_net tan(phi).</p>
+  <h4>Definisi &amp; notasi</h4><p>Semakin pendek batang hubung (lambda kecil), semakin besar sudut phi dan gaya gesek samping F_wall.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung sudut phi dari sudut engkol theta. Langkah 2: bagi F_net dengan cos(phi) untuk gaya batang. Langkah 3: kalikan dengan tan(phi) untuk gaya samping dinding.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: di theta = 30 deg dengan F_gas = 5.000 N dan data Subbab 6.A, F_in = 1.056 N, F_net = 3.944 N, sudut phi = 7,18 deg, memberi F_rod = 3.975 N dan F_wall = 497 N. Latihan: berapa F_wall tepat di TMA (0 deg) (kunci: 0 N karena sin(0) = 0).</p>
+  <h4>Batas Cakupan</h4><p>Abaikan gesekan cincin torak terhadap dinding.</p>
+  <h4>Keterkaitan</h4><p>Beban dasar analisis keausan liner dan tekuk batang. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan F_net dengan cos(phi) alih-alih membaginya sehingga gaya batang terhitung lebih kecil dari F_net.</p>
   </details>
-
   <details>
-  <summary><h3>C. Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Torsi Keluaran pada Poros Engkol (T_crank)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung torsi sesaat dari gaya batang hubung dan lengan efektif engkol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Pada akhir subbab, pembaca sanggup membedakan analisis Gaya Engkol Peluncur: Gaya Samping Torak dari momen Engkol: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk analisis Gaya Engkol Peluncur: Gaya Samping Torak</li>
-    <li>Pokok momen Engkol pada subbab ini</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: pembulatan ke arah aman, catatan kaki tabel, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — analisis Gaya Engkol Peluncur: Gaya Samping Torak; momen Engkol: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol diambil kasus yang memuat analisis Gaya Engkol Peluncur: Gaya Samping Torak, lalu analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis Gaya Engkol Peluncur: Gaya Samping Torak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan dan menghitung T_crank = F_rod * r * sin(theta + phi).</p>
+  <h4>Poin bahasan</h4><p>Bentuk ekuivalen: T_crank = F_net * r * [sin theta + sin(2 theta)/(2 sqrt(lambda^2 - sin^2 theta))].</p>
+  <h4>Definisi &amp; notasi</h4><p>Torsi bernilai nol tepat di TMA (0 deg) dan TMB (180 deg) berapa pun besar tekanan gas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung sudut (theta + phi). Langkah 2: kalikan F_rod dengan jari-jari r dan sin(theta + phi). Langkah 3: periksa tanda apakah searah putaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari data Subbab 6.B, T_crank = 3.975 * 0,05 * sin(37,18 deg) = 120,1 N.m. Latihan: kapan torsi keluaran mencapai puncak mendekati sekitar 70-80 deg setelah TMA untuk gas konstan (kunci: saat lengan efektif r sin(theta+phi) mendekati maksimum).</p>
+  <h4>Batas Cakupan</h4><p>Torsi keluaran sesaat; perataan torsi memakai roda gila di Buku 57.</p>
+  <h4>Keterkaitan</h4><p>Inti desain poros engkol dan roda gila. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan r sin(theta) biasa tanpa menambahkan sudut batang hubung phi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Menyertakan Gaya dan Kopel Inersia Batang Penghubung</h3></summary>
+  <p><strong>Catatan:</strong> Beralih dari model torak saja ke model lengkap Newton-Euler.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Pada akhir subbab, pembaca sanggup membedakan analisis Gaya Engkol Peluncur: Gaya Samping Torak dari momen Engkol: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk analisis Gaya Engkol Peluncur: Gaya Samping Torak</li>
-    <li>Pokok momen Engkol pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: batas suhu operasi, pencatatan angka penentu, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — analisis Gaya Engkol Peluncur: Gaya Samping Torak; momen Engkol: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol yang memuat analisis Gaya Engkol Peluncur: Gaya Samping Torak: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis Gaya Engkol Peluncur: Gaya Samping Torak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memasukkan m_rod a_G3 dan I_G3 alpha_3 ke sistem matriks 8x8/9x9 slider-crank.</p>
+  <h4>Poin bahasan</h4><p>Model dua massa ekuivalen (m_A, m_B) seperti Buku 55 vs matriks penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban pena engkol merupakan jumlah vektor bagian gas, inersia torak, dan bagian rotasi batang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan percepatan pusat massa G_3 dan alpha_3. Langkah 2: susun tiga persamaan Newton-Euler untuk torak, batang hubung, dan engkol. Langkah 3: selesaikan beban pin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: model dua massa memberi aproksimasi cepat 95%+ akurat untuk beban pena engkol; matriks penuh diperlukan untuk tegangan lentur batang hubung. Latihan: bagian mana yang paling terpengaruh oleh inersia lateral batang hubung (kunci: momen lentur di tengah batang hubung).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis FEA tekuk batang (milik CAD/Simulasi).</p>
+  <h4>Keterkaitan</h4><p>Integrasi penuh dengan Buku 55. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung beban bantalan pena engkol hanya dari tekanan gas tanpa komponen gaya sentrifugal ujung besar.</p>
   </details>
-
   <details>
-  <summary><h3>E. Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Ringkasan Gaya Bantalan Utama dan Pena Engkol</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan gaya maksimum untuk pemilihan dimensi bantalan jurnal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis Gaya Engkol Peluncur: Gaya Samping Torak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk analisis Gaya Engkol Peluncur: Gaya Samping Torak</li>
-    <li>Pokok momen Engkol pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: umur pakai tersisa, pitting atau skor, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (analisis Gaya Engkol Peluncur: Gaya Samping Torak; momen Engkol: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol diambil kasus yang memuat analisis Gaya Engkol Peluncur: Gaya Samping Torak, lalu analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis Gaya Engkol Peluncur: Gaya Samping Torak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi posisi puncak gaya tekan (gas) vs gaya tarik (inersia TMA langkah isap).</p>
+  <h4>Poin bahasan</h4><p>Beban puncak tarik pada langkah isap di RPM tinggi; beban puncak tekan di pembakaran RPM rendah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selalu periksa kedua ekstrem siklus (torsi puncak RPM rendah dan daya puncak RPM tinggi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jalankan simulasi pada kondisi torsi puncak dan RPM merah (redline). Langkah 2: ambil amplop beban maksimum tiap bantalan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: banyak kegagalan baut batang hubung terjadi pada langkah isap di RPM puncak ketika F_in menarik pena tanpa ditahan tekanan gas! Latihan: kondisi mana yang paling berbahaya bagi baut big-end (kunci: RPM maksimum tanpa beban gas).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Penghubung ke Buku 02 dan Buku 06. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menguji beban pada kondisi pembakaran puncak sambil melewatkan tarik inersia pada langkah isap RPM maksimum.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis Gaya Engkol Peluncur: Gaya Samping Torak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk analisis Gaya Engkol Peluncur: Gaya Samping Torak</li>
-    <li>Pokok momen Engkol pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: batas putaran katalog, ketersediaan suku cadang, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — analisis Gaya Engkol Peluncur: Gaya Samping Torak; momen Engkol: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis Gaya Engkol Peluncur: Gaya Samping Torak dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis Gaya Engkol Peluncur: Gaya Samping Torak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol untuk dipakai pada bab berikutnya, "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis Gaya Engkol Peluncur: Gaya Samping Torak dan Momen Engkol: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat; Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat; Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat; Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Perbandingan Metode Grafis vs. Analitik Matriks</h2></summary>
+<p><strong>Catatan:</strong> Mengevaluasi keunggulan, akurasi, dan skenario pemakaian kedua metode utama Buku 56.</p>
   <details>
-  <summary><h3>A. Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Tabel Perbandingan Aspek Akurasi, Kecepatan, dan Intuisi</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan keduanya pada lima kriteria rekayasa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: syarat diterima atau ditolak, syarat diterima atau ditolak, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Ke depan, hasilnya diteruskan ke "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memilih metode yang paling efisien sesuai fase perancangan.</p>
+  <h4>Poin bahasan</h4><p>Akurasi, waktu siklus penuh 360 deg, visibilitas vektor, kemudahan otomatisasi, risiko galat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Grafis: intuisi tinggi, akurasi ~1-2% (kertas), lambat untuk banyak posisi. Analitik: akurasi mesin, cepat untuk 360 posisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: gunakan grafis/CAD pada konsep awal untuk memahami arah gaya. Langkah 2: beralih ke matriks Python/MATLAB untuk desain akhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memutar mekanisme di Python 360 langkah hanya butuh < 0,05 detik dibanding berjam-jam menggambar manual. Latihan: mengapa pendidikan teknik tetap mengajarkan grafis (kunci: membangun intuisi garis kerja dan pengecekan silang visual).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memihak satu perangkat lunak komersial tertentu.</p>
+  <h4>Keterkaitan</h4><p>Sintesis Bab 2 dan Bab 5. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan gambar tangan beresolusi rendah untuk menentukan faktor keamanan desain akhir yang ketat.</p>
   </details>
-
   <details>
-  <summary><h3>B. Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Menghindari Kesalahan Tanda dalam Perbandingan Hasil</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa nilai F_32 grafis dan F_23 analitik berbeda 180 derajat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: keausan berlebih, panas berlebih, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat yang memuat torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyamakan konvensi subskrip 'oleh pada' saat mencocokkan dua metode.</p>
+  <h4>Poin bahasan</h4><p>F_32 = -F_23 selalu bernilai sama magnitudo tetapi berlawanan arah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan baku: F_ij selalu berarti gaya oleh batang i pada batang j.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pastikan magnitudo kedua metode sama. Langkah 2: jika sudut berbeda tepat 180 deg, periksa urutan indeks subskrip.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gaya 450 N @ 30 deg oleh batang 3 pada 2 tepat sama dengan 450 N @ 210 deg oleh batang 2 pada 3. Latihan: bagaimana cara menulis gaya dari rangka 1 ke engkol 2 (kunci: F_12).</p>
+  <h4>Batas Cakupan</h4><p>Mencakup seluruh sistem mekanisme planar.</p>
+  <h4>Keterkaitan</h4><p>Pencegahan kebingungan lintas metode. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka perhitungan salah padahal hanya terbalik menulis indeks aksi-reaksi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Kesesuaian dengan Verifikasi Energi (Kerja Virtual)</h3></summary>
+  <p><strong>Catatan:</strong> Memadukan ketiga metode dalam segitiga verifikasi rekayasa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: kode seri katalog, kelas toleransi komponen, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan alur verifikasi: Matriks -> Cek Kerja Virtual -> Cek 1 Posisi Grafis.</p>
+  <h4>Poin bahasan</h4><p>Memangkas hampir seluruh risiko galat analitik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga cek independen memberi keyakinan desain tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jalankan matriks untuk seluruh siklus. Langkah 2: validasi T_12 dengan kerja virtual. Langkah 3: cek arah panah 1 posisi ekstrem secara grafis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kesalahan tanda satu elemen lengan R biasanya terdeteksi seketika oleh perbedaan T_12 kerja virtual. Latihan: apakah kerja virtual dapat menggantikan pengecekan beban bantalan (kunci: tidak).</p>
+  <h4>Batas Cakupan</h4><p>Standar kendali mutu perhitungan teknik.</p>
+  <h4>Keterkaitan</h4><p>Menjamin keandalan data beban bantalan. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan langkah validasi independen sebelum menyerahkan data beban ke tim manufaktur.</p>
   </details>
-
   <details>
-  <summary><h3>D. Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Menangani Gesekan Kering pada Perbandingan Metode</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara singkat bagaimana gesekan sendi mengubah kedua pendekatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, pembanding dua kriteria, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat diambil kasus yang memuat torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan, lalu torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami konsep lingkaran gesek (friction circle) pada pin.</p>
+  <h4>Poin bahasan</h4><p>Jari-jari lingkaran gesek r_f = mu * r_pin; gaya geser menggeser garis kerja menyinggung lingkaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada pin berjari-jari r_pin dengan koefisien gesek mu, r_f = mu * r_pin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung r_f = mu * r_pin. Langkah 2: gambar lingkaran gesek di pusat pin. Langkah 3: geser garis gaya menyinggung lingkaran sesuai arah gerak relatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pin berdiameter 40 mm (r_pin = 20 mm) dengan mu = 0,10 memiliki lingkaran gesek r_f = 2 mm; jika lengan batang 200 mm, rugi efisiensi sekitar 1%. Latihan: ke sisi mana gaya pin bergeser (kunci: selalu melawan arah putar relatif pin).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan dasar non-iteratif; analisis gesekan lanjut berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ideal ke kondisi nyata. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan gesekan pin pada mekanisme bertekanan sangat tinggi dengan pelumasan terbatas.</p>
   </details>
-
   <details>
-  <summary><h3>E. Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Ringkasan Pemilihan Metode di Dunia Industri</h3></summary>
+  <p><strong>Catatan:</strong> Memberi panduan praktis berbasis skala proyek.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Pada akhir subbab, pembaca sanggup membedakan torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: satuan tertukar, satuan tertukar, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan metode tercepat untuk cek lapangan vs. perancangan produk baru.</p>
+  <h4>Poin bahasan</h4><p>Lapangan: rumus tertutup slider-crank/virtual work. Produk baru: matriks Python/CAD motion.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus tambahan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan tingkat akurasi yang diperlukan. Langkah 2: pilih alat sesuai kompleksitas mekanisme.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cek cepat torsi penggerak konveyor di lantai pabrik cukup memakai kerja virtual. Latihan: sebutkan dua keuntungan memakai skrip matriks Python dibanding manual (kunci: bebas galat aritmetika berulang dan mudah diuji untuk perubahan panjang batang).</p>
+  <h4>Batas Cakupan</h4><p>Penutup perbandingan metode.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke aplikasi beban bantalan Bab 8. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan perhitungan tangan panjang untuk optimasi desain berulang padahal skrip matriks jauh lebih akurat.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Pada akhir subbab, pembaca sanggup membedakan torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: biaya dan ketersediaan, syarat pembatal keputusan, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: putaran poros (rpm), jari-jari fillet (mm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat diambil kasus yang memuat torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi, lalu torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat untuk dipakai pada bab berikutnya, "Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan torsi Penggerak yang Dibutuhkan dari Keseimbangan Daya Sesaat dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas; Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas; Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas; Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Ekstraksi Beban Bantalan dan Sambungan Pin</h2></summary>
+<p><strong>Catatan:</strong> Mengubah vektor gaya sendi menjadi data masukan terstruktur bagi perancangan elemen mesin.</p>
   <details>
-  <summary><h3>A. Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Vektor Gaya Radial dan Sudut Beban pada Bantalan</h3></summary>
+  <p><strong>Catatan:</strong> Mengekstrak komponen F_x dan F_y bantalan sepanjang satu siklus putaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan</li>
-    <li>Pokok pasak Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: kondisi batas idealisasi, catatan pada lembar hitung, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan; pasak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas yang memuat gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas. Ke depan, hasilnya diteruskan ke "Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyeimbangan (balancing) menekan gaya gemetar mesin); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan beban radial puncak F_r,maks, minimum, dan gaya rata-rata RMS.</p>
+  <h4>Poin bahasan</h4><p>F_r = hypot(F_x, F_y); kurva polar beban bantalan (bearing load diagram).</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban ekuivalen rata-rata waktu untuk kecepatan tetap: F_avg = [mean(F_r^p)]^(1/p) (p = 3 untuk bantalan bola, 10/3 untuk rol).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ekspor F_x(theta) dan F_y(theta) dari simulasi matriks. Langkah 2: hitung F_r(theta). Langkah 3: hitung F_maks dan F_avg kubik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika gaya bantalan melonjak ke 2.000 N sesaat namun 90% siklus hanya 400 N, beban kubik jauh lebih rendah dari 2.000 N namun tetap wajib cek beban statik C_0. Latihan: mengapa kedua nilai (F_maks dan F_avg) harus diserahkan ke perancang bantalan (kunci: F_maks untuk cek statik C_0, F_avg untuk umur lelah L_10).</p>
+  <h4>Batas Cakupan</h4><p>Pemilihan kode bantalan berada di Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Keluaran utama Buku 56 bagi tim desain elemen. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menyerahkan nilai rata-rata aritmetika biasa untuk pemilihan umur bantalan gelinding.</p>
   </details>
-
   <details>
-  <summary><h3>B. Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Gaya Bantalan Diam vs. Gaya Bantalan Berputar</h3></summary>
+  <p><strong>Catatan:</strong> Mengetahui bagian cincin dalam atau luar yang mengalami beban lokal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan</li>
-    <li>Pokok pasak Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: pembacaan alat ukur, pembacaan alat ukur, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan; pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas diambil kasus yang memuat gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan, lalu gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi beban rotasi vs beban tetap pada bantalan rol/bola.</p>
+  <h4>Poin bahasan</h4><p>Tinjauan polar beban relatif terhadap rangka tetap dan relatif terhadap batang berputar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konversi koordinat dari global ke lokal batang: putar vektor gaya sebesar -theta_i.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: plot arah beban dalam koordinat rangka (untuk cincin luar). Langkah 2: putar koordinat ikut batang (untuk cincin dalam). Langkah 3: tandai apakah beban berputar atau diam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gaya tidak seimbang rotor menghasilkan beban berputar relatif terhadap rumah bantalan (cincin luar diam), tetapi beban diam relatif terhadap poros (cincin dalam). Latihan: mengapa arah beban relatif terhadap cincin penting (kunci: menentukan cincin mana yang wajib diberi suaian press-fit).</p>
+  <h4>Batas Cakupan</h4><p>Detail suaian bantalan ada di Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Wawasan penting integrasi kinetika-desain. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan beban diam vs berputar sehingga salah menentukan toleransi rumah bantalan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Gaya Geser Pin dan Tekanan Tumpu (Bearing Stress) Dasar</h3></summary>
+  <p><strong>Catatan:</strong> Menyiapkan data gaya untuk pengecekan awal ukuran pin sambungan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan</li>
-    <li>Pokok pasak Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: syarat pembatal keputusan, perbandingan antar-kandidat, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan; pasak Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas diambil kasus yang memuat gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan, lalu gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung beban geser tunggal/ganda dari magnitudo F_maks.</p>
+  <h4>Poin bahasan</h4><p>Geser tunggal V = F_maks; geser ganda (clevis) V = F_maks / 2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Data serah terima: F_maks, jumlah bidang geser, arah siklus (bolak-balik atau satu arah).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ambil F_maks dari siklus 360 deg. Langkah 2: tentukan jenis sambungan (tunggal atau garpu clevis). Langkah 3: teruskan ke Buku 07 untuk perhitungan tegangan pin dan las.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pin coupler berbeban F_maks = 4.000 N dalam garpu ganda hanya mengalami gaya geser 2.000 N per penampang. Latihan: apakah gaya pin mekanisme empat batang umumnya statik atau siklik (kunci: siklik berulang tiap putaran engkol).</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan tegangan detail berada di Buku 07 dan rumpun Kekuatan Material.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke perancangan sambungan. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sifat bolak-balik (fatik) beban pin saat meneruskan angka ke tim struktur.</p>
   </details>
-
   <details>
-  <summary><h3>D. Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Gaya Goyang (Shaking Force) ke Fondasi Mesin</h3></summary>
+  <p><strong>Catatan:</strong> Menjumlahkan seluruh gaya reaksi yang masuk ke rangka tetap (ground link 1).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan</li>
-    <li>Pokok pasak Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: gaya tangensial (N), putaran poros (rpm), tegangan izin (MPa)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan; pasak Sekilas: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas diambil kasus yang memuat gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan, lalu gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung total F_shaking = -(F_12 + F_14) dan momen goyang terhadap fondasi.</p>
+  <h4>Poin bahasan</h4><p>Rangka tetap menanggung jumlah negatif dari seluruh reaksi bantalan luar.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_shaking = F_21 + F_41 = -(F_12 + F_14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ambil F_12 dan F_14 hasil matriks untuk seluruh sudut theta_2. Langkah 2: jumlahkan komponen x dan y dengan tanda negatif. Langkah 3: plot orbit gaya goyang fondasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila F_12 = (300, 400) N dan F_14 = (-100, 200) N, maka gaya goyang ke fondasi adalah (-200, -600) N (magnitudo 632 N). Latihan: mengapa mengetahui F_shaking penting sebelum mengecor baut fondasi (kunci: mencegah getaran dan retak dudukan mesin).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas balancing tautan penuh (pengantar di Bab 12).</p>
+  <h4>Keterkaitan</h4><p>Evaluasi beban struktural dudukan mesin. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengira gaya reaksi bantalan O_2 dan O_4 selalu saling menghapus di rangka.</p>
   </details>
-
   <details>
-  <summary><h3>E. Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Format Lembar Serah Terima Beban Desain</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun ringkasan data beban standar bagi insinyur Buku 02, 06, dan 07.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas. Pada akhir subbab, pembaca sanggup membedakan gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dari pasak Sekilas: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan</li>
-    <li>Pokok pasak Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: beban kerja terukur, beban kerja terukur, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan; pasak Sekilas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas yang memuat gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gaya pada Sendi sebagai Masukan Beban untuk Pemilihan Bantalan dan Pasak Sekilas untuk dipakai pada bab berikutnya, "Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merangkum tabel beban puncak, rata-rata kubik, rentang sudut, dan kecepatan.</p>
+  <h4>Poin bahasan</h4><p>Metadata lengkap: RPM kerja, massa batang, geometri, asumsi gesekan, kurva torsi input.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar periksa 5 item wajib pada dokumen serah terima.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: catat asumsi kecepatan dan beban kerja. Langkah 2: sajikan tabel F_maks, F_min, F_avg tiap sendi. Langkah 3: lampirkan grafik torsi input T_12(theta).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lembar serah terima rapi mencegah revisi berulang antara tim kinematika dan tim elemen mesin. Latihan: sebutkan dua buku tujuan data gaya Buku 56 (kunci: Buku 02 untuk bantalan dan Buku 07 untuk sambungan).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan batas cakupan Buku 56. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengirim angka gaya puncak mentah ke tim bantalan tanpa menyertakan RPM kerja dan beban rata-rata kubik.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme; Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme; Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme; Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Katalog Kesalahan Umum dan Tabel Rumus Inti</h2></summary>
+<p><strong>Catatan:</strong> Merangkum rumus utama dan jebakan klasik analisis gaya statik dan dinamik.</p>
   <details>
-  <summary><h3>A. Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Tabel Rumus Inti Buku 56</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan semua persamaan kunci dalam satu halaman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Pada akhir subbab, pembaca sanggup membedakan perbandingan Metode Grafis dari analitik untuk Satu Kedudukan Mekanisme: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk perbandingan Metode Grafis</li>
-    <li>Pokok analitik untuk Satu Kedudukan Mekanisme pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: modul atau diametral pitch, torsi terpasang (N·m), tegangan izin (MPa)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (perbandingan Metode Grafis; analitik untuk Satu Kedudukan Mekanisme: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan Metode Grafis dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbandingan Metode Grafis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Ke depan, hasilnya diteruskan ke "Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengakses rumus D'Alembert, offset garis aksi, kerja virtual, dan slider-crank secara cepat.</p>
+  <h4>Poin bahasan</h4><p>Semua rumus memakai satuan SI konsisten (N, m, kg, rad/s).</p>
+  <h4>Definisi &amp; notasi</h4><p>F_i = -m a_G; T_i = -I_G alpha; h = |T_i|/|F_i|; T_in w_in + sum(F.v) = 0; F_rod = F_net/cos(phi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pastikan satuan konsisten. Langkah 2: pilih rumus sesuai jenis analisis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cepat periksa offset garis aksi h saat alpha = 0 harus bernilai tepat 0 m. Latihan: sebutkan rumus gaya dinding silinder (kunci: F_wall = F_net tan phi).</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan operasional lintas bab.</p>
+  <h4>Keterkaitan</h4><p>Acuan cepat ujian dan proyek. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Memakai angka derajat pada fungsi trigonometri di skrip Python tanpa fungsi radians().</p>
   </details>
-
   <details>
-  <summary><h3>B. Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Kesalahan Klasik: Momen Inersia terhadap Titik yang Salah</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan pemakaian I_G dan I_O.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan Metode Grafis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk perbandingan Metode Grafis</li>
-    <li>Pokok analitik untuk Satu Kedudukan Mekanisme pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: beban kerja terukur, beban kerja terukur, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (perbandingan Metode Grafis; analitik untuk Satu Kedudukan Mekanisme: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme diambil kasus yang memuat perbandingan Metode Grafis, lalu perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Metode Grafis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mencegah kekeliruan saat menerapkan persamaan momen Euler.</p>
+  <h4>Poin bahasan</h4><p>I_G wajib dipakai bila pusat momen di G; I_O hanya sah bila titik O diam tetap.</p>
+  <h4>Definisi &amp; notasi</h4><p>sum M_G = I_G alpha (selalu sah!); sum M_O = I_O alpha (hanya bila O titik tetap atau a_O sejajar r_OG).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa apakah titik pusat momen memiliki percepatan nol. Langkah 2: jika tidak, selalu ambil momen di pusat massa G dengan I_G.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada coupler batang 3 yang bergerak umum, titik A bukan titik tetap sehingga sum M_A != I_A alpha! Latihan: titik mana yang selalu aman dipakai pada batang bergerak umum (kunci: pusat massa G).</p>
+  <h4>Batas Cakupan</h4><p>Pencegahan galat konseptual paling sering di dinamika.</p>
+  <h4>Keterkaitan</h4><p>Koreksi penting mekanika teknik. Sumber: Beer, Johnston, Cornwell, Self, & Sanghi (2020), Vector Mechanics for Engineers: Dynamics, ed. ke-12, Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menulis sum M_A = I_A alpha pada pin bergerak A tanpa menambahkan suku r_AG x m a_A.</p>
   </details>
-
   <details>
-  <summary><h3>C. Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Kesalahan Klasik: Melupakan Arah Negatif Perkalian Silang 2D</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan tanda momen R_x F_y - R_y F_x benar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbandingan Metode Grafis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk perbandingan Metode Grafis</li>
-    <li>Pokok analitik untuk Satu Kedudukan Mekanisme pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pembulatan ukuran ke standar, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — perbandingan Metode Grafis; analitik untuk Satu Kedudukan Mekanisme: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme yang memuat perbandingan Metode Grafis: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan Metode Grafis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengonfirmasi momen berlawanan arah jarum jam bernilai positif.</p>
+  <h4>Poin bahasan</h4><p>Aturan tangan kanan sumbu +z keluar kertas.</p>
+  <h4>Definisi &amp; notasi</h4><p>M_z = R_x F_y - R_y F_x.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa arah vektor R dari titik pusat momen G menuju titik gaya F. Langkah 2: gunakan rumus determinan 2x2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: R = (0,2, 0) m dan F = (0, 50) N memberi M_z = +10 N.m (CCW positif). Latihan: berapa momen jika R = (0, 0,2) dan F = (50, 0) (kunci: -10 N.m, searah jarum jam).</p>
+  <h4>Batas Cakupan</h4><p>Khusus bidang xy standar.</p>
+  <h4>Keterkaitan</h4><p>Menghilangkan galat tanda pada matriks Bab 5. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menulis R_y F_x - R_x F_y sehingga seluruh persamaan momen terbalik tanda.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Kesalahan Klasik: Mengabaikan Berat Sendiri pada Mekanisme Vertikal</h3></summary>
+  <p><strong>Catatan:</strong> Mengetahui kapan berat mg signifikan dibanding gaya inersia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Pada akhir subbab, pembaca sanggup membedakan perbandingan Metode Grafis dari analitik untuk Satu Kedudukan Mekanisme: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk perbandingan Metode Grafis</li>
-    <li>Pokok analitik untuk Satu Kedudukan Mekanisme pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kolom putaran atau ukuran, interpolasi antarbaris, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — perbandingan Metode Grafis; analitik untuk Satu Kedudukan Mekanisme: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme diambil kasus yang memuat perbandingan Metode Grafis, lalu perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Metode Grafis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menambahkan vektor berat (0, -mg) dengan tepat pada komponen y.</p>
+  <h4>Poin bahasan</h4><p>Bila percepatan vertikal < 5g, berat sendiri tetap memberi porsi besar pada beban bantalan.</p>
+  <h4>Definisi &amp; notasi</h4><p>sum F_y - mg = m a_Gy.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa orientasi bidang kerja mekanisme (horizontal atau vertikal). Langkah 2: jika vertikal, selalu masukkan -mg pada vektor ruas kanan {b}.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lengan angkat robot bermassa 10 kg (berat 98,1 N) yang berakselerasi 2 m/s^2 memiliki gaya inersia 20 N (< 21% beratnya). Latihan: kapan berat boleh diabaikan pada mekanisme cepat (kunci: bila bidang kerja horizontal atau a_G >> g).</p>
+  <h4>Batas Cakupan</h4><p>Fokus kesetimbangan gaya vertikal.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi FBD realistis. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan berat batang pada mekanisme pengangkat berat berkecepatan rendah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Kesalahan Klasik: Mengira Gaya Inersia Berlawanan dengan Kecepatan</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan arah kecepatan v dari arah percepatan a.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan Metode Grafis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk perbandingan Metode Grafis</li>
-    <li>Pokok analitik untuk Satu Kedudukan Mekanisme pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: kriteria kekakuan, tegangan kerja terbesar, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — perbandingan Metode Grafis; analitik untuk Satu Kedudukan Mekanisme: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan Metode Grafis dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbandingan Metode Grafis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengingat gaya inersia selalu melawan percepatan, bukan melawan kecepatan.</p>
+  <h4>Poin bahasan</h4><p>Saat benda melambat (deselerasi), arah percepatan berlawanan gerak sehingga gaya inersia justru searah gerak.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_i = -m a_G (selalu berlawanan a_G!).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: gambar dulu vektor percepatan a_G (normal menuju pusat putar + tangensial). Langkah 2: balik 180 deg untuk mendapat F_i.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: torak mendekati TMA masih bergerak ke atas (v > 0), tetapi sedang diperlambat (a < 0) sehingga gaya inersia menarik ke atas (searah v!). Latihan: ke mana arah gaya sentrifugal F_in terhadap sumbu putar (kunci: selalu menjauhi pusat putar).</p>
+  <h4>Batas Cakupan</h4><p>Penutup katalog kesalahan umum.</p>
+  <h4>Keterkaitan</h4><p>Pencegahan miskonsepsi dasar. Sumber: Beer, Johnston, Cornwell, Self, & Sanghi (2020), Vector Mechanics for Engineers: Dynamics, ed. ke-12, Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menggambar gaya inersia berlawanan arah gerak saat benda melambat padahal seharusnya berlawanan percepatan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbandingan Metode Grafis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk perbandingan Metode Grafis</li>
-    <li>Pokok analitik untuk Satu Kedudukan Mekanisme pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: pitting atau skor, keausan berlebih, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — perbandingan Metode Grafis; analitik untuk Satu Kedudukan Mekanisme: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme yang memuat perbandingan Metode Grafis: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan Metode Grafis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan Metode Grafis dan Analitik untuk Satu Kedudukan Mekanisme untuk dipakai pada bab berikutnya, "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas; Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas; Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas; Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Analisis Gaya pada Mekanisme Pengunci dan Toggle</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan analisis statik pada mekanisme berkeuntungan mekanis sangat tinggi.</p>
   <details>
-  <summary><h3>A. Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Geometri Mekanisme Toggle dan Sudut Mendekati 180 Derajat</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan lonjakan gaya batang ketika dua lengan hampir lurus segaris.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan Sendi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk gesekan Sendi</li>
-    <li>Pokok gesekan Luncur Torak sebagai Koreksi Gaya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kurva faktor koreksi, nomor tabel dan edisi standar, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (gesekan Sendi; gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas yang memuat gesekan Sendi: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan Sendi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Ke depan, hasilnya diteruskan ke "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung gaya tekan pada kedua taut saat sudut deviasi alpha sangat kecil.</p>
+  <h4>Poin bahasan</h4><p>F_taut = F_in / (2 sin alpha); lonjakan tajam saat alpha < 5 deg.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk toggle simetris dengan gaya dorong F_in tegak lurus garis lurus: F_taut = F_in / (2 sin alpha).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan sudut kecil alpha dari garis lurus. Langkah 2: evaluasi sin(alpha). Langkah 3: bagi gaya dorong dengan 2 sin(alpha).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada F_in = 100 N dan alpha = 5 deg, gaya tekan tiap taut mencapai 573,7 N (MA = 5,74 kali). Latihan: berapa gaya taut jika alpha turun menjadi 2 deg (kunci: 1.432 N).</p>
+  <h4>Batas Cakupan</h4><p>Di bawah 1 deg, elastisitas pin dan rangka mulai membatasi gaya aktual.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi industri mesin pres dan klem. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan gaya pin tetap aman tanpa mengecek lonjakan saat sudut mendekati nol.</p>
   </details>
-
   <details>
-  <summary><h3>B. Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Efek Self-Locking Over-Center pada Klem Mekanis</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa klem toggle tetap mengunci walau gaya tangan dilepas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gesekan Sendi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk gesekan Sendi</li>
-    <li>Pokok gesekan Luncur Torak sebagai Koreksi Gaya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: faktor keamanan akibat gagal, tegangan luluh material, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — gesekan Sendi; gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas yang memuat gesekan Sendi: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan Sendi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan posisi pusat mati (over-center) menahan beban balik secara geometris.</p>
+  <h4>Poin bahasan</h4><p>Penyetopan fisik (mechanical stop) sedikit melewati garis lurus 180 deg.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila alpha < 0 (lewat garis lurus), beban kerja justru menekan lengan makin rapat ke stop.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: identifikasi arah beban kerja balik. Langkah 2: pastikan titik pin melewati garis lurus sejauh 1-3 deg. Langkah 3: beri bantalan stop kaku.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tang jepit (vise-grip) dan roda pendaratan pesawat memakai prinsip over-center ini agar tetap terkunci saat daya hilang. Latihan: mengapa celah longgar pin mengurangi keandalan penguncian (kunci: memungkinkan pin bergeser kembali melewati garis lurus).</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan geometris statik.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi klasik desain mekanisme. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Merancang toggle tepat di 180 deg tanpa margin over-center dan stop fisik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Gaya Pin pada Mekanisme Pengangkat Gunting (Scissor Lift)</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis lonjakan gaya saat platform berada di posisi terendah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Pada akhir subbab, pembaca sanggup membedakan gesekan Sendi dari gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk gesekan Sendi</li>
-    <li>Pokok gesekan Luncur Torak sebagai Koreksi Gaya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: umur pakai tersisa, pitting atau skor, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (gesekan Sendi; gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas yang memuat gesekan Sendi: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan Sendi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung gaya dorong silinder hidraulik minimum di sudut kemiringan kecil.</p>
+  <h4>Poin bahasan</h4><p>Titik terberat selalu saat scissor lift mulai terangkat dari posisi paling datar.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_silinder bergantung kuat pada 1/tan(theta) untuk susunan silinder horizontal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan sudut minimum theta_min di posisi terbawah. Langkah 2: hitung gaya angkat memakai kerja virtual atau FBD. Langkah 3: cek beban geser pin tengah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk mengangkat beban 5.000 N pada satu tahap sudut 15 deg dengan susunan simetris dorong tengah, gaya horizontal melonjak tajam dibanding posisi 45 deg. Latihan: pada sudut berapa gaya dorong silinder paling kritis (kunci: saat posisi paling rendah/datar).</p>
+  <h4>Batas Cakupan</h4><p>Analisis satu tahap statik ideal.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi praktis alat angkat industri. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Memilih ukuran silinder berdasarkan gaya di ketinggian kerja tengah, bukan posisi terendah.</p>
   </details>
-
   <details>
-  <summary><h3>D. Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Analisis Gaya Cepat dengan Metode Kerja Virtual di Toggle</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari pembagian angka kecil pada diagram segitiga manual.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Pada akhir subbab, pembaca sanggup membedakan gesekan Sendi dari gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk gesekan Sendi</li>
-    <li>Pokok gesekan Luncur Torak sebagai Koreksi Gaya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: syarat pelumasan awal, alasan kandidat gugur, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (gesekan Sendi; gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas diambil kasus yang memuat gesekan Sendi, lalu gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gesekan Sendi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung rasio gaya dari turunan posisi analitik dx_out / dx_in.</p>
+  <h4>Poin bahasan</h4><p>Keakuratan tinggi pada sudut ekstrem tanpa kehilangan presisi gambar.</p>
+  <h4>Definisi &amp; notasi</h4><p>MA = |dx_in / dx_out|.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tulis rumus kinematika x_out(x_in). Langkah 2: turunkan secara analitik. Langkah 3: evaluasi tepat di sudut kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: turunan y = L sin(alpha) memberi dy/dalpha = L cos(alpha) sehingga rasio kecepatan mudah dihitung tanpa menggambar segitiga tipis. Latihan: mengapa gambar manual tidak akurat pada sudut 2 deg (kunci: garis perpotongan hampir sejajar sehingga titik temu kabur).</p>
+  <h4>Batas Cakupan</h4><p>Fokus metode hitung.</p>
+  <h4>Keterkaitan</h4><p>Memadukan Bab 3 dan Bab 10. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan protraktor manual untuk mengukur sudut toggle di bawah 3 derajat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Ringkasan Desain Aman Mekanisme Berkeuntungan Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Bab 10 dengan batasan keandalan beban puncak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Pada akhir subbab, pembaca sanggup membedakan gesekan Sendi dari gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk gesekan Sendi</li>
-    <li>Pokok gesekan Luncur Torak sebagai Koreksi Gaya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, nama pemeriksa dan tanggal, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — gesekan Sendi; gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas diambil kasus yang memuat gesekan Sendi, lalu gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gesekan Sendi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara gesekan Sendi dan gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan pin dan rangka tahan lonjakan gaya pada posisi mendekati singular.</p>
+  <h4>Poin bahasan</h4><p>Faktor keamanan ekstra; stop mekanis; cek defleksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus tambahan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung gaya puncak di sudut paling kritis. Langkah 2: periksa apakah ada komponen yang mendekati tekuk atau luluh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memasang pegas pengaman atau katup pelepas tekanan hidraulik melindungi lengan toggle dari patah saat benda terlalu tebal terjepit. Latihan: sebutkan satu risiko utama mekanisme toggle tanpa pembatas beban (kunci: patahnya pin atau melengkungnya lengan akibat lonjakan gaya menuju tak hingga).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke Buku 07. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pemasangan stop mekanis atau pembatas gaya pada mekanisme toggle berkeuntungan mekanis tinggi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gesekan Sendi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk gesekan Sendi</li>
-    <li>Pokok gesekan Luncur Torak sebagai Koreksi Gaya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, jejak kesalahan pada angka lain, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — gesekan Sendi; gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas yang memuat gesekan Sendi: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan Sendi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyeimbangan (balancing) menekan gaya gemetar mesin); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan Sendi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk gesekan Sendi</li>
-    <li>Pokok gesekan Luncur Torak sebagai Koreksi Gaya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, tanggal serta pemberi persetujuan, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (gesekan Sendi; gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas diambil kasus yang memuat gesekan Sendi, lalu gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gesekan Sendi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas untuk dipakai pada bab berikutnya, "Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gesekan Sendi dan Gesekan Luncur Torak sebagai Koreksi Gaya Sekilas dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar; Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar; Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar; Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Analisis Gaya pada Mekanisme Quick-Return dan Shaper</h2></summary>
+<p><strong>Catatan:</strong> Mempelajari gaya pemotongan dan inersia pada mekanisme langkah kerja lambat dan kembali cepat.</p>
   <details>
-  <summary><h3>A. Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Karakteristik Gaya Langkah Potong vs. Langkah Balik</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan beban kerja berat pada langkah maju dari beban inersia pada langkah balik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: alasan kandidat gugur, ketersediaan suku cadang, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar yang memuat kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Ke depan, hasilnya diteruskan ke "Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan torsi input maksimum pada kedua fase siklus quick-return.</p>
+  <h4>Poin bahasan</h4><p>Langkah potong: gaya alat berat, kecepatan rendah. Langkah balik: gaya alat nol, percepatan tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio waktu QRR = beta / alpha (> 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung gaya kerja saat langkah potong. Langkah 2: hitung gaya inersia saat langkah balik. Langkah 3: bandingkan torsi puncak kedua fase.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mesin sekrap (shaper), langkah potong berjalan lambat di atas 220 deg putaran engkol sementara langkah balik hanya 140 deg sehingga percepatan balik ~2,5 kali lebih tinggi. Latihan: mengapa langkah balik tanpa beban tetap bisa menimbulkan torsi motor puncak (kunci: karena percepatan inersia jauh lebih besar).</p>
+  <h4>Batas Cakupan</h4><p>Analisis planar ideal.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi klasik permesinan. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan analisis fase balik hanya karena tidak ada gaya pemotongan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Gaya Normal dan Gaya Geser pada Balok Luncur (Slotted Link)</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis gaya kontak tegak lurus alur yang menimbulkan gaya Coriolis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Pada akhir subbab, pembaca sanggup membedakan kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, toleransi selisih persen, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar diambil kasus yang memuat kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan, lalu kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan arah gaya normal balok luncur terhadap lengan berayun.</p>
+  <h4>Poin bahasan</h4><p>Garis kerja kontak tegak lurus permukaan alur; posisi eksentrik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada sambungan prismatik tanpa gesekan, hanya gaya normal F_n yang dapat dipindahkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: gambar garis normal tegak lurus alur slotted link. Langkah 2: susun persamaan kesetimbangan momen terhadap engsel bawah. Langkah 3: hitung reaksi pin dan F_n.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sudut lengan 30 deg, gaya normal F_n menguraikan sebagian ke torsi ayun dan sebagian ke gaya aksial engsel bawah. Latihan: mengapa komponen percepatan Coriolis memengaruhi gaya normal di mekanisme ini (kunci: karena balok meluncur di atas lengan yang sekaligus berputar).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas gesekan kering alur secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan unik mekanisme slot. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan gaya reaksi balok luncur miring sembarang alih-alih tegak lurus permukaan alur.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Menghitung Torsi Engkol Penggerak dengan Kerja Virtual</h3></summary>
+  <p><strong>Catatan:</strong> Mencari torsi engkol cepat pada posisi pemotongan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Pada akhir subbab, pembaca sanggup membedakan kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: baris tabel bergeser, arah beban terbalik, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan T_2 menggunakan rasio kecepatan sudut engkol dan kecepatan pahat.</p>
+  <h4>Poin bahasan</h4><p>T_2 omega_2 = F_potong * v_pahat (tanpa inersia).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada saat pahat mencapai kecepatan puncak, torsi input mencapai puncaknya pula.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan v_pahat dari kinematika. Langkah 2: kalikan dengan gaya potong F_potong. Langkah 3: bagi dengan omega_2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: F_potong = 1.500 N pada v_pahat = 0,40 m/s dengan omega_2 = 5 rad/s membutuhkan T_2 = 120 N.m. Latihan: berapa daya motor minimum (efisiensi 80%) untuk kasus ini (kunci: 600 / 0,80 = 750 W).</p>
+  <h4>Batas Cakupan</h4><p>Abaikan kerugian gesek luncuran.</p>
+  <h4>Keterkaitan</h4><p>Penerapan Bab 3 pada quick-return. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membagi daya dengan efisiensi mekanis saat memperkirakan ukuran motor.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Estimasi Beban Bantalan Lengan Ayun</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan gaya puncak pada engsel tetap lengan berayun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, perbandingan antar-kandidat, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar yang memuat kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjumlahkan vektor gaya potong melalui coupler dan gaya normal balok luncur.</p>
+  <h4>Poin bahasan</h4><p>FBD terpisah untuk slotted link.</p>
+  <h4>Definisi &amp; notasi</h4><p>sum F = m a_G untuk lengan ayun.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: selesaikan gaya di pin ujung atas (coupler) dan gaya normal balok luncur. Langkah 2: hitung reaksi engsel bawah. Langkah 3: evaluasi terhadap posisi puncak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: saat pahat mengenai benda kerja dengan gaya 1.500 N di ujung lengan 0,6 m dan balok luncur berada di r = 0,3 m, gaya normal di slot mencapai ~3.000 N (efek tuas 2:1!). Latihan: mengapa efek tuas membuat engsel bawah menerima beban besar (kunci: karena posisi balok luncur lebih dekat ke engsel bawah dibanding ujung atas).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan beban dasar.</p>
+  <h4>Keterkaitan</h4><p>Masukan desain bantalan Buku 02. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka gaya pada engsel bawah sama dengan gaya potong pahat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Ringkasan Desain Dinamik Quick-Return</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Bab 11 dengan evaluasi kompromi rasio QRR.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: tegangan izin (MPa), putaran poros (rpm), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar diambil kasus yang memuat kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi, lalu kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar untuk dipakai pada bab berikutnya, "Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Lupa Memasukkan Berat Batang pada Mekanisme Lambat Berukuran Besar dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa rasio quick-return jarang dipilih terlalu ekstrem (> 2:1).</p>
+  <h4>Poin bahasan</h4><p>QRR tinggi -> langkah balik sangat cepat -> lonjakan gaya inersia dan kejut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pilih QRR moderat (1,4-1,8). Langkah 2: periksa gaya inersia langkah balik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: QRR 1,6 memberi produktivitas baik tanpa memicu getaran kejut hebat di ujung balik. Latihan: dampak negatif jika QRR dinaikkan ke 3,0 (kunci: lonjakan percepatan dan beban bantalan sangat besar pada langkah balik).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Wawasan desain mesin produksi. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan rasio quick-return terlalu besar tanpa mengecek lonjakan gaya kejut di langkah balik.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58; Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58; Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58; Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Pengantar Balancing Gaya Goyang pada Mekanisme Tautan</h2></summary>
+<p><strong>Catatan:</strong> Melihat secara ringkas bagaimana redistribusi massa batang menekan gaya ke fondasi.</p>
   <details>
-  <summary><h3>A. Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Pengertian Balancing Gaya Goyang (Shaking Force) pada Empat Batang</h3></summary>
+  <p><strong>Catatan:</strong> Menggeser pusat massa total mekanisme agar diam di satu titik tetap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: margin keamanan terpilih, angka terpilih untuk gambar kerja, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Ke depan, hasilnya diteruskan ke "Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan prinsip Berkof-Lowen untuk menghapus resultan gaya goyang ke rangka.</p>
+  <h4>Poin bahasan</h4><p>Jika pusat massa gabungan seluruh batang tetap diam (v_Gtot = 0), maka F_shaking = 0!</p>
+  <h4>Definisi &amp; notasi</h4><p>x_Gtot = (m_2 x_G2 + m_3 x_G3 + m_4 x_G4) / m_tot = konstan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: nyatakan koordinat pusat massa tiap batang dalam sudut engkol. Langkah 2: tambah bobot lawan pada batang 2 dan 4 agar suku bergantung sudut hilang. Langkah 3: konfirmasi F_shaking = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menambahkan bobot penyeimbang di belakang pin O_2 dan O_4 dapat menghilangkan seluruh gaya goyang linier ke lantai. Latihan: apakah balancing gaya goyang juga otomatis menolkan torsi goyang (kunci: tidak, momen goyang bahkan sering naik).</p>
+  <h4>Batas Cakupan</h4><p>Pengantar konseptual; optimasi detail di luar cakupan dasar.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke Buku 54 & 55. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka menghapus gaya goyang otomatis membuat mekanisme benar-benar bebas getaran di rangka.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Trade-Off Kenaikan Gaya Pin dan Torsi Input</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan harga yang harus dibayar saat menambah bobot penyeimbang tautan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Pada akhir subbab, pembaca sanggup membedakan hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: tegangan izin (MPa), jari-jari fillet (mm), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58 diambil kasus yang memuat hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi, lalu hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58 dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyadari mengapa penambahan bobot memperbesar inersia putar dan beban bantalan dalam.</p>
+  <h4>Poin bahasan</h4><p>Massa ekstra menaikkan I_2 dan I_4 sehingga T_12 puncak serta F_12/F_14 sering bertambah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Evaluasi perbandingan F_shaking vs F_pin sebelum dan sesudah balancing.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jalankan simulasi matriks tanpa bobot. Langkah 2: tambahkan bobot Berkof-Lowen. Langkah 3: bandingkan perubahan F_shaking, F_pin, dan T_12.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada banyak kasus, penurunan gaya goyang 100% dibayar oleh kenaikan torsi puncak 30-60% dan kenaikan beban pin bantalan. Latihan: mengapa desainer kadang memilih balancing parsial saja (kunci: mencari kompromi antara getaran fondasi dan ukuran motor/bantalan).</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi desain sistem.</p>
+  <h4>Keterkaitan</h4><p>Pelajaran penting dinamika mesin. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Memasang bobot penyeimbang penuh tanpa memeriksa ulang kenaikan beban bantalan dan torsi motor.</p>
   </details>
-
   <details>
-  <summary><h3>C. Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Balancing Batang Berputar (Engkol) Saja</h3></summary>
+  <p><strong>Catatan:</strong> Alternatif murah yang cukup efektif pada banyak mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: sifat material pada suhu kerja, sifat material pada suhu kerja, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58 diambil kasus yang memuat hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja, lalu hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58 dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung counterweight sederhana untuk menggeser pusat massa engkol ke O_2.</p>
+  <h4>Poin bahasan</h4><p>m_cw r_cw = m_2 r_G2; menghilangkan gaya goyang dari batang 2 penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cukup menggunakan rumus keseimbangan statik satu bidang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan m_2 dan jarak r_G2. Langkah 2: pasang bobot penyeimbang di sisi lawan O_2. Langkah 3: ulangi analisis matriks untuk melihat penurunan F_shaking.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menyeimbangkan batang 2 saja sering memotong 30-50% gaya goyang tanpa kerumitan bobot pada batang 4. Latihan: berapa gaya goyang dari batang 2 jika pusat massanya tepat di O_2 (kunci: 0 N).</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan praktis industri.</p>
+  <h4>Keterkaitan</h4><p>Penghubung dengan Buku 54. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memutakhirkan nilai I_2 baru ke dalam kode matriks setelah menambah counterweight.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Menyeimbangkan Mekanisme Slider-Crank sebagai Kasus Khusus</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan analisis gaya Buku 56 dengan balancing Buku 55.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Pada akhir subbab, pembaca sanggup membedakan hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pencatatan hasil antara, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58 yang memuat hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan dampak bobot engkol parsial c = 0,5 pada gaya reaksi bantalan utama O_2.</p>
+  <h4>Poin bahasan</h4><p>Mengurangi gaya puncak horizontal atau vertikal pada rangka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Torsi poros engkol tidak berubah oleh penambahan counterweight konstan (omega tetap).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: evaluasi gaya bantalan O_2 tanpa bobot. Langkah 2: terapkan bobot c = 0,5. Langkah 3: bandingkan diagram polar beban O_2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: diagram polar beban bantalan utama menyusut drastis di arah vertikal saat counterweight ditambahkan. Latihan: apakah counterweight engkol memengaruhi gaya gas di dinding silinder (kunci: tidak).</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan ringkas lintas buku.</p>
+  <h4>Keterkaitan</h4><p>Integrasi Buku 55 dan 56. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bobot penyeimbang engkol turut mengubah gaya tekan samping dinding silinder.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Ringkasan Strategi Pengurangan Gaya Goyang</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Bab 12 dengan aturan praktis rekayasa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: pembulatan ke arah aman, daerah larangan ekstrapolasi, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengutamakan penurunan massa batang bergerak sebelum menambah bobot penyeimbang.</p>
+  <h4>Poin bahasan</h4><p>Massa ringan -> gaya inersia kecil tanpa trade-off torsi!</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan material ringan (aluminium/komposit) dan penampang I-beam pada coupler.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: kurangi massa bergerak (terutama coupler). Langkah 2: evaluasi sisa gaya goyang. Langkah 3: baru pertimbangkan counterweight terukur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengganti coupler baja menjadi aluminium memangkas gaya inersia lebih dari separuh tanpa menaikkan torsi input. Latihan: mana yang lebih baik terlebih dulu: meringankan coupler atau menambah bobot penyeimbang (kunci: meringankan coupler).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Prinsip terbaik perancangan dinamis. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menambahkan bobot penyeimbang besar pada tautan sebelum mencoba meringankan massa coupler.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: pencatatan angka penentu, tegangan kerja terbesar, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58 yang memuat hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58 hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Hasil Gaya Buku Ini dengan Simulasi Multibody Buku 58 untuk dipakai pada bab berikutnya, "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus; Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus; Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus; Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Bank Soal Terbimbing: Statika dan Kerja Virtual</h2></summary>
+<p><strong>Catatan:</strong> Melatih perhitungan tangan mekanisme berkecepatan rendah dan cek daya.</p>
   <details>
-  <summary><h3>A. Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Soal 1: Batang Dua Gaya dan Tiga Gaya Sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Latihan menemukan gaya pin dari titik konkuren.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan defleksi atau kekakuan, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus yang memuat studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Ke depan, hasilnya diteruskan ke "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung reaksi di pin O_4 dan gaya coupler F_34.</p>
+  <h4>Poin bahasan</h4><p>Rocker 4 vertikal 0,40 m, gaya kerja horizontal 600 N di tengah (0,20 m), coupler horizontal di ujung atas.</p>
+  <h4>Definisi &amp; notasi</h4><p>sum M_O4 = 0 -> F_34 * 0,40 = 600 * 0,20.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ambil momen di engsel O_4. Langkah 2: selesaikan F_34. Langkah 3: hitung reaksi F_14 dari sum F = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_34 = 300 N; F_14 = 300 N berlawanan arah (sejajar horizontal). Gaya terbagi rata karena beban tepat di tengah.</p>
+  <h4>Batas Cakupan</h4><p>Beban statik murni.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 1.C-1.D. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membagi lengan momen 0,20 / 0,40 sehingga menulis F_34 = 600 N.</p>
   </details>
-
   <details>
-  <summary><h3>B. Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Soal 2: Superposisi Dua Beban Saling Tegak Lurus</h3></summary>
+  <p><strong>Catatan:</strong> Latihan penjumlahan vektor hasil dua sub-kasus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: pembulatan ke arah aman, catatan kaki tabel, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan magnitudo dan sudut total F_12.</p>
+  <h4>Poin bahasan</h4><p>Sub-kasus A: F_12(A) = 240 N @ 0 deg; sub-kasus B: F_12(B) = 180 N @ 90 deg.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_tot = hypot(F_x, F_y); theta = atan2(F_y, F_x).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jumlahkan komponen x (240 N) dan y (180 N). Langkah 2: hitung hipotenusa dan sudut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_12 = 300 N pada sudut 36,9 deg (segitiga Pythagoras 3-4-5!).</p>
+  <h4>Batas Cakupan</h4><p>Sistem linear tanpa gesekan.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 2.B. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan 240 + 180 = 420 N secara skalar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Soal 3: Torsi Input dengan Kerja Virtual</h3></summary>
+  <p><strong>Catatan:</strong> Latihan cepat menghitung torsi motor tanpa FBD.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, batas defleksi fungsional, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus yang memuat studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan T_2 pada mekanisme empat batang.</p>
+  <h4>Poin bahasan</h4><p>omega_2 = 15 rad/s, gaya beban F_3 = 500 N dengan v_3 = 0,6 m/s (sudut 120 deg terhadap v_3).</p>
+  <h4>Definisi &amp; notasi</h4><p>T_2 * omega_2 + F_3 * v_3 * cos(120 deg) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung daya beban 500 * 0,6 * (-0,5) = -150 W. Langkah 2: bagi +150 W oleh omega_2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: T_2 = 150 / 15 = 10,0 N.m searah omega_2.</p>
+  <h4>Batas Cakupan</h4><p>Efisiensi ideal 100%.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 3.A. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan cos(120 deg) = -0,5 sehingga mendapat T_2 = 20 N.m.</p>
   </details>
-
   <details>
-  <summary><h3>D. Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Soal 4: Gaya Tekan Lengan Toggle</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung lonjakan gaya pada sudut kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: deformasi permanen, perubahan warna permukaan, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan gaya tekan batang dan MA pada alpha = 4 deg.</p>
+  <h4>Poin bahasan</h4><p>Gaya dorong vertikal 200 N pada toggle simetris.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_taut = F_in / (2 sin alpha).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung sin(4 deg) = 0,06976. Langkah 2: bagi 200 dengan 2 * 0,06976.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_taut = 1.434 N; keuntungan mekanis MA = 7,17 kali.</p>
+  <h4>Batas Cakupan</h4><p>Pin ideal tanpa gesekan.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 10.A. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Lupa faktor 2 di penyebut untuk dua tautan simetris.</p>
   </details>
-
   <details>
-  <summary><h3>E. Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Soal 5: Cek Jumlah Persamaan dan Variabel</h3></summary>
+  <p><strong>Catatan:</strong> Latihan memastikan mekanisme determinate.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: alternatif merek setara, ukuran pasang dan suaian, perkakas pemasangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus diambil kasus yang memuat studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan, lalu studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa keterpecahan mekanisme 6 batang bergerak (Watt) planar.</p>
+  <h4>Poin bahasan</h4><p>n = 5 batang bergerak, 7 pin (tiap pin 2 variabel), 1 torsi input diketahui.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total persamaan = 3n = 15; total variabel = 7*2 + 1 = 15.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung jumlah batang bergerak (total - 1 rangka). Langkah 2: hitung semua reaksi sambungan + torsi dicari.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: 15 persamaan = 15 variabel, sehingga dapat dipecahkan secara unik (statis tertentu).</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan planar ideal.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 1.E. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Ikut menghitung rangka tetap (ground) sebagai batang bergerak sehingga mendapat 18 persamaan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: sumber selisih utama, nama pemeriksa dan tanggal, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya inersia dinamik lahir dari percepatan tiap batang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: baris tabel bergeser, daftar periksa satu halaman, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus diambil kasus yang memuat studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus untuk dipakai pada bab berikutnya, "Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara studi Penutup: Gaya Sendi Mesin Penumbuk Engkol Peluncur dalam Satu Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung; Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung; Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung; Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Bank Soal Terbimbing: D'Alembert dan Slider-Crank</h2></summary>
+<p><strong>Catatan:</strong> Latihan perhitungan gaya inersia, offset garis aksi, dan torsi engkol.</p>
   <details>
-  <summary><h3>A. Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Soal 1: Gaya dan Kopel Inersia Batang Berputar</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung beban bantalan dan torsi poros dari satu batang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Torsi Engkol dari Gaya Torak dari sudut Batang Penghubung: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk latihan Menghitung Torsi Engkol dari Gaya Torak</li>
-    <li>Pokok sudut Batang Penghubung pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, jadwal pemeriksaan berkala, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — latihan Menghitung Torsi Engkol dari Gaya Torak; sudut Batang Penghubung: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung diambil kasus yang memuat latihan Menghitung Torsi Engkol dari Gaya Torak, lalu latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Torsi Engkol dari Gaya Torak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Mode Gagal yang Harus Dicegah, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Torsi Engkol dari Gaya Torak dan sudut Batang Penghubung: Mode Gagal yang Harus Dicegah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan F_in, F_it, T_O, dan offset h.</p>
+  <h4>Poin bahasan</h4><p>m = 3,0 kg, L = 0,40 m, r_G = 0,20 m, omega = 10 rad/s, alpha = 25 rad/s^2.</p>
+  <h4>Definisi &amp; notasi</h4><p>I_G = m L^2/12 = 0,04 kg.m^2; I_O = 0,16 kg.m^2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung a_Gn = 20 m/s^2 dan a_Gt = 5 m/s^2. Langkah 2: hitung F_in, F_it, dan |F_i|. Langkah 3: hitung T_O = I_O alpha dan h = I_G alpha / |F_i|.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_in = 60 N, F_it = 15 N, |F_i| = 61,85 N; T_O = 4,0 N.m; offset h = 1,0 / 61,85 = 16,2 mm.</p>
+  <h4>Batas Cakupan</h4><p>Bidang horizontal tanpa gravitasi.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 4.A-4.C. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Memakai I_O = 0,16 bukan I_G = 0,04 saat menghitung jarak offset h.</p>
   </details>
-
   <details>
-  <summary><h3>B. Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Soal 2: Gaya Bersih Torak pada Langkah Ekspansi</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan tekanan gas dan gaya inersia di TMA.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Torsi Engkol dari Gaya Torak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Menghitung Torsi Engkol dari Gaya Torak</li>
-    <li>Pokok sudut Batang Penghubung pada subbab ini</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: batas putaran katalog, ukuran pasang dan suaian, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung Torsi Engkol dari Gaya Torak; sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung diambil kasus yang memuat latihan Menghitung Torsi Engkol dari Gaya Torak, lalu latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Torsi Engkol dari Gaya Torak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Torsi Engkol dari Gaya Torak dan sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan F_net saat pembakaran pada putaran sedang.</p>
+  <h4>Poin bahasan</h4><p>Diameter torak 80 mm (A = 50,27 cm^2), p_gas = 4,0 MPa, m_rec = 0,50 kg, r = 0,04 m, l = 0,16 m, n = 3.000 rpm.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_gas = p * A; F_in = m_rec r omega^2 (1 + 1/lambda).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung F_gas = 4e6 * 50,27e-4 = 20.106 N. Langkah 2: hitung F_in = 0,50 * 0,04 * 314,16^2 * 1,25 = 2.467 N. Langkah 3: kurangkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_net = 20.106 - 2.467 = 17.639 N menekan ke bawah.</p>
+  <h4>Batas Cakupan</h4><p>Tepat di TMA (0 deg).</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 6.A. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Salah mengonversi MPa dan cm^2 sehingga F_gas meleset faktor 100 atau 1.000.</p>
   </details>
-
   <details>
-  <summary><h3>C. Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Soal 3: Gaya Batang Hubung dan Dinding Silinder</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan F_net pada theta = 45 deg.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Torsi Engkol dari Gaya Torak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk latihan Menghitung Torsi Engkol dari Gaya Torak</li>
-    <li>Pokok sudut Batang Penghubung pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: data ukur lapangan, keputusan terima atau hitung ulang, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — latihan Menghitung Torsi Engkol dari Gaya Torak; sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Torsi Engkol dari Gaya Torak dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Torsi Engkol dari Gaya Torak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung sudut phi, F_rod, dan F_wall.</p>
+  <h4>Poin bahasan</h4><p>r = 0,04 m, l = 0,16 m (r/l = 0,25), F_net = 10.000 N.</p>
+  <h4>Definisi &amp; notasi</h4><p>sin(phi) = 0,25 * sin(45 deg) = 0,1768 -> phi = 10,18 deg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cari sudut phi. Langkah 2: bagi F_net dengan cos(phi). Langkah 3: kalikan dengan tan(phi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_rod = 10.000 / cos(10,18) = 10.160 N; F_wall = 10.000 * tan(10,18) = 1.796 N.</p>
+  <h4>Batas Cakupan</h4><p>Abaikan gesekan cincin torak.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 6.B. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan sudut engkol 45 deg langsung untuk F_wall alih-alih sudut batang phi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Soal 4: Torsi Poros Engkol Sesaat</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan torsi keluaran dari data Soal 3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Torsi Engkol dari Gaya Torak dari sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Menghitung Torsi Engkol dari Gaya Torak</li>
-    <li>Pokok sudut Batang Penghubung pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, pemeriksaan sebelum rakit, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — latihan Menghitung Torsi Engkol dari Gaya Torak; sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Torsi Engkol dari Gaya Torak dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Torsi Engkol dari Gaya Torak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung T_crank pada theta = 45 deg.</p>
+  <h4>Poin bahasan</h4><p>F_rod = 10.160 N, r = 0,04 m, theta + phi = 55,18 deg.</p>
+  <h4>Definisi &amp; notasi</h4><p>T_crank = F_rod * r * sin(theta + phi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jumlahkan theta + phi. Langkah 2: kalikan F_rod * r * sin(55,18).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: T_crank = 10.160 * 0,04 * 0,8210 = 333,7 N.m.</p>
+  <h4>Batas Cakupan</h4><p>Satu silinder sesaat.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 6.C. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan F_net * r * cos(theta) sehingga keliru proyeksi lengannya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Soal 5: Daya Inersia pada Kerja Virtual</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung torsi percepatan dari prinsip energi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Torsi Engkol dari Gaya Torak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk latihan Menghitung Torsi Engkol dari Gaya Torak</li>
-    <li>Pokok sudut Batang Penghubung pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, tanggal serta pemberi persetujuan, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (latihan Menghitung Torsi Engkol dari Gaya Torak; sudut Batang Penghubung: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung diambil kasus yang memuat latihan Menghitung Torsi Engkol dari Gaya Torak, lalu latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Torsi Engkol dari Gaya Torak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung untuk dipakai pada bab berikutnya, "Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung Torsi Engkol dari Gaya Torak dan Sudut Batang Penghubung: Keputusan Desain Akhir dan Alasan Teknisnya, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Torsi Engkol dari Gaya Torak dan sudut Batang Penghubung: Keputusan Desain Akhir, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan T_in untuk mempercepat roda dan lengan.</p>
+  <h4>Poin bahasan</h4><p>omega = 12 rad/s, alpha = 40 rad/s^2, I_O = 0,25 kg.m^2, beban luar T_L = -15 N.m.</p>
+  <h4>Definisi &amp; notasi</h4><p>T_in * omega + T_L * omega - I_O * alpha * omega = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: coret omega (karena tak nol). Langkah 2: hitung T_in = I_O alpha - T_L.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: T_in = (0,25 * 40) + 15 = 25,0 N.m.</p>
+  <h4>Batas Cakupan</h4><p>Sistem satu derajat kebebasan rotasi.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 3.D. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangkan beban luar T_L dari torsi inersia sehingga hasil menjadi terlalu kecil.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja; Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja; Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja; Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Bank Soal Terbimbing: Matriks dan Beban Bantalan</h2></summary>
+<p><strong>Catatan:</strong> Latihan menyusun elemen matriks 9x9 serta mengolah data beban siklus.</p>
   <details>
-  <summary><h3>A. Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Soal 1: Menulis Elemen Baris Momen Batang 3</h3></summary>
+  <p><strong>Catatan:</strong> Latihan mengisi baris ke-6 matriks [A].</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gaya Reaksi Rangka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk gaya Reaksi Rangka</li>
-    <li>Pokok fondasi dari Seluruh Mekanisme yang Bekerja pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: pembacaan alat ukur, daftar periksa satu halaman, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — gaya Reaksi Rangka; fondasi dari Seluruh Mekanisme yang Bekerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gaya Reaksi Rangka dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gaya Reaksi Rangka yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Ke depan, hasilnya diteruskan ke "Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun persamaan momen terhadap pusat massa G_3.</p>
+  <h4>Poin bahasan</h4><p>R_23 = (-0,10, -0,05) m; R_43 = (0,10, 0,05) m; pakai variabel F_32 dan F_43.</p>
+  <h4>Definisi &amp; notasi</h4><p>sum M_G3 = (R_23 x (-F_32)) + (R_43 x F_43) = I_3 alpha_3.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ganti F_23 = -F_32. Langkah 2: uraikan perkalian silang 2D. Langkah 3: kumpulkan koefisien di baris ke-6.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: +0,05 F_32x - 0,10 F_32y - 0,05 F_43x + 0,10 F_43y = I_3 alpha_3.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa gaya luar pada batang 3.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 5.C. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Salah membalik tanda R_23 x (-F_32).</p>
   </details>
-
   <details>
-  <summary><h3>B. Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Soal 2: Menentukan Beban Rata-Rata Kubik Bantalan</h3></summary>
+  <p><strong>Catatan:</strong> Latihan mengolah 4 titik data beban radial satu siklus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gaya Reaksi Rangka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk gaya Reaksi Rangka</li>
-    <li>Pokok fondasi dari Seluruh Mekanisme yang Bekerja pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: syarat pembatal keputusan, kemudahan pasang dan ganti, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (gaya Reaksi Rangka; fondasi dari Seluruh Mekanisme yang Bekerja: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja yang memuat gaya Reaksi Rangka: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gaya Reaksi Rangka diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung F_avg (p = 3) dan membandingkannya dengan F_maks.</p>
+  <h4>Poin bahasan</h4><p>F = [200, 300, 1.000, 500] N pada interval sudut sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_avg = [(200^3 + 300^3 + 1000^3 + 500^3) / 4]^(1/3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pangkat tiga setiap angka. Langkah 2: rata-ratakan. Langkah 3: tarik akar pangkat tiga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: (8e6 + 27e6 + 1e9 + 125e6)/4 = 290e6 -> F_avg = 661,9 N (bandingkan dengan rata-rata biasa 500 N!).</p>
+  <h4>Batas Cakupan</h4><p>Untuk bantalan bola (eksponen p = 3).</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 8.A. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rata-rata aritmetika biasa 500 N sehingga umur bantalan dihitung 2,3 kali terlalu lama.</p>
   </details>
-
   <details>
-  <summary><h3>C. Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Soal 3: Menghitung Gaya Goyang ke Fondasi</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan total F_shaking dari dua reaksi rangka.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gaya Reaksi Rangka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk gaya Reaksi Rangka</li>
-    <li>Pokok fondasi dari Seluruh Mekanisme yang Bekerja pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: diameter nominal (mm), gaya tangensial (N), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — gaya Reaksi Rangka; fondasi dari Seluruh Mekanisme yang Bekerja: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gaya Reaksi Rangka dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gaya Reaksi Rangka yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung magnitudo dan arah F_shaking.</p>
+  <h4>Poin bahasan</h4><p>F_12 = (420, -180) N; F_14 = (-120, 580) N.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_shaking = -(F_12 + F_14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jumlahkan komponen x dan y. Langkah 2: balik tandanya untuk gaya yang diterima fondasi. Langkah 3: hitung magnitudo.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: F_12 + F_14 = (300, 400) N -> F_shaking = (-300, -400) N (magnitudo 500 N @ 233,1 deg).</p>
+  <h4>Batas Cakupan</h4><p>Tidak ada beban luar tambahan pada rangka.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 8.D. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membalik tanda negatif saat mengubah gaya rangka-pada-batang menjadi batang-pada-rangka.</p>
   </details>
-
   <details>
-  <summary><h3>D. Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Soal 4: Gaya Geser Ganda pada Pin Clevis</h3></summary>
+  <p><strong>Catatan:</strong> Menyiapkan gaya geser penampang dari beban puncak matriks.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Pada akhir subbab, pembaca sanggup membedakan gaya Reaksi Rangka dari fondasi dari Seluruh Mekanisme yang Bekerja: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk gaya Reaksi Rangka</li>
-    <li>Pokok fondasi dari Seluruh Mekanisme yang Bekerja pada subbab ini</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: rentang putaran operasi, kondisi tumpuan ujung, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — gaya Reaksi Rangka; fondasi dari Seluruh Mekanisme yang Bekerja: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja diambil kasus yang memuat gaya Reaksi Rangka, lalu gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gaya Reaksi Rangka dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan gaya geser tiap bidang dan arah beban siklik.</p>
+  <h4>Poin bahasan</h4><p>F_34 maks = 3.200 N pada sambungan garpu ganda.</p>
+  <h4>Definisi &amp; notasi</h4><p>V = F_maks / 2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: bagi F_maks dengan dua bidang geser. Langkah 2: catat untuk perhitungan tegangan di Buku 07.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: V = 1.600 N per penampang geser.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi pembagian beban simetris pada kedua telinga garpu.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 8.C. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan faktor 2 sehingga memilih diameter pin terlalu besar atau salah asumsi tunggal pada clevis.</p>
   </details>
-
   <details>
-  <summary><h3>E. Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Soal 5: Jari-Jari Lingkaran Gesek Pin</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung offset garis gaya akibat gesekan Coulomb.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gaya Reaksi Rangka tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk gaya Reaksi Rangka</li>
-    <li>Pokok fondasi dari Seluruh Mekanisme yang Bekerja pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pemeriksaan satuan tiap langkah, ukuran akhir siap gambar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (gaya Reaksi Rangka; fondasi dari Seluruh Mekanisme yang Bekerja: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja yang memuat gaya Reaksi Rangka: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gaya Reaksi Rangka diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pusat sesaat mempercepat analisis kecepatan mekanisme); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan r_f dan persen penurunan efisiensi mekanis.</p>
+  <h4>Poin bahasan</h4><p>Diameter pin 30 mm (r_pin = 15 mm), mu = 0,12, panjang lengan 180 mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>r_f = mu * r_pin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung r_f. Langkah 2: bandingkan dengan panjang lengan efektif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: r_f = 0,12 * 15 = 1,8 mm (sekitar 1,0% dari panjang lengan).</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan gesekan kering sederhana.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 7.D. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan diameter pin bukan jari-jari pin dalam rumus r_f = mu * r_pin.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Pada akhir subbab, pembaca sanggup membedakan gaya Reaksi Rangka dari fondasi dari Seluruh Mekanisme yang Bekerja: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk gaya Reaksi Rangka</li>
-    <li>Pokok fondasi dari Seluruh Mekanisme yang Bekerja pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: pembulatan ke arah aman, daerah larangan ekstrapolasi, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — gaya Reaksi Rangka; fondasi dari Seluruh Mekanisme yang Bekerja: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja diambil kasus yang memuat gaya Reaksi Rangka, lalu gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gaya Reaksi Rangka dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja untuk dipakai pada bab berikutnya, "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gaya Reaksi Rangka dan Fondasi dari Seluruh Mekanisme yang Bekerja dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar; Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar; Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar; Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Implementasi Komputasi: Spreadsheet dan Python</h2></summary>
+<p><strong>Catatan:</strong> Menerjemahkan persamaan matriks ke templat praktis yang mudah dipakai ulang.</p>
   <details>
-  <summary><h3>A. Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Struktur Alur Program Analisis Gaya 360 Derajat</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan modul kinematika, perakitan matriks, dan pasca-proses.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pemeriksaan Silang Torsi dari Neraca Energi Kinetik</li>
-    <li>Pokok kerja Luar pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: rentang putaran operasi, faktor beban aplikasi, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — pemeriksaan Silang Torsi dari Neraca Energi Kinetik; kerja Luar: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Silang Torsi dari Neraca Energi Kinetik dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Silang Torsi dari Neraca Energi Kinetik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Ke depan, hasilnya diteruskan ke "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Merancang arsitektur skrip analisis gaya mekanisme planar yang bersih.</p>
+  <h4>Poin bahasan</h4><p>3 fungsi utama: kinematika(theta) -> build_matrix() -> solve_and_log().</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan array NumPy berukuran (360, 9) untuk menyimpan hasil penuh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: simpan seluruh parameter geometri dan massa di satu kamus konfigurasi. Langkah 2: lakukan iterasi theta dari 0 sampai 359 deg. Langkah 3: simpan array hasil ke CSV.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memisahkan fungsi kinematika memungkinkan Anda menguji perubahan panjang batang dalam hitungan detik. Latihan: mengapa array hasil wajib menyimpan komponen (Fx, Fy), bukan hanya magnitudo (kunci: agar bisa dipakai untuk mencari F_shaking dan beban relatif cincin).</p>
+  <h4>Batas Cakupan</h4><p>Bukan kursus pemrograman dasar.</p>
+  <h4>Keterkaitan</h4><p>Otomasi modern bagi perancang mesin. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menulis konstanta geometri tersebar di banyak baris kode sehingga rawan lupa diperbarui.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Verifikasi Otomatis dengan Assert Kerja Virtual</h3></summary>
+  <p><strong>Catatan:</strong> Menanamkan pemeriksaan energi di dalam loop setiap derajat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pemeriksaan Silang Torsi dari Neraca Energi Kinetik</li>
-    <li>Pokok kerja Luar pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pemeriksaan satuan tiap langkah, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan Silang Torsi dari Neraca Energi Kinetik; kerja Luar: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar diambil kasus yang memuat pemeriksaan Silang Torsi dari Neraca Energi Kinetik, lalu pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan Silang Torsi dari Neraca Energi Kinetik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan kerja Luar: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menambahkan pengecekan otomatis |T_12 - T_daya| < toleransi pada skrip.</p>
+  <h4>Poin bahasan</h4><p>Menangkap kesalahan indeks seketika sebelum membuat grafik.</p>
+  <h4>Definisi &amp; notasi</h4><p>assert abs(T12 - T_vw) < 1e-4.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung T_vw pada setiap iterasi. Langkah 2: bandingkan dengan elemen terakhir vektor {x}. Langkah 3: cetak peringatan bila selisih melewati batas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: satu assert sederhana dalam loop menghemat berjam-jam pencarian bug tanda minus. Latihan: apa artinya jika assert gagal di seluruh 360 sudut (kunci: ada kesalahan tanda/indeks sistematik di matriks [A] atau {b}).</p>
+  <h4>Batas Cakupan</h4><p>Praktik pengujian rekayasa.</p>
+  <h4>Keterkaitan</h4><p>Integrasi Bab 3 dan Bab 5. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan simulasi penuh 360 posisi tanpa satu pun pengecekan residu atau energi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Membaca Grafik Torsi Input dan Energi Fluktuasi</h3></summary>
+  <p><strong>Catatan:</strong> Memahami arti puncak positif dan negatif pada kurva T_12(theta).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan Silang Torsi dari Neraca Energi Kinetik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pemeriksaan Silang Torsi dari Neraca Energi Kinetik</li>
-    <li>Pokok kerja Luar pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kurva faktor koreksi, interpolasi antarbaris, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — pemeriksaan Silang Torsi dari Neraca Energi Kinetik; kerja Luar: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Silang Torsi dari Neraca Energi Kinetik dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Silang Torsi dari Neraca Energi Kinetik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi kapan motor bertindak menggerakkan dan kapan ia direm oleh inersia mekanisme.</p>
+  <h4>Poin bahasan</h4><p>Luas area di atas rata-rata = energi lebih untuk roda gila (Buku 57).</p>
+  <h4>Definisi &amp; notasi</h4><p>T_avg = mean(T_12(theta)); daya rata-rata P_avg = T_avg * omega_2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: plot T_12 terhadap sudut engkol 0-360 deg. Langkah 2: hitung nilai rata-rata T_avg dan puncak absolut T_maks. Langkah 3: tandai rasio T_maks / T_avg.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme cepat sering memiliki T_maks lima kali lebih besar dari T_avg; roda gila meredam lonjakan ini agar motor tetap kecil. Latihan: apa makna jika T_12 bernilai negatif pada sebagian sudut (kunci: mekanisme sedang melepaskan energi kinetik kembali ke poros).</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan ukuran roda gila berada di Buku 57.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke dinamika roda gila. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Memilih motor hanya dari daya rata-rata tanpa memeriksa torsi puncak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Export Data Beban ke Perangkat Lunak Bantalan / FEA</h3></summary>
+  <p><strong>Catatan:</strong> Menyiapkan berkas CSV rapi untuk analisis lanjutan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan Silang Torsi dari Neraca Energi Kinetik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pemeriksaan Silang Torsi dari Neraca Energi Kinetik</li>
-    <li>Pokok kerja Luar pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: tegangan luluh material, tegangan kerja terbesar, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (pemeriksaan Silang Torsi dari Neraca Energi Kinetik; kerja Luar: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Silang Torsi dari Neraca Energi Kinetik dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Silang Torsi dari Neraca Energi Kinetik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menformat tabel sudut, komponen gaya, dan beban puncak tanpa ambiguitas satuan.</p>
+  <h4>Poin bahasan</h4><p>Header jelas: theta_deg, F12x_N, F12y_N, F12_mag_N, T12_Nm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selalu gunakan satuan SI murni.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: sertakan nama satuan di judul setiap kolom. Langkah 2: bulatkan tampilan secukupnya tanpa menghilangkan presisi file mentah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: berkas CSV dengan header bersatuan memudahkan impor langsung ke FEA statik/transien di tim struktur. Latihan: mengapa satuan wajib dicantumkan di header CSV (kunci: mencegah kesalahan impor mm vs m atau N vs kN).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas langkah meshing FEA.</p>
+  <h4>Keterkaitan</h4><p>Alur kerja tim rekayasa kolaboratif. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menyerahkan tabel angka polos tanpa keterangan satuan dan konvensi sumbu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Ringkasan Praktik Baik Komputasi Gaya Mekanisme</h3></summary>
+  <p><strong>Catatan:</strong> Checklist validasi sebelum merilis data simulasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan Silang Torsi dari Neraca Energi Kinetik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pemeriksaan Silang Torsi dari Neraca Energi Kinetik</li>
-    <li>Pokok kerja Luar pada subbab ini</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: umur pakai tersisa, pola kegagalan tipikal, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (pemeriksaan Silang Torsi dari Neraca Energi Kinetik; kerja Luar: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar diambil kasus yang memuat pemeriksaan Silang Torsi dari Neraca Energi Kinetik, lalu pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan Silang Torsi dari Neraca Energi Kinetik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan hasil komputer telah melewati uji batas statik, residu, dan energi.</p>
+  <h4>Poin bahasan</h4><p>Uji nol kecepatan (omega=alpha=0) harus menyamai solusi statik tangan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Empat uji wajib: statik, residu, daya virtual, dan simetri.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jalankan uji kecepatan nol. Langkah 2: jalankan uji kecepatan tinggi tanpa beban luar. Langkah 3: cek grafik mulus tanpa lonjakan patah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lonjakan patah mendadak pada kurva gaya biasanya menandakan cabang konfigurasi kinematika (elbow-up/down) tertukar. Latihan: bagaimana menguji apakah inersia sudah benar di kode (kunci: naikkan omega dua kali lipat dan cek apakah gaya inersia naik empat kali).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Standar verifikasi simulasi numerik. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Memercayai grafik hasil komputasi yang memiliki lompatan patah tanpa memeriksa cabang kinematika.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan Silang Torsi dari Neraca Energi Kinetik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pemeriksaan Silang Torsi dari Neraca Energi Kinetik</li>
-    <li>Pokok kerja Luar pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: ketersediaan suku cadang, alasan kandidat gugur, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan Silang Torsi dari Neraca Energi Kinetik; kerja Luar: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar diambil kasus yang memuat pemeriksaan Silang Torsi dari Neraca Energi Kinetik, lalu pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan Silang Torsi dari Neraca Energi Kinetik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Silang Torsi dari Neraca Energi Kinetik dari kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pemeriksaan Silang Torsi dari Neraca Energi Kinetik</li>
-    <li>Pokok kerja Luar pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: catatan pada lembar hitung, pembanding dua kriteria, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — pemeriksaan Silang Torsi dari Neraca Energi Kinetik; kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Silang Torsi dari Neraca Energi Kinetik dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Silang Torsi dari Neraca Energi Kinetik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar untuk dipakai pada bab berikutnya, "Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemeriksaan Silang Torsi dari Neraca Energi Kinetik dan Kerja Luar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme; Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme; Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme; Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Analisis Dinamik Mekanisme Pengumpan dan Pengemas</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan seluruh konsep buku pada mesin industri berkecepatan tinggi.</p>
   <details>
-  <summary><h3>A. Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Pemodelan Lengan Pemindah Botol Berbasis Empat Batang</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan lengan nyata ke model kinematik ideal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Pada akhir subbab, pembaca sanggup membedakan titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: tegangan kerja terbesar, tegangan luluh material, margin terhadap beban puncak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Ke depan, hasilnya diteruskan ke "Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan massa, pusat massa, dan momen inersia tiap lengan dari spesifikasi awal.</p>
+  <h4>Poin bahasan</h4><p>Mesin pengemas 120 botol/menit (2 Hz = 120 rpm); beban isap vakum di coupler.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ubah geometri kompleks ke vektor R_ij dan parameter (m, I_G).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: identifikasi panjang tautan r_1..r_4. Langkah 2: masukkan massa beban botol di ujung coupler. Langkah 3: tetapkan omega_2 = 12,57 rad/s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada 120 siklus/menit, botol 0,5 kg dapat mengalami percepatan puncak > 20 m/s^2 sehingga gaya jepit vakum wajib menahan > 10 N inersia plus beratnya. Latihan: berapa gaya vakum minimum bila botol 0,8 kg dan percepatan puncak 25 m/s^2 (kunci: > 20 N, biasanya beri faktor keamanan 2x menjadi 40 N).</p>
+  <h4>Batas Cakupan</h4><p>Abaikan dinamika udara sistem vakum.</p>
+  <h4>Keterkaitan</h4><p>Studi aplikasi manufaktur modern. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Merancang mangkuk vakum hanya berdasarkan berat statik botol tanpa gaya inersia puncak.</p>
   </details>
-
   <details>
-  <summary><h3>B. Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Identifikasi Beban Puncak Selama Siklus Pengambilan</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan sudut saat mengambil botol vs saat membawa cepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Pada akhir subbab, pembaca sanggup membedakan titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: keausan berlebih, retak permukaan, keausan berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme diambil kasus yang memuat titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah, lalu titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menemukan sudut engkol di mana gaya pin F_23 dan F_34 mencapai maksimum.</p>
+  <h4>Poin bahasan</h4><p>Gaya inersia mendominasi pada fase akselerasi tengah lintasan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Evaluasi amplop maksimum sepanjang 0-360 deg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jalankan matriks 9x9 sepanjang siklus. Langkah 2: catat nilai dan sudut puncak F_12, F_23, F_34, dan F_14. Langkah 3: periksa apakah ada lonjakan akibat posisi mendekati toggle.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika batas kecepatan dinaikkan dari 120 ke 180 siklus/menit (+50%), komponen gaya inersia melonjak 2,25 kali lipat! Latihan: mengapa percepatan puncak mesin pengemas sering memaksa pergantian lengan baja ke aluminium (kunci: menekan lonjakan gaya pin dan getaran rangka).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemilihan servo motor detail.</p>
+  <h4>Keterkaitan</h4><p>Analisis sensitivitas kecepatan produksi. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan target kecepatan mesin kemasan tanpa mengevaluasi ulang beban bantalan dan baut.</p>
   </details>
-
   <details>
-  <summary><h3>C. Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Pengaruh Torsi Geser dan Beban Kejut</h3></summary>
+  <p><strong>Catatan:</strong> Memasukkan faktor beban kejut (shock factor) pada kontak mekanis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: alternatif merek setara, alternatif merek setara, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme yang memuat titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menambahkan margin beban untuk kontak mekanis mendadak saat berhenti.</p>
+  <h4>Poin bahasan</h4><p>Faktor dinamis praktis 1,2-1,5 kali puncak teoretis kaku.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_desain = K_d * F_maks.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ambil F_maks dari simulasi benda kaku. Langkah 2: kalikan dengan faktor layanan/kejut sesuai jenis beban.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika F_maks = 600 N dan ada kontak benturan ringan (K_d = 1,3), gunakan 780 N sebagai beban desain bantalan. Latihan: mengapa model benda kaku selalu sedikit meremehkan gaya puncak saat terjadi kelonggaran pin (kunci: karena kelonggaran menciptakan impak tumbukan sesaat).</p>
+  <h4>Batas Cakupan</h4><p>Fokus aturan praktis rekayasa.</p>
+  <h4>Keterkaitan</h4><p>Jembatan dari model ideal ke lapangan nyata. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan F_maks teoretis mentah dengan faktor keamanan 1,0 pada mesin berbenturan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Evaluasi Gaya Goyang pada Rangka Mesin Ringan</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa apakah mesin akan bergeser atau bergetar di meja kerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, toleransi selisih persen, pemeriksaan orde besaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung F_shaking puncak relatif terhadap berat total rangka mesin.</p>
+  <h4>Poin bahasan</h4><p>Bila F_shaking > 20% berat mesin, rangka wajib dibaut kuat ke lantai.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_shaking = -(F_12 + F_14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung magnitudo F_shaking maksimum. Langkah 2: bandingkan dengan massa total rangka * g. Langkah 3: tentukan jenis pengikatan dudukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mesin pengemas meja berbobot 40 kg (392 N) dengan F_shaking puncak 150 N (38%) akan merambat bila hanya diletakkan di atas kaki karet biasa. Latihan: sebutkan dua cara mengurangi F_shaking tanpa menambah berat meja (kunci: ringankan lengan bergerak atau seimbangkan batang engkol).</p>
+  <h4>Batas Cakupan</h4><p>Penutup evaluasi mesin kemasan.</p>
+  <h4>Keterkaitan</h4><p>Kaitan praktis dengan Bab 12. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan gaya goyang horizontal saat merancang meja mesin portabel.</p>
   </details>
-
   <details>
-  <summary><h3>E. Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Ringkasan Optimasi Kecepatan vs. Beban</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan temuan optimasi pada mesin pengemas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, satuan tertukar, koreksi setempat yang sah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme yang memuat titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme untuk dipakai pada bab berikutnya, "Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada titik Kedudukan Terburuk Gaya Sendi dalam Satu Putaran Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan dampak profil kecepatan halus terhadap penurunan beban puncak.</p>
+  <h4>Poin bahasan</h4><p>Kombinasi material ringan + profil gerak mulus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa massa tautan paling cepat. Langkah 2: evaluasi penggunaan counterweight sederhana pada batang 2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengoptimalkan massa dan sudut transmisi sering menaikkan kapasitas produksi 20-30% tanpa mengubah rangka utama. Latihan: sebutkan satu perubahan paling efektif untuk menurunkan beban pin pada 180 botol/menit (kunci: menurunkan massa coupler).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke studi kasus terpadu Bab 18. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan laju produksi mesin kemasan tanpa mengevaluasi kenaikan kuadratik gaya inersia.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Gaya di Setiap Sendi: Analisis Gaya Statik dan Dinamik Mekanisme" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi; Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi; Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi; Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis gaya statik dan dinamik mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Studi Kasus Terpadu: Mesin Press Mekanis Satu Silinder</h2></summary>
+<p><strong>Catatan:</strong> Menyatukan seluruh metode statik, dinamik, kerja virtual, dan serah terima beban dalam satu kasus lengkap.</p>
   <details>
-  <summary><h3>A. Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Spesifikasi Mesin Press dan Input Kinematika</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan geometri, massa komponen, dan profil gaya pemotongan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, kondisi batas idealisasi, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi diambil kasus yang memuat batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan, lalu batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Ke depan, hasilnya diteruskan ke "Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyiapkan data lengkap slider-crank vertikal untuk analisis satu siklus 360 derajat.</p>
+  <h4>Poin bahasan</h4><p>r = 0,06 m, l = 0,24 m (lambda = 4,0), m_ram = 12 kg, F_press = 8.000 N (aktif di 150-180 deg), n = 120 rpm.</p>
+  <h4>Definisi &amp; notasi</h4><p>omega = 12,57 rad/s; a_maks (TMA) = r omega^2 (1 + 0,25) = 11,85 m/s^2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: konversi n ke omega. Langkah 2: hitung gaya inersia puncak m_ram * a_maks. Langkah 3: bandingkan terhadap gaya press 8.000 N.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil: F_in,maks = 12 * 11,85 = 142 N (hanya 1,8% dari F_press = 8.000 N!), disertai berat ram 117,7 N. Latihan: apakah analisis statik sudah memadai pada 120 rpm (kunci: ya, karena inersia hanya 1,8%).</p>
+  <h4>Batas Cakupan</h4><p>Analisis mesin press lambat vs cepat.</p>
+  <h4>Keterkaitan</h4><p>Tahap 1 studi kasus. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan analisis dinamik rumit padahal inersia < 2%, atau sebaliknya mengabaikannya bila RPM naik 5x.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Perbandingan Beban pada Putaran Tinggi (600 rpm)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan kapan gaya inersia melesat menjadi komponen signifikan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, pemeriksaan sebelum rakit, koreksi setempat yang sah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi yang memuat batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung ulang F_in,maks bila kecepatan dinaikkan 5 kali lipat menjadi 600 rpm.</p>
+  <h4>Poin bahasan</h4><p>F_in naik 25 kali lipat (5^2 = 25).</p>
+  <h4>Definisi &amp; notasi</h4><p>F_in,600 = 25 * 142 = 3.550 N (44,4% dari F_press!).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: kalikan F_in awal dengan rasio kuadrat putaran. Langkah 2: gabungkan dengan berat ram dan F_press.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil: pada 600 rpm analisis dinamik wajib dilakukan karena F_in mencapai 3,55 kN (~44% gaya potong). Latihan: berapa gaya inersia di TMB (180 deg) pada 600 rpm (kunci: 3.550 * (0,75/1,25) = 2.130 N).</p>
+  <h4>Batas Cakupan</h4><p>Menegaskan kriteria 5% Bab 1.A.</p>
+  <h4>Keterkaitan</h4><p>Tahap 2 studi kasus. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan kecepatan mesin press dari 120 rpm ke 600 rpm tanpa menghitung ulang beban bantalan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Gaya Batang Hubung dan Dinding Panduan pada Sudut 160 Derajat</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi posisi kerja berat tepat sebelum TMB.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: penentu akhir suku cadang, biaya dan ketersediaan, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi diambil kasus yang memuat batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir, lalu batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung sudut phi, F_rod, dan F_wall saat F_press = 8.000 N aktif.</p>
+  <h4>Poin bahasan</h4><p>sin(phi) = 0,25 * sin(160 deg) = 0,0855 -> phi = 4,90 deg.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_rod = F_net / cos(phi); F_wall = F_net tan(phi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung sudut phi. Langkah 2: evaluasi F_net (8.000 N). Langkah 3: hitung F_rod dan F_wall.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil: F_rod = 8.000 / cos(4,90) = 8.029 N; F_wall = 8.000 * tan(4,90) = 686 N. Latihan: mengapa gaya dinding panduan mesin press sangat kecil dekat TMB (kunci: karena sudut phi mendekati nol).</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan statik dominan.</p>
+  <h4>Keterkaitan</h4><p>Tahap 3 studi kasus. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 11-13.</p>
+  <h4>Kesalahan umum</h4><p>Mengira gaya samping panduan mencapai puncaknya dekat TMB.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Validasi Torsi Engkol dengan Kerja Virtual</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung torsi yang dibutuhkan dari roda gila pada theta = 160 deg.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: torsi terpasang (N·m), jari-jari fillet (mm), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan T_crank secara analitik dan memvalidasinya dengan daya virtual.</p>
+  <h4>Poin bahasan</h4><p>theta + phi = 164,9 deg; sin(164,9) = 0,2605.</p>
+  <h4>Definisi &amp; notasi</h4><p>T_crank = F_rod * r * sin(theta + phi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung T_crank dari F_rod. Langkah 2: cek silang dengan F_net * v_ram / omega.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil: T_crank = 8.029 * 0,06 * 0,2605 = 125,5 N.m (jauh lebih kecil dari F*r = 480 N.m karena efek toggle dekat TMB!). Latihan: mengapa mesin press melakukan pemotongan dekat TMB (kunci: memanfaatkan keuntungan mekanis sangat besar sehingga torsi motor kecil).</p>
+  <h4>Batas Cakupan</h4><p>Torsi sesaat pada satu sudut kerja.</p>
+  <h4>Keterkaitan</h4><p>Tahap 4 studi kasus. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan F * r = 480 N.m untuk memilih motor press tanpa memperhitungkan keuntungan mekanis dekat TMB.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Lembar Serah Terima Beban Desain Akhir</h3></summary>
+  <p><strong>Catatan:</strong> Menutup seluruh studi kasus dan Buku 56.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, faktor beban aplikasi, faktor beban aplikasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun ringkasan data beban untuk bantalan (Buku 02), ulir (Buku 06), dan pin (Buku 07).</p>
+  <h4>Poin bahasan</h4><p>F_rod puncak = 8.029 N (geser ganda clevis -> 4.015 N/sisi), F_wall maks = 686 N, T_crank = 125,5 N.m.</p>
+  <h4>Definisi &amp; notasi</h4><p>Seluruh keluaran ditandai satuan SI dan faktor beban kejut K_d = 1,3.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: serahkan beban puncak + F_avg kubik ke Buku 02. Langkah 2: serahkan gaya geser pin ke Buku 07. Langkah 3: serahkan kurva torsi ke Buku 57 untuk ukuran roda gila.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil: seluruh rangkaian dari kinematika dasar hingga data beban elemen mesin selesai dengan verifikasi silang lengkap. Latihan: sebutkan dua topik yang sengaja tidak dibahas di Buku 56 (kunci: analisis multi-body dinamik mendalam di Buku 58 dan FEA tegangan di rumpun CAD & Simulasi).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Buku 56.</p>
+  <h4>Keterkaitan</h4><p>Penutup studi kasus terpadu. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 10 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Menyerahkan data beban akhir tanpa faktor layanan kejut dan tanpa memisahkan beban rata-rata kubik dari beban puncak.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: margin terhadap batas izin, pemilihan ukuran awal dari tabel, pencatatan hasil antara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi diambil kasus yang memuat batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah, lalu batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi. Hal-hal di luar itu, termasuk perluasan ke analisis multi-body dinamik mendalam (milik Buku 58 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas FEA gaya (milik rumpun Gambar Teknik, CAD, dan Simulasi), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Kinematika dan Dinamika Mesin. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara batas Analisis Benda Kaku untuk Batang Panjang Lentur Berkecepatan Tinggi: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
