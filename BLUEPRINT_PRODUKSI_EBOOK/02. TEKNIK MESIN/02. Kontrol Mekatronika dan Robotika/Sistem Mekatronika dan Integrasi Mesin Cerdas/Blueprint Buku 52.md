@@ -134,7 +134,7 @@
   <p><strong>Catatan:</strong> Fokus pada normalisasi dan skalabilitas fitur di mikrokontroler dalam cakupan Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyetarakan rentang angka antar-sensor (misal suhu 80 °C vs getaran 0,02 g) agar fitur kecil tidak tertelan fitur besar.</p>
-  <h4>Poin bahasan</h4><p>Standardisasi Z-score (x-μ)/σ dan normalisasi min-max menggunakan parameter konstan hasil kalibrasi (Warden &amp; Situnayake, 2019, Ch. 4).</p>
+  <h4>Poin bahasan</h4><p>Standardisasi Z-score (x-μ)/σ dan normalisasi min-max menggunakan parameter konstan hasil kalibrasi (Warden &amp; Situnayake, 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Z-score: z = (x - μ) / σ; pastikan σ lebih dari 0 (tambah ε kecil misal 10⁻⁶ untuk mencegah bagi nol).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung μ dan σ dari data normal saat pelatihan, simpan sebagai konstanta tetap (const) di flash MCU.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Getaran normal memiliki μ = 0,15 g dan σ = 0,03 g. Nilai baru 0,24 g menghasilkan z = (0,24-0,15)/0,03 = +3,0 (sinyal penyimpangan kuat). Latihan: Berapa z-score bila bacaan 0,18 g? Kunci: +1,0 (masih dalam rentang normal).</p>
@@ -248,7 +248,7 @@
   <p><strong>Catatan:</strong> Fokus pada deteksi anomali z-score dan pita 3-sigma dalam cakupan Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur seberapa jauh kondisi mesin saat ini menyimpang dari rata-rata kondisi normal dalam satuan standar deviasi.</p>
-  <h4>Poin bahasan</h4><p>Rumus Z-score, aturan empiris 3-sigma (99,7% data normal), serta deteksi satu sisi vs dua sisi (Warden &amp; Situnayake, 2019, Ch. 4).</p>
+  <h4>Poin bahasan</h4><p>Rumus Z-score, aturan empiris 3-sigma (99,7% data normal), serta deteksi satu sisi vs dua sisi (Warden &amp; Situnayake, 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Anomali ditandai bila |z| lebih dari k (umumnya k = 3 untuk peringatan, k = 4 untuk alarm kuat).</p>
   <h4>Rumus &amp; prosedur</h4><p>Saring data pemanasan awal (warm-up) sebelum menghitung baseline μ dan σ agar rentang normal tidak melebar berlebihan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Arus normal mesin pada beban tunak memiliki μ = 2,00 A dan σ = 0,08 A. Pita 3σ = [1,76; 2,24] A. Saat arus naik ke 2,36 A, nilai z = (2,36-2,00)/0,08 = +4,5 (anomali kuat!). Latihan: Jika σ terlalu kecil (0,01 A) akibat mesin baru diuji 1 menit, apa risikonya? Kunci: Perubahan beban kecil saja memicu banyak alarm palsu.</p>
@@ -263,7 +263,7 @@
   <h4>Tujuan</h4><p>Menangkap keausan perlahan atau drift kecil yang belum menembus ambang batas 3σ tunggal.</p>
   <h4>Poin bahasan</h4><p>Exponentially Weighted Moving Average (EWMA) dan akumulasi selisih CUSUM untuk deteksi perubahan mean kecil (Bolton, 2019, Ch. 6.7).</p>
   <h4>Definisi &amp; notasi</h4><p>EWMA: s_t = λ·x_t + (1-λ)·s_{t-1}, dengan 0,05 ≤ λ ≤ 0,25.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jalankan CUSUM satu sisi: S_t = max(0, S_{t-1} + (x_t - μ_0 - k_ref)); picu peringatan bila S_t melewati ambang H.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan CUSUM satu sisi: S_t = max(0, S_{t-1} + (x_t - μ_0 - k_ref)); picu peringatan bila S_t mencapai atau melewati ambang H (S_t ≥ H).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Arus normal μ_0 = 2,00 A, k_ref = 0,05 A, ambang H = 0,50 A. Bila arus naik tipis ke 2,15 A (di bawah batas 3σ 2,24 A!), setiap siklus S bertambah +0,10 A sehingga tepat di siklus ke-5 alarm drift berbunyi! Latihan: Berapa siklus yang dibutuhkan jika arus hanya naik ke 2,10 A? Kunci: Tambahan +0,05/siklus → 10 siklus.</p>
   <h4>Batas Cakupan</h4><p>Hanya pengantar ringkas; rancangan peta kendali statistik penuh berada di rumpun Pengendalian Kualitas.</p>
   <h4>Keterkaitan</h4><p>Melengkapi deteksi lonjakan cepat Subbab 4B.</p>
@@ -287,7 +287,7 @@
   <p><strong>Catatan:</strong> Fokus pada evaluasi akurasi deteksi: false alarm vs missed detection dalam cakupan Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur kualitas detektor anomali menggunakan precision, recall, dan biaya nyata dari setiap jenis kesalahan.</p>
-  <h4>Poin bahasan</h4><p>Trade-off sensitivitas ambang: ambang terlalu ketat menaikkan false positive; ambang terlalu longgar menaikkan false negative (Warden &amp; Situnayake, 2019, Ch. 4).</p>
+  <h4>Poin bahasan</h4><p>Trade-off sensitivitas ambang: ambang terlalu ketat menaikkan false positive; ambang terlalu longgar menaikkan false negative (Warden &amp; Situnayake, 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Precision = TP/(TP+FP); Recall = TP/(TP+FN).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk proteksi mesin mahal, utamakan recall tinggi sambil meredam false alarm memakai logika konfirmasi M-dari-N (Bab 2E).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dari 20 kejadian anomali nyata, sistem mendeteksi 18 (TP=18, FN=2) dan mengeluarkan 6 alarm palsu (FP=6). Maka Recall = 18/20 = 90% dan Precision = 18/24 = 75%. Latihan: Jika ambang diperketat sehingga TP=20, FN=0, dan FP=30, berapakah Recall dan Precision barunya? Kunci: Recall 100%, Precision 40% (operator mulai jenuh mengabaikan alarm).</p>
@@ -308,7 +308,7 @@
   <h4>Poin bahasan</h4><p>Pemisahan Flash (kode + bobot tetap) vs SRAM (buffer fitur + aktivasi sementara), serta batas cadangan aman ≥25% (Warden &amp; Situnayake, 2019, Ch. 2 &amp; Ch. 14).</p>
   <h4>Definisi &amp; notasi</h4><p>Penggunaan RAM total = RAM_firmware + RAM_buffer_sensor + RAM_tensor_arena.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sediakan margin keamanan SRAM agar tidak terjadi stack overflow saat interrupt bersarang terjadi bersamaan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: MCU memiliki 256 KB Flash dan 64 KB SRAM. Firmware + driver sudah memakai 140 KB Flash dan 28 KB SRAM. Sisa anggaran untuk model (dengan cadangan 25%) maksimal ~87 KB Flash dan ~27 KB SRAM. Latihan: Jika model membutuhkan 40 KB RAM arena, apakah muat? Kunci: Tidak muat (28+40 = 68 KB melebihi 64 KB).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: MCU memiliki 256 KB Flash dan 64 KB SRAM. Firmware + driver sudah memakai 140 KB Flash dan 28 KB SRAM. Sisa anggaran untuk model (jika cadangan 25% dihitung dari sisa ruang bebas) maksimal ~87 KB Flash dan ~27 KB SRAM; bila cadangan 25% dihitung dari total memori (seperti di Bab 12C), sisa aman adalah 52 KB Flash dan 20 KB SRAM. Latihan: Jika model membutuhkan 40 KB RAM arena, apakah muat? Kunci: Tidak muat (28+40 = 68 KB melebihi 64 KB).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas manajemen memori eksternal SDRAM/PSRAM Linux.</p>
   <h4>Keterkaitan</h4><p>Menjadi kendala keras utama bagi pemilihan ukuran model di Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Hanya mengecek ukuran berkas bobot `.tflite` di Flash dan lupa menghitung SRAM aktivasi sementara.</p>
@@ -401,7 +401,7 @@
   <p><strong>Catatan:</strong> Fokus pada autoencoder kecil untuk deteksi anomali tanpa label rusak dalam cakupan Bab 6.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mempelajari cara melatih model mungil hanya dari data operasi normal dan memakai galat rekonstruksi sebagai skor anomali.</p>
-  <h4>Poin bahasan</h4><p>Konsep encoder-bottleneck-decoder, perhitungan MSE rekonstruksi, dan penetapan ambang alarm (Warden &amp; Situnayake, 2019, Ch. 4).</p>
+  <h4>Poin bahasan</h4><p>Konsep encoder-bottleneck-decoder, perhitungan MSE rekonstruksi, dan penetapan ambang alarm (Warden &amp; Situnayake, 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Reconstruction error: E = (1/p) Σ (x_i - x̂_i)².</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan ambang anomali dari persentil ke-99 galat rekonstruksi pada data normal validasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Autoencoder dilatih pada 5 fitur pompa normal dengan MSE normal ≤0,02. Saat muncul kavitasi, pola fitur berubah dan model gagal merekonstruksi (MSE melonjak ke 0,18 → 9× ambang!). Latihan: Mengapa autoencoder cocok untuk mesin baru yang belum pernah rusak? Kunci: Karena pelatihan hanya membutuhkan rekaman data operasi sehat.</p>
@@ -585,7 +585,7 @@
   <p><strong>Catatan:</strong> Fokus pada memahami data drift dan concept drift pada mesin dalam cakupan Bab 9.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan pergeseran wajar akibat musim/suhu/keausan komponen dari perubahan perilaku mendadak akibat perbaikan mesin.</p>
-  <h4>Poin bahasan</h4><p>Data drift (distribusi input bergeser), concept drift (hubungan input-status berubah), serta pengaruh penggantian suku cadang (Warden &amp; Situnayake, 2019, Ch. 4).</p>
+  <h4>Poin bahasan</h4><p>Data drift (distribusi input bergeser), concept drift (hubungan input-status berubah), serta pengaruh penggantian suku cadang (Warden &amp; Situnayake, 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Baseline drift: kenaikan perlahan rata-rata fitur normal (misal suhu ruang naik dari 22 °C ke 34 °C di musim kemarau).</p>
   <h4>Rumus &amp; prosedur</h4><p>Lacak rata-rata harian setiap fitur utama dan bandingkan dengan distribusi saat pelatihan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Setelah teknisi mengganti belt konveyor baru yang lebih kaku, frekuensi getaran normal bergeser dari 45 Hz ke 52 Hz sehingga model lama berbunyi terus (false alarm). Latihan: Tindakan apa yang wajib dilakukan setelah servis besar mesin? Kunci: Catat peristiwa perawatan dan lakukan kalibrasi ulang baseline data normal.</p>
@@ -598,7 +598,7 @@
   <p><strong>Catatan:</strong> Fokus pada indikator kepercayaan (confidence) dan mode ragu dalam cakupan Bab 9.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah model mengambil keputusan tegas saat pola data masukan berada di luar pengalaman pelatihannya.</p>
-  <h4>Poin bahasan</h4><p>Pembacaan margin probabilitas kelas teratas vs kedua, serta status UNKNOWN/UNCERTAIN saat masukan ekstrem (Warden &amp; Situnayake, 2019, Ch. 4).</p>
+  <h4>Poin bahasan</h4><p>Pembacaan margin probabilitas kelas teratas vs kedua, serta status UNKNOWN/UNCERTAIN saat masukan ekstrem (Warden &amp; Situnayake, 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Ambang keyakinan: terima keputusan otomatis hanya jika probabilitas maksimum p_max ≥ 0,70 (contoh).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bila output jatuh di zona ragu (0,40-0,70), catat sebagai sampel untuk ditinjau manusia alih-alih langsung memicu aksi keras.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Model 3 kelas memberi keluaran [normal: 0,42; aus: 0,38; macet: 0,20]. Nilai p_max hanya 0,42 sehingga status ditandai 'TIDAK YAKIN / TINJAU' dan sistem kembali ke aturan batas aman klasik. Latihan: Apa dampak jika kita selalu memakai kelas `argmax` tanpa ambang kepercayaan? Kunci: Kondisi baru yang belum pernah dikenal dipaksa masuk ke salah satu label secara menyesatkan.</p>
@@ -624,7 +624,7 @@
   <p><strong>Catatan:</strong> Fokus pada mengatasi ketidakseimbangan data (normal 99% vs rusak 1%) dalam cakupan Bab 9.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa akurasi tinggi bisa menipu dan cara menyusun data validasi yang adil untuk mesin industri.</p>
-  <h4>Poin bahasan</h4><p>Oversampling data kerusakan jarang, fokus pada Precision-Recall, serta uji menggunakan kejadian kegagalan terpisah per mesin (Warden &amp; Situnayake, 2019, Ch. 3-4).</p>
+  <h4>Poin bahasan</h4><p>Oversampling data kerusakan jarang, fokus pada Precision-Recall, serta uji menggunakan kejadian kegagalan terpisah per mesin (Warden &amp; Situnayake, 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Base rate bias: jika 99% data normal, model bodoh yang selalu menjawab 'normal' tetap mendapat akurasi 99% namun gagal 100% mendeteksi rusak.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pisahkan data latih dan uji berdasarkan hari atau unit mesin yang berbeda (bukan diacak antar-jendela bersebelahan).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Data uji diacak dari rekaman 1 menit yang sama memberi akurasi 99,5% (data leakage!). Saat diuji pada rekaman hari berikutnya, akurasi nyata turun menjadi 78%. Latihan: Metrik apa yang lebih jujur daripada akurasi saat kerusakan hanya 1% data? Kunci: Recall (sensitivitas tangkap rusak), Precision, atau skor F1.</p>
@@ -694,7 +694,7 @@
   <p><strong>Catatan:</strong> Fokus pada shadow mode di lapangan sebelum alarm diaktifkan dalam cakupan Bab 10.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjalankan model diam-diam di mesin produksi asli untuk mengukur tingkat alarm palsu nyata tanpa mengganggu operator.</p>
-  <h4>Poin bahasan</h4><p>Pencatatan keputusan AI secara paralel dengan sistem lama selama 1-2 minggu dan peninjauan log bersama teknisi lapangan (Warden &amp; Situnayake, 2019, Ch. 4).</p>
+  <h4>Poin bahasan</h4><p>Pencatatan keputusan AI secara paralel dengan sistem lama selama 1-2 minggu dan peninjauan log bersama teknisi lapangan (Warden &amp; Situnayake, 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>False alarm rate lapangan: jumlah peringatan palsu per 100 jam operasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aktifkan alarm langsung ke operator hanya bila tingkat false alarm sudah turun di bawah target yang disepakati (misal ≤1/minggu).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Di minggu pertama shadow mode, muncul 12 alarm palsu tepat setiap jam 12:00 saat kompresor pusat menyala. Tim menyesuaikan filter pita frekuensi dan konfirmasi 4-dari-5 jendela; minggu kedua alarm palsu turun menjadi 0. Latihan: Mengapa shadow mode jauh lebih murah daripada langsung menyalakan auto-stop? Kunci: Tidak ada produksi yang terhenti sia-sia akibat alarm palsu saat kalibrasi awal.</p>
@@ -834,7 +834,7 @@
   <p><strong>Catatan:</strong> Fokus pada latihan menghitung precision, recall, dan biaya salah alarm dalam cakupan Bab 12.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi dua kandidat ambang detektor anomali menggunakan jumlah TP, FP, FN, dan estimasi biaya pabrik.</p>
-  <h4>Poin bahasan</h4><p>Perhitungan Precision, Recall, dan perbandingan biaya downtime vs inspeksi manual sia-sia (Warden &amp; Situnayake, 2019, Ch. 4).</p>
+  <h4>Poin bahasan</h4><p>Perhitungan Precision, Recall, dan perbandingan biaya downtime vs inspeksi manual sia-sia (Warden &amp; Situnayake, 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Biaya total = (FP × C_inspeksi) + (FN × C_rusak).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih ambang dengan biaya total terendah, bukan semata angka akurasi tertinggi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: C_inspeksi = Rp200 ribu, C_rusak = Rp10 juta. Ambang A (TP=9, FN=1, FP=10) → biaya = 2 juta + 10 juta = Rp12 juta. Ambang B (TP=10, FN=0, FP=25) → biaya = 5 juta + 0 = Rp5 juta (Ambang B jauh lebih hemat!). Latihan: Hitung Recall kedua ambang. Kunci: Ambang A = 90%; Ambang B = 100%.</p>
@@ -987,7 +987,7 @@
   <p><strong>Catatan:</strong> Fokus pada evaluasi hasil deteksi dan penghematan energi dalam cakupan Bab 14.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum pengurangan alarm palsu serta peningkatan umur segel dan impeler pompa.</p>
-  <h4>Poin bahasan</h4><p>Pembandingan recall deteksi kavitasi terhadap uji pencekikan katup isap terkendali (Warden &amp; Situnayake, 2019, Ch. 4).</p>
+  <h4>Poin bahasan</h4><p>Pembandingan recall deteksi kavitasi terhadap uji pencekikan katup isap terkendali (Warden &amp; Situnayake, 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Target: Recall ≥ 95% pada uji pencekikan katup, false alarm ≤ 1/bulan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat tanggal setiap alarm dan korelasikan dengan inspeksi permukaan impeler saat servis tahunan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dari 10 kali simulasi pencekikan katup isap, 10 berhasil terdeteksi dalam rata-rata 3,2 s (Recall 100%) dengan 0 false alarm saat operasi buka keran keluar biasa. Latihan: Mengapa pengujian cekik katup isap hanya boleh dilakukan singkat? Kunci: Untuk mencegah kerusakan permanen impeler dan segel mekanis selama pengujian.</p>
@@ -1171,7 +1171,7 @@
   <p><strong>Catatan:</strong> Fokus pada mengabaikan perbedaan uji lab dan kebisingan pabrik dalam cakupan Bab 17.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah kegagalan deployment akibat data latih yang terlalu bersih dan homogen dibanding kondisi lantai produksi.</p>
-  <h4>Poin bahasan</h4><p>Pentingnya merekam data dari beberapa giliran kerja, suhu pagi/siang, dan mesin tetangga hidup (Warden &amp; Situnayake, 2019, Ch. 4; VDI 2206, 2021).</p>
+  <h4>Poin bahasan</h4><p>Pentingnya merekam data dari beberapa giliran kerja, suhu pagi/siang, dan mesin tetangga hidup (Warden &amp; Situnayake, 2019, Ch. 3; VDI 2206, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>Variasi operasional normal wajib dimasukkan sebagai kelas sehat agar model tahan terhadap false alarm.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jalankan shadow mode minimal 1-2 minggu sebelum alarm dipasang ke operator.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kipas pendingin ruangan menyala jam 09:00 memicu frekuensi latar 100 Hz yang membuat model lab menandai anomali palsu setiap pagi. Latihan: Solusi sinyal apa yang paling tepat untuk kasus gangguan 100 Hz konstan? Kunci: Pita frekuensi target dipilih di luar 100 Hz atau rekam kondisi kipas menyala ke data normal.</p>
@@ -1197,7 +1197,7 @@
   <p><strong>Catatan:</strong> Fokus pada tidak memiliki strategi pemantauan drift dan pembaruan dalam cakupan Bab 17.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah model berubah menjadi 'sistem yang dimatikan operator' setelah 6 bulan akibat alarm palsu menumpuk.</p>
-  <h4>Poin bahasan</h4><p>Pentingnya mencatat peristiwa servis besar, melacak distribusi fitur, dan menyediakan mekanisme umpan balik teknisi (Warden &amp; Situnayake, 2019, Ch. 4).</p>
+  <h4>Poin bahasan</h4><p>Pentingnya mencatat peristiwa servis besar, melacak distribusi fitur, dan menyediakan mekanisme umpan balik teknisi (Warden &amp; Situnayake, 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Degradasi kepercayaan: begitu operator menerima lebih dari beberapa alarm palsu berturut-turut, mereka cenderung mengabaikan alarm asli.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jadwalkan tinjauan ringan tren alarm dan baseline fitur setiap kuartal atau setelah penggantian komponen utama.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Setelah pergantian sabuk konveyor, tidak ada yang memberi tahu sistem pemantau sehingga 20 alarm palsu muncul dalam 2 hari dan lampu peringatan dicabut operator. Latihan: Siapa yang idealnya mengonfirmasi validitas setiap peringatan oranye? Kunci: Teknisi pemeliharaan saat inspeksi lapangan.</p>
@@ -1254,7 +1254,7 @@
   <p><strong>Catatan:</strong> Fokus pada jalur belajar lanjutan ke bidang 08 dan rumpun tetangga dalam cakupan Bab 18.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan ke mana pembaca harus melanjutkan apabila membutuhkan kemampuan AI/ML mendalam, pemrograman embedded rinci, atau keselamatan mesin.</p>
-  <h4>Poin bahasan</h4><p>Peta lanjut: pelatihan deep learning &amp; MLOps → Bidang 08 (Ilmu Komputer); driver DMA/RTOS rinci → rumpun Sistem Tertanam; persepsi robot → Buku 35; keselamatan SIL/PL → Buku 22 PLC/SCADA.</p>
+  <h4>Poin bahasan</h4><p>Peta lanjut: pelatihan deep learning &amp; MLOps → Bidang 08 (Ilmu Komputer); driver DMA/RTOS rinci → rumpun Sistem Tertanam; persepsi robot → Buku 35; keselamatan SIL/PL → Buku 22 PLC/SCADA (VDI 2206, 2021; Warden &amp; Situnayake, 2019, Ch. 1; Alciatore, 2019, Ch. 11).</p>
   <h4>Definisi &amp; notasi</h4><p>Integrasi lintas bidang: insinyur mesin cerdas tidak harus membangun semua dari nol, tetapi mampu bekerja presisi bersama spesialis AI dan software.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan kebutuhan spesifik proyek sebelum mendalami cabang teoretis tambahan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika proyek berkembang dari deteksi getaran 1D menjadi inspeksi cacat visual kamera HD dengan ratusan kelas produk, alihkan arsitektur persepsi ke Bidang 08 atau Buku 35. Latihan: Ke rumpun mana pembahasan optimasi driver SPI DMA di ARM Cortex-M dirujuk? Kunci: Rumpun Sistem Tertanam dan Mikrokontroler.</p>
