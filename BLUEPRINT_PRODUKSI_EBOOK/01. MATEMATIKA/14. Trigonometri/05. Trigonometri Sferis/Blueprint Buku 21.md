@@ -18,19 +18,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan kasus bertema 'Definisi segitiga siku-siku sferis (C = 90°)' dengan perhitungan terverifikasi.</p>
+  <p>Mendefinisikan segitiga siku-siku sferis (C = 90°) beserta pasangan kaki (a, b), hipotenusa c, dan kedua sudut lancip/tumpul A, B.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menetapkan C = 90°, kaki a dan b berhadapan sudut A dan B, serta hipotenusa c. Penjelasan memadukan representasi analitis dengan latihan mandiri pembaca.</p>
+  <p>Berbeda dari segitiga datar, kedua sudut A dan B tidak berjumlah 90° melainkan memenuhi 90° &lt; A + B &lt; 270°, dan hipotenusa c dapat lancip maupun tumpul.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam △ABC dengan C = 90°: 0 < a, b, c, A, B < π.</p>
+  <p>Dalam △ABC dengan C = 90°: 0 &lt; a, b, c, A, B &lt; π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Identifikasi tepat satu sudut 90° sebagai C. 2. sisi di hadapannya adalah c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada segitiga dengan A = 60°, B = 75°, C = 90°, maka sisi di hadapan C adalah hipotenusa c. Latihan: periksa kembali seluruh langkah antara pada contoh 1A menggunakan 4 desimal.</p>
+  <p>Untuk segitiga siku-siku sferis dengan C = 90°, A = 60°, dan B = 75°, jumlah sudut bukan siku adalah A + B = 135° &gt; 90° (lebihan sferis E = 45°). Dari cos c = cot 60° cot 75° ≈ 0,57735 × 0,26795 ≈ 0,15470 diperoleh hipotenusa c ≈ 81,10°. Latihan: Tentukan sisi mana yang menjadi hipotenusa dan hitung E jika sebuah segitiga sferis memiliki A = 90°, B = 55°, dan C = 65°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 1A (Definisi segitiga siku-siku sferis (C = 90°)): segitiga siku-siku/kuadranal Bab 1; oblik umum di Buku 22.</p>
@@ -39,7 +39,7 @@
   <p>Pembuka Buku 21, menuju 1B (Jenis segitiga: unirektangular, birektangular, dan trirektangular) (Todhunter, 2025, Bab 1).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Definisi segitiga siku-siku sferis (C = 90°)'.</p>
+  <p>Menganggap sudut siku selalu berada di C dan tertukar antara huruf kapital sudut (A, B, C) dengan huruf kecil sisi (a, b, c).</p>
 
   </details>
 
@@ -50,10 +50,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menguasai 'Jenis segitiga' sesuai cakupan Bab 1 (Anatomi Segitiga Siku-Siku Sferis).</p>
+  <p>Membedakan segitiga unirektangular (satu sudut 90°), birektangular (dua sudut 90°), dan trirektangular (tiga sudut 90°).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membedakan segitiga dengan 1, 2, atau 3 sudut siku-siku sekaligus. Uraian menghubungkan definisi baku dengan verifikasi numerik langsung.</p>
+  <p>Pada segitiga birektangular (A = B = 90°), dua sisi otomatis 90° (a = b = 90°) dan sisi alas c sama besar dengan sudut puncak C; segitiga trirektangular memiliki seluruh sisi dan sudut 90°.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Birektangular memiliki dua sudut 90° dan dua sisi 90°; trirektangular memiliki tiga sudut dan tiga sisi 90°.</p>
@@ -62,7 +62,7 @@
   <p>Periksa apakah salah satu dari A atau B juga bernilai 90° sebelum memakai aturan umum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Segitiga khatulistiwa–meridian–kutub dengan ∠C = 50° memiliki A = B = 90°, a = b = 90°, dan c = 50°. Latihan: verifikasi jawaban contoh 1B memakai identitas atau metode pembanding lain.</p>
+  <p>Segitiga khatulistiwa–meridian–kutub dengan ∠C = 50° memiliki A = B = 90°, a = b = 90°, dan c = 50°. Latihan: Tentukan sisa seluruh unsur dan luas (bola satuan) segitiga birektangular jika A = B = 90° dan alas c = 72°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 1B (Jenis segitiga): segitiga siku-siku/kuadranal Bab 1; oblik umum di Buku 22.</p>
@@ -71,7 +71,7 @@
   <p>Penghubung 1A ke 1C (Van Brummelen, 2013, Bab 1).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Jenis segitiga'.</p>
+  <p>Memaksa memakai rumus 10 identitas Napier umum pada segitiga birektangular yang membuat penyebut tan 90° atau cos 90° tak terdefinisi.</p>
 
   </details>
 
@@ -82,10 +82,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab 1C: menurunkan konsep 'Lima bagian efektif segitiga siku-siku' secara runtut dan tepat.</p>
+  <p>Memetakan lima bagian efektif segitiga siku-siku sferis {a, b, A, c, B} setelah sudut siku C = 90° disisihkan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Mengeluarkan sudut tetap C = 90° sehingga tersisa tepat lima bagian: a, b, c, A, B. Pokok bahasan dilengkapi pengecekan konsistensi hasil terhadap kasus acuan.</p>
+  <p>Karena C = 90° bernilai tetap, posisi melingkar kelima unsur sisanya sudah sepenuhnya cukup untuk menurunkan seluruh hubungan trigonometri.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Himpunan lima bagian aktif = {a, b, c, A, B}; mengetahui dua bagian cukup untuk mencari tiga lainnya (kecuali kasus ambigu).</p>
@@ -94,7 +94,7 @@
   <p>Urutkan kelima bagian mengelilingi segitiga: a, B, c, A, b.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk segitiga siku-siku sferis (C = 90°) dengan a = 32° dan b = 48°, diperoleh cos c = cos 32° cos 48° ≈ 0,84805 × 0,66913 ≈ 0,56746 ⇒ c ≈ 55,43°. Kelima bagian aktif pada lingkaran Napier terurut menjadi [a = 32°, b = 48°, co-A, co-c = 34,57°, co-B]. Latihan: periksa kembali seluruh langkah antara pada contoh 1C menggunakan 4 desimal.</p>
+  <p>Untuk segitiga siku-siku sferis (C = 90°) dengan a = 32° dan b = 48°, diperoleh cos c = cos 32° cos 48° ≈ 0,84805 × 0,66913 ≈ 0,56746 ⇒ c ≈ 55,43°. Kelima bagian aktif pada lingkaran Napier terurut menjadi [a = 32°, b = 48°, co-A, co-c = 34,57°, co-B]. Latihan: Tuliskan urutan lima bagian efektif untuk segitiga siku-siku sferis dengan sudut siku di A = 90°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 1C (Lima bagian efektif segitiga siku-siku): segitiga siku-siku/kuadranal Bab 1; oblik umum di Buku 22.</p>
@@ -103,7 +103,7 @@
   <p>Penghubung 1B ke 1D (Todhunter, 2025, Bab 1).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Lima bagian efektif segitiga siku-siku'.</p>
+  <p>Tetap memasukkan sudut siku C = 90° sebagai salah satu dari enam sektor di lingkaran Napier.</p>
 
   </details>
 
@@ -114,10 +114,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan keterkaitan 'Komplemen tiga bagian atas' dan memeriksa validitas hasilnya.</p>
+  <p>Menerapkan komplemen 90° − x pada tiga bagian atas (co-A, co-c, co-B) sebelum dimasukkan ke aturan Napier.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan mengapa Aturan Napier mengganti A, c, dan B dengan komplemennya 90° − A, 90° − c, dan 90° − B. Inti materi dirangkai agar langsung siap digunakan pada subbab berikutnya.</p>
+  <p>Substitusi co-x = 90° − x menukar sin ↔ cos dan tan ↔ cot sehingga seluruh 10 identitas siku-siku dapat diringkas menjadi dua aturan saja.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>co-x = π/2 − x sehingga sin(co-x) = cos x dan cos(co-x) = sin x, tan(co-x) = cot x.</p>
@@ -126,7 +126,7 @@
   <p>1. Biarkan kedua kaki a dan b tetap. 2. komplemenkan hanya A, c, dan B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila A = 30°, c = 70°, B = 80°, maka co-A = 60°, co-c = 20°, dan co-B = 10°. Latihan: verifikasi jawaban contoh 1D memakai identitas atau metode pembanding lain.</p>
+  <p>Ambil tripel segitiga siku-siku sferis yang konsisten: A = 39,23°, c = 52,24°, B = 63,43° (cek: cos 52,24° ≈ 0,61236 ≈ cot 39,23° cot 63,43° ≈ 0,61254). Komplemen ketiga bagian atasnya adalah co-A = 50,77°, co-c = 37,76°, dan co-B = 26,57°. Latihan: Hitung nilai co-A, co-c, dan co-B jika diketahui segitiga siku-siku sferis (C = 90°) dengan A = 45°, B = 60°, dan c ≈ 54,74°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 1D (Komplemen tiga bagian atas): segitiga siku-siku/kuadranal Bab 1; oblik umum di Buku 22.</p>
@@ -135,21 +135,21 @@
   <p>Penghubung 1C ke 1E (Van Brummelen, 2013, Bab 1).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Komplemen tiga bagian atas'.</p>
+  <p>Mengomplemenkan kaki a dan b (seharusnya hanya A, c, B yang dikomplemenkan) atau memakai suplemen 180° − x alih-alih 90° − x.</p>
 
   </details>
 
   <details>
   <summary><h3>E. Perbandingan awal dengan segitiga siku-siku datar</h3></summary>
 
-  <p><strong>Catatan:</strong> Menunjukkan mengapa A + B > 90° pada bola dan c tidak mengikuti a² + b² = c² secara eksak.</p>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa A + B &gt; 90° pada bola dan c tidak mengikuti a² + b² = c² secara eksak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi Bab 1E: memahami dan menerapkan 'Perbandingan awal dengan segitiga siku-siku datar'.</p>
+  <p>Membandingkan sifat dasar segitiga siku-siku sferis dengan padanannya di bidang datar Euclidean.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan mengapa A + B > 90° pada bola dan c tidak mengikuti a² + b² = c² secara eksak. Pembahasan menyoroti syarat berlakunya rumus dan interpretasi geometrisnya.</p>
+  <p>Pada bola, hipotenusa c tidak selalu sisi terpanjang (bisa lebih pendek daripada kaki tumpul), dan dua sudut non-siku tidak perlu saling berkomplemen.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada bola, Pythagoras sferis berbentuk cos c = cos a cos b, bukan c² = a² + b².</p>
@@ -158,7 +158,7 @@
   <p>Gunakan deret Taylor cos x ≈ 1 − x²/2 untuk melihat bagaimana a² + b² = c² muncul saat sisi kecil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 30°, b = 40°: cos c = cos 30° cos 40° ≈ 0,8660 × 0,7660 ≈ 0,6634 ⇒ c ≈ 48,44° (bandingkan dengan √(30²+40²) = 50°!). Latihan: periksa kembali seluruh langkah antara pada contoh 1E menggunakan 4 desimal.</p>
+  <p>Untuk a = 30°, b = 40°: cos c = cos 30° cos 40° ≈ 0,8660 × 0,7660 ≈ 0,6634 ⇒ c ≈ 48,44° (bandingkan dengan √(30²+40²) = 50°!). Latihan: Pada segitiga siku-siku sferis dengan a = 120° dan b = 50°, perkirakan apakah hipotenusa c lebih besar atau lebih kecil dari 90°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 1E (Perbandingan awal dengan segitiga siku-siku datar): segitiga siku-siku/kuadranal Bab 1; oblik umum di Buku 22.</p>
@@ -167,7 +167,7 @@
   <p>Penutup Bab 1 menuju Bab 2 (Lingkaran Napier (Napier's Wheel)) (Van Brummelen, 2013, Bab 1).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Perbandingan awal dengan segitiga siku-siku datar'.</p>
+  <p>Menganggap dua sudut lancip harus berjumlah 90° atau mengharapkan c² = a² + b² berlaku pada sudut besar.</p>
 
   </details>
 
@@ -185,10 +185,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menjelaskan prinsip 'Susunan lima bagian melingkar' serta memverifikasinya pada contoh 2A.</p>
+  <p>Menyusun lima sektor lingkaran Napier secara berurutan: a, b, co-A, co-c, co-B.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menempatkan kelima bagian segitiga siku-siku dalam lima sektor melingkar sesuai urutan di sekitar segitiga (dengan C = 90° di antara a dan b). Alur materi bergerak dari perumusan teori ke contoh terhitung 2A.</p>
+  <p>Kaki a dan b diletakkan bersebelahan dipisahkan secara imajiner oleh C = 90°, lalu sudut A berhadapan dengan kaki a pada urutan berseberangan.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan siklis Napier: [a, b, co-A, co-c, co-B] (tanda 90° berada di antara a dan b).</p>
@@ -197,7 +197,7 @@
   <p>1. Gambar lingkaran terbagi 5 sektor. 2. tulis a dan b berdampingan lalu diikuti co-A, co-c, co-B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Periksa ketetanggaan: co-A berada di antara b dan co-c (karena A berdekatan dengan b dan c di segitiga!). Latihan: selesaikan ulang soal 'Susunan lima bagian melingkar' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Periksa ketetanggaan: co-A berada di antara b dan co-c (karena A berdekatan dengan b dan c di segitiga!). Latihan: Gambarkan urutan melingkar lima sektor Napier jika segitiga siku-siku memiliki sudut siku di B = 90° (kaki a, c; hipotenusa b).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 2A (Susunan lima bagian melingkar): segitiga siku-siku/kuadranal Bab 2; oblik umum di Buku 22.</p>
@@ -206,7 +206,7 @@
   <p>Melanjutkan Bab 1 (Anatomi Segitiga Siku-Siku Sferis) ke 2B (Van Brummelen, 2013, Bab 1).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Susunan lima bagian melingkar'.</p>
+  <p>Menempatkan co-A tepat di sebelah kaki a sehingga pasangan sisi–sudut berhadapan pada segitiga tertukar.</p>
 
   </details>
 
@@ -217,10 +217,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan kasus bertema 'Aturan bagian tengah dan dua bagian berdekatan (adjacent)' dengan perhitungan terverifikasi.</p>
+  <p>Menggunakan aturan Napier pertama (sin bagian tengah = hasil kali tan dua bagian berdekatan) secara tepat.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Merumuskan aturan pertama Napier: sin(tengah) = hasil kali tan(dua bagian berdekatan). Penjelasan memadukan representasi analitis dengan latihan mandiri pembaca.</p>
+  <p>Untuk sebarang bagian tengah m dengan dua tetangga x dan y pada roda Napier, berlaku sin m = tan x · tan y.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>sin(m) = tan(adj_1) · tan(adj_2).</p>
@@ -229,7 +229,7 @@
   <p>Pilih satu sektor sebagai tengah m, identifikasi dua tetangga langsungnya, lalu substitusikan fungsi tangen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika m = a, tetangganya adalah b dan co-B ⇒ sin a = tan b · tan(co-B) = tan b · cot B!. Latihan: uji satu nilai batas yang sah pada rumus 2B dan tafsirkan maknanya.</p>
+  <p>Jika m = a, tetangganya adalah b dan co-B ⇒ sin a = tan b · tan(co-B) = tan b · cot B!. Latihan: Pilih bagian tengah m = co-B pada lingkaran Napier dan turunkan rumus tangennya dari dua tetangga a dan co-c.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 2B (Aturan bagian tengah dan dua bagian berdekatan (adjacent)): segitiga siku-siku/kuadranal Bab 2; oblik umum di Buku 22.</p>
@@ -238,7 +238,7 @@
   <p>Penghubung 2A ke 2C (Todhunter, 2025, Bab 1).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Aturan bagian tengah dan dua bagian berdekatan (adjacent)'.</p>
+  <p>Mengalikan sin alih-alih tan untuk dua bagian berdekatan, atau lupa mengganti sin(co-x) menjadi cos x.</p>
 
   </details>
 
@@ -249,10 +249,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menguasai 'Aturan bagian tengah dan dua bagian berhadapan (opposite)' sesuai cakupan Bab 2 (Lingkaran Napier (Napier's Wheel)).</p>
+  <p>Menggunakan aturan Napier kedua (sin bagian tengah = hasil kali cos dua bagian berhadapan) secara tepat.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Merumuskan aturan kedua Napier: sin(tengah) = hasil kali cos(dua bagian berhadapan). Uraian menghubungkan definisi baku dengan verifikasi numerik langsung.</p>
+  <p>Dua bagian yang berhadapan (opposite) terpisah oleh satu sektor lain di kedua arah; berlaku sin m = cos u · cos v.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>sin(m) = cos(opp_1) · cos(opp_2).</p>
@@ -261,7 +261,7 @@
   <p>Pilih satu sektor sebagai tengah m, identifikasi dua sektor yang TIDAK menyentuh m, lalu substitusikan kosinus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika m = co-c, dua bagian berhadapannya adalah a dan b ⇒ sin(co-c) = cos a · cos b ⇔ cos c = cos a · cos b (Pythagoras Sferis!). Latihan: selesaikan ulang soal 'Aturan bagian tengah dan dua bagian berhadapan (opposite)' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Jika m = co-c, dua bagian berhadapannya adalah a dan b ⇒ sin(co-c) = cos a · cos b ⇔ cos c = cos a · cos b (Pythagoras Sferis!). Latihan: Pilih bagian tengah m = co-A dan turunkan identitas cos A = cos a · sin B dari dua bagian berhadapannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 2C (Aturan bagian tengah dan dua bagian berhadapan (opposite)): segitiga siku-siku/kuadranal Bab 2; oblik umum di Buku 22.</p>
@@ -270,7 +270,7 @@
   <p>Penghubung 2B ke 2D (Todhunter, 2025, Bab 1).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Aturan bagian tengah dan dua bagian berhadapan (opposite)'.</p>
+  <p>Mengambil dua bagian berdekatan ketika menerapkan rumus kosinus opposite.</p>
 
   </details>
 
@@ -281,10 +281,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab 2D: menurunkan konsep 'Mengapa ada tepat 10 rumus segitiga siku-siku sferis?' secara runtut dan tepat.</p>
+  <p>Menjelaskan secara kombinatorik mengapa lima bagian lingkaran Napier menghasilkan tepat 10 rumus unik.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa 5 pilihan bagian tengah × 2 aturan Napier (adjacent &amp; opposite) menghasilkan seluruh 10 identitas fundamental. Pokok bahasan dilengkapi pengecekan konsistensi hasil terhadap kasus acuan.</p>
+  <p>Masing-masing dari 5 bagian dapat dipilih sekali sebagai bagian tengah untuk aturan adjacent (5 rumus) dan sekali untuk aturan opposite (5 rumus).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>5 × 2 = 10 identitas unik; tepat C(5, 3) = 10 kombinasi 3 bagian dari 5 bagian aktif!</p>
@@ -293,7 +293,7 @@
   <p>Susun tabel 5 baris (tengah = a, b, co-A, co-c, co-B) dan 2 kolom (adjacent, opposite).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk pasangan sisi a = 35° dan b = 50° (keduanya lancip), gunakan aturan Napier cos c = cos 35° cos 50° ≈ 0,81915 × 0,64279 ≈ 0,52654 ⇒ c ≈ 58,23°. Komplemen dari c adalah co-c = 31,77° dan letaknya pada lingkaran Napier diapit oleh a dan b. Latihan: uji satu nilai batas yang sah pada rumus 2D dan tafsirkan maknanya.</p>
+  <p>Untuk pasangan sisi a = 35° dan b = 50° (keduanya lancip), gunakan aturan Napier cos c = cos 35° cos 50° ≈ 0,81915 × 0,64279 ≈ 0,52654 ⇒ c ≈ 58,23°. Komplemen dari c adalah co-c = 31,77° dan letaknya pada lingkaran Napier diapit oleh a dan b. Latihan: Daftarkan ke-5 pilihan bagian tengah pada aturan adjacent beserta satu contoh rumus hasil substitusinya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 2D (Mengapa ada tepat 10 rumus segitiga siku-siku sferis?): segitiga siku-siku/kuadranal Bab 2; oblik umum di Buku 22.</p>
@@ -302,7 +302,7 @@
   <p>Penghubung 2C ke 2E (Van Brummelen, 2013, Bab 1).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Mengapa ada tepat 10 rumus segitiga siku-siku sferis?'.</p>
+  <p>Mengira masih ada rumus independen ke-11 di luar 10 identitas Napier pada segitiga siku-siku sferis.</p>
 
   </details>
 
@@ -313,10 +313,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan keterkaitan 'Latihan cepat menyusun lingkaran Napier dari segitiga terbalik' dan memeriksa validitas hasilnya.</p>
+  <p>Menyusun lingkaran Napier secara benar untuk segitiga siku-siku yang dirotasi atau memiliki label sudut siku non-standar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Melatih penyusunan lingkaran Napier bila sudut siku-siku dinamai A = 90° atau B = 90° alih-alih C = 90°. Inti materi dirangkai agar langsung siap digunakan pada subbab berikutnya.</p>
+  <p>Mulailah selalu dari dua kaki yang mengapit sudut siku, lalu letakkan berturut-turut co-(sudut hadap kaki 1), co-(hipotenusa), co-(sudut hadap kaki 2).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika A = 90°, dua kaki adalah b dan c, hipotenusa adalah a, sehingga urutannya [b, c, co-B, co-a, co-C].</p>
@@ -325,7 +325,7 @@
   <p>1. Jangan pernah menghafal huruf. 2. selalu identifikasi kaki, hipotenusa, dan sudut di hadapannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk B = 90°, hipotenusa b, kaki a dan c ⇒ sin(co-b) = cos a cos c ⇒ cos b = cos a cos c. Latihan: selesaikan ulang soal 'Latihan cepat menyusun lingkaran Napier dari segitiga terbalik' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Untuk B = 90°, hipotenusa b, kaki a dan c ⇒ sin(co-b) = cos a cos c ⇒ cos b = cos a cos c. Latihan: Susun lingkaran Napier untuk segitiga KLM yang siku-siku di K = 90° dengan hipotenusa k dan kaki l, m.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 2E (Latihan cepat menyusun lingkaran Napier dari segitiga terbalik): segitiga siku-siku/kuadranal Bab 2; oblik umum di Buku 22.</p>
@@ -334,7 +334,7 @@
   <p>Penutup Bab 2 menuju Bab 3 (Teorema Pythagoras Sferis dan Lima Identitas Kosinus) (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Latihan cepat menyusun lingkaran Napier dari segitiga terbalik'.</p>
+  <p>Tetap menghafal urutan huruf a, b, A, c, B tanpa menyesuaikan terhadap letak sudut siku sebenarnya.</p>
 
   </details>
 
@@ -352,10 +352,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Keterampilan utama: menerapkan prosedur 'Pythagoras sferis' secara konsisten pada contoh 3A.</p>
+  <p>Menurunkan dan menghitung panjang hipotenusa c melalui Teorema Pythagoras sferis cos c = cos a cos b.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membuktikan identitas dasar cos c = cos a cos b secara geometris dengan segitiga siku-siku di R³. Penekanan utama ada pada ketepatan konsep dan keterkaitan antar-langkah.</p>
+  <p>Identitas ini muncul dari aturan opposite dengan bagian tengah co-c dan dua bagian berhadapan a, b.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos c = cos a cos b (C = 90°).</p>
@@ -364,7 +364,7 @@
   <p>Dari tiga vektor satuan atau aturan opposite m = co-c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika a = 60° dan b = 60°, cos c = (1/2)(1/2) = 1/4 ⇒ c = arccos(0,25) ≈ 75,52°. Latihan: buat satu contoh sederhana bertema 'Pythagoras sferis' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Jika a = 60° dan b = 60°, cos c = (1/2)(1/2) = 1/4 ⇒ c = arccos(0,25) ≈ 75,52°. Latihan: Hitung hipotenusa c untuk segitiga siku-siku sferis dengan kaki a = 35° dan b = 50° (4 desimal antara).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 3A (Pythagoras sferis): segitiga siku-siku/kuadranal Bab 3; oblik umum di Buku 22.</p>
@@ -373,7 +373,7 @@
   <p>Melanjutkan Bab 2 (Lingkaran Napier (Napier's Wheel)) ke 3B (Van Brummelen, 2013, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Pythagoras sferis'.</p>
+  <p>Menerapkan rumus akar kuadrat datar c = √(a² + b²) yang menghasilkan galat besar untuk sisi puluhan derajat.</p>
 
   </details>
 
@@ -384,10 +384,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menjelaskan prinsip 'Hubungan hipotenusa-kaki-sudut' serta memverifikasinya pada contoh 3B.</p>
+  <p>Menurunkan hubungan hipotenusa–kaki–sudut sin a = sin c sin A dan mengecek ambiguitas kuadrannya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menurunkan sin a = sin c sin A dan sin b = sin c sin B dari aturan opposite dengan m = a dan m = b. Alur materi bergerak dari perumusan teori ke contoh terhitung 3B.</p>
+  <p>Rumus diperoleh dari bagian tengah a yang berhadapan dengan co-c dan co-A; nilai a selalu sekuadran dengan A.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>sin a = sin c · sin A; sin b = sin c · sin B.</p>
@@ -396,7 +396,7 @@
   <p>Substitusikan dua variabel yang diketahui ke rumus untuk menemukan yang ketiga (hati-hati tanda/kuadran!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk c = 60° dan A = 45°: sin a = (√3/2)(√2/2) = √6/4 ≈ 0,6124 ⇒ a ≈ 37,76° (lancip karena A lancip!). Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Hubungan hipotenusa-kaki-sudut'.</p>
+  <p>Untuk c = 60° dan A = 45°: sin a = (√3/2)(√2/2) = √6/4 ≈ 0,6124 ⇒ a ≈ 37,76° (lancip karena A lancip!). Latihan: Untuk c = 68° dan A = 42° (C = 90°), hitung panjang kaki a dan jelaskan mengapa solusi tumpul ditolak.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 3B (Hubungan hipotenusa-kaki-sudut): segitiga siku-siku/kuadranal Bab 3; oblik umum di Buku 22.</p>
@@ -405,7 +405,7 @@
   <p>Penghubung 3A ke 3C (Todhunter, 2025, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Hubungan hipotenusa-kaki-sudut'.</p>
+  <p>Memakai sudut B (sudut berdekatan) alih-alih A (sudut berhadapan) dalam rumus sin a = sin c sin A.</p>
 
   </details>
 
@@ -416,10 +416,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan kasus bertema 'Hubungan sudut-kaki-sudut' dengan perhitungan terverifikasi.</p>
+  <p>Menerapkan hubungan sudut–kaki–sudut cos A = cos a sin B untuk menguji kuadran sudut dari sisi hadapnya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menurunkan cos A = cos a sin B dan cos B = cos b sin A dari aturan opposite dengan m = co-A dan m = co-B. Penjelasan memadukan representasi analitis dengan latihan mandiri pembaca.</p>
+  <p>Karena sin B &gt; 0 untuk semua B ∈ (0°, 180°), tanda cos A selalu tepat sama dengan tanda cos a.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos A = cos a · sin B; cos B = cos b · sin A.</p>
@@ -428,7 +428,7 @@
   <p>Gunakan ketika satu sudut dan satu kaki berhadapan diketahui untuk mencari sudut kedua.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 60° dan B = 60°: cos A = (1/2)(√3/2) = √3/4 ≈ 0,4330 ⇒ A ≈ 64,34°. Latihan: buat satu contoh sederhana bertema 'Hubungan sudut-kaki-sudut' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Untuk a = 60° dan B = 60°: cos A = (1/2)(√3/2) = √3/4 ≈ 0,4330 ⇒ A ≈ 64,34°. Latihan: Hitung sudut A jika diketahui kaki a = 115° dan sudut B = 50° (C = 90°), lalu pastikan A tumpul.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 3C (Hubungan sudut-kaki-sudut): segitiga siku-siku/kuadranal Bab 3; oblik umum di Buku 22.</p>
@@ -437,7 +437,7 @@
   <p>Penghubung 3B ke 3D (Todhunter, 2025, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Hubungan sudut-kaki-sudut'.</p>
+  <p>Menganggap cos A selalu positif karena terbiasa dengan sudut lancip pada segitiga siku-siku bidang datar.</p>
 
   </details>
 
@@ -448,10 +448,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menguasai 'Menurunkan Pythagoras datar dari cos c = cos a cos b' sesuai cakupan Bab 3 (Teorema Pythagoras Sferis dan Lima Identitas Kosinus).</p>
+  <p>Menurunkan Teorema Pythagoras datar c² = a² + b² sebagai limit sudut kecil dari cos c = cos a cos b.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membuktikan limit a = x/R, b = y/R, c = z/R saat R → ∞ memulihkan x² + y² = z². Uraian menghubungkan definisi baku dengan verifikasi numerik langsung.</p>
+  <p>Ekspansi Taylor cos x ≈ 1 − x²/2 pada sisi kecil dalam radian menghasilkan 1 − c²/2 ≈ 1 − (a² + b²)/2 sehingga c² ≈ a² + b².</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>1 − z²/(2R²) ≈ (1 − x²/(2R²))(1 − y²/(2R²)) ≈ 1 − (x² + y²)/(2R²) ⇒ z² = x² + y².</p>
@@ -460,7 +460,7 @@
   <p>Abaikan suku orde 1/R⁴ saat R sangat besar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk x = 3 km, y = 4 km pada R = 6.371 km: Pythagoras sferis memberi z = 4,9999994 km (bedanya kurang dari 1 mm!). Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Menurunkan Pythagoras datar dari cos c = cos a cos b'.</p>
+  <p>Untuk x = 3 km, y = 4 km pada R = 6.371 km: Pythagoras sferis memberi z = 4,9999994 km (bedanya kurang dari 1 mm!). Latihan: Bandingkan nilai c sferis dan c datar untuk kaki kecil a = 0,1 rad dan b = 0,2 rad hingga 5 desimal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 3D (Menurunkan Pythagoras datar dari cos c = cos a cos b): segitiga siku-siku/kuadranal Bab 3; oblik umum di Buku 22.</p>
@@ -469,7 +469,7 @@
   <p>Penghubung 3C ke 3E (Van Brummelen, 2013, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Menurunkan Pythagoras datar dari cos c = cos a cos b'.</p>
+  <p>Memasukkan a dan b dalam satuan derajat langsung ke ekspansi Taylor 1 − x²/2.</p>
 
   </details>
 
@@ -480,10 +480,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab 3E: menurunkan konsep 'Contoh terhitung penuh lima rumus opposite' secara runtut dan tepat.</p>
+  <p>Memverifikasi kelima identitas kosinus (opposite) secara bersamaan pada satu segitiga siku-siku sferis acuan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Mengerjakan satu segitiga acuan (a = 30°, b = 45°, C = 90°) lalu mengecek konsistensi semua lima rumus opposite. Pokok bahasan dilengkapi pengecekan konsistensi hasil terhadap kasus acuan.</p>
+  <p>Pengujian serentak memastikan tidak ada kesalahan penyederhanaan komplemen pada co-A, co-c, maupun co-B.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos c = cos 30° cos 45° = √6/4 ≈ 0,61237 ⇒ c ≈ 52,24°.</p>
@@ -492,7 +492,7 @@
   <p>Hitung A dan B dari rumus adjacent lalu verifikasi kelima persamaan opposite.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Didapat sin c ≈ 0,79057; sin A = sin 30°/sin c ≈ 0,63246 ⇒ A ≈ 39,23°; sin B = sin 45°/sin c ≈ 0,89443 ⇒ B ≈ 63,43°!. Latihan: buat satu contoh sederhana bertema 'Contoh terhitung penuh lima rumus opposite' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Didapat sin c ≈ 0,79057; sin A = sin 30°/sin c ≈ 0,63246 ⇒ A ≈ 39,23°; sin B = sin 45°/sin c ≈ 0,89443 ⇒ B ≈ 63,43°!. Latihan: Uji kembali identitas cos B = cos b sin A pada tripel konsisten a = 35°, b = 50°, c ≈ 58,23°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 3E (Contoh terhitung penuh lima rumus opposite): segitiga siku-siku/kuadranal Bab 3; oblik umum di Buku 22.</p>
@@ -501,7 +501,7 @@
   <p>Penutup Bab 3 menuju Bab 4 (Lima Identitas Tangen/Kotangen (Aturan Adjacent)) (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Contoh terhitung penuh lima rumus opposite'.</p>
+  <p>Hanya mengecek satu sisi segitiga identitas lalu langsung mengasumsikan pembulatan sudut sudah akurat.</p>
 
   </details>
 
@@ -519,10 +519,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus penguasaan: membedakan aspek inti 'Rumus kaki dan sudut berdekatan' dari konsep terkait di Bab 4.</p>
+  <p>Menerapkan identitas kaki–sudut berdekatan sin a = tan b cot B dan bentuk simetrisnya sin b = tan a cot A.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menurunkan sin a = tan b cot B dan sin b = tan a cot A. Kajian mempertegas perbedaan kasus khusus dan kasus umum pada Bab 4.</p>
+  <p>Rumus diperoleh dari aturan adjacent dengan bagian tengah a diapit tetangga b dan co-B.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>sin a = tan b · cot B (setara tan b = sin a · tan B).</p>
@@ -531,7 +531,7 @@
   <p>Pilih m = a atau m = b pada lingkaran Napier.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 30°, b = 45°: tan B = tan 45° / sin 30° = 1 / 0,5 = 2 ⇒ B = arctan(2) ≈ 63,43°!. Latihan: verifikasi jawaban contoh 4A memakai identitas atau metode pembanding lain.</p>
+  <p>Untuk a = 30°, b = 45°: tan B = tan 45° / sin 30° = 1 / 0,5 = 2 ⇒ B = arctan(2) ≈ 63,43°!. Latihan: Diberikan b = 45° dan B = 60° (C = 90°), hitung sin a dan sebutkan kedua nilai kandidat a ∈ (0°, 180°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 4A (Rumus kaki dan sudut berdekatan): segitiga siku-siku/kuadranal Bab 4; oblik umum di Buku 22.</p>
@@ -540,7 +540,7 @@
   <p>Melanjutkan Bab 3 (Teorema Pythagoras Sferis dan Lima Identitas Kosinus) ke 4B (Todhunter, 2025, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Rumus kaki dan sudut berdekatan'.</p>
+  <p>Menukar cot B menjadi tan B sehingga hasilnya menjadi terbalik saat mencari kaki a.</p>
 
   </details>
 
@@ -551,10 +551,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Keterampilan utama: menerapkan prosedur 'Rumus hipotenusa dan dua sudut' secara konsisten pada contoh 4B.</p>
+  <p>Menentukan hipotenusa c langsung dari kedua sudut non-siku memakai cos c = cot A cot B.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menurunkan cos c = cot A cot B dari m = co-c pada aturan adjacent. Penekanan utama ada pada ketepatan konsep dan keterkaitan antar-langkah.</p>
+  <p>Rumus muncul dari bagian tengah co-c diapit oleh co-A dan co-B; hasil c tunggal karena arccos 1-ke-1 di (0°, 180°).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos c = cot A · cot B (setara cot A = cos c · tan B).</p>
@@ -563,7 +563,7 @@
   <p>Berguna sekali untuk kasus AA (kedua sudut A dan B diketahui!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika A = 39,23° dan B = 63,43°: cot A ≈ 1,2247, cot B = 0,5 ⇒ cos c ≈ 0,6124 ⇒ c ≈ 52,24° (cocok sempurna dengan Bab 3E!). Latihan: periksa kembali seluruh langkah antara pada contoh 4B menggunakan 4 desimal.</p>
+  <p>Jika A = 39,23° dan B = 63,43°: cot A ≈ 1,2247, cot B = 0,5 ⇒ cos c ≈ 0,6124 ⇒ c ≈ 52,24° (cocok sempurna dengan Bab 3E!). Latihan: Hitung hipotenusa c untuk segitiga siku-siku sferis dengan A = 50° dan B = 70° (C = 90°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 4B (Rumus hipotenusa dan dua sudut): segitiga siku-siku/kuadranal Bab 4; oblik umum di Buku 22.</p>
@@ -572,7 +572,7 @@
   <p>Penghubung 4A ke 4C (Van Brummelen, 2013, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Rumus hipotenusa dan dua sudut'.</p>
+  <p>Menggunakan tan A tan B alih-alih cot A cot B sehingga memperoleh nilai di luar [−1, 1] saat kedua sudut &gt; 45°.</p>
 
   </details>
 
@@ -583,10 +583,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menjelaskan prinsip 'Rumus sudut, kaki berdekatan, dan hipotenusa' serta memverifikasinya pada contoh 4C.</p>
+  <p>Menghitung sudut A dari kaki berdekatan b dan hipotenusa c melalui cos A = tan b cot c.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menurunkan cos A = tan b cot c dan cos B = tan a cot c. Alur materi bergerak dari perumusan teori ke contoh terhitung 4C.</p>
+  <p>Bagian tengah co-A diapit oleh b dan co-c menghasilkan rumus kosinus yang tidak pernah ambigu untuk A ∈ (0°, 180°).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos A = tan b · cot c; cos B = tan a · cot c.</p>
@@ -595,7 +595,7 @@
   <p>Pakai saat hipotenusa dan satu kaki diketahui untuk mencari sudut di antaranya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk b = 45°, c = 52,24°: cos A = 1 · cot 52,24° ≈ 0,7746 ⇒ A ≈ 39,23°!. Latihan: verifikasi jawaban contoh 4C memakai identitas atau metode pembanding lain.</p>
+  <p>Untuk b = 45°, c = 52,24°: cos A = 1 · cot 52,24° ≈ 0,7746 ⇒ A ≈ 39,23°!. Latihan: Diberikan b = 40° dan c = 65° (C = 90°), hitung sudut A lalu periksa kuadrannya terhadap a.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 4C (Rumus sudut, kaki berdekatan, dan hipotenusa): segitiga siku-siku/kuadranal Bab 4; oblik umum di Buku 22.</p>
@@ -604,7 +604,7 @@
   <p>Penghubung 4B ke 4D (Todhunter, 2025, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Rumus sudut, kaki berdekatan, dan hipotenusa'.</p>
+  <p>Memakai kaki hadap a alih-alih kaki berdekatan b dalam rumus cos A = tan b cot c.</p>
 
   </details>
 
@@ -615,10 +615,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan kasus bertema 'Kumpulan lengkap 10 rumus segitiga siku-siku sferis' dengan perhitungan terverifikasi.</p>
+  <p>Menghimpun dan mengelompokkan seluruh 10 rumus Napier agar siap dipakai tanpa kebingungan dalam penyelesaian segitiga.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Merangkum seluruh 10 persamaan Napier dalam satu lembar rujukan cepat terorganisasi. Penjelasan memadukan representasi analitis dengan latihan mandiri pembaca.</p>
+  <p>Lima rumus opposite cocok untuk uji kuadran dan hubungan hipotenusa; lima rumus adjacent unggul saat menghubungkan sudut dan kaki berdekatan.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>5 rumus opposite + 5 rumus adjacent mencakup seluruh pasangan (2 diketahui, 1 dicari).</p>
@@ -627,7 +627,7 @@
   <p>Tandai rumus yang bebas ambiguitas (memakai cos atau tan) vs yang rawan ambiguitas (memakai sin).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk c = 60° dan a = 35° (C = 90°), mencari b lewat cos b = cos 60°/cos 35° ≈ 0,61039 langsung memberi b ≈ 52,38° secara unik (1-ke-1 pada (0°, 180°)), lebih aman daripada mencari sudut lewat sin yang memiliki dua cabang suplemen. Latihan: periksa kembali seluruh langkah antara pada contoh 4D menggunakan 4 desimal.</p>
+  <p>Untuk c = 60° dan a = 35° (C = 90°), mencari b lewat cos b = cos 60°/cos 35° ≈ 0,61039 langsung memberi b ≈ 52,38° secara unik (1-ke-1 pada (0°, 180°)), lebih aman daripada mencari sudut lewat sin yang memiliki dua cabang suplemen. Latihan: Untuk input (a = 38°, b = 52°), tuliskan tiga rumus langsung untuk mencari c, A, dan B.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 4D (Kumpulan lengkap 10 rumus segitiga siku-siku sferis): segitiga siku-siku/kuadranal Bab 4; oblik umum di Buku 22.</p>
@@ -636,7 +636,7 @@
   <p>Penghubung 4C ke 4E (Smart &amp; Green, 1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Kumpulan lengkap 10 rumus segitiga siku-siku sferis'.</p>
+  <p>Memilih rumus yang menghasilkan arcsin ketika rumus cos/tan tersedia untuk pasangan input yang sama.</p>
 
   </details>
 
@@ -647,10 +647,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menguasai 'Verifikasi silang 10 rumus pada segitiga a=60°, b=60°' sesuai cakupan Bab 4 (Lima Identitas Tangen/Kotangen (Aturan Adjacent)).</p>
+  <p>Memverifikasi konsistensi seluruh 10 identitas Napier pada satu segitiga acuan sama kaki a = 60°, b = 60°.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Mengecek secara numerik seluruh 10 identitas pada segitiga sama kaki siku-siku a = b = 60°. Uraian menghubungkan definisi baku dengan verifikasi numerik langsung.</p>
+  <p>Kesamaan seluruh ruas kiri dan kanan hingga 4–5 desimal menjadi bukti praktis ketepatan ringkasan rumus Bab 4D.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>c = arccos(1/4) ≈ 75,52°; tan A = tan 60° / sin 60° = 2 ⇒ A = B ≈ 63,43°.</p>
@@ -659,7 +659,7 @@
   <p>Uji cos c = cot A cot B: (0,5)(0,5) = 0,25 = cos c!.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kesepuluh persamaan cocok tepat hingga 6 angka desimal!. Latihan: verifikasi jawaban contoh 4E memakai identitas atau metode pembanding lain.</p>
+  <p>Kesepuluh persamaan cocok tepat hingga 6 angka desimal!. Latihan: Hitung tan A dari sin b tan A = tan a untuk a = 60°, b = 60° dan pastikan cocok dengan A ≈ 63,43°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 4E (Verifikasi silang 10 rumus pada segitiga a=60°, b=60°): segitiga siku-siku/kuadranal Bab 4; oblik umum di Buku 22.</p>
@@ -668,7 +668,7 @@
   <p>Penutup Bab 4 menuju Bab 5 (Aturan Kuadran (Sign Rules) pada Segitiga Siku-Siku) (Van Brummelen, 2013, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Verifikasi silang 10 rumus pada segitiga a=60°, b=60°'.</p>
+  <p>Menggunakan nilai A hasil pembulatan kasar (63°) saat memverifikasi residu desimal kelima.</p>
 
   </details>
 
@@ -677,28 +677,28 @@
 <details>
 <summary><h2>Bab 5: Aturan Kuadran (Sign Rules) pada Segitiga Siku-Siku</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merumuskan aturan tanda untuk menentukan apakah suatu sisi/sudut bernilai lancip (< 90°), tepat 90°, atau tumpul (> 90°).</p>
+<p><strong>Catatan:</strong> Bab ini merumuskan aturan tanda untuk menentukan apakah suatu sisi/sudut bernilai lancip (&lt; 90°), tepat 90°, atau tumpul (&gt; 90°).</p>
 
   <details>
   <summary><h3>A. Aturan Kuadran I: sisi a dan sudut A selalu sekuadran</h3></summary>
 
-  <p><strong>Catatan:</strong> Membuktikan dari cos A = cos a sin B (karena sin B > 0 selalu) bahwa cos A dan cos a bertanda sama.</p>
+  <p><strong>Catatan:</strong> Membuktikan dari cos A = cos a sin B (karena sin B &gt; 0 selalu) bahwa cos A dan cos a bertanda sama.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi Bab 5A: memahami dan menerapkan 'Aturan Kuadran I'.</p>
+  <p>Menerapkan Aturan Kuadran I: setiap kaki a selalu sekuadran dengan sudut hadapnya A (begitu pula b dengan B).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membuktikan dari cos A = cos a sin B (karena sin B > 0 selalu) bahwa cos A dan cos a bertanda sama. Pembahasan menyoroti syarat berlakunya rumus dan interpretasi geometrisnya.</p>
+  <p>Dari cos A = cos a sin B dan sin B &gt; 0, tanda cos A identik dengan tanda cos a: lancip↔lancip, tumpul↔tumpul, 90°↔90°.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>0° < A < 90° ⇔ 0° < a < 90°; A = 90° ⇔ a = 90°; 90° < A < 180° ⇔ 90° < a < 180°.</p>
+  <p>0° &lt; A &lt; 90° ⇔ 0° &lt; a &lt; 90°; A = 90° ⇔ a = 90°; 90° &lt; A &lt; 180° ⇔ 90° &lt; a &lt; 180°.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan aturan ini setiap kali menyelesaikan persamaan sin a = sin c sin A untuk memilih nilai lancip atau tumpul!.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika sin A = 0,5 dan diketahui kaki a = 120° (tumpul), maka A wajib dipilih 150°, bukan 30°!. Latihan: uji satu nilai batas yang sah pada rumus 5A dan tafsirkan maknanya.</p>
+  <p>Jika sin A = 0,5 dan diketahui kaki a = 120° (tumpul), maka A wajib dipilih 150°, bukan 30°!. Latihan: Jika kaki a = 125° (C = 90°) dan kalkulator memberi arcsin(0,7071) = 45°, tentukan nilai sudut A yang benar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 5A (Aturan Kuadran I): segitiga siku-siku/kuadranal Bab 5; oblik umum di Buku 22.</p>
@@ -707,7 +707,7 @@
   <p>Melanjutkan Bab 4 (Lima Identitas Tangen/Kotangen (Aturan Adjacent)) ke 5B (Todhunter, 2025, Bab 3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Aturan Kuadran I'.</p>
+  <p>Mengambil langsung keluaran arcsin lancip dari kalkulator tanpa menyesuaikan kuadrannya dengan kaki hadap.</p>
 
   </details>
 
@@ -718,19 +718,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus penguasaan: membedakan aspek inti 'Aturan Kuadran II' dari konsep terkait di Bab 5.</p>
+  <p>Menentukan sifat lancip/tumpul hipotenusa c dari kuadran kedua kaki a dan b lewat cos c = cos a cos b.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membuktikan dari cos c = cos a cos b bahwa c lancip bila a dan b sekuadran, serta c tumpul bila berbeda kuadran. Kajian mempertegas perbedaan kasus khusus dan kasus umum pada Bab 5.</p>
+  <p>Jika a dan b sekuadran (keduanya lancip atau keduanya tumpul), c lancip; jika berbeda kuadran, c tumpul.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>c < 90° ⇔ (a, b keduanya lancip atau keduanya tumpul); c > 90° ⇔ satu lancip dan satu tumpul.</p>
+  <p>c &lt; 90° ⇔ (a, b keduanya lancip atau keduanya tumpul); c &gt; 90° ⇔ satu lancip dan satu tumpul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek langsung tanda hasil kali cos a · cos b.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika a = 110° (tumpul) dan b = 120° (tumpul), keduanya sekuadran sehingga hipotenusa c pasti lancip (cos c = (−0,342)(−0,5) = +0,171 ⇒ c ≈ 80,15°)!. Latihan: selesaikan ulang soal 'Aturan Kuadran II' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Jika a = 110° (tumpul) dan b = 120° (tumpul), keduanya sekuadran sehingga hipotenusa c pasti lancip (cos c = (−0,342)(−0,5) = +0,171 ⇒ c ≈ 80,15°)!. Latihan: Tentukan tanpa kalkulator apakah hipotenusa c lancip atau tumpul untuk (a = 110°, b = 135°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 5B (Aturan Kuadran II): segitiga siku-siku/kuadranal Bab 5; oblik umum di Buku 22.</p>
@@ -739,7 +739,7 @@
   <p>Penghubung 5A ke 5C (Van Brummelen, 2013, Bab 3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Aturan Kuadran II'.</p>
+  <p>Mengira dua kaki tumpul menghasilkan hipotenusa tumpul, padahal (−)×(−) = (+) sehingga c justru lancip.</p>
 
   </details>
 
@@ -750,19 +750,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Keterampilan utama: menerapkan prosedur 'Aturan Kuadran III' secara konsisten pada contoh 5C.</p>
+  <p>Menentukan sifat lancip/tumpul hipotenusa c dari kedua sudut A dan B lewat cos c = cot A cot B.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membuktikan dari cos c = cot A cot B bahwa c lancip bila A dan B sekuadran, tumpul bila berlawanan. Penekanan utama ada pada ketepatan konsep dan keterkaitan antar-langkah.</p>
+  <p>Karena tanda cot sama dengan tanda cos di (0°, 180°), c lancip bila A, B sekuadran dan tumpul bila berbeda kuadran.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>c < 90° ⇔ A dan B sekuadran; c > 90° ⇔ A dan B berbeda kuadran.</p>
+  <p>c &lt; 90° ⇔ A dan B sekuadran; c &gt; 90° ⇔ A dan B berbeda kuadran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa tanda hasil kali cot A · cot B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila A = 120° dan B = 135°, keduanya tumpul ⇒ c pasti lancip (cos c = (−1/√3)(−1) = +0,5774 ⇒ c ≈ 54,74°)!. Latihan: uji satu nilai batas yang sah pada rumus 5C dan tafsirkan maknanya.</p>
+  <p>Bila A = 120° dan B = 135°, keduanya tumpul ⇒ c pasti lancip (cos c = (−1/√3)(−1) = +0,5774 ⇒ c ≈ 54,74°)!. Latihan: Tentukan apakah c lancip atau tumpul jika A = 60° dan B = 120° (C = 90°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 5C (Aturan Kuadran III): segitiga siku-siku/kuadranal Bab 5; oblik umum di Buku 22.</p>
@@ -771,7 +771,7 @@
   <p>Penghubung 5B ke 5D (Todhunter, 2025, Bab 3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Aturan Kuadran III'.</p>
+  <p>Menyamakan aturan kuadran hipotenusa dengan jumlah sudut A + B &gt; 180° alih-alih kesamaan tanda cot A cot B.</p>
 
   </details>
 
@@ -782,10 +782,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menjelaskan prinsip 'Tabel tanda lengkap 4 kombinasi (a, b)' serta memverifikasinya pada contoh 5D.</p>
+  <p>Membaca dan memvalidasi tabel tanda lengkap empat kombinasi kuadran kaki (a, b) terhadap (A, B, c).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menyusun tabel kombinasi (lancip/tumpul) bagi kaki (a, b) dan membaca langsung kuadran dari A, B, dan c. Alur materi bergerak dari perumusan teori ke contoh terhitung 5D.</p>
+  <p>Tabel 4 baris meringkas pasangan (L,L), (L,T), (T,L), dan (T,T) sehingga pemeriksaan kuadran dapat dilakukan sekejap.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>(L, L) → (L, L, L); (L, T) → (L, T, T); (T, L) → (T, L, T); (T, T) → (T, T, L).</p>
@@ -794,7 +794,7 @@
   <p>Gunakan tabel ini untuk memvalidasi akhir setiap jawaban soal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ambil hipotenusa c = 75° dan sudut A = 38° (C = 90°). Dari sin a = sin c sin A = sin 75° sin 38° ≈ 0,96593 × 0,61566 ≈ 0,59468, diperoleh a ≈ 36,49°. Karena A lancip, aturan kuadran memastikan a juga lancip sehingga solusi tumpul 143,51° ditolak. Latihan: selesaikan ulang soal 'Tabel tanda lengkap 4 kombinasi (a, b)' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Ambil hipotenusa c = 75° dan sudut A = 38° (C = 90°). Dari sin a = sin c sin A = sin 75° sin 38° ≈ 0,96593 × 0,61566 ≈ 0,59468, diperoleh a ≈ 36,49°. Karena A lancip, aturan kuadran memastikan a juga lancip sehingga solusi tumpul 143,51° ditolak. Latihan: Lengkapi baris (a tumpul, b lancip): tentukan kuadran A, B, dan hipotenusa c.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 5D (Tabel tanda lengkap 4 kombinasi (a, b)): segitiga siku-siku/kuadranal Bab 5; oblik umum di Buku 22.</p>
@@ -803,7 +803,7 @@
   <p>Penghubung 5C ke 5E (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Tabel tanda lengkap 4 kombinasi (a, b)'.</p>
+  <p>Tertukar kolom aturan tanda c pada baris (T, T) dengan menganggapnya sama seperti (T, L).</p>
 
   </details>
 
@@ -814,10 +814,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan kasus bertema 'Latihan cepat penentuan kuadran tanpa kalkulator' dengan perhitungan terverifikasi.</p>
+  <p>Melatih penentuan cepat kuadran unsur sisa segitiga siku-siku sferis tanpa memakai kalkulator.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menentukan lancip/tumpul ketiga unsur yang dicari hanya dari informasi kuadran dua unsur yang diketahui. Penjelasan memadukan representasi analitis dengan latihan mandiri pembaca.</p>
+  <p>Kombinasi Aturan Kuadran I–III cukup untuk menolak kandidat sudut salah sebelum satu pun tombol trigonometri ditekan.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Gunakan Aturan Kuadran I, II, dan III secara berurutan.</p>
@@ -826,7 +826,7 @@
   <p>Perhatikan bahwa kasus (a, A) tidak menentukan kuadran secara tunggal (kasus ambigu!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Diketahui c = 115° (tumpul) dan b = 40° (lancip): maka a wajib tumpul, B lancip, dan A tumpul!. Latihan: uji satu nilai batas yang sah pada rumus 5E dan tafsirkan maknanya.</p>
+  <p>Diketahui c = 115° (tumpul) dan b = 40° (lancip): maka a wajib tumpul, B lancip, dan A tumpul!. Latihan: Diberikan b = 130° dan c = 105° (C = 90°), tentukan kuadran a, A, dan B hanya dengan aturan tanda.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 5E (Latihan cepat penentuan kuadran tanpa kalkulator): segitiga siku-siku/kuadranal Bab 5; oblik umum di Buku 22.</p>
@@ -835,7 +835,7 @@
   <p>Penutup Bab 5 menuju Bab 6 (Segitiga Siku-Siku: Enam Kasus Penyelesaian Lengkap) (Todhunter, 2025, Bab 3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Latihan cepat penentuan kuadran tanpa kalkulator'.</p>
+  <p>Menghitung angka penuh dulu baru memeriksa tanda tanpa menyadari satu kondisi segitiga tidak mungkin.</p>
 
   </details>
 
@@ -853,10 +853,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan keterkaitan 'Kasus 1' dan memeriksa validitas hasilnya.</p>
+  <p>Menyelesaikan Kasus 1 (dua kaki a, b diketahui) menggunakan tiga rumus langsung untuk c, A, dan B.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menyelesaikan c, A, dan B ketika kedua kaki a dan b diketahui (solusi selalu tunggal). Inti materi dirangkai agar langsung siap digunakan pada subbab berikutnya.</p>
+  <p>Pasangan (a, b) selalu menghasilkan tepat satu solusi unik untuk semua a, b ∈ (0°, 180°) tanpa syarat tambahan.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos c = cos a cos b; tan A = tan a / sin b; tan B = tan b / sin a.</p>
@@ -865,7 +865,7 @@
   <p>Gunakan ketiga rumus cos/tan agar terbebas dari ambiguitas kuadran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 110°, b = 50°: cos c = (−0,3420)(0,6428) = −0,2198 ⇒ c ≈ 102,70° (tumpul!). Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Kasus 1'.</p>
+  <p>Untuk a = 110°, b = 50°: cos c = (−0,3420)(0,6428) = −0,2198 ⇒ c ≈ 102,70° (tumpul!). Latihan: Selesaikan segitiga siku-siku sferis (C = 90°) dengan a = 30° dan b = 60° (hitung c, A, B).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 6A (Kasus 1): segitiga siku-siku/kuadranal Bab 6; oblik umum di Buku 22.</p>
@@ -874,7 +874,7 @@
   <p>Melanjutkan Bab 5 (Aturan Kuadran (Sign Rules) pada Segitiga Siku-Siku) ke 6B (Todhunter, 2025, Bab 3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Kasus 1'.</p>
+  <p>Mencari sudut A lewat sin A = sin a / sin c setelah c dibulatkan sehingga berisiko keliru kuadran dan merambat galat.</p>
 
   </details>
 
@@ -885,10 +885,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi Bab 6B: memahami dan menerapkan 'Kasus 2'.</p>
+  <p>Menyelesaikan Kasus 2 (hipotenusa c dan kaki a diketahui) beserta uji syarat eksistensi sin a ≤ sin c.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menyelesaikan b, A, dan B (ada syarat keberadaan |sin a| ≤ |sin c|, atau cos b ∈ (−1, 1)). Pembahasan menyoroti syarat berlakunya rumus dan interpretasi geometrisnya.</p>
+  <p>Nilai b didapat tunggal lewat cos b = cos c / cos a, A lewat sin A = sin a / sin c (sekuadran dengan a), dan B lewat cos B = tan a cot c.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Diketahui c dan a (C = 90°): cos b = cos c / cos a; sin A = sin a / sin c; cos B = tan a cot c.</p>
@@ -897,7 +897,7 @@
   <p>1. Periksa syarat eksistensi sin a ≤ sin c. 2. hitung cos b = cos c / cos a (unik di (0°, 180°)), lalu sin A = sin a / sin c (pilih kuadran A sama dengan a), dan cos B = tan a cot c (unik di (0°, 180°)).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Diberikan c = 70° dan a = 42°. Maka cos b = cos 70° / cos 42° ≈ 0,34202 / 0,74314 ≈ 0,46024 ⇒ b ≈ 62,60°. Selanjutnya sin A = sin 42° / sin 70° ≈ 0,66913 / 0,93969 ≈ 0,71207 ⇒ A ≈ 45,40° (lancip seperti a), dan cos B = tan 42° cot 70° ≈ 0,90040 × 0,36397 ≈ 0,32772 ⇒ B ≈ 70,87°. Latihan: buat satu contoh sederhana bertema 'Kasus 2' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Diberikan c = 70° dan a = 42°. Maka cos b = cos 70° / cos 42° ≈ 0,34202 / 0,74314 ≈ 0,46024 ⇒ b ≈ 62,60°. Selanjutnya sin A = sin 42° / sin 70° ≈ 0,66913 / 0,93969 ≈ 0,71207 ⇒ A ≈ 45,40° (lancip seperti a), dan cos B = tan 42° cot 70° ≈ 0,90040 × 0,36397 ≈ 0,32772 ⇒ B ≈ 70,87°. Latihan: Periksa eksistensi lalu selesaikan segitiga siku-siku dengan c = 130° dan a = 140°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 6B (Kasus 2): segitiga siku-siku/kuadranal Bab 6; oblik umum di Buku 22.</p>
@@ -906,7 +906,7 @@
   <p>Penghubung 6A ke 6C (Van Brummelen, 2013, Bab 3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Kasus 2'.</p>
+  <p>Menolak kasus c = 130°, a = 140° dengan syarat datar a ≤ c padahal sin 140° ≤ sin 130° sehingga solusi eksis.</p>
 
   </details>
 
@@ -917,10 +917,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus penguasaan: membedakan aspek inti 'Kasus 3' dari konsep terkait di Bab 6.</p>
+  <p>Menyelesaikan Kasus 3 (hipotenusa c dan satu sudut A diketahui) secara langsung dan tunggal.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menyelesaikan B, a, dan b (solusi selalu tunggal untuk c ≠ 90°). Kajian mempertegas perbedaan kasus khusus dan kasus umum pada Bab 6.</p>
+  <p>Untuk c ≠ 90°, ketiga unsur sisa diperoleh dari sin a = sin c sin A (sekuadran dengan A), tan b = tan c cos A, dan cot B = cos c tan A.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Diketahui c dan A (C = 90°): sin a = sin c sin A; tan b = tan c cos A; cot B = cos c tan A.</p>
@@ -929,7 +929,7 @@
   <p>1. Hitung sin a = sin c sin A dan pilih kuadran a sama dengan A. 2. hitung b dari tan b = tan c cos A (sesuaikan kuadran). 3. hitung B dari cot B = cos c tan A (unik di (0°, 180°)).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Diberikan c = 65° dan A = 50°. Diperoleh sin a = sin 65° sin 50° ≈ 0,90631 × 0,76604 ≈ 0,69427 ⇒ a ≈ 43,97° (lancip seperti A). Selanjutnya tan b = tan 65° cos 50° ≈ 2,14451 × 0,64279 ≈ 1,37846 ⇒ b ≈ 54,04°. Terakhir cot B = cos 65° tan 50° ≈ 0,42262 × 1,19175 ≈ 0,50366 ⇒ B ≈ 63,27°. Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Kasus 3'.</p>
+  <p>Diberikan c = 65° dan A = 50°. Diperoleh sin a = sin 65° sin 50° ≈ 0,90631 × 0,76604 ≈ 0,69427 ⇒ a ≈ 43,97° (lancip seperti A). Selanjutnya tan b = tan 65° cos 50° ≈ 2,14451 × 0,64279 ≈ 1,37846 ⇒ b ≈ 54,04°. Terakhir cot B = cos 65° tan 50° ≈ 0,42262 × 1,19175 ≈ 0,50366 ⇒ B ≈ 63,27°. Latihan: Selesaikan segitiga siku-siku sferis dengan hipotenusa c = 75° dan sudut A = 40°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 6C (Kasus 3): segitiga siku-siku/kuadranal Bab 6; oblik umum di Buku 22.</p>
@@ -938,7 +938,7 @@
   <p>Penghubung 6B ke 6D (Todhunter, 2025, Bab 3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Kasus 3'.</p>
+  <p>Lupa memeriksa tanda cos c saat menentukan kuadran kaki b dari rumus tan b = tan c cos A.</p>
 
   </details>
 
@@ -949,10 +949,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Keterampilan utama: menerapkan prosedur 'Kasus 4' secara konsisten pada contoh 6D.</p>
+  <p>Menyelesaikan Kasus 4 (satu kaki a dan sudut berdekatan B diketahui) dengan satu solusi tunggal.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menyelesaikan b, c, dan A dari satu kaki a dan sudut di sampingnya B (selalu tunggal). Penekanan utama ada pada ketepatan konsep dan keterkaitan antar-langkah.</p>
+  <p>Rumus langsung yang dipakai adalah tan b = sin a tan B, tan c = tan a / cos B, dan cos A = cos a sin B.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>tan b = sin a tan B; cot c = cos B / tan a; cos A = cos a sin B.</p>
@@ -961,7 +961,7 @@
   <p>Periksa bahwa ketiga rumus memakai tan, cot, dan cos sehingga 100% bebas ambiguitas!.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 30°, B = 63,43°: tan b = 0,5 × 2 = 1 ⇒ b = 45°; cos A = (√3/2)(0,8944) ≈ 0,7746 ⇒ A ≈ 39,23°. Latihan: buat satu contoh sederhana bertema 'Kasus 4' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Untuk a = 30°, B = 63,43°: tan b = 0,5 × 2 = 1 ⇒ b = 45°; cos A = (√3/2)(0,8944) ≈ 0,7746 ⇒ A ≈ 39,23°. Latihan: Selesaikan segitiga siku-siku sferis dengan kaki a = 50° dan sudut berdekatan B = 65°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 6D (Kasus 4): segitiga siku-siku/kuadranal Bab 6; oblik umum di Buku 22.</p>
@@ -970,30 +970,30 @@
   <p>Penghubung 6C ke 6E (Smart &amp; Green, 1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Kasus 4'.</p>
+  <p>Menganggap pasangan (a, B) adalah kasus ambigu padahal ambiguitas hanya terjadi pada pasangan berhadapan (a, A).</p>
 
   </details>
 
   <details>
   <summary><h3>E. Kasus 5: dua sudut diketahui (A, B)</h3></summary>
 
-  <p><strong>Catatan:</strong> Menyelesaikan c, a, dan b (hanya ada solusi jika A + B > 90° dan |A − B| < 90°).</p>
+  <p><strong>Catatan:</strong> Menyelesaikan c, a, dan b (hanya ada solusi jika A + B &gt; 90° dan |A − B| &lt; 90°).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menjelaskan prinsip 'Kasus 5' serta memverifikasinya pada contoh 6E.</p>
+  <p>Menyelesaikan Kasus 5 (dua sudut A, B diketahui) beserta uji eksistensi |cot A cot B| ≤ 1.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menyelesaikan c, a, dan b (hanya ada solusi jika A + B > 90° dan |A − B| < 90°). Alur materi bergerak dari perumusan teori ke contoh terhitung 6E.</p>
+  <p>Solusi tunggal diperoleh dari cos c = cot A cot B, cos a = cos A / sin B, dan cos b = cos B / sin A.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos c = cot A cot B; cos a = cos A / sin B; cos b = cos B / sin A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek dulu apakah |cos A / sin B| < 1 sebelum menghitung arccos.</p>
+  <p>Cek dulu apakah |cos A / sin B| &lt; 1 sebelum menghitung arccos.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk A = 60°, B = 60°: cos c = 1/3 ⇒ c ≈ 70,53°; cos a = 0,5/(√3/2) = 1/√3 ⇒ a = b ≈ 54,74°. Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Kasus 5'.</p>
+  <p>Untuk A = 60°, B = 60°: cos c = 1/3 ⇒ c ≈ 70,53°; cos a = 0,5/(√3/2) = 1/√3 ⇒ a = b ≈ 54,74°. Latihan: Periksa apakah pasangan A = 30°, B = 45° dapat membentuk segitiga siku-siku sferis (cek |cot A cot B|).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 6E (Kasus 5): segitiga siku-siku/kuadranal Bab 6; oblik umum di Buku 22.</p>
@@ -1002,7 +1002,7 @@
   <p>Penutup Bab 6 menuju Bab 7 (Kasus 6 (Ambigu): Satu Kaki dan Sudut Berhadapan (a, A)) (Van Brummelen, 2013, Bab 3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Kasus 5'.</p>
+  <p>Lupa memeriksa syarat A + B &gt; 90° sehingga melanjutkan perhitungan ketika |cot A cot B| &gt; 1.</p>
 
   </details>
 
@@ -1020,19 +1020,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab 7A: menurunkan konsep 'Syarat eksistensi 0, 1, atau 2 solusi' secara runtut dan tepat.</p>
+  <p>Menentukan kapan kasus (a, A) menghasilkan 0, 1, atau 2 solusi berdasarkan nilai sin a / sin A dan kuadran.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menganalisis persamaan sin c = sin a / sin A beserta aturan Kuadran I (a dan A harus sekuadran). Pokok bahasan dilengkapi pengecekan konsistensi hasil terhadap kasus acuan.</p>
+  <p>Jika a dan A berbeda kuadran atau sin a &gt; sin A, ada 0 solusi; jika a = A ≠ 90°, ada 1 solusi; jika keduanya sekuadran dengan sin a &lt; sin A, ada 2 solusi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>0 solusi jika (a, A beda kuadran) atau (sin a > sin A); 1 solusi jika a = A = 90° atau sin a = sin A; 2 solusi jika a, A sekuadran dan sin a < sin A.</p>
+  <p>0 solusi jika (a, A beda kuadran) atau (sin a &gt; sin A); 1 solusi jika a = A = 90° atau sin a = sin A; 2 solusi jika a, A sekuadran dan sin a &lt; sin A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan nilai sin a terhadap sin A terlebih dahulu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika a = 30° dan A = 60°: sekuadran (lancip) dan sin 30° = 0,5 < sin 60° = 0,866 ⇒ tepat 2 solusi!. Latihan: periksa kembali seluruh langkah antara pada contoh 7A menggunakan 4 desimal.</p>
+  <p>Jika a = 30° dan A = 60°: sekuadran (lancip) dan sin 30° = 0,5 &lt; sin 60° = 0,866 ⇒ tepat 2 solusi!. Latihan: Tentukan jumlah solusi (0, 1, atau 2) untuk: (1) a = 50°, A = 35°; (2) a = 35°, A = 50°; (3) a = 40°, A = 130°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 7A (Syarat eksistensi 0, 1, atau 2 solusi): segitiga siku-siku/kuadranal Bab 7; oblik umum di Buku 22.</p>
@@ -1041,7 +1041,7 @@
   <p>Melanjutkan Bab 6 (Segitiga Siku-Siku: Enam Kasus Penyelesaian Lengkap) ke 7B (Todhunter, 2025, Bab 4).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Syarat eksistensi 0, 1, atau 2 solusi'.</p>
+  <p>Hanya mengecek sin a ≤ sin A tanpa memeriksa apakah a dan A berada pada kuadran yang sama.</p>
 
   </details>
 
@@ -1052,10 +1052,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan keterkaitan 'Konstruksi geometris dua solusi pelengkap' dan memeriksa validitas hasilnya.</p>
+  <p>Memahami konstruksi geometris dua segitiga pelengkap yang berbagi kaki a dan sudut hadap A.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan mengapa perpanjangan kedua sisi membentuk lune bersudut A yang dipotong busur tetap a di dua titik simetris. Inti materi dirangkai agar langsung siap digunakan pada subbab berikutnya.</p>
+  <p>Kedua cabang solusi merupakan pasangan yang menyempurnakan sebuah lune: b_1 + b_2 = 180°, c_1 + c_2 = 180°, dan B_1 + B_2 = 180°.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika solusi pertama adalah (b_1, c_1, B_1), maka solusi kedua adalah (π − b_1, π − c_1, π − B_1)!</p>
@@ -1064,7 +1064,7 @@
   <p>Pasangan kedua tepat adalah segitiga kolunar terhadap sudut A (Bab 6D Buku 20).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan a = 30°, A = 60°: solusi 1 memberi sin c_1 = 0,5/0,866 = 0,5774 ⇒ c_1 ≈ 35,26°, sehingga solusi 2 adalah c_2 = 180° − 35,26° = 144,74°!. Latihan: verifikasi jawaban contoh 7B memakai identitas atau metode pembanding lain.</p>
+  <p>Dengan a = 30°, A = 60°: solusi 1 memberi sin c_1 = 0,5/0,866 = 0,5774 ⇒ c_1 ≈ 35,26°, sehingga solusi 2 adalah c_2 = 180° − 35,26° = 144,74°!. Latihan: Jika cabang pertama menghasilkan b_1 = 28°, c_1 = 52°, dan B_1 = 41°, tentukan ketiga unsur cabang kedua.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 7B (Konstruksi geometris dua solusi pelengkap): segitiga siku-siku/kuadranal Bab 7; oblik umum di Buku 22.</p>
@@ -1073,7 +1073,7 @@
   <p>Penghubung 7A ke 7C (Van Brummelen, 2013, Bab 4).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Konstruksi geometris dua solusi pelengkap'.</p>
+  <p>Mengubah nilai kaki a atau sudut A menjadi suplemen pada cabang kedua padahal keduanya tetap sama.</p>
 
   </details>
 
@@ -1084,10 +1084,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi Bab 7C: memahami dan menerapkan 'Menghitung lengkap kedua solusi (b, c, B)'.</p>
+  <p>Menghitung secara lengkap kedua cabang solusi (b_1, c_1, B_1) dan (b_2, c_2, B_2) dari data (a, A).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menerapkan rumus sin b = tan a cot A, sin c = sin a / sin A, dan sin B = cos A / cos a untuk kedua cabang. Pembahasan menyoroti syarat berlakunya rumus dan interpretasi geometrisnya.</p>
+  <p>Gunakan sin c = sin a / sin A, sin b = tan a / tan A, dan sin B = cos A / cos a; pilih cabang lancip dan suplemennya secara berpasangan.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Cabang 1: (b_1, c_1, B_1) semua lancip; Cabang 2: (180°−b_1, 180°−c_1, 180°−B_1).</p>
@@ -1096,7 +1096,7 @@
   <p>Pastikan cek konsistensi cos c_i = cos a cos b_i pada kedua cabang!.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada a = 30°, A = 60°: b_1 = arcsin((1/√3)(1/√3)) = arcsin(1/3) ≈ 19,47° dan b_2 ≈ 160,53°; B_1 = arcsin(0,5/0,866) ≈ 35,26° dan B_2 ≈ 144,74°. Latihan: periksa kembali seluruh langkah antara pada contoh 7C menggunakan 4 desimal.</p>
+  <p>Pada a = 30°, A = 60°: b_1 = arcsin((1/√3)(1/√3)) = arcsin(1/3) ≈ 19,47° dan b_2 ≈ 160,53°; B_1 = arcsin(0,5/0,866) ≈ 35,26° dan B_2 ≈ 144,74°. Latihan: Selesaikan kedua cabang solusi untuk kasus ambigu a = 30°, A = 45° (C = 90°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 7C (Menghitung lengkap kedua solusi (b, c, B)): segitiga siku-siku/kuadranal Bab 7; oblik umum di Buku 22.</p>
@@ -1105,7 +1105,7 @@
   <p>Penghubung 7B ke 7D (Todhunter, 2025, Bab 4).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Menghitung lengkap kedua solusi (b, c, B)'.</p>
+  <p>Memasangkan c_1 lancip dengan B_2 tumpul sehingga melanggar Aturan Kuadran II–III.</p>
 
   </details>
 
@@ -1116,10 +1116,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus penguasaan: membedakan aspek inti 'Kasus batas satu solusi tunggal (a = A ≠ 90°)' dari konsep terkait di Bab 7.</p>
+  <p>Mengenali kasus batas satu solusi tunggal saat a = A ≠ 90° (segitiga kuadranal khusus b = c = 90°).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menganalisis kondisi sin a = sin A yang memaksa c = 90°, b = 90°, dan B = 90° (segitiga birektangular!). Kajian mempertegas perbedaan kasus khusus dan kasus umum pada Bab 7.</p>
+  <p>Saat sin a / sin A = 1, diperoleh c = 90°, b = 90°, dan B = 90° sehingga kedua cabang solusi berimpit menjadi satu segitiga birektangular.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>a = A ⇒ c = 90°, b = 90°, B = 90°.</p>
@@ -1128,7 +1128,7 @@
   <p>Gunakan simetri: segitiga menjadi seperempat lune bersudut a.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika a = 50° dan A = 50°, satu-satunya segitiga siku-siku sferis yang cocok adalah birektangular (50°, 90°, 90°; 50°, 90°, 90°). Latihan: verifikasi jawaban contoh 7D memakai identitas atau metode pembanding lain.</p>
+  <p>Jika a = 50° dan A = 50°, satu-satunya segitiga siku-siku sferis yang cocok adalah birektangular (50°, 90°, 90°; 50°, 90°, 90°). Latihan: Hitung seluruh unsur sisa segitiga siku-siku sferis untuk a = 55°, A = 55°, C = 90°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 7D (Kasus batas satu solusi tunggal (a = A ≠ 90°)): segitiga siku-siku/kuadranal Bab 7; oblik umum di Buku 22.</p>
@@ -1137,30 +1137,30 @@
   <p>Penghubung 7C ke 7E (Todhunter, 2025, Bab 4).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Kasus batas satu solusi tunggal (a = A ≠ 90°)'.</p>
+  <p>Mengira a = A tetap menghasilkan dua segitiga terpisah karena lupa sin 90° hanya memiliki satu sudut.</p>
 
   </details>
 
   <details>
   <summary><h3>E. Contoh gagal (0 solusi) akibat melanggar Kuadran I</h3></summary>
 
-  <p><strong>Catatan:</strong> Menunjukkan mengapa (a = 30°, A = 120°) tidak memiliki solusi meski sin 30° < sin 120°.</p>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa (a = 30°, A = 120°) tidak memiliki solusi meski sin 30° &lt; sin 120°.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Keterampilan utama: menerapkan prosedur 'Contoh gagal (0 solusi) akibat melanggar Kuadran I' secara konsisten pada contoh 7E.</p>
+  <p>Mendiagnosis kasus 0 solusi yang terjadi akibat pelanggaran Kuadran I atau nilai rasio sinus &gt; 1.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan mengapa (a = 30°, A = 120°) tidak memiliki solusi meski sin 30° < sin 120°. Penekanan utama ada pada ketepatan konsep dan keterkaitan antar-langkah.</p>
+  <p>Meskipun rasio sin a / sin A tampak sah (&lt; 1), ketidaksesuaian kuadran antara a dan A langsung membatalkan seluruh solusi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>a < 90° dan A > 90° bertentangan dengan cos A = cos a sin B (sin B > 0).</p>
+  <p>a &lt; 90° dan A &gt; 90° bertentangan dengan cos A = cos a sin B (sin B &gt; 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu cek sekuadran sebelum menghitung sin a / sin A.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika seorang mahasiswa langsung menghitung arcsin(0,5 / 0,866), ia mendapat angka palsu untuk masalah yang sebenarnya tak bersolusi!. Latihan: periksa kembali seluruh langkah antara pada contoh 7E menggunakan 4 desimal.</p>
+  <p>Jika seorang mahasiswa langsung menghitung arcsin(0,5 / 0,866), ia mendapat angka palsu untuk masalah yang sebenarnya tak bersolusi!. Latihan: Jelaskan mengapa pasangan a = 150° dan A = 45° menghasilkan 0 solusi meski sin 150° / sin 45° ≈ 0,7071 &lt; 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 7E (Contoh gagal (0 solusi) akibat melanggar Kuadran I): segitiga siku-siku/kuadranal Bab 7; oblik umum di Buku 22.</p>
@@ -1169,7 +1169,7 @@
   <p>Penutup Bab 7 menuju Bab 8 (Segitiga Kuadranal (Satu Sisi Tepat 90°)) (Van Brummelen, 2013, Bab 4).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Contoh gagal (0 solusi) akibat melanggar Kuadran I'.</p>
+  <p>Tetap mencetak hasil c = 45° dari sin c = 0,7071 padahal a tumpul dan A lancip saling bertentangan.</p>
 
   </details>
 
@@ -1187,10 +1187,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menguasai 'Definisi segitiga kuadranal (c = 90°)' sesuai cakupan Bab 8 (Segitiga Kuadranal (Satu Sisi Tepat 90°)).</p>
+  <p>Mendefinisikan segitiga kuadranal (satu sisi c = 90°) dan menjelaskan transformasinya ke segitiga kutub siku-siku.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Mendefinisikan segitiga dengan satu sisi berukuran 90° dan menunjukkan hubungannya dengan segitiga siku-siku melalui segitiga kutub. Uraian menghubungkan definisi baku dengan verifikasi numerik langsung.</p>
+  <p>Segitiga kutubnya memiliki C' = 180° − c = 90°, sudut A' = 180° − a, B' = 180° − b, dan sisi a' = 180° − A, b' = 180° − B.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>c = 90° ⇔ pada segitiga kutub A'B'C', C' = 90°.</p>
@@ -1199,7 +1199,7 @@
   <p>Tulis suplemen: a' = π−A, b' = π−B, c' = π−c = 90°, A' = π−a, B' = π−b.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Konversi segitiga kuadranal (a = 70°, b = 55°, c = 90°) ke segitiga kutubnya: sudut siku berpindah ke C' = 180° − c = 90°, sisi baru a' = 180° − A, b' = 180° − B, dan sudut baru A' = 180° − 70° = 110°, B' = 180° − 55° = 125°. Latihan: selesaikan ulang soal 'Definisi segitiga kuadranal (c = 90°)' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Konversi segitiga kuadranal (a = 70°, b = 55°, c = 90°) ke segitiga kutubnya: sudut siku berpindah ke C' = 180° − c = 90°, sisi baru a' = 180° − A, b' = 180° − B, dan sudut baru A' = 180° − 70° = 110°, B' = 180° − 55° = 125°. Latihan: Tuliskan seluruh unsur yang diketahui pada segitiga kutub dari segitiga kuadranal c = 90°, a = 65°, b = 120°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 8A (Definisi segitiga kuadranal (c = 90°)): segitiga siku-siku/kuadranal Bab 8; oblik umum di Buku 22.</p>
@@ -1208,7 +1208,7 @@
   <p>Melanjutkan Bab 7 (Kasus 6 (Ambigu): Satu Kaki dan Sudut Berhadapan (a, A)) ke 8B (Todhunter, 2025, Bab 4).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Definisi segitiga kuadranal (c = 90°)'.</p>
+  <p>Menggunakan komplemen 90° − a alih-alih suplemen 180° − a saat berpindah ke segitiga kutub.</p>
 
   </details>
 
@@ -1219,10 +1219,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab 8B: menurunkan konsep 'Lingkaran Napier untuk segitiga kuadranal' secara runtut dan tepat.</p>
+  <p>Menyusun lingkaran Napier khusus segitiga kuadranal dengan memasukkan suplemen pada bagian yang relevan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menurunkan 5 bagian melingkar untuk segitiga kuadranal: [A, B, co-a, co-C, co-b] (tanda suplemen di cos C!). Pokok bahasan dilengkapi pengecekan konsistensi hasil terhadap kasus acuan.</p>
+  <p>Alternatif cepat tanpa menggambar ulang segitiga kutub adalah menggunakan 5 bagian [A, B, co-a, co-C', co-b] dengan tanda minus sesuai dualitas.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Substitusi segitiga kutub menghasilkan aturan Napier dengan tanda minus khusus pada dua identitas kosinus: cos C = −cos A cos B.</p>
@@ -1231,7 +1231,7 @@
   <p>Selalu konversikan dulu ke segitiga kutub A'B'C' bila ragu terhadap tanda minus!.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji pada segitiga birektangular A = B = 90°, c = 90°: cos c' = cos a' cos b' ⇒ cos(π−C) = cos(π−A) cos(π−B) ⇒ −cos C = cos A cos B ⇒ cos C = −cos A cos B. Latihan: uji satu nilai batas yang sah pada rumus 8B dan tafsirkan maknanya.</p>
+  <p>Uji pada segitiga birektangular A = B = 90°, c = 90°: cos c' = cos a' cos b' ⇒ cos(π−C) = cos(π−A) cos(π−B) ⇒ −cos C = cos A cos B ⇒ cos C = −cos A cos B. Latihan: Terapkan substitusi polar untuk memverifikasi rumus cos C = −cot a cot b pada segitiga kuadranal c = 90°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 8B (Lingkaran Napier untuk segitiga kuadranal): segitiga siku-siku/kuadranal Bab 8; oblik umum di Buku 22.</p>
@@ -1240,7 +1240,7 @@
   <p>Penghubung 8A ke 8C (Van Brummelen, 2013, Bab 4).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Lingkaran Napier untuk segitiga kuadranal'.</p>
+  <p>Lupa menambahkan tanda minus hasil substitusi cos(180° − x) = −cos x pada rumus segitiga kuadranal.</p>
 
   </details>
 
@@ -1251,10 +1251,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan keterkaitan 'Sepuluh rumus segitiga kuadranal hasil dualitas' dan memeriksa validitas hasilnya.</p>
+  <p>Menurunkan dan merangkum 10 rumus segitiga kuadranal sebagai hasil dual langsung 10 rumus Napier.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menuliskan contoh rumus utama seperti sin A = sin C sin a dan cos C = −cot a cot b. Inti materi dirangkai agar langsung siap digunakan pada subbab berikutnya.</p>
+  <p>Substitusi a→180°−A, A→180°−a, dan c→90° menghasilkan rumus seperti cos C = −cos A cos B dan cos C = −cot a cot b.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos C = −cos A cos B; cos C = −cot a cot b; sin A = sin C sin a; cos a = −cos A sin b.</p>
@@ -1263,7 +1263,7 @@
   <p>Turunkan satu per satu langsung dari 10 rumus Bab 3–4 lewat substitusi π − x.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada segitiga kuadranal (c = 90°, a = 60°, b = 60°): cos C = −cot 60° cot 60° = −1/3 ⇒ C ≈ 109,47° (tumpul!). Latihan: selesaikan ulang soal 'Sepuluh rumus segitiga kuadranal hasil dualitas' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Pada segitiga kuadranal (c = 90°, a = 60°, b = 60°): cos C = −cot 60° cot 60° = −1/3 ⇒ C ≈ 109,47° (tumpul!). Latihan: Turunkan rumus sin A = sin a sin C dari identitas siku-siku sin a' = sin c' sin A' pada segitiga kutub.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 8C (Sepuluh rumus segitiga kuadranal hasil dualitas): segitiga siku-siku/kuadranal Bab 8; oblik umum di Buku 22.</p>
@@ -1272,7 +1272,7 @@
   <p>Penghubung 8B ke 8D (Todhunter, 2025, Bab 4).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Sepuluh rumus segitiga kuadranal hasil dualitas'.</p>
+  <p>Menghilangkan tanda minus pada cos C = −cos A cos B sehingga arah kuadran sudut C terbalik 180°.</p>
 
   </details>
 
@@ -1283,19 +1283,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi Bab 8D: memahami dan menerapkan 'Aturan tanda untuk segitiga kuadranal'.</p>
+  <p>Menerapkan aturan tanda khusus segitiga kuadranal untuk menentukan kuadran sudut C dari sisi a, b atau sudut A, B.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menurunkan aturan kuadran ganda: C tumpul ⇔ A dan B sekuadran; a dan A tetap sekuadran. Pembahasan menyoroti syarat berlakunya rumus dan interpretasi geometrisnya.</p>
+  <p>Sisi a sekuadran dengan A, dan C lancip jika a, b berbeda kuadran (tumpul jika a, b sekuadran)—kebalikan tanda hipotenusa siku-siku.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>0° < a < 90° ⇔ 0° < A < 90°; C > 90° ⇔ a dan b sekuadran.</p>
+  <p>0° &lt; a &lt; 90° ⇔ 0° &lt; A &lt; 90°; C &gt; 90° ⇔ a dan b sekuadran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan langsung dengan Aturan Kuadran Bab 5.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 60° (L) dan b = 60° (L), sudut C ≈ 109,47° memang tumpul (sesuai aturan!). Latihan: uji satu nilai batas yang sah pada rumus 8D dan tafsirkan maknanya.</p>
+  <p>Untuk a = 60° (L) dan b = 60° (L), sudut C ≈ 109,47° memang tumpul (sesuai aturan!). Latihan: Tentukan kuadran sudut C (lancip atau tumpul) untuk segitiga kuadranal c = 90° dengan a = 50° dan b = 70°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 8D (Aturan tanda untuk segitiga kuadranal): segitiga siku-siku/kuadranal Bab 8; oblik umum di Buku 22.</p>
@@ -1304,7 +1304,7 @@
   <p>Penghubung 8C ke 8E (Van Brummelen, 2013, Bab 4).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Aturan tanda untuk segitiga kuadranal'.</p>
+  <p>Memakai aturan tanda hipotenusa siku-siku (sekuadran→lancip) untuk sudut C segitiga kuadranal.</p>
 
   </details>
 
@@ -1315,10 +1315,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus penguasaan: membedakan aspek inti 'Contoh penyelesaian segitiga kuadranal lewat segitiga kutub' dari konsep terkait di Bab 8.</p>
+  <p>Menyelesaikan satu segitiga kuadranal penuh secara sistematis lewat konversi ke segitiga kutub dan suplemen balik.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Mengerjakan soal kuadranal langkah demi langkah tanpa menghafal rumus tanda minus. Kajian mempertegas perbedaan kasus khusus dan kasus umum pada Bab 8.</p>
+  <p>Metode segitiga kutub menjamin bebas kesalahan tanda minus karena seluruh perhitungan dijalankan dengan rumus Napier baku.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ubah ke kutub → selesaikan dengan Napier siku-siku → suplemenkan balik hasilnya.</p>
@@ -1327,7 +1327,7 @@
   <p>Metode 3 langkah ini bebas dari kesalahan tanda minus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Diberikan c = 90°, A = 60°, B = 75°: di kutub a' = 120°, b' = 105°, C' = 90° ⇒ cos c' = (−0,5)(−0,2588) = +0,1294 ⇒ c' ≈ 82,56° ⇒ C = 180° − 82,56° = 97,44°!. Latihan: selesaikan ulang soal 'Contoh penyelesaian segitiga kuadranal lewat segitiga kutub' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Diberikan c = 90°, A = 60°, B = 75°: di kutub a' = 120°, b' = 105°, C' = 90° ⇒ cos c' = (−0,5)(−0,2588) = +0,1294 ⇒ c' ≈ 82,56° ⇒ C = 180° − 82,56° = 97,44°!. Latihan: Selesaikan segitiga kuadranal c = 90°, a = 60°, b = 120° melalui segitiga kutubnya (hitung C, A, B).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 8E (Contoh penyelesaian segitiga kuadranal lewat segitiga kutub): segitiga siku-siku/kuadranal Bab 8; oblik umum di Buku 22.</p>
@@ -1336,7 +1336,7 @@
   <p>Penutup Bab 8 menuju Bab 9 (Segitiga Sama Kaki Sferis sebagai Dua Segitiga Siku-Siku) (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Contoh penyelesaian segitiga kuadranal lewat segitiga kutub'.</p>
+  <p>Lupa mengonversi balik hasil segitiga kutub dengan 180° − x pada langkah akhir penyelesaian.</p>
 
   </details>
 
@@ -1354,10 +1354,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan kasus bertema 'Pembelahan dengan garis tinggi/berat ke alas' dengan perhitungan terverifikasi.</p>
+  <p>Membelah segitiga sama kaki sferis (b = c) menggunakan garis tinggi ke titik tengah alas menjadi dua segitiga siku-siku kongruen.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membuktikan bahwa garis tinggi dari puncak A ke titik tengah alas a membentuk dua segitiga siku-siku sferis kongruen. Penjelasan memadukan representasi analitis dengan latihan mandiri pembaca.</p>
+  <p>Pembelahan menghasilkan kaki a/2, hipotenusa b, tinggi h, sudut alas B, dan setengah sudut puncak A/2.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada b = c: sisi menjadi (a/2, h, b) dan sudut menjadi (A/2, B, 90°).</p>
@@ -1366,7 +1366,7 @@
   <p>Gunakan pembelahan simetris untuk langsung memakai Bab 2–4.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk segitiga sama kaki sferis dengan alas a = 60° dan kaki sama b = c = 60° (setengah alas a/2 = 30°), diperoleh cos B = tan(a/2) cot b = tan 30° cot 60° = (1/√3)(1/√3) = 1/3 ⇒ B ≈ 70,53°. Untuk sudut puncak A, berlaku sin(A/2) = sin 30° / sin 60° = 1/√3 ⇒ A/2 ≈ 35,26° ⇒ A ≈ 70,53°. Latihan: buat satu contoh sederhana bertema 'Pembelahan dengan garis tinggi/berat ke alas' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Untuk segitiga sama kaki sferis dengan alas a = 60° dan kaki sama b = c = 60° (setengah alas a/2 = 30°), diperoleh cos B = tan(a/2) cot b = tan 30° cot 60° = (1/√3)(1/√3) = 1/3 ⇒ B ≈ 70,53°. Untuk sudut puncak A, berlaku sin(A/2) = sin 30° / sin 60° = 1/√3 ⇒ A/2 ≈ 35,26° ⇒ A ≈ 70,53°. Latihan: Untuk segitiga sama kaki dengan alas a = 50° dan kaki b = c = 70°, hitung tinggi h dan sudut alas B.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 9A (Pembelahan dengan garis tinggi/berat ke alas): segitiga siku-siku/kuadranal Bab 9; oblik umum di Buku 22.</p>
@@ -1375,7 +1375,7 @@
   <p>Melanjutkan Bab 8 (Segitiga Kuadranal (Satu Sisi Tepat 90°)) ke 9B (Todhunter, 2025, Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Pembelahan dengan garis tinggi/berat ke alas'.</p>
+  <p>Membagi dua sudut alas B alih-alih sudut puncak A ketika membentuk dua segitiga siku-siku simetris.</p>
 
   </details>
 
@@ -1386,10 +1386,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menguasai 'Menghitung tinggi h dan sudut puncak A' sesuai cakupan Bab 9 (Segitiga Sama Kaki Sferis sebagai Dua Segitiga Siku-Siku).</p>
+  <p>Menghitung tinggi h dan sudut puncak A segitiga sama kaki sferis memakai aturan Napier pada separuh segitiga.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menurunkan cos h = cos b / cos(a/2) dan sin(A/2) = sin(a/2) / sin b. Uraian menghubungkan definisi baku dengan verifikasi numerik langsung.</p>
+  <p>Dari segitiga siku-siku dengan alas a/2 dan sisi miring b diperoleh cos h = cos b / cos(a/2) dan sin(A/2) = sin(a/2) / sin b.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>sin(A/2) = sin(a/2) / sin b; cos B = tan(a/2) cot b; cos h = cos b / cos(a/2).</p>
@@ -1398,7 +1398,7 @@
   <p>Cek bahwa A = B = C bila b = a (sama sisi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji pada a = b = c = 60°: sin(A/2) = sin 30° / sin 60° = 1/√3 ≈ 0,5774 ⇒ A/2 ≈ 35,26° ⇒ A ≈ 70,53° — COCOK 100% dengan cos B = 1/3 ⇒ B ≈ 70,53°!. Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Menghitung tinggi h dan sudut puncak A'.</p>
+  <p>Uji pada a = b = c = 60°: sin(A/2) = sin 30° / sin 60° = 1/√3 ≈ 0,5774 ⇒ A/2 ≈ 35,26° ⇒ A ≈ 70,53° — COCOK 100% dengan cos B = 1/3 ⇒ B ≈ 70,53°!. Latihan: Hitung sudut puncak A untuk segitiga sama kaki b = c = 65° dan alas a = 40°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 9B (Menghitung tinggi h dan sudut puncak A): segitiga siku-siku/kuadranal Bab 9; oblik umum di Buku 22.</p>
@@ -1407,7 +1407,7 @@
   <p>Penghubung 9A ke 9C (Van Brummelen, 2013, Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Menghitung tinggi h dan sudut puncak A'.</p>
+  <p>Lupa mengalikan hasil A/2 dengan 2 sehingga melaporkan setengah sudut puncak sebagai sudut A penuh.</p>
 
   </details>
 
@@ -1418,10 +1418,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab 9C: menurunkan konsep 'Luas segitiga sama kaki dari Aturan Napier' secara runtut dan tepat.</p>
+  <p>Menghitung luas segitiga sama kaki sferis dari lebihan sferis E = A + 2B − 180° hasil aturan Napier.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menggabungkan hasil A dan B ke Teorema Girard: E = A + 2B − π. Pokok bahasan dilengkapi pengecekan konsistensi hasil terhadap kasus acuan.</p>
+  <p>Karena kedua sudut alas sama besar, lebihan sferis langsung dihitung tanpa menyelesaikan segitiga secara oblik.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Luas = R²(A + 2B − π).</p>
@@ -1430,7 +1430,7 @@
   <p>Hitung A dan B dari segitiga setengah lalu substitusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada segitiga sama sisi 60°: E = 3(70,53°) − 180° = 31,59° ≈ 0,5513 rad ⇒ Luas ≈ 0,5513 R². Latihan: buat satu contoh sederhana bertema 'Luas segitiga sama kaki dari Aturan Napier' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Pada segitiga sama sisi 60°: E = 3(70,53°) − 180° = 31,59° ≈ 0,5513 rad ⇒ Luas ≈ 0,5513 R². Latihan: Jika segitiga sama kaki memiliki A = 70° dan B = C = 65°, hitung luasnya pada bola berjari-jari R = 10 cm.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 9C (Luas segitiga sama kaki dari Aturan Napier): segitiga siku-siku/kuadranal Bab 9; oblik umum di Buku 22.</p>
@@ -1439,7 +1439,7 @@
   <p>Penghubung 9B ke 9D (Van Brummelen, 2013, Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Luas segitiga sama kaki dari Aturan Napier'.</p>
+  <p>Mengalikan luas satu separuh segitiga siku-siku tetapi lupa mengembalikan faktor 2 untuk luas segitiga penuh.</p>
 
   </details>
 
@@ -1450,10 +1450,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan keterkaitan 'Hubungan segitiga sama sisi dengan jari-jari lingkaran dalam/luar' dan memeriksa validitas hasilnya.</p>
+  <p>Menghubungkan sudut dan sisi segitiga sama sisi dengan jari-jari lingkaran dalam r melalui tan r = sin(a/2) tan(B/2).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menggunakan segitiga siku-siku 1/6 dari segitiga sama sisi untuk menghitung r dan R_s secara cepat. Inti materi dirangkai agar langsung siap digunakan pada subbab berikutnya.</p>
+  <p>Pembelahan pusat lingkaran dalam membagi sudut menjadi B/2 dan alas menjadi a/2 sehingga membentuk segitiga siku-siku sudut-dalam.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada segitiga siku-siku setengah sudut dari segitiga sama sisi/sama kaki dengan kaki setengah alas a/2 dan setengah sudut B/2, jari-jari lingkaran dalam r memenuhi tan r = sin(a/2) tan(B/2).</p>
@@ -1462,7 +1462,7 @@
   <p>1. Gunakan segitiga siku-siku yang dibentuk pusat lingkaran dalam I, titik singgung alas M, dan titik sudut B. 2. substitusikan a/2 dan B/2 ke tan r = sin(a/2) tan(B/2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk segitiga sama sisi bersisi a = 60° (a/2 = 30°) dan sudut B = 70,53° (B/2 = 35,264°), diperoleh tan r = sin 30° tan 35,264° = 0,5 × 0,70711 = 0,35355 sehingga jari-jari lingkaran dalam r ≈ 19,47°. Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Hubungan segitiga sama sisi dengan jari-jari lingkaran dalam/luar'.</p>
+  <p>Untuk segitiga sama sisi bersisi a = 60° (a/2 = 30°) dan sudut B = 70,53° (B/2 = 35,264°), diperoleh tan r = sin 30° tan 35,264° = 0,5 × 0,70711 = 0,35355 sehingga jari-jari lingkaran dalam r ≈ 19,47°. Latihan: Hitung jari-jari lingkaran dalam r untuk segitiga sama sisi sferis bersisi a = 90° (B = 90°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 9D (Hubungan segitiga sama sisi dengan jari-jari lingkaran dalam/luar): segitiga siku-siku/kuadranal Bab 9; oblik umum di Buku 22.</p>
@@ -1471,7 +1471,7 @@
   <p>Penghubung 9C ke 9E (Todhunter, 2025, Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Hubungan segitiga sama sisi dengan jari-jari lingkaran dalam/luar'.</p>
+  <p>Memakai tan(a/2) alih-alih sin(a/2) dalam rumus jari-jari lingkaran dalam tan r = sin(a/2) tan(B/2).</p>
 
   </details>
 
@@ -1482,10 +1482,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi Bab 9E: memahami dan menerapkan 'Latihan penyelesaian segitiga sama kaki sferis'.</p>
+  <p>Menyelesaikan soal terpadu segitiga sama kaki sferis dari data alas dan kaki atau kaki dan sudut puncak.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Mengerjakan soal b = c = 75° dan alas a = 40°. Pembahasan menyoroti syarat berlakunya rumus dan interpretasi geometrisnya.</p>
+  <p>Seluruh hasil sudut diverifikasi ulang menggunakan lebihan sferis E &gt; 0 dan aturan kuadran setengah segitiga.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>a/2 = 20°, hipotenusa b = 75°.</p>
@@ -1494,7 +1494,7 @@
   <p>Cari B, A, h, dan luasnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>cos B = tan 20° cot 75° ≈ 0,3640 × 0,2679 ≈ 0,0975 ⇒ B ≈ 84,40°; sin(A/2) = sin 20° / sin 75° ≈ 0,3541 ⇒ A ≈ 41,47°. Latihan: buat satu contoh sederhana bertema 'Latihan penyelesaian segitiga sama kaki sferis' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>cos B = tan 20° cot 75° ≈ 0,3640 × 0,2679 ≈ 0,0975 ⇒ B ≈ 84,40°; sin(A/2) = sin 20° / sin 75° ≈ 0,3541 ⇒ A ≈ 41,47°. Latihan: Diberikan segitiga sama kaki dengan kaki b = c = 50° dan sudut puncak A = 80°; hitung alas a dan tinggi h.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 9E (Latihan penyelesaian segitiga sama kaki sferis): segitiga siku-siku/kuadranal Bab 9; oblik umum di Buku 22.</p>
@@ -1503,7 +1503,7 @@
   <p>Penutup Bab 9 menuju Bab 10 (Pembelahan Segitiga Oblik menjadi Dua Segitiga Siku-Siku) (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Latihan penyelesaian segitiga sama kaki sferis'.</p>
+  <p>Tidak memeriksa apakah sudut puncak A memenuhi syarat 0° &lt; A/2 &lt; 90° pada segitiga siku-siku pembelahan.</p>
 
   </details>
 
@@ -1521,10 +1521,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menjelaskan prinsip 'Menjatuhkan garis tinggi p dari A ke sisi a' serta memverifikasinya pada contoh 10A.</p>
+  <p>Menjatuhkan garis tinggi p dari sudut A ke sisi a untuk membelah segitiga oblik menjadi dua segitiga siku-siku sferis.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Memecah △ABC menjadi dua segitiga siku-siku △ABD dan △ACD yang berbagi tinggi p. Alur materi bergerak dari perumusan teori ke contoh terhitung 10A.</p>
+  <p>Titik kaki D membagi sisi a menjadi segmen x dan y serta sudut A menjadi θ_1 dan θ_2 sehingga aturan Napier dapat dipakai bertahap.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>D adalah kaki garis tinggi pada lingkaran besar BC; tinggi p = AD.</p>
@@ -1533,7 +1533,7 @@
   <p>Perhatikan kasus saat kaki D jatuh di luar segmen BC (sudut tumpul).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada segitiga sama sisi sferis dengan sisi a = 50°, tarik garis tinggi h dari puncak ke titik tengah alas 25°. Maka cos 50° = cos 25° cos h ⇒ cos h = 0,64279 / 0,90631 ≈ 0,70924 ⇒ h ≈ 44,83°. Latihan: verifikasi jawaban contoh 10A memakai identitas atau metode pembanding lain.</p>
+  <p>Pada segitiga sama sisi sferis dengan sisi a = 50°, tarik garis tinggi h dari puncak ke titik tengah alas 25°. Maka cos 50° = cos 25° cos h ⇒ cos h = 0,64279 / 0,90631 ≈ 0,70924 ⇒ h ≈ 44,83°. Latihan: Pada segitiga sama sisi a = 60°, hitung tinggi p dari puncak A ke titik tengah alas (x = 30°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 10A (Menjatuhkan garis tinggi p dari A ke sisi a): segitiga siku-siku/kuadranal Bab 10; oblik umum di Buku 22.</p>
@@ -1542,7 +1542,7 @@
   <p>Melanjutkan Bab 9 (Segitiga Sama Kaki Sferis sebagai Dua Segitiga Siku-Siku) ke 10B (Todhunter, 2025, Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Menjatuhkan garis tinggi p dari A ke sisi a'.</p>
+  <p>Mengasumsikan kaki D selalu membagi sisi a menjadi dua bagian sama panjang pada segitiga yang tidak sama kaki.</p>
 
   </details>
 
@@ -1553,10 +1553,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan kasus bertema 'Menyelesaikan kasus SAS memakai garis tinggi' dengan perhitungan terverifikasi.</p>
+  <p>Menyelesaikan kasus SAS (b, c, A) dengan membelah segitiga memakai garis tinggi h dari B ke sisi b.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menghitung bagian segitiga pertama dari (c, B) lalu mengurangkan dari a untuk memperoleh sisi alas segitiga kedua. Penjelasan memadukan representasi analitis dengan latihan mandiri pembaca.</p>
+  <p>Langkahnya mencari segmen x dan tinggi h dari segitiga siku-siku ABD, lalu menghitung sisa y = |b − x| dan sisi ketiga a.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dari △ABD: tan x = tan c cos B dan sin p = sin c sin B; lalu y = a − x.</p>
@@ -1565,7 +1565,7 @@
   <p>Dari △ACD (kaki y dan p): cos b = cos p cos y dan tan C = tan p / sin y.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Diberikan kasus SAS dengan b = 50°, c = 65°, dan A = 40°. Tarik garis tinggi h dari B ke sisi b sehingga membagi b menjadi x dan y. Dari tan x = tan c cos A = tan 65° cos 40° ≈ 2,14451 × 0,76604 ≈ 1,64278 ⇒ x ≈ 58,67°; maka y = |x − b| = 8,67°. Dari sin h = sin 65° sin 40° ≈ 0,58256 ⇒ h ≈ 35,63°, sehingga cos a = cos h cos y ≈ 0,81278 × 0,98857 ≈ 0,80349 ⇒ a ≈ 36,54°. Latihan: periksa kembali seluruh langkah antara pada contoh 10B menggunakan 4 desimal.</p>
+  <p>Diberikan kasus SAS dengan b = 50°, c = 65°, dan A = 40°. Tarik garis tinggi h dari B ke sisi b sehingga membagi b menjadi x dan y. Dari tan x = tan c cos A = tan 65° cos 40° ≈ 2,14451 × 0,76604 ≈ 1,64278 ⇒ x ≈ 58,67°; maka y = |x − b| = 8,67°. Dari sin h = sin 65° sin 40° ≈ 0,58256 ⇒ h ≈ 35,63°, sehingga cos a = cos h cos y ≈ 0,81278 × 0,98857 ≈ 0,80349 ⇒ a ≈ 36,54°. Latihan: Untuk b = 55°, c = 65°, A = 45°, hitung tinggi h = arcsin(sin 65° sin 45°) dan segmen x = arctan(tan 65° cos 45°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 10B (Menyelesaikan kasus SAS memakai garis tinggi): segitiga siku-siku/kuadranal Bab 10; oblik umum di Buku 22.</p>
@@ -1574,7 +1574,7 @@
   <p>Penghubung 10A ke 10C (Van Brummelen, 2013, Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Menyelesaikan kasus SAS memakai garis tinggi'.</p>
+  <p>Menjumlahkan y = b + x ketika sudut A lancip dan x &lt; b sehingga salah panjang alas segitiga kedua.</p>
 
   </details>
 
@@ -1585,10 +1585,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menguasai 'Menyelesaikan kasus ASA memakai garis tinggi' sesuai cakupan Bab 10 (Pembelahan Segitiga Oblik menjadi Dua Segitiga Siku-Siku).</p>
+  <p>Menyelesaikan kasus ASA (A, B, c) murni memakai garis tinggi p dari A ke sisi a tanpa hukum kosinus oblik.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menghitung garis tinggi p dari (c, B) lalu memanfaatkan sudut komplemen pada puncak A. Uraian menghubungkan definisi baku dengan verifikasi numerik langsung.</p>
+  <p>Dari segitiga siku-siku ABD diperoleh p dan θ_1, kemudian θ_2 = A − θ_1 memberi akses langsung ke segmen a_2 pada segitiga siku-siku kedua.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cot θ_1 = cos c tan B, lalu θ_2 = A − θ_1.</p>
@@ -1597,7 +1597,7 @@
   <p>Selesaikan segitiga kedua dari (p, θ_2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk kasus ASA dengan A = 45°, B = 60°, dan c = 50°, penyelesaian melalui hukum kosinus sudut atau pembelahan garis tinggi menghasilkan cos C = −cos 45° cos 60° + sin 45° sin 60° cos 50° ≈ 0,04007 ⇒ C ≈ 87,70°. Dengan hukum sinus diperoleh a ≈ 32,83° dan b ≈ 41,60°, dengan ketiga rasio sinus identik: sin a/sin A = sin b/sin B = sin c/sin C ≈ 0,76666. Latihan: verifikasi jawaban contoh 10C memakai identitas atau metode pembanding lain.</p>
+  <p>Untuk kasus ASA (A = 45°, B = 60°, c = 50°), tarik garis tinggi p dari A ke sisi BC: sin p = sin 50° sin 60° ≈ 0,66341 ⇒ p ≈ 41,56°; cot θ_1 = cos 50° tan 60° ≈ 1,11334 ⇒ θ_1 ≈ 41,93°; tan a_1 = tan 50° cos 60° ≈ 0,59588 ⇒ a_1 ≈ 30,79°. Maka θ_2 = A − θ_1 = 45° − 41,93° = 3,07°, sehingga tan a_2 = sin p tan θ_2 ≈ 0,66341 × 0,05363 ≈ 0,03558 ⇒ a_2 ≈ 2,04°, dan diperoleh sisi total a = a_1 + a_2 = 30,79° + 2,04° = 32,83°. Latihan: Dengan data segitiga hasil 10C (p ≈ 41,56°, θ_2 ≈ 3,07°), hitung sudut C menggunakan cos C = cos θ_2 sin p' atau cos C = cos a_2 sin θ_2 (cek C ≈ 87,70°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 10C (Menyelesaikan kasus ASA memakai garis tinggi): segitiga siku-siku/kuadranal Bab 10; oblik umum di Buku 22.</p>
@@ -1606,7 +1606,7 @@
   <p>Penghubung 10B ke 10D (Todhunter, 2025, Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Menyelesaikan kasus ASA memakai garis tinggi'.</p>
+  <p>Melompat ke hukum kosinus sudut Buku 22 alih-alih memakai θ_2 = A − θ_1 pada pembelahan garis tinggi Napier.</p>
 
   </details>
 
@@ -1617,10 +1617,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab 10D: menurunkan konsep 'Menghindari kesalahan tanda saat D di luar segmen BC' secara runtut dan tepat.</p>
+  <p>Menghindari kesalahan tanda saat kaki garis tinggi D jatuh di luar segmen BC akibat adanya sudut tumpul.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan kriteria kuadran B dan C untuk mengetahui apakah D jatuh di dalam segmen BC atau di perpanjangannya. Pokok bahasan dilengkapi pengecekan konsistensi hasil terhadap kasus acuan.</p>
+  <p>Bila B tumpul, sudut luar B' = 180° − B membentuk segitiga siku-siku ABD di luar segmen BC sehingga berlaku a = y − x (bukan y + x).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika B dan C sekuadran, kaki garis tinggi D berada di dalam segmen BC.</p>
@@ -1629,7 +1629,7 @@
   <p>Bila B dan C berbeda kuadran, D berada di luar sehingga y = a + x (bukan |a − x|).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ambil segitiga oblik dengan sudut tumpul B = 110°, C = 40°, dan sisi a = 50° (di antara B dan C). Kaki garis tinggi D dari A jatuh di luar segmen BC di sisi perpanjangan B dengan jarak x dari B (sehingga CD = y = a + x). Dalam segitiga siku-siku ABD bersudut luar B' = 180° − 110° = 70° dan misalnya c = 45°, diperoleh tan x = tan 45° cos 70° ≈ 0,34202 ⇒ x ≈ 18,88°, sehingga y = 50° + 18,88° = 68,88°. Latihan: periksa kembali seluruh langkah antara pada contoh 10D menggunakan 4 desimal.</p>
+  <p>Ambil segitiga sferis valid dengan B = 110°, C = 40°, dan c = 35° (cek Hukum Sinus: sin b = sin 110° sin 35° / sin 40° ≈ 0,83851 ⇒ b ≈ 56,98°). Kaki garis tinggi D dari A jatuh di luar segmen BC di sisi perpanjangan B dengan sudut luar B' = 180° − 110° = 70°. Dari ABD: tan x = tan 35° cos 70° ≈ 0,23948 ⇒ x ≈ 13,47° dan sin h = sin 35° sin 70° ≈ 0,53899 ⇒ h ≈ 32,61°. Dari ACD: tan y = tan h / tan 40° ≈ 0,76246 ⇒ y ≈ 37,33°. Karena D di luar BC, panjang sisi a = y − x = 37,33° − 13,47° = 23,86°. Latihan: Tentukan panjang segmen y dan nilai sisi a jika B = 115°, C = 35°, dan c = 30° dengan metode yang sama.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 10D (Menghindari kesalahan tanda saat D di luar segmen BC): segitiga siku-siku/kuadranal Bab 10; oblik umum di Buku 22.</p>
@@ -1638,7 +1638,7 @@
   <p>Penghubung 10C ke 10E (Todhunter, 2025, Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Menghindari kesalahan tanda saat D di luar segmen BC'.</p>
+  <p>Menjumlahkan x + y tanpa menyadari sudut tumpul B membuat titik D berada di luar segmen BC.</p>
 
   </details>
 
@@ -1649,10 +1649,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan keterkaitan 'Alasan peralihan ke hukum oblik di Buku 22' dan memeriksa validitas hasilnya.</p>
+  <p>Menjelaskan alasan praktis mengapa pembelahan garis tinggi ditinggalkan demi hukum sinus/kosinus oblik di Buku 22.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan keterbatasan metode garis tinggi (perlu dua tahap dan cek posisi D) sehingga buku berikutnya memperkenalkan hukum kosinus dan sinus oblik. Inti materi dirangkai agar langsung siap digunakan pada subbab berikutnya.</p>
+  <p>Untuk segitiga oblik murni (tanpa sudut siku), garis tinggi menuntut dua tahap penyelesaian dan pelacakan tanda luar/dalam yang rawan salah.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bandingkan 6 langkah Napier ganda dengan 1 baris hukum kosinus.</p>
@@ -1661,7 +1661,7 @@
   <p>Gunakan Napier untuk siku-siku/kuadranal dan hukum oblik untuk segitiga umum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menyelesaikan segitiga oblik (a = 35°, b = 52°, C = 90° hanya berlaku bila ada sudut siku) membutuhkan pembelahan garis tinggi: dari cos c = cos 35° cos 52° ≈ 0,50432 ⇒ c ≈ 59,71°, sin h = sin 35° sin 52° / sin 59,71° ≈ 0,52302 ⇒ h ≈ 31,54°, lalu cos p = cos 35° / cos 31,54° ≈ 0,96117 ⇒ p ≈ 16,02° dan q = 59,71° − 16,02° = 43,69°. Latihan: verifikasi jawaban contoh 10E memakai identitas atau metode pembanding lain.</p>
+  <p>Bandingkan penyelesaian segitiga oblik murni (a = 35°, b = 52°, C = 70°): metode garis tinggi memerlukan 5 langkah bertahap (mencari h, x, y = |b − x|, menguji tanda tumpul, lalu menghitung c), sedangkan Hukum Kosinus sisi di Buku 22 menyelesaikannya dalam 1 baris: cos c = cos 35° cos 52° + sin 35° sin 52° cos 70° ≈ 0,65257 ⇒ c ≈ 49,26°. Latihan: Sebutkan dua kasus input segitiga oblik (dari SSS, AAA, SAS, ASA, SSA, AAS) yang paling merepotkan jika dipaksa memakai garis tinggi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 10E (Alasan peralihan ke hukum oblik di Buku 22): segitiga siku-siku/kuadranal Bab 10; oblik umum di Buku 22.</p>
@@ -1670,7 +1670,7 @@
   <p>Penutup Bab 10 menuju Bab 11 (Bukti Geometris Aturan Napier di Ruang R³) (Van Brummelen, 2013, Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Alasan peralihan ke hukum oblik di Buku 22'.</p>
+  <p>Menganggap segitiga dengan C = 90° sebagai segitiga oblik padahal sudut siku langsung mengizinkan 1 langkah Napier.</p>
 
   </details>
 
@@ -1688,10 +1688,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Keterampilan utama: menerapkan prosedur 'Konstruksi segitiga siku-siku ruang (O–P–Q–R)' secara konsisten pada contoh 11A.</p>
+  <p>Membangun konstruksi geometri tiga dimensi O–P–Q–R di ruang R³ untuk membuktikan aturan Napier secara elementer.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menurunkan rumus cos c = cos a cos b dan sin a = sin c sin A dari dua segitiga siku-siku datar yang ditumpuk di R³. Penekanan utama ada pada ketepatan konsep dan keterkaitan antar-langkah.</p>
+  <p>Tiga titik di sinar OK, OL, OM membentuk dua bidang siku sehingga menghasilkan empat segitiga siku-siku datar yang saling berbagi sisi.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tarik garis tegak lurus dari B ke bidang OAC (kaki Q) dan dari Q ke garis OA (kaki P).</p>
@@ -1700,7 +1700,7 @@
   <p>Gunakan trigonometri siku-siku datar pada △OQB, △OPQ, dan △OPB.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada bola satuan: OQ = cos a, QP = cos a sin b, QB = sin a, OP = cos a cos b = cos c!. Latihan: uji satu nilai batas yang sah pada rumus 11A dan tafsirkan maknanya.</p>
+  <p>Pada bola satuan: OQ = cos a, QP = cos a sin b, QB = sin a, OP = cos a cos b = cos c!. Latihan: Jika panjang jari-jari OA = 1 dan sudut pusat b = 45°, tentukan panjang proyeksi OB = cos b dan PB = sin b pada konstruksi R³.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 11A (Konstruksi segitiga siku-siku ruang (O–P–Q–R)): segitiga siku-siku/kuadranal Bab 11; oblik umum di Buku 22.</p>
@@ -1709,7 +1709,7 @@
   <p>Melanjutkan Bab 10 (Pembelahan Segitiga Oblik menjadi Dua Segitiga Siku-Siku) ke 11B (Van Brummelen, 2013, Bab 6).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Konstruksi segitiga siku-siku ruang (O–P–Q–R)'.</p>
+  <p>Menggambar garis tegak lurus ke dua sinar berbeda secara tidak konsisten sehingga segitiga PQR tidak siku di Q.</p>
 
   </details>
 
@@ -1720,10 +1720,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menjelaskan prinsip 'Penurunan sin a = sin c sin A dan tan a = sin b tan A' serta memverifikasinya pada contoh 11B.</p>
+  <p>Menurunkan identitas sin a = sin c sin A dan tan a = sin b tan A langsung dari rasio sisi konstruksi O–P–Q–R.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membaca langsung sinus dan tangen sudut ∠BPQ = A dari segitiga datar △BPQ. Alur materi bergerak dari perumusan teori ke contoh terhitung 11B.</p>
+  <p>Pembagian dua panjang tegak lurus pada segitiga datar dalam ruang R³ langsung memperlihatkan faktor sin c dan sin b.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>BP = sin c ⇒ sin A = QB/BP = sin a/sin c; tan A = QB/QP = sin a/(cos a sin b) = tan a/sin b!</p>
@@ -1732,7 +1732,7 @@
   <p>Satu gambar 3D membuktikan tiga rumus Napier sekaligus!.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk segitiga siku-siku sferis dengan a = 40° dan b = 50°, luas dihitung melalui lebihan sferis E = A + B − 90°. Dari tan A = tan a / sin b ≈ 0,83910 / 0,76604 ≈ 1,09537 ⇒ A ≈ 47,61°, dan tan B = tan b / sin a ≈ 1,19175 / 0,64279 ≈ 1,85403 ⇒ B ≈ 61,66°. Jadi E = 47,61° + 61,66° − 90° = 19,27° (≈ 0,3363 sr). Latihan: selesaikan ulang soal 'Penurunan sin a = sin c sin A dan tan a = sin b tan A' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Untuk segitiga siku-siku sferis dengan a = 40° dan b = 50°, luas dihitung melalui lebihan sferis E = A + B − 90°. Dari tan A = tan a / sin b ≈ 0,83910 / 0,76604 ≈ 1,09537 ⇒ A ≈ 47,61°, dan tan B = tan b / sin a ≈ 1,19175 / 0,64279 ≈ 1,85403 ⇒ B ≈ 61,66°. Jadi E = 47,61° + 61,66° − 90° = 19,27° (≈ 0,3363 sr). Latihan: Gunakan definisi PQ/OP dan PR/OP pada konstruksi R³ untuk memverifikasi identitas cos c = cos a cos b.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 11B (Penurunan sin a = sin c sin A dan tan a = sin b tan A): segitiga siku-siku/kuadranal Bab 11; oblik umum di Buku 22.</p>
@@ -1741,7 +1741,7 @@
   <p>Penghubung 11A ke 11C (Van Brummelen, 2013, Bab 6).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Penurunan sin a = sin c sin A dan tan a = sin b tan A'.</p>
+  <p>Tertukar penyebut OP dengan OR saat menyusun rasio sinus dan tangen dalam ruang tiga dimensi.</p>
 
   </details>
 
@@ -1752,10 +1752,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan kasus bertema 'Penurunan sisanya dengan substitusi aljabar' dengan perhitungan terverifikasi.</p>
+  <p>Menurunkan delapan identitas Napier sisanya melalui substitusi aljabar dan identitas trigonometri dasar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menurunkan 6 identitas Napier sisanya dari 4 identitas geometris utama menggunakan identitas Pythagoras sin²x + cos²x = 1. Penjelasan memadukan representasi analitis dengan latihan mandiri pembaca.</p>
+  <p>Dari dua rumus dasar plus Pythagoras sferis, pembagian cos/sin secara berurutan menghasilkan seluruh identitas adjacent dan opposite.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Eliminasi a, b, atau c antar pasangan rumus.</p>
@@ -1764,7 +1764,7 @@
   <p>Contoh: dari cos c = cos a cos b dan cos A = tan b cot c, turunkan cos c = cot A cot B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Verifikasi identitas cos c = cot A cot B untuk a = 40°, b = 50° (A ≈ 47,61°, B ≈ 61,66°, dan c eksak dari cos c = cos 40° cos 50° ≈ 0,49240 ⇒ c ≈ 60,50°). Ruas kiri: cos 60,50° ≈ 0,49240. Ruas kanan: cot A cot B = (sin b cos a / sin a)(sin a cos b / sin b) = cos a cos b ≈ 0,76604 × 0,64279 ≈ 0,49240 (cocok eksak). Latihan: uji satu nilai batas yang sah pada rumus 11C dan tafsirkan maknanya.</p>
+  <p>Verifikasi identitas cos c = cot A cot B untuk a = 40°, b = 50° (A ≈ 47,61°, B ≈ 61,66°, dan c eksak dari cos c = cos 40° cos 50° ≈ 0,49240 ⇒ c ≈ 60,50°). Ruas kiri: cos 60,50° ≈ 0,49240. Ruas kanan: cot A cot B = (sin b cos a / sin a)(sin a cos b / sin b) = cos a cos b ≈ 0,76604 × 0,64279 ≈ 0,49240 (cocok eksak). Latihan: Buktikan cos c = cot A cot B dengan mengalikan rumus cot A dan cot B dari identitas tan A = tan a / sin b.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 11C (Penurunan sisanya dengan substitusi aljabar): segitiga siku-siku/kuadranal Bab 11; oblik umum di Buku 22.</p>
@@ -1773,7 +1773,7 @@
   <p>Penghubung 11B ke 11D (Todhunter, 2025, Bab 6).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Penurunan sisanya dengan substitusi aljabar'.</p>
+  <p>Menggunakan nilai pembulatan angka sebagai pengganti penyederhanaan aljabar simbolik pada bukti identitas.</p>
 
   </details>
 
@@ -1784,10 +1784,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menguasai 'Bukti simetri lingkaran Napier via rotasi segitiga kutub (trihedral)' sesuai cakupan Bab 11 (Bukti Geometris Aturan Napier di Ruang R³).</p>
+  <p>Membuktikan simetri lingkaran Napier menggunakan rotasi siklis rantai pentagramma mirificum (segitiga trihedral).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan bukti klasik Gauss/Napier mengapa susunan lima bagian siklis [a, b, co-A, co-c, co-B] tetap valid ketika digeser melingkar. Uraian menghubungkan definisi baku dengan verifikasi numerik langsung.</p>
+  <p>Perpanjangan lima busur pembentuk segitiga siku-siku mengaitkan lima segitiga siku-siku yang saling bertukar 5 bagian secara siklis.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Terdapat satu rantai pentagrama sferis (pentagramma mirificum Gauss) dari 5 segitiga siku-siku yang saling bertetangga!</p>
@@ -1796,7 +1796,7 @@
   <p>Memperpanjang sisi-sisi segitiga siku-siku membentuk bintang lima yang menggeser kelima bagian secara siklis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada pentagramma mirificum, deret siklis 5 bagian Napier [a, b, co-A, co-c, co-B] bergeser ke segitiga tetangga menjadi [co-B, a, b, co-A, co-c] (atau urutan rotasi ekivalen). Sebagai uji numerik pada (a = 40°, b = 50°, c ≈ 60,50°, A ≈ 47,61°, B ≈ 61,66°), identitas cos c = cos a cos b menjadi sin(co-c) = cos a cos b ≈ 0,49240, sedangkan geseran ke segitiga tetangga tetap mempertahankan relasi sin(tengah) = cos(dua berhadapan) = 0,49240. Latihan: selesaikan ulang soal 'Bukti simetri lingkaran Napier via rotasi segitiga kutub (trihedral)' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Pada pentagramma mirificum, deret siklis 5 bagian Napier [a, b, co-A, co-c, co-B] bergeser ke segitiga tetangga menjadi [co-B, a, b, co-A, co-c] (atau urutan rotasi ekivalen). Sebagai uji numerik pada (a = 40°, b = 50°, c ≈ 60,50°, A ≈ 47,61°, B ≈ 61,66°), identitas cos c = cos a cos b menjadi sin(co-c) = cos a cos b ≈ 0,49240, sedangkan geseran ke segitiga tetangga tetap mempertahankan relasi sin(tengah) = cos(dua berhadapan) = 0,49240. Latihan: Jika segitiga pertama memiliki deret [a, b, co-A, co-c, co-B], tuliskan satu pergeseran siklis menuju segitiga tetangga.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 11D (Bukti simetri lingkaran Napier via rotasi segitiga kutub (trihedral)): segitiga siku-siku/kuadranal Bab 11; oblik umum di Buku 22.</p>
@@ -1805,7 +1805,7 @@
   <p>Penghubung 11C ke 11E (Van Brummelen, 2013, Bab 6).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Bukti simetri lingkaran Napier via rotasi segitiga kutub (trihedral)'.</p>
+  <p>Mengira rotasi pentagramma mirificum mengubah nilai luas alih-alih mempertahankan kesepuluh relasi Napier.</p>
 
   </details>
 
@@ -1816,10 +1816,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab 11E: menurunkan konsep 'Latihan derivasi aljabar dua identitas dari rumus dasar' secara runtut dan tepat.</p>
+  <p>Melatih derivasi aljabar mandiri untuk dua identitas Napier dari tiga rumus dasar segitiga siku-siku sferis.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menurunkan cos A = cos a sin B dari kombinasi rumus dasar Bab 11A–B. Pokok bahasan dilengkapi pengecekan konsistensi hasil terhadap kasus acuan.</p>
+  <p>Pembuktian langsung mengasah kepekaan terhadap hubungan antara sin, cos, tan, dan cot tanpa bergantung hafalan roda.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Gunakan sin B = sin b / sin c dan cos A = tan b cot c.</p>
@@ -1828,7 +1828,7 @@
   <p>Sederhanakan cos c = cos a cos b ke dalam bentuk yang hanya memuat A, a, dan B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>cos A = (sin b / cos b)(cos c / sin c) = (sin b / cos b)(cos a cos b / sin c) = cos a (sin b / sin c) = cos a sin B!. Latihan: uji satu nilai batas yang sah pada rumus 11E dan tafsirkan maknanya.</p>
+  <p>cos A = (sin b / cos b)(cos c / sin c) = (sin b / cos b)(cos a cos b / sin c) = cos a (sin b / sin c) = cos a sin B!. Latihan: Turunkan rumus cos A = cos a sin B dari kombinasi cos c = cos a cos b dan sin b = sin c sin B.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 11E (Latihan derivasi aljabar dua identitas dari rumus dasar): segitiga siku-siku/kuadranal Bab 11; oblik umum di Buku 22.</p>
@@ -1837,7 +1837,7 @@
   <p>Penutup Bab 11 menuju Bab 12 (Batas Akurasi Numerik dan Stabilitas Rumus Napier) (Todhunter, 2025, Bab 6).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Latihan derivasi aljabar dua identitas dari rumus dasar'.</p>
+  <p>Melakukan substitusi melingkar yang kembali ke pernyataan awal tanpa mengeliminasi sisi c dan b.</p>
 
   </details>
 
@@ -1855,10 +1855,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus penguasaan: membedakan aspek inti 'Kepekaan arccos dekat 0° dan arcsin dekat 90°' dari konsep terkait di Bab 12.</p>
+  <p>Mengenali kepekaan galat pembulatan fungsi arccos di dekat 0° dan 180° serta arcsin di dekat 90°.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan mengapa cos x ≈ 1 − x²/2 kehilangan presisi saat x sangat kecil dan sin x ≈ 1 kehilangan presisi dekat 90°. Kajian mempertegas perbedaan kasus khusus dan kasus umum pada Bab 12.</p>
+  <p>Di sekitar 0°, perubahan sudut 1° hanya mengubah cos sebesar ~0,00015 sehingga galat kecil pada argumen diperbesar drastis saat invers.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Galat d(arccos y) ≈ −dy / √(1 − y²) meledak saat y → ±1.</p>
@@ -1867,7 +1867,7 @@
   <p>Gunakan tan atau formula setengah sudut ketika nilai sudut mendekati 0° atau 90°.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk c = 0,1°, cos c = 0,9999985 hanya membedakan 2 digit terakhir pada kalkulator 6 digit, sedangkan tan c = 0,0017453 menjaga seluruh 5 digit!. Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Kepekaan arccos dekat 0° dan arcsin dekat 90°'.</p>
+  <p>Untuk c = 0,1°, cos c = 0,9999985 hanya membedakan 2 digit terakhir pada kalkulator 6 digit, sedangkan tan c = 0,0017453 menjaga seluruh 5 digit!. Latihan: Bandingkan selisih sudut yang dihasilkan jika cos x berubah dari 0,9998 ke 0,9999 dibandingkan dari 0,5000 ke 0,5001.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 12A (Kepekaan arccos dekat 0° dan arcsin dekat 90°): segitiga siku-siku/kuadranal Bab 12; oblik umum di Buku 22.</p>
@@ -1876,7 +1876,7 @@
   <p>Melanjutkan Bab 11 (Bukti Geometris Aturan Napier di Ruang R³) ke 12B (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Kepekaan arccos dekat 0° dan arcsin dekat 90°'.</p>
+  <p>Menyimpulkan 3 angka desimal pada nilai cosinus sudah cukup akurat untuk memperoleh sudut kecil di bawah 5°.</p>
 
   </details>
 
@@ -1887,10 +1887,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Keterampilan utama: menerapkan prosedur 'Mengutamakan rumus tan/cot atas sin dan cos' secara konsisten pada contoh 12B.</p>
+  <p>Memprioritaskan rumus tan/cot dibandingkan sin/cos agar akurasi angka berarti terjaga di seluruh rentang sudut.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan cara memilih satu dari tiga rumus Napier yang tersedia agar stabil secara numerik. Penekanan utama ada pada ketepatan konsep dan keterkaitan antar-langkah.</p>
+  <p>Fungsi tangen berubah lebih tajam di sekitar 0°–45° dan sekaligus membedakan kuadran secara jelas lewat tanda positif/negatif.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos → buruk dekat 0°/180°; sin → buruk dekat 90° + ambigu; tan → selalu stabil dan 1-ke-1!</p>
@@ -1899,7 +1899,7 @@
   <p>Pilih selalu rumus tangen/kotangen bila semua datanya tersedia.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan pada sudut kecil a = 0,05 rad, b = 0,04 rad: rumus cos c = cos a cos b ≈ 0,99795 hanya peka di desimal keempat, sedangkan rumus tan B = tan b / sin a ≈ 0,04002 / 0,04998 ≈ 0,80072 mempertahankan 5 angka berarti penuh. Latihan: buat satu contoh sederhana bertema 'Mengutamakan rumus tan/cot atas sin dan cos' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Bandingkan pada sudut kecil a = 0,05 rad, b = 0,04 rad: rumus cos c = cos a cos b ≈ 0,99795 hanya peka di desimal keempat, sedangkan rumus tan B = tan b / sin a ≈ 0,04002 / 0,04998 ≈ 0,80072 mempertahankan 5 angka berarti penuh. Latihan: Untuk a = 0,02 rad dan b = 0,03 rad, hitung sudut A menggunakan tan A = tan a / sin b dan bandingkan kepekaannya terhadap cos A.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 12B (Mengutamakan rumus tan/cot atas sin dan cos): segitiga siku-siku/kuadranal Bab 12; oblik umum di Buku 22.</p>
@@ -1908,7 +1908,7 @@
   <p>Penghubung 12A ke 12C (Smart &amp; Green, 1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Mengutamakan rumus tan/cot atas sin dan cos'.</p>
+  <p>Menggunakan arccos pada sudut &lt; 2° ketika rumus arctan sudah tersedia langsung dari pasangan kaki (a, b).</p>
 
   </details>
 
@@ -1919,19 +1919,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menjelaskan prinsip 'Pengecekan residu (self-check) memakai rumus keempat' serta memverifikasinya pada contoh 12C.</p>
+  <p>Menjalankan uji residu (self-check) memakai identitas keempat yang tidak digunakan dalam perhitungan utama.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menganalisis kebiasaan profesional menyisakan satu rumus Napier yang belum dipakai sebagai verifikasi akhir. Alur materi bergerak dari perumusan teori ke contoh terhitung 12C.</p>
+  <p>Selisih antara ruas kiri dan ruas kanan identitas keempat (mis. cos c vs cot A cot B) langsung mendeteksi salah tekan atau salah kuadran.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Uji identitas cos c = cot A cot B atau sin a / sin A = sin b / sin B.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika selisih residu > 0,01°, ulangi pemeriksaan kuadran atau pembulatan antara.</p>
+  <p>Jika selisih residu &gt; 0,01°, ulangi pemeriksaan kuadran atau pembulatan antara.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila dihitung a = 30°, b = 45°, c = 52,24°, A = 39,23°, B = 63,43°: cek sin a/sin A = 0,7906 ≈ sin b/sin B = 0,7906 ≈ sin c = 0,7906!. Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Pengecekan residu (self-check) memakai rumus keempat'.</p>
+  <p>Bila dihitung a = 30°, b = 45°, c = 52,24°, A = 39,23°, B = 63,43°: cek sin a/sin A = 0,7906 ≈ sin b/sin B = 0,7906 ≈ sin c = 0,7906!. Latihan: Uji residu cos c − cot A cot B pada hasil (a = 30°, b = 60°, c = 64,34°, A = 33,69°, B = 73,90°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 12C (Pengecekan residu (self-check) memakai rumus keempat): segitiga siku-siku/kuadranal Bab 12; oblik umum di Buku 22.</p>
@@ -1940,7 +1940,7 @@
   <p>Penghubung 12B ke 12D (Smart &amp; Green, 1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Pengecekan residu (self-check) memakai rumus keempat'.</p>
+  <p>Memakai kembali rumus yang sama persis untuk memeriksa hasil sehingga kesalahan awal tidak pernah terdeteksi.</p>
 
   </details>
 
@@ -1951,10 +1951,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan kasus bertema 'Pembulatan antara dan akumulasi galat' dengan perhitungan terverifikasi.</p>
+  <p>Mengendalikan akumulasi galat pembulatan antara dengan menyimpan minimal 5–6 angka berarti sebelum tahap akhir.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan berapa banyak angka penting harus disimpan saat memakai kalkulator untuk masalah dua tahap. Penjelasan memadukan representasi analitis dengan latihan mandiri pembaca.</p>
+  <p>Pembulatan dini ke 1 desimal pada langkah antara dapat menggeser hasil sudut akhir sebesar lebih dari 0,5°.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Simpan minimal 6 angka di belakang koma di langkah antara untuk hasil akurat 0,01°.</p>
@@ -1963,7 +1963,7 @@
   <p>Jangan membulatkan cos c ke 2 desimal sebelum menerapkan arccos.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Membulatkan cos 30° = 0,866 menjadi 0,87 menggeser sudut sebesar 0,5°!. Latihan: buat satu contoh sederhana bertema 'Pembulatan antara dan akumulasi galat' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Membulatkan cos 30° = 0,866 menjadi 0,87 menggeser sudut sebesar 0,5°!. Latihan: Bandingkan hasil A dari tan A = tan 42° / sin 55° jika sin 55° dibulatkan ke 0,8 vs disimpan 0,81915.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 12D (Pembulatan antara dan akumulasi galat): segitiga siku-siku/kuadranal Bab 12; oblik umum di Buku 22.</p>
@@ -1972,7 +1972,7 @@
   <p>Penghubung 12C ke 12E (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Pembulatan antara dan akumulasi galat'.</p>
+  <p>Membulatkan setiap hasil trigonometri antara ke dua angka desimal saat menyelesaikan dua segitiga berurutan.</p>
 
   </details>
 
@@ -1983,10 +1983,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menguasai 'Latihan membandingkan stabilitas dua rumus pada a = 1°, b = 1°' sesuai cakupan Bab 12 (Batas Akurasi Numerik dan Stabilitas Rumus Napier).</p>
+  <p>Membandingkan stabilitas numerik dua rumus Napier berbeda pada segitiga sangat kecil (a = 1°, b = 1°).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menghitung hipotenusa c untuk a = 1°, b = 1° dengan cos c = cos a cos b vs aproksimasi datar √2°. Uraian menghubungkan definisi baku dengan verifikasi numerik langsung.</p>
+  <p>Pada skala 1°, cos c = cos 1° cos 1° kehilangan banyak digit berarti, sedangkan tan A = tan 1° / sin 1° tetap akurat hingga 5 desimal.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos 1° ≈ 0,9998477 ⇒ cos² 1° ≈ 0,9996954 ⇒ c ≈ 1,4142°.</p>
@@ -1995,7 +1995,7 @@
   <p>Bandingkan akurasi bila cos 1° dibulatkan ke 0,9998 (galat besar!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada 4 digit (0,9998), cos² = 0,999600 ⇒ arccos = 1,62° (galat 14%!). Ini membuktikan pentingnya ketelitian numerik. Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Latihan membandingkan stabilitas dua rumus pada a = 1°, b = 1°'.</p>
+  <p>Pada 4 digit (0,9998), cos² = 0,999600 ⇒ arccos = 1,62° (galat 14%!). Ini membuktikan pentingnya ketelitian numerik. Latihan: Hitung c dan A untuk a = 1°, b = 1° (C = 90°) lalu bandingkan dengan nilai Pythagoras datar √2 ≈ 1,4142° dan 45°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 12E (Latihan membandingkan stabilitas dua rumus pada a = 1°, b = 1°): segitiga siku-siku/kuadranal Bab 12; oblik umum di Buku 22.</p>
@@ -2004,7 +2004,7 @@
   <p>Penutup Bab 12 menuju Bab 13 (Aplikasi Awal: Waktu Matahari Terbit dan Sudut Azimut) (Van Brummelen, 2013, Bab 6).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Latihan membandingkan stabilitas dua rumus pada a = 1°, b = 1°'.</p>
+  <p>Mengabaikan kehilangan angka penting akibat pembulatan cos 1° ≈ 0,99985 pada kalkulator berpresisi rendah.</p>
 
   </details>
 
@@ -2022,10 +2022,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi Bab 13A: memahami dan menerapkan 'Segitiga kutub–zenit–matahari saat terbit (z = 90°)'.</p>
+  <p>Memodelkan saat matahari terbit (z = 90°) sebagai segitiga kutub–zenit–matahari yang bersifat kuadranal.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan bahwa saat matahari tepat di ufuk, jarak zenit z = 90° membentuk segitiga kuadranal yang langsung dapat diselesaikan dengan Bab 8!. Pembahasan menyoroti syarat berlakunya rumus dan interpretasi geometrisnya.</p>
+  <p>Sisi PZ = 90° − φ (kolatitude), PS = 90° − δ (jarak kutub utara matahari), dan ZS = 90° (zenit saat ufuk).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sisi: PZ = 90° − φ (kolatitude), PS = 90° − δ (kodeklinasi), ZS = 90° (kuadranal!).</p>
@@ -2034,7 +2034,7 @@
   <p>Ubah ke segitiga kutub atau pakai cos H = −tan φ tan δ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Di lintang φ = 45°U saat solstis musim panas (δ = +23,44°): cos H = −tan 45° tan 23,44° = −0,4336 ⇒ H ≈ 115,7° (siang ≈ 15,4 jam!). Latihan: periksa kembali seluruh langkah antara pada contoh 13A menggunakan 4 desimal.</p>
+  <p>Di lintang φ = 45°U saat solstis musim panas (δ = +23,44°): cos H = −tan 45° tan 23,44° = −0,4336 ⇒ H ≈ 115,7° (siang ≈ 15,4 jam!). Latihan: Tuliskan panjang ketiga sisi segitiga PZS untuk pengamat di lintang φ = 30°U saat ekuinoks (δ = 0°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 13A (Segitiga kutub–zenit–matahari saat terbit (z = 90°)): segitiga siku-siku/kuadranal Bab 13; oblik umum di Buku 22.</p>
@@ -2043,7 +2043,7 @@
   <p>Melanjutkan Bab 12 (Batas Akurasi Numerik dan Stabilitas Rumus Napier) ke 13B (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Segitiga kutub–zenit–matahari saat terbit (z = 90°)'.</p>
+  <p>Memakai z = 0° alih-alih z = 90° untuk posisi matahari tepat di garis ufuk saat terbit atau terbenam.</p>
 
   </details>
 
@@ -2054,19 +2054,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus penguasaan: membedakan aspek inti 'Lama siang di khatulistiwa dan lintang kutub' dari konsep terkait di Bab 13.</p>
+  <p>Menghitung lama siang di berbagai lintang menggunakan rumus sudut jam terbit cos H_0 = −tan φ tan δ.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Memeriksa kasus ekstrem φ = 0° (siang selalu 12 jam) dan |φ + δ| ≥ 90° (matahari tengah malam). Kajian mempertegas perbedaan kasus khusus dan kasus umum pada Bab 13.</p>
+  <p>Di khatulistiwa (φ = 0°), cos H_0 = 0 sehingga H_0 = 90° (lama siang tepat 12 jam sepanjang tahun); saat |tan φ tan δ| ≥ 1, terjadi siang/malam kutub.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>φ = 0° ⇒ cos H = 0 ⇒ H = 90° (6 jam pagi ke 6 jam sore = 12 jam).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tafsirkan |tan φ tan δ| > 1 sebagai ketiadaan terbit atau terbenam.</p>
+  <p>Tafsirkan |tan φ tan δ| &gt; 1 sebagai ketiadaan terbit atau terbenam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada φ = 66,56°U (Lingkaran Arktik) saat δ = +23,44°, cos H = −1 ⇒ H = 180° (siang 24 jam penuh!). Latihan: verifikasi jawaban contoh 13B memakai identitas atau metode pembanding lain.</p>
+  <p>Pada φ = 66,56°U (Lingkaran Arktik) saat δ = +23,44°, cos H = −1 ⇒ H = 180° (siang 24 jam penuh!). Latihan: Hitung sudut jam terbit H_0 dan perkiraan lama siang di lintang φ = 45°U saat solstis musim panas (δ = +23,44°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 13B (Lama siang di khatulistiwa dan lintang kutub): segitiga siku-siku/kuadranal Bab 13; oblik umum di Buku 22.</p>
@@ -2075,7 +2075,7 @@
   <p>Penghubung 13A ke 13C (Smart &amp; Green, 1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Lama siang di khatulistiwa dan lintang kutub'.</p>
+  <p>Lupa mengalikan H_0 dengan 2 (setengah siang menjadi siang penuh) dan membagi dengan 15°/jam saat mengonversi ke jam.</p>
 
   </details>
 
@@ -2086,10 +2086,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Keterampilan utama: menerapkan prosedur 'Arah azimut terbit matahari (amplitudo)' secara konsisten pada contoh 13C.</p>
+  <p>Menghitung arah azimut terbit matahari (amplitudo) memakai hubungan siku-siku cos A = sin δ / cos φ.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menghitung sudut A (azimut) saat matahari tepat menyentuh ufuk memakai sin(90° − A) = sin δ / cos φ. Penekanan utama ada pada ketepatan konsep dan keterkaitan antar-langkah.</p>
+  <p>Saat δ = 0° (ekuinoks), cos A = 0 sehingga matahari terbit tepat di timur (A = 90°); saat δ &gt; 0, arah terbit bergeser ke utara timur.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos A = sin δ / cos φ (A diukur dari utara).</p>
@@ -2098,7 +2098,7 @@
   <p>Saat ekuinoks (δ = 0°), cos A = 0 ⇒ A = 90° (terbit tepat di timur!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Di Banda Aceh (φ = 5,55°U) saat δ = +23,44°: cos A = sin 23,44° / cos 5,55° ≈ 0,3997 ⇒ A ≈ 66,4° (23,6° utara dari timur). Latihan: periksa kembali seluruh langkah antara pada contoh 13C menggunakan 4 desimal.</p>
+  <p>Di Banda Aceh (φ = 5,55°U) saat δ = +23,44°: cos A = sin 23,44° / cos 5,55° ≈ 0,3997 ⇒ A ≈ 66,4° (23,6° utara dari timur). Latihan: Hitung sudut azimut terbit A (dari utara) di lintang φ = 6°S (Jakarta) saat solstis δ = +23,44°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 13C (Arah azimut terbit matahari (amplitudo)): segitiga siku-siku/kuadranal Bab 13; oblik umum di Buku 22.</p>
@@ -2107,7 +2107,7 @@
   <p>Penghubung 13B ke 13D (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Arah azimut terbit matahari (amplitudo)'.</p>
+  <p>Menukar sin δ dan cos δ pada rumus amplitudo sehingga mengira matahari selalu terbit tepat di timur pada musim panas.</p>
 
   </details>
 
@@ -2118,10 +2118,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menjelaskan prinsip 'Jarak terpendek dari titik ke meridian (proyeksi tegak lurus)' serta memverifikasinya pada contoh 13D.</p>
+  <p>Menghitung jarak terpendek (proyeksi tegak lurus) dari suatu titik di Bumi ke sebuah meridian tertentu.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menghitung jarak terdekat p dari suatu titik B(φ, λ) ke meridian utama (λ = 0°) sebagai kaki segitiga siku-siku. Alur materi bergerak dari perumusan teori ke contoh terhitung 13D.</p>
+  <p>Dari segitiga siku-siku titik–proyeksi–kutub diperoleh sin d = cos φ · sin Δλ, selalu lebih pendek daripada busur paralel lintang.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>sin p = cos φ sin λ.</p>
@@ -2130,7 +2130,7 @@
   <p>Bandingkan jarak siku-siku p dengan jarak sepanjang paralel R cos φ · λ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk B(60°U, 90°T): sin p = cos 60° sin 90° = 0,5 ⇒ p = 30° (jauh lebih pendek dari paralel 60°U sepanjang 90° × 0,5 = 45°!). Latihan: verifikasi jawaban contoh 13D memakai identitas atau metode pembanding lain.</p>
+  <p>Untuk B(60°U, 90°T): sin p = cos 60° sin 90° = 0,5 ⇒ p = 30° (jauh lebih pendek dari paralel 60°U sepanjang 90° × 0,5 = 45°!). Latihan: Hitung jarak sudut terpendek dari titik (φ = 45°U, λ = 30°T) ke meridian Greenwich (λ = 0°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 13D (Jarak terpendek dari titik ke meridian (proyeksi tegak lurus)): segitiga siku-siku/kuadranal Bab 13; oblik umum di Buku 22.</p>
@@ -2139,7 +2139,7 @@
   <p>Penghubung 13C ke 13E (Van Brummelen, 2013, Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Jarak terpendek dari titik ke meridian (proyeksi tegak lurus)'.</p>
+  <p>Menggunakan jarak paralel d = cos φ · Δλ tanpa fungsi sinus ketika Δλ cukup besar.</p>
 
   </details>
 
@@ -2150,10 +2150,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan kasus bertema 'Latihan cepat segitiga siku-siku geografis' dengan perhitungan terverifikasi.</p>
+  <p>Menyelesaikan satu paket cepat permasalahan geografis menggunakan segitiga siku-siku dan kuadranal.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menghitung sudut haluan (course) saat kapal meninggalkan khatulistiwa atau mencapai titik lintang tertinggi (vertex). Penjelasan memadukan representasi analitis dengan latihan mandiri pembaca.</p>
+  <p>Pembaca memadukan perhitungan sudut jam H_0, amplitudo terbit A, dan jarak tegak lurus ke meridian.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada titik lintang tertinggi (vertex) rute lingkaran besar, haluan tepat 90° (membentuk segitiga siku-siku dengan kutub!).</p>
@@ -2162,7 +2162,7 @@
   <p>Gunakan sin(90° − φ_max) = sin α_0 cos φ_0 ⇒ cos φ_max = sin α_0 cos φ_0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kapal meninggalkan khatulistiwa (φ_0 = 0°) dengan haluan 30°T: lintang tertinggi yang dicapainya adalah cos φ_max = sin 30° = 0,5 ⇒ φ_max = 60°U!. Latihan: periksa kembali seluruh langkah antara pada contoh 13E menggunakan 4 desimal.</p>
+  <p>Kapal meninggalkan khatulistiwa (φ_0 = 0°) dengan haluan 30°T: lintang tertinggi yang dicapainya adalah cos φ_max = sin 30° = 0,5 ⇒ φ_max = 60°U!. Latihan: Di lintang φ = 35°U saat δ = +15°, hitung lama siang (jam) dan azimut terbit matahari A.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 13E (Latihan cepat segitiga siku-siku geografis): segitiga siku-siku/kuadranal Bab 13; oblik umum di Buku 22.</p>
@@ -2171,7 +2171,7 @@
   <p>Penutup Bab 13 menuju Bab 14 (Hubungan dengan Trigonometri Bidang dan Hiperbolik (Ringkas)) (Smart &amp; Green, 1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Latihan cepat segitiga siku-siku geografis'.</p>
+  <p>Memakai tanda lintang positif untuk belahan selatan saat menghitung cos H_0 = −tan φ tan δ.</p>
 
   </details>
 
@@ -2189,10 +2189,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan keterkaitan 'Tiga wajah Teorema Pythagoras' dan memeriksa validitas hasilnya.</p>
+  <p>Membandingkan tiga bentuk Teorema Pythagoras pada bidang datar, bola (kelengkungan +1), dan bidang hiperbolik (kelengkungan −1).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menjajarkan rumus c² = a² + b² (datar), cos c = cos a cos b (sferis), dan cosh c = cosh a cosh b (hiperbolik). Inti materi dirangkai agar langsung siap digunakan pada subbab berikutnya.</p>
+  <p>Rumus c² = a² + b² (datar), cos c = cos a cos b (sferis), dan cosh c = cosh a cosh b (hiperbolik) menunjukkan satu kesatuan geometris.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>K = 0: c² = a² + b²; K = +1: cos c = cos a cos b; K = −1: cosh c = cosh a cosh b.</p>
@@ -2201,7 +2201,7 @@
   <p>Perhatikan bahwa penggantian a → ia mengubah cos(ia) menjadi cosh(a).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Di ruang hiperbolik dengan a = b = 1, cosh c = cosh² 1 ≈ 2,381 ⇒ c ≈ 1,512 > √2 ≈ 1,414 (kebalikan dari bola yang < √2!). Latihan: selesaikan ulang soal 'Tiga wajah Teorema Pythagoras' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Di ruang hiperbolik dengan a = b = 1, cosh c = cosh² 1 ≈ 2,381 ⇒ c ≈ 1,512 &gt; √2 ≈ 1,414 (kebalikan dari bola yang &lt; √2!). Latihan: Hitung hipotenusa c untuk kaki kecil a = b = 0,2 rad pada ketiga geometri (datar, sferis, hiperbolik).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 14A (Tiga wajah Teorema Pythagoras): segitiga siku-siku/kuadranal Bab 14; oblik umum di Buku 22.</p>
@@ -2210,7 +2210,7 @@
   <p>Melanjutkan Bab 13 (Aplikasi Awal: Waktu Matahari Terbit dan Sudut Azimut) ke 14B (Van Brummelen, 2013, Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Tiga wajah Teorema Pythagoras'.</p>
+  <p>Menganggap cos c selalu lebih kecil dari nilai datar tanpa mengecek tanda selisih 1 − cos c vs c²/2.</p>
 
   </details>
 
@@ -2221,10 +2221,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi Bab 14B: memahami dan menerapkan 'Perbandingan aturan sinus siku-siku'.</p>
+  <p>Membandingkan bentuk aturan sinus siku-siku datar (sin A = a/c), sferis (sin A = sin a/sin c), dan hiperbolik (sin A = sinh a/sinh c).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Membandingkan sin A = a/c (datar), sin A = sin a / sin c (sferis), dan sin A = sinh a / sinh c (hiperbolik). Pembahasan menyoroti syarat berlakunya rumus dan interpretasi geometrisnya.</p>
+  <p>Saat sudut sisi kecil (a, c → 0), baik sin maupun sinh mendekati nilai argumen sehingga memulihkan perbandingan datar a/c.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tanda fungsi sudut selalu sin(A) karena sudut tetap diukur secara lokal pada bidang singgung.</p>
@@ -2233,7 +2233,7 @@
   <p>Yang berubah mengikuti kelengkungan hanyalah fungsi dari sisi a, b, c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Diberikan segitiga siku-siku dengan a = 55° dan b = 70°. Dari cos c = cos 55° cos 70° ≈ 0,57358 × 0,34202 ≈ 0,19618 ⇒ c ≈ 78,69°. Saat kedua kaki membesar menuju 90° (mis. a = 89°, b = 89°), cos c = 0,00030 ⇒ c ≈ 89,98°. Latihan: uji satu nilai batas yang sah pada rumus 14B dan tafsirkan maknanya.</p>
+  <p>Diberikan segitiga siku-siku dengan a = 55° dan b = 70°. Dari cos c = cos 55° cos 70° ≈ 0,57358 × 0,34202 ≈ 0,19618 ⇒ c ≈ 78,69°. Saat kedua kaki membesar menuju 90° (mis. a = 89°, b = 89°), cos c = 0,00030 ⇒ c ≈ 89,98°. Latihan: Uji perbandingan rasio sin a/sin c terhadap a/c untuk a = 0,1 rad dan c = 0,2 rad.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 14B (Perbandingan aturan sinus siku-siku): segitiga siku-siku/kuadranal Bab 14; oblik umum di Buku 22.</p>
@@ -2242,30 +2242,30 @@
   <p>Penghubung 14A ke 14C (Van Brummelen, 2013, Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Perbandingan aturan sinus siku-siku'.</p>
+  <p>Memakai perbandingan datar a/c pada segitiga sferis berukuran puluhan derajat.</p>
 
   </details>
 
   <details>
   <summary><h3>C. Mengapa cos c = cos a cos b berlaku tanpa batas besar a, b?</h3></summary>
 
-  <p><strong>Catatan:</strong> Menjelaskan bahwa untuk sebarang 0 < a, b < π, hasil kali cos a cos b selalu berada di (−1, 1) sehingga c tunggal selalu ada.</p>
+  <p><strong>Catatan:</strong> Menjelaskan bahwa untuk sebarang 0 &lt; a, b &lt; π, hasil kali cos a cos b selalu berada di (−1, 1) sehingga c tunggal selalu ada.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus penguasaan: membedakan aspek inti 'Mengapa cos c = cos a cos b berlaku tanpa batas besar a, b?' dari konsep terkait di Bab 14.</p>
+  <p>Menjelaskan mengapa rumus cos c = cos a cos b berlaku universal tanpa batas ukuran lancip maupun tumpul untuk a dan b.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan bahwa untuk sebarang 0 < a, b < π, hasil kali cos a cos b selalu berada di (−1, 1) sehingga c tunggal selalu ada. Kajian mempertegas perbedaan kasus khusus dan kasus umum pada Bab 14.</p>
+  <p>Identitas ini diturunkan langsung dari sifat ortogonal bidang di R³ yang berlaku untuk seluruh a, b ∈ (0°, 180°).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>|cos a cos b| < 1 selalu untuk a, b ∈ (0, π).</p>
+  <p>|cos a cos b| &lt; 1 selalu untuk a, b ∈ (0, π).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Ini menjamin kasus (a, b) selalu memiliki tepat satu segitiga siku-siku sferis!.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kasus (a = 35°, b = 48°), cek perubahan c: cos c = 0,81915 × 0,66913 = 0,54812 ⇒ c ≈ 56,76°. Bandingkan dengan Pythagoras datar √(35² + 48²) = 59,41° (selisih +2,65° akibat kelengkungan bola). Latihan: selesaikan ulang soal 'Mengapa cos c = cos a cos b berlaku tanpa batas besar a, b?' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Pada kasus (a = 35°, b = 48°), cek perubahan c: cos c = 0,81915 × 0,66913 = 0,54812 ⇒ c ≈ 56,76°. Bandingkan dengan Pythagoras datar √(35² + 48²) = 59,41° (selisih +2,65° akibat kelengkungan bola). Latihan: Uji apakah cos c = cos a cos b tetap menghasilkan c ∈ (0°, 180°) yang valid saat a = 150° dan b = 160°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 14C (Mengapa cos c = cos a cos b berlaku tanpa batas besar a, b?): segitiga siku-siku/kuadranal Bab 14; oblik umum di Buku 22.</p>
@@ -2274,7 +2274,7 @@
   <p>Penghubung 14B ke 14D (Todhunter, 2025, Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Mengapa cos c = cos a cos b berlaku tanpa batas besar a, b?'.</p>
+  <p>Membatasi rumus Pythagoras sferis hanya pada a, b &lt; 90° akibat kebiasaan sudut lancip segitiga datar.</p>
 
   </details>
 
@@ -2285,10 +2285,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Keterampilan utama: menerapkan prosedur 'Simetri dualitas penuh pada segitiga siku-siku sferis' secara konsisten pada contoh 14D.</p>
+  <p>Mengamati simetri dualitas penuh yang menghubungkan setiap rumus kaki dengan rumus sudut pada segitiga siku-siku sferis.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa daftar 10 rumus Napier memetakan dirinya sendiri ketika digabungkan dengan komplemen (co-A, co-c, co-B). Penekanan utama ada pada ketepatan konsep dan keterkaitan antar-langkah.</p>
+  <p>Mengganti a ↔ 90° − B, b ↔ 90° − A, dan c ↔ 90° − c mengubah setiap rumus Napier menjadi rumus kembar yang sama sahnya.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pasangan (a, co-A), (b, co-B), dan (co-c) membentuk lingkaran simetri penuh.</p>
@@ -2297,7 +2297,7 @@
   <p>Tidak ada padanan dualitas lengkap semacam ini pada segitiga siku-siku datar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk kasus nyaris siku dengan a = 12° dan b = 16° (dalam radian: 0,2094 dan 0,2793), Pythagoras datar memberi c ≈ 20°. Rumus sferis eksak memberi cos c = cos 12° cos 16° = 0,97815 × 0,96126 = 0,94026 ⇒ c ≈ 19,91° (galat kecil 0,09°). Latihan: uji satu nilai batas yang sah pada rumus 14D dan tafsirkan maknanya.</p>
+  <p>Untuk kasus nyaris siku dengan a = 12° dan b = 16° (dalam radian: 0,2094 dan 0,2793), Pythagoras datar memberi c ≈ 20°. Rumus sferis eksak memberi cos c = cos 12° cos 16° = 0,97815 × 0,96126 = 0,94026 ⇒ c ≈ 19,91° (galat kecil 0,09°). Latihan: Gunakan pemetaan dualitas untuk menurunkan cos c = cot A cot B dari cos c = cos a cos b.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 14D (Simetri dualitas penuh pada segitiga siku-siku sferis): segitiga siku-siku/kuadranal Bab 14; oblik umum di Buku 22.</p>
@@ -2306,7 +2306,7 @@
   <p>Penghubung 14C ke 14E (Van Brummelen, 2013, Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Simetri dualitas penuh pada segitiga siku-siku sferis'.</p>
+  <p>Lupa memetakan c menjadi 90° − c atau menukar a dengan 90° − A alih-alih 90° − B.</p>
 
   </details>
 
@@ -2317,10 +2317,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menjelaskan prinsip 'Latihan konversi rumus siku-siku sferis ke limit datar' serta memverifikasinya pada contoh 14E.</p>
+  <p>Mengonversi rumus siku-siku sferis ke bentuk limit bidang datar menggunakan ekspansi deret kecil.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Mengambil limit R → ∞ pada sin a = tan b cot B dan cos A = tan b cot c. Alur materi bergerak dari perumusan teori ke contoh terhitung 14E.</p>
+  <p>Substitusi sin x ≈ x, cos x ≈ 1 − x²/2, tan x ≈ x pada seluruh identitas Napier memulihkan tepat seluruh rumus siku-siku SMP/SMA.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ganti sin(s/R) → s/R dan tan(s/R) → s/R.</p>
@@ -2329,7 +2329,7 @@
   <p>Tunjukkan bahwa keduanya langsung mereduksi menjadi a = b cot B dan cos A = b/c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Misalkan kaki a = 0,01° dan c = 0,02° (C = 90°). Menggunakan arccos untuk mencari b = arccos(cos 0,02° / cos 0,01°) rentan kehilangan presisi karena cos 0,02° ≈ cos 0,01° ≈ 0,99999994. Dengan bentuk haversine/sinus kecil, b ≈ √(c² − a²) = √(0,0003) ≈ 0,01732° dengan akurasi jauh lebih baik. Latihan: selesaikan ulang soal 'Latihan konversi rumus siku-siku sferis ke limit datar' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Misalkan kaki a = 0,01° dan c = 0,02° (C = 90°). Menggunakan arccos untuk mencari b = arccos(cos 0,02° / cos 0,01°) rentan kehilangan presisi karena cos 0,02° ≈ cos 0,01° ≈ 0,99999994. Dengan bentuk haversine/sinus kecil, b ≈ √(c² − a²) = √(0,0003) ≈ 0,01732° dengan akurasi jauh lebih baik. Latihan: Turunkan rumus datar tan A = a/b dari rumus sferis tan A = tan a / sin b saat a, b → 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 14E (Latihan konversi rumus siku-siku sferis ke limit datar): segitiga siku-siku/kuadranal Bab 14; oblik umum di Buku 22.</p>
@@ -2338,7 +2338,7 @@
   <p>Penutup Bab 14 menuju Bab 15 (Kajian Kasus: Penyelesaian Penuh Segitiga Siku-Siku Geodesi) (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Latihan konversi rumus siku-siku sferis ke limit datar'.</p>
+  <p>Membiarkan cos a ≈ 0 alih-alih 1 saat mengambil limit sudut kecil a → 0.</p>
 
   </details>
 
@@ -2356,19 +2356,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab 15A: menurunkan konsep 'Kajian 1' secara runtut dan tepat.</p>
+  <p>Menyelesaikan tuntas kajian pertama segitiga siku-siku sferis dua kaki lancip (a = 40°, b = 55°, C = 90°).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menghitung c, A, B, lebihan sferis E, dan luas pada bola R = 100 m. Pokok bahasan dilengkapi pengecekan konsistensi hasil terhadap kasus acuan.</p>
+  <p>Seluruh unsur sisa (c ≈ 63,94°, A ≈ 45,69°, B ≈ 65,77°) serta luas pada bola R = 100 m dihitung lengkap dan konsisten pembulatannya.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>cos c = cos 40° cos 55° ≈ 0,4394 ⇒ c ≈ 63,93°.</p>
+  <p>Data awal: a = 40°, b = 55°, C = 90°. Nilai eksak cos c = cos 40° cos 55° ≈ 0,43939 memberikan c ≈ 63,94° (dipakai konsisten di seluruh label 15A).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Lanjutkan dengan tan A = tan 40°/sin 55° dan tan B = tan 55°/sin 40°.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 40°, b = 55°, C = 90°: cos c = cos 40° cos 55° ≈ 0,43939 ⇒ c ≈ 63,94°; tan A = tan 40°/sin 55° ≈ 1,0243 ⇒ A ≈ 45,69°; tan B = tan 55°/sin 40° ≈ 2,2219 ⇒ B ≈ 65,77°. Lebihan sferis E = 45,69° + 65,77° − 90° = 21,46° ≈ 0,3746 sr, sehingga pada bola R = 100 m diperoleh Luas ≈ 3746 m². Latihan: buat satu contoh sederhana bertema 'Kajian 1' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Untuk a = 40°, b = 55°, C = 90°: cos c = cos 40° cos 55° ≈ 0,43939 ⇒ c ≈ 63,94°; tan A = tan 40°/sin 55° ≈ 1,0243 ⇒ A ≈ 45,69°; tan B = tan 55°/sin 40° ≈ 2,2219 ⇒ B ≈ 65,77°. Lebihan sferis E = 45,69° + 65,77° − 90° = 21,46° ≈ 0,3746 sr, sehingga pada bola R = 100 m diperoleh Luas ≈ 3746 m². Latihan: Hitung ulang luas segitiga 15A jika jari-jari bola diperbesar dua kali lipat menjadi R = 200 m.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 15A (Kajian 1): segitiga siku-siku/kuadranal Bab 15; oblik umum di Buku 22.</p>
@@ -2377,7 +2377,7 @@
   <p>Melanjutkan Bab 14 (Hubungan dengan Trigonometri Bidang dan Hiperbolik (Ringkas)) ke 15B (Todhunter, 2025, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Kajian 1'.</p>
+  <p>Memakai c ≈ 63,93° pada satu label dan 63,94° pada label lain sehingga verifikasi residu tidak konsisten.</p>
 
   </details>
 
@@ -2388,10 +2388,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan keterkaitan 'Kajian 2' dan memeriksa validitas hasilnya.</p>
+  <p>Menyelesaikan tuntas kajian kedua segitiga siku-siku dengan satu kaki tumpul dan satu lancip (a = 120°, b = 50°, C = 90°).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Melihat bagaimana Aturan Kuadran menghasilkan c dan A tumpul sementara B tetap lancip. Inti materi dirangkai agar langsung siap digunakan pada subbab berikutnya.</p>
+  <p>Kasus ini membuktikan secara numerik Aturan Kuadran I–II: A tumpul seperti a, B lancip seperti b, dan hipotenusa c tumpul.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos c = (−0,5)(0,6428) = −0,3214 ⇒ c ≈ 108,75°.</p>
@@ -2400,7 +2400,7 @@
   <p>1. tan A = tan 120°/sin 50° = −2,2612 ⇒ A ≈ 113,86° (tumpul!). 2. tan B = tan 50°/sin 120° = 1,3761 ⇒ B ≈ 54,00°.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Lebihan sferisnya jauh lebih besar: E = 113,86 + 54,00 + 90 − 180 = 77,86°!. Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Kajian 2'.</p>
+  <p>Lebihan sferisnya jauh lebih besar: E = 113,86 + 54,00 + 90 − 180 = 77,86°!. Latihan: Hitung sudut A, B, dan hipotenusa c untuk kasus a = 120°, b = 50°, C = 90° lalu cek apakah c &gt; 90°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 15B (Kajian 2): segitiga siku-siku/kuadranal Bab 15; oblik umum di Buku 22.</p>
@@ -2409,7 +2409,7 @@
   <p>Penghubung 15A ke 15C (Van Brummelen, 2013, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Kajian 2'.</p>
+  <p>Mengambil sudut A lancip karena lupa menyesuaikan hasil kalkulator dengan kaki tumpul a = 120°.</p>
 
   </details>
 
@@ -2420,10 +2420,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi Bab 15C: memahami dan menerapkan 'Kajian 3'.</p>
+  <p>Menyelesaikan tuntas kajian ketiga kasus ambigu (a = 35°, A = 55°, C = 90°) dengan kedua cabang solusi lengkap.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Mengerjakan tuntas kedua cabang solusi dan memverifikasi masing-masing memenuhi cos c = cos a cos b. Pembahasan menyoroti syarat berlakunya rumus dan interpretasi geometrisnya.</p>
+  <p>Karena a dan A sama-sama lancip serta sin 35° &lt; sin 55°, terbentuk dua segitiga sah yang masing-masing diverifikasi penuh.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>sin c = sin 35° / sin 55° ≈ 0,7002 ⇒ c_1 ≈ 44,44°, c_2 ≈ 135,56°.</p>
@@ -2432,7 +2432,7 @@
   <p>sin b = tan 35° cot 55° ≈ 0,4903 ⇒ b_1 ≈ 29,36°, b_2 ≈ 150,64°.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Cek cabang 2: cos 135,56° ≈ −0,7140 dan cos 35° cos 150,64° ≈ (0,8192)(−0,8716) ≈ −0,7140 — COCOK!. Latihan: buat satu contoh sederhana bertema 'Kajian 3' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Cek cabang 2: cos 135,56° ≈ −0,7140 dan cos 35° cos 150,64° ≈ (0,8192)(−0,8716) ≈ −0,7140 — COCOK!. Latihan: Verifikasi apakah jumlah lebihan sferis kedua cabang solusi pada kajian 15C tepat sama dengan 2A = 110°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 15C (Kajian 3): segitiga siku-siku/kuadranal Bab 15; oblik umum di Buku 22.</p>
@@ -2441,7 +2441,7 @@
   <p>Penghubung 15B ke 15D (Todhunter, 2025, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Kajian 3'.</p>
+  <p>Berhenti pada cabang pertama c_1 lancip tanpa menghitung pasangan cabang kedua c_2 = 180° − c_1.</p>
 
   </details>
 
@@ -2452,10 +2452,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus penguasaan: membedakan aspek inti 'Kajian 4' dari konsep terkait di Bab 15.</p>
+  <p>Menyelesaikan tuntas kajian keempat segitiga kuadranal (c = 90°, a = 45°, B = 70°) melalui segitiga kutub.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menyelesaikan melalui transformasi segitiga kutub lalu mengembalikan hasilnya. Kajian mempertegas perbedaan kasus khusus dan kasus umum pada Bab 15.</p>
+  <p>Transformasi ke segitiga kutub siku-siku (C' = 90°, A' = 135°, b' = 110°) menghasilkan b ≈ 76,00°, C ≈ 104,43°, dan A ≈ 43,22°.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kutub: C' = 90°, A' = 135°, b' = 110°.</p>
@@ -2464,7 +2464,7 @@
   <p>Gunakan Napier siku-siku pada (A', b') untuk mencari a', c', B' lalu suplemenkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kajian kuadranal c = 90°, a = 45°, B = 70°: bentuk segitiga kutub siku-siku dengan C' = 90°, A' = 180° − 45° = 135°, dan b' = 180° − 70° = 110°. Dengan aturan Napier pada segitiga kutub diperoleh: (1) cos B' = cos 110° sin 135° ≈ −0,24184 ⇒ B' ≈ 104,00° ⇒ b = 180° − 104,00° = 76,00°; (2) cot c' = cos 135° / tan 110° ≈ 0,25737 ⇒ c' ≈ 75,57° ⇒ C = 104,43°; (3) tan a' = sin 110° tan 135° ≈ −0,93969 ⇒ a' ≈ 136,78° ⇒ A = 43,22°. Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Kajian 4'.</p>
+  <p>Kajian kuadranal c = 90°, a = 45°, B = 70°: bentuk segitiga kutub siku-siku dengan C' = 90°, A' = 180° − 45° = 135°, dan b' = 180° − 70° = 110°. Dengan aturan Napier pada segitiga kutub diperoleh: (1) cos B' = cos 110° sin 135° ≈ −0,24184 ⇒ B' ≈ 104,00° ⇒ b = 180° − 104,00° = 76,00°; (2) cot c' = cos 135° / tan 110° ≈ 0,25737 ⇒ c' ≈ 75,57° ⇒ C = 104,43°; (3) tan a' = sin 110° tan 135° ≈ −0,93969 ⇒ a' ≈ 136,78° ⇒ A = 43,22°. Latihan: Uji hasil 15D langsung dengan rumus kuadranal cos A = sin B cos a atau sin b = sin a / ... (cek sin A = sin a sin C).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 15D (Kajian 4): segitiga siku-siku/kuadranal Bab 15; oblik umum di Buku 22.</p>
@@ -2473,7 +2473,7 @@
   <p>Penghubung 15C ke 15E (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Kajian 4'.</p>
+  <p>Mencampur data sudut segitiga asal dan segitiga kutub sebelum selesai mengonversi balik 180° − x.</p>
 
   </details>
 
@@ -2484,10 +2484,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Keterampilan utama: menerapkan prosedur 'Audit residu pada keempat kajian' secara konsisten pada contoh 15E.</p>
+  <p>Melakukan audit residu menyeluruh pada keempat kajian (15A–15D) memakai identitas Napier keempat yang independen.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Memeriksa bahwa keempat hasil lolos cek hukum sinus sin a/sin A = sin b/sin B = sin c. Penekanan utama ada pada ketepatan konsep dan keterkaitan antar-langkah.</p>
+  <p>Pengecekan residu memastikan tidak ada kesalahan pembulatan, salah tanda, atau salah kuadran yang lolos ke naskah akhir.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Hitung rasio k = sin a / sin A pada masing-masing kajian.</p>
@@ -2496,7 +2496,7 @@
   <p>Bandingkan k dengan sin b / sin B dan sin c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada Kajian 1: sin 40°/sin 45,69° ≈ 0,8982; sin 55°/sin 65,78° ≈ 0,8983; sin 63,93° ≈ 0,8983 — selisih < 0,0002!. Latihan: buat satu contoh sederhana bertema 'Audit residu pada keempat kajian' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Pada Kajian 1: sin 40°/sin 45,69° ≈ 0,8982; sin 55°/sin 65,78° ≈ 0,8983; sin 63,93° ≈ 0,8983 — selisih &lt; 0,0002!. Latihan: Lakukan uji residu |cos c − cot A cot B| pada hasil kajian 15B (a = 120°, b = 50°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 15E (Audit residu pada keempat kajian): segitiga siku-siku/kuadranal Bab 15; oblik umum di Buku 22.</p>
@@ -2505,7 +2505,7 @@
   <p>Penutup Bab 15 menuju Bab 16 (Tabel Panduan Cepat Memilih Rumus Napier) (Smart &amp; Green, 1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Audit residu pada keempat kajian'.</p>
+  <p>Melewatkan audit residu dengan alasan angka terlihat masuk akal secara visual.</p>
 
   </details>
 
@@ -2523,10 +2523,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menguasai 'Pemetaan 2 bagian diketahui → 3 rumus langsung' sesuai cakupan Bab 16 (Tabel Panduan Cepat Memilih Rumus Napier).</p>
+  <p>Memetakan secara langsung 6 pasangan input yang diketahui menuju 3 rumus Napier paling efisien tanpa langkah perantara.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menyusun daftar praktis untuk seluruh pasangan: (a,b), (c,a), (c,A), (a,B), (A,B), dan (a,A). Uraian menghubungkan definisi baku dengan verifikasi numerik langsung.</p>
+  <p>Pemetaan ini meminimalkan risiko rambatan galat pembulatan karena setiap unsur dicari langsung dari data awal.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Enam kelompok kasus mencakup seluruh 10 kombinasi pasangan dari {a, b, c, A, B}.</p>
@@ -2535,7 +2535,7 @@
   <p>Identifikasi 2 unsur yang diketahui → baca 3 rumus satu-langkah di baris yang sesuai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila (c, A) diketahui: langsung pakai sin a = sin c sin A, tan b = tan c cos A, cot B = cos c tan A. Latihan: verifikasi jawaban contoh 16A memakai identitas atau metode pembanding lain.</p>
+  <p>Bila (c, A) diketahui: langsung pakai sin a = sin c sin A, tan b = tan c cos A, cot B = cos c tan A. Latihan: Dari tabel 16A, tuliskan 3 rumus langsung yang dipakai untuk mencari sisa unsur jika diketahui (b, A).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 16A (Pemetaan 2 bagian diketahui → 3 rumus langsung): segitiga siku-siku/kuadranal Bab 16; oblik umum di Buku 22.</p>
@@ -2544,7 +2544,7 @@
   <p>Melanjutkan Bab 15 (Kajian Kasus: Penyelesaian Penuh Segitiga Siku-Siku Geodesi) ke 16B (Todhunter, 2025, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Pemetaan 2 bagian diketahui → 3 rumus langsung'.</p>
+  <p>Mencari unsur kedua memakai hasil unsur pertama yang sudah dibulatkan padahal rumus langsung tersedia.</p>
 
   </details>
 
@@ -2555,10 +2555,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab 16B: menurunkan konsep 'Menghindari jalur dua tahap yang tidak perlu' secara runtut dan tepat.</p>
+  <p>Memilih jalur satu tahap yang ringkas dan menghindari jalan memutar dua tahap yang tidak perlu.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bagaimana memilih rumus Napier langsung menghemat waktu dan mencegah pembulatan ganda. Pokok bahasan dilengkapi pengecekan konsistensi hasil terhadap kasus acuan.</p>
+  <p>Mengidentifikasi posisi kedua besaran diketahui pada roda Napier langsung menentukan rumus paling pendek.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Semua 3 unsur dicari bisa dihitung independen langsung dari 2 unsur awal!</p>
@@ -2567,7 +2567,7 @@
   <p>Hindari menghitung b dari c yang baru dibulatkan bila b bisa dihitung dari (a, B).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada segitiga kuadranal (c = 90°) dengan a = 110° (tumpul) dan b = 50° (lancip), karena a dan b berbeda kuadran maka sesuai aturan kuadran sudut C bernilai lancip: cos C = −cos 110° cos 50° / (sin 110° sin 50°) = −cot 110° cot 50° ≈ +0,3054 ⇒ C ≈ 72,22° (lancip). Latihan: periksa kembali seluruh langkah antara pada contoh 16B menggunakan 4 desimal.</p>
+  <p>Pada segitiga kuadranal (c = 90°) dengan a = 110° (tumpul) dan b = 50° (lancip), karena a dan b berbeda kuadran maka sesuai aturan kuadran sudut C bernilai lancip: cos C = −cos 110° cos 50° / (sin 110° sin 50°) = −cot 110° cot 50° ≈ +0,3054 ⇒ C ≈ 72,22° (lancip). Latihan: Untuk segitiga kuadranal c = 90° dengan a = 110° dan b = 50°, hitung C dalam satu langkah memakai cos C = −cot a cot b.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 16B (Menghindari jalur dua tahap yang tidak perlu): segitiga siku-siku/kuadranal Bab 16; oblik umum di Buku 22.</p>
@@ -2576,7 +2576,7 @@
   <p>Penghubung 16A ke 16C (Smart &amp; Green, 1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Menghindari jalur dua tahap yang tidak perlu'.</p>
+  <p>Menghitung A dan B lebih dahulu padahal sudut C dapat ditemukan langsung dari pasangan sisi (a, b).</p>
 
   </details>
 
@@ -2587,10 +2587,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan keterkaitan 'Tanda peringatan untuk kasus ambigu dan kuadranal' dan memeriksa validitas hasilnya.</p>
+  <p>Mengenali tanda peringatan dini untuk kasus ambigu (a, A) serta kasus batas segitiga kuadranal sebelum menghitung.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menandai sel mana dalam tabel yang berpotensi menghasilkan 0, 1, atau 2 solusi. Inti materi dirangkai agar langsung siap digunakan pada subbab berikutnya.</p>
+  <p>Memeriksa apakah kedua input berhadapan atau salah satu sisi tepat 90° langsung menentukan cabang aturan yang harus dipakai.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Syarat keberadaan kasus (c, a) pada segitiga siku-siku sferis (C = 90°) adalah sin a ≤ sin c (untuk a, c ∈ (0°, 180°)), bukan a ≤ c atau sekuadran; pasangan (a, A) atau (b, B) berpotensi menghasilkan 0, 1, atau 2 solusi (ambigu).</p>
@@ -2599,7 +2599,7 @@
   <p>Cek sin a ≤ sin c untuk pasangan (c, a): jika terpenuhi, cos b = cos c / cos a selalu memiliki tepat satu nilai b ∈ (0°, 180°), dan c lancip bila a, b sekuadran (tumpul bila berbeda kuadran).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh membuktikan a > c tetap valid: ambil c = 130° dan a = 140°. Karena sin 140° = 0,6428 ≤ sin 130° = 0,7660, solusi eksis: cos b = cos 130° / cos 140° ≈ −0,64279 / −0,76604 ≈ 0,83910 ⇒ b ≈ 32,95° (lancip, berbeda kuadran dari a = 140° sehingga c = 130° tumpul). Latihan: verifikasi jawaban contoh 16C memakai identitas atau metode pembanding lain.</p>
+  <p>Contoh membuktikan a &gt; c tetap valid: ambil c = 130° dan a = 140°. Karena sin 140° = 0,6428 ≤ sin 130° = 0,7660, solusi eksis: cos b = cos 130° / cos 140° ≈ −0,64279 / −0,76604 ≈ 0,83910 ⇒ b ≈ 32,95° (lancip, berbeda kuadran dari a = 140° sehingga c = 130° tumpul). Latihan: Tandai mana pasangan berikut yang berpotensi ambigu: (c, a), (b, B), (a, B), atau (A, B).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 16C (Tanda peringatan untuk kasus ambigu dan kuadranal): segitiga siku-siku/kuadranal Bab 16; oblik umum di Buku 22.</p>
@@ -2608,7 +2608,7 @@
   <p>Penghubung 16B ke 16D (Van Brummelen, 2013, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Tanda peringatan untuk kasus ambigu dan kuadranal'.</p>
+  <p>Menerapkan syarat datar a ≤ c pada kasus (c, a) padahal syarat sferis yang benar adalah sin a ≤ sin c.</p>
 
   </details>
 
@@ -2619,10 +2619,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi Bab 16D: memahami dan menerapkan 'Strategi pengerjaan saat sudut C bukan 90° tetapi ada sudut lain 90°'.</p>
+  <p>Menangani segitiga siku-siku sferis yang sudut sikunya terletak di A = 90° atau B = 90° (bukan C = 90°).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Melatih penggantian label mental ketika A = 90° atau B = 90° dalam soal astronomi atau navigasi. Pembahasan menyoroti syarat berlakunya rumus dan interpretasi geometrisnya.</p>
+  <p>Susun ulang lingkaran Napier dimulai dari dua kaki yang mengapit sudut siku sebenarnya, lalu komplemenkan hipotenusa dan dua sudut non-siku.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Selalu tandai terlebih dahulu sisi di hadapan sudut 90° sebagai hipotenusa.</p>
@@ -2631,7 +2631,7 @@
   <p>Tulis ulang lingkaran Napier dengan urutan baru sesuai kaki–kaki–co(sudut)–co(hip)–co(sudut).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk hipotenusa c = 65° dan kaki a = 25°, periksa sin 25° = 0,4226 ≤ sin 65° = 0,9063 (valid). Diperoleh cos b = cos 65° / cos 25° ≈ 0,42262 / 0,90631 ≈ 0,46631 ⇒ b ≈ 62,20°, tepat satu solusi. Latihan: periksa kembali seluruh langkah antara pada contoh 16D menggunakan 4 desimal.</p>
+  <p>Tinjau segitiga siku-siku di B = 90° dengan hipotenusa b = 65° dan kaki a = 25°. Susunan lingkaran Napier yang baru adalah [a, c, co-A, co-b, co-C]. Dengan aturan opposite pada co-b diperoleh cos b = cos a cos c ⇒ cos c = cos 65° / cos 25° ≈ 0,46631 ⇒ c ≈ 62,20°. Latihan: Susun lingkaran Napier dan hitung kaki b jika segitiga siku-siku di A = 90° memiliki hipotenusa a = 70° dan kaki c = 40°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 16D (Strategi pengerjaan saat sudut C bukan 90° tetapi ada sudut lain 90°): segitiga siku-siku/kuadranal Bab 16; oblik umum di Buku 22.</p>
@@ -2640,7 +2640,7 @@
   <p>Penghubung 16C ke 16E (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pastikan seluruh notasi dan konvensi tanda konsisten sepanjang pengerjaan 'Strategi pengerjaan saat sudut C bukan 90° tetapi ada sudut lain 90°'.</p>
+  <p>Memaksa memakai rumus versi C = 90° saat sudut siku soal terletak di A atau B.</p>
 
   </details>
 
@@ -2651,10 +2651,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus penguasaan: membedakan aspek inti 'Latihan cepat 6 identifikasi kasus' dari konsep terkait di Bab 16.</p>
+  <p>Melatih identifikasi cepat tipe kasus dan rumus pertama yang tepat untuk enam konfigurasi acak.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menguji kecepatan pembaca memilih tepat 3 rumus untuk 6 pasangan input acak. Kajian mempertegas perbedaan kasus khusus dan kasus umum pada Bab 16.</p>
+  <p>Kecepatan memilih strategi sebelum menekan kalkulator memangkas kesalahan alur dan pemborosan waktu.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Input: (b, c), (b, A), (b, B), (A, B), (c, B), dan (a, b).</p>
@@ -2663,7 +2663,7 @@
   <p>Tulis rumus untuk ketiga unsur yang belum diketahui tanpa menghitung angkanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk (b, A): langsung pakai cot c = cos A / tan b, tan a = sin b tan A, cos B = cos b sin A. Latihan: verifikasi jawaban contoh 16E memakai identitas atau metode pembanding lain.</p>
+  <p>Untuk (b, A): langsung pakai cot c = cos A / tan b, tan a = sin b tan A, cos B = cos b sin A. Latihan: Sebutkan jenis kasus dan apakah tunggal/ambigu/kuadranal: (1) c=90°, a=40°, B=60°; (2) b=50°, B=70°, C=90°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 16E (Latihan cepat 6 identifikasi kasus): segitiga siku-siku/kuadranal Bab 16; oblik umum di Buku 22.</p>
@@ -2672,7 +2672,7 @@
   <p>Penutup Bab 16 menuju Bab 17 (Kesalahan Umum pada Segitiga Siku-Siku Sferis) (Todhunter, 2025, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Waspadai salah tafsir syarat domain dan satuan saat menyelesaikan 'Latihan cepat 6 identifikasi kasus'.</p>
+  <p>Langsung mengganti variabel ke kalkulator tanpa mencatat terlebih dahulu letak sudut atau sisi 90°.</p>
 
   </details>
 
@@ -2690,10 +2690,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan kasus bertema 'Salah menempatkan C = 90° di dalam lingkaran Napier' dengan perhitungan terverifikasi.</p>
+  <p>Menghindari kesalahan fatal memasukkan sudut siku C = 90° sebagai sektor keenam pada lingkaran Napier.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Meluruskan bahwa sudut siku-siku C = 90° TIDAK masuk sebagai salah satu sektor, melainkan hanya menjadi pembatas antara a dan b. Penjelasan memadukan representasi analitis dengan latihan mandiri pembaca.</p>
+  <p>Roda Napier selalu hanya berisi lima bagian aktif; keberadaan C = 90° sudah terserap ke dalam definisi komplemen.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Lima sektor hanya berisi {a, b, co-A, co-c, co-B}.</p>
@@ -2702,7 +2702,7 @@
   <p>Cek jumlah sektor: tepat 5, bukan 6!.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ambil a = 40° dan c = 60° (C = 90°). Keliru memakai Pythagoras datar c² = a² + b² memberi b = √(3600 − 1600) ≈ 44,72°. Hasil sferis eksak memberi cos b = cos 60° / cos 40° = 0,5 / 0,76604 ≈ 0,65270 ⇒ b ≈ 49,25° (selisih +4,53°). Latihan: uji satu nilai batas yang sah pada rumus 17A dan tafsirkan maknanya.</p>
+  <p>Ambil a = 40° dan c = 60° (C = 90°). Keliru memakai Pythagoras datar c² = a² + b² memberi b = √(3600 − 1600) ≈ 44,72°. Hasil sferis eksak memberi cos b = cos 60° / cos 40° = 0,5 / 0,76604 ≈ 0,65270 ⇒ b ≈ 49,25° (selisih +4,53°). Latihan: Perbaiki urutan keliru [a, b, C, co-A, co-c, co-B] dan tuliskan satu rumus adjacent yang benar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 17A (Salah menempatkan C = 90° di dalam lingkaran Napier): segitiga siku-siku/kuadranal Bab 17; oblik umum di Buku 22.</p>
@@ -2711,7 +2711,7 @@
   <p>Melanjutkan Bab 16 (Tabel Panduan Cepat Memilih Rumus Napier) ke 17B (Van Brummelen, 2013, Bab 9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Salah menempatkan C = 90° di dalam lingkaran Napier'.</p>
+  <p>Memasukkan sin 90° atau tan 90° ke dalam perhitungan roda sehingga muncul galat tak terdefinisi.</p>
 
   </details>
 
@@ -2722,10 +2722,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menguasai 'Lupa mengomplemenkan A, c, atau B' sesuai cakupan Bab 17 (Kesalahan Umum pada Segitiga Siku-Siku Sferis).</p>
+  <p>Mencegah kesalahan lupa mengomplemenkan sudut A, sudut B, atau hipotenusa c sebelum menerapkan aturan Napier.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Memperlihatkan hasil salah total bila menulis sin A = tan b tan c alih-alih sin(co-A) = tan b tan(co-c). Uraian menghubungkan definisi baku dengan verifikasi numerik langsung.</p>
+  <p>Tiga bagian atas wajib diubah menjadi 90° − x; kaki a dan b tetap ditulis tanpa komplemen.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dikomplemenkan selalu A, B, dan hipotenusa c; kedua kaki a dan b tetap!</p>
@@ -2734,7 +2734,7 @@
   <p>Tulis prefiks 'co-' secara eksplisit di setiap sektor sebelum menjabarkan ke sin/cos/tan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada a = 30°, b = 45°, lupa mengomplemenkan c memberi c = 48,4° dari sin c = cos a cos b — padahal yang benar cos c = cos a cos b ⇒ c = 52,24°!. Latihan: selesaikan ulang soal 'Lupa mengomplemenkan A, c, atau B' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Pada a = 30°, b = 45°, lupa mengomplemenkan c memberi c = 48,4° dari sin c = cos a cos b — padahal yang benar cos c = cos a cos b ⇒ c = 52,24°!. Latihan: Tunjukkan perbedaan nilai antara rumus benar cos c = cos a cos b dan rumus keliru sin c = cos a cos b pada a = 40°, b = 50°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 17B (Lupa mengomplemenkan A, c, atau B): segitiga siku-siku/kuadranal Bab 17; oblik umum di Buku 22.</p>
@@ -2743,30 +2743,30 @@
   <p>Penghubung 17A ke 17C (Todhunter, 2025, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Lupa mengomplemenkan A, c, atau B'.</p>
+  <p>Mengomplemenkan kaki a dan b ikut-ikutan sehingga seluruh 10 identitas gagal total.</p>
 
   </details>
 
   <details>
   <summary><h3>C. Menggunakan A + B = 90° (kebiasaan bidang datar)</h3></summary>
 
-  <p><strong>Catatan:</strong> Menegaskan kembali bahwa pada segitiga siku-siku sferis selalu berlaku A + B > 90°.</p>
+  <p><strong>Catatan:</strong> Menegaskan kembali bahwa pada segitiga siku-siku sferis selalu berlaku A + B &gt; 90°.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab 17C: menurunkan konsep 'Menggunakan A + B = 90° (kebiasaan bidang datar)' secara runtut dan tepat.</p>
+  <p>Menghapus kebiasaan memakai A + B = 90° pada segitiga siku-siku sferis.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menegaskan kembali bahwa pada segitiga siku-siku sferis selalu berlaku A + B > 90°. Pokok bahasan dilengkapi pengecekan konsistensi hasil terhadap kasus acuan.</p>
+  <p>Pada bola, A + B selalu lebih besar dari 90° sebesar lebihan sferis E yang nilainya positif sesuai luas segitiga.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>90° < A + B < 270° (bukan 90°!).</p>
+  <p>90° &lt; A + B &lt; 270° (bukan 90°!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Cari B lewat rumus Napier (misal cos c = cot A cot B), jangan 90° − A!.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada a = 60°, b = 60°, A = B = 63,43° sehingga A + B = 126,86° (jauh di atas 90°!). Latihan: uji satu nilai batas yang sah pada rumus 17C dan tafsirkan maknanya.</p>
+  <p>Pada a = 60°, b = 60°, A = B = 63,43° sehingga A + B = 126,86° (jauh di atas 90°!). Latihan: Jika a = 45° dan b = 45° (C = 90°), hitung A dan B lalu tunjukkan seberapa besar A + B melampaui 90°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 17C (Menggunakan A + B = 90° (kebiasaan bidang datar)): segitiga siku-siku/kuadranal Bab 17; oblik umum di Buku 22.</p>
@@ -2775,21 +2775,21 @@
   <p>Penghubung 17B ke 17D (Van Brummelen, 2013, Bab 9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Menggunakan A + B = 90° (kebiasaan bidang datar)'.</p>
+  <p>Menghitung sudut B = 90° − A sehingga memperoleh lebihan sferis E = 0° (mustahil).</p>
 
   </details>
 
   <details>
   <summary><h3>D. Mengabaikan solusi kedua pada kasus ambigu (a, A)</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengingatkan kewajiban melaporkan kedua cabang solusi saat a, A sekuadran dan sin a < sin A.</p>
+  <p><strong>Catatan:</strong> Mengingatkan kewajiban melaporkan kedua cabang solusi saat a, A sekuadran dan sin a &lt; sin A.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan keterkaitan 'Mengabaikan solusi kedua pada kasus ambigu (a, A)' dan memeriksa validitas hasilnya.</p>
+  <p>Memastikan solusi cabang kedua pada kasus ambigu (a, A) tidak pernah terlewatkan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Mengingatkan kewajiban melaporkan kedua cabang solusi saat a, A sekuadran dan sin a < sin A. Inti materi dirangkai agar langsung siap digunakan pada subbab berikutnya.</p>
+  <p>Setiap kali rasio sin a / sin A &lt; 1 dan a, A sekuadran, terdapat dua segitiga pelengkap yang sama-sama sah.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Solusi kedua adalah komplemen/suplemen dari b, c, B.</p>
@@ -2798,7 +2798,7 @@
   <p>Sertakan pengecekan cos c = cos a cos b untuk kedua cabang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kasus ambigu a = 35° dan A = 50° (C = 90°), diperoleh sin c = sin 35° / sin 50° ≈ 0,57358 / 0,76604 ≈ 0,74875. Ada dua kandidat valid: c_1 ≈ 48,48° (lancip) dan c_2 ≈ 131,52° (tumpul), masing-masing membentuk segitiga siku-siku sferis yang sah. Latihan: selesaikan ulang soal 'Mengabaikan solusi kedua pada kasus ambigu (a, A)' dengan data numerik berbeda dan cocokkan hasilnya.</p>
+  <p>Pada kasus ambigu a = 35° dan A = 50° (C = 90°), diperoleh sin c = sin 35° / sin 50° ≈ 0,57358 / 0,76604 ≈ 0,74875. Ada dua kandidat valid: c_1 ≈ 48,48° (lancip) dan c_2 ≈ 131,52° (tumpul), masing-masing membentuk segitiga siku-siku sferis yang sah. Latihan: Temukan solusi kedua (b_2, c_2, B_2) untuk a = 35°, A = 50° jika solusi pertama adalah b_1 ≈ 36,02°, c_1 ≈ 48,48°, B_1 ≈ 48,79°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 17D (Mengabaikan solusi kedua pada kasus ambigu (a, A)): segitiga siku-siku/kuadranal Bab 17; oblik umum di Buku 22.</p>
@@ -2807,7 +2807,7 @@
   <p>Penghubung 17C ke 17E (Todhunter, 2025, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Periksa ketelitian pembulatan angka antara sebelum menarik kesimpulan di 'Mengabaikan solusi kedua pada kasus ambigu (a, A)'.</p>
+  <p>Menghentikan pengerjaan begitu kalkulator menampilkan sudut lancip pertama dari tombol arcsin.</p>
 
   </details>
 
@@ -2818,10 +2818,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi Bab 17E: memahami dan menerapkan 'Salah tanda minus pada segitiga kuadranal'.</p>
+  <p>Menghindari salah tanda minus pada identitas segitiga kuadranal akibat substitusi suplemen 180° − x.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan mengapa mengonversi segitiga kuadranal ke segitiga kutub jauh lebih aman daripada menghafal tanda minus. Pembahasan menyoroti syarat berlakunya rumus dan interpretasi geometrisnya.</p>
+  <p>Cosinus dan tangen berubah tanda pada suplemen (cos(180° − x) = −cos x), sedangkan sinus tetap positif.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos C = −cos A cos B (bukan +cos A cos B!).</p>
@@ -2830,7 +2830,7 @@
   <p>Uji pada segitiga tri-kuadranal dan birektangular untuk memverifikasi tanda minus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada segitiga kuadranal dengan a = b = 60°, lupa tanda minus memberi C = 70,53° (lancip, salah!) alih-alih 109,47° (tumpul, benar!). Latihan: uji satu nilai batas yang sah pada rumus 17E dan tafsirkan maknanya.</p>
+  <p>Pada segitiga kuadranal dengan a = b = 60°, lupa tanda minus memberi C = 70,53° (lancip, salah!) alih-alih 109,47° (tumpul, benar!). Latihan: Uji rumus salah cos C = cot a cot b vs rumus benar cos C = −cot a cot b pada c = 90°, a = 60°, b = 60°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 17E (Salah tanda minus pada segitiga kuadranal): segitiga siku-siku/kuadranal Bab 17; oblik umum di Buku 22.</p>
@@ -2839,7 +2839,7 @@
   <p>Penutup Bab 17 menuju Bab 18 (Latihan Sintesis dan Transisi ke Buku 22) (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Cek ulang kesesuaian besaran input terhadap syarat berlakunya rumus 'Salah tanda minus pada segitiga kuadranal'.</p>
+  <p>Mengabaikan tanda negatif saat menyalin rumus sudut C pada segitiga kuadranal.</p>
 
   </details>
 
@@ -2857,10 +2857,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Capaian belajar: menjelaskan prinsip 'Peta transisi dari Buku 21 ke Buku 22' serta memverifikasinya pada contoh 18A.</p>
+  <p>Memetakan kesiapan materi segitiga siku-siku Buku 21 sebagai fondasi langsung hukum sinus/kosinus oblik Buku 22.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bagaimana 10 rumus Napier merupakan kasus khusus C = 90° dari Hukum Kosinus dan Hukum Sinus Sferis di Buku 22. Alur materi bergerak dari perumusan teori ke contoh terhitung 18A.</p>
+  <p>Seluruh rumus siku-siku dan aturan kuadran menjadi kasus batas khusus dari rumus oblik yang lebih umum.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Masukkan C = 90° ke cos c = cos a cos b + sin a sin b cos C ⇒ cos c = cos a cos b!</p>
@@ -2869,7 +2869,7 @@
   <p>Gunakan Buku 21 sebagai tolok ukur verifikasi rumus umum Buku 22.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menyelesaikan segitiga siku-siku dengan c = 78° dan A = 64°: sin a = sin 78° sin 64° ≈ 0,87916 ⇒ a ≈ 61,54°; tan b = tan 78° cos 64° ≈ 2,06170 ⇒ b ≈ 64,13°; cot B = cos 78° tan 64° ≈ 0,42628 ⇒ B ≈ 66,91°. Uji silang: cos 61,54° cos 64,13° ≈ 0,4765 × 0,4363 ≈ 0,2079 ≈ cos 78°. Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Peta transisi dari Buku 21 ke Buku 22'.</p>
+  <p>Menyelesaikan segitiga siku-siku dengan c = 78° dan A = 64°: sin a = sin 78° sin 64° ≈ 0,87916 ⇒ a ≈ 61,54°; tan b = tan 78° cos 64° ≈ 2,06170 ⇒ b ≈ 64,13°; cot B = cos 78° tan 64° ≈ 0,42628 ⇒ B ≈ 66,91°. Uji silang: cos 61,54° cos 64,13° ≈ 0,4765 × 0,4363 ≈ 0,2079 ≈ cos 78°. Latihan: Tunjukkan bagaimana hukum kosinus sisi cos c = cos a cos b + sin a sin b cos C mereduksi ke Pythagoras sferis saat C = 90°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 18A (Peta transisi dari Buku 21 ke Buku 22): segitiga siku-siku/kuadranal Bab 18; oblik umum di Buku 22.</p>
@@ -2878,7 +2878,7 @@
   <p>Melanjutkan Bab 17 (Kesalahan Umum pada Segitiga Siku-Siku Sferis) ke 18B (Van Brummelen, 2013, Bab 9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Peta transisi dari Buku 21 ke Buku 22'.</p>
+  <p>Mencoba menghafal rumus oblik Buku 22 sebagai topik terpisah tanpa melihat keterkaitannya dengan Napier.</p>
 
   </details>
 
@@ -2889,10 +2889,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kompetensi akhir: menyelesaikan kasus bertema 'Latihan sintesis 1' dengan perhitungan terverifikasi.</p>
+  <p>Menguji penguasaan dua kasus tunggal sekaligus beserta verifikasi residu dan perhitungan lebihan sferis E.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Soal terpadu (a = 50°, c = 75°) dan (A = 70°, B = 50°) lengkap dengan verifikasi residu. Penjelasan memadukan representasi analitis dengan latihan mandiri pembaca.</p>
+  <p>Dua soal terpadu memadukan kasus (a, c) dan kasus (A, B) untuk menguji konsistensi seluruh tabel rumus Napier.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Hitung seluruh unsur sisa dan E.</p>
@@ -2901,7 +2901,7 @@
   <p>Cek aturan kuadran dan rasio sinus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan sintesis 1: (i) untuk a = 50°, c = 75° (C = 90°): b ≈ 66,26°, A ≈ 52,47°, B ≈ 71,38°, E = 33,85°; (ii) untuk A = 70°, B = 50° (C = 90°): cos a = cos 70°/sin 50° ⇒ a ≈ 63,48°, cos b = cos 50°/sin 70° ⇒ b ≈ 46,84°, cos c = cot 70° cot 50° ⇒ c ≈ 72,22°, dan E = 70° + 50° − 90° = 30,00°. Latihan: buat satu contoh sederhana bertema 'Latihan sintesis 1' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Latihan sintesis 1: (i) untuk a = 50°, c = 75° (C = 90°): b ≈ 66,26°, A ≈ 52,47°, B ≈ 71,38°, E = 33,85°; (ii) untuk A = 70°, B = 50° (C = 90°): cos a = cos 70°/sin 50° ⇒ a ≈ 63,48°, cos b = cos 50°/sin 70° ⇒ b ≈ 46,84°, cos c = cot 70° cot 50° ⇒ c ≈ 72,22°, dan E = 70° + 50° − 90° = 30,00°. Latihan: Lakukan uji residu pada kasus kedua (A=70°, B=50°, a≈63,48°, b≈46,84°, c≈72,22°) dengan memeriksa sin a / sin c vs sin 70°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 18B (Latihan sintesis 1): segitiga siku-siku/kuadranal Bab 18; oblik umum di Buku 22.</p>
@@ -2910,7 +2910,7 @@
   <p>Penghubung 18A ke 18C (Todhunter, 2025, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Latihan sintesis 1'.</p>
+  <p>Menghitung E = A + B − 90° menggunakan nilai sudut hasil pembulatan 1 desimal yang menggeser hasil.</p>
 
   </details>
 
@@ -2921,19 +2921,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca sanggup menguasai 'Latihan sintesis 2' sesuai cakupan Bab 18 (Latihan Sintesis dan Transisi ke Buku 22).</p>
+  <p>Menuntaskan perhitungan lengkap dua cabang solusi kasus ambigu (a = 40°, A = 65°, C = 90°) beserta audit E_1 + E_2 = 2A.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Soal (a = 40°, A = 65°, C = 90°) yang meminta kedua cabang solusi dan luas masing-masing. Uraian menghubungkan definisi baku dengan verifikasi numerik langsung.</p>
+  <p>Identitas jumlah lebihan sferis dua cabang E_1 + E_2 = 2A merupakan bukti simetri lune sudut A yang kuat.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Cek sin 40° = 0,6428 < sin 65° = 0,9063 ⇒ 2 solusi.</p>
+  <p>Cek sin 40° = 0,6428 &lt; sin 65° = 0,9063 ⇒ 2 solusi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan E_1 dan E_2 (perhatikan E_1 + E_2 = 2A = 130°!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena kedua segitiga membentuk lune bersudut A, jumlah kedua luasnya selalu tepat sama dengan luas lune 2R²A!. Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Latihan sintesis 2'.</p>
+  <p>Untuk kasus ambigu a = 40°, A = 65°, C = 90° (sekuadran dan sin 40° &lt; sin 65°), diperoleh dua cabang lengkap: Cabang 1 (lancip): c_1 ≈ 45,17°, b_1 ≈ 23,03°, B_1 ≈ 33,48°, lebihan E_1 = 65° + 33,48° − 90° = 8,48°. Cabang 2 (tumpul): c_2 = 180° − 45,17° = 134,83°, b_2 = 180° − 23,03° = 156,97°, B_2 = 180° − 33,48° = 146,52°, lebihan E_2 = 65° + 146,52° − 90° = 121,52°. Verifikasi: E_1 + E_2 = 8,48° + 121,52° = 130,00° = 2A. Latihan: Verifikasi identitas E_1 + E_2 = 2A pada contoh kasus ambigu lain dengan a = 30°, A = 50°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 18C (Latihan sintesis 2): segitiga siku-siku/kuadranal Bab 18; oblik umum di Buku 22.</p>
@@ -2942,7 +2942,7 @@
   <p>Penghubung 18B ke 18D (Todhunter, 2025, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Latihan sintesis 2'.</p>
+  <p>Menjumlahkan E_1 dan E_2 tanpa memastikan B_1 dan B_2 saling bersuplemen (B_1 + B_2 = 180°).</p>
 
   </details>
 
@@ -2953,10 +2953,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab 18D: menurunkan konsep 'Latihan sintesis 3' secara runtut dan tepat.</p>
+  <p>Mengintegrasikan konsep segitiga kuadranal dengan aplikasi perhitungan waktu terbit dan azimut matahari.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Soal posisi bintang/matahari saat ufuk (z = 90°) untuk lintang 30°U dan deklinasi +15°. Pokok bahasan dilengkapi pengecekan konsistensi hasil terhadap kasus acuan.</p>
+  <p>Soal terpadu memperlihatkan langsung bahwa segitiga PZS saat terbit adalah contoh nyata segitiga kuadranal c = 90°.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cos H = −tan 30° tan 15° ≈ −0,5774 × 0,2679 ≈ −0,1547.</p>
@@ -2965,7 +2965,7 @@
   <p>H ≈ 98,90° ⇒ lama siang = 2H / 15° ≈ 13,19 jam!.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tentukan pula azimut terbit matahari dari cos A = sin 15° / cos 30° ≈ 0,2989 ⇒ A ≈ 72,6°. Latihan: buat satu contoh sederhana bertema 'Latihan sintesis 3' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>Tentukan pula azimut terbit matahari dari cos A = sin 15° / cos 30° ≈ 0,2989 ⇒ A ≈ 72,6°. Latihan: Pada lintang φ = 50°U saat δ = −10°, hitung sudut jam terbit H_0 dan perkirakan lama siang (jam).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 18D (Latihan sintesis 3): segitiga siku-siku/kuadranal Bab 18; oblik umum di Buku 22.</p>
@@ -2974,7 +2974,7 @@
   <p>Penghubung 18C ke 18E (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Latihan sintesis 3'.</p>
+  <p>Mengabaikan tanda negatif deklinasi δ saat matahari berada di belahan bumi selatan.</p>
 
   </details>
 
@@ -2985,19 +2985,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Indikator tuntas: membuktikan keterkaitan 'Latihan sintesis 4' dan memeriksa validitas hasilnya.</p>
+  <p>Menggabungkan pembelahan segitiga sama kaki (b = c = 65°, a = 80°) dengan konsistensi angka antar seluruh label.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Soal mencari sudut puncak dan tinggi segitiga sama kaki b = c = 65°, a = 80°. Inti materi dirangkai agar langsung siap digunakan pada subbab berikutnya.</p>
+  <p>Nilai akhir A ≈ 90,35°, B ≈ 66,97°, dan h ≈ 56,52° diverifikasi silang dari kedua separuh segitiga siku-siku.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>a/2 = 40°, hipotenusa b = 65°.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>sin(A/2) = sin 40° / sin 65° ≈ 0,7092 ⇒ A/2 ≈ 45,17° ⇒ A ≈ 90,34°.</p>
+  <p>sin(A/2) = sin 40° / sin 65° ≈ 0,7092 ⇒ A/2 ≈ 45,17° ⇒ A ≈ 90,35°.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan sintesis 4 (segitiga sama kaki b = c = 65°, alas a = 80°): bagi dua di titik tengah alas (a/2 = 40°). Diperoleh sin(A/2) = sin 40°/sin 65° ⇒ A ≈ 90,35°; cos B = tan 40° cot 65° ⇒ B ≈ 66,97°; dan tinggi cos h = cos 65°/cos 40° ⇒ h ≈ 56,52°. Latihan: balik salah satu besaran diketahui dan ditanyakan pada kasus 'Latihan sintesis 4'.</p>
+  <p>Latihan sintesis 4 (segitiga sama kaki b = c = 65°, alas a = 80°): bagi dua di titik tengah alas (a/2 = 40°). Diperoleh sin(A/2) = sin 40°/sin 65° ⇒ A ≈ 90,35°; cos B = tan 40° cot 65° ⇒ B ≈ 66,97°; dan tinggi cos h = cos 65°/cos 40° ⇒ h ≈ 56,52°. Latihan: Hitung lebihan sferis E dan luas segitiga sama kaki 18E (A ≈ 90,35°, B = C ≈ 66,97°) pada bola satuan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 18E (Latihan sintesis 4): segitiga siku-siku/kuadranal Bab 18; oblik umum di Buku 22.</p>
@@ -3006,7 +3006,7 @@
   <p>Penghubung 18D ke 18F (Van Brummelen, 2013, Bab 9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengasumsikan berlaku sifat geometri bidang datar pada persoalan 'Latihan sintesis 4'.</p>
+  <p>Menampilkan A ≈ 90,34° pada satu bagian dan A ≈ 90,35° pada bagian lain akibat perbedaan pembulatan antara.</p>
 
   </details>
 
@@ -3017,10 +3017,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Target kompetensi Bab 18F: memahami dan menerapkan 'Uji diagnostik benar/salah Buku 21'.</p>
+  <p>Mengevaluasi penguasaan akhir Buku 21 lewat uji diagnostik benar/salah atas seluruh aturan Napier dan kuadran.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Lima pernyataan uji konseptual seputar Aturan Napier, kuadran, kasus ambigu, dan segitiga kuadranal. Pembahasan menyoroti syarat berlakunya rumus dan interpretasi geometrisnya.</p>
+  <p>Pernyataan diagnostik merangkum jebakan tersering Bab 1–17 untuk memastikan kesiapan melangkah ke Buku 22.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Beri bukti atau contoh tandingan eksplisit.</p>
@@ -3029,7 +3029,7 @@
   <p>Pastikan semua kasus batas 90° telah diuji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>(1) 'A dan a selalu sekuadran bila C = 90°' (Benar). (2) 'Kasus (a, b) bisa memiliki dua solusi' (Salah, selalu tunggal!). (3) 'Pada segitiga siku-siku sferis, A + B selalu > 90°' (Benar). (4) 'Segitiga kuadranal adalah kutub dari segitiga siku-siku' (Benar). (5) 'Untuk c = 90°, cos C = +cos A cos B' (Salah, harus minus!). Latihan: buat satu contoh sederhana bertema 'Uji diagnostik benar/salah Buku 21' lalu tuliskan langkah penyelesaiannya.</p>
+  <p>(1) 'A dan a selalu sekuadran bila C = 90°' (Benar). (2) 'Kasus (a, b) bisa memiliki dua solusi' (Salah, selalu tunggal!). (3) 'Pada segitiga siku-siku sferis, A + B selalu &gt; 90°' (Benar). (4) 'Segitiga kuadranal adalah kutub dari segitiga siku-siku' (Benar). (5) 'Untuk c = 90°, cos C = +cos A cos B' (Salah, harus minus!). Latihan: Tentukan Benar/Salah beserta alasan singkat: (1) Dua kaki tumpul memberi c lancip; (2) (a, B) bisa ambigu; (3) cos C = cot a cot b pada c=90°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 18F (Uji diagnostik benar/salah Buku 21): segitiga siku-siku/kuadranal Bab 18; oblik umum di Buku 22.</p>
@@ -3038,7 +3038,7 @@
   <p>Penutup Buku 21; prasyarat Buku 22 (Hukum Trigonometri Sferis dan Penyelesaian Segitiga) (Van Brummelen, 2013, Bab 9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Hindari melompati verifikasi hasil antara atau salah memindahkan tanda pada 'Uji diagnostik benar/salah Buku 21'.</p>
+  <p>Menjawab berdasarkan ingatan rumus segitiga datar tanpa mengecek aturan kuadran dan tanda dualitas.</p>
 
   </details>
 
