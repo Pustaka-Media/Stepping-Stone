@@ -1026,7 +1026,7 @@
   <p>Jika a dan A berbeda kuadran atau sin a &gt; sin A, ada 0 solusi; jika a = A ≠ 90°, ada 1 solusi; jika keduanya sekuadran dengan sin a &lt; sin A, ada 2 solusi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>0 solusi jika (a, A beda kuadran) atau (sin a &gt; sin A); 1 solusi jika a = A = 90° atau sin a = sin A; 2 solusi jika a, A sekuadran dan sin a &lt; sin A.</p>
+  <p>0 solusi jika (a, A beda kuadran) atau (sin a &gt; sin A); 1 solusi jika a = A ≠ 90° (sedangkan a = A = 90° menghasilkan tak hingga banyak solusi birektangular); 2 solusi jika a, A sekuadran dan sin a &lt; sin A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan nilai sin a terhadap sin A terlebih dahulu.</p>
@@ -1398,7 +1398,7 @@
   <p>Cek bahwa A = B = C bila b = a (sama sisi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji pada a = b = c = 60°: sin(A/2) = sin 30° / sin 60° = 1/√3 ≈ 0,5774 ⇒ A/2 ≈ 35,26° ⇒ A ≈ 70,53° — COCOK 100% dengan cos B = 1/3 ⇒ B ≈ 70,53°!. Latihan: Hitung sudut puncak A untuk segitiga sama kaki b = c = 65° dan alas a = 40°.</p>
+  <p>Uji pada segitiga sama kaki b = c = 70°, a = 50° (a/2 = 25°): cos h = cos 70° / cos 25° ≈ 0,37738 ⇒ h ≈ 67,83°; sin(A/2) = sin 25° / sin 70° ≈ 0,44974 ⇒ A/2 ≈ 26,73° ⇒ A ≈ 53,45°. Latihan: Hitung sudut puncak A untuk segitiga sama kaki b = c = 65° dan alas a = 40°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 9B (Menghitung tinggi h dan sudut puncak A): segitiga siku-siku/kuadranal Bab 9; oblik umum di Buku 22.</p>
@@ -1559,7 +1559,7 @@
   <p>Langkahnya mencari segmen x dan tinggi h dari segitiga siku-siku ABD, lalu menghitung sisa y = |b − x| dan sisi ketiga a.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dari △ABD: tan x = tan c cos B dan sin p = sin c sin B; lalu y = a − x.</p>
+  <p>Dari △ABD (tinggi h dari B ke sisi b): tan x = tan c cos A dan sin h = sin c sin A; lalu y = |x − b|.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Dari △ACD (kaki y dan p): cos b = cos p cos y dan tan C = tan p / sin y.</p>
@@ -1597,7 +1597,7 @@
   <p>Selesaikan segitiga kedua dari (p, θ_2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk kasus ASA (A = 45°, B = 60°, c = 50°), tarik garis tinggi p dari A ke sisi BC: sin p = sin 50° sin 60° ≈ 0,66341 ⇒ p ≈ 41,56°; cot θ_1 = cos 50° tan 60° ≈ 1,11334 ⇒ θ_1 ≈ 41,93°; tan a_1 = tan 50° cos 60° ≈ 0,59588 ⇒ a_1 ≈ 30,79°. Maka θ_2 = A − θ_1 = 45° − 41,93° = 3,07°, sehingga tan a_2 = sin p tan θ_2 ≈ 0,66341 × 0,05363 ≈ 0,03558 ⇒ a_2 ≈ 2,04°, dan diperoleh sisi total a = a_1 + a_2 = 30,79° + 2,04° = 32,83°. Latihan: Dengan data segitiga hasil 10C (p ≈ 41,56°, θ_2 ≈ 3,07°), hitung sudut C menggunakan cos C = cos θ_2 sin p' atau cos C = cos a_2 sin θ_2 (cek C ≈ 87,70°).</p>
+  <p>Untuk kasus ASA (A = 45°, B = 60°, c = 50°), tarik garis tinggi p dari A ke sisi BC: sin p = sin 50° sin 60° ≈ 0,66341 ⇒ p ≈ 41,56°; cot θ_1 = cos 50° tan 60° ≈ 1,11334 ⇒ θ_1 ≈ 41,93°; tan a_1 = tan 50° cos 60° ≈ 0,59588 ⇒ a_1 ≈ 30,79°. Maka θ_2 = A − θ_1 = 45° − 41,93° = 3,07°, sehingga tan a_2 = sin p tan θ_2 ≈ 0,66341 × 0,05363 ≈ 0,03558 ⇒ a_2 ≈ 2,04°, dan diperoleh sisi total a = a_1 + a_2 = 30,79° + 2,04° = 32,83°. Latihan: Dengan data segitiga hasil 10C (p ≈ 41,56°, θ_2 ≈ 3,07°), hitung sudut C menggunakan cos C = cos p sin θ_2 (cos 41,56° × sin 3,07° ≈ 0,04007 ⇒ C ≈ 87,70°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 10C (Menyelesaikan kasus ASA memakai garis tinggi): segitiga siku-siku/kuadranal Bab 10; oblik umum di Buku 22.</p>
@@ -1661,7 +1661,7 @@
   <p>Gunakan Napier untuk siku-siku/kuadranal dan hukum oblik untuk segitiga umum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan penyelesaian segitiga oblik murni (a = 35°, b = 52°, C = 70°): metode garis tinggi memerlukan 5 langkah bertahap (mencari h, x, y = |b − x|, menguji tanda tumpul, lalu menghitung c), sedangkan Hukum Kosinus sisi di Buku 22 menyelesaikannya dalam 1 baris: cos c = cos 35° cos 52° + sin 35° sin 52° cos 70° ≈ 0,65257 ⇒ c ≈ 49,26°. Latihan: Sebutkan dua kasus input segitiga oblik (dari SSS, AAA, SAS, ASA, SSA, AAS) yang paling merepotkan jika dipaksa memakai garis tinggi.</p>
+  <p>Bandingkan penyelesaian segitiga oblik murni (a = 35°, b = 52°, C = 70°): metode garis tinggi memerlukan 5 langkah bertahap (mencari h, x, y = |b − x|, menguji tanda tumpul, lalu menghitung c), sedangkan Hukum Kosinus sisi di Buku 22 menyelesaikannya dalam 1 baris: cos c = cos 35° cos 52° + sin 35° sin 52° cos 70° ≈ 0,65891 ⇒ c ≈ 48,78°. Latihan: Sebutkan dua kasus input segitiga oblik (dari SSS, AAA, SAS, ASA, SSA, AAS) yang paling merepotkan jika dipaksa memakai garis tinggi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 10E (Alasan peralihan ke hukum oblik di Buku 22): segitiga siku-siku/kuadranal Bab 10; oblik umum di Buku 22.</p>
@@ -2734,7 +2734,7 @@
   <p>Tulis prefiks 'co-' secara eksplisit di setiap sektor sebelum menjabarkan ke sin/cos/tan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada a = 30°, b = 45°, lupa mengomplemenkan c memberi c = 48,4° dari sin c = cos a cos b — padahal yang benar cos c = cos a cos b ⇒ c = 52,24°!. Latihan: Tunjukkan perbedaan nilai antara rumus benar cos c = cos a cos b dan rumus keliru sin c = cos a cos b pada a = 40°, b = 50°.</p>
+  <p>Pada a = 30°, b = 45°, lupa mengomplemenkan c memberi c ≈ 37,76° dari sin c = cos a cos b — padahal yang benar cos c = cos a cos b ⇒ c = 52,24°!. Latihan: Tunjukkan perbedaan nilai antara rumus benar cos c = cos a cos b dan rumus keliru sin c = cos a cos b pada a = 40°, b = 50°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 17B (Lupa mengomplemenkan A, c, atau B): segitiga siku-siku/kuadranal Bab 17; oblik umum di Buku 22.</p>
