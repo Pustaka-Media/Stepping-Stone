@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan evolusi standar pemrograman PLC dari edisi awal 1993, Edisi 2 (2003), Edisi 3 (2013), hingga Edisi 4 (2025) beserta status bahasa secara tepat pada konteks sejarah revisi IEC 61131-3 dari edisi 1 hingga edisi 3 (2013) dan edisi 4 (2025).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan evolusi standar pemrograman PLC dari edisi awal 1993, Edisi 2 (2003), Edisi 3 (2013), hingga Edisi 4 (2025) beserta status bahasa secara tepat pada konteks sejarah revisi IEC 61131-3 dari edisi 1 hingga edisi 3 (2013) dan edisi 4 (2025).</p>
 
   <h4>Poin bahasan</h4>
   <p>Evolusi standar pemrograman PLC dari edisi awal 1993, Edisi 2 (2003), Edisi 3 (2013), hingga Edisi 4 (2025) beserta status bahasa.</p>
@@ -24,7 +24,7 @@
   <p>IEC 61131-3:2013 (edisi ke-3); IEC 61131-3:2025 (edisi ke-4); PADT (Programming and Debugging Tool); status deprecated pada IL.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Kronologi perubahan utama meliputi pengenalan OOP pada 2013, penandaan usang Instruction List (IL), dan penghapusan IL pada edisi 2025. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S4] (IEC 61131-3:2025).</p>
+  <p>Kronologi perubahan utama meliputi pengenalan OOP pada 2013, penandaan usang Instruction List (IL), dan penghapusan IL pada edisi 2025. Rujukan: [S3] (IEC 61131-3:2013); [S4] (IEC 61131-3:2025).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan berkas proyek lama berbasis IL (Edisi 2) dengan proyek modern LD/ST pada CODESYS V3.5 atau OpenPLC. Latihan: susun tabel tiga kolom yang memetakan tiga fitur baru IEC 61131-3:2013 terhadap dampak migrasi kode pabrik lama.</p>
@@ -46,7 +46,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan hubungan Bagian 3 dengan informasi umum (Part 1), uji perangkat (Part 2), panduan pengguna (Part 4), dan format XML (Part 10) secara tepat pada konteks posisi bagian 3 di dalam keluarga standar IEC 61131 (part 1 sampai part 10).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan hubungan Bagian 3 dengan informasi umum (Part 1), uji perangkat (Part 2), panduan pengguna (Part 4), dan format XML (Part 10) secara tepat pada konteks posisi bagian 3 di dalam keluarga standar IEC 61131 (part 1 sampai part 10).</p>
 
   <h4>Poin bahasan</h4>
   <p>Hubungan Bagian 3 dengan informasi umum (Part 1), uji perangkat (Part 2), panduan pengguna (Part 4), dan format XML (Part 10).</p>
@@ -55,7 +55,7 @@
   <p>IEC 61131-1:2003; IEC 61131-2:2017; IEC 61131-3:2013; IEC 61131-10:2019 (PLCopen XML).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Pemisahan tanggung jawab antara standar perangkat keras, semantik bahasa, dan pertukaran proyek lintas alat rekayasa. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S1] (IEC 61131-1:2003); [S2] (IEC 61131-2:2017); [S3] (IEC 61131-3:2013); [S5] (IEC 61131-10:2019); [S10] (IEC 61131-4:2004).</p>
+  <p>Pemisahan tanggung jawab antara standar perangkat keras, semantik bahasa, dan pertukaran proyek lintas alat rekayasa. Rujukan: [S1] (IEC 61131-1:2003); [S2] (IEC 61131-2:2017); [S3] (IEC 61131-3:2013); [S5] (IEC 61131-10:2019); [S10] (IEC 61131-4:2004).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gunakan bagan dependensi proyek yang menghubungkan spesifikasi perangkat IEC 61131-2:2017 ke kode aplikasi IEC 61131-3:2013 dan ekspor IEC 61131-10:2019. Latihan: petakan empat dokumen standar IEC 61131 untuk audit teknis mesin pengemasan baru.</p>
@@ -77,7 +77,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan perbedaan representasi visual aliran daya/sinyal/keadaan versus representasi tekstual berbasis pernyataan dan akumulator secara tepat pada konteks klasifikasi paradigma.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan perbedaan representasi visual aliran daya/sinyal/keadaan versus representasi tekstual berbasis pernyataan dan akumulator secara tepat pada konteks klasifikasi paradigma.</p>
 
   <h4>Poin bahasan</h4>
   <p>Perbedaan representasi visual aliran daya/sinyal/keadaan versus representasi tekstual berbasis pernyataan dan akumulator.</p>
@@ -86,7 +86,7 @@
   <p>Bahasa grafis: LD, FBD, SFC; bahasa tekstual: ST (terstruktur ala Pascal) dan IL (rendah ala assembly).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Karakteristik kognitif masing-masing paradigma saat dibaca oleh teknisi pemeliharaan versus insinyur perangkat lunak kontrol. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013).</p>
+  <p>Karakteristik kognitif masing-masing paradigma saat dibaca oleh teknisi pemeliharaan versus insinyur perangkat lunak kontrol. Rujukan: [S3] (IEC 61131-3:2013).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan satu logika interlock pompa yang sama dalam cuplikan LD, FBD, dan ST berdampingan. Latihan: tentukan paradigma paling sesuai bagi tim pemeliharaan listrik yang hanya terbiasa membaca skema relai.</p>
@@ -108,7 +108,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan mekanisme compliance table yang wajib disediakan pembuat IDE dan kontribusi PLCopen dalam mendorong keseragaman secara tepat pada konteks tingkat kepatuhan, tabel fitur vendor, dan peran konsorsium plcopen.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan mekanisme compliance table yang wajib disediakan pembuat IDE dan kontribusi PLCopen dalam mendorong keseragaman secara tepat pada konteks tingkat kepatuhan, tabel fitur vendor, dan peran konsorsium plcopen.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mekanisme compliance table yang wajib disediakan pembuat IDE dan kontribusi PLCopen dalam mendorong keseragaman.</p>
@@ -117,7 +117,7 @@
   <p>Feature Table; Common Elements; PLCopen TC6 XML; sertifikasi IEC 61131-3 Base/Extended.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Bagaimana dua lingkungan pengembangan yang sama-sama menyebut diri patuh standar tetap memiliki perbedaan fitur opsional. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Tabel Kepatuhan); [S9] (PLCopen 2016).</p>
+  <p>Bagaimana dua lingkungan pengembangan yang sama-sama menyebut diri patuh standar tetap memiliki perbedaan fitur opsional. Rujukan: [S3] (IEC 61131-3:2013, Tabel Kepatuhan); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Periksa contoh baris tabel kepatuhan tipe data LINT dan WSTRING pada lembar spesifikasi perangkat lunak. Latihan: buat daftar periksa lima item wajib untuk memverifikasi klaim kepatuhan IEC 61131-3:2013 dari dua alat rekayasa.</p>
@@ -139,7 +139,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan tahapan pemodelan kebutuhan, pemilihan bahasa per modul, pengkodean POU, simulasi, dan serah terima pabrik secara tepat pada konteks alur rekayasa aplikasi kontrol dari spesifikasi fungsi hingga komisioning.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan tahapan pemodelan kebutuhan, pemilihan bahasa per modul, pengkodean POU, simulasi, dan serah terima pabrik secara tepat pada konteks alur rekayasa aplikasi kontrol dari spesifikasi fungsi hingga komisioning.</p>
 
   <h4>Poin bahasan</h4>
   <p>Tahapan pemodelan kebutuhan, pemilihan bahasa per modul, pengkodean POU, simulasi, dan serah terima pabrik.</p>
@@ -148,7 +148,7 @@
   <p>FDS (Functional Design Specification); arsitektur POU; FAT (Factory Acceptance Test); SAT (Site Acceptance Test).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Keterkaitan antara kualitas dekomposisi awal dan kemudahan pemecahan masalah saat lini produksi berjalan 24 jam. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013).</p>
+  <p>Keterkaitan antara kualitas dekomposisi awal dan kemudahan pemecahan masalah saat lini produksi berjalan 24 jam. Rujukan: [S3] (IEC 61131-3:2013).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun alur empat tahap untuk mesin pencucian botol yang memisahkan mode otomatis (SFC), kendali suhu (FBD), dan interlock katup (LD). Latihan: tuliskan pembagian tugas bahasa untuk tiga modul utama dalam satu proyek pengisian cairan.</p>
@@ -177,7 +177,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan definisi Configuration sebagai wadah perangkat lunak teratas yang merepresentasikan satu sistem PLC atau rak kontrol secara tepat pada konteks hierarki configuration dan pemetaan perangkat keras kontroler.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan definisi Configuration sebagai wadah perangkat lunak teratas yang merepresentasikan satu sistem PLC atau rak kontrol secara tepat pada konteks hierarki configuration dan pemetaan perangkat keras kontroler.</p>
 
   <h4>Poin bahasan</h4>
   <p>Definisi Configuration sebagai wadah perangkat lunak teratas yang merepresentasikan satu sistem PLC atau rak kontrol.</p>
@@ -186,7 +186,7 @@
   <p>CONFIGURATION ... END_CONFIGURATION; VAR_GLOBAL; access paths; pemetaan I/O fisik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Isolasi batas konfigurasi untuk sistem terpusat vs multi-kontroler serta hubungan variabel global terhadap antarmuka luar. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Model Konfigurasi); [S8] (Bab 2).</p>
+  <p>Isolasi batas konfigurasi untuk sistem terpusat vs multi-kontroler serta hubungan variabel global terhadap antarmuka luar. Rujukan: [S3] (IEC 61131-3:2013, Model Konfigurasi); [S8] (Bab 2).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gambarkan struktur Configuration untuk stasiun pemilah kotak dengan dua jalur sensor dan satu konveyor utama. Latihan: rancang blok deklarasi CONFIGURATION ringkas yang mendefinisikan dua variabel global status darurat dan mode operasi.</p>
@@ -208,7 +208,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan peran Resource dalam mewakili satu CPU atau unit pemrosesan independen di dalam sebuah Configuration secara tepat pada konteks resource sebagai inti pemrosesan dan isolasi domain eksekusi.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan peran Resource dalam mewakili satu CPU atau unit pemrosesan independen di dalam sebuah Configuration secara tepat pada konteks resource sebagai inti pemrosesan dan isolasi domain eksekusi.</p>
 
   <h4>Poin bahasan</h4>
   <p>Peran Resource dalam mewakili satu CPU atau unit pemrosesan independen di dalam sebuah Configuration.</p>
@@ -217,7 +217,7 @@
   <p>RESOURCE ... ON &lt;processor_type&gt; END_RESOURCE; CPU multi-core; pemisahan memori lokal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Bagaimana satu Configuration dapat menampung lebih dari satu Resource yang berjalan paralel tanpa saling menimpa memori lokal. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Model Konfigurasi); [S8] (Bab 2).</p>
+  <p>Bagaimana satu Configuration dapat menampung lebih dari satu Resource yang berjalan paralel tanpa saling menimpa memori lokal. Rujukan: [S3] (IEC 61131-3:2013, Model Konfigurasi); [S8] (Bab 2).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Modelkan kontroler mesin cetak dengan Resource_Motion dan Resource_HMI_Logic terpisah. Latihan: sebutkan dua risiko ketika dua Resource mengakses variabel yang sama tanpa mekanisme sinkronisasi yang jelas.</p>
@@ -239,7 +239,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan jenis-jenis Task yang mengendalikan kapan dan seberapa sering sebuah Program atau instance Function Block dijalankan secara tepat pada konteks deklarasi task.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan jenis-jenis Task yang mengendalikan kapan dan seberapa sering sebuah Program atau instance Function Block dijalankan secara tepat pada konteks deklarasi task.</p>
 
   <h4>Poin bahasan</h4>
   <p>Jenis-jenis Task yang mengendalikan kapan dan seberapa sering sebuah Program atau instance Function Block dijalankan.</p>
@@ -248,7 +248,7 @@
   <p>TASK name (INTERVAL := T#10ms, PRIORITY := 2); SINGLE := trigger_bool; freewheeling task.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Perbedaan perilaku jitter, latensi respons, dan potensi starvation antara tugas periodik, event-driven, dan latar belakang. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Model Konfigurasi); [S8] (Bab 2).</p>
+  <p>Perbedaan perilaku jitter, latensi respons, dan potensi starvation antara tugas periodik, event-driven, dan latar belakang. Rujukan: [S3] (IEC 61131-3:2013, Model Konfigurasi); [S8] (Bab 2).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh sistem konveyor pemilah: Task_Sensor (T#5ms, prioritas 1), Task_Analog (T#20ms, prioritas 2), dan Task_Log (T#100ms, prioritas 3); rasio laju pindai Task_Sensor terhadap Task_Log adalah 20:1. Latihan: jelaskan dampak apabila Task_Log diberi prioritas 1 di atas Task_Sensor.</p>
@@ -270,7 +270,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan aturan deklarasi WITH pada IEC 61131-3:2013 untuk menugaskan unit eksekusi ke jadwal waktu tertentu secara tepat pada konteks pengikatan program dan instance function block ke dalam task.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan aturan deklarasi WITH pada IEC 61131-3:2013 untuk menugaskan unit eksekusi ke jadwal waktu tertentu secara tepat pada konteks pengikatan program dan instance function block ke dalam task.</p>
 
   <h4>Poin bahasan</h4>
   <p>Aturan deklarasi WITH pada IEC 61131-3:2013 untuk menugaskan unit eksekusi ke jadwal waktu tertentu.</p>
@@ -279,7 +279,7 @@
   <p>PROGRAM P1 WITH Task_PID_FBD : ControlLoop; FB instance binding; eksekusi berurutan dalam satu Task.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Konsekuensi urutan deklarasi terhadap aliran data antar-program dalam siklus task yang sama (zero-cycle vs one-cycle delay). (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Model Konfigurasi); [S8] (Bab 2).</p>
+  <p>Konsekuensi urutan deklarasi terhadap aliran data antar-program dalam siklus task yang sama (zero-cycle vs one-cycle delay). Rujukan: [S3] (IEC 61131-3:2013, Model Konfigurasi); [S8] (Bab 2).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun deklarasi pengikatan tiga Program (P_ReadSensor, P_Compute, P_DriveOut) pada satu Resource dengan urutan deterministik. Latihan: jelaskan perubahan keterlambatan sinyal bila urutan P_Compute dan P_DriveOut dibalik.</p>
@@ -301,7 +301,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan mekanisme berbagi data lintas Resource secara terstruktur melalui Access Paths tanpa melanggar batas cakupan secara tepat pada konteks variabel global, access paths, dan komunikasi internal antar-resource.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan mekanisme berbagi data lintas Resource secara terstruktur melalui Access Paths tanpa melanggar batas cakupan secara tepat pada konteks variabel global, access paths, dan komunikasi internal antar-resource.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mekanisme berbagi data lintas Resource secara terstruktur melalui Access Paths tanpa melanggar batas cakupan.</p>
@@ -310,7 +310,7 @@
   <p>VAR_ACCESS ... READ_ONLY / READ_WRITE; VAR_GLOBAL; konsistensi snapshot data.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Pentingnya penentuan arah akses baca-tulis tunggal (single-writer principle) untuk mencegah data korup pada pemrosesan paralel. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Model Konfigurasi); [S8] (Bab 2).</p>
+  <p>Pentingnya penentuan arah akses baca-tulis tunggal (single-writer principle) untuk mencegah data korup pada pemrosesan paralel. Rujukan: [S3] (IEC 61131-3:2013, Model Konfigurasi); [S8] (Bab 2).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Rancang deklarasi VAR_ACCESS untuk mengekspor nilai suhu proses dari Resource_Temp ke tampilan diagnostik dengan atribut READ_ONLY. Latihan: tuliskan kebijakan single-writer untuk tiga variabel status mesin antar dua Resource.</p>
@@ -339,7 +339,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan rentang bit, presisi, serta pemilihan tipe SINT, INT, DINT, LINT, USINT, UINT, UDINT, ULINT, REAL, dan LREAL secara tepat pada konteks tipe data bilangan bulat bertanda/tak bertanda dan titik mengambang.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan rentang bit, presisi, serta pemilihan tipe SINT, INT, DINT, LINT, USINT, UINT, UDINT, ULINT, REAL, dan LREAL secara tepat pada konteks tipe data bilangan bulat bertanda/tak bertanda dan titik mengambang.</p>
 
   <h4>Poin bahasan</h4>
   <p>Rentang bit, presisi, serta pemilihan tipe SINT, INT, DINT, LINT, USINT, UINT, UDINT, ULINT, REAL, dan LREAL.</p>
@@ -348,7 +348,7 @@
   <p>INT (16-bit, −32.768 s.d. 32.767); DINT (32-bit); REAL (IEEE 754 32-bit); LREAL (64-bit).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Trade-off antara penggunaan memori, kecepatan eksekusi CPU, dan risiko overflow atau kehilangan presisi saat integrasi numerik. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Tipe Data); [S8] (Bab 3).</p>
+  <p>Trade-off antara penggunaan memori, kecepatan eksekusi CPU, dan risiko overflow atau kehilangan presisi saat integrasi numerik. Rujukan: [S3] (IEC 61131-3:2013, Tipe Data); [S8] (Bab 3).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung penggunaan memori 16 kanal analog INT (32 byte) dibandingkan LREAL (128 byte) pada buffer I/O. Latihan: pilih tipe data paling aman untuk penghitung total produksi botol yang mencapai 50 juta unit per tahun dan buktikan tidak terjadi overflow.</p>
@@ -370,7 +370,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan karakteristik BOOL, BYTE, WORD, DWORD, LWORD, CHAR, WCHAR, STRING, dan WSTRING dalam pengolahan status serta teks secara tepat pada konteks tipe data bit-string, boolean, karakter, dan string panjang variabel.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan karakteristik BOOL, BYTE, WORD, DWORD, LWORD, CHAR, WCHAR, STRING, dan WSTRING dalam pengolahan status serta teks secara tepat pada konteks tipe data bit-string, boolean, karakter, dan string panjang variabel.</p>
 
   <h4>Poin bahasan</h4>
   <p>Karakteristik BOOL, BYTE, WORD, DWORD, LWORD, CHAR, WCHAR, STRING, dan WSTRING dalam pengolahan status serta teks.</p>
@@ -379,7 +379,7 @@
   <p>BOOL (TRUE/FALSE); WORD (16-bit tanpa interpretasi aritmatika); STRING['...'] vs WSTRING["..."] (ISO/IEC 10646).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Perbedaan semantik antara bit-string (masking/pola bit) dan bilangan bulat serta pengelolaan batas panjang karakter. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Tipe Data); [S8] (Bab 3).</p>
+  <p>Perbedaan semantik antara bit-string (masking/pola bit) dan bilangan bulat serta pengelolaan batas panjang karakter. Rujukan: [S3] (IEC 61131-3:2013, Tipe Data); [S8] (Bab 3).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan pemetaan 8 status katup dalam satu BYTE dibandingkan delapan tag BOOL terpisah. Latihan: tentukan perbedaan tanda kutip literal antara STRING dan WSTRING untuk menyimpan kode batch dan nama operator berkarakter khusus.</p>
@@ -401,7 +401,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan format baku IEC 61131-3:2013 untuk menyatakan selang waktu dan cap waktu dengan presisi milidetik hingga nanodetik secara tepat pada konteks literal waktu, durasi, tanggal, dan jam (time, ltime, date, tod, dt).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan format baku IEC 61131-3:2013 untuk menyatakan selang waktu dan cap waktu dengan presisi milidetik hingga nanodetik secara tepat pada konteks literal waktu, durasi, tanggal, dan jam (time, ltime, date, tod, dt).</p>
 
   <h4>Poin bahasan</h4>
   <p>Format baku IEC 61131-3:2013 untuk menyatakan selang waktu dan cap waktu dengan presisi milidetik hingga nanodetik.</p>
@@ -410,7 +410,7 @@
   <p>T#6m30s15ms (nilai overflow unit tunggal hanya sah pada unit paling kiri seperti T#90s); LTIME (64-bit nanodetik); D#2026-12-23; TOD#14:30:00; DT#2026-12-23-14:30:00.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Penerapan tipe durasi yang tahan terhadap pergantian tanggal dan perbedaan TIME vs LTIME pada kontrol gerak cepat. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Tipe Data); [S8] (Bab 3).</p>
+  <p>Penerapan tipe durasi yang tahan terhadap pergantian tanggal dan perbedaan TIME vs LTIME pada kontrol gerak cepat. Rujukan: [S3] (IEC 61131-3:2013, Tipe Data); [S8] (Bab 3).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tuliskan literal TIME untuk jeda pembersihan 2 menit 45 detik 500 ms serta cap waktu kalibrasi harian menggunakan DT. Latihan: konversi 1,25 jam ke format literal durasi IEC baku dan periksa apakah nilainya berada dalam rentang TIME 32-bit.</p>
@@ -432,7 +432,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan hierarki tipe abstrak yang dipakai dalam definisi fungsi standar agar dapat menerima berbagai lebar tipe data secara tepat pada konteks tipe data generik (any_num, any_bit, any_int) untuk fungsi polimorfik.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan hierarki tipe abstrak yang dipakai dalam definisi fungsi standar agar dapat menerima berbagai lebar tipe data secara tepat pada konteks tipe data generik (any_num, any_bit, any_int) untuk fungsi polimorfik.</p>
 
   <h4>Poin bahasan</h4>
   <p>Hierarki tipe abstrak yang dipakai dalam definisi fungsi standar agar dapat menerima berbagai lebar tipe data.</p>
@@ -441,7 +441,7 @@
   <p>ANY; ANY_ELEMENTARY; ANY_MAGNITUDE; ANY_NUM; ANY_REAL; ANY_INT; ANY_BIT; ANY_STRING; ANY_DATE.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Cara kompiler memeriksa kecocokan tipe saat pemanggilan fungsi standar dan mencegah pencampuran tipe yang tidak aman. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Tipe Data); [S8] (Bab 3).</p>
+  <p>Cara kompiler memeriksa kecocokan tipe saat pemanggilan fungsi standar dan mencegah pencampuran tipe yang tidak aman. Rujukan: [S3] (IEC 61131-3:2013, Tipe Data); [S8] (Bab 3).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan tanda tangan fungsi standar LIMIT yang menerima ANY_ELEMENTARY untuk membatasi tekanan proses. Latihan: tentukan tiga tipe konkret yang sah dan dua tipe yang tidak sah untuk parameter bertipe ANY_SIGNED.</p>
@@ -463,7 +463,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan pemodelan struktur domain mesin yang rapi menggunakan enumerasi bernama, batas nilai, larik, dan struktur komposit secara tepat pada konteks tipe turunan pengguna (UDT).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan pemodelan struktur domain mesin yang rapi menggunakan enumerasi bernama, batas nilai, larik, dan struktur komposit secara tepat pada konteks tipe turunan pengguna (UDT).</p>
 
   <h4>Poin bahasan</h4>
   <p>Pemodelan struktur domain mesin yang rapi menggunakan enumerasi bernama, batas nilai, larik, dan struktur komposit.</p>
@@ -472,7 +472,7 @@
   <p>TYPE ... END_TYPE; STRUCT; ARRAY[1..10] OF REAL; ENUM (Idle, Run, Fault); INT(4..20); REF_TO.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Manfaat UDT dalam memadatkan antarmuka blok fungsi, menjaga konsistensi memori retentif, dan melarang aritmatika pada pointer. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Tipe Data); [S8] (Bab 3).</p>
+  <p>Manfaat UDT dalam memadatkan antarmuka blok fungsi, menjaga konsistensi memori retentif, dan melarang aritmatika pada pointer. Rujukan: [S3] (IEC 61131-3:2013, Tipe Data); [S8] (Bab 3).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Definisikan STRUCT Calibration_t (16 byte: offset REAL, gain REAL, status INT, valid BOOL, cadangan 5 byte) untuk 10 kanal sensor tekanan (total 160 B). Latihan: rancang tipe ENUM StatusPompa_t (Stopped, Starting, Running, Fault) dan subrange arus 4..20 mA.</p>
@@ -501,7 +501,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan perbedaan cara melewatkan data berdasarkan nilai (pass-by-value) versus referensi (pass-by-reference) dan masa hidup nilai secara tepat pada konteks kelas cakupan variabel.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan perbedaan cara melewatkan data berdasarkan nilai (pass-by-value) versus referensi (pass-by-reference) dan masa hidup nilai secara tepat pada konteks kelas cakupan variabel.</p>
 
   <h4>Poin bahasan</h4>
   <p>Perbedaan cara melewatkan data berdasarkan nilai (pass-by-value) versus referensi (pass-by-reference) dan masa hidup nilai.</p>
@@ -510,7 +510,7 @@
   <p>VAR (lokal persisten); VAR_TEMP (hilang tiap siklus); VAR_IN_OUT (referensi dua arah); CONSTANT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Kapan memakai VAR_IN_OUT untuk struktur besar agar menghemat penyalinan memori serta mencegah perubahan tak sengaja dengan CONSTANT. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Variabel); [S8] (Bab 3).</p>
+  <p>Kapan memakai VAR_IN_OUT untuk struktur besar agar menghemat penyalinan memori serta mencegah perubahan tak sengaja dengan CONSTANT. Rujukan: [S3] (IEC 61131-3:2013, Variabel); [S8] (Bab 3).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gunakan STRUCT Recipe_t 32 byte sebagai parameter VAR_IN_OUT pada fungsi validasi resep. Latihan: pilih kelas cakupan tepat untuk (a) penghitung pulsa internal FB, (b) batas atas tetap, dan (c) variabel perantara perhitungan siklus.</p>
@@ -532,7 +532,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan sintaks prefiks lokasi, ukuran (X, B, W, D, L), dan praktik pemisahan alamat fisik perangkat keras dari logika kontrol secara tepat pada konteks pengalamatan langsung (%i, %q, %m) versus pengikatan variabel simbolik.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan sintaks prefiks lokasi, ukuran (X, B, W, D, L), dan praktik pemisahan alamat fisik perangkat keras dari logika kontrol secara tepat pada konteks pengalamatan langsung (%i, %q, %m) versus pengikatan variabel simbolik.</p>
 
   <h4>Poin bahasan</h4>
   <p>Sintaks prefiks lokasi, ukuran (X, B, W, D, L), dan praktik pemisahan alamat fisik perangkat keras dari logika kontrol.</p>
@@ -541,7 +541,7 @@
   <p>%IX0.0 (input bit); %QW4 (output word); %MD10 (memori double word); AT %IX1.2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Alasan rekayasa modern lebih membatasi pengalamatan langsung hanya pada lapisan pemetaan I/O terpusat. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Variabel); [S8] (Bab 3).</p>
+  <p>Alasan rekayasa modern lebih membatasi pengalamatan langsung hanya pada lapisan pemetaan I/O terpusat. Rujukan: [S3] (IEC 61131-3:2013, Variabel); [S8] (Bab 3).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan deklarasi pengikatan 64 DI (8 byte) dan 16 AI 16-bit (32 byte) sehingga total citra input menjadi 40 byte. Latihan: tuliskan deklarasi variabel simbolik untuk tombol Start di input byte 2 bit 3 dan katup keluar di output byte 0 bit 5.</p>
@@ -563,7 +563,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan perilaku variabel saat cold start, warm start, dan kehilangan daya listrik utama secara tepat pada konteks memori retentif (retain, non_retain, persistent) dan ketahanan mati listrik.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan perilaku variabel saat cold start, warm start, dan kehilangan daya listrik utama secara tepat pada konteks memori retentif (retain, non_retain, persistent) dan ketahanan mati listrik.</p>
 
   <h4>Poin bahasan</h4>
   <p>Perilaku variabel saat cold start, warm start, dan kehilangan daya listrik utama.</p>
@@ -572,7 +572,7 @@
   <p>VAR RETAIN; PERSISTENT; warm restart vs cold restart; baterai/NVRAM/kapasitor super.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Pemisahan ketat antara memori retentif kalibrasi/log produksi (contoh 20 titik kalibrasi × 16 B + 8 counter × 4 B = 352 B) dan bit perintah sesaat NON_RETAIN. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Variabel); [S8] (Bab 3).</p>
+  <p>Pemisahan ketat antara memori retentif kalibrasi/log produksi (contoh 20 titik kalibrasi × 16 B + 8 counter × 4 B = 352 B) dan bit perintah sesaat NON_RETAIN. Rujukan: [S3] (IEC 61131-3:2013, Variabel); [S8] (Bab 3).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Pisahkan parameter kalibrasi pompa (RETAIN) dari bit perintah mulai sesaat (NON_RETAIN) agar mesin tidak langsung bergerak saat listrik pulih. Latihan: klasifikasikan lima variabel mesin konveyor ke kelompok RETAIN atau NON_RETAIN beserta alasan keselamatannya.</p>
@@ -594,7 +594,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan prioritas antara nilai awal bawaan tipe data, nilai awal deklarasi UDT, dan nilai awal instansiasi variabel secara tepat pada konteks nilai awal (initial value), urutan inisialisasi, dan status aman awal.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan prioritas antara nilai awal bawaan tipe data, nilai awal deklarasi UDT, dan nilai awal instansiasi variabel secara tepat pada konteks nilai awal (initial value), urutan inisialisasi, dan status aman awal.</p>
 
   <h4>Poin bahasan</h4>
   <p>Prioritas antara nilai awal bawaan tipe data, nilai awal deklarasi UDT, dan nilai awal instansiasi variabel.</p>
@@ -603,7 +603,7 @@
   <p>xReady : BOOL := FALSE; nMaxSpd : INT := 1200; default zero-initialization.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Pencegahan kondisi transien berbahaya selama siklus pertama setelah unduh program atau restart kontroler. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Variabel); [S8] (Bab 3).</p>
+  <p>Pencegahan kondisi transien berbahaya selama siklus pertama setelah unduh program atau restart kontroler. Rujukan: [S3] (IEC 61131-3:2013, Variabel); [S8] (Bab 3).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan deklarasi inisialisasi aman untuk setelan tekanan awal 0,0 bar dan status valve tertutup saat boot. Latihan: jelaskan nilai efektif variabel ketika tipe dasar bernilai awal 10 tetapi instansinya diinisialisasi ke 25.</p>
@@ -625,7 +625,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan konvensi penamaan variabel agar tipe data dan maksud fungsional langsung terbaca di kode ST, LD, maupun FBD secara tepat pada konteks higienitas penamaan, prefiks tipe (hungarian/plcopen), dan jejak audit.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan konvensi penamaan variabel agar tipe data dan maksud fungsional langsung terbaca di kode ST, LD, maupun FBD secara tepat pada konteks higienitas penamaan, prefiks tipe (hungarian/plcopen), dan jejak audit.</p>
 
   <h4>Poin bahasan</h4>
   <p>Konvensi penamaan variabel agar tipe data dan maksud fungsional langsung terbaca di kode ST, LD, maupun FBD.</p>
@@ -634,7 +634,7 @@
   <p>bStartCmd (BOOL); nCycleCnt (INT); rTempSP (REAL); tDelay (TIME); stRecipe (STRUCT).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Keseimbangan antara keterbacaan manusia dan keterbatasan panjang identifier di lingkungan pemrograman lama. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Variabel); [S8] (Bab 3).</p>
+  <p>Keseimbangan antara keterbacaan manusia dan keterbatasan panjang identifier di lingkungan pemrograman lama. Rujukan: [S3] (IEC 61131-3:2013, Variabel); [S8] (Bab 3).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Konversi lima nama kabur (v1, tmp, flag, val, x) menjadi nama simbolik sesuai panduan penamaan PLCopen. Latihan: buat aturan penamaan singkat untuk membedakan sinyal masukan fisik, perintah keluaran, dan status internal.</p>
@@ -663,7 +663,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan kriteria pemisahan berdasarkan penyimpanan status internal (stateful vs stateless) dan keterikatan langsung ke Task secara tepat pada konteks perbedaan fundamental function (fc), function block (fb), dan program (prg).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan kriteria pemisahan berdasarkan penyimpanan status internal (stateful vs stateless) dan keterikatan langsung ke Task secara tepat pada konteks perbedaan fundamental function (fc), function block (fb), dan program (prg).</p>
 
   <h4>Poin bahasan</h4>
   <p>Kriteria pemisahan berdasarkan penyimpanan status internal (stateful vs stateless) dan keterikatan langsung ke Task.</p>
@@ -672,7 +672,7 @@
   <p>FUNCTION (tanpa memori antar-panggilan); FUNCTION_BLOCK (berstatus dengan instance data); PROGRAM (puncak pengikat Task).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Dampak kesalahan memilih FC saat dibutuhkan memori status (seperti integrator atau deteksi tepi) terhadap perilaku kontrol. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, POU); [S8] (Bab 4).</p>
+  <p>Dampak kesalahan memilih FC saat dibutuhkan memori status (seperti integrator atau deteksi tepi) terhadap perilaku kontrol. Rujukan: [S3] (IEC 61131-3:2013, POU); [S8] (Bab 4).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan fungsi penskalaan linier FC_Scale (stateless) dengan blok kendali motor FB_Motor (64 B instance) dan PRG_MainLine. Latihan: tentukan jenis POU paling tepat untuk (a) konversi °C ke K, (b) deteksi tepi naik tombol, dan (c) koordinator lini.</p>
@@ -694,7 +694,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan anatomi deklarasi FUNCTION, penetapan nilai balik melalui nama fungsi, serta sifat deterministik tanpa efek samping secara tepat pada konteks function (fc).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan anatomi deklarasi FUNCTION, penetapan nilai balik melalui nama fungsi, serta sifat deterministik tanpa efek samping secara tepat pada konteks function (fc).</p>
 
   <h4>Poin bahasan</h4>
   <p>Anatomi deklarasi FUNCTION, penetapan nilai balik melalui nama fungsi, serta sifat deterministik tanpa efek samping.</p>
@@ -703,7 +703,7 @@
   <p>FUNCTION CalcFlow : REAL; VAR_INPUT ... END_VAR; bebas variabel global bila memungkinkan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa Function yang murni (pure function) sangat mudah diuji secara terisolasi di seluruh bahasa LD, FBD, dan ST. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, POU); [S8] (Bab 4).</p>
+  <p>Mengapa Function yang murni (pure function) sangat mudah diuji secara terisolasi di seluruh bahasa LD, FBD, dan ST. Rujukan: [S3] (IEC 61131-3:2013, POU); [S8] (Bab 4).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tulis kerangka tanda tangan fungsi FC_ClampReal yang membatasi nilai input di antara rMin dan rMax. Latihan: jelaskan mengapa menulis ke variabel global di dalam FC merusak keterujian ulang di banyak Task.</p>
@@ -725,7 +725,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan mekanisme instansiasi FB sehingga satu definisi kode melayani puluhan aktuator dengan memori independen secara tepat pada konteks function block (fb).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan mekanisme instansiasi FB sehingga satu definisi kode melayani puluhan aktuator dengan memori independen secara tepat pada konteks function block (fb).</p>
 
   <h4>Poin bahasan</h4>
   <p>Mekanisme instansiasi FB sehingga satu definisi kode melayani puluhan aktuator dengan memori independen.</p>
@@ -734,7 +734,7 @@
   <p>fbMotor1 : FB_Motor; fbMotor2 : FB_Motor; struktur memori instance terpisah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Menghitung jejak memori FB: 12 motor (12 × 64 B = 768 B), 6 PID (6 × 128 B = 768 B), 1 SFC master (512 B), ditambah array (4.096 B) = 6.144 B. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, POU); [S8] (Bab 4).</p>
+  <p>Menghitung jejak memori FB: 12 motor (12 × 64 B = 768 B), 6 PID (6 × 128 B = 768 B), 1 SFC master (512 B), ditambah array (4.096 B) = 6.144 B. Rujukan: [S3] (IEC 61131-3:2013, POU); [S8] (Bab 4).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan dua motor pompa yang berbagi satu definisi FB_Motor namun memiliki timer start dan alarm trip masing-masing. Latihan: hitung total memori instance apabila jumlah motor bertambah menjadi 18 unit dan PID menjadi 8 unit.</p>
@@ -756,7 +756,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan bagaimana Program mengumpulkan pemetaan I/O, memanggil FB/FC bawahan, dan bertindak sebagai titik masuk eksekusi Task secara tepat pada konteks program (prg).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan bagaimana Program mengumpulkan pemetaan I/O, memanggil FB/FC bawahan, dan bertindak sebagai titik masuk eksekusi Task secara tepat pada konteks program (prg).</p>
 
   <h4>Poin bahasan</h4>
   <p>Bagaimana Program mengumpulkan pemetaan I/O, memanggil FB/FC bawahan, dan bertindak sebagai titik masuk eksekusi Task.</p>
@@ -765,7 +765,7 @@
   <p>PROGRAM PRG_Conveyor; hanya Program yang dapat diikat langsung ke Task melalui kata kunci WITH.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Struktur berlapis yang sehat agar Program tidak membengkak menjadi ribuan baris logika campuran. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, POU); [S8] (Bab 4).</p>
+  <p>Struktur berlapis yang sehat agar Program tidak membengkak menjadi ribuan baris logika campuran. Rujukan: [S3] (IEC 61131-3:2013, POU); [S8] (Bab 4).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gambarkan diagram panggilan PRG_Main yang mengoordinasikan FB_SensorFilter, FB_PID_Zone, dan FB_ValveOut. Latihan: pisahkan 10 tugas kecil lini pengemasan ke dalam tiga Program sesuai laju pindainya.</p>
@@ -787,7 +787,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan peran pin enable input (EN) dan enable output (ENO) pada LD/FBD untuk menjaga kejelasan alur kesalahan secara tepat pada konteks en/eno pada pemanggilan grafis dan penanganan eksekusi bersyarat.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan peran pin enable input (EN) dan enable output (ENO) pada LD/FBD untuk menjaga kejelasan alur kesalahan secara tepat pada konteks en/eno pada pemanggilan grafis dan penanganan eksekusi bersyarat.</p>
 
   <h4>Poin bahasan</h4>
   <p>Peran pin enable input (EN) dan enable output (ENO) pada LD/FBD untuk menjaga kejelasan alur kesalahan.</p>
@@ -796,7 +796,7 @@
   <p>EN := TRUE (eksekusi blok); ENO := FALSE (menandakan kegagalan seperti pembagian nol atau overflow).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Perbedaan perilaku pemanggilan FB saat EN bernilai FALSE: blok dilewati dan nilai keluaran sebelumnya tetap bertahan. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, POU); [S8] (Bab 4).</p>
+  <p>Perbedaan perilaku pemanggilan FB saat EN bernilai FALSE: blok dilewati dan nilai keluaran sebelumnya tetap bertahan. Rujukan: [S3] (IEC 61131-3:2013, POU); [S8] (Bab 4).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan pemanggilan fungsi konversi dengan pin EN dihubungkan ke sinyal validitas sensor. Latihan: jelaskan risiko memutus pin EN pada blok PID yang sedang mengendalikan pemanas di tengah siklus operasi.</p>
@@ -818,7 +818,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan menegaskan garis demarkasi antara pengenalan POU di Buku 16 dan desain modular skala besar di Buku 18 secara tepat pada konteks ringkasan batas cakupan organisasi POU menuju buku 18.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan menegaskan garis demarkasi antara pengenalan POU di Buku 16 dan desain modular skala besar di Buku 18 secara tepat pada konteks ringkasan batas cakupan organisasi POU menuju buku 18.</p>
 
   <h4>Poin bahasan</h4>
   <p>Menegaskan garis demarkasi antara pengenalan POU di Buku 16 dan desain modular skala besar di Buku 18.</p>
@@ -827,7 +827,7 @@
   <p>Batas cakupan: konsep FC/FB/PRG ringkas di Buku 16 vs arsitektur pustaka & standar proyek penuh di Buku 18.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Checklist transisi yang memudahkan pembaca memahami kapan perlu merujuk ke Buku 18 untuk proyek pabrik besar. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, POU); [S8] (Bab 4).</p>
+  <p>Checklist transisi yang memudahkan pembaca memahami kapan perlu merujuk ke Buku 18 untuk proyek pabrik besar. Rujukan: [S3] (IEC 61131-3:2013, POU); [S8] (Bab 4).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan diagram POU sistem satu mesin (4 blok) dengan arsitektur pabrik multi-lini yang membutuhkan pustaka versi terpisah. Latihan: tulis tiga pertanyaan desain POU yang berada di luar cakupan ringkas Buku 16 dan harus dirujuk ke Buku 18.</p>
@@ -856,7 +856,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan konsep process image input/output yang menjamin konsistensi sinyal selama satu siklus evaluasi logika secara tepat pada konteks tahapan siklus pindai klasik.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan konsep process image input/output yang menjamin konsistensi sinyal selama satu siklus evaluasi logika secara tepat pada konteks tahapan siklus pindai klasik.</p>
 
   <h4>Poin bahasan</h4>
   <p>Konsep process image input/output yang menjamin konsistensi sinyal selama satu siklus evaluasi logika.</p>
@@ -865,7 +865,7 @@
   <p>Input Scan (0,35 ms contoh) → Program Execution → Output Scan (0,28 ms contoh) → Housekeeping.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa citra proses mencegah perubahan sinyal masukan di tengah evaluasi logika menghasilkan keputusan yang kontradiktif. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
+  <p>Mengapa citra proses mencegah perubahan sinyal masukan di tengah evaluasi logika menghasilkan keputusan yang kontradiktif. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun urutan pembacaan sensor pengaman saat nilai berubah di pertengahan siklus eksekusi 9,10 ms serial ekuivalen. Latihan: jelaskan perbedaan hasil logika bila sebuah bit input dibaca langsung dari perangkat keras dibanding dari citra proses.</p>
@@ -887,7 +887,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan mekanisme Task berprioritas tinggi menyela Task berprioritas lebih rendah untuk menjaga ketepatan waktu kendali cepat secara tepat pada konteks eksekusi preemptive antar-task berbasis prioritas dan jitter waktu.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan mekanisme Task berprioritas tinggi menyela Task berprioritas lebih rendah untuk menjaga ketepatan waktu kendali cepat secara tepat pada konteks eksekusi preemptive antar-task berbasis prioritas dan jitter waktu.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mekanisme Task berprioritas tinggi menyela Task berprioritas lebih rendah untuk menjaga ketepatan waktu kendali cepat.</p>
@@ -896,7 +896,7 @@
   <p>Preemption; prioritas 1 (tertinggi) s.d. N; Worst-Case Response Time (WCRT); jitter.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Pengaruh jumlah konteks switching terhadap beban CPU dan ketidakpastian waktu pada Task paling bawah. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
+  <p>Pengaruh jumlah konteks switching terhadap beban CPU dan ketidakpastian waktu pada Task paling bawah. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh pompa hidraulik dua tugas: Task_Tekanan (T=4,0 ms, C=0,80 ms) menyela Task_Suhu (T=20,0 ms, C=3,00 ms) sehingga waktu respons Task_Suhu naik menjadi 3,00 + 0,80 = 3,80 ms (masih ≤ 20,0 ms). Latihan: hitung margin waktu tersisa pada Task_Suhu bila WCET Task_Tekanan bertambah menjadi 1,10 ms.</p>
@@ -918,7 +918,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan perbedaan aturan penelusuran kiri-ke-kanan, atas-ke-bawah, dan evaluasi berbasis ketergantungan sinyal secara tepat pada konteks urutan evaluasi eksekusi di dalam LD, FBD, ST, dan SFC.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan perbedaan aturan penelusuran kiri-ke-kanan, atas-ke-bawah, dan evaluasi berbasis ketergantungan sinyal secara tepat pada konteks urutan evaluasi eksekusi di dalam LD, FBD, ST, dan SFC.</p>
 
   <h4>Poin bahasan</h4>
   <p>Perbedaan aturan penelusuran kiri-ke-kanan, atas-ke-bawah, dan evaluasi berbasis ketergantungan sinyal.</p>
@@ -927,7 +927,7 @@
   <p>LD: rung atas ke bawah; FBD: urutan eksekusi blok (network execution order); ST: sekuensial per baris; SFC: langkah aktif saja.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa loop umpan balik eksplisit pada FBD dapat mengubah perilaku jika urutan evaluasi blok tidak dikunci. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
+  <p>Mengapa loop umpan balik eksplisit pada FBD dapat mengubah perilaku jika urutan evaluasi blok tidak dikunci. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan dua blok penjumlahan yang saling terhubung dengan satu delay siklus pada FBD dan tandai nomor urut evaluasi (1, 2). Latihan: sebutkan dampak urutan eksekusi terbalik pada logika seal-in sederhana.</p>
@@ -949,7 +949,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan peran watchdog sebagai penjaga waktu agar kontroler tidak macet akibat loop tak terbatas atau beban puncak secara tepat pada konteks watchdog timer, overrun task, dan kebijakan pemulihan deterministik.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan peran watchdog sebagai penjaga waktu agar kontroler tidak macet akibat loop tak terbatas atau beban puncak secara tepat pada konteks watchdog timer, overrun task, dan kebijakan pemulihan deterministik.</p>
 
   <h4>Poin bahasan</h4>
   <p>Peran watchdog sebagai penjaga waktu agar kontroler tidak macet akibat loop tak terbatas atau beban puncak.</p>
@@ -958,7 +958,7 @@
   <p>Watchdog timeout; task overrun counter; safe state output (de-energize to safe).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Prinsip penentuan batas watchdog di atas waktu respons terburuk terukur ditambah margin jitter (misalnya 0,25 ms) tanpa terlalu longgar. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
+  <p>Prinsip penentuan batas watchdog di atas waktu respons terburuk terukur ditambah margin jitter (misalnya 0,25 ms) tanpa terlalu longgar. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan perhitungan margin keamanan bila waktu respons maksimum Task_Seq 12,64 ms dengan batas watchdog 25 ms atau 50 ms. Latihan: tuliskan tiga penyebab umum overrun pada kode ST yang mengandung perulangan FOR/WHILE.</p>
@@ -980,7 +980,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan evaluasi kuantitatif mengapa memisahkan tugas gerak cepat dari sekuens lambat meningkatkan responsivitas sistem secara tepat pada konteks bandingkan siklus serial tunggal versus arsitektur multi-task.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan evaluasi kuantitatif mengapa memisahkan tugas gerak cepat dari sekuens lambat meningkatkan responsivitas sistem secara tepat pada konteks bandingkan siklus serial tunggal versus arsitektur multi-task.</p>
 
   <h4>Poin bahasan</h4>
   <p>Evaluasi kuantitatif mengapa memisahkan tugas gerak cepat dari sekuens lambat meningkatkan responsivitas sistem.</p>
@@ -989,7 +989,7 @@
   <p>Serial scan ekuivalen = 0,42 + 1,65 + 6,40 + 0,35 + 0,28 = 9,10 ms vs multi-task terpisah 2,0 / 10,0 / 50,0 ms.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Trade-off antara kesederhanaan pelacakan data pada satu tugas serial dan ketepatan waktu pada multi-task. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
+  <p>Trade-off antara kesederhanaan pelacakan data pada satu tugas serial dan ketepatan waktu pada multi-task. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh perbandingan reaktor pencampur: satu tugas serial berdurasi total 14,5 ms memiliki latensi sensor cepat hingga 14,5 ms, sedangkan pemisahan Task cepat T#4ms memangkas latensi maksimum 72,4% menjadi 4,0 ms. Latihan: hitung persen penghematan latensi apabila tugas serial 20 ms dipisah ke Task cepat 5 ms.</p>
@@ -1018,7 +1018,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan notasi grafis baku LD yang menyerupai diagram sirkuit listrik namun mematuhi semantik evaluasi perangkat lunak secara tepat pada konteks elemen struktural LD standar IEC.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan notasi grafis baku LD yang menyerupai diagram sirkuit listrik namun mematuhi semantik evaluasi perangkat lunak secara tepat pada konteks elemen struktural LD standar IEC.</p>
 
   <h4>Poin bahasan</h4>
   <p>Notasi grafis baku LD yang menyerupai diagram sirkuit listrik namun mematuhi semantik evaluasi perangkat lunak.</p>
@@ -1027,7 +1027,7 @@
   <p>Power rail kiri/kanan; kontak NO/NC/P/N; koil standar, negated, set/reset; pemanggilan blok FB/FC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Bagaimana IEC 61131-3:2013 menyatukan notasi LD lintas vendor sehingga tidak bergantung pada satu tradisi skema listrik saja. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, LD); [S9] (PLCopen 2016).</p>
+  <p>Bagaimana IEC 61131-3:2013 menyatukan notasi LD lintas vendor sehingga tidak bergantung pada satu tradisi skema listrik saja. Rujukan: [S3] (IEC 61131-3:2013, LD); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gambarkan satu jaringan start/stop dengan pemanggilan blok FB_Motor secara berdampingan. Latihan: identifikasi tiga simbol LD yang sering berbeda gaya penggambaran antar-vendor tetapi memiliki semantik IEC yang sama.</p>
@@ -1049,7 +1049,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan visualisasi jalur energi berwarna real-time yang mempercepat pelacakan gangguan oleh teknisi listrik di lantai pabrik secara tepat pada konteks kelebihan utama LD untuk pemecahan masalah daring (online monitoring).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan visualisasi jalur energi berwarna real-time yang mempercepat pelacakan gangguan oleh teknisi listrik di lantai pabrik secara tepat pada konteks kelebihan utama LD untuk pemecahan masalah daring (online monitoring).</p>
 
   <h4>Poin bahasan</h4>
   <p>Visualisasi jalur energi berwarna real-time yang mempercepat pelacakan gangguan oleh teknisi listrik di lantai pabrik.</p>
@@ -1058,7 +1058,7 @@
   <p>Online power-flow highlighting; kontak aktif; pencarian cepat kondisi interlock terputus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa LD tetap tak tergantikan pada jaringan pengaman non-safety, tombol tekan panel, dan konfirmasi aktuator diskrit. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, LD); [S9] (PLCopen 2016).</p>
+  <p>Mengapa LD tetap tak tergantikan pada jaringan pengaman non-safety, tombol tekan panel, dan konfirmasi aktuator diskrit. Rujukan: [S3] (IEC 61131-3:2013, LD); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan pelacakan satu sensor batas terbuka yang memutus jalur koil konveyor dalam hitungan detik pada layar LD. Latihan: jelaskan mengapa jaringan interlock 6 kontak lebih cepat dipahami oleh teknisi shift malam dalam LD dibandingkan ST.</p>
@@ -1080,7 +1080,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan gejala pembengkakan jumlah rung ketika LD dipaksa melakukan algoritma numerik, perulangan, atau manajemen resep secara tepat pada konteks keterbatasan LD pada perhitungan matematis, manipulasi string, dan larik.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan gejala pembengkakan jumlah rung ketika LD dipaksa melakukan algoritma numerik, perulangan, atau manajemen resep secara tepat pada konteks keterbatasan LD pada perhitungan matematis, manipulasi string, dan larik.</p>
 
   <h4>Poin bahasan</h4>
   <p>Gejala pembengkakan jumlah rung ketika LD dipaksa melakukan algoritma numerik, perulangan, atau manajemen resep.</p>
@@ -1089,7 +1089,7 @@
   <p>Spaghetti ladder; kesulitan iterasi array; keterbacaan buruk untuk formula teknik berurutan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Ambang praktis kapan sebuah logika sebaiknya dipindahkan dari LD ke FBD atau ST agar tidak mengorbankan keterpeliharaan. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, LD); [S9] (PLCopen 2016).</p>
+  <p>Ambang praktis kapan sebuah logika sebaiknya dipindahkan dari LD ke FBD atau ST agar tidak mengorbankan keterpeliharaan. Rujukan: [S3] (IEC 61131-3:2013, LD); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan kode pembersihan 10 nilai rata-rata bergerak yang membutuhkan puluhan cabang LD vs beberapa baris ST. Latihan: tentukan batas kompleksitas sendiri untuk memisahkan jaringan interlock LD dari perhitungan numerik.</p>
@@ -1111,7 +1111,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan pola rekayasa hibrida: LD mengatur izin jalan dan interlock sedangkan FB di dalamnya ditulis menggunakan ST atau FBD secara tepat pada konteks integrasi LD sebagai cangkang pemanggil fb/fc berbahasa lain.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan pola rekayasa hibrida: LD mengatur izin jalan dan interlock sedangkan FB di dalamnya ditulis menggunakan ST atau FBD secara tepat pada konteks integrasi LD sebagai cangkang pemanggil fb/fc berbahasa lain.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pola rekayasa hibrida: LD mengatur izin jalan dan interlock sedangkan FB di dalamnya ditulis menggunakan ST atau FBD.</p>
@@ -1120,7 +1120,7 @@
   <p>Wrapper LD; pin enable & interlock eksternal; keluaran alarm langsung terlihat di rung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Bagaimana pola ini menggabungkan keterbacaan teknisi listrik dengan efisiensi perhitungan insinyur perangkat lunak. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, LD); [S9] (PLCopen 2016).</p>
+  <p>Bagaimana pola ini menggabungkan keterbacaan teknisi listrik dengan efisiensi perhitungan insinyur perangkat lunak. Rujukan: [S3] (IEC 61131-3:2013, LD); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan satu rung LD yang menghubungkan sensor aman dan tombol start ke pin masukan sebuah FB_PID berbahasa ST. Latihan: rancang antarmuka pin (minimal 3 input, 2 output) untuk FB penghitung efisiensi lini yang mudah dipantau di LD.</p>
@@ -1142,7 +1142,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan praktik penulisan komentar rung, lebar maksimum jaringan, dan penghindaran cabang paralel berlebih secara tepat pada konteks aturan penataan jaringan (rung) agar bersih dan lintas-vendor.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan praktik penulisan komentar rung, lebar maksimum jaringan, dan penghindaran cabang paralel berlebih secara tepat pada konteks aturan penataan jaringan (rung) agar bersih dan lintas-vendor.</p>
 
   <h4>Poin bahasan</h4>
   <p>Praktik penulisan komentar rung, lebar maksimum jaringan, dan penghindaran cabang paralel berlebih.</p>
@@ -1151,7 +1151,7 @@
   <p>Satu tanggung jawab per rung; komentar aksi dan alasan; penghindaran koil ganda (double coil).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Dampak keteraturan visual terhadap kemudahan ekspor/impor grafis melalui skema koordinat IEC 61131-10:2019. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, LD); [S9] (PLCopen 2016).</p>
+  <p>Dampak keteraturan visual terhadap kemudahan ekspor/impor grafis melalui skema koordinat IEC 61131-10:2019. Rujukan: [S3] (IEC 61131-3:2013, LD); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Rapikan sebuah rung dengan 14 elemen memanjang menjadi dua rung terpisah dengan variabel bantu bReadyToStart. Latihan: susun daftar periksa empat poin audit visual untuk jaringan LD sebelum dirilis ke tim pabrik.</p>
@@ -1180,7 +1180,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan representasi blok fungsi yang saling terhubung melalui garis aliran data bertipe ketat tanpa konsep rel daya listrik secara tepat pada konteks filosofi aliran sinyal grafis dari kiri ke kanan pada FBD.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan representasi blok fungsi yang saling terhubung melalui garis aliran data bertipe ketat tanpa konsep rel daya listrik secara tepat pada konteks filosofi aliran sinyal grafis dari kiri ke kanan pada FBD.</p>
 
   <h4>Poin bahasan</h4>
   <p>Representasi blok fungsi yang saling terhubung melalui garis aliran data bertipe ketat tanpa konsep rel daya listrik.</p>
@@ -1189,7 +1189,7 @@
   <p>Input pin (kiri); output pin (kanan); garis sinyal bertipe BOOL/REAL/INT; konektor lompatan sinyal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Kesamaan visual FBD dengan diagram blok sistem kendali klasik dan skema sirkuit gerbang logika digital. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, FBD); [S9] (PLCopen 2016).</p>
+  <p>Kesamaan visual FBD dengan diagram blok sistem kendali klasik dan skema sirkuit gerbang logika digital. Rujukan: [S3] (IEC 61131-3:2013, FBD); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gambarkan rantai sinyal pemrosesan suhu: Filter_LP → Limit_Range → PID_Zone → PWM_Out dalam satu jaringan FBD. Latihan: identifikasi perbedaan konsep penghubung antara kawat boolean pada LD dan garis data bertipe REAL pada FBD.</p>
@@ -1211,7 +1211,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan cara kompiler menentukan urutan pemanggilan blok FBD dan mencegah hasil acak saat jaringan berkembang secara tepat pada konteks eksekusi blok, urutan evaluasi, dan penomoran otomatis jaringan.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan cara kompiler menentukan urutan pemanggilan blok FBD dan mencegah hasil acak saat jaringan berkembang secara tepat pada konteks eksekusi blok, urutan evaluasi, dan penomoran otomatis jaringan.</p>
 
   <h4>Poin bahasan</h4>
   <p>Cara kompiler menentukan urutan pemanggilan blok FBD dan mencegah hasil acak saat jaringan berkembang.</p>
@@ -1220,7 +1220,7 @@
   <p>Topological sort; nomor eksekusi blok; sinyal balik eksplisit (feedback path).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Bagaimana penomoran eksplisit melindungi logika ketika teknisi menggeser posisi blok secara estetis di kanvas. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, FBD); [S9] (PLCopen 2016).</p>
+  <p>Bagaimana penomoran eksplisit melindungi logika ketika teknisi menggeser posisi blok secara estetis di kanvas. Rujukan: [S3] (IEC 61131-3:2013, FBD); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Beri nomor urut 1–4 pada diagram FBD pencampur aliran dua fluida dan tunjukkan jalur mana yang dievaluasi lebih dulu. Latihan: jelaskan efek satu siklus tunda yang muncul ketika jalur keluaran dihubungkan kembali ke blok hulu.</p>
@@ -1242,7 +1242,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan notasi lingkaran negasi (bubble) pada pin boolean dan label konektor untuk menghindari garis menyilang panjang secara tepat pada konteks penggunaan negasi pin, input/output tak terhubung, dan konektor nama.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan notasi lingkaran negasi (bubble) pada pin boolean dan label konektor untuk menghindari garis menyilang panjang secara tepat pada konteks penggunaan negasi pin, input/output tak terhubung, dan konektor nama.</p>
 
   <h4>Poin bahasan</h4>
   <p>Notasi lingkaran negasi (bubble) pada pin boolean dan label konektor untuk menghindari garis menyilang panjang.</p>
@@ -1251,7 +1251,7 @@
   <p>Negated pin (bulatan kecil); default unconnected input; connector/continuation label.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Standar kerapian kanvas FBD agar garis sinyal tetap dapat diikuti tanpa efek jaring laba-laba. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, FBD); [S9] (PLCopen 2016).</p>
+  <p>Standar kerapian kanvas FBD agar garis sinyal tetap dapat diikuti tanpa efek jaring laba-laba. Rujukan: [S3] (IEC 61131-3:2013, FBD); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Ganti tiga garis umpan balik panjang yang melintasi kanvas dengan pasangan konektor bernama rTempPV. Latihan: gambarkan cara menerapkan logika AND dengan satu input ternegasi menggunakan bubble pin alih-alih menambah blok NOT terpisah.</p>
@@ -1273,7 +1273,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan mengapa sejumlah vendor menyediakan varian CFC bebas jaringan dan di mana posisi resminya terhadap IEC 61131-3:2013 secara tepat pada konteks perbedaan FBD standar IEC versus continuous function chart (cfc).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan mengapa sejumlah vendor menyediakan varian CFC bebas jaringan dan di mana posisi resminya terhadap IEC 61131-3:2013 secara tepat pada konteks perbedaan FBD standar IEC versus continuous function chart (cfc).</p>
 
   <h4>Poin bahasan</h4>
   <p>Mengapa sejumlah vendor menyediakan varian CFC bebas jaringan dan di mana posisi resminya terhadap IEC 61131-3:2013.</p>
@@ -1282,7 +1282,7 @@
   <p>FBD (berbasis network/rung baku IEC); CFC (ekstensi vendor kanvas bebas, tidak selalu portabel).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Risiko keterikatan vendor (vendor lock-in) jika seluruh aplikasi dibangun dengan CFC non-standar dibanding FBD baku. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, FBD); [S9] (PLCopen 2016).</p>
+  <p>Risiko keterikatan vendor (vendor lock-in) jika seluruh aplikasi dibangun dengan CFC non-standar dibanding FBD baku. Rujukan: [S3] (IEC 61131-3:2013, FBD); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan diagram kontrol kaskade yang sama dalam FBD berjaringan vs CFC bebas posisi beserta dampaknya saat ekspor IEC 61131-10:2019. Latihan: tuliskan dua kriteria keputusan sebelum tim mengizinkan penggunaan CFC pada proyek baru.</p>
@@ -1304,7 +1304,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan pola umum FBD pada regulasi suhu, tekanan, laju alir, serta pembatasan ramp dan deadband secara tepat pada konteks penerapan FBD untuk kontrol analog, penskalaan, dan loop proses.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan pola umum FBD pada regulasi suhu, tekanan, laju alir, serta pembatasan ramp dan deadband secara tepat pada konteks penerapan FBD untuk kontrol analog, penskalaan, dan loop proses.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pola umum FBD pada regulasi suhu, tekanan, laju alir, serta pembatasan ramp dan deadband.</p>
@@ -1313,7 +1313,7 @@
   <p>Deadband; hysteresis; ramp generator; anti-windup feedback pada blok kontinu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Keunggulan FBD saat insinyur proses dan operator berdiskusi langsung di atas layar blok aliran sinyal. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, FBD); [S9] (PLCopen 2016).</p>
+  <p>Keunggulan FBD saat insinyur proses dan operator berdiskusi langsung di atas layar blok aliran sinyal. Rujukan: [S3] (IEC 61131-3:2013, FBD); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun blok FBD pengendali tekanan hidrolik yang memantau sinyal 4–20 mA, menerapkan deadband 0,5 bar, lalu menggerakkan katup proporsional. Latihan: tambahkan blok pembatas laju perubahan (slew rate limiter) di antara setpoint dan kontroler.</p>
@@ -1335,7 +1335,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan evaluasi seimbang mengenai kemudahan visual nilai real-time pada setiap pin vs keterbatasan percabangan tekstual secara tepat pada konteks kelebihan dan keterbatasan FBD dalam pemeliharaan serta pengujian.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan evaluasi seimbang mengenai kemudahan visual nilai real-time pada setiap pin vs keterbatasan percabangan tekstual secara tepat pada konteks kelebihan dan keterbatasan FBD dalam pemeliharaan serta pengujian.</p>
 
   <h4>Poin bahasan</h4>
   <p>Evaluasi seimbang mengenai kemudahan visual nilai real-time pada setiap pin vs keterbatasan percabangan tekstual.</p>
@@ -1344,7 +1344,7 @@
   <p>Live pin values; kekuatan pada dataflow; kelemahan pada struktur perulangan dan string.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Rekomendasi batas ukuran jaringan FBD agar tetap nyaman dilihat pada satu layar rekayasa tanpa pengguliran ekstrem. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, FBD); [S9] (PLCopen 2016).</p>
+  <p>Rekomendasi batas ukuran jaringan FBD agar tetap nyaman dilihat pada satu layar rekayasa tanpa pengguliran ekstrem. Rujukan: [S3] (IEC 61131-3:2013, FBD); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Audit satu jaringan FBD yang memiliki 24 blok dengan membaginya menjadi dua jaringan bernama: Kondisioning Sinyal dan Kendali Aktuator. Latihan: sebutkan dua jenis algoritma yang lebih efisien dipindahkan dari FBD ke ST.</p>
@@ -1373,7 +1373,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan aturan leksikal, prioritas operator, pemisah titik koma, dan pembedaan penugasan := dari perbandingan = secara tepat pada konteks sintaks dasar ST.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan aturan leksikal, prioritas operator, pemisah titik koma, dan pembedaan penugasan := dari perbandingan = secara tepat pada konteks sintaks dasar ST.</p>
 
   <h4>Poin bahasan</h4>
   <p>Aturan leksikal, prioritas operator, pemisah titik koma, dan pembedaan penugasan := dari perbandingan =.</p>
@@ -1382,7 +1382,7 @@
   <p>x := (a + b) * c; = (persamaan); &lt;&gt; (tidak sama); (* komentar blok *); // komentar baris (Edisi 3).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Keseragaman semantik ST dengan bahasa Pascal/Ada sehingga mudah dikuasai insinyur perangkat lunak kontrol. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, ST); [S9] (PLCopen 2016).</p>
+  <p>Keseragaman semantik ST dengan bahasa Pascal/Ada sehingga mudah dikuasai insinyur perangkat lunak kontrol. Rujukan: [S3] (IEC 61131-3:2013, ST); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tuliskan satu ekspresi ST perhitungan daya efisiensi sederhana dengan tanda kurung eksplisit agar prioritas operator tak ambigu. Latihan: koreksi tiga kesalahan sintaks umum pada cuplikan penugasan ST yang memakai = sebagai assignment.</p>
@@ -1404,7 +1404,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan pemilihan struktur percabangan yang tepat untuk kondisi bertingkat vs mesin keadaan berbasis enumerasi secara tepat pada konteks percabangan terstruktur.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan pemilihan struktur percabangan yang tepat untuk kondisi bertingkat vs mesin keadaan berbasis enumerasi secara tepat pada konteks percabangan terstruktur.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pemilihan struktur percabangan yang tepat untuk kondisi bertingkat vs mesin keadaan berbasis enumerasi.</p>
@@ -1413,7 +1413,7 @@
   <p>IF ... ELSIF ... ELSE ... END_IF; CASE eState OF Idle: ... Run: ... ELSE ... END_CASE.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa CASE sangat cocok untuk menerjemahkan nilai ENUM ModeMesin_t dengan kejelasan visual dan kelengkapan cabang ELSE. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, ST); [S9] (PLCopen 2016).</p>
+  <p>Mengapa CASE sangat cocok untuk menerjemahkan nilai ENUM ModeMesin_t dengan kejelasan visual dan kelengkapan cabang ELSE. Rujukan: [S3] (IEC 61131-3:2013, ST); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gunakan CASE untuk memilih kecepatan konveyor berdasarkan tiga mode (Idle, Auto, Cleaning) dan penanganan fault default. Latihan: ubah rantai lima IF–ELSIF yang memeriksa satu variabel mode integer menjadi satu blok CASE yang bersih.</p>
@@ -1435,7 +1435,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan aturan iterasi berbatas pada lingkungan waktu nyata agar tidak memicu pelanggaran watchdog timer secara tepat pada konteks perulangan deterministik.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan aturan iterasi berbatas pada lingkungan waktu nyata agar tidak memicu pelanggaran watchdog timer secara tepat pada konteks perulangan deterministik.</p>
 
   <h4>Poin bahasan</h4>
   <p>Aturan iterasi berbatas pada lingkungan waktu nyata agar tidak memicu pelanggaran watchdog timer.</p>
@@ -1444,7 +1444,7 @@
   <p>FOR i := 1 TO 10 DO ... END_FOR; EXIT; batas iterasi maksimum pada WHILE/REPEAT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Prinsip bahwa setiap loop WHILE wajib memiliki pencacah pengaman (safety counter) agar eksekusi pasti berhenti dalam satu siklus. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, ST); [S9] (PLCopen 2016).</p>
+  <p>Prinsip bahwa setiap loop WHILE wajib memiliki pencacah pengaman (safety counter) agar eksekusi pasti berhenti dalam satu siklus. Rujukan: [S3] (IEC 61131-3:2013, ST); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tulis cuplikan pencarian nilai maksimum pada array 10 elemen memakai FOR serta hitung waktu eksekusi kasarnya. Latihan: tambahkan mekanisme pembatas iterasi maksimum pada sebuah loop WHILE yang menunggu kondisi konvergensi numerik.</p>
@@ -1466,7 +1466,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan gaya pemanggilan positional vs named parameter (formal assignment) untuk meningkatkan kejelasan dan ketahanan perubahan secara tepat pada konteks pemanggilan function dan function block serta parameter bernama.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan gaya pemanggilan positional vs named parameter (formal assignment) untuk meningkatkan kejelasan dan ketahanan perubahan secara tepat pada konteks pemanggilan function dan function block serta parameter bernama.</p>
 
   <h4>Poin bahasan</h4>
   <p>Gaya pemanggilan positional vs named parameter (formal assignment) untuk meningkatkan kejelasan dan ketahanan perubahan.</p>
@@ -1475,7 +1475,7 @@
   <p>fbMotor(bStart := bCmd, bStop := NOT bSafe, bRunning =&gt; bRunOut);</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Keunggulan parameter bernama ketika sebuah FB memiliki banyak masukan opsional atau mengalami penambahan pin baru. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, ST); [S9] (PLCopen 2016).</p>
+  <p>Keunggulan parameter bernama ketika sebuah FB memiliki banyak masukan opsional atau mengalami penambahan pin baru. Rujukan: [S3] (IEC 61131-3:2013, ST); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan pemanggilan fbPID dengan tiga input bernama dan satu output tersambung memakai operator =>. Latihan: identifikasi alasan mengapa pemanggilan positional berbahaya bila urutan parameter FB diubah di revisi pustaka.</p>
@@ -1497,7 +1497,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan kekuatan utama ST dalam mengiterasi larik tabel kalibrasi, memvalidasi rentang parameter, dan merangkum statistik produksi secara tepat pada konteks pengolahan array, struct, dan resep produksi secara ringkas.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan kekuatan utama ST dalam mengiterasi larik tabel kalibrasi, memvalidasi rentang parameter, dan merangkum statistik produksi secara tepat pada konteks pengolahan array, struct, dan resep produksi secara ringkas.</p>
 
   <h4>Poin bahasan</h4>
   <p>Kekuatan utama ST dalam mengiterasi larik tabel kalibrasi, memvalidasi rentang parameter, dan merangkum statistik produksi.</p>
@@ -1506,7 +1506,7 @@
   <p>stRecipes[i].rTempSP; operasi penyalinan struktur utuh; validasi batas subrange.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Perbandingan keringkasan pemrosesan tabel data di ST dibandingkan ratusan rung LD untuk kebutuhan yang identik. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, ST); [S9] (PLCopen 2016).</p>
+  <p>Perbandingan keringkasan pemrosesan tabel data di ST dibandingkan ratusan rung LD untuk kebutuhan yang identik. Rujukan: [S3] (IEC 61131-3:2013, ST); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan validasi 24 nilai suhu sensor pada array rTempLog[1..24] menggunakan satu blok FOR 6 baris untuk menghitung rata-rata serta menandai anomali di atas 95,0 °C. Latihan: tuliskan logika ST yang menyalin data batch baru ke buffer kerja hanya jika seluruh parameter dalam rentang sah.</p>
@@ -1528,7 +1528,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan evaluasi seimbang penggunaan ST di pabrik: cepat ditulis, mudah didiff dengan Git, namun butuh pelatihan baca dasar secara tepat pada konteks kelebihan ST, tantangan pemeliharaan oleh teknisi, dan standar gaya kode.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan evaluasi seimbang penggunaan ST di pabrik: cepat ditulis, mudah didiff dengan Git, namun butuh pelatihan baca dasar secara tepat pada konteks kelebihan ST, tantangan pemeliharaan oleh teknisi, dan standar gaya kode.</p>
 
   <h4>Poin bahasan</h4>
   <p>Evaluasi seimbang penggunaan ST di pabrik: cepat ditulis, mudah didiff dengan Git, namun butuh pelatihan baca dasar.</p>
@@ -1537,7 +1537,7 @@
   <p>Clean code ST; indentasi baku; penghindaran nesting &gt; 3 tingkat; komentar niat bukan pengulangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Strategi memadukan kejelasan ST bagi insinyur dengan tampilan status tingkat tinggi di HMI atau LD bagi teknisi. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, ST); [S9] (PLCopen 2016).</p>
+  <p>Strategi memadukan kejelasan ST bagi insinyur dengan tampilan status tingkat tinggi di HMI atau LD bagi teknisi. Rujukan: [S3] (IEC 61131-3:2013, ST); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Rapikan satu fungsi ST bersarang 5 tingkat menggunakan early RETURN dan variabel boolean deskriptif. Latihan: susun tiga aturan gaya kode ST wajib bagi tim proyek kontrol pabrik.</p>
@@ -1566,7 +1566,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan elemen pembentuk diagram keadaan SFC yang memisahkan 'di mana proses berada' dari 'kapan proses berpindah' secara tepat pada konteks anatomi dasar SFC.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan elemen pembentuk diagram keadaan SFC yang memisahkan 'di mana proses berada' dari 'kapan proses berpindah' secara tepat pada konteks anatomi dasar SFC.</p>
 
   <h4>Poin bahasan</h4>
   <p>Elemen pembentuk diagram keadaan SFC yang memisahkan 'di mana proses berada' dari 'kapan proses berpindah'.</p>
@@ -1575,7 +1575,7 @@
   <p>Initial Step (kotak ganda); Step (kotak tunggal); Transition (garis palang); Action qualifier.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa SFC bukan bahasa instruksi mandiri melainkan kerangka koordinasi yang membungkus aksi LD/FBD/ST. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, SFC); [S8] (Bab 6).</p>
+  <p>Mengapa SFC bukan bahasa instruksi mandiri melainkan kerangka koordinasi yang membungkus aksi LD/FBD/ST. Rujukan: [S3] (IEC 61131-3:2013, SFC); [S8] (Bab 6).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gambarkan urutan empat langkah pencucian wadah: Idle → Fill → Wash → Drain dengan satu syarat transisi per palang. Latihan: jelaskan peran Initial Step ketika kontroler menjalani cold restart atau reset urutan.</p>
@@ -1597,7 +1597,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan semantik eksekusi aksi berdasarkan waktu dan tepi aktivasi langkah untuk kendali aktuator presisi secara tepat pada konteks qualifier aksi standar IEC 61131-3.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan semantik eksekusi aksi berdasarkan waktu dan tepi aktivasi langkah untuk kendali aktuator presisi secara tepat pada konteks qualifier aksi standar IEC 61131-3.</p>
 
   <h4>Poin bahasan</h4>
   <p>Semantik eksekusi aksi berdasarkan waktu dan tepi aktivasi langkah untuk kendali aktuator presisi.</p>
@@ -1606,7 +1606,7 @@
   <p>N (Non-stored); S (Set/stored); R (Reset); L (Time Limited); D (Time Delayed); P (Pulse); SD (Stored and time Delayed — tetap aktif setelah tunda walau langkah sudah ditinggalkan); DS (Delayed and Stored — hanya tersimpan aktif bila langkah masih bertahan selama waktu tunda); SL (Stored and time Limited — tersimpan aktif untuk durasi terbatas tertentu).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Perbedaan perilaku penting antara qualifier N yang otomatis mati saat langkah ditinggalkan dan qualifier S yang wajib di-Reset. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, SFC); [S8] (Bab 6).</p>
+  <p>Perbedaan perilaku penting antara qualifier N yang otomatis mati saat langkah ditinggalkan dan qualifier S yang wajib di-Reset. Rujukan: [S3] (IEC 61131-3:2013, SFC); [S8] (Bab 6).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tentukan pemakaian qualifier D (delay 2 detik) untuk pembukaan katup uap dan L (limit 5 detik) untuk pengadukan awal. Latihan: pilih qualifier tepat agar lampu indikator aktif hanya saat langkah berlangsung dan pompa penguras tetap aktif hingga direset manual.</p>
@@ -1628,7 +1628,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan notasi garis tunggal untuk pilihan eksklusif vs garis ganda untuk eksekusi serentak dan sinkronisasi join secara tepat pada konteks percabangan alternatif (selection branch) dan paralel (simultaneous branch).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan notasi garis tunggal untuk pilihan eksklusif vs garis ganda untuk eksekusi serentak dan sinkronisasi join secara tepat pada konteks percabangan alternatif (selection branch) dan paralel (simultaneous branch).</p>
 
   <h4>Poin bahasan</h4>
   <p>Notasi garis tunggal untuk pilihan eksklusif vs garis ganda untuk eksekusi serentak dan sinkronisasi join.</p>
@@ -1637,7 +1637,7 @@
   <p>Divergence/convergence OR (garis tunggal); Divergence/convergence AND (garis ganda).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Aturan mutual exclusion pada cabang alternatif dan risiko deadlock jika salah satu jalur paralel tidak pernah selesai. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, SFC); [S8] (Bab 6).</p>
+  <p>Aturan mutual exclusion pada cabang alternatif dan risiko deadlock jika salah satu jalur paralel tidak pernah selesai. Rujukan: [S3] (IEC 61131-3:2013, SFC); [S8] (Bab 6).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Rancang percabangan paralel pengisian botol (jalur kiri) dan pencetakan label (jalur kanan) yang bergabung di stasiun inspeksi. Latihan: jelaskan konsekuensi jika dua kondisi transisi pada percabangan alternatif keduanya bernilai TRUE bersamaan.</p>
@@ -1659,7 +1659,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan pemanfaatan atribut bawaan IEC untuk membaca status aktif dan lama waktu aktif langkah guna alarm macet (timeout) secara tepat pada konteks variabel status langkah otomatis (step.x dan step.t) dan pengawasan waktu.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan pemanfaatan atribut bawaan IEC untuk membaca status aktif dan lama waktu aktif langkah guna alarm macet (timeout) secara tepat pada konteks variabel status langkah otomatis (step.x dan step.t) dan pengawasan waktu.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pemanfaatan atribut bawaan IEC untuk membaca status aktif dan lama waktu aktif langkah guna alarm macet (timeout).</p>
@@ -1668,7 +1668,7 @@
   <p>StepName.X (BOOL aktif); StepName.T (TIME durasi di langkah aktif).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Pola rekayasa andal untuk mendeteksi kegagalan sensor yang menahan transisi tanpa memasang puluhan timer manual. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, SFC); [S8] (Bab 6).</p>
+  <p>Pola rekayasa andal untuk mendeteksi kegagalan sensor yang menahan transisi tanpa memasang puluhan timer manual. Rujukan: [S3] (IEC 61131-3:2013, SFC); [S8] (Bab 6).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gunakan kondisi S_Fill.X AND (S_Fill.T > T#30s) untuk memicu alarm tangki tidak kunjung penuh. Latihan: tuliskan logika ST tiga baris untuk menampilkan nomor langkah aktif dan durasinya ke antarmuka operator.</p>
@@ -1690,7 +1690,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan mengapa diagram sekuensial produksi wajib dirancang sejak awal untuk gangguan, tombol jeda, dan pemulihan aman secara tepat pada konteks penanganan mode manual, pause, hold, abort, dan reset pada SFC.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan mengapa diagram sekuensial produksi wajib dirancang sejak awal untuk gangguan, tombol jeda, dan pemulihan aman secara tepat pada konteks penanganan mode manual, pause, hold, abort, dan reset pada SFC.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mengapa diagram sekuensial produksi wajib dirancang sejak awal untuk gangguan, tombol jeda, dan pemulihan aman.</p>
@@ -1699,7 +1699,7 @@
   <p>Flag kontrol SFC (SFCReset, SFCPause, SFCInit); pemisahan sekuens otomatis dari izin perangkat keras.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Pola pemisahan koil fisik dari blok SFC agar mode manual tidak memaksa langkah otomatis berpindah sembarangan. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, SFC); [S8] (Bab 6).</p>
+  <p>Pola pemisahan koil fisik dari blok SFC agar mode manual tidak memaksa langkah otomatis berpindah sembarangan. Rujukan: [S3] (IEC 61131-3:2013, SFC); [S8] (Bab 6).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan bagaimana aksi SFC mengisi variabel permintaan bReqValveOpen yang kemudian digabung dengan izin manual di LD. Latihan: jelaskan perbedaan perilaku keluaran saat mesin masuk keadaan Pause vs Abort pada mesin pengisi cairan panas.</p>
@@ -1721,7 +1721,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan perbandingan kejelasan visual operator, kemudahan pelacakan Git/diff, dan dukungan alat lintas vendor secara tepat pada konteks SFC versus mesin keadaan berbasis case di ST.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan perbandingan kejelasan visual operator, kemudahan pelacakan Git/diff, dan dukungan alat lintas vendor secara tepat pada konteks SFC versus mesin keadaan berbasis case di ST.</p>
 
   <h4>Poin bahasan</h4>
   <p>Perbandingan kejelasan visual operator, kemudahan pelacakan Git/diff, dan dukungan alat lintas vendor.</p>
@@ -1730,7 +1730,7 @@
   <p>SFC (visual langsung bagi tim pabrik) vs ST CASE (teks ringan, portabilitas tinggi, diff mudah).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Kriteria praktis memilih SFC untuk proses lini/batch multi-cabang vs ST CASE untuk protokol sederhana di dalam FB. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, SFC); [S8] (Bab 6).</p>
+  <p>Kriteria praktis memilih SFC untuk proses lini/batch multi-cabang vs ST CASE untuk protokol sederhana di dalam FB. Rujukan: [S3] (IEC 61131-3:2013, SFC); [S8] (Bab 6).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan mesin keadaan 4 langkah komunikasi internal (ST CASE) dengan sekuens mesin pengemasan 12 langkah bercabang paralel (SFC). Latihan: berikan rekomendasi bahasa disertai dua alasan untuk sekuens pembersihan CIP 8 langkah.</p>
@@ -1759,7 +1759,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan struktur satu instruksi per baris (label, operator, modifier, operan) serta peran register akumulator tunggal secara tepat pada konteks model akumulator dan sintaks dasar instruction list (IL).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan struktur satu instruksi per baris (label, operator, modifier, operan) serta peran register akumulator tunggal secara tepat pada konteks model akumulator dan sintaks dasar instruction list (IL).</p>
 
   <h4>Poin bahasan</h4>
   <p>Struktur satu instruksi per baris (label, operator, modifier, operan) serta peran register akumulator tunggal.</p>
@@ -1768,7 +1768,7 @@
   <p>LD, LDN, ST, STN, S, R, AND, OR, XOR, NOT, JMP, JMPC, CAL, RET.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa kemiripan IL dengan bahasa rakitan membuat kode ringkas tetapi sangat sulit dipelihara ketika logika bercabang. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, IL); [S4] (IEC 61131-3:2025).</p>
+  <p>Mengapa kemiripan IL dengan bahasa rakitan membuat kode ringkas tetapi sangat sulit dipelihara ketika logika bercabang. Rujukan: [S3] (IEC 61131-3:2013, IL); [S4] (IEC 61131-3:2025).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Baca cuplikan 6 baris IL: LD bStart / OR bRun / ANDN bStop / ST bRun yang setara dengan rangkaian start/stop seal-in. Latihan: terjemahkan potongan IL yang memakai ANDN bFault dan ST bLamp menjadi ekspresi boolean ST satu baris.</p>
@@ -1790,7 +1790,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan faktor keterbacaan rendah, ketiadaan dukungan penuh di IDE modern, serta tumpang tindih fungsi dengan ST secara tepat pada konteks alasan IL ditandai usang pada IEC 61131-3.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan faktor keterbacaan rendah, ketiadaan dukungan penuh di IDE modern, serta tumpang tindih fungsi dengan ST secara tepat pada konteks penghapusan IL pada IEC 61131-3:2013/2025.</p>
 
   <h4>Poin bahasan</h4>
   <p>Faktor keterbacaan rendah, ketiadaan dukungan penuh di IDE modern, serta tumpang tindih fungsi dengan ST.</p>
@@ -1799,7 +1799,7 @@
   <p>Deprecated (IEC 61131-3:2013); removed (IEC 61131-3:2025).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Risiko dukungan jangka panjang jika pabrik mempertahankan aset kode IL pada perangkat baru. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, IL); [S4] (IEC 61131-3:2025).</p>
+  <p>Risiko dukungan jangka panjang jika pabrik mempertahankan aset kode IL pada perangkat baru. Rujukan: [S3] (IEC 61131-3:2013, IL); [S4] (IEC 61131-3:2025).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan cuplikan kalkulasi prioritas operator di IL (tanda kurung tertunda) vs ST (ekspresi langsung). Latihan: susun dua argumen teknis bagi manajemen pabrik untuk menyetujui anggaran migrasi POU IL warisan ke ST.</p>
@@ -1821,7 +1821,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan langkah sistematis memetakan modifier N (negasi) dan tanda kurung bertumpuk menjadi rung LD atau pernyataan ST secara tepat pada konteks pola migrasi logika boolean IL menuju LD atau ST yang bersih.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan langkah sistematis memetakan modifier N (negasi) dan tanda kurung bertumpuk menjadi rung LD atau pernyataan ST secara tepat pada konteks pola migrasi logika boolean IL menuju LD atau ST yang bersih.</p>
 
   <h4>Poin bahasan</h4>
   <p>Langkah sistematis memetakan modifier N (negasi) dan tanda kurung bertumpuk menjadi rung LD atau pernyataan ST.</p>
@@ -1830,7 +1830,7 @@
   <p>LDN → NOT; AND( ... ) → tanda kurung eksplisit di ST atau cabang paralel di LD.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Kapan hasil migrasi sebaiknya diarahkan ke LD (untuk interlock panel) vs ST (untuk perhitungan numerik). (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, IL); [S4] (IEC 61131-3:2025).</p>
+  <p>Kapan hasil migrasi sebaiknya diarahkan ke LD (untuk interlock panel) vs ST (untuk perhitungan numerik). Rujukan: [S3] (IEC 61131-3:2013, IL); [S4] (IEC 61131-3:2025).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Ubah blok IL berisikan LD bAuto, OR bManual, AND( bSafe, ANDN bTrip ), ST bEnable menjadi dua pilihan: rung LD dan satu baris ST. Latihan: verifikasi tabel kebenaran 4 baris untuk memastikan keluaran sebelum dan sesudah migrasi identik.</p>
@@ -1852,7 +1852,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan mengganti pola lompatan tidak terstruktur IL dengan IF–THEN, CASE, dan pemanggilan FB bernama di ST secara tepat pada konteks konversi lompatan (jmp/jmpc), panggilan blok (cal), dan ret ke ST.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan mengganti pola lompatan tidak terstruktur IL dengan IF–THEN, CASE, dan pemanggilan FB bernama di ST secara tepat pada konteks konversi lompatan (jmp/jmpc), panggilan blok (cal), dan ret ke ST.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mengganti pola lompatan tidak terstruktur IL dengan IF–THEN, CASE, dan pemanggilan FB bernama di ST.</p>
@@ -1861,7 +1861,7 @@
   <p>JMPC lblErr → IF bErr THEN ... END_IF; CAL fbTimer → fbTimer(IN := ...).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa penghilangan JMP mundur di IL mengurangi risiko infinite loop dan overrun watchdog. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, IL); [S4] (IEC 61131-3:2025).</p>
+  <p>Mengapa penghilangan JMP mundur di IL mengurangi risiko infinite loop dan overrun watchdog. Rujukan: [S3] (IEC 61131-3:2013, IL); [S4] (IEC 61131-3:2025).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Terjemahkan pola IL yang melompati perhitungan saat bReady = FALSE menjadi blok IF bReady THEN ... END_IF yang mudah dibaca. Latihan: jelaskan dua bahaya kode IL lama yang menggunakan label lompatan mundur untuk membuat iterasi.</p>
@@ -1883,7 +1883,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan metode uji regresi menggunakan vektor masukan identik untuk menjamin perilaku program baru sama persis dengan IL lama secara tepat pada konteks verifikasi kesetaraan fungsional pasca-migrasi (equivalence testing).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan metode uji regresi menggunakan vektor masukan identik untuk menjamin perilaku program baru sama persis dengan IL lama secara tepat pada konteks verifikasi kesetaraan fungsional pasca-migrasi (equivalence testing).</p>
 
   <h4>Poin bahasan</h4>
   <p>Metode uji regresi menggunakan vektor masukan identik untuk menjamin perilaku program baru sama persis dengan IL lama.</p>
@@ -1892,7 +1892,7 @@
   <p>Golden reference test; tabel kebenaran; pengujian nilai batas dan kondisi gangguan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Pentingnya menyimpan log jejak nilai sebelum mesin dijalankan di lantai produksi pasca-migrasi. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, IL); [S4] (IEC 61131-3:2025).</p>
+  <p>Pentingnya menyimpan log jejak nilai sebelum mesin dijalankan di lantai produksi pasca-migrasi. Rujukan: [S3] (IEC 61131-3:2013, IL); [S4] (IEC 61131-3:2025).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun matriks uji 6 kasus untuk memverifikasi FB pengaman pompa hasil migrasi dari IL ke ST. Latihan: tuliskan tiga kriteria lulus uji regresi sebelum program hasil migrasi boleh diaktifkan pada shift produksi.</p>
@@ -1921,7 +1921,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan peta kesesuaian LD untuk interlock diskrit, FBD untuk sinyal analog, ST untuk data/algoritma, SFC untuk sekuens, dan IL untuk migrasi secara tepat pada konteks matriks perbandingan berdasarkan jenis masalah (diskrit, analog, data, sekuens).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan peta kesesuaian LD untuk interlock diskrit, FBD untuk sinyal analog, ST untuk data/algoritma, SFC untuk sekuens, dan IL untuk migrasi secara tepat pada konteks matriks perbandingan berdasarkan jenis masalah (diskrit, analog, data, sekuens).</p>
 
   <h4>Poin bahasan</h4>
   <p>Peta kesesuaian LD untuk interlock diskrit, FBD untuk sinyal analog, ST untuk data/algoritma, SFC untuk sekuens, dan IL untuk migrasi.</p>
@@ -1930,7 +1930,7 @@
   <p>Kesesuaian domain; kepadatan informasi; profil pembaca utama (teknisi vs insinyur).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa tidak ada satu bahasa tunggal terbaik untuk seluruh modul pabrik otomatis modern. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 7).</p>
+  <p>Mengapa tidak ada satu bahasa tunggal terbaik untuk seluruh modul pabrik otomatis modern. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 7).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gunakan tabel evaluasi empat kriteria (diskrit, PID, array/resep, batch) untuk membagi proyek mesin pengisi botol. Latihan: pasangkan lima contoh fungsi pabrik nyata ke bahasa IEC 61131-3:2013 yang paling sesuai beserta alasan ringkas.</p>
@@ -1952,7 +1952,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan dampak pilihan bahasa terhadap Mean Time To Repair (MTTR) saat lini produksi mengalami henti tak terencana secara tepat pada konteks keterbacaan visual, waktu pelatihan operator, dan debugging daring.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan dampak pilihan bahasa terhadap Mean Time To Repair (MTTR) saat lini produksi mengalami henti tak terencana secara tepat pada konteks keterbacaan visual, waktu pelatihan operator, dan debugging daring.</p>
 
   <h4>Poin bahasan</h4>
   <p>Dampak pilihan bahasa terhadap Mean Time To Repair (MTTR) saat lini produksi mengalami henti tak terencana.</p>
@@ -1961,7 +1961,7 @@
   <p>MTTR; live monitoring LD/FBD; watch window & breakpoint ST; step tracking SFC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Trade-off antara kecepatan menulis kode baru oleh insinyur vs kecepatan melacak gangguan oleh teknisi shift. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 7).</p>
+  <p>Trade-off antara kecepatan menulis kode baru oleh insinyur vs kecepatan melacak gangguan oleh teknisi shift. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 7).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan langkah diagnostik gangguan sensor terputus pada jaringan LD (highlight warna) dibanding watch window ST. Latihan: rancang strategi pelapisan antarmuka agar teknisi lapangan tetap mudah mendiagnosis modul yang berisi kode ST.</p>
@@ -1983,7 +1983,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan fakta bahwa setelah dikompilasi ke kode mesin, LD, FBD, dan ST sederhana menghasilkan performa eksekusi yang hampir setara secara tepat pada konteks performa eksekusi, jejak memori, dan determinisme waktu siklus.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan fakta bahwa setelah dikompilasi ke kode mesin, LD, FBD, dan ST sederhana menghasilkan performa eksekusi yang hampir setara secara tepat pada konteks performa eksekusi, jejak memori, dan determinisme waktu siklus.</p>
 
   <h4>Poin bahasan</h4>
   <p>Fakta bahwa setelah dikompilasi ke kode mesin, LD, FBD, dan ST sederhana menghasilkan performa eksekusi yang hampir setara.</p>
@@ -1992,7 +1992,7 @@
   <p>WCET; overhead pemanggilan FB; prediktabilitas cabang kode; hindari alokasi dinamis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa efisiensi sebenarnya lebih ditentukan oleh struktur algoritma dan pembagian Task daripada pilihan bahasa grafis vs tekstual. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 7).</p>
+  <p>Mengapa efisiensi sebenarnya lebih ditentukan oleh struktur algoritma dan pembagian Task daripada pilihan bahasa grafis vs tekstual. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 7).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan WCET kalkulasi interlock sederhana di LD vs ST pada CPU PLC yang sama dengan toleransi orde mikrodetik. Latihan: jelaskan dua pola pemrograman ST (seperti loop tak berbatas) yang merusak determinisme jauh lebih parah dibanding pemilihan bahasa.</p>
@@ -2014,7 +2014,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan kemudahan membandingkan revisi kode tekstual (ST) dibanding representasi grafis (LD/FBD/SFC) di Git secara tepat pada konteks kesiapan kontrol versi (diff/merge) dan kolaborasi tim rekayasa.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan kemudahan membandingkan revisi kode tekstual (ST) dibanding representasi grafis (LD/FBD/SFC) di Git secara tepat pada konteks kesiapan kontrol versi (diff/merge) dan kolaborasi tim rekayasa.</p>
 
   <h4>Poin bahasan</h4>
   <p>Kemudahan membandingkan revisi kode tekstual (ST) dibanding representasi grafis (LD/FBD/SFC) di Git.</p>
@@ -2023,7 +2023,7 @@
   <p>Line-by-line text diff; XML diff (IEC 61131-10:2019); binary project files.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Praktik kerja tim paralel agar revisi blok grafis tidak saling menimpa akibat keterbatasan merge visual. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 7).</p>
+  <p>Praktik kerja tim paralel agar revisi blok grafis tidak saling menimpa akibat keterbatasan merge visual. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 7).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan perbedaan output diff satu baris konstanta di ST vs perubahan koordinat XML puluhan baris di blok FBD. Latihan: susun dua aturan pembagian modul supaya dua insinyur dapat bekerja paralel tanpa konflik berkas.</p>
@@ -2045,7 +2045,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan checklist lima pertanyaan sebelum menentukan bahasa utama setiap Program atau Function Block secara tepat pada konteks panduan keputusan pemilihan bahasa untuk proyek baru dan retrofit.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan checklist lima pertanyaan sebelum menentukan bahasa utama setiap Program atau Function Block secara tepat pada konteks panduan keputusan pemilihan bahasa untuk proyek baru dan retrofit.</p>
 
   <h4>Poin bahasan</h4>
   <p>Checklist lima pertanyaan sebelum menentukan bahasa utama setiap Program atau Function Block.</p>
@@ -2054,7 +2054,7 @@
   <p>Checklist: siapa pembaca akhir, tipe sinyal, frekuensi perubahan logika, ketersediaan skill tim, kebutuhan portabilitas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Contoh kebijakan standar arsitektur hibrida yang disepakati sejak fase desain awal. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 7).</p>
+  <p>Contoh kebijakan standar arsitektur hibrida yang disepakati sejak fase desain awal. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 7).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Terapkan checklist lima pertanyaan pada dua skenario: retrofit panel relai tua (LD utama) dan sistem pemilah resep cerdas (ST + SFC). Latihan: buat kebijakan pemilihan bahasa ringkas satu paragraf untuk tim kontrol pabrik skala menengah.</p>
@@ -2083,7 +2083,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan pembagian peran ideal antar empat bahasa aktif agar setiap lapisan proyek memakai bahasa terkuatnya secara tepat pada konteks pola arsitektur hibrida.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan pembagian peran ideal antar empat bahasa aktif agar setiap lapisan proyek memakai bahasa terkuatnya secara tepat pada konteks pola arsitektur hibrida.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pembagian peran ideal antar empat bahasa aktif agar setiap lapisan proyek memakai bahasa terkuatnya.</p>
@@ -2092,7 +2092,7 @@
   <p>Lapisan sekuens (SFC); lapisan izin/interlock (LD); lapisan regulasi kontinu (FBD); lapisan resep/kalkulasi (ST).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Cara menjaga antarmuka antar-lapisan tetap tipis melalui struktur data jelas tanpa ketergantungan melingkar. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Elemen Umum); [S9] (PLCopen 2016).</p>
+  <p>Cara menjaga antarmuka antar-lapisan tetap tipis melalui struktur data jelas tanpa ketergantungan melingkar. Rujukan: [S3] (IEC 61131-3:2013, Elemen Umum); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gambarkan diagram blok empat lapisan untuk mesin pengemasan karton yang berjalan di tiga Task berbeda. Latihan: tentukan bahasa tiap modul untuk sistem pengolahan air mini yang mencakup pompa, filter backwash, dan kontrol pH.</p>
@@ -2114,7 +2114,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan aturan pemanggilan blok ST dari rung LD, blok FBD dari aksi SFC, serta fungsi LD dari ekspresi ST secara tepat pada konteks memanggil fb/fc lintas bahasa tanpa hambatan tipe data.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan aturan pemanggilan blok ST dari rung LD, blok FBD dari aksi SFC, serta fungsi LD dari ekspresi ST secara tepat pada konteks memanggil fb/fc lintas bahasa tanpa hambatan tipe data.</p>
 
   <h4>Poin bahasan</h4>
   <p>Aturan pemanggilan blok ST dari rung LD, blok FBD dari aksi SFC, serta fungsi LD dari ekspresi ST.</p>
@@ -2123,7 +2123,7 @@
   <p>Common Element Interface; keseragaman tipe IEC di seluruh bahasa; EN/ENO wrapper.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa batas pemanggilan antar-bahasa harus selalu mengacu pada tipe data standar (bukan tipe non-portabel vendor). (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Elemen Umum); [S9] (PLCopen 2016).</p>
+  <p>Mengapa batas pemanggilan antar-bahasa harus selalu mengacu pada tipe data standar (bukan tipe non-portabel vendor). Rujukan: [S3] (IEC 61131-3:2013, Elemen Umum); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan satu FB_ScaleAnalog yang ditulis dalam ST namun dipanggil langsung sebagai kotak blok di dalam diagram FBD. Latihan: tuliskan daftar lima pin antarmuka yang aman dipanggil sekaligus dari LD, FBD, dan ST.</p>
@@ -2145,7 +2145,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan aturan penentuan kapan transisi SFC cukup berupa ekspresi boolean ST satu baris vs jaringan kontak LD secara tepat pada konteks penulisan aksi dan transisi SFC menggunakan ST, LD, atau FBD.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan aturan penentuan kapan transisi SFC cukup berupa ekspresi boolean ST satu baris vs jaringan kontak LD secara tepat pada konteks penulisan aksi dan transisi SFC menggunakan ST, LD, atau FBD.</p>
 
   <h4>Poin bahasan</h4>
   <p>Aturan penentuan kapan transisi SFC cukup berupa ekspresi boolean ST satu baris vs jaringan kontak LD.</p>
@@ -2154,7 +2154,7 @@
   <p>Inline ST transition; LD transition network; action association block.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Praktik menjaga kondisi transisi bebas efek samping (read-only) agar tidak mengubah variabel sistem sebelum langkah berpindah. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Elemen Umum); [S9] (PLCopen 2016).</p>
+  <p>Praktik menjaga kondisi transisi bebas efek samping (read-only) agar tidak mengubah variabel sistem sebelum langkah berpindah. Rujukan: [S3] (IEC 61131-3:2013, Elemen Umum); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan transisi S_Fill ke S_Cap yang memakai ekspresi ST bBottleFull AND bLevelOK dibandingkan jaringan LD 2 kontak. Latihan: jelaskan mengapa menulis penugasan output fisik di dalam kondisi transisi adalah praktik yang sangat berbahaya.</p>
@@ -2176,7 +2176,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan teknik mencegah data torn/inkonsisten ketika Task_Fast (2 ms) berbagi variabel dengan Task_Seq (50 ms) secara tepat pada konteks sinkronisasi data antar-POU yang berjalan di task berkecepatan berbeda.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan teknik mencegah data torn/inkonsisten ketika Task_Fast (2 ms) berbagi variabel dengan Task_Seq (50 ms) secara tepat pada konteks sinkronisasi data antar-POU yang berjalan di task berkecepatan berbeda.</p>
 
   <h4>Poin bahasan</h4>
   <p>Teknik mencegah data torn/inkonsisten ketika Task_Fast (2 ms) berbagi variabel dengan Task_Seq (50 ms).</p>
@@ -2185,7 +2185,7 @@
   <p>Double buffering; atomic copy (struktural); handshake flag; prinsip single-writer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa menyalin struktur resep 32 byte tanpa buffer berisiko dibaca separuh lama dan separuh baru oleh Task cepat. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Elemen Umum); [S9] (PLCopen 2016).</p>
+  <p>Mengapa menyalin struktur resep 32 byte tanpa buffer berisiko dibaca separuh lama dan separuh baru oleh Task cepat. Rujukan: [S3] (IEC 61131-3:2013, Elemen Umum); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gambarkan mekanisme handshake bNewDataReq / bNewDataAck antara Task_Seq_SFC_ST dan Task_PID_FBD. Latihan: jelaskan risiko membaca variabel REAL bertingkat saat diperbarui oleh Task berprioritas lebih tinggi di tengah siklus.</p>
@@ -2207,7 +2207,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan menempatkan seluruh pemetaan %I/%Q pada satu Program khusus sehingga bahasa inti proyek bebas alamat keras secara tepat pada konteks pola isolasi antarmuka I/O fisik (hardware abstraction layer sederhana).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan menempatkan seluruh pemetaan %I/%Q pada satu Program khusus sehingga bahasa inti proyek bebas alamat keras secara tepat pada konteks pola isolasi antarmuka I/O fisik (hardware abstraction layer sederhana).</p>
 
   <h4>Poin bahasan</h4>
   <p>Menempatkan seluruh pemetaan %I/%Q pada satu Program khusus sehingga bahasa inti proyek bebas alamat keras.</p>
@@ -2216,7 +2216,7 @@
   <p>HAL / IO Mapping Layer; PRG_IO_Read & PRG_IO_Write; simulasi mudah tanpa perangkat keras.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Keuntungan besar lapisan abstraksi saat melakukan pengujian simulasi atau mengganti tipe kartu I/O di masa depan. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Elemen Umum); [S9] (PLCopen 2016).</p>
+  <p>Keuntungan besar lapisan abstraksi saat melakukan pengujian simulasi atau mengganti tipe kartu I/O di masa depan. Rujukan: [S3] (IEC 61131-3:2013, Elemen Umum); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Rancang pasangan PRG_IO_Read dan PRG_IO_Write yang memetakan 64 DI/48 DO serta 16 AI/8 AO ke STRUCT global. Latihan: tuliskan dua manfaat langsung lapisan ini ketika tim ingin menguji sekuens SFC di emulator laptop.</p>
@@ -2245,7 +2245,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan mekanisme pewarisan kode dan data dari FB induk ke FB turunan serta penggunaan kata kunci SUPER secara tepat pada konteks extends dan pewarisan function block secara terkendali.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan mekanisme pewarisan kode dan data dari FB induk ke FB turunan serta penggunaan kata kunci SUPER secara tepat pada konteks extends dan pewarisan function block secara terkendali.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mekanisme pewarisan kode dan data dari FB induk ke FB turunan serta penggunaan kata kunci SUPER.</p>
@@ -2254,7 +2254,7 @@
   <p>FUNCTION_BLOCK FB_MotorVFD EXTENDS FB_MotorBasic; SUPER^(); kedalaman pewarisan dangkal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Alasan rekayasa kontrol menyarankan kedalaman pewarisan maksimal 2 tingkat agar pelacakan runtime tetap transparan. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Ekstensi OOP); [S9] (PLCopen 2016).</p>
+  <p>Alasan rekayasa kontrol menyarankan kedalaman pewarisan maksimal 2 tingkat agar pelacakan runtime tetap transparan. Rujukan: [S3] (IEC 61131-3:2013, Ekstensi OOP); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gambarkan FB_MotorBasic (start/stop/alarm) yang diturunkan menjadi FB_MotorVFD (tambahan referensi frekuensi). Latihan: sebutkan dua keuntungan dan satu risiko pemeliharaan saat memakai EXTENDS dibandingkan komposisi FB biasa.</p>
@@ -2276,7 +2276,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan deklarasi antarmuka abstrak (IMPLEMENTS) agar berbagai jenis aktuator dapat dikendalikan dengan pola panggilan sama secara tepat pada konteks interface dan kontrak perilaku seragam antar-perangkat.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan deklarasi antarmuka abstrak (IMPLEMENTS) agar berbagai jenis aktuator dapat dikendalikan dengan pola panggilan sama secara tepat pada konteks interface dan kontrak perilaku seragam antar-perangkat.</p>
 
   <h4>Poin bahasan</h4>
   <p>Deklarasi antarmuka abstrak (IMPLEMENTS) agar berbagai jenis aktuator dapat dikendalikan dengan pola panggilan sama.</p>
@@ -2285,7 +2285,7 @@
   <p>INTERFACE I_Actuator; METHOD Start : BOOL; METHOD Stop : BOOL; IMPLEMENTS.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Keunggulan interface ketika sebuah mesin harus mendukung dua jenis motor berbeda tanpa mengubah kode koordinator SFC. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Ekstensi OOP); [S9] (PLCopen 2016).</p>
+  <p>Keunggulan interface ketika sebuah mesin harus mendukung dua jenis motor berbeda tanpa mengubah kode koordinator SFC. Rujukan: [S3] (IEC 61131-3:2013, Ekstensi OOP); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Rancang I_Conveyor dengan tiga metode (Enable, Move, GetFault) yang diimplementasikan oleh FB_BeltConv dan FB_RollerConv. Latihan: jelaskan bagaimana pemakaian interface memudahkan penggantian modul perangkat keras baru di masa depan.</p>
@@ -2307,7 +2307,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan pemisahan tindakan spesifik (seperti ResetFault atau Calibrate) dari badan eksekusi siklik utama FB secara tepat pada konteks method pada function block.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan pemisahan tindakan spesifik (seperti ResetFault atau Calibrate) dari badan eksekusi siklik utama FB secara tepat pada konteks method pada function block.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pemisahan tindakan spesifik (seperti ResetFault atau Calibrate) dari badan eksekusi siklik utama FB.</p>
@@ -2316,7 +2316,7 @@
   <p>METHOD ResetFault : BOOL; VAR_INPUT ... END_VAR; pemanggilan fbMotor.ResetFault().</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Peringatan penting mengenai perbedaan variabel VAR di dalam METHOD (hilang tiap panggilan) vs VAR di FB induk (persisten). (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Ekstensi OOP); [S9] (PLCopen 2016).</p>
+  <p>Peringatan penting mengenai perbedaan variabel VAR di dalam METHOD (hilang tiap panggilan) vs VAR di FB induk (persisten). Rujukan: [S3] (IEC 61131-3:2013, Ekstensi OOP); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tulis kerangka METHOD ResetFault pada FB_Motor yang hanya menghapus alarm jika sinyal trip fisik sudah hilang. Latihan: identifikasi bug yang muncul bila seorang pemrogram menyimpan status timer di variabel lokal METHOD.</p>
@@ -2338,7 +2338,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan mengontrol akses baca dan tulis ke variabel internal FB dengan validasi batas secara otomatis secara tepat pada konteks property (get/set) untuk validasi nilai dan perlindungan enkapsulasi.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan mengontrol akses baca dan tulis ke variabel internal FB dengan validasi batas secara otomatis secara tepat pada konteks property (get/set) untuk validasi nilai dan perlindungan enkapsulasi.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mengontrol akses baca dan tulis ke variabel internal FB dengan validasi batas secara otomatis.</p>
@@ -2347,7 +2347,7 @@
   <p>PROPERTY rTargetSpeed : REAL; blok Get dan Set; validasi rentang 0,0 s.d. 100,0%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Bagaimana PROPERTY mencegah komponen luar menyuntikkan nilai kecepatan negatif atau di luar kapasitas motor. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Ekstensi OOP); [S9] (PLCopen 2016).</p>
+  <p>Bagaimana PROPERTY mencegah komponen luar menyuntikkan nilai kecepatan negatif atau di luar kapasitas motor. Rujukan: [S3] (IEC 61131-3:2013, Ekstensi OOP); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Rancang PROPERTY rSetpoint dengan blok Set yang menjepit nilai ke rentang aman 0–60 Hz sebelum disimpan. Latihan: jelaskan mengapa akses langsung ke variabel internal FB lebih rawan bug dibandingkan memakai Property dengan validasi.</p>
@@ -2369,7 +2369,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan penilaian pragmatis mengenai dukungan IDE, kesiapan tim pemeliharaan, dan kebutuhan portabilitas lintas vendor secara tepat pada konteks kapan menggunakan OOP vs pemrograman prosedural klasik di PLC.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan penilaian pragmatis mengenai dukungan IDE, kesiapan tim pemeliharaan, dan kebutuhan portabilitas lintas vendor secara tepat pada konteks kapan menggunakan OOP vs pemrograman prosedural klasik di PLC.</p>
 
   <h4>Poin bahasan</h4>
   <p>Penilaian pragmatis mengenai dukungan IDE, kesiapan tim pemeliharaan, dan kebutuhan portabilitas lintas vendor.</p>
@@ -2378,7 +2378,7 @@
   <p>OOP cocok untuk mesin modular kompleks & OEM; prosedural klasik cocok untuk pabrik konvensional.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengingat tidak semua platform industri lama mendukung ekstensi OOP Edisi 3 secara penuh, evaluasi kompatibilitas mutlak diperlukan. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Ekstensi OOP); [S9] (PLCopen 2016).</p>
+  <p>Mengingat tidak semua platform industri lama mendukung ekstensi OOP Edisi 3 secara penuh, evaluasi kompatibilitas mutlak diperlukan. Rujukan: [S3] (IEC 61131-3:2013, Ekstensi OOP); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan dua proyek: panel pompa air tunggal (prosedural LD/FBD) vs keluarga mesin pengemasan OEM 15 varian (OOP ST). Latihan: buat tiga pertanyaan uji kesiapan tim sebelum memutuskan mengadopsi OOP pada proyek pabrik.</p>
@@ -2407,7 +2407,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan klasifikasi gangguan perangkat lunak umum yang dapat menghentikan eksekusi Task atau menghasilkan nilai NaN/Inf secara tepat pada konteks jenis kesalahan runtime PLC.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan klasifikasi gangguan perangkat lunak umum yang dapat menghentikan eksekusi Task atau menghasilkan nilai NaN/Inf secara tepat pada konteks jenis kesalahan runtime PLC.</p>
 
   <h4>Poin bahasan</h4>
   <p>Klasifikasi gangguan perangkat lunak umum yang dapat menghentikan eksekusi Task atau menghasilkan nilai NaN/Inf.</p>
@@ -2416,7 +2416,7 @@
   <p>Division by zero; integer overflow; NaN/Inf pada IEEE 754 REAL; null reference; array bounds.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa pencegahan proaktif (guard condition) selalu lebih baik daripada mengandalkan penanganan crash sistem. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S6] (ISO 13849-1:2023).</p>
+  <p>Mengapa pencegahan proaktif (guard condition) selalu lebih baik daripada mengandalkan penanganan crash sistem. Rujukan: [S3] (IEC 61131-3:2013); [S6] (ISO 13849-1:2023).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tambahkan penjagaan IF rDenom <> 0.0 THEN sebelum operasi pembagian serta batas indeks array 1..40. Latihan: sebutkan dampak membiarkan nilai NaN masuk ke dalam loop PID pada Task_PID_FBD.</p>
@@ -2438,7 +2438,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan desain seragam status keluaran FB (bBusy, bDone, bError, nErrorID) mengikuti pola pustaka PLCopen secara tepat pada konteks propagasi kesalahan melalui status eno dan struktur kode error (errorid).</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan desain seragam status keluaran FB (bBusy, bDone, bError, nErrorID) mengikuti pola pustaka PLCopen secara tepat pada konteks propagasi kesalahan melalui status eno dan struktur kode error (errorid).</p>
 
   <h4>Poin bahasan</h4>
   <p>Desain seragam status keluaran FB (bBusy, bDone, bError, nErrorID) mengikuti pola pustaka PLCopen.</p>
@@ -2447,7 +2447,7 @@
   <p>bError : BOOL; nErrorID : UINT; enumerasi kode error terdokumentasi; ENO pada grafis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Keunggulan pola seragam PLCopen dalam memudahkan antarmuka HMI menampilkan pesan perbaikan yang spesifik. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S6] (ISO 13849-1:2023).</p>
+  <p>Keunggulan pola seragam PLCopen dalam memudahkan antarmuka HMI menampilkan pesan perbaikan yang spesifik. Rujukan: [S3] (IEC 61131-3:2013); [S6] (ISO 13849-1:2023).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Definisikan 4 keluaran diagnostik standar PLCopen untuk FB_RecipeManager beserta tiga kode nErrorID unik. Latihan: tuliskan logika LD yang menghentikan langkah berikutnya secara otomatis ketika bError dari FB bernilai TRUE.</p>
@@ -2469,7 +2469,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan penggunaan fungsi diagnostik sistem untuk mengamati beban CPU aktual dan mendeteksi lonjakan sesaat secara tepat pada konteks pemantauan kesehatan task.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan penggunaan fungsi diagnostik sistem untuk mengamati beban CPU aktual dan mendeteksi lonjakan sesaat secara tepat pada konteks pemantauan kesehatan task.</p>
 
   <h4>Poin bahasan</h4>
   <p>Penggunaan fungsi diagnostik sistem untuk mengamati beban CPU aktual dan mendeteksi lonjakan sesaat.</p>
@@ -2478,7 +2478,7 @@
   <p>Task current/min/max cycle time; jitter monitor; overrun counter; alarm degradasi 80%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Penerapan ambang peringatan dini sebelum beban CPU benar-benar menyentuh batas gagal watchdog. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S6] (ISO 13849-1:2023).</p>
+  <p>Penerapan ambang peringatan dini sebelum beban CPU benar-benar menyentuh batas gagal watchdog. Rujukan: [S3] (IEC 61131-3:2013); [S6] (ISO 13849-1:2023).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Pantau profil waktu Task_PID_FBD (periode 10 ms) dengan peringatan jika eksekusi terburuk melewati 8,0 ms. Latihan: susun langkah investigasi tiga tahap jika penghitung overrun Task_Seq naik satu kali setiap tengah malam.</p>
@@ -2500,7 +2500,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan prinsip memindahkan keluaran non-safety ke keadaan aman tanpa mengunci sistem dalam keadaan tak bisa dipulihkan secara tepat pada konteks strategi fail-safe perangkat lunak dan pemulihan terkendali.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan prinsip memindahkan keluaran non-safety ke keadaan aman tanpa mengunci sistem dalam keadaan tak bisa dipulihkan secara tepat pada konteks strategi fail-safe perangkat lunak dan pemulihan terkendali.</p>
 
   <h4>Poin bahasan</h4>
   <p>Prinsip memindahkan keluaran non-safety ke keadaan aman tanpa mengunci sistem dalam keadaan tak bisa dipulihkan.</p>
@@ -2509,7 +2509,7 @@
   <p>De-energize to safe; latched fault; manual acknowledge; urutan pemulihan terpandu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Perbedaan tegas antara pengamanan logika perangkat lunak aplikasi dan sistem keselamatan fungsional PL/SIL. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S6] (ISO 13849-1:2023).</p>
+  <p>Perbedaan tegas antara pengamanan logika perangkat lunak aplikasi dan sistem keselamatan fungsional PL/SIL. Rujukan: [S3] (IEC 61131-3:2013); [S6] (ISO 13849-1:2023).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan logika penguncian alarm suhu berlebih yang hanya boleh direset setelah suhu turun dan tombol Reset ditekan. Latihan: jelaskan alasan mengapa error komunikasi internal tidak boleh otomatis direset tanpa konfirmasi operator.</p>
@@ -2531,7 +2531,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan membangun larik penyimpan jejak kejadian (timestamp + kode error + langkah SFC) di memori lokal terbatas secara tepat pada konteks pencatatan diagnostik lokal (ring buffer) untuk analisis pasca-kejadian.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan membangun larik penyimpan jejak kejadian (timestamp + kode error + langkah SFC) di memori lokal terbatas secara tepat pada konteks pencatatan diagnostik lokal (ring buffer) untuk analisis pasca-kejadian.</p>
 
   <h4>Poin bahasan</h4>
   <p>Membangun larik penyimpan jejak kejadian (timestamp + kode error + langkah SFC) di memori lokal terbatas.</p>
@@ -2540,7 +2540,7 @@
   <p>Ring buffer FIFO ukuran tetap (misalnya 32–64 entri); cap waktu DT/TIME; bebas alokasi dinamis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Manfaat rekaman lokal untuk menangkap gangguan sesaat (intermittent fault) yang hilang sebelum teknisi tiba di panel. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S6] (ISO 13849-1:2023).</p>
+  <p>Manfaat rekaman lokal untuk menangkap gangguan sesaat (intermittent fault) yang hilang sebelum teknisi tiba di panel. Rujukan: [S3] (IEC 61131-3:2013); [S6] (ISO 13849-1:2023).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Rancang struktur ST_LogEntry berisi cap waktu, ID sumber, dan kode kesalahan untuk ring buffer berukuran 32 slot. Latihan: hitung total memori yang dibutuhkan jika satu entri berukuran 24 byte pada buffer 32 slot.</p>
@@ -2569,7 +2569,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan mengapa perancang harus memakai waktu eksekusi terburuk (bukan rata-rata) dalam menganggarkan kapasitas CPU secara tepat pada konteks pengukuran dan estimasi WCET (worst-case execution time) per POU.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan mengapa perancang harus memakai waktu eksekusi terburuk (bukan rata-rata) dalam menganggarkan kapasitas CPU secara tepat pada konteks pengukuran dan estimasi WCET (worst-case execution time) per POU.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mengapa perancang harus memakai waktu eksekusi terburuk (bukan rata-rata) dalam menganggarkan kapasitas CPU.</p>
@@ -2578,7 +2578,7 @@
   <p>WCET (C_i); periode (T_i); jalur eksekusi terpanjang termasuk kondisi alarm dan loop penuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Cara menambahkan margin aman terhadap fluktuasi cache, interupsi komunikasi, dan layanan latar belakang. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
+  <p>Cara menambahkan margin aman terhadap fluktuasi cache, interupsi komunikasi, dan layanan latar belakang. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gunakan data proyek mesin pengemasan: Task_Fast C=0,42 ms, Task_PID C=1,65 ms, dan Task_Seq C=6,40 ms. Latihan: jelaskan mengapa menguji WCET tanpa memicu jalur cabang penanganan resep terpanjang menghasilkan estimasi yang terlalu optimistis.</p>
@@ -2600,7 +2600,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan rumus jumlah utilisasi periodik dan batas kecukupan Liu–Layland U_LL(n) = n·(2^(1/n) − 1) secara tepat pada konteks uji utilisasi CPU dan batas liu–layland untuk penjadwalan RMA.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan rumus jumlah utilisasi periodik dan batas kecukupan Liu–Layland U_LL(n) = n·(2^(1/n) − 1) secara tepat pada konteks uji utilisasi CPU dan batas liu–layland untuk penjadwalan RMA.</p>
 
   <h4>Poin bahasan</h4>
   <p>Rumus jumlah utilisasi periodik dan batas kecukupan Liu–Layland U_LL(n) = n·(2^(1/n) − 1).</p>
@@ -2609,7 +2609,7 @@
   <p>U = Σ(C_i / T_i); untuk n = 3, U_LL(3) = 77,98%; ruang sisa (headroom).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Interpretasi jika utilisasi total melebihi batas Liu–Layland: belum tentu gagal, tetapi wajib diuji dengan analisis WCRT eksak. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
+  <p>Rumus uji kecukupan Rate Monotonic Analysis (RMA): U = Σ(C_i / T_i) dan batas Liu–Layland U_LL(n) = n · (2^(1/n) − 1). Untuk n = 3 diperoleh U_LL(3) = 77,98%; jika U ≤ U_LL(n) maka seluruh Task periodik dijamin memenuhi tenggat. Apabila U > U_LL(n), lanjutkan ke uji WCRT eksak pada Subbab 16.C. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung studi kasus terverifikasi: 0,42/2,0 (21,0%) + 1,65/10,0 (16,5%) + 6,40/50,0 (12,8%) = 50,3% ≤ 77,98% (headroom 27,68%). Latihan: tambahkan satu Task keempat (T = 20 ms, C = 2,0 ms) lalu periksa kembali total utilisasi terhadap U_LL(4) = 75,68%.</p>
@@ -2631,7 +2631,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan persamaan rekursif interferensi penyelaan dari seluruh Task berprioritas lebih tinggi hingga titik tetap tercapai secara tepat pada konteks perhitungan iteratif worst-case response time (WCRT) eksak.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan persamaan rekursif interferensi penyelaan dari seluruh Task berprioritas lebih tinggi hingga titik tetap tercapai secara tepat pada konteks perhitungan iteratif worst-case response time (WCRT) eksak.</p>
 
   <h4>Poin bahasan</h4>
   <p>Persamaan rekursif interferensi penyelaan dari seluruh Task berprioritas lebih tinggi hingga titik tetap tercapai.</p>
@@ -2640,7 +2640,7 @@
   <p>R_i^(k+1) = C_i + Σ_{j &lt; i} ceil(R_i^(k) / T_j) · C_j; syarat lulus R_i ≤ T_i.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Membuktikan kelayakan waktu secara eksak ketika batas Liu–Layland terlampaui atau ketika prioritas tidak murni RMA. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
+  <p>Persamaan iteratif WCRT (titik tetap): R_i^(0) = C_i, lalu R_i^(k+1) = C_i + Σ_{j &lt; i} ceil(R_i^(k) / T_j) · C_j hingga konvergen (R_i^(k+1) = R_i^(k)) atau melewati tenggat T_i. Syarat lolos deterministik adalah R_i ≤ T_i untuk setiap Task prioritas i. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Verifikasi studi kasus: Task_Fast R = 0,42 ms; Task_PID R = 1,65 + ceil(2,49/2)·0,42 = 2,49 ms; Task_Seq R = 6,40 + 7·0,42 + 2·1,65 = 12,64 ms (semua ≤ T_i). Latihan: selesaikan iterasi R untuk Task_PID jika WCET Task_Fast naik dari 0,42 ms menjadi 0,70 ms.</p>
@@ -2662,7 +2662,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan menyisihkan porsi waktu CPU untuk HMI, diagnostik online, dan kompilasi perubahan daring tanpa mengganggu kendali secara tepat pada konteks penjadwalan tugas latar belakang (freewheeling) dan layanan komunikasi.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan menyisihkan porsi waktu CPU untuk HMI, diagnostik online, dan kompilasi perubahan daring tanpa mengganggu kendali secara tepat pada konteks penjadwalan tugas latar belakang (freewheeling) dan layanan komunikasi.</p>
 
   <h4>Poin bahasan</h4>
   <p>Menyisihkan porsi waktu CPU untuk HMI, diagnostik online, dan kompilasi perubahan daring tanpa mengganggu kendali.</p>
@@ -2671,7 +2671,7 @@
   <p>Background budget (contoh 1,5 ms per 100 ms = 1,5%); total utilisasi 50,3% + 1,5% = 51,8%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Dampak buruk ketika utilisasi periodik mendekati 90% sehingga antarmuka operator membeku saat pemantauan daring. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
+  <p>Dampak buruk ketika utilisasi periodik mendekati 90% sehingga antarmuka operator membeku saat pemantauan daring. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan ruang sisa CPU sebesar 48,2% pada kontroler pengemasan untuk melayani transaksi HMI dan unggah log. Latihan: estimasikan dampaknya pada keterlambatan pembaruan layar HMI bila tugas periodik membengkak hingga 92% CPU.</p>
@@ -2693,7 +2693,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan tindakan konkret saat utilisasi atau WCRT mendekati batas aman: relokasi POU ke Task lebih lambat, pemangkasan iterasi, atau pemecahan beban secara tepat pada konteks strategi optimasi bila anggaran waktu pindai mulai kritis.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan tindakan konkret saat utilisasi atau WCRT mendekati batas aman: relokasi POU ke Task lebih lambat, pemangkasan iterasi, atau pemecahan beban secara tepat pada konteks strategi optimasi bila anggaran waktu pindai mulai kritis.</p>
 
   <h4>Poin bahasan</h4>
   <p>Tindakan konkret saat utilisasi atau WCRT mendekati batas aman: relokasi POU ke Task lebih lambat, pemangkasan iterasi, atau pemecahan beban.</p>
@@ -2702,7 +2702,7 @@
   <p>Task decimation; event-triggered split; eliminasi konversi tipe berulang; pemisahan logika lambat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa memindahkan perhitungan resep dari Task 2 ms ke Task 50 ms sering menyelesaikan masalah tanpa mengganti perangkat keras CPU. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
+  <p>Mengapa memindahkan perhitungan resep dari Task 2 ms ke Task 50 ms sering menyelesaikan masalah tanpa mengganti perangkat keras CPU. Rujukan: [S3] (IEC 61131-3:2013, Task); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan penurunan utilisasi drastis ketika blok pembaruan tampilan 0,30 ms dipindahkan dari Task_Fast (2 ms = 15% CPU) ke Task_Seq (50 ms = 0,6% CPU). Latihan: susun tiga opsi optimasi terurut berdasarkan risiko terendah untuk sebuah proyek yang mengalami overrun ringan.</p>
@@ -2731,7 +2731,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan mengapa proyek yang diklaim standar tetap kerap mengalami gesekan saat dipindahkan: ekstensi khusus, pustaka sistem, dan tata letak grafis secara tepat pada konteks hambatan nyata portabilitas kode IEC 61131-3.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan mengapa proyek yang diklaim standar tetap kerap mengalami gesekan saat dipindahkan: ekstensi khusus, pustaka sistem, dan tata letak grafis secara tepat pada konteks hambatan nyata portabilitas kode IEC 61131-3.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mengapa proyek yang diklaim standar tetap kerap mengalami gesekan saat dipindahkan: ekstensi khusus, pustaka sistem, dan tata letak grafis.</p>
@@ -2740,7 +2740,7 @@
   <p>Vendor extensions; non-standard data types; proprietary motion/safety blocks; dialect differences.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Memisahkan kode inti algoritma (sangat portabel) dari pembungkus perangkat keras/I/O (spesifik platform). (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S5] (IEC 61131-10:2019); [S4] (IEC 61131-3:2025).</p>
+  <p>Memisahkan kode inti algoritma (sangat portabel) dari pembungkus perangkat keras/I/O (spesifik platform). Rujukan: [S5] (IEC 61131-10:2019); [S4] (IEC 61131-3:2025).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan FB_MathFilter berbasis ST murni (100% portabel) dengan blok akses servo eksklusif vendor (perlu adapter). Latihan: identifikasi tiga sumber ketergantungan vendor yang paling sering tersembunyi di dalam kode pabrik.</p>
@@ -2762,7 +2762,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan anatomi skema XML standar edisi 1.0 (April 2019) untuk mengekspor dan mengimpor proyek, tipe data, dan seluruh POU secara tepat pada konteks memanfaatkan IEC 61131-10.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan anatomi skema XML standar edisi 1.0 (April 2019) untuk mengekspor dan mengimpor proyek, tipe data, dan seluruh POU secara tepat pada konteks memanfaatkan IEC 61131-10.</p>
 
   <h4>Poin bahasan</h4>
   <p>Anatomi skema XML standar edisi 1.0 (April 2019) untuk mengekspor dan mengimpor proyek, tipe data, dan seluruh POU.</p>
@@ -2771,7 +2771,7 @@
   <p>IEC 61131-10:2019 (.xsd); elemen Project; koordinat grafis; AddData untuk ekstensi vendor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Bagaimana mekanisme AddData memungkinkan metadata spesifik vendor tetap terbawa tanpa merusak validitas skema XML inti. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S5] (IEC 61131-10:2019); [S4] (IEC 61131-3:2025).</p>
+  <p>Bagaimana mekanisme AddData memungkinkan metadata spesifik vendor tetap terbawa tanpa merusak validitas skema XML inti. Rujukan: [S5] (IEC 61131-10:2019); [S4] (IEC 61131-3:2025).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Telusuri hierarki utama dokumen XML PLCopen: fileHeader → contentHeader → types → dataTypes / pous → instances. Latihan: sebutkan dua keuntungan teknis menyimpan ekspor IEC 61131-10:2019 di samping berkas proyek biner asli.</p>
@@ -2793,7 +2793,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan panduan menulis kode netral vendor menggunakan tipe dasar baku, ST standar, dan menghindari fitur eksklusif secara tepat pada konteks subset portabel.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan panduan menulis kode netral vendor menggunakan tipe dasar baku, ST standar, dan menghindari fitur eksklusif secara tepat pada konteks subset portabel.</p>
 
   <h4>Poin bahasan</h4>
   <p>Panduan menulis kode netral vendor menggunakan tipe dasar baku, ST standar, dan menghindari fitur eksklusif.</p>
@@ -2802,7 +2802,7 @@
   <p>Portable subset: BOOL/INT/DINT/REAL/TIME; ST baku; hindari CFC & pointer liar; tabel kepatuhan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Strategi membungkus fungsi khusus vendor di balik antarmuka FB adapter standar agar inti proyek tetap utuh. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S5] (IEC 61131-10:2019); [S4] (IEC 61131-3:2025).</p>
+  <p>Strategi membungkus fungsi khusus vendor di balik antarmuka FB adapter standar agar inti proyek tetap utuh. Rujukan: [S5] (IEC 61131-10:2019); [S4] (IEC 61131-3:2025).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun aturan portabilitas lima poin untuk pustaka kendali pompa perusahaan yang akan dipakai pada dua platform berbeda. Latihan: jelaskan mengapa mengisolasi blok komunikasi/hardware ke dalam lapisan adapter memangkas waktu porting.</p>
@@ -2824,7 +2824,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan pemanfaatan format terbuka untuk menghasilkan dokumentasi proyek, pemeriksaan aturan penamaan, dan deteksi variabel tak terpakai secara tepat pada konteks dokumentasi otomatis dan audit statis berbasis berkas XML terbuka.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan pemanfaatan format terbuka untuk menghasilkan dokumentasi proyek, pemeriksaan aturan penamaan, dan deteksi variabel tak terpakai secara tepat pada konteks dokumentasi otomatis dan audit statis berbasis berkas XML terbuka.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pemanfaatan format terbuka untuk menghasilkan dokumentasi proyek, pemeriksaan aturan penamaan, dan deteksi variabel tak terpakai.</p>
@@ -2833,7 +2833,7 @@
   <p>Static analysis; unused variable check; cross-reference report; automated PDF/HTML doc export.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Dampak audit otomatis terhadap penurunan jumlah bug sederhana sebelum pengujian simulasi dimulai. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S5] (IEC 61131-10:2019); [S4] (IEC 61131-3:2025).</p>
+  <p>Dampak audit otomatis terhadap penurunan jumlah bug sederhana sebelum pengujian simulasi dimulai. Rujukan: [S5] (IEC 61131-10:2019); [S4] (IEC 61131-3:2025).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tunjukkan bagaimana alat pemeriksa statis dapat mendeteksi satu kasus koil ganda di LD dan satu variabel REAL belum diinisialisasi di ST. Latihan: tuliskan empat aturan pemeriksaan otomatis paling bernilai bagi tim kendali industri.</p>
@@ -2855,7 +2855,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan menyiapkan basis kode hari ini agar mulus beralih ke Edisi 4 (2025) yang menghapus IL sepenuhnya secara tepat pada konteks peta jalan menuju IEC 61131-3.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan menyiapkan basis kode hari ini agar mulus beralih ke Edisi 4 (2025) yang menghapus IL sepenuhnya secara tepat pada konteks transisi menuju IEC 61131-3:2025.</p>
 
   <h4>Poin bahasan</h4>
   <p>Menyiapkan basis kode hari ini agar mulus beralih ke Edisi 4 (2025) yang menghapus IL sepenuhnya.</p>
@@ -2864,7 +2864,7 @@
   <p>IEC 61131-3:2025; penghapusan IL; penguatan pemrograman modern dan konsistensi tipe.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Langkah bertahap mengaudit proyek warisan dan menjadwalkan migrasi modul berisiko tertinggi terlebih dahulu. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S5] (IEC 61131-10:2019); [S4] (IEC 61131-3:2025).</p>
+  <p>Langkah bertahap mengaudit proyek warisan dan menjadwalkan migrasi modul berisiko tertinggi terlebih dahulu. Rujukan: [S5] (IEC 61131-10:2019); [S4] (IEC 61131-3:2025).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun rencana transisi tiga fase: (1) hentikan penulisan IL baru, (2) dokumentasikan ekspor XML proyek, (3) migrasikan modul IL kritis ke ST. Latihan: buat daftar periksa kesiapan migrasi singkat untuk satu lini pabrik eksisting.</p>
@@ -2893,7 +2893,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan membangun blok pengujian sederhana yang menyuntikkan skenario masukan dan membandingkan keluaran terhadap nilai harapan secara tepat pada konteks pengujian unit POU (fc/fb) terisolasi dengan harness ST.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan membangun blok pengujian sederhana yang menyuntikkan skenario masukan dan membandingkan keluaran terhadap nilai harapan secara tepat pada konteks pengujian unit POU (fc/fb) terisolasi dengan harness ST.</p>
 
   <h4>Poin bahasan</h4>
   <p>Membangun blok pengujian sederhana yang menyuntikkan skenario masukan dan membandingkan keluaran terhadap nilai harapan.</p>
@@ -2902,7 +2902,7 @@
   <p>Test harness; assert boolean; boundary value testing; nominal, ekstrem, dan error case.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Alasan mengapa pengujian unit paling efektif dilakukan pada Function murni dan Function Block terenkapsulasi. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S9] (PLCopen 2016).</p>
+  <p>Alasan mengapa pengujian unit paling efektif dilakukan pada Function murni dan Function Block terenkapsulasi. Rujukan: [S3] (IEC 61131-3:2013); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tulis logika uji 3 kasus untuk memverifikasi FB_Clamp (input di bawah minimum, di dalam rentang, dan di atas maksimum). Latihan: rancang lima kasus uji untuk FB_Motor guna memverifikasi transisi Start, Stop, dan Trip beban lebih.</p>
@@ -2924,7 +2924,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan memanfaatkan simulator bawaan PADT untuk menjalankan kode kontrol tanpa panel fisik menggunakan model respons aktuator tiruan secara tepat pada konteks simulasi perangkat lunak (SIL) dan emulasi proses sederhana.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan memanfaatkan simulator bawaan PADT untuk menjalankan kode kontrol tanpa panel fisik menggunakan model respons aktuator tiruan secara tepat pada konteks simulasi perangkat lunak (SIL) dan emulasi proses sederhana.</p>
 
   <h4>Poin bahasan</h4>
   <p>Memanfaatkan simulator bawaan PADT untuk menjalankan kode kontrol tanpa panel fisik menggunakan model respons aktuator tiruan.</p>
@@ -2933,7 +2933,7 @@
   <p>Software-in-the-Loop (SIL); plant stub model; loop balik umpan sensor virtual.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Bagaimana model tiruan sederhana (misalnya katup terbuka → sensor batas aktif 1,5 detik kemudian) memungkinkan uji penuh SFC. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S9] (PLCopen 2016).</p>
+  <p>Bagaimana model tiruan sederhana (misalnya katup terbuka → sensor batas aktif 1,5 detik kemudian) memungkinkan uji penuh SFC. Rujukan: [S3] (IEC 61131-3:2013); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Buat stub ST 5 baris yang mensimulasikan pengisian tangki berdasarkan status pompa aktif dan laju alir konstan. Latihan: tentukan tiga kesalahan urutan SFC yang bisa tertangkap di simulasi laptop sebelum pengiriman mesin ke pabrik.</p>
@@ -2955,7 +2955,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan prosedur uji terstruktur yang memvalidasi fungsi LD, FBD, ST, dan SFC terhadap dokumen spesifikasi awal (FDS) secara tepat pada konteks factory acceptance test (FAT) dan site acceptance test (SAT) multi-bahasa.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan prosedur uji terstruktur yang memvalidasi fungsi LD, FBD, ST, dan SFC terhadap dokumen spesifikasi awal (FDS) secara tepat pada konteks factory acceptance test (FAT) dan site acceptance test (SAT) multi-bahasa.</p>
 
   <h4>Poin bahasan</h4>
   <p>Prosedur uji terstruktur yang memvalidasi fungsi LD, FBD, ST, dan SFC terhadap dokumen spesifikasi awal (FDS).</p>
@@ -2964,7 +2964,7 @@
   <p>FAT checklist; SAT checklist; I/O loop check; uji skenario gangguan daya dan darurat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Pentingnya melibatkan perwakilan operator/teknisi pemeliharaan selama FAT agar keterbacaan diagnostik turut diuji. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S9] (PLCopen 2016).</p>
+  <p>Pentingnya melibatkan perwakilan operator/teknisi pemeliharaan selama FAT agar keterbacaan diagnostik turut diuji. Rujukan: [S3] (IEC 61131-3:2013); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun empat poin skenario uji FAT untuk mesin pengemasan: mode auto, jeda manual, putus daya saat berjalan, dan trip sensor. Latihan: bedakan minimal dua hal yang hanya dapat diverifikasi saat SAT dibandingkan saat FAT.</p>
@@ -2986,7 +2986,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan penggunaan breakpoint (hanya simulasi/stop), trigger trace, dan bahaya memaksa sinyal (forcing) pada mesin aktif secara tepat pada konteks teknik debugging daring yang aman saat mesin sedang beroperasi.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan penggunaan breakpoint (hanya simulasi/stop), trigger trace, dan bahaya memaksa sinyal (forcing) pada mesin aktif secara tepat pada konteks teknik debugging daring yang aman saat mesin sedang beroperasi.</p>
 
   <h4>Poin bahasan</h4>
   <p>Penggunaan breakpoint (hanya simulasi/stop), trigger trace, dan bahaya memaksa sinyal (forcing) pada mesin aktif.</p>
@@ -2995,7 +2995,7 @@
   <p>Online trace/oscilloscope; watch list; bahaya force permanen; audit pelepasan force.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Aturan ketat mengapa breakpoint pada PLC produksi aktif dapat menghentikan keluaran dan merusak produk atau mesin. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S9] (PLCopen 2016).</p>
+  <p>Aturan ketat mengapa breakpoint pada PLC produksi aktif dapat menghentikan keluaran dan merusak produk atau mesin. Rujukan: [S3] (IEC 61131-3:2013); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gunakan fitur online trace untuk merekam perubahan cepat sinyal Task_Fast (2 ms) selama 200 ms tanpa menghentikan CPU. Latihan: tuliskan prosedur keselamatan tiga langkah sebelum dan sesudah melakukan forcing sinyal I/O saat komisioning.</p>
@@ -3017,7 +3017,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan daftar artefak rekayasa yang wajib diserahkan bersama kode sumber agar tim pabrik mandiri memelihara sistem secara tepat pada konteks dokumentasi serah terima.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan daftar artefak rekayasa yang wajib diserahkan bersama kode sumber agar tim pabrik mandiri memelihara sistem secara tepat pada konteks dokumentasi serah terima.</p>
 
   <h4>Poin bahasan</h4>
   <p>Daftar artefak rekayasa yang wajib diserahkan bersama kode sumber agar tim pabrik mandiri memelihara sistem.</p>
@@ -3026,7 +3026,7 @@
   <p>Tag list (I/O + retentif); peta panggilan POU & Task; tabel kode error; salinan ekspor IEC 61131-10:2019.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Mengapa proyek yang sangat rapi secara teknis tetap gagal dirawat jika panduan gangguan tidak mencerminkan kode revisi terakhir. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S9] (PLCopen 2016).</p>
+  <p>Mengapa proyek yang sangat rapi secara teknis tetap gagal dirawat jika panduan gangguan tidak mencerminkan kode revisi terakhir. Rujukan: [S3] (IEC 61131-3:2013); [S9] (PLCopen 2016).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Buat struktur daftar isi dokumen serah terima satu halaman untuk lini mesin pengemasan hibrida. Latihan: tentukan tiga item dokumentasi yang wajib diperbarui setiap kali ada perubahan parameter Task atau penambahan kode alarm baru.</p>
@@ -3055,7 +3055,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan pendefinisian mesin pengemasan otomatis (pemilah, penyegel pemanas, penggerak cepat, 40 resep produksi) secara tepat pada konteks spesifikasi kebutuhan fungsional, daftar I/O, dan memori retentif.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan pendefinisian mesin pengemasan otomatis (pemilah, penyegel pemanas, penggerak cepat, 40 resep produksi) secara tepat pada konteks spesifikasi kebutuhan fungsional, daftar I/O, dan memori retentif.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pendefinisian mesin pengemasan otomatis (pemilah, penyegel pemanas, penggerak cepat, 40 resep produksi).</p>
@@ -3064,7 +3064,7 @@
   <p>64 DI + 16 AI 16-bit = 40 B input; 48 DO + 8 AO 16-bit = 22 B output; 40 resep × 32 B + 16 counter × 4 B = 1.344 B retentif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Penghitungan menyeluruh kebutuhan memori data: 40 + 22 + 6.144 (instance FB) + 1.344 (retentif) = 7.550 B total data inti. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 5).</p>
+  <p>Penghitungan menyeluruh kebutuhan memori data: 40 + 22 + 6.144 (instance FB) + 1.344 (retentif) = 7.550 B total data inti. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Rangkum tabel anggaran I/O dan memori mesin pengemasan dengan alokasi cadangan pengembangan 25% di atas 7.550 B. Latihan: hitung ulang total memori data inti apabila kapasitas resep diperluas dari 40 menjadi 60 catatan.</p>
@@ -3086,7 +3086,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan penugasan ketiga Task periodik dan latar belakang ke empat bahasa aktif IEC 61131-3:2013 secara tepat pada konteks dekomposisi task dan pemilihan bahasa per modul kontrol.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan penugasan ketiga Task periodik dan latar belakang ke empat bahasa aktif IEC 61131-3:2013 secara tepat pada konteks dekomposisi task dan pemilihan bahasa per modul kontrol.</p>
 
   <h4>Poin bahasan</h4>
   <p>Penugasan ketiga Task periodik dan latar belakang ke empat bahasa aktif IEC 61131-3:2013.</p>
@@ -3095,7 +3095,7 @@
   <p>Task_Fast_Motion_LD (2,0 ms, P1, LD); Task_PID_FBD (10,0 ms, P2, FBD); Task_Seq_SFC_ST (50,0 ms, P3, SFC+ST).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Alasan teknis penempatan interlock cepat di LD, 6 loop PID pemanas/tekanan di FBD, serta orkestrasi 12 motor & resep di SFC+ST. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 5).</p>
+  <p>Alasan teknis penempatan interlock cepat di LD, 6 loop PID pemanas/tekanan di FBD, serta orkestrasi 12 motor & resep di SFC+ST. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Sajikan tabel alokasi: tiap Task mencatat periode, prioritas, bahasa utama, dan daftar Program yang diikat via WITH. Latihan: justifikasi secara singkat mengapa modul validasi 40 resep ditempatkan pada Task 50 ms dan bukan Task 2 ms.</p>
@@ -3117,7 +3117,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan pembentukan PRG_IO_Read/Write, 12 instance FB_Motor (64 B), 6 instance FB_PID (128 B), dan 1 SFC master (512 B) secara tepat pada konteks rancangan antarmuka POU, abstraksi I/O, dan isolasi lapisan keselamatan.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan pembentukan PRG_IO_Read/Write, 12 instance FB_Motor (64 B), 6 instance FB_PID (128 B), dan 1 SFC master (512 B) secara tepat pada konteks rancangan antarmuka POU, abstraksi I/O, dan isolasi lapisan keselamatan.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pembentukan PRG_IO_Read/Write, 12 instance FB_Motor (64 B), 6 instance FB_PID (128 B), dan 1 SFC master (512 B).</p>
@@ -3126,7 +3126,7 @@
   <p>Total instance FB = 768 + 768 + 512 + 4.096 (array) = 6.144 B; single-writer handshake antar-Task.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Memastikan tidak ada alamat keras %I/%Q yang bocor ke blok algoritma serta menjaga batas tegas terhadap E-Stop eksternal. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 5).</p>
+  <p>Memastikan tidak ada alamat keras %I/%Q yang bocor ke blok algoritma serta menjaga batas tegas terhadap E-Stop eksternal. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Gambarkan diagram keterkaitan antar-POU yang memperlihatkan arah aliran data dari PRG_IO_Read menuju ketiga Task dan kembali ke PRG_IO_Write. Latihan: tentukan mekanisme handshake aman agar pergantian resep oleh operator tidak mengganggu siklus penyegelan aktif.</p>
@@ -3148,7 +3148,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan rekonsiliasi penuh utilisasi periodik, batas Liu–Layland, WCRT eksak, dan alokasi tugas latar belakang secara tepat pada konteks verifikasi anggaran waktu nyata (RMA, WCRT) dan margin keamanan.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan rekonsiliasi penuh utilisasi periodik, batas Liu–Layland, WCRT eksak, dan alokasi tugas latar belakang secara tepat pada konteks verifikasi anggaran waktu nyata (RMA, WCRT) dan margin keamanan.</p>
 
   <h4>Poin bahasan</h4>
   <p>Rekonsiliasi penuh utilisasi periodik, batas Liu–Layland, WCRT eksak, dan alokasi tugas latar belakang.</p>
@@ -3157,7 +3157,7 @@
   <p>U_total = 50,3% (U_LL = 77,98%, headroom 27,68%); +1,5% latar = 51,8%; WCRT = 0,42 / 2,49 / 12,64 ms.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Konfirmasi seluruh nilai WCRT jauh di bawah tenggat masing-masing (0,42 ≤ 2,0; 2,49 ≤ 10,0; 12,64 ≤ 50,0 ms) dengan watchdog terukur. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 5).</p>
+  <p>Konfirmasi seluruh nilai WCRT jauh di bawah tenggat masing-masing (0,42 ≤ 2,0; 2,49 ≤ 10,0; 12,64 ≤ 50,0 ms) dengan watchdog terukur. Rujukan: [S3] (IEC 61131-3:2013); [S8] (Bab 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun tabel verifikasi akhir yang membandingkan WCET, WCRT, periode, utilisasi, dan status LULUS untuk setiap Task. Latihan: tetapkan nilai peringatan degradasi beban (80% dari periode) untuk ketiga Task pada layar diagnostik.</p>
@@ -3179,7 +3179,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan dan mempraktikkan ringkasan langkah verifikasi akhir, pengarsipan format XML terbuka, serta jembatan ke buku berikutnya dalam rumpun secara tepat pada konteks rencana uji FAT/SAT, ekspor IEC 61131-10.</p>
+  <p>Pembaca mampu menjelaskan dan menerapkan ringkasan langkah verifikasi akhir, pengarsipan format XML terbuka, serta jembatan ke buku berikutnya dalam rumpun secara tepat pada konteks rencana uji FAT/SAT, ekspor IEC 61131-10.</p>
 
   <h4>Poin bahasan</h4>
   <p>Ringkasan langkah verifikasi akhir, pengarsipan format XML terbuka, serta jembatan ke buku berikutnya dalam rumpun.</p>
@@ -3188,7 +3188,7 @@
   <p>Equivalence test, FAT/SAT, ekspor .xml IEC 61131-10:2019, transisi ke Buku 17, Buku 18, Buku 20, dan Buku 22.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pelajari ketentuan utamanya: Menegaskan kesiapan produksi proyek sekaligus memetakan jalur pengembangan kompetensi pembaca setelah menguasai Buku 16. (2) Terapkan pada konfigurasi kontrol terkait sesuai batas cakupan bab, lalu periksa kembali konsistensinya pada lembar tinjauan teknis. Rujukan: [S5] (IEC 61131-10:2019); [S3] (IEC 61131-3:2013).</p>
+  <p>Menegaskan kesiapan produksi proyek sekaligus memetakan jalur pengembangan kompetensi pembaca setelah menguasai Buku 16. Rujukan: [S5] (IEC 61131-10:2019); [S3] (IEC 61131-3:2013).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun daftar periksa serah terima akhir 5 butir yang mencakup uji RMA, pelepasan force, validasi resep, ekspor XML, dan pelatihan operator. Latihan: pilih satu modul dalam studi kasus ini dan uraikan bagaimana modul tersebut dapat diperluas dengan instruksi data lanjutan di Buku 17.</p>
