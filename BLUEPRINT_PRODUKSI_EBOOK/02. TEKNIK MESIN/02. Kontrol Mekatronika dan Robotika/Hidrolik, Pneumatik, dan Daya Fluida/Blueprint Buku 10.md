@@ -322,7 +322,7 @@
   <h4>Tujuan</h4><p>Menjelaskan fungsi cincin magnet permanen di dalam piston untuk memicu sensor di luar barel.</p>
   <h4>Poin bahasan</h4><p>Silinder pneumatik modern menyematkan cincin magnet permanen di badan piston. Agar medan magnet tembus keluar, barel dibuat dari bahan non-feromagnetik seperti aluminium atau baja tahan karat austenitik.</p>
   <h4>Definisi &amp; notasi</h4><p>Kerapatan fluks magnet B harus melampaui ambang aktivasi sensor di permukaan luar slot barel (Croser &amp; Ebel, 2002).</p>
-  <h4>Rumus &amp; prosedur</h4><p>B_sensor &gt;= B_on untuk menyalakan sinyal dan B_sensor &lt;= B_off untuk mematikan (histeresis).</p>
+  <h4>Rumus &amp; prosedur</h4><p>B_sensor ≥ B_on untuk menyalakan sinyal dan B_sensor ≤ B_off untuk mematikan (histeresis).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika sensor memiliki jarak aktivasi 4 mm, ketebalan dinding aluminium 3 mm masih memberi margin deteksi 1 mm. Latihan: jelaskan mengapa barel baja karbon tidak cocok untuk magnet piston.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada prinsip magnet mekanis silinder; pengolahan sinyal PLC dibahas di Buku 11.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan aktuator Bab 3–4 dengan umpan balik urutan di Bab 15.</p>
@@ -348,9 +348,9 @@
   <h4>Tujuan</h4><p>Menguraikan mekanisme pemindahan gaya dari piston ke carriage luar tanpa batang piston menonjol.</p>
   <h4>Poin bahasan</h4><p>Silinder rodless menghemat hingga separuh ruang panjang dibandingkan silinder batang konvensional. Varian magnetic-coupled memindahkan gaya melalui cincin magnet, sedangkan slit-barrel memakai pita baja penyegel.</p>
   <h4>Definisi &amp; notasi</h4><p>Gaya kopling magnetik F_mc adalah gaya aksial maksimum sebelum carriage luar terlepas dari piston dalam (Esposito, 2014).</p>
-  <h4>Rumus &amp; prosedur</h4><p>F_kerja &lt;= 0,7 · F_mc untuk mencegah slip magnetik saat percepatan mendadak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>F_kerja ≤ 0,7 · F_mc untuk mencegah slip magnetik saat percepatan mendadak.</p>
   <h4>Contoh &amp; latihan</h4><p>Silinder rodless dengan F_mc 400 N hanya aman menggerakkan beban dorong hingga 280 N termasuk gesekan dan inersia. Latihan: hitung beban maksimum aman jika F_mc sebesar 650 N.</p>
-  <h4>Batas Cakupan</h4><p>Hanya tingkat pengantar; perancangan pemandu linier beban berat ada di buku elemen mesin.</p>
+  <h4>Batas Cakupan</h4><p>Hanya tingkat pengantar prinsip gaya kopling magnetik dasar; perbandingan ketahanan debu tipe pita vs magnetik dibahas di Bab 18/C.</p>
   <h4>Keterkaitan</h4><p>Menjadi alternatif tata letak kompak setelah bahasan compact Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Melampaui batas gaya kopling magnetik saat beban menabrak penghenti.</p>
   </details>
@@ -405,7 +405,7 @@
   <h4>Tujuan</h4><p>Menggunakan standar ISO 6358 untuk mengukur kapasitas aliran katup secara akurat.</p>
   <h4>Poin bahasan</h4><p>Berbeda dari fluida cair yang memakai C_v tunggal, udara kompresibel memiliki rezim aliran subsonik dan sonik (tercekik). Standar ISO 6358 menyatakan kapasitas lewat parameter C dan b.</p>
   <h4>Definisi &amp; notasi</h4><p>Konduktansi sonik C dinyatakan dalam dm^3/(s·bar) dan rasio kritis b = p_2/p_1 saat aliran mencapai kecepatan suara (Croser &amp; Ebel, 2002).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Q_sonik = C · p_1 · sqrt(293 / T_1) saat rasio p_2/p_1 &lt;= b.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Q_sonik = C · p_1 · sqrt(293 / T_1) saat rasio p_2/p_1 ≤ b.</p>
   <h4>Contoh &amp; latihan</h4><p>Katup dengan C = 2,5 dm^3/(s·bar) pada tekanan absolut masuk 7 bar dan 293 K mengalirkan 17,5 dm^3/s (1.050 NL/min). Latihan: hitung aliran sonik jika C = 4,0 pada 6 bar absolut.</p>
   <h4>Batas Cakupan</h4><p>Hanya analisis laju aliran komponen; penurunan rumus termodinamika nosel diabaikan.</p>
   <h4>Keterkaitan</h4><p>Menentukan kecocokan ukuran katup terhadap konsumsi silinder Bab 4.</p>
@@ -685,7 +685,7 @@
   <h4>Tujuan</h4><p>Menerapkan penundaan hidup agar sinyal aktif hanya setelah tombol atau sensor ditahan selama waktu t.</p>
   <h4>Poin bahasan</h4><p>Pada tipe ON-delay, check valve menutup saat pengisian sehingga udara wajib melewati jarum pengatur. Saat sinyal hilang, udara langsung keluar cepat melalui check valve sehingga reset seketika.</p>
   <h4>Definisi &amp; notasi</h4><p>ON-delay menunda transisi 0→1 sebesar t_d namun mengembalikan 1→0 tanpa jeda (Croser &amp; Ebel, 2002).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kondisi output = 1 bila input = 1 terus menerus selama t &gt;= t_d.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kondisi output = 1 bila input = 1 terus menerus selama t ≥ t_d.</p>
   <h4>Contoh &amp; latihan</h4><p>Silinder penjepit menahan lem selama 4 s sebelum sensor menekan pemicu langkah mundur otomatis. Latihan: sebutkan manfaat reset cepat jika operator melepas tombol sebelum 4 s.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada jeda pneumatic single-acting pilot; tidak membahas timer elektrikal.</p>
   <h4>Keterkaitan</h4><p>Berpasangan dengan pembahasan OFF-delay di subbab 10.3.</p>
@@ -741,7 +741,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan syarat dasar dua tombol serentak dan pelepasan otomatis dalam rangka melindungi operator.</p>
   <h4>Poin bahasan</h4><p>Rangkaian kontrol dua tangan mengharuskan operator menekan dua katup tombol secara bersamaan agar mesin dapat bekerja. Jarak pemasangan tombol dirancang cukup lebar sehingga tidak dapat ditekan satu lengan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Menurut prinsip sinkronisitas ISO 13851, kedua tombol wajib ditekan dalam jendela waktu Delta_t &lt;= 0,5 s (Parr, 2011).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip sinkronisitas dua tangan mewajibkan kedua tombol ditekan dalam jendela waktu Delta_t ≤ 0,5 s sesuai ISO 13851:2019 (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jarak minimum antar tombol dan jarak aman zona bahaya dihitung dari kecepatan jangkauan tangan 1,6 m/s.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika waktu berhenti mesin 0,4 s, jarak aman minimum menuju zona jepit adalah 1,6 x 0,4 = 0,64 m. Latihan: hitung jarak aman jika waktu henti 0,25 s.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas rangkaian kontrol dua tangan pneumatik; SIL/PL dan ISO 13849-1:2023 dibahas di Buku 22.</p>
@@ -767,8 +767,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan cara kerja reservoir pemutus dan katup spool khusus dalam modul kontrol dua tangan.</p>
   <h4>Poin bahasan</h4><p>Modul anti-tie-down komersial memuat dua jalur masukan dengan ruang penundaan internal sekitar 0,5 s. Bila kedua sinyal tidak hadir serentak dalam batas waktu tersebut, port buang terbuka sehingga tekanan tidak diteruskan ke aktuator.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sinkronisitas pulsa mensyaratkan selisih waktu aktif |t_1 - t_2| &lt;= t_sync (Esposito, 2014).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Output = 1 jika dan hanya jika |t_1 - t_2| &lt;= 0,5 s serta kedua tombol terus ditahan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sinkronisitas pulsa mensyaratkan selisih waktu aktif dua sinyal tombol tidak melebihi batas t_sync (Esposito, 2014).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Output = 1 jika dan hanya jika |t_1 - t_2| ≤ 0,5 s serta kedua tombol terus ditahan.</p>
   <h4>Contoh &amp; latihan</h4><p>Bila operator menekan tombol kiri pada t = 0,0 s dan kanan pada t = 0,3 s, selisih 0,3 s memenuhi batas sehingga silinder press turun. Latihan: tentukan status output jika tombol kanan baru ditekan pada t = 0,8 s.</p>
   <h4>Batas Cakupan</h4><p>Menjelaskan modul pneumatik satu blok; tidak merancang ulang komponen bersertifikasi keselamatan internal.</p>
   <h4>Keterkaitan</h4><p>Berlanjut ke fitur penghentian instan saat satu tombol dilepas di subbab 11.4.</p>
@@ -812,7 +812,7 @@
   <h4>Tujuan</h4><p>Memilih antara pengendalian langsung oleh tombol 3/2 atau tak langsung lewat katup utama 5/2.</p>
   <h4>Poin bahasan</h4><p>Silinder berdiameter kecil (bore 20 mm hingga 32 mm) bisa digerakkan langsung oleh katup tombol. Untuk silinder besar atau laju aliran tinggi, gunakan sinyal pilot kecil agar katup 5/2 dipasang tepat di dekat aktuator.</p>
   <h4>Definisi &amp; notasi</h4><p>Kontrol tak langsung memisahkan jalur sinyal kendali dari jalur daya aliran utama (Esposito, 2014).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Syarat aliran langsung: Q_katup_tombol &gt;= Q_puncak_silinder.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat aliran langsung: Q_katup_tombol ≥ Q_puncak_silinder.</p>
   <h4>Contoh &amp; latihan</h4><p>Silinder penjepit bore 80 mm langkah 50 mm membutuhkan katup G1/4 di dekat silinder yang dipicu tombol mikro G1/8 di panel. Latihan: sebutkan dua keuntungan memakai kontrol tak langsung pada mesin berbingkai lebar.</p>
   <h4>Batas Cakupan</h4><p>Membahas arsitektur dasar penjepitan; perancangan ragum hidrolik tinggi ada di buku hidrolik.</p>
   <h4>Keterkaitan</h4><p>Menerapkan prinsip volume mati minimal dari Bab 4.</p>
@@ -837,7 +837,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan benda kerja benar-benar terjepit pada tekanan target sebelum aktuator pemrosesan mulai bekerja.</p>
   <h4>Poin bahasan</h4><p>Sequence valve menutup jalur menuju silinder kedua sampai tekanan pada silinder penjepit mencapai nilai setelan p_set. Hal ini mencegah pemboran atau pemotongan sebelum benda terkunci kuat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Katup sekuens membuka pilotnya hanya bila p_clamp &gt;= p_set (Parr, 2011).</p>
+  <h4>Definisi &amp; notasi</h4><p>Katup sekuens membuka pilotnya hanya bila p_clamp ≥ p_set (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Setelan praktis: p_set = 0,85 · p_clamp_nominal.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada suplai 6 bar, katup sekuens diset ke 5,0 bar agar silinder bor baru turun setelah gaya jepit stabil di sekitar 5 bar. Latihan: jelaskan risiko jika p_set diset terlalu rendah di angka 1,5 bar.</p>
   <h4>Batas Cakupan</h4><p>Membahas sequence valve pneumatik murni; deteksi dengan sakelar tekanan listrik ada di Buku 11.</p>
@@ -948,7 +948,7 @@
   <h4>Poin bahasan</h4><p>Ketika port buang di sisi batang dicekik hampir tertutup pada silinder kerja ganda, tekanan suplai pada luas piston penuh memampatkan udara di luas anulus yang lebih kecil. Tekanan balik dapat melampaui tekanan suplai.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio intensifikasi tekanan sama dengan rasio luas piston terhadap luas anulus phi = A_1 / A_2 (Esposito, 2014).</p>
   <h4>Rumus &amp; prosedur</h4><p>p_2_max = p_1 · (A_1 / A_2) pada kondisi tanpa beban luar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Silinder bore 50 mm dan rod 25 mm memiliki rasio luas 1,333 sehingga suplai 6 bar gauge (7 bar absolut) dapat menaikkan tekanan balik teoritis hingga 8,0 bar gauge (9,3 bar absolut). Latihan: hitung tekanan balik teoritis untuk bore 63 mm dan rod 32 mm pada 6 bar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Silinder bore 50 mm dan rod 25 mm memiliki rasio luas 1,333 sehingga suplai 6 bar gauge (7 bar absolut) dapat menaikkan tekanan balik teoritis hingga 9,3 bar absolut (8,3 bar gauge). Latihan: hitung tekanan balik teoritis untuk bore 63 mm dan rod 32 mm pada 6 bar.</p>
   <h4>Batas Cakupan</h4><p>Membahas batas keamanan tekanan pada silinder standar; tekanan tinggi khusus dibahas di buku hidrolik.</p>
   <h4>Keterkaitan</h4><p>Berpengaruh pada pilihan rating tekanan selang dan seal.</p>
   <h4>Kesalahan umum</h4><p>Memakai flow control terlalu jauh dari silinder sehingga selang panjang memperburuk kelenturan tekanan balik.</p>
@@ -1018,7 +1018,7 @@
   <h4>Poin bahasan</h4><p>Aliran puncak sesaat melalui port 3 quick exhaust jauh lebih besar dibandingkan port buang katup 5/2 biasa. Muffler kecil akan menimbulkan tekanan balik dan mengurangi manfaat kecepatan.</p>
   <h4>Definisi &amp; notasi</h4><p>Kapasitas aliran muffler harus melebihi laju aliran puncak sesaat QE agar rasio penurunan Delta_p minimal (Croser &amp; Ebel, 2002).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ukuran port muffler QE umumnya dipilih satu tingkat lebih besar atau memakai tipe high-flow sintered.</p>
-  <h4>Contoh &amp; latihan</h4><p>Katup QE port G1/4 sering dipasangi muffler berbadan panjang untuk menjaga laju buang sekaligus menekan derau di bawah 82 dB(A). Latihan: sebutkan risiko jika lubang muffler tersumbat total oleh debu kayu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Katup QE port G1/4 sering dipasangi muffler berbadan panjang untuk menjaga laju buang sekaligus menekan derau di bawah 82 dB(A). Latihan: sebutkan dampak pemilihan muffler berkapasitas aliran terlalu kecil terhadap tekanan balik pada port buang quick exhaust.</p>
   <h4>Batas Cakupan</h4><p>Pengelolaan kebisingan lokal; standar paparan bising industri dibahas di Buku 12.</p>
   <h4>Keterkaitan</h4><p>Menutup rangkaian percepatan langkah sebelum masuk diagram urutan dua silinder.</p>
   <h4>Kesalahan umum</h4><p>Memasang sumbat plastik sempit di port 3 QE demi mengurangi suara semburan.</p>
@@ -1253,7 +1253,7 @@
   <h4>Tujuan</h4><p>Mengurangi kebisingan dan mencegah kabut oli menyebar di area ruang bersih dengan mengumpulkan pipa buang.</p>
   <h4>Poin bahasan</h4><p>Selain memakai silencer individual di tiap katup, beberapa katup di dalam panel dapat mengalirkan pembuangannya ke satu manifold kolektor menuju peredam utama atau luar ruang. Pendekatan ini menjaga kebersihan dan kesenyapan.</p>
   <h4>Definisi &amp; notasi</h4><p>Manifold buang bersama harus dirancang memiliki luas penampang cukup agar tidak menimbulkan tekanan balik silang (Parr, 2011).</p>
-  <h4>Rumus &amp; prosedur</h4><p>A_kolektor &gt;= sum(A_buang_aktif_bersamaan) · 1,5.</p>
+  <h4>Rumus &amp; prosedur</h4><p>A_kolektor ≥ sum(A_buang_aktif_bersamaan) · 1,5.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika dua katup G1/4 dapat membuang bersamaan, pipa kolektor kolektif dipilih minimum G1/2 agar silinder lain tidak terdorong balik. Latihan: sebutkan dampak tekanan balik silang pada katup 5/2 di manifold sama.</p>
   <h4>Batas Cakupan</h4><p>Praktik penataan ruang produksi; regulasi ambang bising K3 dibahas di Buku 12.</p>
   <h4>Keterkaitan</h4><p>Memperluas bahasan muffler pada Bab 7 dan Bab 14.</p>
@@ -1310,7 +1310,7 @@
   <h4>Tujuan</h4><p>Menggunakan rem mekanis pegas yang menjepit batang piston saat sinyal udara pelepas diputus.</p>
   <h4>Poin bahasan</h4><p>Rod-locking cylinder memakai kolet atau sepatu rem yang aktif mengunci batang oleh pegas setiap kali tekanan udara kontrol rem dihilangkan. Ini menjaga posisi beban sementara saat suplai udara mati.</p>
   <h4>Definisi &amp; notasi</h4><p>Gaya pegang statis F_hold harus melampaui berat beban dikalikan faktor keamanan mekanis (Esposito, 2014).</p>
-  <h4>Rumus &amp; prosedur</h4><p>F_hold &gt;= SF · m · g dengan SF umum 1,5–2,0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>F_hold ≥ SF · m · g dengan SF umum 1,5–2,0.</p>
   <h4>Contoh &amp; latihan</h4><p>Beban vertikal 40 kg (392 N) membutuhkan unit pengunci dengan gaya pegang statis minimal 784 N pada SF 2,0. Latihan: jelaskan mengapa rem batang tidak boleh diaktifkan saat piston masih melaju kencang.</p>
   <h4>Batas Cakupan</h4><p>Pengunci penahan statis dasar; verifikasi keselamatan kategori ISO 13849-1:2023 dibahas di Buku 22.</p>
   <h4>Keterkaitan</h4><p>Solusi untuk kelemahan katup 5/3 closed center pada Bab 8.</p>
@@ -1378,7 +1378,7 @@
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung kerugian daya listrik kompresor akibat kebocoran kecil pada fitting dan seal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kerugian daya listrik kompresor akibat kebocoran kecil pada fitting dan seal.</p>
-  <h4>Poin bahasan</h4><p>Kebocoran udara tidak meninggalkan genangan seperti oli sehingga sering diabaikan. Satu lubang bocor setara diameter 1,5 mm pada tekanan 6 bar dapat menghabiskan ratusan dolar biaya listrik per tahun.</p>
+  <h4>Poin bahasan</h4><p>Kebocoran udara tidak meninggalkan genangan seperti oli sehingga sering diabaikan. Satu lubang bocor setara diameter 1,5 mm pada tekanan 6 bar dapat menghabiskan jutaan rupiah biaya listrik per tahun.</p>
   <h4>Definisi &amp; notasi</h4><p>Aliran bocor orifis tercekik sebanding dengan luas lubang dan tekanan absolut hulu (Esposito, 2014).</p>
   <h4>Rumus &amp; prosedur</h4><p>Q_leak approx 0,68 · d^2 · p_abs (NL/min, d dalam mm, p_abs dalam bar).</p>
   <h4>Contoh &amp; latihan</h4><p>Lubang bocor setara 1,5 mm pada 7 bar absolut mengeluarkan sekitar 10,7 NL/min (setara 0,06 kW daya terus-menerus). Latihan: hitung aliran bocor untuk lubang 2 mm pada 7 bar absolut.</p>
