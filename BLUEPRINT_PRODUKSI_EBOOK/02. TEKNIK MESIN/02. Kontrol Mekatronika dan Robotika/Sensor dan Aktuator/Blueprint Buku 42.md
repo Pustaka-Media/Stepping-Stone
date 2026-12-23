@@ -333,8 +333,8 @@
   <h4>Tujuan</h4><p>Menguatkan sinyal milivolt lemah menjadi tegangan 0–10 V atau arus 4–20 mA tanpa ikut memperkuat derau.</p>
   <h4>Poin bahasan</h4><p><strong>Instrumentation amplifier</strong> memiliki impedansi masukan sangat tinggi dan kemampuan menolak sinyal gangguan mode bersama (<strong>CMRR</strong>, idealnya <code>≥ 100 dB</code>) dari kabel motor atau lampu di dekatnya.</p>
   <h4>Definisi &amp; notasi</h4><p>Faktor penguatan <code>G = V_amp / V_fs</code>; contoh <code>20 mV → 10 V</code> membutuhkan <code>G = 500×</code> (Alciatore &amp; Histand, 2018).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>V_fs = 2 mV/V × 10 V = 20 mV</code>. 2. Target <code>10 V</code> → <code>G = 500</code>. 3. Derau mode bersama <code>1 V</code> dengan CMRR <code>100 dB</code> (<code>10⁵</code>) ditekan jadi <code>10 µV</code>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Memilih amplifier industri terisolasi mencegah gangguan ground loop saat disambung ke panel PLC pabrik. Latihan: berapa keluaran penguat jika CMRR hanya <code>60 dB</code> untuk derau <code>1 V</code>?</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>V_fs = 2 mV/V × 10 V = 20 mV</code>. 2. Target <code>10 V</code> → <code>G = 500</code>. 3. Derau mode bersama <code>1 V</code> dengan CMRR <code>100 dB</code> (<code>10⁵</code>) ditekan jadi <code>10 µV</code> ekuivalen di masukan (<code>5 mV</code> di keluaran pada <code>G = 500</code>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Memilih amplifier industri terisolasi mencegah gangguan ground loop saat disambung ke panel PLC pabrik. Latihan: berapa tegangan derau di sisi keluaran penguat (<code>G = 500</code>) jika CMRR hanya <code>60 dB</code> (<code>10³</code>) untuk derau <code>1 V</code>?</p>
   <h4>Batas Cakupan</h4><p>Inti elektronik pengkondisian sinyal analog.</p>
   <h4>Keterkaitan</h4><p>Menunjang integrasi PLC Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menarik kabel sinyal mV di dalam satu pipa conduit bersama kabel daya motor 3 fasa inverter.</p>
@@ -485,9 +485,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai berat ratusan kemasan per menit sambil memisahkan produk kurang atau lebih timbang.</p>
   <h4>Poin bahasan</h4><p><strong>Checkweigher</strong> menyambungkan konveyor timbang ringan di atas load cell cepat (atau <em>EMFR</em>) dengan sensor fotolistrik pemicu dan lengan penolak (<em>rejector</em>).</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang jendela ukur bersih <code>t_ukur = (L_meja − L_paket) / v_sabuk</code>, dikurangi waktu settling (Doebelin, 2003).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. <code>L_meja = 0,5 m</code>, <code>L_paket = 0,2 m</code>, <code>v_sabuk = 1,0 m/s</code>. 2. Waktu gerak penuh = <code>300 ms</code> (misal 150 ms settling + 150 ms rata-rata).</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat mengganti kemasan ke kotak lebih panjang, kecepatan sabuk harus dikurangi agar paket sempat terukur penuh sebelum meninggalkan meja. Latihan: hitung <code>t_ukur</code> bruto jika <code>L_meja = 0,6 m</code>, <code>L_paket = 0,25 m</code>, <code>v_sabuk = 1,2 m/s</code>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan kapasitas sel checkweigher memperhatikan berat mati konveyor ringan ditambah berat paket maksimum dan faktor kejut (<code>1,5×–2,0×</code>) (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Rangka sabuk timbang <code>1,8 kg</code> + paket <code>0,5 kg</code> = <code>2,3 kg</code>. 2. Pilih sel presisi cepat <code>5 kg</code> (atau <em>EMFR</em>) untuk margin aman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat mengganti kemasan ke kotak lebih panjang, kecepatan sabuk harus dikurangi agar paket sempat terukur penuh sebelum meninggalkan meja. Latihan: mengapa rangka konveyor timbang checkweigher selalu dirancang berbahan aluminium ringan nan kaku?</p>
   <h4>Batas Cakupan</h4><p>Pengenalan sistem penimbangan dinamis.</p>
   <h4>Keterkaitan</h4><p>Diperdalam pada Bab 11 dan Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Meletakkan kipas angin ruang produksi mengarah langsung ke meja checkweigher berketelitian gram.</p>
@@ -639,7 +639,7 @@
   <h4>Tujuan</h4><p>Memverifikasi penguatan amplifier dan jalur kabel menggunakan resistor paralel terukur tanpa beban fisik.</p>
   <h4>Poin bahasan</h4><p><strong>Shunt calibration</strong> menghubungkan resistor presisi besar (misal <code>100 kΩ</code>) paralel ke salah satu lengan jembatan untuk mensimulasikan perubahan resistansi <code>ΔR</code> dan keluaran mV yang diketahui pasti.</p>
   <h4>Definisi &amp; notasi</h4><p>Perubahan resistansi efektif <code>ΔR / R = −R / (R + R_shunt)</code> (Fraden, 2016).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Jembatan <code>R = 350 Ω</code>, <code>R_shunt = 100 kΩ</code>. 2. <code>ΔR/R ≈ −0,3488%</code> → setara beban sekitar <code>87,2%</code> untuk sel <code>2 mV/V</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Jembatan <code>R = 350 Ω</code>, <code>R_shunt = 100 kΩ</code> → <code>ΔR/R ≈ −0,3488%</code>. 2. Keluaran 1 lengan shunt: <code>V_out/V_ex = (1/4)|ΔR/R| = 0,872 mV/V</code>. 3. Untuk sel <code>2,0 mV/V</code> setara <strong><code>43,6%</code></strong> E_max.</p>
   <h4>Contoh &amp; latihan</h4><p>Metode ini cepat memvalidasi amplifier dan kabel sebelum proses uji laboratorium, tetapi <strong>tidak</strong> menggantikan kalibrasi fisik anak timbang untuk mengecek kerusakan mekanis sel. Latihan: apa yang tidak dapat dideteksi oleh shunt calibration?</p>
   <h4>Batas Cakupan</h4><p>Pemeriksaan cepat kesehatan jalur elektronik.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 3 dan Bab 5.</p>
@@ -1180,30 +1180,30 @@
   <h4>Kesalahan umum</h4><p>Memasang torque meter tanpa kopling fleksibel sehingga beban lentur mengacaukan hasil.</p>
   </details>
   <details>
-  <summary><h3>B. Pemilihan Slip-Ring vs Telemetri pada Rig Kecepatan Tinggi</h3></summary>
+  <summary><h3>B. Komisioning Telemetri Nirkabel pada Rig Kecepatan Tinggi</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan teknologi transmisi sinyal putar sesuai RPM dan kebersihan lingkungan uji.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan teknologi transmisi sinyal putar sesuai RPM dan kebersihan lingkungan uji.</p>
-  <h4>Poin bahasan</h4><p>Rig putar di bawah 3.000 RPM dapat memakai slip-ring ekonomis dengan jadwal ganti sikat. Rig kecepatan tinggi atau berminyak wajib memakai <strong>telemetri induktif digital</strong> bebas kontak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Penghilangan sikat geser meniadakan derau kontak serta batas panas gesekan pada RPM tinggi (Doebelin, 2003).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Uji poros pompa <code>1.450 RPM</code> → slip-ring cukup. 2. Uji turbocharger <code>25.000 RPM</code> → wajib telemetri nirkabel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Telemetri modern juga dapat mengirim data torsi langsung ke CAN bus rig pengujian. Latihan: sebutkan dua keuntungan pemeliharaan telemetri dibanding slip-ring.</p>
+  <h4>Poin bahasan</h4><p>Pemasangan telemetri induktif pada poros uji cepat menuntut celah udara (<em>air gap</em>) antena rotor–stator stabil (<code>2–5 mm</code>), penyeimbangan massa kerah rotor (<em>dynamic balancing</em>), serta penyelarasan latensi data torsi terhadap pulsa encoder.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketidakseimbangan massa kecil <code>m × e</code> pada RPM tinggi menimbulkan gaya sentrifugal <code>F_c = m × e × ω²</code> yang memicu getaran kritis (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Massa tak seimbang <code>2 g</code> pada <code>e = 0,03 m</code>, <code>N = 20.000 RPM</code> (<code>ω ≈ 2.094 rad/s</code>). 2. <code>F_c ≈ 0,002 × 0,03 × 2.094² ≈ 263 N</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Telemetri modern juga dapat mengirim data torsi langsung ke CAN bus rig pengujian. Latihan: mengapa antena stator telemetri harus dipisahkan dari kabel daya inverter VFD?</p>
   <h4>Batas Cakupan</h4><p>Pilihan teknologi transmisi putar.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 8 dan Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan slip-ring standar untuk pengujian spindle berkecepatan 15.000 RPM.</p>
   </details>
   <details>
-  <summary><h3>C. Uji Torsi Reaktif pada Cradle Dynamometer</h3></summary>
+  <summary><h3>C. Anggaran Kesalahan Mekanis pada Cradle Dynamometer</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengukur torsi motor secara ekonomis memakai lengan momen dan load cell S-beam statis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur torsi motor secara ekonomis memakai lengan momen dan load cell S-beam statis.</p>
-  <h4>Poin bahasan</h4><p>Rangka stator motor ditumpu bantalan ayun sehingga torsi reaksi disalurkan melalui lengan sepanjang <code>r</code> menuju load cell statis yang dikalibrasi tanpa bagian berputar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Torsi reaktif <code>T = F × r</code> (N·m) dengan gaya tegak lurus lengan (Bentley, 2005).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. <code>r = 0,5 m</code>, tare berat lengan ke nol. 2. Gaya terbaca <code>F = 84 N</code> → <code>T = 42 N·m</code>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Metode ini menghindari biaya kopling ganda mahal namun menuntut perawatan bantalan ayun rendah gesekan. Latihan: mengapa sendi tarik pada ujung lengan wajib dipasang tegak lurus?</p>
+  <h4>Poin bahasan</h4><p>Akurasi <em>cradle dynamometer</em> dibatasi oleh dua sumber error mekanis utama: torsi gesek bantalan ayun (<em>trunnion bearing friction</em>) serta kemiringan sudut lengan momen <code>θ</code> terhadap bidang horizontal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Error proyeksi sudut lengan sebesar <code>cos θ</code>: pada sudut <code>θ</code>, bacaan efektif menjadi <code>T_baca = T_asli × cos θ</code> (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Lengan miring <code>θ = 5°</code> → <code>cos 5° ≈ 0,9962</code> (error <code>−0,38%</code>). 2. Jika torsi gesek trunnion <code>0,2 N·m</code> pada beban <code>40 N·m</code>, error tambahan <code>0,5%</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Metode ini menghindari biaya kopling ganda mahal namun menuntut perawatan bantalan ayun rendah gesekan. Latihan: bagaimana cara mengukur besar gesekan bantalan trunnion saat motor belum berputar?</p>
   <h4>Batas Cakupan</h4><p>Alternatif ekonomis rig uji motor.</p>
   <h4>Keterkaitan</h4><p>Terkait dengan Bab 1 dan Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Lupa melakukan <em>tare</em> terhadap berat lengan baja sebelum uji beban kecil.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan perawatan pelumasan bantalan ayun sehingga gesekan statis mengaburkan torsi beban ringan.</p>
   </details>
   <details>
   <summary><h3>D. Universal Testing Machine (UTM) Sesuai ISO 7500-1</h3></summary>
