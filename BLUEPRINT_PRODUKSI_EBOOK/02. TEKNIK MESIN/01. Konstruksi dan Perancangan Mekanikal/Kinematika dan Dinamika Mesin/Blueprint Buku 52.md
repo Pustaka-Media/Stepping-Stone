@@ -20,7 +20,7 @@
 <p><strong>Catatan:</strong> Menghubungkan daya rata-rata, torsi rata-rata, dan usaha total yang dihasilkan atau diserap dalam satu siklus penuh.</p>
   <details>
   <summary><h3>A. Kerja total satu siklus dari luas di bawah kurva momen puntir</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.1 — A. Kerja total satu siklus dari luas di bawah kurva momen puntir.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung energi kerja mekanis per siklus dari integral torsi terhadap sudut putar poros engkol.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung energi kerja mekanis per siklus dari integral torsi terhadap sudut putar poros engkol.</p>
   <h4>Poin bahasan</h4><p>W_siklus = ∫ T(θ) dθ untuk θ dari 0 sampai θ_siklus (2π atau 4π rad).</p>
@@ -33,7 +33,7 @@
   </details>
   <details>
   <summary><h3>B. Hubungan daya rata-rata P dengan torsi rata-rata T_mean</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.2 — B. Hubungan daya rata-rata P dengan torsi rata-rata T_mean.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan garis torsi rata-rata T_mean yang dibutuhkan pada diagram momen puntir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan garis torsi rata-rata T_mean yang dibutuhkan pada diagram momen puntir.</p>
   <h4>Poin bahasan</h4><p>P = T_mean · ω_mean, dengan ω_mean = 2πN/60 (rad/s).</p>
@@ -46,7 +46,7 @@
   </details>
   <details>
   <summary><h3>C. Menghitung kerja siklus dari daya dan jumlah siklus per detik</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.3 — C. Menghitung kerja siklus dari daya dan jumlah siklus per detik.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung kapasitas kerja satu siklus langsung tanpa menggambar grafik lebih dulu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kapasitas kerja satu siklus langsung tanpa menggambar grafik lebih dulu.</p>
   <h4>Poin bahasan</h4><p>W_siklus = P / n_siklus = P · 60 / N (2-tak) atau P · 120 / N (4-tak).</p>
@@ -59,7 +59,7 @@
   </details>
   <details>
   <summary><h3>D. Makna keseimbangan energi antara penggerak dan beban</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.4 — D. Makna keseimbangan energi antara penggerak dan beban.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari bahwa setiap kelebihan torsi mempercepat poros dan setiap kekurangan torsi memperlambat poros.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari bahwa setiap kelebihan torsi mempercepat poros dan setiap kekurangan torsi memperlambat poros.</p>
   <h4>Poin bahasan</h4><p>T(θ) lebih dari T_mean → percepatan sudut α lebih dari 0; T(θ) kurang dari T_mean → perlambatan α kurang dari 0.</p>
@@ -72,7 +72,7 @@
   </details>
   <details>
   <summary><h3>E. Kaitan antara kapasitas kerja dan kebutuhan inersia awal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.5 — E. Kaitan antara kapasitas kerja dan kebutuhan inersia awal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memperkenalkan alasan fisik mengapa mesin berdenyut wajib memiliki roda gila (flywheel).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan alasan fisik mengapa mesin berdenyut wajib memiliki roda gila (flywheel).</p>
   <h4>Poin bahasan</h4><p>Fluktuasi energi kecil pada poros ringan menyebabkan ayunan kecepatan yang merusak.</p>
@@ -90,7 +90,7 @@
 <p><strong>Catatan:</strong> Membedah bentuk karakteristik kurva torsi terhadap sudut engkol 0°–720° pada motor pembakaran 4-tak satu silinder.</p>
   <details>
   <summary><h3>A. Empat langkah motor 4-tak pada sumbu sudut engkol</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.1 — A. Empat langkah motor 4-tak pada sumbu sudut engkol.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memetakan zona hisap, kompresi, ekspansi (usaha), dan buang sepanjang 0°–4π rad.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan zona hisap, kompresi, ekspansi (usaha), dan buang sepanjang 0°–4π rad.</p>
   <h4>Poin bahasan</h4><p>Hisap (0°–180°), Kompresi (180°–360°), Usaha (360°–540°), Buang (540°–720°).</p>
@@ -103,7 +103,7 @@
   </details>
   <details>
   <summary><h3>B. Menggambar garis torsi rata-rata T_mean di atas kurva</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.2 — B. Menggambar garis torsi rata-rata T_mean di atas kurva.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan posisi garis mendatar T_mean dari total luas bersih siklus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan posisi garis mendatar T_mean dari total luas bersih siklus.</p>
   <h4>Poin bahasan</h4><p>T_mean = (Luas_positif − Luas_negatif) / 4π.</p>
@@ -116,7 +116,7 @@
   </details>
   <details>
   <summary><h3>C. Menentukan titik potong nol torsi bersih (kecepatan ekstrem)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.3 — C. Menentukan titik potong nol torsi bersih (kecepatan ekstrem).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali bahwa kecepatan sudut mencapai maksimum dan minimum tepat di perpotongan kurva dengan T_mean.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali bahwa kecepatan sudut mencapai maksimum dan minimum tepat di perpotongan kurva dengan T_mean.</p>
   <h4>Poin bahasan</h4><p>Pada T(θ) = T_mean: α = 0 → kandidat ω_max atau ω_min.</p>
@@ -129,7 +129,7 @@
   </details>
   <details>
   <summary><h3>D. Kontribusi torsi gas dibanding torsi inersia torak</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.4 — D. Kontribusi torsi gas dibanding torsi inersia torak.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan dua sumber utama pembentuk diagram momen puntir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan dua sumber utama pembentuk diagram momen puntir.</p>
   <h4>Poin bahasan</h4><p>T_total(θ) = T_gas(θ) + T_inersia(θ).</p>
@@ -142,7 +142,7 @@
   </details>
   <details>
   <summary><h3>E. Interpretasi cepat area terbesar di atas garis rata-rata</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.5 — E. Interpretasi cepat area terbesar di atas garis rata-rata.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari mengapa satu loop raksasa pada mesin satu silinder mendominasi kebutuhan roda gila.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari mengapa satu loop raksasa pada mesin satu silinder mendominasi kebutuhan roda gila.</p>
   <h4>Poin bahasan</h4><p>Rasio ΔE / W_siklus (C_e) sangat tinggi untuk mesin 1 silinder 4-tak.</p>
@@ -160,7 +160,7 @@
 <p><strong>Catatan:</strong> Prosedur sistematis menghitung fluktuasi energi maksimum ΔE menggunakan metode energi kumulatif di setiap titik potong.</p>
   <details>
   <summary><h3>A. Definisi energi kumulatif E(θ) di setiap titik perpotongan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.1 — A. Definisi energi kumulatif E(θ) di setiap titik perpotongan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mencatat saldo energi kinetik poros relatif terhadap satu titik referensi awal E_0.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencatat saldo energi kinetik poros relatif terhadap satu titik referensi awal E_0.</p>
   <h4>Poin bahasan</h4><p>E_k = E_0 + Σ a_i (dengan a_i bertanda + untuk surplus dan − untuk defisit).</p>
@@ -173,7 +173,7 @@
   </details>
   <details>
   <summary><h3>B. Mengidentifikasi kapan E_max dan E_min terjadi dalam satu siklus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.2 — B. Mengidentifikasi kapan E_max dan E_min terjadi dalam satu siklus.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghubungkan puncak dan lembah saldo energi langsung ke ω_max dan ω_min poros.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan puncak dan lembah saldo energi langsung ke ω_max dan ω_min poros.</p>
   <h4>Poin bahasan</h4><p>E_max ↔ ω_max; E_min ↔ ω_min; ΔE = E_max − E_min = ½ I (ω_max² − ω_min²).</p>
@@ -186,7 +186,7 @@
   </details>
   <details>
   <summary><h3>C. Menghitung luas loop sederhana (segitiga, trapesium, setengah sinus)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.3 — C. Menghitung luas loop sederhana (segitiga, trapesium, setengah sinus).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menguasai rumus cepat luas loop agar diagram momen puntir sederhana dapat dihitung tanpa kalkulus rumit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguasai rumus cepat luas loop agar diagram momen puntir sederhana dapat dihitung tanpa kalkulus rumit.</p>
   <h4>Poin bahasan</h4><p>Segitiga: ½·Δθ·ΔT; Trapesium: ½·(ΔT_1+ΔT_2)·Δθ; Setengah sinus: (2/π)·Δθ·T_puncak.</p>
@@ -199,7 +199,7 @@
   </details>
   <details>
   <summary><h3>D. Kasus khusus kurva satu puncak simetris (kompresor / mesin sederhana)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.4 — D. Kasus khusus kurva satu puncak simetris (kompresor / mesin sederhana).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat saat hanya ada satu loop (+) dan satu loop (−) sehingga ΔE langsung sama dengan luas loop tersebut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melihat saat hanya ada satu loop (+) dan satu loop (−) sehingga ΔE langsung sama dengan luas loop tersebut.</p>
   <h4>Poin bahasan</h4><p>1 loop (+) dan 1 loop (−) → ΔE = Luas(+) = |Luas(−)|.</p>
@@ -212,7 +212,7 @@
   </details>
   <details>
   <summary><h3>E. Pemeriksaan integritas kondisi tunak (loop tertutup)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.5 — E. Pemeriksaan integritas kondisi tunak (loop tertutup).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memverifikasi akurasi perhitungan dengan mengecek apakah energi kembali tepat ke titik awal E.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi akurasi perhitungan dengan mengecek apakah energi kembali tepat ke titik awal E.</p>
   <h4>Poin bahasan</h4><p>ΔE_siklus_penuh = Σ a_i = 0 (toleransi pembulatan kecil).</p>
@@ -223,6 +223,19 @@
   <h4>Keterkaitan</h4><p>Menutup prosedur Bab 3 sebelum mendefinisikan koefisien C_s dan C_e Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Melanjutkan menghitung ukuran roda gila padahal saldo energi akhir tidak kembali ke nilai awal.</p>
   </details>
+  <details>
+  <summary><h3>F. Latihan tabel energi kumulatif mesin dua silinder tak simetris</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penyusunan tabel saldo energi E_k ketika luas loop tidak beraturan sepanjang satu siklus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Melatih penyusunan tabel saldo energi E_k ketika luas loop tidak beraturan sepanjang satu siklus.</p>
+  <h4>Poin bahasan</h4><p>6 segmen berurutan: +180, −260, +410, −310, +190, −210 J.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menyusun energi kumulatif dalam bentuk tabel memastikan tidak ada pergeseran referensi maupun kesalahan tanda saat menghitung ΔE = E_max − E_min (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat kolom segmen, nilai luas Δa_i, dan saldo akhir E_k = E_{k−1} + Δa_i; periksa saldo akhir kembali tepat ke E_0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari saldo awal E_0: E_1 = +180, E_2 = −80, E_3 = +330 (maksimum), E_4 = +20, E_5 = +210, E_6 = 0 (seimbang!). Maka ΔE = 330 − (−80) = 410 J — sama dengan luas segmen ke-3 karena kedua titik ekstrem kebetulan bersebelahan! Latihan: Hitung ΔE jika urutannya menjadi +180, −260, +150, +260, −330.</p>
+  <h4>Batas Cakupan</h4><p>Latihan numerik lanjutan tanpa menggambar grafik skala penuh.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan prosedur kumulatif Bab 3.A–3.E.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengambil selisih antara luas positif terbesar dan luas negatif terbesar tanpa menjumlahkan berurutan.</p>
+  </details>
 </details>
 
 <details>
@@ -230,7 +243,7 @@
 <p><strong>Catatan:</strong> Memahami dua bilangan tak berdimensi terpenting yang merangkum tingkat kehalusan putaran dan karakter denyut mesin.</p>
   <details>
   <summary><h3>A. Definisi koefisien fluktuasi kecepatan (C_s)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.1 — A. Definisi koefisien fluktuasi kecepatan (C_s).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengukur simpangan relatif kecepatan sudut maksimum terhadap minimum dibanding rata-rata.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur simpangan relatif kecepatan sudut maksimum terhadap minimum dibanding rata-rata.</p>
   <h4>Poin bahasan</h4><p>C_s = (ω_max − ω_min) / ω_mean = (N_max − N_min) / N_mean.</p>
@@ -243,7 +256,7 @@
   </details>
   <details>
   <summary><h3>B. Nilai standar C_s untuk berbagai kelas mesin industri</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.2 — B. Nilai standar C_s untuk berbagai kelas mesin industri.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali mengapa generator listrik menuntut C_s jauh lebih ketat daripada mesin penumbuk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali mengapa generator listrik menuntut C_s jauh lebih ketat daripada mesin penumbuk.</p>
   <h4>Poin bahasan</h4><p>Generator AC: 0,002–0,005; Mesin tekstil/alat presisi: 0,01–0,02; Punch press/pemecah batu: 0,05–0,20.</p>
@@ -256,7 +269,7 @@
   </details>
   <details>
   <summary><h3>C. Definisi koefisien fluktuasi energi (C_e)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.3 — C. Definisi koefisien fluktuasi energi (C_e).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menormalkan fluktuasi energi maksimum terhadap usaha bersih satu siklus penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menormalkan fluktuasi energi maksimum terhadap usaha bersih satu siklus penuh.</p>
   <h4>Poin bahasan</h4><p>C_e = ΔE / W_siklus.</p>
@@ -269,7 +282,7 @@
   </details>
   <details>
   <summary><h3>D. Menghitung ΔE cepat dari daya mesin dan tabel C_e</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.4 — D. Menghitung ΔE cepat dari daya mesin dan tabel C_e.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan rumus praktis ΔE = C_e · W_siklus untuk perancangan awal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan rumus praktis ΔE = C_e · W_siklus untuk perancangan awal.</p>
   <h4>Poin bahasan</h4><p>ΔE = C_e · (P · 60 / N_siklus).</p>
@@ -282,7 +295,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan hubungan C_s, C_e, dan sensitivitas massa roda gila</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.5 — E. Ringkasan hubungan C_s, C_e, dan sensitivitas massa roda gila.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat secara langsung bahwa memperkecil C_s separuh akan menggandakan berat roda gila.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melihat secara langsung bahwa memperkecil C_s separuh akan menggandakan berat roda gila.</p>
   <h4>Poin bahasan</h4><p>I = ΔE / (ω_mean² · C_s) = (C_e · W_siklus) / (ω_mean² · C_s).</p>
@@ -300,7 +313,7 @@
 <p><strong>Catatan:</strong> Menurunkan dan menerapkan persamaan inti pemilihan momen inersia polar I dan massa rim roda gila.</p>
   <details>
   <summary><h3>A. Penurunan rumus ΔE = I · ω_mean² · C_s dari energi kinetik</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.1 — A. Penurunan rumus ΔE = I · ω_mean² · C_s dari energi kinetik.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami asumsi di balik rumus klasik roda gila berbasis perubahan energi kinetik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami asumsi di balik rumus klasik roda gila berbasis perubahan energi kinetik.</p>
   <h4>Poin bahasan</h4><p>ΔE = ½ I (ω_max² − ω_min²) = I · [(ω_max+ω_min)/2] · (ω_max−ω_min) = I · ω_mean² · C_s.</p>
@@ -313,7 +326,7 @@
   </details>
   <details>
   <summary><h3>B. Menghitung massa rim roda gila dari radius girasi k</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.2 — B. Menghitung massa rim roda gila dari radius girasi k.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerjemahkan kebutuhan inersia I (kg·m²) ke massa nyata roda gila m (kg).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan kebutuhan inersia I (kg·m²) ke massa nyata roda gila m (kg).</p>
   <h4>Poin bahasan</h4><p>I = m · k² → m = I / k²; pada roda gila rim tipis k ≈ R_mean.</p>
@@ -326,7 +339,7 @@
   </details>
   <details>
   <summary><h3>C. Memperhitungkan kontribusi inersia rotor dan poros bawaan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.3 — C. Memperhitungkan kontribusi inersia rotor dan poros bawaan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengurangi beban ukuran roda gila tambahan dengan menghitung inersia komponen berputar lain.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengurangi beban ukuran roda gila tambahan dengan menghitung inersia komponen berputar lain.</p>
   <h4>Poin bahasan</h4><p>I_roda_gila = I_total_perlu − I_poros_dan_rotor.</p>
@@ -339,7 +352,7 @@
   </details>
   <details>
   <summary><h3>D. Faktor tambahan keamanan dan koreksi jari-jari lengan/hub</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.4 — D. Faktor tambahan keamanan dan koreksi jari-jari lengan/hub.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengingat aturan praktis bahwa jari-jari dan hub menyumbang sekitar 10%–15% inersia roda gila rim.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengingat aturan praktis bahwa jari-jari dan hub menyumbang sekitar 10%–15% inersia roda gila rim.</p>
   <h4>Poin bahasan</h4><p>Pendekatan praktis: I_rim ≈ 0,85–0,90 · I_total bila menggunakan roda gila berjari-jari.</p>
@@ -352,7 +365,7 @@
   </details>
   <details>
   <summary><h3>E. Memeriksa batas energi kinetik tersimpan total E_mean</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.5 — E. Memeriksa batas energi kinetik tersimpan total E_mean.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat rasio sederhana antara fluktuasi energi ΔE dan energi kinetik rata-rata E_mean.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melihat rasio sederhana antara fluktuasi energi ΔE dan energi kinetik rata-rata E_mean.</p>
   <h4>Poin bahasan</h4><p>E_mean = ½ I ω_mean² → ΔE = 2 · C_s · E_mean.</p>
@@ -363,6 +376,19 @@
   <h4>Keterkaitan</h4><p>Menjadi landasan analisis cadangan beban kejut Bab 20.</p>
   <h4>Kesalahan umum</h4><p>Mengira roda gila hanya perlu menyimpan energi sebesar ΔE saja.</p>
   </details>
+  <details>
+  <summary><h3>F. Contoh perhitungan perbandingan massa rim besi cor vs baja pada I sama</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan pengurangan ukuran penampang rim ketika bahan diganti dari besi cor ke baja.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan pengurangan ukuran penampang rim ketika bahan diganti dari besi cor ke baja.</p>
+  <h4>Poin bahasan</h4><p>I = 25 kg·m², R_mean = 0,50 m → m_rim = 100 kg; ρ_besi cor = 7.200 vs ρ_baja = 7.850 kg/m³.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan massa rim tetap m = I/R², material berdensitas lebih tinggi menghasilkan luas penampang rim sedikit lebih ramping sekaligus ketahanan tarik sentrifugal jauh lebih besar (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung volume V = m/ρ, bagi dengan keliling 2π·R_mean untuk mendapatkan luas penampang A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Keliling rata-rata = 3,142 m. Besi cor (ρ = 7.200) butuh A = 100/(7.200×3,142) = 44,2 cm²; baja (ρ = 7.850) hanya butuh A = 40,5 cm² (lebih ramping 8,3%) dengan batas kecepatan tepi aman hampir dua kali lipat! Latihan: Hitung luas penampang A jika dibuat dari paduan aluminium ρ = 2.700 kg/m³.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan material awal; detail coran dan hub ada di Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 5.B langsung ke Bab 11.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira roda gila aluminium akan lebih ringan massanya untuk nilai I dan radius R yang sama.</p>
+  </details>
 </details>
 
 <details>
@@ -370,7 +396,7 @@
 <p><strong>Catatan:</strong> Menentukan posisi poros terbaik untuk memasang roda gila guna menghemat ukuran, mengurangi torsi kejut gearbox, dan menstabilkan beban.</p>
   <details>
   <summary><h3>A. Aturan emas: pasang sedekat mungkin dengan sumber denyut atau di poros cepat</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.1 — A. Aturan emas: pasang sedekat mungkin dengan sumber denyut atau di poros cepat.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menimbang dua lokasi pemasangan utama: dekat beban kejut vs di poros putaran tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menimbang dua lokasi pemasangan utama: dekat beban kejut vs di poros putaran tinggi.</p>
   <h4>Poin bahasan</h4><p>I_ekuivalen = I_cepat · (ω_cepat / ω_lambat)² = I_cepat · i².</p>
@@ -383,7 +409,7 @@
   </details>
   <details>
   <summary><h3>B. Tata letak roda gila pada mesin penumbuk (punch press) klasik</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.2 — B. Tata letak roda gila pada mesin penumbuk (punch press) klasik.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami mengapa punch press berkapasitas besar meletakkan roda gila di poros engkol atau poros antara.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa punch press berkapasitas besar meletakkan roda gila di poros engkol atau poros antara.</p>
   <h4>Poin bahasan</h4><p>Motor → sabuk → roda gila (berkopling) → poros engkol → ram penekan.</p>
@@ -396,7 +422,7 @@
   </details>
   <details>
   <summary><h3>C. Pemosisian roda gila pada kompresor torak</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.3 — C. Pemosisian roda gila pada kompresor torak.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan pemasangan puli-roda gila gabungan di poros engkol kompresor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pemasangan puli-roda gila gabungan di poros engkol kompresor.</p>
   <h4>Poin bahasan</h4><p>Denyut beban kompresi periodik; puli sabuk sekaligus difungsikan sebagai rim roda gila.</p>
@@ -409,7 +435,7 @@
   </details>
   <details>
   <summary><h3>D. Efek jarak terhadap bantalan dan lendutan poros</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.4 — D. Efek jarak terhadap bantalan dan lendutan poros.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami bahaya menggantung roda gila berat terlalu jauh (overhung) di ujung poros.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bahaya menggantung roda gila berat terlalu jauh (overhung) di ujung poros.</p>
   <h4>Poin bahasan</h4><p>Momen lentur M = W · L; sebaiknya diapit dua bantalan atau sedekat mungkin ke bantalan utama.</p>
@@ -422,7 +448,7 @@
   </details>
   <details>
   <summary><h3>E. Kebutuhan pelindung (guard) dan arah orientasi roda gila</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.5 — E. Kebutuhan pelindung (guard) dan arah orientasi roda gila.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menekankan aspek keselamatan mekanis dasar di sekitar roda gila berputar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menekankan aspek keselamatan mekanis dasar di sekitar roda gila berputar.</p>
   <h4>Poin bahasan</h4><p>Selubung pengaman baja, penyelarasan sumbu, hindari risiko pecahan rim.</p>
@@ -440,7 +466,7 @@
 <p><strong>Catatan:</strong> Memperlihatkan bagaimana penumpukan fase pembakaran antar-silinder memangkas fluktuasi energi dan ukuran roda gila.</p>
   <details>
   <summary><h3>A. Prinsip superposisi diagram momen puntir antar-silinder</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.1 — A. Prinsip superposisi diagram momen puntir antar-silinder.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjumlahkan kurva torsi silinder tunggal yang digeser fase sudut engkolnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjumlahkan kurva torsi silinder tunggal yang digeser fase sudut engkolnya.</p>
   <h4>Poin bahasan</h4><p>T_total(θ) = Σ T_i(θ − φ_i), dengan jarak sudut pengapian φ = θ_siklus / z_sil.</p>
@@ -453,7 +479,7 @@
   </details>
   <details>
   <summary><h3>B. Penurunan drastis koefisien fluktuasi energi C_e</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.2 — B. Penurunan drastis koefisien fluktuasi energi C_e.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan angka orde C_e dari 1 silinder hingga 6 dan 8 silinder.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan angka orde C_e dari 1 silinder hingga 6 dan 8 silinder.</p>
   <h4>Poin bahasan</h4><p>4-tak: 1 sil (~1,3–2,0) → 2 sil (~0,6–1,0) → 4 sil (~0,08–0,15) → 6 sil (~0,04–0,08).</p>
@@ -466,7 +492,7 @@
   </details>
   <details>
   <summary><h3>C. Perbedaan motor 2-tak dan 4-tak dalam kehalusan torsi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.3 — C. Perbedaan motor 2-tak dan 4-tak dalam kehalusan torsi.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan keuntungan frekuensi langkah usaha motor 2-tak dibanding 4-tak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan keuntungan frekuensi langkah usaha motor 2-tak dibanding 4-tak.</p>
   <h4>Poin bahasan</h4><p>2-tak: 1 usaha setiap 360°; 4-tak: 1 usaha setiap 720°.</p>
@@ -479,7 +505,7 @@
   </details>
   <details>
   <summary><h3>D. Peran sisa roda gila pada mesin multi-silinder</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.4 — D. Peran sisa roda gila pada mesin multi-silinder.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan mengapa mesin 6 silinder pun tetap memasang roda gila ringan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa mesin 6 silinder pun tetap memasang roda gila ringan.</p>
   <h4>Poin bahasan</h4><p>Permukaan gesek kopling, cincin gigi starter, peredam transien akselerasi awal.</p>
@@ -492,7 +518,7 @@
   </details>
   <details>
   <summary><h3>E. Kaitan dengan penyeimbangan getaran dan batas Buku 52</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.5 — E. Kaitan dengan penyeimbangan getaran dan batas Buku 52.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan perataan torsi (flywheel) dari penyeimbangan gaya kocok (counterweight/balancing).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan perataan torsi (flywheel) dari penyeimbangan gaya kocok (counterweight/balancing).</p>
   <h4>Poin bahasan</h4><p>Roda gila meratakan pulsa torsi rotasi; balancing meratakan gaya inersia translasi/sentrifugal.</p>
@@ -510,7 +536,7 @@
 <p><strong>Catatan:</strong> Melihat bagaimana perbandingan panjang connecting rod terhadap radius engkol (λ = l/r) memodifikasi simetri diagram momen puntir.</p>
   <details>
   <summary><h3>A. Definisi rasio batang penghubung n = l/r dan sudut miring φ</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.1 — A. Definisi rasio batang penghubung n = l/r dan sudut miring φ.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami parameter geometri slider-crank yang menentukan kemiringan batang penghubung.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami parameter geometri slider-crank yang menentukan kemiringan batang penghubung.</p>
   <h4>Poin bahasan</h4><p>n = l / r (biasanya 3,0–4,5 pada mesin torak); sin φ = (sin θ) / n.</p>
@@ -523,7 +549,7 @@
   </details>
   <details>
   <summary><h3>B. Persamaan lengan momen efektif torsi torak</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.2 — B. Persamaan lengan momen efektif torsi torak.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan faktor koreksi rasio batang penghubung pada momen puntir T_gas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan faktor koreksi rasio batang penghubung pada momen puntir T_gas.</p>
   <h4>Poin bahasan</h4><p>T_gas(θ) = F_p · r · [sin θ + sin(2θ) / (2√(n² − sin² θ))].</p>
@@ -536,7 +562,7 @@
   </details>
   <details>
   <summary><h3>C. Pengaruh n terhadap gaya inersia bolak-balik harmonik kedua</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.3 — C. Pengaruh n terhadap gaya inersia bolak-balik harmonik kedua.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari bahwa rasio n lebih kecil memperbesar puncak percepatan torak di TMA.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari bahwa rasio n lebih kecil memperbesar puncak percepatan torak di TMA.</p>
   <h4>Poin bahasan</h4><p>a_p ≈ r·ω²·(cos θ + cos(2θ)/n).</p>
@@ -549,7 +575,7 @@
   </details>
   <details>
   <summary><h3>D. Pergeseran sudut puncak torsi dan dampaknya pada C_e</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.4 — D. Pergeseran sudut puncak torsi dan dampaknya pada C_e.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghubungkan kemiringan batang pendek ke kenaikan fluktuasi energi maksimum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan kemiringan batang pendek ke kenaikan fluktuasi energi maksimum.</p>
   <h4>Poin bahasan</h4><p>n kecil → torsi lebih tajam terkumpul di awal langkah usaha → C_e cenderung sedikit naik.</p>
@@ -562,7 +588,7 @@
   </details>
   <details>
   <summary><h3>E. Pedoman praktis memilih rasio batang penghubung pada desain awal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.5 — E. Pedoman praktis memilih rasio batang penghubung pada desain awal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengetahui rentang aman n yang umum dipakai pada mesin industri dan kompresor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengetahui rentang aman n yang umum dipakai pada mesin industri dan kompresor.</p>
   <h4>Poin bahasan</h4><p>Kompresor/mesin stasioner: n = 3,5–4,5; mesin kompak berputaran tinggi: n ≈ 3,0–3,5.</p>
@@ -580,7 +606,7 @@
 <p><strong>Catatan:</strong> Analisis klasik penentuan roda gila pada mesin potong/tumbuk pelat logam yang menyerap energi sangat besar dalam waktu sangat singkat.</p>
   <details>
   <summary><h3>A. Karakteristik siklus daya punch press: jeda panjang, kerja sekejap</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.1 — A. Karakteristik siklus daya punch press: jeda panjang, kerja sekejap.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan siklus pengisian energi lambat dari motor terhadap pelepasan energi tajam saat melubangi pelat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan siklus pengisian energi lambat dari motor terhadap pelepasan energi tajam saat melubangi pelat.</p>
   <h4>Poin bahasan</h4><p>Kerja pelubangan E_punch = ½ · F_max · t (atau faktor k_f · F_max · t), durasi ~10%–20% siklus.</p>
@@ -593,7 +619,7 @@
   </details>
   <details>
   <summary><h3>B. Menghitung daya motor penggerak rata-rata punch press</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.2 — B. Menghitung daya motor penggerak rata-rata punch press.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan daya kontinu minimum motor listrik dari laju pukulan dan efisiensi mekanis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan daya kontinu minimum motor listrik dari laju pukulan dan efisiensi mekanis.</p>
   <h4>Poin bahasan</h4><p>P_motor = (E_punch · n_pukulan_per_menit) / (60 · η).</p>
@@ -606,7 +632,7 @@
   </details>
   <details>
   <summary><h3>C. Menghitung energi fluktuasi ΔE yang benar-benar diambil dari roda gila</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.3 — C. Menghitung energi fluktuasi ΔE yang benar-benar diambil dari roda gila.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengurangi energi yang ikut disumbang motor selama durasi pelubangan berlangsung.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengurangi energi yang ikut disumbang motor selama durasi pelubangan berlangsung.</p>
   <h4>Poin bahasan</h4><p>ΔE = E_punch · (1 − θ_potong / 360°).</p>
@@ -619,7 +645,7 @@
   </details>
   <details>
   <summary><h3>D. Menghitung ukuran roda gila untuk penurunan kecepatan 10%–20%</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.4 — D. Menghitung ukuran roda gila untuk penurunan kecepatan 10%–20%.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan inersia I dan massa rim dari fluktuasi energi ΔE serta batas penurunan kecepatan C_s.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan inersia I dan massa rim dari fluktuasi energi ΔE serta batas penurunan kecepatan C_s.</p>
   <h4>Poin bahasan</h4><p>I = ΔE / (ω_mean² · C_s); pada punch press C_s tipikal 0,10–0,20.</p>
@@ -632,7 +658,7 @@
   </details>
   <details>
   <summary><h3>E. Mengapa mesin penumbuk sering melambat tajam jika pukulan dipercepat</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.5 — E. Mengapa mesin penumbuk sering melambat tajam jika pukulan dipercepat.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengecek kecukupan waktu pengisian ulang energi roda gila di antara dua pukulan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengecek kecukupan waktu pengisian ulang energi roda gila di antara dua pukulan.</p>
   <h4>Poin bahasan</h4><p>Waktu jeda minimum t_jeda ≥ ΔE / (P_motor · η).</p>
@@ -643,6 +669,19 @@
   <h4>Keterkaitan</h4><p>Menutup bab punch press sebelum koreksi kesalahan daya rata-rata Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Memperbesar massa roda gila berharap bisa menaikkan laju pukulan maksimum padahal motor penggeraknya yang kurang daya.</p>
   </details>
+  <details>
+  <summary><h3>F. Verifikasi torsi puncak poros engkol pada saat pelubangan punch press</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung torsi puncak yang wajib ditahan poros engkol dan kopling tepat di belakang roda gila.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung torsi puncak yang wajib ditahan poros engkol dan kopling tepat di belakang roda gila.</p>
+  <h4>Poin bahasan</h4><p>T_max = F_max · r_engkol · sin θ_masuk (atau lengan efektif maksimum).</p>
+  <h4>Definisi &amp; notasi</h4><p>Walaupun daya motor rata-rata punch press kecil, torsi kejut saat perkakas menekan pelat dapat mencapai ribuan newton-meter pada poros engkol di belakang roda gila (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung F_max = π·d·t·τ_u, lalu kalikan dengan jari-jari eksentrik engkol r_e dan faktor sudut sin θ saat pisau mulai menyentuh pelat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk F_max = 274,9 kN, langkah engkol 100 mm (r_e = 0,05 m), dan sudut kontak θ = 30° (sin 30° = 0,5): torsi puncak poros engkol mencapai T_max = 274.900 × 0,05 × 0,5 = 6.873 N·m! Latihan: Hitung T_max jika sudut kontak terjadi lebih awal pada θ = 45°.</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan torsi puncak di sisi beban kejut.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan alasan pemosisian roda gila Bab 6.B dan peringatan Bab 10.B.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung ukuran poros engkol punch press memakai torsi rata-rata motor listrik 1,1 kW.</p>
+  </details>
 </details>
 
 <details>
@@ -650,7 +689,7 @@
 <p><strong>Catatan:</strong> Meluruskan kekeliruan desain umum yang menganggap poros mesin berdenyut hanya menanggung torsi rata-rata T_mean.</p>
   <details>
   <summary><h3>A. Perbandingan besar torsi puncak terhadap torsi rata-rata</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.1 — A. Perbandingan besar torsi puncak terhadap torsi rata-rata.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan berapa kali lipat torsi puncak T_max melampaui T_mean pada mesin satu silinder maupun punch press.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan berapa kali lipat torsi puncak T_max melampaui T_mean pada mesin satu silinder maupun punch press.</p>
   <h4>Poin bahasan</h4><p>Faktor puncak k_p = T_max / T_mean (bisa mencapai 3× hingga 10×).</p>
@@ -663,7 +702,7 @@
   </details>
   <details>
   <summary><h3>B. Mengapa arus listrik motor tampak rata padahal torsi beban melonjak</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.2 — B. Mengapa arus listrik motor tampak rata padahal torsi beban melonjak.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami peran penyangga roda gila yang menyembunyikan denyut beban dari sisi sumber listrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami peran penyangga roda gila yang menyembunyikan denyut beban dari sisi sumber listrik.</p>
   <h4>Poin bahasan</h4><p>Roda gila menyerap lonjakan tinggi dan menggantinya secara perlahan ke motor.</p>
@@ -676,7 +715,7 @@
   </details>
   <details>
   <summary><h3>C. Contoh fatal pemilihan diameter poros hanya dari T_mean</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.3 — C. Contoh fatal pemilihan diameter poros hanya dari T_mean.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung selisih tegangan geser puntir nyata terhadap perkiraan salah berbasis torsi rata-rata.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung selisih tegangan geser puntir nyata terhadap perkiraan salah berbasis torsi rata-rata.</p>
   <h4>Poin bahasan</h4><p>τ = 16·T / (π·d³) → tegangan naik sebanding lurus dengan faktor puncak T_max/T_mean.</p>
@@ -689,7 +728,7 @@
   </details>
   <details>
   <summary><h3>D. Dampak denyut torsi terhadap getaran torsional dan kebisingan roda gigi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.4 — D. Dampak denyut torsi terhadap getaran torsional dan kebisingan roda gigi.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali mengapa roda gigi cepat aus bila torsi berbalik tanda di setiap siklus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali mengapa roda gigi cepat aus bila torsi berbalik tanda di setiap siklus.</p>
   <h4>Poin bahasan</h4><p>Torsi negatif membuat gigi terlepas dan menabrak sisi sebaliknya (gear rattle/hammering).</p>
@@ -702,7 +741,7 @@
   </details>
   <details>
   <summary><h3>E. Daftar periksa membedakan penggunaan P_mean vs T_max</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.5 — E. Daftar periksa membedakan penggunaan P_mean vs T_max.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menetapkan aturan tegas kapan memakai nilai rata-rata dan kapan wajib memakai nilai puncak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan aturan tegas kapan memakai nilai rata-rata dan kapan wajib memakai nilai puncak.</p>
   <h4>Poin bahasan</h4><p>Daya motor/energi termal → P_mean; Poros/pasak/baut/kopling → T_max.</p>
@@ -720,7 +759,7 @@
 <p><strong>Catatan:</strong> Menjembatani hasil hitungan dinamika I (kg·m²) dari buku ini ke rancangan geometri fisik rim, jari-jari, dan hub di Elemen Mesin.</p>
   <details>
   <summary><h3>A. Tiga arsitektur fisik roda gila: cakram padat, rim berjari-jari, dan web berlubang</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.1 — A. Tiga arsitektur fisik roda gila: cakram padat, rim berjari-jari, dan web berlubang.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan efisiensi massa ketiga bentuk fisik roda gila yang umum dibuat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan efisiensi massa ketiga bentuk fisik roda gila yang umum dibuat.</p>
   <h4>Poin bahasan</h4><p>Cakram padat: I = ½ m R²; Rim cincin: I ≈ ½ m (R_o² + R_i²).</p>
@@ -733,7 +772,7 @@
   </details>
   <details>
   <summary><h3>B. Menentukan lebar b dan tebal h penampang rim dari massa m_rim</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.2 — B. Menentukan lebar b dan tebal h penampang rim dari massa m_rim.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengubah massa rim menjadi ukuran penampang persegi panjang yang siap dicor atau dibubut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengubah massa rim menjadi ukuran penampang persegi panjang yang siap dicor atau dibubut.</p>
   <h4>Poin bahasan</h4><p>m_rim = ρ · (2π · R_mean) · (b · h); biasanya rasio b/h antara 0,6 hingga 2,0.</p>
@@ -746,7 +785,7 @@
   </details>
   <details>
   <summary><h3>C. Pemilihan material rim berdasarkan kecepatan linier tepi aman</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.3 — C. Pemilihan material rim berdasarkan kecepatan linier tepi aman.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali mengapa besi cor kelabu dibatasi di kecepatan tepi lebih rendah daripada baja.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali mengapa besi cor kelabu dibatasi di kecepatan tepi lebih rendah daripada baja.</p>
   <h4>Poin bahasan</h4><p>v = ω · R; batas aman tipikal besi cor ≈ 25–30 m/s, baja ≈ 50+ m/s.</p>
@@ -759,7 +798,7 @@
   </details>
   <details>
   <summary><h3>D. Peran jari-jari (spokes) dan hub dalam mengalirkan torsi kejut</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.4 — D. Peran jari-jari (spokes) dan hub dalam mengalirkan torsi kejut.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami bahwa jari-jari tidak hanya menggantung rim, tetapi menahan beban lentur torsi puncak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bahwa jari-jari tidak hanya menggantung rim, tetapi menahan beban lentur torsi puncak.</p>
   <h4>Poin bahasan</h4><p>Jumlah jari-jari umumnya 4–6 (diameter kecil–sedang), penampang elips atau H.</p>
@@ -772,7 +811,7 @@
   </details>
   <details>
   <summary><h3>E. Penyeimbangan statis dan dinamis roda gila hasil produksi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.5 — E. Penyeimbangan statis dan dinamis roda gila hasil produksi.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menegaskan bahwa ketidakseimbangan massa sekecil apa pun menimbulkan gaya sentrifugal besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan bahwa ketidakseimbangan massa sekecil apa pun menimbulkan gaya sentrifugal besar.</p>
   <h4>Poin bahasan</h4><p>F_unb = m_e · e · ω².</p>
@@ -790,7 +829,7 @@
 <p><strong>Catatan:</strong> Membandingkan dua kasus nyata dengan sifat denyut berbeda: satu sumber pulsa positif (diesel) dan satu beban tumbuk negatif (gergaji/penumbuk).</p>
   <details>
   <summary><h3>A. Karakter denyut mesin diesel satu silinder berkecepatan rendah</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.1 — A. Karakter denyut mesin diesel satu silinder berkecepatan rendah.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat mengapa mesin diesel stasioner 1 silinder memiliki dua roda gila besar di kedua sisi engkol.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melihat mengapa mesin diesel stasioner 1 silinder memiliki dua roda gila besar di kedua sisi engkol.</p>
   <h4>Poin bahasan</h4><p>Rasio kompresi tinggi → lembah negatif tajam; 4-tak → C_e besar; N rendah → ω² kecil.</p>
@@ -803,7 +842,7 @@
   </details>
   <details>
   <summary><h3>B. Karakter denyut mesin gergaji/penumbuk beban intermiten</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.2 — B. Karakter denyut mesin gergaji/penumbuk beban intermiten.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan pola beban mesin penumbuk atau gergaji besi beroda gila yang terhubung ke motor listrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan pola beban mesin penumbuk atau gergaji besi beroda gila yang terhubung ke motor listrik.</p>
   <h4>Poin bahasan</h4><p>Motor mengisi merata; beban memotong tajam sesaat → roda gila menyelamatkan motor.</p>
@@ -816,7 +855,7 @@
   </details>
   <details>
   <summary><h3>C. Membandingkan angka target C_s dan massa kedua mesin</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.3 — C. Membandingkan angka target C_s dan massa kedua mesin.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengkuantifikasi perbedaan ketatnya toleransi kecepatan pada generator diesel vs gergaji potong.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengkuantifikasi perbedaan ketatnya toleransi kecepatan pada generator diesel vs gergaji potong.</p>
   <h4>Poin bahasan</h4><p>Diesel generator: C_s ≤ 0,01; Gergaji/penumbuk: C_s ≈ 0,10–0,15.</p>
@@ -829,7 +868,7 @@
   </details>
   <details>
   <summary><h3>D. Cara kerja roda gila saat beban berubah dari tanpa beban ke beban penuh</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.4 — D. Cara kerja roda gila saat beban berubah dari tanpa beban ke beban penuh.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami perbedaan stabilitas sesaat (roda gila) dan stabilitas jangka panjang (governor).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami perbedaan stabilitas sesaat (roda gila) dan stabilitas jangka panjang (governor).</p>
   <h4>Poin bahasan</h4><p>Roda gila hanya menahan beberapa detik pertama; pengatur kecepatan menambah bahan bakar/daya.</p>
@@ -842,7 +881,7 @@
   </details>
   <details>
   <summary><h3>E. Sintesis satu prinsip energi dari dua mesin berbeda</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.5 — E. Sintesis satu prinsip energi dari dua mesin berbeda.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyimpulkan bahwa semua roda gila mematuhi hukum kekekalan energi mekanis yang sama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyimpulkan bahwa semua roda gila mematuhi hukum kekekalan energi mekanis yang sama.</p>
   <h4>Poin bahasan</h4><p>Surplus energi → akselerasi; defisit energi → deselerasi; ΔE = I·ω²·C_s.</p>
@@ -860,7 +899,7 @@
 <p><strong>Catatan:</strong> Latihan terpandu langkah demi langkah mengubah diagram momen puntir berbentuk pulsa segi empat menjadi ukuran roda gila siap buat.</p>
   <details>
   <summary><h3>A. Data soal dan penghitungan torsi rata-rata T_mean</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.1 — A. Data soal dan penghitungan torsi rata-rata T_mean.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan garis torsi rata-rata dari kurva pulsa konstan berdurasi sebagian siklus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan garis torsi rata-rata dari kurva pulsa konstan berdurasi sebagian siklus.</p>
   <h4>Poin bahasan</h4><p>T_puncak = 600 N·m selama θ = 120° (2π/3 rad), T = 0 N·m selama 240° (4π/3 rad), N = 300 rpm.</p>
@@ -873,7 +912,7 @@
   </details>
   <details>
   <summary><h3>B. Menghitung fluktuasi energi maksimum ΔE dari satu loop surplus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.2 — B. Menghitung fluktuasi energi maksimum ΔE dari satu loop surplus.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung luas daerah di atas garis T_mean dan memverifikasi keseimbangan dengan daerah di bawah garis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung luas daerah di atas garis T_mean dan memverifikasi keseimbangan dengan daerah di bawah garis.</p>
   <h4>Poin bahasan</h4><p>Surplus: (600 − 200) × 2π/3; Defisit: (0 − 200) × 4π/3.</p>
@@ -886,7 +925,7 @@
   </details>
   <details>
   <summary><h3>C. Menentukan inersia perlu I pada target C_s tertentu</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.3 — C. Menentukan inersia perlu I pada target C_s tertentu.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengubah ΔE dan putaran kerja menjadi kebutuhan momen inersia polar I.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengubah ΔE dan putaran kerja menjadi kebutuhan momen inersia polar I.</p>
   <h4>Poin bahasan</h4><p>N_mean = 300 rpm → ω_mean = 31,416 rad/s; target C_s = 0,04 (±2%).</p>
@@ -899,7 +938,7 @@
   </details>
   <details>
   <summary><h3>D. Menghitung massa rim dan kecepatan sudut ekstrem</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.4 — D. Menghitung massa rim dan kecepatan sudut ekstrem.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerjemahkan I = 21,22 kg·m² ke massa rim besi cor dan memeriksa ω_max serta ω_min.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan I = 21,22 kg·m² ke massa rim besi cor dan memeriksa ω_max serta ω_min.</p>
   <h4>Poin bahasan</h4><p>Radius girasi k = 0,45 m → m = I/k²; Δω = C_s·ω_mean.</p>
@@ -912,7 +951,7 @@
   </details>
   <details>
   <summary><h3>E. Pemeriksaan dimensi rim dan kecepatan linier tepi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.5 — E. Pemeriksaan dimensi rim dan kecepatan linier tepi.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menutup latihan dengan memastikan roda gila muat secara fisik dan aman dari pecah rim.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menutup latihan dengan memastikan roda gila muat secara fisik dan aman dari pecah rim.</p>
   <h4>Poin bahasan</h4><p>b = 0,09 m, ρ = 7.200 kg/m³, v = ω_max · R_outer.</p>
@@ -923,6 +962,19 @@
   <h4>Keterkaitan</h4><p>Menutup paket latihan utama Buku 52.</p>
   <h4>Kesalahan umum</h4><p>Berhenti menghitung di angka I (kg·m²) tanpa pernah mengecek ukuran fisik dan kecepatan linier roda gila.</p>
   </details>
+  <details>
+  <summary><h3>F. Pengaruh mengubah durasi pulsa dari 120° menjadi 180° terhadap I perlu</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan sensitivitas ukuran roda gila terhadap seberapa merata kerja tersebar sepanjang siklus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menunjukkan sensitivitas ukuran roda gila terhadap seberapa merata kerja tersebar sepanjang siklus.</p>
+  <h4>Poin bahasan</h4><p>T_mean tetap 200 N·m (W_siklus = 1.256,6 J), durasi pulsa diperpanjang 120° → 180° (T_puncak = 400 N·m).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan usaha total satu siklus konstan, menyebarkan kerja ke sudut siklus yang lebih lebar langsung menurunkan ΔE dan memperkecil inersia roda gila secara proporsional (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ulang ΔE = (T_puncak − T_mean)·θ_pulsa untuk θ = π rad, lalu bandingkan dengan hasil 120°.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pulsa 180° (π rad) dengan T_puncak = 400 N·m dan T_mean = 200 N·m: ΔE = 200×π = 628,3 J (turun 25% dari 837,8 J!). Inersia I turun dari 21,22 menjadi 15,92 kg·m² dan massa rim dari 104,8 kg menjadi 78,6 kg! Latihan: Hitung ΔE dan I jika pulsa diperlebar menjadi 240°.</p>
+  <h4>Batas Cakupan</h4><p>Sensitivitas parameter pada latihan segi empat Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi diskusi penyebaran daya multi-silinder Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengira perubahan lebar pulsa pada usaha siklus sama tidak memengaruhi berat roda gila.</p>
+  </details>
 </details>
 
 <details>
@@ -930,7 +982,7 @@
 <p><strong>Catatan:</strong> Menelusuri secara tepat titik waktu terjadinya kecepatan ekstrem dan mengitung perubahannya menggunakan persamaan energi kinetik eksak.</p>
   <details>
   <summary><h3>A. Menggunakan rumus eksak vs rumus pendekatan C_s</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.1 — A. Menggunakan rumus eksak vs rumus pendekatan C_s.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan akurasi rumus kuadratik penuh terhadap pendekatan linier untuk C_s besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan akurasi rumus kuadratik penuh terhadap pendekatan linier untuk C_s besar.</p>
   <h4>Poin bahasan</h4><p>Eksak: ΔE = ½ I (ω_max² − ω_min²); Pendekatan: ΔE = I · ω_mean² · C_s.</p>
@@ -943,7 +995,7 @@
   </details>
   <details>
   <summary><h3>B. Menghitung percepatan sudut sesaat dari torsi selisih</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.2 — B. Menghitung percepatan sudut sesaat dari torsi selisih.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung laju perubahan kecepatan sudut α di titik puncak torsi kurva.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung laju perubahan kecepatan sudut α di titik puncak torsi kurva.</p>
   <h4>Poin bahasan</h4><p>α(θ) = [T(θ) − T_mean] / I.</p>
@@ -956,7 +1008,7 @@
   </details>
   <details>
   <summary><h3>C. Posisi sudut ω_max dan ω_min dalam siklus berdenyut kompleks</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.3 — C. Posisi sudut ω_max dan ω_min dalam siklus berdenyut kompleks.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali mengapa banyak puncak kecil pada diagram tidak berarti puncak kecepatan global.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali mengapa banyak puncak kecil pada diagram tidak berarti puncak kecepatan global.</p>
   <h4>Poin bahasan</h4><p>Global ω_max berada di E_max tertinggi; global ω_min di E_min terendah.</p>
@@ -969,7 +1021,7 @@
   </details>
   <details>
   <summary><h3>D. Efek variasi beban terhadap pergeseran rata-rata kecepatan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.4 — D. Efek variasi beban terhadap pergeseran rata-rata kecepatan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami mengapa menurunkan beban kerja memicu ω_mean naik jika daya penggerak belum dikurangi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa menurunkan beban kerja memicu ω_mean naik jika daya penggerak belum dikurangi.</p>
   <h4>Poin bahasan</h4><p>Surplus bersih antar-siklus menaikkan E_0 secara kumulatif dari putaran ke putaran.</p>
@@ -982,7 +1034,7 @@
   </details>
   <details>
   <summary><h3>E. Contoh numerik perhitungan N_max dan N_min lengkap dari ΔE</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.5 — E. Contoh numerik perhitungan N_max dan N_min lengkap dari ΔE.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melatih konversi langsung fluktuasi energi ke batas rpm tertinggi dan terendah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih konversi langsung fluktuasi energi ke batas rpm tertinggi dan terendah.</p>
   <h4>Poin bahasan</h4><p>N_mean = 200 rpm, I = 30 kg·m², ΔE = 800 J.</p>
@@ -1000,7 +1052,7 @@
 <p><strong>Catatan:</strong> Membedakan secara tajam peran pasif roda gila (skala satu siklus) dan peran aktif governor (skala banyak siklus).</p>
   <details>
   <summary><h3>A. Prinsip dasar perbedaan roda gila dan governor</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.1 — A. Prinsip dasar perbedaan roda gila dan governor.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami bahwa keduanya mengatur kecepatan tetapi dengan mekanisme dan skala waktu sangat berbeda.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bahwa keduanya mengatur kecepatan tetapi dengan mekanisme dan skala waktu sangat berbeda.</p>
   <h4>Poin bahasan</h4><p>Roda gila: pasif, menyimpan energi, skala 1 siklus; Governor: aktif, mengatur bahan bakar/daya, skala multi-siklus.</p>
@@ -1013,7 +1065,7 @@
   </details>
   <details>
   <summary><h3>B. Perbandingan skala waktu respons kedua sistem</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.2 — B. Perbandingan skala waktu respons kedua sistem.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengkuantifikasi selisih milidetik (roda gila) terhadap detik (governor).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengkuantifikasi selisih milidetik (roda gila) terhadap detik (governor).</p>
   <h4>Poin bahasan</h4><p>Pada 1.500 rpm: 1 siklus 4-tak = 80 ms (roda gila); respons governor ≈ 200–1.000 ms.</p>
@@ -1026,7 +1078,7 @@
   </details>
   <details>
   <summary><h3>C. Konsekuensi jika salah satu dari keduanya dihilangkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.3 — C. Konsekuensi jika salah satu dari keduanya dihilangkan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat gejala kegagalan spesifik saat mesin kehilangan roda gila vs kehilangan governor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melihat gejala kegagalan spesifik saat mesin kehilangan roda gila vs kehilangan governor.</p>
   <h4>Poin bahasan</h4><p>Tanpa roda gila: putaran tersendat-sendat tiap langkah; tanpa governor: ngebut saat tanpa beban / mati saat beban berat.</p>
@@ -1039,7 +1091,7 @@
   </details>
   <details>
   <summary><h3>D. Interaksi terkoordinasi antara inersia roda gila dan kepekaan governor</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.4 — D. Interaksi terkoordinasi antara inersia roda gila dan kepekaan governor.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari bahwa roda gila yang terlalu raksasa justru memperlambat respons governor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari bahwa roda gila yang terlalu raksasa justru memperlambat respons governor.</p>
   <h4>Poin bahasan</h4><p>Terlalu besar I → mesin sangat halus sesaat tetapi lambat bereaksi mengejar rpm target baru.</p>
@@ -1052,7 +1104,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan matriks perbandingan Roda Gila vs Governor</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.5 — E. Ringkasan matriks perbandingan Roda Gila vs Governor.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyajikan perbedaan ringkas kedua perangkat dalam 4 parameter utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan perbedaan ringkas kedua perangkat dalam 4 parameter utama.</p>
   <h4>Poin bahasan</h4><p>Sumber energi, besaran yang dikendalikan, skala waktu, dan batas kegagalan.</p>
@@ -1070,7 +1122,7 @@
 <p><strong>Catatan:</strong> Cek keselamatan cepat tegangan tarik sentrifugal pada rim roda gila guna memastikan ukuran hasil desain tidak meledak saat berputar.</p>
   <details>
   <summary><h3>A. Penurunan ringkas tegangan tarik cincin (hoop stress) σ = ρ·v²</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.1 — A. Penurunan ringkas tegangan tarik cincin (hoop stress) σ = ρ·v².</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami mengapa tegangan sentrifugal rim hanya bergantung pada massa jenis dan kecepatan linier tepi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa tegangan sentrifugal rim hanya bergantung pada massa jenis dan kecepatan linier tepi.</p>
   <h4>Poin bahasan</h4><p>σ_t = ρ · v² = ρ · ω² · R² (satuan Pa, dengan ρ dalam kg/m³ dan v dalam m/s).</p>
@@ -1083,7 +1135,7 @@
   </details>
   <details>
   <summary><h3>B. Mengapa menambah massa rim tidak menurunkan tegangan sentrifugal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.2 — B. Mengapa menambah massa rim tidak menurunkan tegangan sentrifugal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari sifat mengejutkan dari σ = ρ·v² yang bebas dari luas penampang A.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari sifat mengejutkan dari σ = ρ·v² yang bebas dari luas penampang A.</p>
   <h4>Poin bahasan</h4><p>Gaya sentrifugal ∝ massa ∝ A; penampang penahan juga ∝ A → saling meniadakan!</p>
@@ -1096,7 +1148,7 @@
   </details>
   <details>
   <summary><h3>C. Tambahan tegangan lentur akibat jari-jari (spokes)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.3 — C. Tambahan tegangan lentur akibat jari-jari (spokes).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari bahwa tegangan nyata rim roda gila berjari-jari lebih tinggi daripada rumus hoop murni.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari bahwa tegangan nyata rim roda gila berjari-jari lebih tinggi daripada rumus hoop murni.</p>
   <h4>Poin bahasan</h4><p>Pendekatan klasik: σ_total ≈ 0,75·ρ·v² + 0,25·σ_bentur (bergantung jumlah jari-jari n).</p>
@@ -1109,7 +1161,7 @@
   </details>
   <details>
   <summary><h3>D. Menghitung kecepatan batas pecah (burst speed) teoretis</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.4 — D. Menghitung kecepatan batas pecah (burst speed) teoretis.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mencari kecepatan putar kritis di mana tegangan rim mencapai kekuatan tarik patah material.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencari kecepatan putar kritis di mana tegangan rim mencapai kekuatan tarik patah material.</p>
   <h4>Poin bahasan</h4><p>v_max = √(σ_izin / ρ); ω_max = v_max / R.</p>
@@ -1122,7 +1174,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan batas pemeriksaan silang menuju Buku 12</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.5 — E. Ringkasan batas pemeriksaan silang menuju Buku 12.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menutup pemeriksaan cepat tegangan rim sebelum masuk ke batas pendekatan energi Bab 17.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menutup pemeriksaan cepat tegangan rim sebelum masuk ke batas pendekatan energi Bab 17.</p>
   <h4>Poin bahasan</h4><p>Cek σ_hoop = ρ·v² → bandingkan dengan batas izin material → rinci sambungan di Buku 12.</p>
@@ -1140,7 +1192,7 @@
 <p><strong>Catatan:</strong> Mengenali kapan model energi skalar sederhana roda gila mulai kehilangan akurasi dan butuh analisis dinamika getaran.</p>
   <details>
   <summary><h3>A. Asumsi kekakuan poros sempurna (rigid body assumption)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.1 — A. Asumsi kekakuan poros sempurna (rigid body assumption).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami bahwa rumus ΔE = I·ω²·C_s menganggap seluruh poros dan roda gila bergerak sebagai satu benda kaku.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bahwa rumus ΔE = I·ω²·C_s menganggap seluruh poros dan roda gila bergerak sebagai satu benda kaku.</p>
   <h4>Poin bahasan</h4><p>Tidak ada puntiran elastis poros θ_1 ≠ θ_2 di antara beban dan roda gila.</p>
@@ -1153,7 +1205,7 @@
   </details>
   <details>
   <summary><h3>B. Risiko resonansi torsional pada frekuensi denyut tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.2 — B. Risiko resonansi torsional pada frekuensi denyut tinggi.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali bahaya ketika frekuensi pulsa beban cocok dengan frekuensi pribadi puntir poros.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali bahaya ketika frekuensi pulsa beban cocok dengan frekuensi pribadi puntir poros.</p>
   <h4>Poin bahasan</h4><p>f_pulsa ≈ f_n,torsional → amplitudo torsi membesar drastis melebihi T_max statis.</p>
@@ -1166,7 +1218,7 @@
   </details>
   <details>
   <summary><h3>C. Batas aproksimasi ΔE untuk beban acak atau tak periodik</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.3 — C. Batas aproksimasi ΔE untuk beban acak atau tak periodik.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari bahwa metode turning moment memerlukan siklus kerja berulang periodik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari bahwa metode turning moment memerlukan siklus kerja berulang periodik.</p>
   <h4>Poin bahasan</h4><p>Syarat model: T(θ + θ_siklus) = T(θ).</p>
@@ -1179,7 +1231,7 @@
   </details>
   <details>
   <summary><h3>D. Dampak redaman elastis dan kopling fleksibel terhadap kurva nyata</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.4 — D. Dampak redaman elastis dan kopling fleksibel terhadap kurva nyata.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat bagaimana elemen karet atau hidrodinamik menyaring denyut tajam sebelum masuk ke poros.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melihat bagaimana elemen karet atau hidrodinamik menyaring denyut tajam sebelum masuk ke poros.</p>
   <h4>Poin bahasan</h4><p>Kopling fleksibel menyerap puncak tajam frekuensi tinggi dan sedikit melunakkan bentuk T(θ).</p>
@@ -1192,7 +1244,7 @@
   </details>
   <details>
   <summary><h3>E. Kapan harus beralih ke simulasi dinamika waktu nyata</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.5 — E. Kapan harus beralih ke simulasi dinamika waktu nyata.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengidentifikasi proyek yang melampaui perhitungan tangan diagram momen puntir sederhana.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi proyek yang melampaui perhitungan tangan diagram momen puntir sederhana.</p>
   <h4>Poin bahasan</h4><p>Multi-silinder kompleks, poros bertingkat panjang, kopling non-linier, atau beban acak.</p>
@@ -1210,7 +1262,7 @@
 <p><strong>Catatan:</strong> Contoh konkret bagaimana menambahkan satu silinder kedua pada sudut engkol 180° meratakan beban torsi kompresor secara drastis.</p>
   <details>
   <summary><h3>A. Bentuk kurva torsi kompresor satu silinder</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.1 — A. Bentuk kurva torsi kompresor satu silinder.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengingat kembali satu bukit beban tajam pada kompresor tunggal saat langkah kompresi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengingat kembali satu bukit beban tajam pada kompresor tunggal saat langkah kompresi.</p>
   <h4>Poin bahasan</h4><p>Satu siklus 360°: hisap (~nol beban) 0°–180°, kompresi &amp; buang (puncak beban tinggi) 180°–360°.</p>
@@ -1223,7 +1275,7 @@
   </details>
   <details>
   <summary><h3>B. Menggabungkan dua silinder berbeda fase 180°</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.2 — B. Menggabungkan dua silinder berbeda fase 180°.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan efek perataan langsung saat silinder 1 dan 2 bekerja bergantian setiap setengah putaran.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan efek perataan langsung saat silinder 1 dan 2 bekerja bergantian setiap setengah putaran.</p>
   <h4>Poin bahasan</h4><p>T_total(θ) = T_1(θ) + T_1(θ + 180°).</p>
@@ -1236,7 +1288,7 @@
   </details>
   <details>
   <summary><h3>C. Penurunan fluktuasi energi ΔE dan pengecilan roda gila</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.3 — C. Penurunan fluktuasi energi ΔE dan pengecilan roda gila.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengkuantifikasi penghematan massa roda gila akibat beralih dari 1 silinder ke 2 silinder 180°.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengkuantifikasi penghematan massa roda gila akibat beralih dari 1 silinder ke 2 silinder 180°.</p>
   <h4>Poin bahasan</h4><p>Jeda kosong 180° hilang → luas surplus di atas T_mean terpangkas tajam.</p>
@@ -1249,7 +1301,7 @@
   </details>
   <details>
   <summary><h3>D. Manfaat sekunder: pengurangan pulsa aliran udara dan beban sabuk</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.4 — D. Manfaat sekunder: pengurangan pulsa aliran udara dan beban sabuk.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat keunggulan sistem selain pengurangan berat roda gila.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melihat keunggulan sistem selain pengurangan berat roda gila.</p>
   <h4>Poin bahasan</h4><p>Aliran udara lebih kontinu, umur sabuk penggerak lebih panjang, suara kompresor lebih halus.</p>
@@ -1262,7 +1314,7 @@
   </details>
   <details>
   <summary><h3>E. Kapan kompresor dua silinder bertingkat (two-stage) tetap butuh roda gila</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.5 — E. Kapan kompresor dua silinder bertingkat (two-stage) tetap butuh roda gila.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengingat perbedaan dua silinder paralel sama besar vs dua silinder bertingkat tekanan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengingat perbedaan dua silinder paralel sama besar vs dua silinder bertingkat tekanan.</p>
   <h4>Poin bahasan</h4><p>Tahap 1 (tekanan rendah besar) vs tahap 2 (tekanan tinggi kecil) → bentuk torsi tidak persis kembar.</p>
@@ -1280,7 +1332,7 @@
 <p><strong>Catatan:</strong> Memahami konsekuensi listrik ketika inersia roda gila diperbesar: waktu start memanjang dan arus lonjakan motor bertahan lebih lama.</p>
   <details>
   <summary><h3>A. Energi kinetik yang wajib disuplai motor saat start dari diam</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.1 — A. Energi kinetik yang wajib disuplai motor saat start dari diam.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung energi total yang harus dipompakan ke roda gila untuk membawanya dari 0 rpm ke ω kerja.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung energi total yang harus dipompakan ke roda gila untuk membawanya dari 0 rpm ke ω kerja.</p>
   <h4>Poin bahasan</h4><p>E_start = ½ I · ω².</p>
@@ -1293,7 +1345,7 @@
   </details>
   <details>
   <summary><h3>B. Estimasi waktu start t_start dari inersia total dan torsi motor</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.2 — B. Estimasi waktu start t_start dari inersia total dan torsi motor.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung berapa detik motor berputar keras sebelum mencapai kecepatan nominal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung berapa detik motor berputar keras sebelum mencapai kecepatan nominal.</p>
   <h4>Poin bahasan</h4><p>t_start = (I_total · ω) / T_acc_mean.</p>
@@ -1306,7 +1358,7 @@
   </details>
   <details>
   <summary><h3>C. Mengapa waktu start terlalu lama memicu panas berlebih &amp; trip proteksi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.3 — C. Mengapa waktu start terlalu lama memicu panas berlebih &amp; trip proteksi.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali bahaya arus start tinggi (5–7 kali arus nominal) yang bertahan puluhan detik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali bahaya arus start tinggi (5–7 kali arus nominal) yang bertahan puluhan detik.</p>
   <h4>Poin bahasan</h4><p>Panas lilitan motor ∝ I_listrik² · t_start.</p>
@@ -1319,7 +1371,7 @@
   </details>
   <details>
   <summary><h3>D. Solusi rekayasa mengatasi start berat roda gila</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.4 — D. Solusi rekayasa mengatasi start berat roda gila.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenalkan cara umum industri menyalakan roda gila berat tanpa membakar motor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenalkan cara umum industri menyalakan roda gila berat tanpa membakar motor.</p>
   <h4>Poin bahasan</h4><p>Motor high-slip (NEMA D), starter bintang-segitiga, soft starter, VFD, atau kopling sentrifugal.</p>
@@ -1332,7 +1384,7 @@
   </details>
   <details>
   <summary><h3>E. Keseimbangan akhir desain: tidak terlalu ringan, tidak terlalu berat</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.5 — E. Keseimbangan akhir desain: tidak terlalu ringan, tidak terlalu berat.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyatukan batas bawah inersia (C_s tunak) dengan batas atas praktis (t_start &amp; biaya).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatukan batas bawah inersia (C_s tunak) dengan batas atas praktis (t_start &amp; biaya).</p>
   <h4>Poin bahasan</h4><p>I_min ≤ I_desain ≤ I_max_start.</p>
@@ -1350,7 +1402,7 @@
 <p><strong>Catatan:</strong> Evaluasi akhir perilaku roda gila sebagai baterai mekanis penolong saat terjadi beban lebih mendadak serta sintesis menuju buku berikutnya.</p>
   <details>
   <summary><h3>A. Energi yang dapat dilepas roda gila pada penurunan kecepatan sementara</h3></summary>
-  <p><strong>Catatan:</strong> Unit 20.1 — A. Energi yang dapat dilepas roda gila pada penurunan kecepatan sementara.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung berapa joule ekstra yang tersedia bila kecepatan diperbolehkan turun 20% atau 30%.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung berapa joule ekstra yang tersedia bila kecepatan diperbolehkan turun 20% atau 30%.</p>
   <h4>Poin bahasan</h4><p>E_lepas = ½ I (ω_1² − ω_2²).</p>
@@ -1363,7 +1415,7 @@
   </details>
   <details>
   <summary><h3>B. Menghitung apakah roda gila sanggup melewati satu beban kejut berlebih</h3></summary>
-  <p><strong>Catatan:</strong> Unit 20.2 — B. Menghitung apakah roda gila sanggup melewati satu beban kejut berlebih.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan putaran minimum setelah satu kejadian pelat terlalu tebal atau beban nyangkut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan putaran minimum setelah satu kejadian pelat terlalu tebal atau beban nyangkut.</p>
   <h4>Poin bahasan</h4><p>ω_2 = √(ω_1² − 2·E_kejut / I).</p>
@@ -1376,7 +1428,7 @@
   </details>
   <details>
   <summary><h3>C. Pemulihan kecepatan roda gila sesudah beban kejut berlalu</h3></summary>
-  <p><strong>Catatan:</strong> Unit 20.3 — C. Pemulihan kecepatan roda gila sesudah beban kejut berlalu.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung berapa siklus kosong yang dibutuhkan motor untuk memulihkan putaran ke ω_1.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung berapa siklus kosong yang dibutuhkan motor untuk memulihkan putaran ke ω_1.</p>
   <h4>Poin bahasan</h4><p>t_pulih = E_kejut / (P_motor · η − P_beban_dasar).</p>
@@ -1389,7 +1441,7 @@
   </details>
   <details>
   <summary><h3>D. Peran pengaman geser (shear pin) atau kopling slip saat macet</h3></summary>
-  <p><strong>Catatan:</strong> Unit 20.4 — D. Peran pengaman geser (shear pin) atau kopling slip saat macet.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melindungi poros dan rangka dari kehancuran saat energi raksasa roda gila terhenti mendadak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melindungi poros dan rangka dari kehancuran saat energi raksasa roda gila terhenti mendadak.</p>
   <h4>Poin bahasan</h4><p>Penghenti mendadak melepaskan torsi kejut amat besar → wajib pengaman mekanis pemutus beban.</p>
@@ -1402,7 +1454,7 @@
   </details>
   <details>
   <summary><h3>E. Latihan rangkuman akhir Buku 52 dan jembatan menuju topik lanjutan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 20.5 — E. Latihan rangkuman akhir Buku 52 dan jembatan menuju topik lanjutan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyelesaikan audit kompetensi Buku 52 dan mengaitkannya ke buku penyeimbangan dan dinamika lanjut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyelesaikan audit kompetensi Buku 52 dan mengaitkannya ke buku penyeimbangan dan dinamika lanjut.</p>
   <h4>Poin bahasan</h4><p>Ringkasan W_siklus, T_mean, ΔE, C_s, C_e, I, σ_rim → Buku 55 (Penyeimbangan) &amp; Buku 56 (Gaya Sendi).</p>
