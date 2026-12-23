@@ -19,7 +19,7 @@
 <p><strong>Catatan:</strong> Pengantar gerak intermiten satu arah melalui geometri gigi ratchet, pawl penggerak, dan pawl penahan.</p>
   <details>
   <summary><h3>A. Anatomi roda ratchet dan pasangan pawl</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.1 — A. Anatomi roda ratchet dan pasangan pawl.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memetakan fungsi roda bergigi asimetris, pawl pendorong, dan pawl penahan balik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan fungsi roda bergigi asimetris, pawl pendorong, dan pawl penahan balik.</p>
   <h4>Poin bahasan</h4><p>Profil gigi miring-tegak, sudut dorong, pegas penekan, titik tumpu pawl.</p>
@@ -32,7 +32,7 @@
   </details>
   <details>
   <summary><h3>B. Syarat geometri penguncian sendiri pawl</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.2 — B. Syarat geometri penguncian sendiri pawl.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan sudut kemiringan punggung gigi dan arah garis gaya agar pawl tidak melompat keluar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan sudut kemiringan punggung gigi dan arah garis gaya agar pawl tidak melompat keluar.</p>
   <h4>Poin bahasan</h4><p>Sudut tekan pawl φ, koefisien gesek μ, syarat self-locking tan φ ≤ μ.</p>
@@ -45,7 +45,7 @@
   </details>
   <details>
   <summary><h3>C. Hubungan sudut ayun tuas dengan jumlah gigi terlewati</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.3 — C. Hubungan sudut ayun tuas dengan jumlah gigi terlewati.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung langkah maju per siklus ketika tuas mendorong k gigi sekaligus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung langkah maju per siklus ketika tuas mendorong k gigi sekaligus.</p>
   <h4>Poin bahasan</h4><p>Langkah busur s = r·ψ, jarak pitch p = 2πr/z, jumlah gigi maju k = floor(ψ·z/360°).</p>
@@ -58,7 +58,7 @@
   </details>
   <details>
   <summary><h3>D. Gaya kontak dan tegangan lentur akar gigi ratchet</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.4 — D. Gaya kontak dan tegangan lentur akar gigi ratchet.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung gaya tangensial pada gigi dari torsi kerja untuk memastikan kekuatan akar gigi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung gaya tangensial pada gigi dari torsi kerja untuk memastikan kekuatan akar gigi.</p>
   <h4>Poin bahasan</h4><p>Torsi T, radius pitch r, gaya tangensial F_t = T/r, tegangan lentur Lewis σ = F_t/(b·m·Y).</p>
@@ -71,7 +71,7 @@
   </details>
   <details>
   <summary><h3>E. Keunggulan dan keterbatasan ratchet dibanding pengindeks lain</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.5 — E. Keunggulan dan keterbatasan ratchet dibanding pengindeks lain.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menimbang kapan ratchet layak dipakai dibandingkan Geneva atau star wheel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menimbang kapan ratchet layak dipakai dibandingkan Geneva atau star wheel.</p>
   <h4>Poin bahasan</h4><p>Langkah fleksibel, gerak balik nol, kecepatan rendah, kebisingan hentakan.</p>
@@ -89,7 +89,7 @@
 <p><strong>Catatan:</strong> Analisis geometri, rasio gerak-diam, dan hubungan sudut slot pada roda Geneva eksternal.</p>
   <details>
   <summary><h3>A. Geometri dasar roda Geneva eksternal dan syarat pusat sumbu</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.1 — A. Geometri dasar roda Geneva eksternal dan syarat pusat sumbu.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan jarak sumbu C dan jari-jari roda r_w dari jari-jari pin engkol penggerak R.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan jarak sumbu C dan jari-jari roda r_w dari jari-jari pin engkol penggerak R.</p>
   <h4>Poin bahasan</h4><p>Jumlah slot n ≥ 3, sudut setengah langkah β = 180°/n, jarak sumbu C = R / sin(π/n).</p>
@@ -102,7 +102,7 @@
   </details>
   <details>
   <summary><h3>B. Sudut gerak dan sudut diam penggerak pada Geneva eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.2 — B. Sudut gerak dan sudut diam penggerak pada Geneva eksternal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menurunkan proporsi waktu gerak dan waktu diam untuk satu putaran penuh penggerak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan proporsi waktu gerak dan waktu diam untuk satu putaran penuh penggerak.</p>
   <h4>Poin bahasan</h4><p>Sudut gerak α_gerak = 180°(n−2)/n, sudut diam α_diam = 180°(n+2)/n.</p>
@@ -115,7 +115,7 @@
   </details>
   <details>
   <summary><h3>C. Kedalaman slot minimum dan jari-jari cakram pengunci</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.3 — C. Kedalaman slot minimum dan jari-jari cakram pengunci.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung panjang slot yang dibutuhkan agar pin tidak menabrak dasar slot saat posisi terdekat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung panjang slot yang dibutuhkan agar pin tidak menabrak dasar slot saat posisi terdekat.</p>
   <h4>Poin bahasan</h4><p>Jarak minimum pin ke pusat roda d_min = C − R, panjang slot S = r_w − (C − R) + d_pin/2 + kelonggaran.</p>
@@ -128,7 +128,7 @@
   </details>
   <details>
   <summary><h3>D. Kecepatan sudut maksimum roda Geneva eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.4 — D. Kecepatan sudut maksimum roda Geneva eksternal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung puncak kecepatan sudut roda saat pin tepat melintasi garis pusat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung puncak kecepatan sudut roda saat pin tepat melintasi garis pusat.</p>
   <h4>Poin bahasan</h4><p>Rasio kecepatan sudut puncak (ω_w/ω_d)_max = R / (C − R) = sin(π/n) / (1 − sin(π/n)).</p>
@@ -141,7 +141,7 @@
   </details>
   <details>
   <summary><h3>E. Pengaruh jumlah slot terhadap kehalusan indeksasi eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.5 — E. Pengaruh jumlah slot terhadap kehalusan indeksasi eksternal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan trade-off antara n = 3, 4, 6, 8, dan 12 slot pada ruang mesin dan dinamika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan trade-off antara n = 3, 4, 6, 8, dan 12 slot pada ruang mesin dan dinamika.</p>
   <h4>Poin bahasan</h4><p>n = 3 mengalami percepatan sangat tinggi; n = 6–8 lebih halus namun diameter lebih besar.</p>
@@ -152,6 +152,19 @@
   <h4>Keterkaitan</h4><p>Menghubungkan langsung ke latihan desain 8 kedudukan pada Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Memilih n = 3 hanya demi menghemat satu langkah sudut besar tanpa mengecek puncak ω_w.</p>
   </details>
+  <details>
+  <summary><h3>F. Profil cekungan pengunci dan radius ujung slot roda Geneva</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan bentuk busur cekung pengunci dan ujung slot tidak mengganggu pergerakan pin maupun cakram.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memastikan bentuk busur cekung pengunci dan ujung slot tidak mengganggu pergerakan pin maupun cakram.</p>
+  <h4>Poin bahasan</h4><p>Jari-jari cakram pengunci r_L, kelonggaran 0,05–0,10 mm, radius mulut slot.</p>
+  <h4>Definisi &amp; notasi</h4><p>Geometri busur cekung di antara dua slot Geneva eksternal harus berimpit dengan lingkaran luar cakram pengunci engkol agar roda tidak bergetar selama fase diam (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jari-jari maksimum cakram pengunci r_L = √(C² − r_w²) − d_pin/2 − kelonggaran (disederhanakan terhadap clearance pin masuk).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 6, R = 40 mm, C = 80 mm, r_w = 69,3 mm: nilai √(C² − r_w²) tepat sama dengan R = 40 mm; dengan d_pin = 10 mm dan jarak aman 2 mm, jari-jari cakram pengunci r_L ≈ 33 mm! Latihan: Taksir r_L bila diameter pin diperbesar menjadi 14 mm.</p>
+  <h4>Batas Cakupan</h4><p>Melengkapi geometri slot Bab 2.C.</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung pada pembahasan penguncian Bab 10.A.</p>
+  <h4>Kesalahan umum</h4><p>Memilih diameter cakram pengunci melebihi ruang bebas hingga menabrak mulut slot saat pin masuk.</p>
+  </details>
 </details>
 
 <details>
@@ -159,7 +172,7 @@
 <p><strong>Catatan:</strong> Analisis roda Geneva internal di mana pin berada di dalam lingkaran roda sehingga rasio gerak-diam berbalik.</p>
   <details>
   <summary><h3>A. Geometri roda Geneva internal dan posisi poros sumbu</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.1 — A. Geometri roda Geneva internal dan posisi poros sumbu.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan jarak sumbu C dan posisi engkol pada konstruksi Geneva internal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan jarak sumbu C dan posisi engkol pada konstruksi Geneva internal.</p>
   <h4>Poin bahasan</h4><p>Poros engkol berada di dalam lingkaran roda, C = R / sin(π/n), sudut gerak α_gerak = 180°(n+2)/n.</p>
@@ -172,7 +185,7 @@
   </details>
   <details>
   <summary><h3>B. Perbandingan langsung rasio waktu diam internal vs eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.2 — B. Perbandingan langsung rasio waktu diam internal vs eksternal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengkuantifikasi selisih waktu diam antara kedua konfigurasi untuk nilai n yang sama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengkuantifikasi selisih waktu diam antara kedua konfigurasi untuk nilai n yang sama.</p>
   <h4>Poin bahasan</h4><p>f_d,eks = (n+2)/(2n) lebih dari 0,5; f_d,int = (n−2)/(2n) kurang dari 0,5; selisih Δf_d = 2/n.</p>
@@ -185,7 +198,7 @@
   </details>
   <details>
   <summary><h3>C. Rasio kecepatan sudut dan kehalusan gerak Geneva internal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.3 — C. Rasio kecepatan sudut dan kehalusan gerak Geneva internal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan mengapa Geneva internal menghasilkan kecepatan puncak jauh lebih rendah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan mengapa Geneva internal menghasilkan kecepatan puncak jauh lebih rendah.</p>
   <h4>Poin bahasan</h4><p>Jarak minimum berubah menjadi maksimum relatif: (ω_w/ω_d)_max = R / (C + R) = sin(π/n) / (1 + sin(π/n)).</p>
@@ -198,7 +211,7 @@
   </details>
   <details>
   <summary><h3>D. Keterbatasan ruang perakitan dan bantalan Geneva internal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.4 — D. Keterbatasan ruang perakitan dan bantalan Geneva internal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali kendala konstruksi fisik saat memasang roda internal dan pengunci.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali kendala konstruksi fisik saat memasang roda internal dan pengunci.</p>
   <h4>Poin bahasan</h4><p>Penggerak tidak dapat menembus sisi roda, pemasangan kantilever, diameter luar besar.</p>
@@ -211,7 +224,7 @@
   </details>
   <details>
   <summary><h3>E. Kapan memilih Geneva internal pada mesin industri</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.5 — E. Kapan memilih Geneva internal pada mesin industri.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan profil siklus kerja yang tepat bagi konfigurasi internal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan profil siklus kerja yang tepat bagi konfigurasi internal.</p>
   <h4>Poin bahasan</h4><p>Waktu kerja diam singkat, waktu perpindahan panjang dan halus, beban inersia besar.</p>
@@ -229,20 +242,20 @@
 <p><strong>Catatan:</strong> Pengantar alternatif pengindeksan mekanis yang memberikan profil gerak lebih halus dari roda Geneva standar.</p>
   <details>
   <summary><h3>A. Prinsip kerja roda bintang (star wheel) eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.1 — A. Prinsip kerja roda bintang (star wheel) eksternal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan bagaimana star wheel mengendalikan transisi masuk-keluar pin dengan lebih mulus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana star wheel mengendalikan transisi masuk-keluar pin dengan lebih mulus.</p>
   <h4>Poin bahasan</h4><p>Cakram bintang, pin akselerasi masuk, busur kecepatan konstan, pin deselerasi keluar.</p>
   <h4>Definisi &amp; notasi</h4><p>Berbeda dari Geneva yang percepatannya melompat saat pin masuk slot, star wheel menambahkan profil kurva percepatan di ujung slot agar benturan berkurang (Norton, 2020, Bab 7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pecah satu siklus indeks star wheel menjadi 3 fase: akselerasi bertahap → bagian tengah hampir konstan → deselerasi bertahap hingga diam.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada star wheel 4 stasiun, lonjakan percepatan awal dapat ditekan lebih dari 40% dibanding Geneva 4 slot standar dengan sudut gerak sama 180°. Latihan: Jelaskan perbedaan jalur pin saat awal kontak pada star wheel vs Geneva.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada star wheel 4 stasiun, lonjakan percepatan awal dapat ditekan lebih dari 40% dibanding Geneva 4 slot eksternal standar (sudut gerak 90°) ketika star wheel dirancang memiliki sudut gerak 180°. Latihan: Jelaskan perbedaan jalur pin saat awal kontak pada star wheel vs Geneva.</p>
   <h4>Batas Cakupan</h4><p>Tingkat pengantar konseptual tanpa penurunan persamaan parametrik profil kurva lengkap.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan dari Geneva Bab 2–3 ke pengindeks cam globoid.</p>
   <h4>Kesalahan umum</h4><p>Menganggap star wheel hanya roda Geneva yang sudut slotnya diperbanyak.</p>
   </details>
   <details>
   <summary><h3>B. Perbandingan waktu gerak dan diam pada star wheel</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.2 — B. Perbandingan waktu gerak dan diam pada star wheel.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan fleksibilitas pembagian rasio gerak-diam pada star wheel dibanding Geneva.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan fleksibilitas pembagian rasio gerak-diam pada star wheel dibanding Geneva.</p>
   <h4>Poin bahasan</h4><p>Geneva kaku terhadap n; star wheel dapat mengatur sudut gerak lewat panjang busur penggerak.</p>
@@ -255,7 +268,7 @@
   </details>
   <details>
   <summary><h3>C. Pengenalan pengindeks cam globoid (roller gear drive) sekilas</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.3 — C. Pengenalan pengindeks cam globoid (roller gear drive) sekilas.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenalkan mekanisme roller turret dengan rusuk cam hiperboloid untuk kecepatan tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenalkan mekanisme roller turret dengan rusuk cam hiperboloid untuk kecepatan tinggi.</p>
   <h4>Poin bahasan</h4><p>Poros masukan berusuk globoid, cakram turret ber-roller, preload tanpa backlash.</p>
@@ -268,7 +281,7 @@
   </details>
   <details>
   <summary><h3>D. Kurva gerak cam pengindeks untuk mencegah sentakan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.4 — D. Kurva gerak cam pengindeks untuk mencegah sentakan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghubungkan hukum gerak halus (sikloidal/polinomial) dari Buku 50 ke pengindeks cam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan hukum gerak halus (sikloidal/polinomial) dari Buku 50 ke pengindeks cam.</p>
   <h4>Poin bahasan</h4><p>Percepatan awal nol, jerk berhingga, reduksi getaran meja.</p>
@@ -281,7 +294,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan posisi star wheel dan globoid di peta pengindeks</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.5 — E. Ringkasan posisi star wheel dan globoid di peta pengindeks.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menempatkan kedua mekanisme pada tangga biaya, kecepatan, dan ketelitian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menempatkan kedua mekanisme pada tangga biaya, kecepatan, dan ketelitian.</p>
   <h4>Poin bahasan</h4><p>Ratchet → Geneva → Star Wheel → Cam Barrel/Globoid → Servo.</p>
@@ -299,7 +312,7 @@
 <p><strong>Catatan:</strong> Pengenalan mekanisme searah bebas gigi yang menyalurkan torsi kontinu melalui gesekan penguncian baji.</p>
   <details>
   <summary><h3>A. Prinsip penguncian baji pada kopling satu arah (overrunning clutch)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.1 — A. Prinsip penguncian baji pada kopling satu arah (overrunning clutch).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami cara kerja mode mengunci (engage) dan mode meluncur bebas (overrun).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami cara kerja mode mengunci (engage) dan mode meluncur bebas (overrun).</p>
   <h4>Poin bahasan</h4><p>Cincin dalam, cincin luar, elemen pengunci asimetris, aksi baji gesek.</p>
@@ -312,7 +325,7 @@
   </details>
   <details>
   <summary><h3>B. Anatomi dan kerja elemen sprag</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.2 — B. Anatomi dan kerja elemen sprag.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenalkan bentuk asimetris elemen sprag dengan dua jari-jari kelengkungan berbeda.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenalkan bentuk asimetris elemen sprag dengan dua jari-jari kelengkungan berbeda.</p>
   <h4>Poin bahasan</h4><p>Jari-jari diagonal panjang L_1 dan pendek L_2, cincin luar-dalam konsentris.</p>
@@ -325,7 +338,7 @@
   </details>
   <details>
   <summary><h3>C. Kopling rol (roller ramp clutch) sebagai pembanding sprag</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.3 — C. Kopling rol (roller ramp clutch) sebagai pembanding sprag.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan jalur miring (ramp) ber-rol dengan sprag ber-cincin konsentris.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan jalur miring (ramp) ber-rol dengan sprag ber-cincin konsentris.</p>
   <h4>Poin bahasan</h4><p>Lintasan ramp baji pada cincin dalam, rol silinder, pegas dorong kecil.</p>
@@ -338,7 +351,7 @@
   </details>
   <details>
   <summary><h3>D. Penggunaan kopling satu arah sebagai pengindeks tanpa gigi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.4 — D. Penggunaan kopling satu arah sebagai pengindeks tanpa gigi.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan cara mengubah gerak osilasi tuas menjadi putaran bertahap halus lewat sprag.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan cara mengubah gerak osilasi tuas menjadi putaran bertahap halus lewat sprag.</p>
   <h4>Poin bahasan</h4><p>Pengumpan pita kontinyu langkah bebas, tanpa pitch tetap, tanpa suara klik gigi.</p>
@@ -351,7 +364,7 @@
   </details>
   <details>
   <summary><h3>E. Batas kerja: selip, panas, dan pelumasan wajib</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.5 — E. Batas kerja: selip, panas, dan pelumasan wajib.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali kondisi kegagalan umum kopling satu arah akibat suhu atau salah pilih arah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali kondisi kegagalan umum kopling satu arah akibat suhu atau salah pilih arah.</p>
   <h4>Poin bahasan</h4><p>Overrunning drag torque, pelumasan oli bersih, batas kecepatan relatif.</p>
@@ -369,7 +382,7 @@
 <p><strong>Catatan:</strong> Menerjemahkan sudut gerak dan sudut diam penggerak ke dalam detik nyata untuk merencanakan laju produksi.</p>
   <details>
   <summary><h3>A. Konversi kecepatan putar penggerak ke waktu siklus total</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.1 — A. Konversi kecepatan putar penggerak ke waktu siklus total.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung periode satu siklus pengindeksan T_s dari putaran poros penggerak N (rpm).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung periode satu siklus pengindeksan T_s dari putaran poros penggerak N (rpm).</p>
   <h4>Poin bahasan</h4><p>T_s = 60 / N (detik/siklus), frekuensi indeks f = N / 60 (Hz).</p>
@@ -382,7 +395,7 @@
   </details>
   <details>
   <summary><h3>B. Pembagian waktu gerak t_m dan waktu diam t_d</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.2 — B. Pembagian waktu gerak t_m dan waktu diam t_d.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung durasi absolut gerak dan diam berdasarkan sudut α_m dan α_d.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung durasi absolut gerak dan diam berdasarkan sudut α_m dan α_d.</p>
   <h4>Poin bahasan</h4><p>t_m = (α_m / 360°)·T_s, t_d = (α_d / 360°)·T_s, t_m + t_d = T_s.</p>
@@ -395,7 +408,7 @@
   </details>
   <details>
   <summary><h3>C. Menentukan batas kecepatan maksimum dari waktu proses stasiun</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.3 — C. Menentukan batas kecepatan maksimum dari waktu proses stasiun.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membalik persamaan untuk mencari rpm maksimum penggerak agar operasi selesai selama diam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membalik persamaan untuk mencari rpm maksimum penggerak agar operasi selesai selama diam.</p>
   <h4>Poin bahasan</h4><p>Syarat proses: t_d ≥ t_proses + t_margin → N_max = 60·(α_d/360°) / (t_proses + t_margin).</p>
@@ -408,7 +421,7 @@
   </details>
   <details>
   <summary><h3>D. Penggunaan multi-pin penggerak untuk memperpendek siklus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.4 — D. Penggunaan multi-pin penggerak untuk memperpendek siklus.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami efek memasang dua pin berjarak 180° pada satu cakram penggerak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami efek memasang dua pin berjarak 180° pada satu cakram penggerak.</p>
   <h4>Poin bahasan</h4><p>Jumlah pin p: frekuensi indeks menjadi p kali, waktu diam terpangkas sebanding.</p>
@@ -417,11 +430,11 @@
   <h4>Contoh &amp; latihan</h4><p>Pada Geneva eksternal n = 4 (α_m = 90°), dua pin (p = 2) memenuhi 2×90° = 180° kurang dari 360° sehingga menghasilkan dua indeks per putaran dengan 90° gerak dan 90° diam tiap indeks! Latihan: Cek apakah p = 3 pin mungkin dipasang pada Geneva eksternal n = 4.</p>
   <h4>Batas Cakupan</h4><p>Membahas syarat sudut; desain cakram pengunci dua busur disederhanakan.</p>
   <h4>Keterkaitan</h4><p>Mengevaluasi kembali kesalahan sudut diam pada Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Memasang dua pin pada Geneva eksternal n = 6 (α_m = 120°) tanpa memperhatikan bahwa waktu diam hilang menjadi 120° − 60° (berisiko benturan pengunci).</p>
+  <h4>Kesalahan umum</h4><p>Memasang dua pin pada Geneva eksternal n = 6 (α_m = 120°) tanpa memperhatikan bahwa sudut diam berkurang drastis dari 240° menjadi hanya 180° − 120° = 60° (berisiko benturan pengunci).</p>
   </details>
   <details>
   <summary><h3>E. Diagram waktu (timing chart) mekanisme pengindeks multi-stasiun</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.5 — E. Diagram waktu (timing chart) mekanisme pengindeks multi-stasiun.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memetakan sinkronisasi gerak meja dengan aktuator stasiun pada satu garis 0°–360°.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan sinkronisasi gerak meja dengan aktuator stasiun pada satu garis 0°–360°.</p>
   <h4>Poin bahasan</h4><p>Sumbu horizontal sudut poros 0°–360°, pita hitam-putih status gerak meja dan perkakas.</p>
@@ -439,7 +452,7 @@
 <p><strong>Catatan:</strong> Menghitung percepatan sudut awal dan puncak roda Geneva serta torsi inersia kejut yang dialami pin dan poros.</p>
   <details>
   <summary><h3>A. Lonjakan percepatan awal (α_0) pada roda Geneva eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.1 — A. Lonjakan percepatan awal (α_0) pada roda Geneva eksternal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung percepatan sudut instan tepat saat pin memasuki slot.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung percepatan sudut instan tepat saat pin memasuki slot.</p>
   <h4>Poin bahasan</h4><p>α_w(0) = ω_d² · tan(π/n) = ω_d² · R / √(C² − R²).</p>
@@ -452,7 +465,7 @@
   </details>
   <details>
   <summary><h3>B. Percepatan sudut puncak di tengah lintasan dan sudutnya</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.2 — B. Percepatan sudut puncak di tengah lintasan dan sudutnya.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari bahwa percepatan maksimum terjadi sebelum pin mencapai garis sumbu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari bahwa percepatan maksimum terjadi sebelum pin mencapai garis sumbu.</p>
   <h4>Poin bahasan</h4><p>Pada n = 4: α_max ≈ 5,41·ω_d²; n = 6: α_max ≈ 1,35·ω_d²; n = 8: α_max ≈ 0,68·ω_d².</p>
@@ -465,7 +478,7 @@
   </details>
   <details>
   <summary><h3>C. Torsi inersia dan gaya kontak pin akibat meja bermassa besar</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.3 — C. Torsi inersia dan gaya kontak pin akibat meja bermassa besar.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung beban dinamis pada pin engkol saat mengakselerasi dan mengerem meja putar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung beban dinamis pada pin engkol saat mengakselerasi dan mengerem meja putar.</p>
   <h4>Poin bahasan</h4><p>T_i = I_meja · α_max, gaya pin F_p = T_i / r_efektif.</p>
@@ -478,7 +491,7 @@
   </details>
   <details>
   <summary><h3>D. Cara meredam beban kejut berhenti di akhir indeks</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.4 — D. Cara meredam beban kejut berhenti di akhir indeks.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyebutkan strategi mekanis mengurangi benturan inersia tanpa mengubah sistem jadi servo.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyebutkan strategi mekanis mengurangi benturan inersia tanpa mengubah sistem jadi servo.</p>
   <h4>Poin bahasan</h4><p>Pengecilan diameter meja, menambah jumlah slot n, memperlembut penggerak, memasang peredam kejut.</p>
@@ -491,16 +504,29 @@
   </details>
   <details>
   <summary><h3>E. Efek backlash slot terhadap benturan balik saat berhenti</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.5 — E. Efek backlash slot terhadap benturan balik saat berhenti.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis bagaimana celah antara pin dan dinding slot menimbulkan benturan kedua.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis bagaimana celah antara pin dan dinding slot menimbulkan benturan kedua.</p>
   <h4>Poin bahasan</h4><p>Pergeseran beban torsi dari dorong (akselerasi) ke rem (deselerasi) melewati celah c.</p>
   <h4>Definisi &amp; notasi</h4><p>Pada pertengahan langkah indeks, percepatan berubah tanda sehingga pin terlepas dari dinding dorong depan dan menghantam dinding rem belakang melintasi celah clearance (Rattan, 2014, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi titik crossover percepatan (α = 0 di θ = 0°); pastikan kelonggaran pin-slot sekecil mungkin (misalnya H7/g6 atau roller berpegas) tanpa menyebabkan pin macet akibat ekspansi panas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika pin berdiameter 12 mm memiliki celah 0,25 mm di radius 60 mm, kelonggaran sudut mencapai 0,25/60 = 0,0042 rad (0,24°), yaitu ±0,84 mm di tepi meja berjari-jari 350 mm! Latihan: Hitung simpangan tepi meja pada radius 400 mm akibat celah pin 0,15 mm di radius 50 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika pin berdiameter 12 mm memiliki celah 0,25 mm di radius 60 mm, kelonggaran sudut total 0,25/60 = 0,00417 rad (0,24°), yang setara dengan goyang total 1,46 mm (atau ±0,73 mm) di tepi meja berjari-jari 350 mm! Latihan: Hitung simpangan tepi meja pada radius 400 mm akibat celah pin 0,15 mm di radius 50 mm.</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan deformasi elastis dinding slot.</p>
   <h4>Keterkaitan</h4><p>Berkaitan langsung dengan evaluasi keausan dan bunyi Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan celah kecil pin-slot karena dianggap tidak berpengaruh pada tepi meja lebar.</p>
+  </details>
+  <details>
+  <summary><h3>F. Penaksiran daya motor penggerak dari torsi inersia puncak meja</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung daya minimum motor penggerak agar engkol sanggup mengatasi torsi akselerasi dan gesekan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung daya minimum motor penggerak agar engkol sanggup mengatasi torsi akselerasi dan gesekan.</p>
+  <h4>Poin bahasan</h4><p>Daya puncak P_puncak = T_d · ω_d; T_d ≈ T_i · (ω_w/ω_d) + T_gesek.</p>
+  <h4>Definisi &amp; notasi</h4><p>Torsi yang dirasakan poros engkol penggerak tidak sama dengan torsi inersia roda Geneva karena terdapat rasio kecepatan sesaat ω_w/ω_d yang ikut mengalikan beban mekanis (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil nilai maksimum hasil kali |T_i·(ω_w/ω_d)| sepanjang fase gerak, tambahkan rugi gesek, lalu kalikan faktor keamanan motor 1,25–1,5.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila torsi meja puncak 33 N·m terjadi saat rasio kecepatan ω_w/ω_d = 0,85 pada ω_d = 6,28 rad/s, daya mekanis sesaatnya P = 33×0,85×6,28 = 176 W; dengan efisiensi 0,70 dan margin 1,5, motor 0,37 kW (0,5 HP) sudah memadai! Latihan: Hitung P jika N dinaikkan dua kali menjadi 120 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi daya motor awal tanpa kurva torsi motor listrik lengkap.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi analisis beban kejut Bab 7.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan T_i meja langsung dengan ω_d tanpa memperhitungkan rasio kecepatan sesaat.</p>
   </details>
 </details>
 
@@ -509,7 +535,7 @@
 <p><strong>Catatan:</strong> Studi penerapan mekanisme pengindeks pada meja putar multi-stasiun untuk perakitan komponen kecil.</p>
   <details>
   <summary><h3>A. Arsitektur stasiun kerja melingkar pada meja perakitan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.1 — A. Arsitektur stasiun kerja melingkar pada meja perakitan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memetakan tata letak stasiun muat, pasang, tekan, periksa, dan keluar pada meja 6–8 stasiun.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan tata letak stasiun muat, pasang, tekan, periksa, dan keluar pada meja 6–8 stasiun.</p>
   <h4>Poin bahasan</h4><p>Alur searah jarum jam, satu operasi paralel per stasiun, waktu siklus ditentukan stasiun terlambat.</p>
@@ -522,7 +548,7 @@
   </details>
   <details>
   <summary><h3>B. Persyaratan ketepatan pengulangan posisi jig di stasiun</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.2 — B. Persyaratan ketepatan pengulangan posisi jig di stasiun.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung toleransi posisi pada tepi luar meja akibat deviasi sudut pengindeks.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung toleransi posisi pada tepi luar meja akibat deviasi sudut pengindeks.</p>
   <h4>Poin bahasan</h4><p>Deviasi busur Δs = R_stasiun · Δθ (dalam radian).</p>
@@ -535,20 +561,20 @@
   </details>
   <details>
   <summary><h3>C. Penempatan pin penuntun (shot-pin) tambahan pada stasiun tekan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.3 — C. Penempatan pin penuntun (shot-pin) tambahan pada stasiun tekan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami mengapa meja indeks beban sedang sering memakai pin pengunci eksternal di bawah stasiun tekan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa meja indeks beban sedang sering memakai pin pengunci eksternal di bawah stasiun tekan.</p>
   <h4>Poin bahasan</h4><p>Pin konus di bawah pelat, pengalihan beban geser tekan dari roda Geneva ke rangka.</p>
   <h4>Definisi &amp; notasi</h4><p>Roda Geneva maupun ratchet tidak dirancang menahan gaya samping berat dari mesin pres atau obeng torsi tinggi di stasiun kerja sehingga pin penuntun eksternal sering ditambahkan selama waktu diam (Mabie dan Reinholtz, 1987, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan pin pengunci masuk setelah roda pengindeks menyelesaikan perpindahan penuh dan ditarik keluar sebelum siklus indeks berikutnya dimulai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Gaya tekan samping 400 N pada radius 280 mm menciptakan torsi 112 N·m yang langsung merusak cakram pengunci Geneva jika tidak ditahan oleh shot-pin rangka luar. Latihan: Mengapa ujung shot-pin biasanya berbentuk tirus (chamfer)?</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada siklus waktu diam 0,60 s, shot-pin masuk pada t = 0,02–0,07 s, stasiun pres menekan selama t = 0,10–0,48 s, lalu shot-pin ditarik keluar t = 0,52–0,57 s sebelum meja kembali bergerak pada t = 0,60 s. Latihan: Mengapa ujung shot-pin biasanya berbentuk tirus (chamfer)?</p>
   <h4>Batas Cakupan</h4><p>Prinsip penempatan mekanis; mekanisme penggerak pneumatik shot-pin di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Diperdalam pada sistem penguncian meja Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan meja menahan beban tekan perakitan hanya dengan cakram pengunci poros tengah.</p>
   </details>
   <details>
   <summary><h3>D. Kebutuhan penopang beban vertikal dan bantalan cincin</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.4 — D. Kebutuhan penopang beban vertikal dan bantalan cincin.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari perlunya bantalan pendukung di tepi meja agar poros indeks tidak melendut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari perlunya bantalan pendukung di tepi meja agar poros indeks tidak melendut.</p>
   <h4>Poin bahasan</h4><p>Gaya tekan vertikal di pinggir meja menciptakan momen guling pada poros tengah.</p>
@@ -561,7 +587,7 @@
   </details>
   <details>
   <summary><h3>E. Kapan meja putar perakitan beralih ke indeks terprogram</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.5 — E. Kapan meja putar perakitan beralih ke indeks terprogram.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menetapkan tanda-tanda lini perakitan sudah melampaui batas kenyamanan mekanisme mekanis murni.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan tanda-tanda lini perakitan sudah melampaui batas kenyamanan mekanisme mekanis murni.</p>
   <h4>Poin bahasan</h4><p>Ganti produk terlalu sering, butuh jumlah stasiun berubah-ubah, kecepatan dinamis.</p>
@@ -579,7 +605,7 @@
 <p><strong>Catatan:</strong> Contoh penggunaan ratchet, kopling satu arah, dan roda Geneva pada pengumpan film, karton, dan strip kemasan.</p>
   <details>
   <summary><h3>A. Pengumpan gulungan film (roll feed) dengan kopling satu arah</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.1 — A. Pengumpan gulungan film (roll feed) dengan kopling satu arah.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami penarikan panjang film kemasan secara bertahap lewat pasangan rol penjepit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami penarikan panjang film kemasan secara bertahap lewat pasangan rol penjepit.</p>
   <h4>Poin bahasan</h4><p>Rol pengumpan berdiameter d, sudut putar θ, panjang umpan L = (d/2)·θ.</p>
@@ -592,7 +618,7 @@
   </details>
   <details>
   <summary><h3>B. Pengumpan konveyor saku (pocket conveyor) berbasis Geneva</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.2 — B. Pengumpan konveyor saku (pocket conveyor) berbasis Geneva.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenalkan rantai pengumpan bertahap untuk membawa botol atau kotak ke titik pengisian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenalkan rantai pengumpan bertahap untuk membawa botol atau kotak ke titik pengisian.</p>
   <h4>Poin bahasan</h4><p>Sproket penggerak dipasang pada poros keluaran roda Geneva, jarak antar saku tetap.</p>
@@ -605,7 +631,7 @@
   </details>
   <details>
   <summary><h3>C. Mekanisme ratchet pada pengumpan label dan pita cetak</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.3 — C. Mekanisme ratchet pada pengumpan label dan pita cetak.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan efisiensi ratchet sederhana untuk menarik pita ringan berdaya kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan efisiensi ratchet sederhana untuk menarik pita ringan berdaya kecil.</p>
   <h4>Poin bahasan</h4><p>Pita berlubang, beban inersia kecil, kecepatan sedang, koreksi langkah lewat baut penyetel.</p>
@@ -618,7 +644,7 @@
   </details>
   <details>
   <summary><h3>D. Sinkronisasi rahang potong dan penyegel selama waktu diam</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.4 — D. Sinkronisasi rahang potong dan penyegel selama waktu diam.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjaga agar proses potong/segel selalu selesai sebelum pengumpan kembali menarik bahan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjaga agar proses potong/segel selalu selesai sebelum pengumpan kembali menarik bahan.</p>
   <h4>Poin bahasan</h4><p>Durasi diam t_d ≥ t_tutup + t_panas + t_buka.</p>
@@ -631,7 +657,7 @@
   </details>
   <details>
   <summary><h3>E. Penanganan selip dan registrasi ulang pada pengumpan bertahap</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.5 — E. Penanganan selip dan registrasi ulang pada pengumpan bertahap.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali mengapa panjang umpan mekanis murni dapat meleset akumulatif setelah ratusan siklus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali mengapa panjang umpan mekanis murni dapat meleset akumulatif setelah ratusan siklus.</p>
   <h4>Poin bahasan</h4><p>Selip 0,2% per langkah berakumulasi menjadi 20 mm setelah 100 kemasan.</p>
@@ -649,7 +675,7 @@
 <p><strong>Catatan:</strong> Memahami mekanisme pengunci mekanis yang mencegah roda atau meja berputar sendiri saat diam akibat getaran atau beban luar.</p>
   <details>
   <summary><h3>A. Cakram pengunci bulan sabit pada roda Geneva</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.1 — A. Cakram pengunci bulan sabit pada roda Geneva.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan geometri busur cekung roda Geneva yang dipeluk cakram pengunci engkol.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan geometri busur cekung roda Geneva yang dipeluk cakram pengunci engkol.</p>
   <h4>Poin bahasan</h4><p>Busur cekung pada setiap sela slot, cakram pengunci seporos dengan engkol.</p>
@@ -662,7 +688,7 @@
   </details>
   <details>
   <summary><h3>B. Pawl penahan balik dan pegas anti-lompat pada ratchet</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.2 — B. Pawl penahan balik dan pegas anti-lompat pada ratchet.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memastikan roda ratchet tidak mundur maupun terlempar maju akibat getaran atau inersia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan roda ratchet tidak mundur maupun terlempar maju akibat getaran atau inersia.</p>
   <h4>Poin bahasan</h4><p>Pawl penahan, stopper maju, pegas tekan memadai.</p>
@@ -675,7 +701,7 @@
   </details>
   <details>
   <summary><h3>C. Penguncian diri (self-locking) pada cam pengindeks</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.3 — C. Penguncian diri (self-locking) pada cam pengindeks.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan mengapa rusuk cam lurus pada fase diam mampu menahan torsi balik dengan sangat kaku.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa rusuk cam lurus pada fase diam mampu menahan torsi balik dengan sangat kaku.</p>
   <h4>Poin bahasan</h4><p>Sudut tekan 0° pada zona diam, beban diteruskan tegak lurus ke bantalan poros masukan.</p>
@@ -688,7 +714,7 @@
   </details>
   <details>
   <summary><h3>D. Indeks meja dengan shot-pin mekanis sinkron</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.4 — D. Indeks meja dengan shot-pin mekanis sinkron.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menambahkan pin pengunci langsung pada lingkar luar meja untuk meningkatkan kekakuan sudut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menambahkan pin pengunci langsung pada lingkar luar meja untuk meningkatkan kekakuan sudut.</p>
   <h4>Poin bahasan</h4><p>Lengan rasio besar di radius luar, torsi pengunci = F_pin × R_luar.</p>
@@ -701,7 +727,7 @@
   </details>
   <details>
   <summary><h3>E. Rem tahan dan interlock pengaman terhadap gangguan torsi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.5 — E. Rem tahan dan interlock pengaman terhadap gangguan torsi.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengevaluasi kebutuhan rem tambahan pada kopling satu arah atau beban eksentris vertikal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi kebutuhan rem tambahan pada kopling satu arah atau beban eksentris vertikal.</p>
   <h4>Poin bahasan</h4><p>Kopling backstop, rem gesek pegas (fail-safe), sensor konfirmasi posisi.</p>
@@ -719,7 +745,7 @@
 <p><strong>Catatan:</strong> Meluruskan kekeliruan umum yang menyamakan sudut antar-slot (360°/n) dengan waktu diam penggerak.</p>
   <details>
   <summary><h3>A. Membedakan sudut indeks keluaran (θ_i) dari sudut gerak masukan (α_m)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.1 — A. Membedakan sudut indeks keluaran (θ_i) dari sudut gerak masukan (α_m).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memisahkan parameter milik roda yang digerakkan dengan parameter milik poros penggerak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memisahkan parameter milik roda yang digerakkan dengan parameter milik poros penggerak.</p>
   <h4>Poin bahasan</h4><p>θ_i = 360°/n (keluaran) ≠ α_m = 180°(n−2)/n (masukan eksternal).</p>
@@ -732,7 +758,7 @@
   </details>
   <details>
   <summary><h3>B. Jebakan n = 4 sebagai kasus kebetulan geometris</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.2 — B. Jebakan n = 4 sebagai kasus kebetulan geometris.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membuktikan secara aljabar mengapa hanya n = 4 yang memiliki θ_i = α_m.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan secara aljabar mengapa hanya n = 4 yang memiliki θ_i = α_m.</p>
   <h4>Poin bahasan</h4><p>360°/n = 180°(n−2)/n → 2 = n − 2 → n = 4.</p>
@@ -745,7 +771,7 @@
   </details>
   <details>
   <summary><h3>C. Dampak salah hitung waktu diam terhadap kegagalan proses</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.3 — C. Dampak salah hitung waktu diam terhadap kegagalan proses.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung kekurangan waktu operasi nyata akibat memakai rumus sudut slot yang keliru.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kekurangan waktu operasi nyata akibat memakai rumus sudut slot yang keliru.</p>
   <h4>Poin bahasan</h4><p>Kelebihan estimasi waktu diam palsu Δf_d = (360°−360°/n)/360° − (n+2)/(2n) = (n−4)/(2n).</p>
@@ -758,7 +784,7 @@
   </details>
   <details>
   <summary><h3>D. Mengapa menambah slot justru menurunkan waktu diam eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.4 — D. Mengapa menambah slot justru menurunkan waktu diam eksternal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Meluruskan intuisi keliru yang menganggap slot lebih banyak berarti waktu istirahat makin panjang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meluruskan intuisi keliru yang menganggap slot lebih banyak berarti waktu istirahat makin panjang.</p>
   <h4>Poin bahasan</h4><p>Limit n → ∞ pada f_d = (n+2)/(2n) = 0,5 + 1/n → turun menuju 50%.</p>
@@ -771,7 +797,7 @@
   </details>
   <details>
   <summary><h3>E. Daftar periksa cepat sebelum mengesahkan desain Geneva</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.5 — E. Daftar periksa cepat sebelum mengesahkan desain Geneva.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyediakan 4 langkah verifikasi wajib untuk mencegah salah hitung sudut dan waktu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan 4 langkah verifikasi wajib untuk mencegah salah hitung sudut dan waktu.</p>
   <h4>Poin bahasan</h4><p>Cek tipe (eks/int), cek n dan p pin, cek α_m + α_d = 360°, cek t_d ≥ t_proses + margin.</p>
@@ -789,7 +815,7 @@
 <p><strong>Catatan:</strong> Memetakan posisi mekanisme mekanis murni dibandingkan meja indeks servo yang dikendalikan PLC/motion controller.</p>
   <details>
   <summary><h3>A. Perbedaan mendasar filosofi gerak mekanis vs terprogram</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.1 — A. Perbedaan mendasar filosofi gerak mekanis vs terprogram.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan profil yang dikunci bentuk logam dengan profil yang ditentukan perangkat lunak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan profil yang dikunci bentuk logam dengan profil yang ditentukan perangkat lunak.</p>
   <h4>Poin bahasan</h4><p>Mekanis: bentuk fisik → gerak; Servo: kurva digital → arus motor → gerak.</p>
@@ -802,7 +828,7 @@
   </details>
   <details>
   <summary><h3>B. Peran hukum kinematika Buku 50–51 sebagai masukan profil servo</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.2 — B. Peran hukum kinematika Buku 50–51 sebagai masukan profil servo.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan bahwa insinyur otomasi tetap memakai konsep sudut gerak, dwell, dan kurva percepatan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahwa insinyur otomasi tetap memakai konsep sudut gerak, dwell, dan kurva percepatan.</p>
   <h4>Poin bahasan</h4><p>Profil s-v-a sikloidal/polinomial dipakai ulang di dalam drive servo elektronik.</p>
@@ -815,7 +841,7 @@
   </details>
   <details>
   <summary><h3>C. Membandingkan total biaya kepemilikan dan kesederhanaan perawatan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.3 — C. Membandingkan total biaya kepemilikan dan kesederhanaan perawatan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menimbang investasi awal, keandalan 24 jam, dan kemudahan perbaikan oleh teknisi umum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menimbang investasi awal, keandalan 24 jam, dan kemudahan perbaikan oleh teknisi umum.</p>
   <h4>Poin bahasan</h4><p>Komponen mekanis tahan lama, tanpa firmware; servo fleksibel namun butuh teknisi listrik.</p>
@@ -828,7 +854,7 @@
   </details>
   <details>
   <summary><h3>D. Pendekatan hibrida: penggerak motor kecepatan tetap + pengindeks mekanis</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.4 — D. Pendekatan hibrida: penggerak motor kecepatan tetap + pengindeks mekanis.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenalkan konfigurasi industri umum yang menggabungkan keandalan mekanis dengan kemudahan kontrol.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenalkan konfigurasi industri umum yang menggabungkan keandalan mekanis dengan kemudahan kontrol.</p>
   <h4>Poin bahasan</h4><p>Motor AC standar + inverter (VFD) + reducer + pengindeks Geneva/cam.</p>
@@ -841,7 +867,7 @@
   </details>
   <details>
   <summary><h3>E. Kapan topik melampaui Buku 51 ke rumpun lain</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.5 — E. Kapan topik melampaui Buku 51 ke rumpun lain.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menetapkan batas rapi agar pembaca tahu ke mana harus melanjutkan studi lanjutan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan batas rapi agar pembaca tahu ke mana harus melanjutkan studi lanjutan.</p>
   <h4>Poin bahasan</h4><p>Otomasi servo/PLC → rumpun Otomasi; grinding cam presisi → rumpun CNC.</p>
@@ -859,7 +885,7 @@
 <p><strong>Catatan:</strong> Sintesis kasus nyata dua mesin berbeda skala yang sama-sama bertumpu pada hukum gerak diam-gerak roda Geneva.</p>
   <details>
   <summary><h3>A. Mengapa proyektor film membutuhkan mekanisme Geneva 4 slot</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.1 — A. Mengapa proyektor film membutuhkan mekanisme Geneva 4 slot.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan kebutuhan menahan bingkai film tetap diam saat rana terbuka lalu menggantinya secepat kilat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kebutuhan menahan bingkai film tetap diam saat rana terbuka lalu menggantinya secepat kilat.</p>
   <h4>Poin bahasan</h4><p>24 bingkai per detik, rana berputar menutupi saat film ditarik (pull-down).</p>
@@ -872,7 +898,7 @@
   </details>
   <details>
   <summary><h3>B. Perbandingan skala gaya antara proyektor film dan meja perakitan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.2 — B. Perbandingan skala gaya antara proyektor film dan meja perakitan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memperlihatkan lonjakan inersia saat prinsip Geneva yang sama diperbesar ke meja pabrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperlihatkan lonjakan inersia saat prinsip Geneva yang sama diperbesar ke meja pabrik.</p>
   <h4>Poin bahasan</h4><p>Proyektor: massa gram, N = 1.440 rpm; Meja: massa puluhan kg, N = 60 rpm.</p>
@@ -885,7 +911,7 @@
   </details>
   <details>
   <summary><h3>C. Penyesuaian jumlah slot untuk dua tuntutan proses berbeda</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.3 — C. Penyesuaian jumlah slot untuk dua tuntutan proses berbeda.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan mengapa proyektor memilih n = 4 sementara meja perakitan sering memilih n = 6 atau 8.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan mengapa proyektor memilih n = 4 sementara meja perakitan sering memilih n = 6 atau 8.</p>
   <h4>Poin bahasan</h4><p>n = 4 memaksimalkan waktu terang proyeksi (75%); n = 6–8 menekan kejut inersia meja.</p>
@@ -898,7 +924,7 @@
   </details>
   <details>
   <summary><h3>D. Persyaratan pelumasan dan keausan pada kedua ekstrem kecepatan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.4 — D. Persyaratan pelumasan dan keausan pada kedua ekstrem kecepatan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan kebutuhan perawatan pin Geneva kecepatan tinggi beban ringan vs kecepatan rendah beban berat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan kebutuhan perawatan pin Geneva kecepatan tinggi beban ringan vs kecepatan rendah beban berat.</p>
   <h4>Poin bahasan</h4><p>Proyektor: minyak tipis kontinu; Meja: gemuk/oli kental penahan tekanan kontak.</p>
@@ -911,7 +937,7 @@
   </details>
   <details>
   <summary><h3>E. Pelajaran rekayasa lintas skala dari satu prinsip mekanis</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.5 — E. Pelajaran rekayasa lintas skala dari satu prinsip mekanis.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Merangkum benang merah kinematika yang berlaku dari skala jam tangan hingga mesin industri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum benang merah kinematika yang berlaku dari skala jam tangan hingga mesin industri.</p>
   <h4>Poin bahasan</h4><p>Geometri murni bebas skala, tetapi dinamika inersia membesar seiring massa dan dimensi.</p>
@@ -929,7 +955,7 @@
 <p><strong>Catatan:</strong> Latihan terpandu lengkap merancang parameter geometri dan waktu siklus untuk Geneva eksternal n = 8 slot.</p>
   <details>
   <summary><h3>A. Penentuan sudut indeks, jarak sumbu, dan diameter roda</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.1 — A. Penentuan sudut indeks, jarak sumbu, dan diameter roda.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung semua dimensi dasar Geneva 8 kedudukan dari jari-jari pin penggerak R.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung semua dimensi dasar Geneva 8 kedudukan dari jari-jari pin penggerak R.</p>
   <h4>Poin bahasan</h4><p>n = 8 → θ_i = 45°, β = 22,5°, C = R/sin 22,5°, r_w = C·cos 22,5°.</p>
@@ -942,7 +968,7 @@
   </details>
   <details>
   <summary><h3>B. Perhitungan sudut gerak, sudut diam, dan waktu siklus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.2 — B. Perhitungan sudut gerak, sudut diam, dan waktu siklus.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan durasi nyata perpindahan dan waktu diam pada putaran kerja tertentu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan durasi nyata perpindahan dan waktu diam pada putaran kerja tertentu.</p>
   <h4>Poin bahasan</h4><p>α_m = 180°(6)/8 = 135°, α_d = 180°(10)/8 = 225°, f_m = 37,5%, f_d = 62,5%.</p>
@@ -955,7 +981,7 @@
   </details>
   <details>
   <summary><h3>C. Kedalaman slot dan pemeriksaan kelonggaran cakram pengunci</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.3 — C. Kedalaman slot dan pemeriksaan kelonggaran cakram pengunci.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung panjang minimum slot serta memastikan pin tidak membentur dasar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung panjang minimum slot serta memastikan pin tidak membentur dasar.</p>
   <h4>Poin bahasan</h4><p>d_min = C − R, S_min = r_w − d_min + d_pin/2 + kelonggaran.</p>
@@ -968,7 +994,7 @@
   </details>
   <details>
   <summary><h3>D. Kecepatan sudut maksimum dan lonjakan percepatan awal</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.4 — D. Kecepatan sudut maksimum dan lonjakan percepatan awal.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengukur tingkat dinamika Geneva 8 slot pada kecepatan operasi yang direncanakan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur tingkat dinamika Geneva 8 slot pada kecepatan operasi yang direncanakan.</p>
   <h4>Poin bahasan</h4><p>ρ_v = sin 22,5°/(1−sin 22,5°) = 0,620; α_0 = ω_d²·tan 22,5° = 0,414·ω_d².</p>
@@ -981,7 +1007,7 @@
   </details>
   <details>
   <summary><h3>E. Pengecekan torsi inersia dan rekomendasi akhir desain n = 8</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.5 — E. Pengecekan torsi inersia dan rekomendasi akhir desain n = 8.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menilai apakah Geneva 8 slot rancangan sudah aman bagi beban meja putar nyata.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai apakah Geneva 8 slot rancangan sudah aman bagi beban meja putar nyata.</p>
   <h4>Poin bahasan</h4><p>T_i = I·α_max, gaya pin F_p = T_i / d_min.</p>
@@ -992,6 +1018,19 @@
   <h4>Keterkaitan</h4><p>Menutup paket latihan hitung penuh Geneva.</p>
   <h4>Kesalahan umum</h4><p>Memilih roda 8 slot terlalu kecil tanpa memeriksa apakah 8 stasiun kerja muat secara fisik di atas meja.</p>
   </details>
+  <details>
+  <summary><h3>F. Pemeriksaan interferensi ukuran stasiun kerja di atas meja 8 kedudukan</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan delapan stasiun kerja fisik benar-benar muat di keliling luar meja tanpa saling bersenggolan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memastikan delapan stasiun kerja fisik benar-benar muat di keliling luar meja tanpa saling bersenggolan.</p>
+  <h4>Poin bahasan</h4><p>Jarak busur antar pusat jig s = 2π·R_stasiun / 8 = 0,785·R_stasiun.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selain dimensi kinematika roda Geneva n = 8, diameter meja putar wajib dirancang cukup besar agar jarak busur antar pusat stasiun melampaui lebar maksimum rumah perkakas atau jig (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung s = 2π·R_stasiun/n dan pastikan s ≥ lebar_jig + celah_aman_20_mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada radius stasiun R = 250 mm (diameter lingkaran jig 500 mm), jarak antar pusat jig adalah 2π×250/8 = 196,3 mm; jika lebar setiap jig 160 mm, tersisa celah bersih 36,3 mm! Latihan: Berapa radius stasiun minimum agar 8 jig selebar 180 mm memiliki celah bersih minimal 25 mm?</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan tata letak ruang fisik sebelum gambar manufaktur.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan paket latihan desain Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Membuat meja terlalu kecil mengikuti diameter roda Geneva sehingga 8 alat kerja saling bertabrakan.</p>
+  </details>
 </details>
 
 <details>
@@ -999,7 +1038,7 @@
 <p><strong>Catatan:</strong> Cara meningkatkan resolusi langkah ratchet melampaui batas kerapatan gigi fisik melalui pawl bertingkat.</p>
   <details>
   <summary><h3>A. Keterbatasan kerapatan gigi tunggal pada ratchet kecil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.1 — A. Keterbatasan kerapatan gigi tunggal pada ratchet kecil.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengerti mengapa memperbanyak jumlah gigi pada roda kecil membuat gigi menjadi rapuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengerti mengapa memperbanyak jumlah gigi pada roda kecil membuat gigi menjadi rapuh.</p>
   <h4>Poin bahasan</h4><p>Pitch gigi p = π·d/z; z terlalu besar → akar gigi terlalu tipis.</p>
@@ -1012,7 +1051,7 @@
   </details>
   <details>
   <summary><h3>B. Prinsip pembagian langkah dengan dua pawl setengah pitch</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.2 — B. Prinsip pembagian langkah dengan dua pawl setengah pitch.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami bagaimana dua pawl berbeda panjang menghasilkan resolusi 2 kali lebih halus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bagaimana dua pawl berbeda panjang menghasilkan resolusi 2 kali lebih halus.</p>
   <h4>Poin bahasan</h4><p>Pawl A dan pawl B bergeser sebesar 0,5 pitch (180°/z).</p>
@@ -1025,7 +1064,7 @@
   </details>
   <details>
   <summary><h3>C. Konfigurasi pegas ganda untuk kepastian jatuh pawl</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.3 — C. Konfigurasi pegas ganda untuk kepastian jatuh pawl.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali peran pegas terpisah pada tiap pawl agar tidak saling mengganggu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali peran pegas terpisah pada tiap pawl agar tidak saling mengganggu.</p>
   <h4>Poin bahasan</h4><p>Satu pegas independen per pawl, gaya tekan konsisten.</p>
@@ -1038,7 +1077,7 @@
   </details>
   <details>
   <summary><h3>D. Penggunaan ratchet bertingkat pada pengumpan kecil dan kunci torsi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.4 — D. Penggunaan ratchet bertingkat pada pengumpan kecil dan kunci torsi.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat aplikasi praktis ratchet multi-pawl pada perkakas sempit dan pengumpan halus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melihat aplikasi praktis ratchet multi-pawl pada perkakas sempit dan pengumpan halus.</p>
   <h4>Poin bahasan</h4><p>Sudut ayun ruang sempit, umpan halus tanpa kopling gesek.</p>
@@ -1051,7 +1090,7 @@
   </details>
   <details>
   <summary><h3>E. Kapan beralih ke kopling satu arah daripada ratchet ganda</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.5 — E. Kapan beralih ke kopling satu arah daripada ratchet ganda.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan batas ekonomis penggunaan ratchet bertingkat terhadap sprag clutch.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan batas ekonomis penggunaan ratchet bertingkat terhadap sprag clutch.</p>
   <h4>Poin bahasan</h4><p>Langkah kontinu tak terbatas dan operasi hening → kopling satu arah.</p>
@@ -1069,7 +1108,7 @@
 <p><strong>Catatan:</strong> Mendiagnosis sumber keausan, deformasi kontak, dan kebisingan benturan pada roda Geneva maupun ratchet.</p>
   <details>
   <summary><h3>A. Mekanisme keausan pada pin dan mulut slot roda Geneva</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.1 — A. Mekanisme keausan pada pin dan mulut slot roda Geneva.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengidentifikasi titik paling rentan aus akibat lonjakan percepatan awal dan geser radial.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi titik paling rentan aus akibat lonjakan percepatan awal dan geser radial.</p>
   <h4>Poin bahasan</h4><p>Konsentrasi beban di mulut slot saat masuk/keluar, gerak geser bolak-balik pin di dinding.</p>
@@ -1082,7 +1121,7 @@
   </details>
   <details>
   <summary><h3>B. Penyebab bunyi klik dan dentuman saat pin memasuki slot</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.2 — B. Penyebab bunyi klik dan dentuman saat pin memasuki slot.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghubungkan suara benturan mekanis ke lonjakan percepatan, kelonggaran, dan ketidaklurusan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan suara benturan mekanis ke lonjakan percepatan, kelonggaran, dan ketidaklurusan.</p>
   <h4>Poin bahasan</h4><p>Impact noise saat t = 0, crossover suara saat α = 0, bunyi gesek cakram pengunci.</p>
@@ -1095,7 +1134,7 @@
   </details>
   <details>
   <summary><h3>C. Dampak keausan ujung gigi dan pawl pada ratchet</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.3 — C. Dampak keausan ujung gigi dan pawl pada ratchet.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali pola aus miring yang membuat pawl mulai gagal mengunci atau tergelincir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali pola aus miring yang membuat pawl mulai gagal mengunci atau tergelincir.</p>
   <h4>Poin bahasan</h4><p>Pembulatan tepi muka dorong, penipisan sudut tajam pawl, risiko slip beban.</p>
@@ -1108,7 +1147,7 @@
   </details>
   <details>
   <summary><h3>D. Strategi perawatan: pengerasan, roller pin, dan pelumasan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.4 — D. Strategi perawatan: pengerasan, roller pin, dan pelumasan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Merangkum langkah praktis memperpanjang umur kerja pengindeks mekanis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum langkah praktis memperpanjang umur kerja pengindeks mekanis.</p>
   <h4>Poin bahasan</h4><p>Case hardening baja, roller bearing pin, jarak sumbu akurat, oli/gemuk bersih.</p>
@@ -1121,7 +1160,7 @@
   </details>
   <details>
   <summary><h3>E. Indikator penggantian komponen sebelum kegagalan total</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.5 — E. Indikator penggantian komponen sebelum kegagalan total.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan batas toleransi kelonggaran dan tanda visual kapan mekanisme harus diservis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan batas toleransi kelonggaran dan tanda visual kapan mekanisme harus diservis.</p>
   <h4>Poin bahasan</h4><p>Pelebaran slot, goyang sudut meja melebihi toleransi produk, suara berubah nada.</p>
@@ -1139,7 +1178,7 @@
 <p><strong>Catatan:</strong> Kerangka keputusan terukur untuk memilih antara roda Geneva, ratchet berat, atau pengindeks cam pada beban inersia besar.</p>
   <details>
   <summary><h3>A. Perbandingan kemampuan menahan beban kejut dan torsi diam</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.1 — A. Perbandingan kemampuan menahan beban kejut dan torsi diam.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan jalur penyaluran beban saat mulai bergerak maupun saat berhenti penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan jalur penyaluran beban saat mulai bergerak maupun saat berhenti penuh.</p>
   <h4>Poin bahasan</h4><p>Geneva: cakram pengunci lebar; Ratchet: satu titik gigi + pawl.</p>
@@ -1152,7 +1191,7 @@
   </details>
   <details>
   <summary><h3>B. Pengaruh kecepatan siklus terhadap batas kelayakan ratchet</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.2 — B. Pengaruh kecepatan siklus terhadap batas kelayakan ratchet.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan ambang kecepatan ketika pawl mulai melompat (bounce) akibat keterbatasan pegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan ambang kecepatan ketika pawl mulai melompat (bounce) akibat keterbatasan pegas.</p>
   <h4>Poin bahasan</h4><p>Ratchet ideal di bawah ~30–60 langkah/menit; Geneva mampu lebih tinggi.</p>
@@ -1165,7 +1204,7 @@
   </details>
   <details>
   <summary><h3>C. Keunggulan fleksibilitas langkah ratchet pada aplikasi lambat</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.3 — C. Keunggulan fleksibilitas langkah ratchet pada aplikasi lambat.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengakui situasi di mana ratchet tetap unggul meski torsinya tidak kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengakui situasi di mana ratchet tetap unggul meski torsinya tidak kecil.</p>
   <h4>Poin bahasan</h4><p>Gerak lambat sekali, torsi besar, langkah berubah-ubah (misal derek tangan/penarik pelat).</p>
@@ -1178,7 +1217,7 @@
   </details>
   <details>
   <summary><h3>D. Matriks perbandingan Geneva vs Ratchet vs Pengindeks Cam</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.4 — D. Matriks perbandingan Geneva vs Ratchet vs Pengindeks Cam.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun tabel pemilihan cepat berdasarkan 5 kriteria rekayasa utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun tabel pemilihan cepat berdasarkan 5 kriteria rekayasa utama.</p>
   <h4>Poin bahasan</h4><p>Biaya, torsi kejut, waktu diam terkontrol, ketepatan posisi, laju siklus.</p>
@@ -1191,7 +1230,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan kesalahan seleksi dan checklist keputusan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.5 — E. Ringkasan kesalahan seleksi dan checklist keputusan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menutup perbandingan dengan aturan praktis tiga langkah sebelum mengunci konsep mekanisme.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menutup perbandingan dengan aturan praktis tiga langkah sebelum mengunci konsep mekanisme.</p>
   <h4>Poin bahasan</h4><p>Cek laju cpm → cek I·α_max → cek kebutuhan presisi &amp; variasi langkah.</p>
@@ -1202,6 +1241,19 @@
   <h4>Keterkaitan</h4><p>Menyiapkan pembahasan cam barrel pada Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Langsung menggambar detail poros sebelum mengunci keluarga pengindeks yang paling sesuai.</p>
   </details>
+  <details>
+  <summary><h3>F. Contoh perhitungan perbandingan torsi dan beban pin Geneva 4 vs 6 slot</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan dengan angka mengapa perpindahan dari n = 4 ke n = 6 sangat menguntungkan pada meja berat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membuktikan dengan angka mengapa perpindahan dari n = 4 ke n = 6 sangat menguntungkan pada meja berat.</p>
+  <h4>Poin bahasan</h4><p>I = 1,0 kg·m², N = 60 rpm (ω_d = 6,283 rad/s), R = 0,05 m.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbandingan numerik langsung antara dua kandidat jumlah slot pada beban inersia sama memudahkan pengambilan keputusan rekayasa secara objektif (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung α_max dan T_i = I·α_max untuk n = 4 (faktor 5,41) dan n = 6 (faktor 1,35), lalu hitung gaya pin pada jarak terdekat d_min = C − R.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 4: α_max = 213,6 rad/s², T_i = 213,6 N·m, d_min = 0,0207 m → gaya pin ekstrem 10.319 N! Pada n = 6: α_max = 53,3 rad/s², T_i = 53,3 N·m, d_min = 0,050 m → gaya pin turun drastis jadi 1.066 N (hampir 10× lebih ringan!). Latihan: Hitung gaya pin pada n = 8 (α_max ≈ 0,68·ω_d², d_min = 0,0806 m).</p>
+  <h4>Batas Cakupan</h4><p>Contoh kuantitatif perbandingan kandidat beban berat.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat matriks pemilihan Bab 17.D.</p>
+  <h4>Kesalahan umum</h4><p>Menilai dua jumlah slot Geneva hanya dari selisih waktu diam tanpa menghitung gaya pin yang turun hampir sepuluh kali.</p>
+  </details>
 </details>
 
 <details>
@@ -1209,7 +1261,7 @@
 <p><strong>Catatan:</strong> Pengenalan pengindeks cam drum/barrel dengan alur silinder dan turret sejajar untuk beban sedang dan operasi rapi.</p>
   <details>
   <summary><h3>A. Geometri dasar pengindeks cam barrel (drum cam indexer)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.1 — A. Geometri dasar pengindeks cam barrel (drum cam indexer).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami susunan poros sejajar atau bersilangan pada cam berbentuk silinder beralur.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami susunan poros sejajar atau bersilangan pada cam berbentuk silinder beralur.</p>
   <h4>Poin bahasan</h4><p>Silinder cam dengan alur heliks-lurus, cakram pengikut ber-roller di sisi turret.</p>
@@ -1222,7 +1274,7 @@
   </details>
   <details>
   <summary><h3>B. Perbandingan cam barrel terhadap roda Geneva</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.2 — B. Perbandingan cam barrel terhadap roda Geneva.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan keunggulan profil alur cam yang dapat dipilih bebas (sikloidal/polinomial).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan keunggulan profil alur cam yang dapat dipilih bebas (sikloidal/polinomial).</p>
   <h4>Poin bahasan</h4><p>Profil bebas kejut, beban lebih stabil, umur panjang dalam rendaman oli.</p>
@@ -1235,7 +1287,7 @@
   </details>
   <details>
   <summary><h3>C. Konfigurasi barrel sejajar (parallel shaft) vs barrel tegak lurus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.3 — C. Konfigurasi barrel sejajar (parallel shaft) vs barrel tegak lurus.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenalkan perbedaan tata letak poros masukan dan keluaran di dalam rumah pengindeks.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenalkan perbedaan tata letak poros masukan dan keluaran di dalam rumah pengindeks.</p>
   <h4>Poin bahasan</h4><p>Poros sejajar untuk beban ringkas datar; poros tegak lurus untuk meja putar vertikal.</p>
@@ -1248,7 +1300,7 @@
   </details>
   <details>
   <summary><h3>D. Peran preload roller untuk menghilangkan backlash posisi diam</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.4 — D. Peran preload roller untuk menghilangkan backlash posisi diam.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami cara kerja pasangan roller menjepit dinding alur agar meja benar-benar tanpa goyang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami cara kerja pasangan roller menjepit dinding alur agar meja benar-benar tanpa goyang.</p>
   <h4>Poin bahasan</h4><p>Kontak dua sisi alur tanpa kelonggaran bebas, kekakuan sudut tinggi.</p>
@@ -1261,7 +1313,7 @@
   </details>
   <details>
   <summary><h3>E. Pedoman ringkas pemilihan cam barrel beban sedang</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.5 — E. Pedoman ringkas pemilihan cam barrel beban sedang.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Merangkum informasi inti yang wajib disiapkan saat membaca katalog pengindeks cam barrel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum informasi inti yang wajib disiapkan saat membaca katalog pengindeks cam barrel.</p>
   <h4>Poin bahasan</h4><p>Jumlah stasiun, sudut gerak α_m, torsi inersia puncak, laju siklus maksimum.</p>
@@ -1279,7 +1331,7 @@
 <p><strong>Catatan:</strong> Melihat sisi lain mekanisme ratchet: bukan penggerak indeks cepat, melainkan penahan beban gravitasi demi keselamatan.</p>
   <details>
   <summary><h3>A. Fungsi pawl penahan beban (hold-back) pada katrol tangan dan winch</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.1 — A. Fungsi pawl penahan beban (hold-back) pada katrol tangan dan winch.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami mengapa mekanisme angkat manual tidak boleh hanya mengandalkan tenaga operator.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa mekanisme angkat manual tidak boleh hanya mengandalkan tenaga operator.</p>
   <h4>Poin bahasan</h4><p>Torsi angkat searah maju; gravitasi mendorong balik → ditahan pawl secara otomatis.</p>
@@ -1292,7 +1344,7 @@
   </details>
   <details>
   <summary><h3>B. Penggunaan ratchet pada dongkrak mekanis (ratchet jack)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.2 — B. Penggunaan ratchet pada dongkrak mekanis (ratchet jack).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan gerak naik-turun tuas pendek untuk mengangkat beban berat secara bertahap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan gerak naik-turun tuas pendek untuk mengangkat beban berat secara bertahap.</p>
   <h4>Poin bahasan</h4><p>Tuas pengungkit panjang, ratchet menumpuk energi sedikit demi sedikit per langkah.</p>
@@ -1305,7 +1357,7 @@
   </details>
   <details>
   <summary><h3>C. Mekanisme pelepasan beban terkendali (lowering) pada ratchet pengaman</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.3 — C. Mekanisme pelepasan beban terkendali (lowering) pada ratchet pengaman.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengerti mengapa beban tidak boleh diturunkan dengan hanya mencabut pawl tiba-tiba.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengerti mengapa beban tidak boleh diturunkan dengan hanya mencabut pawl tiba-tiba.</p>
   <h4>Poin bahasan</h4><p>Rem gesek otomatis (load brake), pelepasan gigi satu per satu, atau tuas pembalik.</p>
@@ -1318,7 +1370,7 @@
   </details>
   <details>
   <summary><h3>D. Faktor keamanan dan inspeksi wajib ratchet pengaman</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.4 — D. Faktor keamanan dan inspeksi wajib ratchet pengaman.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menetapkan standar kehati-hatian ekstra pada komponen penahan beban manusia atau barang berat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan standar kehati-hatian ekstra pada komponen penahan beban manusia atau barang berat.</p>
   <h4>Poin bahasan</h4><p>Faktor keamanan tinggi (≥ 4 pada alat angkat tipikal), inspeksi pegas dan ujung gigi.</p>
@@ -1331,7 +1383,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan peran ganda ratchet di dunia rekayasa</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.5 — E. Ringkasan peran ganda ratchet di dunia rekayasa.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyatukan dua wajah mekanisme ratchet: penggerak indeks dan pengaman searah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatukan dua wajah mekanisme ratchet: penggerak indeks dan pengaman searah.</p>
   <h4>Poin bahasan</h4><p>Penggerak bertahap (umpan/jam) vs pengaman beban (winch/dongkrak/konveyor miring).</p>
@@ -1349,7 +1401,7 @@
 <p><strong>Catatan:</strong> Evaluasi akhir seluruh sumber kesalahan posisi, pengulangan (repeatability), dan batas fisik mekanisme intermiten mekanis.</p>
   <details>
   <summary><h3>A. Membedakan akurasi (accuracy) dan ketepatan ulang (repeatability)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 20.1 — A. Membedakan akurasi (accuracy) dan ketepatan ulang (repeatability).</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami dua metrik posisi yang sering tertukar dalam spesifikasi mesin pengindeks.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami dua metrik posisi yang sering tertukar dalam spesifikasi mesin pengindeks.</p>
   <h4>Poin bahasan</h4><p>Akurasi = dekat ke sudut target nominal; Repeatability = sebaran antar siklus di titik sama.</p>
@@ -1362,7 +1414,7 @@
   </details>
   <details>
   <summary><h3>B. Sumber kesalahan geometris dan toleransi pemesinan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 20.2 — B. Sumber kesalahan geometris dan toleransi pemesinan.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memetakan lima sumber utama penyimpangan sudut pada roda Geneva, ratchet, dan cam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan lima sumber utama penyimpangan sudut pada roda Geneva, ratchet, dan cam.</p>
   <h4>Poin bahasan</h4><p>Pembagian sudut slot, eksentrisitas poros, jarak sumbu C, celah pin-slot, defleksi elastis.</p>
@@ -1375,7 +1427,7 @@
   </details>
   <details>
   <summary><h3>C. Pengaruh ekspansi termal dan keausan jangka panjang</h3></summary>
-  <p><strong>Catatan:</strong> Unit 20.3 — C. Pengaruh ekspansi termal dan keausan jangka panjang.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung pergeseran kecil ukuran meja dan jarak sumbu saat mesin bekerja panas terus-menerus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung pergeseran kecil ukuran meja dan jarak sumbu saat mesin bekerja panas terus-menerus.</p>
   <h4>Poin bahasan</h4><p>ΔL = α_termal · L · ΔT (baja ≈ 11,5×10⁻⁶ /°C; aluminium ≈ 23×10⁻⁶ /°C).</p>
@@ -1388,7 +1440,7 @@
   </details>
   <details>
   <summary><h3>D. Tipikal angka ketepatan keluarga mekanisme intermiten</h3></summary>
-  <p><strong>Catatan:</strong> Unit 20.4 — D. Tipikal angka ketepatan keluarga mekanisme intermiten.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyediakan acuan realistis orde ketepatan dari ratchet hingga cam globoid.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan acuan realistis orde ketepatan dari ratchet hingga cam globoid.</p>
   <h4>Poin bahasan</h4><p>Ratchet: kasar (±0,2°–1°); Geneva: sedang (±0,05°–0,15°); Cam globoid/barrel: tinggi (±0,005°–0,02°).</p>
@@ -1401,7 +1453,7 @@
   </details>
   <details>
   <summary><h3>E. Latihan rangkuman akhir dan jembatan ke Buku 52</h3></summary>
-  <p><strong>Catatan:</strong> Unit 20.5 — E. Latihan rangkuman akhir dan jembatan ke Buku 52.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Merangkum kompetensi penuh Buku 51 sekaligus membuka jembatan ke topik fluktuasi energi poros Buku 52.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum kompetensi penuh Buku 51 sekaligus membuka jembatan ke topik fluktuasi energi poros Buku 52.</p>
   <h4>Poin bahasan</h4><p>Integrasi ratchet, Geneva eks/int, star wheel, sprag, pengunci, serta batas ketepatan → Buku 52.</p>
