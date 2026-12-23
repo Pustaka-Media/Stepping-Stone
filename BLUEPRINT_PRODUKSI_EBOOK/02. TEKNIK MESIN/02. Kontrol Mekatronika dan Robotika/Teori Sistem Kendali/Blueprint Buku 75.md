@@ -4,2861 +4,3642 @@
 
 <p><strong>Batas Cakupan:</strong> Representasi ruang keadaan: controllable dan observable canonical form; uji controllability dan observability (kriteria Kalman); dekomposisi Kalman pengantar; state transition matrix dan penyelesaian persamaan keadaan; desain regulator dengan pole placement; observer Luenberger dan pemisahan prinsip; estimasi dan estimasi penuh; regulator otonom dan servo (tracking reference) pengantar; keterbatasan pengukuran (sensor minimal). TIDAK membahas kendali optimal LQR dan modern lanjutan (milik Buku 78 (Kontrol Mekatronika dan Robotika)), tidak membahas filter Kalman penuh (di luar cakupan seri ini), dan tidak membahas kendali sistem nonlinier (milik Buku 80 (Kontrol Mekatronika dan Robotika)).</p>
 
-<p><strong>Daftar Pustaka Utama:</strong></p>
-<ol>
-  <li><strong>Kalman, R. E. (1960)</strong> — <em>On the General Theory of Control Systems</em>. IFAC Proceedings Volumes, 1(1), 491–502. DOI: https://doi.org/10.1016/S1474-6670(17)70094-8</li>
-  <li><strong>Luenberger, D. G. (1971)</strong> — <em>An Introduction to Observers</em>. IEEE Transactions on Automatic Control, 16(6), 596–602. DOI: https://doi.org/10.1109/TAC.1971.1099826</li>
-  <li><strong>Ogata, K. (2009/2022)</strong> — <em>Modern Control Engineering</em> (5th ed.). Pearson. ISBN-13: 978-0136156734 / 978-0137551064. URL: https://www.pearson.com/en-us/pearsonplus/p/9780137551064</li>
-  <li><strong>Åström, K. J., &amp; Murray, R. M. (2021)</strong> — <em>Feedback Systems: An Introduction for Scientists and Engineers</em> (2nd ed.). Princeton University Press. ISBN-13: 978-0691193984. URL: https://fbswiki.org/wiki/index.php/Feedback_Systems:_An_Introduction_for_Scientists_and_Engineers</li>
-  <li><strong>Chen, C.-T. (2013/2020)</strong> — <em>Linear System Theory and Design</em> (4th ed.). Oxford University Press. ISBN-13: 978-0199964543 / e-book 978-0197545942. URL: https://global.oup.com/ushe/product/linear-system-theory-and-design-9780197545942</li>
-  <li><strong>Dorf, R. C., &amp; Bishop, R. H. (2022)</strong> — <em>Modern Control Systems</em> (14th ed.). Pearson. ISBN-13: 978-0137307098. URL: https://www.pearson.com/en-us/subject-catalog/p/modern-control-systems/P200000003484/9780137307098</li>
-</ol>
+<details>
+<summary><h2>Bab 1: Fondasi Representasi Ruang Keadaan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperkenalkan pergeseran dari fungsi alih klasik menuju deskripsi vektor keadaan orde-<em>n</em> sebagai landasan seluruh buku.</p>
 
 <details>
-<summary><h2>Bab 1: Fondasi Representasi Ruang Keadaan dan Batas Disiplin</h2></summary>
+<summary><h3>A. Motivasi ruang keadaan dan keterbatasan fungsi alih SISO</h3></summary>
 
-<p><strong>Catatan:</strong> Bab pembuka ini memetakan konsep keadaan internal (state), struktur matriks sistem linear tak-ubah waktu (LTI), pemodelan sistem mekanis-elektromekanis, konversi terhadap fungsi alih, serta batas disiplin buku terhadap kendali optimal dan nonlinier.</p>
-
-  <details>
-  <summary><h3>A. Peta Konsep Kendali Modern Berbasis Ruang Keadaan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan transisi dari pendekatan input-output klasik ke deskripsi internal (A, B, C, D).</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan analisis frekuensi klasik dan representasi ruang keadaan serta memetakan alur buku dari pemodelan hingga regulator-observer.</p>
+  <p>Menjelaskan kapan deskripsi input–output klasik tidak mencukupi dan mengapa model ruang keadaan diperlukan untuk sistem multi-variabel dan kondisi awal tak nol.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keterbatasan fungsi alih untuk kondisi awal tak-nol dan sistem MIMO.</li>
-    <li>Konsep keadaan sebagai ringkasan minimal sejarah masa lalu sistem.</li>
-    <li>Alur kerja: pemodelan, sifat struktural (controllability/observability), pole placement, dan observer.</li>
-    <li>Kedudukan Bab 1–19 dalam rumpun Teori Sistem Kendali.</li>
+    <li>Keterbatasan fungsi alih untuk kondisi awal tak nol</li>
+    <li>Kebutuhan pemodelan sistem MIMO</li>
+    <li>Pengungkapan mode internal tersembunyi akibat pencoretan kutub-nol</li>
+    <li>Posisi ruang keadaan dalam alur desain kendali modern</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Vektor keadaan x(t) ∈ R^n; masukan u(t) ∈ R^m; keluaran y(t) ∈ R^p; matriks dinamika A ∈ R^(n×n), masukan B ∈ R^(n×m), keluaran C ∈ R^(p×n), dan umpan-maju D ∈ R^(p×m).</p>
+  <p><em>x(t)</em> ∈ ℝ<sup><em>n</em></sup> = vektor keadaan; <em>u(t)</em> ∈ ℝ<sup><em>m</em></sup> = vektor masukan; <em>y(t)</em> ∈ ℝ<sup><em>p</em></sup> = vektor keluaran; <em>G(s)</em> = matriks fungsi alih.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan ruang keadaan LTI kontinu: dx/dt = A x(t) + B u(t) dan y(t) = C x(t) + D u(t). Prosedur identifikasi: (1) tetapkan variabel penyimpan energi; (2) tulis hukum fisika orde satu; (3) susun matriks A, B, C, D.</p>
+  <p>1. Identifikasi variabel penyimpan energi independen. 2. Nyatakan turunan pertama tiap variabel keadaan dalam bentuk <em>ẋ = Ax + Bu</em> dan keluaran <em>y = Cx + Du</em>.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada pegas-massa tanpa redaman m·y'' + k·y = u dengan m = 2 kg dan k = 8 N/m, pilih x1 = y dan x2 = y'. Diperoleh x1' = x2 dan x2' = -4 x1 + 0,5 u, sehingga A = [[0, 1], [-4, 0]] dan B = [[0], [0,5]]. Latihan: tuliskan A, B, C jika sensor hanya mengukur kecepatan y'.</p>
+  <p><strong>Contoh:</strong> Sistem massa–pegas–peredam memiliki dua penyimpan energi (posisi <em>q</em> dan kecepatan <em>q̇</em>), sehingga orde keadaan <em>n</em> = 2. <strong>Latihan:</strong> Tentukan jumlah keadaan minimum untuk rangkaian RLC seri. <em>Jawaban:</em> <em>n</em> = 2 (arus induktor <em>i<sub>L</sub></em> dan tegangan kapasitor <em>v<sub>C</sub></em>).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas sistem LTI berdimensi hingga (finite-dimensional); sistem parameter terdistribusi (PDE) tidak dicakup.</p>
+  <p>Tidak membahas identifikasi parameter sistem secara eksperimental.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Prasyarat: kalkulus diferensial dan aljabar linear dasar. Menghubungkan langsung ke Bab 1B (pemilihan variabel keadaan). Sumber: Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6.</p>
+  <p>Subbab pembuka ini menyiapkan dasar pemodelan ruang keadaan menuju Bab 1.B (<em>Bentuk umum persamaan keadaan linier tak berubah waktu (LTI)</em>). Rujukan: [S1] Bab 2; [S2] Bab 3.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Menganggap dimensi n sama dengan jumlah sensor atau jumlah aktuator, padahal n ditentukan oleh jumlah elemen penyimpan energi independen.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Pemilihan Variabel Keadaan pada Sistem Mekanik dan Motor DC</h3></summary>
-
-  <p><strong>Catatan:</strong> Menerjemahkan sistem fisika nyata (massa-pegas-peredam dan motor DC jangkar) ke bentuk ruang keadaan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan matriks (A, B, C, D) dari persamaan diferensial translasi, rotasi, dan motor DC dengan satuan SI konsisten.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Variabel energi kinetik dan potensial pada sistem mekanik (posisi, kecepatan).</li>
-    <li>Dinamika arus jangkar dan kecepatan sudut pada motor DC berpenggerak tegangan.</li>
-    <li>Pemeriksaan konsistensi dimensi satuan pada setiap entri matriks.</li>
-    <li>Pengaruh pilihan koordinat keadaan terhadap bentuk matriks (tidak unik).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Massa m (kg), konstanta pegas k (N/m), peredam c (N·s/m), inersia J (kg·m^2), gesekan b (N·m·s/rad), resistansi R (Ω), induktansi L (H), konstanta torsi/back-EMF K_t = K_e (N·m/A atau V·s/rad).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk motor DC dengan state x = [θ, ω, i]^T dan input u = v_a: dθ/dt = ω; dω/dt = -(b/J)ω + (K_t/J)i; di/dt = -(K_e/L)ω - (R/L)i + (1/L)v_a.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika J = 0,01 kg·m^2, b = 0,1 N·m·s/rad, K_t = K_e = 0,01, R = 1 Ω, L = 0,5 H, maka A baris-2 adalah [0, -10, 1] dan baris-3 adalah [0, -0,02, -2], serta B = [0, 0, 2]^T. Latihan: hitung ulang B jika input adalah tegangan yang dikuatkan penguat gain 5.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengasumsikan motor linear tanpa saturasi magnetik, backlash gear, maupun dead-zone gesekan statis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggunakan konvensi variabel Bab 1A; menjadi plant uji utama untuk Bab 7, Bab 12, dan Bab 15. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 3 &amp; 9; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampurkan satuan derajat dengan radian saat menuliskan K_e dan posisi sudut θ dalam satu matriks A.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Linearisasi Lokal Sistem Nonlinier di Sekitar Titik Kesetimbangan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan penurunan matriks Jacobian (A, B, C, D) agar metode linear dapat dipakai secara lokal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung titik setimbang dan matriks Jacobian sistem mekanik nonlinier sederhana seperti pendulum terbalik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Syarat titik kesetimbangan f(x_e, u_e) = 0.</li>
-    <li>Ekspansi deret Taylor orde pertama dan variabel deviasi δx = x - x_e.</li>
-    <li>Pembentukan matriks Jacobian A = ∂f/∂x dan B = ∂f/∂u di (x_e, u_e).</li>
-    <li>Rentang validitas aproksimasi linear sudut kecil.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Deviasi δx = x - x_e, δu = u - u_e; matriks Jacobian A = [∂f_i/∂x_j]|_(x_e,u_e) dan B = [∂f_i/∂u_j]|_(x_e,u_e).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) selesaikan f(x_e, u_e) = 0; (2) turunkan parsial tiap persamaan terhadap semua x_j dan u_k; (3) evaluasi di (x_e, u_e) sehingga d(δx)/dt ≈ A δx + B δu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pendulum m·l^2·θ'' + m·g·l·sin(θ) = τ dengan g = 10 m/s^2, l = 1 m, m = 1 kg di titik atas θ_e = π, ω_e = 0, τ_e = 0. Karena cos(π) = -1, diperoleh A = [[0, 1], [10, 0]] dan B = [[0], [1]] (tak stabil, pole ±√10 ≈ ±3,162). Latihan: linearisasi di titik bawah θ_e = 0.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kendali nonlinier global, sliding mode, maupun feedback linearization (domain Buku 80).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 1B untuk plant nyata yang nonlinier; dipakai pada contoh regulator Bab 11–12. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung pole di titik atas menggunakan sin(θ) ≈ θ (tanda negatif) alih-alih evaluasi Jacobian di θ = π yang memberi tanda positif.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Konversi dari Ruang Keadaan ke Fungsi Alih dan Sebaliknya</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghubungkan deskripsi domain waktu (A, B, C, D) dengan domain Laplace G(s).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan G(s) = C(sI - A)^(-1)B + D dan memeriksa kemungkinan pembatalan pole-zero.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Transformasi Laplace persamaan ruang keadaan dengan kondisi awal nol.</li>
-    <li>Identitas G(s) = C·adj(sI - A)·B / det(sI - A) + D.</li>
-    <li>Polinomial karakteristik det(sI - A) sebagai penyebut potensial G(s).</li>
-    <li>Fenomena pole-zero cancellation yang menyembunyikan mode tak terkendali/tak teramati.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Resolvent Φ(s) = (sI - A)^(-1); polinomial karakteristik Δ(s) = det(sI - A); fungsi alih matriks G(s) ∈ C^(p×m).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk n = 2, (sI - A)^(-1) = (1/det(sI - A)) · [[s - a22, a12], [a21, s - a11]]. Kalikan C dari kiri dan B dari kanan lalu tambahkan D.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]], B = [[0], [1]], C = [1, 0], D = 0. det(sI - A) = s^2 + 3s + 2. Baris-1 dari adj(sI - A) adalah [s+3, 1], dikali B memberi 1, sehingga G(s) = 1/(s^2 + 3s + 2). Latihan: hitung G(s) jika C = [1, 1] dan periksa pembatalan dengan s + 1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku untuk sistem LTI dengan kondisi awal nol saat membentuk G(s).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dasar untuk memahami bentuk kanonik di Bab 2–3 serta dekomposisi Kalman di Bab 10. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 2; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira setiap akar det(sI - A) pasti muncul sebagai pole G(s), padahal pembatalan pole-zero dapat menghilangkannya dari G(s).</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Keterbatasan Representasi Input-Output dan Urgensi Deskripsi Internal</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan kasus konkret ketika G(s) stabil (BIBO) tetapi mode internal meledak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan kestabilan internal (asymptotic stability dari eigen A) dan kestabilan eksternal BIBO dari pole G(s).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi kestabilan internal: seluruh Re(λ_i(A)) &lt; 0.</li>
-    <li>Definisi kestabilan BIBO: seluruh pole G(s) (setelah reduksi) di LHP.</li>
-    <li>Mengapa pembatalan pole-zero di RHP berbahaya pada implementasi nyata.</li>
-    <li>Peran realisasi minimal (simultaneously controllable &amp; observable).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Eigenvalue λ_i(A) memenuhi det(λ_i I - A) = 0; BIBO berarti setiap input terbatas menghasilkan output terbatas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji: (1) hitung himpunan λ(A); (2) hitung G(s) dan sederhanakan faktor bersama; (3) bandingkan derajat penyebut G(s) dengan n. Jika derajat &lt; n dan mode yang batal punya Re(λ) ≥ 0, sistem BIBO stabil tetapi tidak stabil secara internal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = diag(1, -2), B = [0, 1]^T, C = [1, 1], D = 0. Maka G(s) = 1/(s + 2) tampak stabil BIBO, tetapi mode λ = +1 tumbuh seperti e^(t) untuk kondisi awal x1(0) ≠ 0. Latihan: beri syarat pada B dan C agar sistem tersebut stabil internal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan kriteria kestabilan Lyapunov umum tidak diperdalam karena berfokus pada sistem LTI.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi motivasi langsung bagi uji Kalman di Bab 7 dan Bab 9 serta dekomposisi Bab 10. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 5; Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menilai kestabilan mesin hanya dari respons step input-output tanpa memeriksa mode internal yang mungkin memicu kejenuhan aktuator atau kerusakan mekanis.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Batas Cakupan Buku terhadap LQR, Filter Kalman, dan Kendali Nonlinier</h3></summary>
-
-  <p><strong>Catatan:</strong> Menetapkan garis batas yang tegas terhadap buku tetangga pada rumpun Teori Sistem Kendali.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi masalah mana yang diselesaikan dengan pole placement/observer Luenberger dan mana yang memerlukan LQR, filter Kalman, atau kendali nonlinier.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Perbedaan pemilihan pole langsung (Buku 75) vs minimisasi indeks biaya kuadratik LQR (Buku 78).</li>
-    <li>Perbedaan observer Luenberger deterministik (Buku 75) vs filter Kalman stokastik berbasis kovarians Q/R.</li>
-    <li>Asumsi linearitas LTI pada Buku 75 vs kendali nonlinier (Buku 80).</li>
-    <li>Checklist pemilihan metode kendali sesuai sifat plant.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Indeks kuadratik J = ∫(x^T Q x + u^T R u)dt hanya dirujuk sebagai pembeda konseptual; tidak dihitung pada Buku 75.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pohon keputusan: (1) apakah model LTI valid di daerah kerja? Jika tidak → Buku 80; (2) apakah noise proses/sensor dominan stokastik dan kovarians diketahui? Jika ya → filter Kalman; (3) apakah prioritas utama optimalitas energi-galat? Jika ya → Buku 78 (LQR); jika penempatan kutub deterministik mencukupi → Buku 75.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perancangan suspensi aktif kendaraan untuk spesifikasi settling time 0,4 s dan overshoot &lt; 10% pada model 2-DOF linear diselesaikan di Buku 75 dengan pole placement dan observer orde penuh. Latihan: klasifikasikan 3 skenario industri ke Buku 75, Buku 78, atau Buku 80.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan persamaan Riccati aljabar maupun pembaruan kovarians Kalman.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjaga batas cakupan konsisten dengan daftar pustaka dan buku tetangga Buku 78 &amp; 80. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7–8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba merancang filter Kalman dengan menebak gain observer Luenberger tanpa model kovarians noise yang sahih.</p>
-  </details>
+  <p>Menyamakan orde sistem selalu dengan jumlah komponen fisik tanpa memeriksa hubungan ketergantungan linier antar-elemen penyimpan energi.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Bentuk Kanonik Terkendali (Controllable Canonical Form)</h2></summary>
+<summary><h3>B. Bentuk umum persamaan keadaan linier tak berubah waktu (LTI)</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini menurunkan struktur matriks companion untuk bentuk kanonik terkendali (CCF), prosedur transformasi dari fungsi alih maupun dari ruang keadaan umum terkendali, serta kegunaannya dalam menyederhanakan pole placement.</p>
-
-  <details>
-  <summary><h3>A. Struktur Matriks Companion dan Polinomial Karakteristik</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengenalkan anatomi matriks companion bawah dan vektor input tunggal pada CCF.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membaca koefisien polinomial karakteristik langsung dari baris terakhir matriks A_c pada CCF.</p>
+  <p>Menurunkan struktur empat matriks (<em>A, B, C, D</em>) beserta dimensi dan makna fisiknya untuk sistem mekanik dan elektrik.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bentuk companion bawah dengan superdiagonal 1.</li>
-    <li>Baris terakhir memuat negatif koefisien polinomial karakteristik [-a_n, ..., -a_1].</li>
-    <li>Vektor masukan B_c = [0, 0, ..., 1]^T.</li>
-    <li>Vektor keluaran C_c memuat koefisien pembilang (b_n - a_n b_0, ...).</li>
+    <li>Matriks sistem <em>A</em> dan dinamika alami</li>
+    <li>Matriks masukan <em>B</em> dan distribusi gaya</li>
+    <li>Matriks keluaran <em>C</em> dan penempatan sensor</li>
+    <li>Matriks <em>feedthrough</em> <em>D</em> pada sistem <em>proper</em></li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Δ(s) = s^n + a_1 s^(n-1) + ... + a_(n-1) s + a_n; matriks A_c ∈ R^(n×n); B_c ∈ R^(n×1).</p>
+  <p><em>A</em> ∈ ℝ<sup><em>n×n</em></sup> = matriks keadaan; <em>B</em> ∈ ℝ<sup><em>n×m</em></sup> = matriks masukan; <em>C</em> ∈ ℝ<sup><em>p×n</em></sup> = matriks keluaran; <em>D</em> ∈ ℝ<sup><em>p×m</em></sup> = matriks transmisi langsung.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dari G(s) = (b_0 s^n + b_1 s^(n-1) + ... + b_n) / (s^n + a_1 s^(n-1) + ... + a_n), bentuk D = b_0 dan C_c = [b_n - a_n b_0, ..., b_1 - a_1 b_0].</p>
+  <p>1. Tuliskan persamaan diferensial orde-<em>n</em>. 2. Definisikan vektor <em>x = [x<sub>1</sub>, ..., x<sub>n</sub>]<sup>T</sup></em>. 3. Susun dalam bentuk matriks dan verifikasi konsistensi dimensi setiap perkalian.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: G(s) = (2s + 5)/(s^2 + 3s + 2) → a_1 = 3, a_2 = 2, b_0 = 0, b_1 = 2, b_2 = 5. Jadi A_c = [[0, 1], [-2, -3]], B_c = [[0], [1]], C_c = [5, 2], D = 0. Latihan: turunkan CCF untuk G(s) = (s^2 + 4s + 1)/(s^2 + 5s + 6).</p>
+  <p><strong>Contoh:</strong> Untuk <em>m</em> = 1 kg, <em>b</em> = 3 N·s/m, <em>k</em> = 2 N/m: <em>A = [[0, 1], [-2, -3]]</em>, <em>B = [[0], [1]]</em>, <em>C = [1, 0]</em>, <em>D = [0]</em>. <strong>Latihan:</strong> Sebutkan dimensi matriks <em>B</em> bila ada 3 keadaan dan 2 aktuator. <em>Jawaban:</em> 3 × 2.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas kasus SISO proper (derajat pembilang ≤ derajat penyebut).</p>
+  <p>Dibatasi pada sistem LTI berwaktu kontinu.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Berangkat dari konversi Bab 1D; menjadi landasan Bab 12 (pole placement). Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 4.</p>
+  <p>Melanjutkan hasil Bab 1.A (<em>Motivasi ruang keadaan dan keterbatasan fungsi alih SISO</em>) dan memasok landasan bagi Bab 1.C (<em>Konversi dari persamaan diferensial orde tinggi ke ruang keadaan</em>). Rujukan: [S1] Bab 2.5; [S3] Bab 3.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Lupa mengurangkan suku a_i·b_0 saat fungsi alih bersifat bi-proper (derajat pembilang sama dengan derajat penyebut).</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Realisasi CCF dari Fungsi Alih dengan Turunan Masukan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan metode variabel antara (dummy variable) untuk menghindari turunan input eksplisit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merealisasikan fungsi alih berorde-3 menjadi diagram blok integrator dan matriks CCF.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemisahan blok 1/Δ(s) dan blok pembilang N(s).</li>
-    <li>Penentuan x_1 sebagai keluaran rantai integrator paling akhir.</li>
-    <li>Kaitan x_(i+1) = dx_i/dt hingga persamaan baris terakhir.</li>
-    <li>Verifikasi kembali dengan rumus G(s) = C_c(sI - A_c)^(-1)B_c + D.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Variabel antara z(t) memenuhi Δ(D) z = u, y = N(D) z dengan operator diferensial D = d/dt.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) bagi pembilang dan penyebut dengan pangkat s tertinggi; (2) definisikan x_1 = z, x_2 = z', ..., x_n = z^(n-1); (3) susun persamaan x' dan y dalam matriks.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: G(s) = (s + 4)/(s^3 + 6s^2 + 11s + 6) memberi A_c baris-3 = [-6, -11, -6], B_c = [0, 0, 1]^T, C_c = [4, 1, 0]. Cek: pembilang y = 4x_1 + x_2 = z' + 4z. Latihan: gambar rantai 3 integrator dan umpan balik koefisiennya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup sistem MIMO multi-indeks Kronecker.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas Bab 2A ke orde lebih tinggi; dipakai lagi pada pembandingan dengan OCF di Bab 3. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menempatkan koefisien a_1, ..., a_n dengan urutan terbalik (a_1 di kolom pertama bukan kolom terakhir).</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Transformasi dari Ruang Keadaan Umum ke CCF</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan matriks transformasi T = C_o · W sehingga x = T z menghasilkan bentuk CCF.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung matriks transformasi T dari (A, B) sembarang yang terkendali menuju (A_c, B_c).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Syarat perlu dan cukup eksistensi CCF: rank matriks controllability C_o = n.</li>
-    <li>Konstruksi matriks W dari koefisien polinomial karakteristik a_1, ..., a_(n-1).</li>
-    <li>Rumus A_c = T^(-1) A T, B_c = T^(-1) B, C_c = C T.</li>
-    <li>Mengapa metode ini menyederhanakan perhitungan gain K.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>C_o = [B, AB, ..., A^(n-1)B]; matriks simetris Toeplitz atas W ∈ R^(n×n) dengan elemen sudut bawah kanan 1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk n = 2: W = [[a_1, 1], [1, 0]], sehingga T = C_o W. Inversi T hanya sah jika det(C_o) ≠ 0.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[-1, 0], [1, -2]], B = [[1], [0]]. Δ(s) = s^2 + 3s + 2 (a_1 = 3). C_o = [[1, -1], [0, 1]]. W = [[3, 1], [1, 0]]. T = [[2, 1], [1, 0]]. T^(-1) = [[0, 1], [1, -2]]. Hasil: B_c = T^(-1)B = [[0], [1]], A_c = [[0, 1], [-2, -3]]. Latihan: verifikasi T^(-1) A T.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak berlaku jika sistem tidak sepenuhnya terkendali (det(C_o) = 0).</p>
-  <h4>Keterkaitan</h4>
-  <p>Langsung dipakai pada pembuktian metode transformasi pole placement Bab 12B. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar urutan perkalian menjadi T^(-1) A T saat seharusnya menggunakan definisi x = T z atau sebaliknya z = T x.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Interpretasi Fisik dan Keunggulan Analitik CCF</h3></summary>
-
-  <p><strong>Catatan:</strong> Membahas mengapa CCF jarang sama dengan variabel sensor fisik namun unggul untuk sintesis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menilai trade-off antara kemudahan sintesis CCF dan keterbacaan fisik state asli.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>State CCF bersifat matematis abstrak dan tidak selalu dapat diukur langsung.</li>
-    <li>Kemudahan penempatan pole dengan pengurangan koefisien baris terakhir: a_i,baru = a_i + k_i.</li>
-    <li>Kepekaan numerik koefisien polinomial orde tinggi (ilustrasi Wilkinson).</li>
-    <li>Kapan tetap mempertahankan state fisik dibanding transformasi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penguatan umpan balik z-koordinat K_c = [α_n - a_n, ..., α_1 - a_1] dengan polinomial target α(s).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ukur kondisi matriks transformasi κ(T) = ||T|| · ||T^(-1)||. Bila κ(T) besar (mis. &gt; 10^4), hindari konversi CCF numerik eksplisit dan gunakan metode numerik Schur/place.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada Bab 2C, jika target pole s = -2 ± j2 → α(s) = s^2 + 4s + 8 (α_1 = 4, α_2 = 8). Di koordinat CCF, K_c = [8-2, 4-3] = [6, 1]. Transformasi balik K = K_c T^(-1) = [1, 4]. Latihan: cek eigen dari A - BK.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas algoritma numerik QR/Schur (Kautsky-Nichols-Van Dooren) secara penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan intuitif menuju Bab 12A–12C (Ackermann). Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan koordinat CCF sebagai variabel state akhir pada firmware tertanam berpresisi float32 untuk sistem orde &gt; 6.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Pengondisian Numerik dan Batas Penerapan CCF</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan bahaya pembulatan numerik pada polinomial karakteristik orde tinggi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mendeteksi ill-conditioning matriks C_o dan memilih skala waktu atau satuan untuk memperbaikinya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemicu ill-conditioning: perbedaan skala waktu mode cepat dan lambat (stiffness).</li>
-    <li>Dampak pangkat tinggi A^(n-1) B pada kehilangan rank numerik.</li>
-    <li>Strategi penskalaan waktu τ = ω_c t dan normalisasi satuan.</li>
-    <li>Indikator kapan beralih dari CCF ke perhitungan berbasis eigenvalue.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Angka kondisi κ_2(M) = σ_max(M) / σ_min(M); singular values σ_i.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur audit numerik: (1) hitung rasio skala waktu max|λ|/min|λ|; (2) periksa κ(C_o); (3) lakukan penskalaan diagonal D_s^(-1) A D_s sebelum transformasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika λ_1 = -1 rad/s dan λ_2 = -1000 rad/s, kolom B dan AB berbeda 3 orde magnitudo. Dengan skala waktu τ = 100 t, matriks A terskala memiliki rasio lebih teratur sehingga κ(C_o) turun drastis. Latihan: bandingkan determinan C_o sebelum dan sesudah skala.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada diagnostik skala dasar, bukan analisis galat mundur (backward error analysis) formal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terkait langsung dengan keterbatasan uji Kalman numerik pada Bab 7D. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 4; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan sistem tak terkendali hanya karena determinan C_o kecil (mis. 10^-12) akibat perbedaan satuan millimeter vs kilometer.</p>
-  </details>
+  <p>Menuliskan tanda negatif koefisien redaman dan kekakuan secara terbalik pada baris kedua matriks pendamping <em>A</em>.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Bentuk Kanonik Teramati (Observable Canonical Form) dan Dualitas</h2></summary>
+<summary><h3>C. Konversi dari persamaan diferensial orde tinggi ke ruang keadaan</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini menguraikan bentuk kanonik teramati (OCF) sebagai pasangan dual dari CCF, penurunan transformasi dari sistem umum yang teramati, serta prinsip dualitas Kalman.</p>
-
-  <details>
-  <summary><h3>A. Struktur Matriks Observable Canonical Form</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan susunan kolom terakhir pada A_o dan vektor keluaran C_o = [0, ..., 0, 1].</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis matriks (A_o, B_o, C_o, D) langsung dari koefisien fungsi alih G(s).</p>
+  <p>Mengubah persamaan diferensial skalar orde-<em>n</em> dengan atau tanpa turunan masukan menjadi representasi ruang keadaan kanonis.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Subdiagonal bernilai 1 dan kolom terakhir memuat [-a_n, ..., -a_1]^T.</li>
-    <li>Vektor keluaran C_o = [0, 0, ..., 1].</li>
-    <li>Vektor masukan B_o memuat [b_n - a_n b_0, ..., b_1 - a_1 b_0]^T.</li>
-    <li>Hubungan transpos langsung: A_o = A_c^T, B_o = C_c^T, C_o = B_c^T.</li>
+    <li>Pemilihan variabel fase untuk sistem tanpa turunan masukan</li>
+    <li>Penanganan suku turunan masukan melalui variabel antara</li>
+    <li>Verifikasi dimensi dan kesetaraan fungsi alih</li>
+    <li>Pencegahan kondisi singular saat transformasi</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>A_o ∈ R^(n×n), B_o ∈ R^(n×1), C_o ∈ R^(1×n); D = b_0.</p>
+  <p><em>a<sub>i</sub></em> = koefisien polinomial penyebut; <em>b<sub>j</sub></em> = koefisien polinomial pembilang; <em>D = b<sub>n</sub></em> bila derajat pembilang sama dengan penyebut.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk n = 2, G(s) = (b_1 s + b_2)/(s^2 + a_1 s + a_2): A_o = [[0, -a_2], [1, -a_1]], B_o = [[b_2], [b_1]], C_o = [0, 1].</p>
+  <p>1. Bagi persamaan dengan koefisien pangkat tertinggi <em>a<sub>n</sub></em> = 1. 2. Tetapkan <em>x<sub>1</sub> = y</em> dan <em>x<sub>k</sub> = ẋ<sub>k-1</sub></em> (bila tanpa turunan <em>u</em>). 3. Verifikasi kembali dengan <em>G(s) = C(sI - A)<sup>-1</sup>B + D</em>.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: G(s) = (2s + 5)/(s^2 + 3s + 2) → A_o = [[0, -2], [1, -3]], B_o = [[5], [2]], C_o = [0, 1], D = 0. Cek: x_2 = y, x_2' = x_1 - 3x_2 + 2u, x_1' = -2x_2 + 5u. Latihan: turunkan OCF untuk G(s) = (3s^2 + 2s + 1)/(s^2 + 4s + 3).</p>
+  <p><strong>Contoh:</strong> Persamaan <em>ÿ + 3ẏ + 2y = u</em> menghasilkan <em>ẋ<sub>1</sub> = x<sub>2</sub></em> dan <em>ẋ<sub>2</sub> = -2x<sub>1</sub> - 3x<sub>2</sub> + u</em> dengan nilai eigen λ = -1 dan -2. <strong>Latihan:</strong> Tentukan <em>D</em> untuk <em>G(s) = (2s + 1)/(s + 4)</em>. <em>Jawaban:</em> <em>D</em> = 2.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada fungsi alih SISO proper.</p>
+  <p>Tidak membahas konversi sistem nonlinier di luar linierisasi lokal.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Pasangan langsung dari Bab 2A; dipakai dalam sintesis observer Bab 15. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 4.</p>
+  <p>Melanjutkan hasil Bab 1.B (<em>Bentuk umum persamaan keadaan linier tak berubah waktu (LTI)</em>) dan memasok landasan bagi Bab 1.D (<em>Bentuk kanonis terkendali (controllable canonical form)</em>). Rujukan: [S3] Bab 3.5; [S4] Bab 7.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Mengira output y berada di state pertama x_1, padahal pada bentuk kolom terakhir y = x_n.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Prinsip Dualitas Kalman antara (A, B) dan (A^T, C^T)</h3></summary>
-
-  <p><strong>Catatan:</strong> Merumuskan korespondensi struktural antara controllability dan observability.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengubah setiap teorema atau rumus pole placement menjadi rumus desain observer melalui dualitas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi sistem dual: A_d = A^T, B_d = C^T, C_d = B^T.</li>
-    <li>Ekuivalensi rank: O_b(A, C)^T = C_o(A^T, C^T).</li>
-    <li>Ekuivalensi nilai eigen: eig(A - L C) = eig(A^T - C^T L^T).</li>
-    <li>Penghematan alat hitung: satu algoritma pole placement melayani desain K dan L.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Matriks observability O_b = [C; CA; ...; CA^(n-1)]; sistem dual (A^T, C^T).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah desain dual: (1) bentuk A_d = A^T, B_d = C^T; (2) cari K_d sehingga eig(A_d - B_d K_d) = pole observer target; (3) tetapkan L = K_d^T.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika A = [[0, 1], [-2, -3]], C = [1, 0], maka A_d = [[0, -2], [1, -3]], B_d = [[1], [0]]. Mencari L agar eig(A - LC) = {-5, -6} (s^2 + 11s + 30) setara mencari K_d agar eig(A_d - B_d K_d) = {-5, -6}. Latihan: buktikan det(sI - (A - LC)) = det(sI - (A^T - C^T L^T)).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dualitas hanya berlaku pada sifat struktural linear (bukan noise atau saturasi aktuator fisik).</p>
-  <h4>Keterkaitan</h4>
-  <p>Landasan langsung bagi Bab 9 (observability) dan Bab 15 (observer Luenberger). Sumber: Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502; Luenberger (1971), IEEE TAC 16(6), hlm. 596–602; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mentranspos hasil akhir K_d sehingga dimensi L salah (baris alih-alih kolom).</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Transformasi dari Ruang Keadaan Umum ke OCF</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan matriks transformasi P = W O_b untuk membawa sistem teramati ke OCF.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung matriks transformasi yang memetakan (A, C) umum ke (A_o, C_o).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Syarat eksistensi: rank matriks observability O_b = n.</li>
-    <li>Penggunaan matriks W yang sama dengan Bab 2C (dari koefisien polinomial karakteristik).</li>
-    <li>Perhitungan A_o = P A P^(-1) dan C_o = C P^(-1).</li>
-    <li>Verifikasi bahwa OCF memudahkan penempatan pole observer.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>O_b ∈ R^(n×n) (SISO); P = W O_b dengan W simetris koefisien Δ(s).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) hitung Δ(s) dan susun W; (2) bentuk O_b dan cek det(O_b) ≠ 0; (3) hitung P = W O_b sehingga z = P x dan A_o = P A P^(-1), C_o = C P^(-1).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]], C = [1, 0], Δ(s) = s^2 + 3s + 2 (a_1 = 3). O_b = [[1, 0], [0, 1]] = I, W = [[3, 1], [1, 0]]. Maka P = W, P^(-1) = [[0, 1], [1, -3]], dan A_o = P A P^(-1) = [[0, -2], [1, -3]], C_o = C P^(-1) = [0, 1]. Latihan: uji dengan C = [0, 1] pada A yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya sah bila sistem sepenuhnya teramati.</p>
-  <h4>Keterkaitan</h4>
-  <p>Cerminan Bab 2C untuk sistem teramati; dipakai pada desain observer Bab 15B. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus transformasi CCF tanpa melakukan transpos terlebih dahulu.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan CCF versus OCF untuk Implementasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menempatkan CCF dan OCF secara berdampingan pada aspek sensor, umpan balik, dan visualisasi sinyal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih realisasi kanonik yang tepat untuk simulasi, desain K, atau desain L.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>CCF: baris terakhir memuat a_i, B sederhana → ideal untuk K.</li>
-    <li>OCF: kolom terakhir memuat a_i, C sederhana → ideal untuk L.</li>
-    <li>Keduanya menghasilkan fungsi alih G(s) identik dan nilai eigen sama.</li>
-    <li>Perilaku berbeda saat terjadi galat kuantisasi atau kondisi awal tak nol.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Invariansi transfer function: C_c(sI - A_c)^(-1)B_c = C_o(sI - A_o)^(-1)B_o.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan praktis: gunakan CCF untuk penurunan simbolik state feedback K; gunakan OCF untuk penurunan simbolik observer gain L; gunakan koordinat fisik untuk antarmuka sensor/aktuator.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada G(s) = 1/(s^2 + 3s + 2), baik CCF maupun OCF memiliki eigen {-1, -2}. Pada CCF, K_c langsung menggeser baris-2; pada OCF, L_o langsung menggeser kolom-2. Latihan: tunjukkan entri mana dari A_o yang berubah saat dikurangi L_o C_o.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas bentuk kanonik Kalman-Gilbert atau lattice digital filter.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum Bab 2 dan Bab 3 sebelum masuk ke bentuk diagonal/Jordan di Bab 4. Sumber: Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 3; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira mengubah realisasi dari CCF ke OCF dapat memperbaiki keterkendalian atau keteramatan sistem.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Realisasi Non-Minimal dan Gejala Pembatalan dalam Bentuk Kanonik</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan apa yang terjadi saat fungsi alih disusun dari sistem yang memiliki pembatalan pole-zero.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali mengapa realisasi CCF dari G(s) tereduksi dapat kehilangan informasi mode tersembunyi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Jika G(s) sudah dibatalkan, realisasi CCF memiliki orde r &lt; n (minimal).</li>
-    <li>Jika G(s) belum dibatalkan, realisasi CCF bersifat controllable tetapi tidak observable.</li>
-    <li>Sebaliknya, realisasi OCF dari G(s) tak tereduksi bersifat observable tetapi tidak controllable.</li>
-    <li>Uji cepat dengan memeriksa rank C_o dan O_b.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Orde minimal n_min ≤ n; derajat McMillan untuk SISO sama dengan derajat penyebut setelah reduksi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) buat CCF dari G(s) = (s+1)/((s+1)(s+2)); (2) hitung rank O_b. Jika rank O_b &lt; n, terdapat mode yang tak terlihat di keluaran y.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: G(s) = (s+1)/(s^2 + 3s + 2). Realisasi CCF memberi A_c = [[0, 1], [-2, -3]], B_c = [[0], [1]], C_c = [1, 1]. Matriks O_b = [[1, 1], [-2, -2]] memiliki det = 0 (rank 1 &lt; 2)! Artinya mode λ = -1 tidak teramati. Latihan: buat OCF untuk G(s) yang sama dan buktikan rank C_o = 1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis hanya pada SISO; kasus MIMO ditangani secara pengantar pada Bab 10.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pintu masuk langsung menuju Dekomposisi Kalman Bab 10. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 4–5; Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan CCF sebagai jaminan otomatis bahwa sistem sekaligus controllable dan observable.</p>
-  </details>
+  <p>Mengabaikan suku <em>feedthrough</em> <em>D</em> ketika derajat pembilang dan penyebut fungsi alih sama besar (<em>biproper</em>).</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Bentuk Diagonal, Bentuk Jordan, dan Transformasi Similaritas</h2></summary>
+<summary><h3>D. Bentuk kanonis terkendali (controllable canonical form)</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini menguraikan invariansi spektral di bawah transformasi similaritas, dekomposisi eigen (diagonal) untuk nilai eigen berbeda, serta bentuk blok Jordan untuk nilai eigen berulang.</p>
-
-  <details>
-  <summary><h3>A. Transformasi Similaritas dan Invarian Sistem</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan perubahan basis koordinat state x = P z tanpa mengubah dinamika input-output.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan sifat-sifat yang invarian di bawah transformasi similaritas tak-singular P.</p>
+  <p>Menyusun struktur matriks pendamping (<em>companion form</em>) untuk memudahkan perancangan umpan balik keadaan secara langsung.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Transformasi (Ā, B̄, C̄, D̄) = (P^(-1) A P, P^(-1) B, C P, D).</li>
-    <li>Invarian: eigenvalue, determinan, trace, polinomial karakteristik, dan G(s).</li>
-    <li>Invarian struktural: rank C_o dan rank O_b tidak berubah.</li>
-    <li>Koordinat baru hanya mengubah cara internal mempresentasikan energi yang sama.</li>
+    <li>Struktur baris terakhir matriks <em>A<sub>c</sub></em></li>
+    <li>Bentuk vektor masukan <em>B<sub>c</sub> = [0 ... 0 1]<sup>T</sup></em></li>
+    <li>Pemetaan koefisien pembilang ke vektor <em>C<sub>c</sub></em></li>
+    <li>Keterkaitan dengan rumus Ackermann dan <em>pole placement</em></li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>P ∈ R^(n×n) dengan det(P) ≠ 0; kesamaan spektral eig(P^(-1) A P) = eig(A).</p>
+  <p><em>A<sub>c</sub></em> = matriks keadaan bentuk kanonis terkendali; <em>B<sub>c</sub></em> = vektor masukan kanonis; <em>C<sub>c</sub></em> = vektor keluaran kanonis.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bukti singkat G(s): C P (sI - P^(-1)AP)^(-1) P^(-1) B = C P [P^(-1)(sI - A)P]^(-1) P^(-1) B = C(sI - A)^(-1)B.</p>
+  <p>1. Normalisasi fungsi alih sehingga penyebut bersifat monik. 2. Isi super-diagonal <em>A<sub>c</sub></em> dengan angka 1 dan baris terakhir dengan negatif koefisien <em>a<sub>i</sub></em>. 3. Isi <em>C<sub>c</sub></em> dengan <em>b<sub>i</sub> - b<sub>n</sub>a<sub>i</sub></em>.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]], P = [[1, 1], [-1, -2]] (det P = -1). P^(-1) = [[2, 1], [-1, -1]]. Diperoleh Ā = P^(-1) A P = diag(-1, -2). Periksa: trace(A) = -3 = trace(Ā); det(A) = 2 = det(Ā). Latihan: hitung B̄ dan C̄ jika B = [0, 1]^T dan C = [1, 0].</p>
+  <p><strong>Contoh:</strong> Untuk <em>G(s) = (s + 5)/(s<sup>2</sup> + 3s + 2)</em>: <em>A<sub>c</sub> = [[0, 1], [-2, -3]]</em>, <em>B<sub>c</sub> = [[0], [1]]</em>, <em>C<sub>c</sub> = [5, 1]</em>. <strong>Latihan:</strong> Sebutkan isi vektor <em>B<sub>c</sub></em> untuk sistem orde-3 SISO. <em>Jawaban:</em> [0, 0, 1]<sup>T</sup>.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Transformasi terbatas pada matriks P konstan (sistem LTI).</p>
+  <p>Khusus untuk sistem SISO tanpa pembatalan kutub-nol.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Dasar matematis untuk Bab 2C, Bab 3C, Bab 5B, dan Bab 10. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 2; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
+  <p>Melanjutkan hasil Bab 1.C (<em>Konversi dari persamaan diferensial orde tinggi ke ruang keadaan</em>) dan memasok landasan bagi Bab 1.E (<em>Bentuk kanonis teramati (observable canonical form)</em>). Rujukan: [S1] Bab 9.2; [S5] Bab 4.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Mengira transformasi similaritas mengubah respons step y(t) untuk input u(t) dan kondisi awal yang berkorespondensi.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Bentuk Diagonal (Modal Form) untuk Nilai Eigen Berbeda</h3></summary>
-
-  <p><strong>Catatan:</strong> Memisahkan dinamika sistem berorde-n menjadi n persamaan orde-1 yang saling bebas (decoupled).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membaca langsung mode mana yang terkendali dan teramati dari baris B̄ dan kolom C̄ pada bentuk diagonal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Matriks modal P = [v_1, v_2, ..., v_n] berisi eigenvector kanan.</li>
-    <li>Bentuk Ā = diag(λ_1, ..., λ_n) sehingga setiap mode berkembang sebagai e^(λ_i t).</li>
-    <li>Uji modal cepat: mode i terkendali iff baris ke-i dari B̄ ≠ 0.</li>
-    <li>Uji modal cepat: mode i teramati iff kolom ke-i dari C̄ ≠ 0.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>A v_i = λ_i v_i; matriks diagonal Λ = diag(λ_1, ..., λ_n).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) cari n eigenvalue berbeda; (2) cari n eigenvector independen; (3) susun P, hitung B̄ = P^(-1) B dan C̄ = C P; (4) periksa entri nol pada B̄ dan C̄.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: melanjutkan Bab 4A dengan B = [0, 1]^T, C = [1, 0]: B̄ = P^(-1)B = [1, -1]^T dan C̄ = CP = [1, 1]. Karena tidak ada nol di B̄ maupun C̄, kedua mode λ = -1 dan λ = -2 sepenuhnya terkendali dan teramati. Latihan: tentukan C baru agar mode λ = -2 tidak teramati.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya langsung berlaku jika A dapat didiagonalisasi (nilai eigen berbeda atau eigenvector lengkap).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi landasan intuitif uji PBH (Bab 8A) dan matriks transisi diagonal (Bab 5B). Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis matriks P dengan eigenvector sebagai baris alih-alih kolom.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Bentuk Kanonik Diagonal untuk Nilai Eigen Kompleks Konjugat</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghindari bilangan kompleks dalam simulasi real menggunakan blok 2×2 real-modal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengubah pasangan eigen kompleks σ ± jω menjadi blok real [[σ, ω], [-ω, σ]].</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Alasan menghindari aritmetika kompleks pada implementasi kontroler tertanam.</li>
-    <li>Konstruksi basis real dari Re(v) dan Im(v).</li>
-    <li>Struktur blok rotasi-redaman [[σ, ω], [-ω, σ]].</li>
-    <li>Frekuensi osilasi alami dan selubung peluruhan e^(σt).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>λ = σ ± jω, eigenvector kompleks v = v_r + j v_i; matriks transformasi real P_r = [v_r, v_i].</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dari A(v_r + j v_i) = (σ + jω)(v_r + j v_i), samakan bagian real dan imajiner: A v_r = σ v_r - ω v_i dan A v_i = ω v_r + σ v_i.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-5, -2]] memiliki eigen -1 ± j2 (σ = -1, ω = 2). Untuk λ = -1 + j2, eigenvector v = [1, -1 + j2]^T → v_r = [1, -1]^T, v_i = [0, 2]^T. Maka P_r^(-1) A P_r = [[-1, 2], [-2, -1]]. Latihan: verifikasi perkalian P_r^(-1) A P_r secara manual.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas reduksi orde model (balanced truncation).</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempermudah pemahaman osilasi teredam pada respons bebas Bab 5. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa tanda negatif antara dua entri off-diagonal sehingga blok tidak mencerminkan rotasi kompleks yang benar.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Bentuk Jordan untuk Nilai Eigen Berulang (Defective Matrix)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menangani kasus ketika jumlah eigenvector independen kurang dari multiplisitas aljabar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membentuk rantai eigenvector tergeneralisasi dan menuliskan blok Jordan 2×2 atau 3×3.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Perbedaan multiplisitas aljabar (MA) dan multiplisitas geometris (MG).</li>
-    <li>Definisi eigenvector tergeneralisasi: (A - λI) v_2 = v_1.</li>
-    <li>Struktur blok Jordan dengan superdiagonal 1.</li>
-    <li>Konsekuensi suku sekuler t·e^(λt) pada respons waktu.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Blok Jordan J_k(λ) berukuran k×k dengan diagonal λ dan superdiagonal 1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk blok 2×2: (1) cari v_1 ≠ 0 dengan (A - λI) v_1 = 0; (2) selesaikan (A - λI) v_2 = v_1; (3) bentuk P = [v_1, v_2] sehingga P^(-1) A P = [[λ, 1], [0, λ]].</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[-2, 1], [0, -2]] sudah dalam bentuk Jordan dengan λ = -2 (MA = 2, MG = 1). Eksponensialnya memuat entri off-diagonal t·e^(-2t). Uji controllability: B = [b_1, b_2]^T terkendali iff b_2 ≠ 0 (entri baris terakhir blok!). Latihan: cari matriks B yang membuat sistem ini tak terkendali.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya membahas blok Jordan dasar hingga orde 3; pembuktian umum teori matriks Jordan berada di luar fokus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dibutuhkan langsung pada Bab 5B (menghitung e^(Jt)) dan uji PBH Bab 8A. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 2; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan setiap sistem dengan nilai eigen berulang otomatis berbentuk blok Jordan nontrivial, padahal matriks diagonal λI tetap memiliki MG = MA.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Kriteria Keterkendalian dan Keteramatan pada Bentuk Jordan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyimpulkan syarat visual cepat untuk multi-blok Jordan yang memiliki eigenvalue sama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa controllability dan observability secara langsung dari baris terakhir/kolom pertama tiap blok Jordan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada satu blok Jordan, input harus masuk ke baris terbawah blok (b_last ≠ 0).</li>
-    <li>Pada satu blok Jordan, output harus membaca kolom pertama blok (c_first ≠ 0).</li>
-    <li>Untuk beberapa blok dengan λ sama, vektor baris terbawah harus bebas linear (untuk MIMO).</li>
-    <li>Keunggulan diagnosis cepat dibanding menghitung pangkat matriks besar.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk q blok Jordan ber-eigenvalue λ sama, diperlukan sedikitnya q input independen untuk controllability.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) kelompokkan blok Jordan berdasarkan eigenvalue; (2) periksa baris terakhir tiap blok pada B̄ (tidak boleh nol dan harus independen antar blok se-λ); (3) periksa kolom pertama tiap blok pada C̄.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sistem SISO (m = 1) dengan A = diag(-3, -3) memiliki dua blok Jordan 1×1 dengan λ sama. Berapa pun B = [b_1, b_2]^T yang dipilih, kedua baris tidak mungkin bebas linear untuk m = 1, sehingga sistem MUSTAHIL terkendali oleh 1 input. Latihan: buktikan dengan menghitung det([B, AB]).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada pengecekan struktural sistem LTI.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pengantar intuitif menuju kriteria rank Kalman (Bab 7) dan PBH (Bab 8). Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memeriksa entri nol pada baris pertama blok Jordan alih-alih baris terakhir saat menguji controllability.</p>
-  </details>
+  <p>Mengisi baris terakhir <em>A<sub>c</sub></em> dengan tanda positif alih-alih negatif koefisien polinomial karakteristik.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: State Transition Matrix dan Sifat-Sifatnya</h2></summary>
+<summary><h3>E. Bentuk kanonis teramati (observable canonical form)</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini mengupas matriks transisi keadaan Φ(t) = e^(At), berbagai metode perhitungannya (deret Taylor, transformasi Laplace, diagonalisasi/Jordan, Cayley-Hamilton), serta sifat aljabarnya.</p>
-
-  <details>
-  <summary><h3>A. Definisi Eksponensial Matriks dan Deret Taylor</h3></summary>
-
-  <p><strong>Catatan:</strong> Mendefinisikan e^(At) secara analitik dan menjelaskan konvergensi mutlaknya.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung e^(At) secara langsung dari deret pangkat untuk matriks nilpoten maupun matriks diagonal sederhana.</p>
+  <p>Menyusun dual dari bentuk kanonis terkendali guna mempermudah perancangan pengamat keadaan (<em>observer</em>).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Deret e^(At) = I + At + (At)^2/2! + (At)^3/3! + ...</li>
-    <li>Sifat konvergensi seragam untuk semua A ∈ R^(n×n) dan t terhingga.</li>
-    <li>Kasus khusus matriks nilpoten (A^k = 0) yang deretnya berhenti.</li>
-    <li>Kaitan langsung dengan respons tanpa masukan (zero-input response).</li>
+    <li>Hubungan dualitas transpos <em>A<sub>o</sub> = A<sub>c</sub><sup>T</sup></em></li>
+    <li>Struktur kolom terakhir matriks <em>A<sub>o</sub></em></li>
+    <li>Pemetaan koefisien pembilang ke vektor <em>B<sub>o</sub></em></li>
+    <li>Keunggulan numerik relatif untuk sistem orde rendah</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Φ(t) = e^(At) = ∑_(k=0)^∞ (A^k t^k) / k!; Φ(0) = I.</p>
+  <p><em>A<sub>o</sub></em> = matriks keadaan kanonis teramati; <em>B<sub>o</sub></em> = vektor masukan; <em>C<sub>o</sub> = [0 ... 0 1]</em>.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Turunan terhadap waktu: dΦ/dt = A Φ(t) = Φ(t) A dengan syarat awal Φ(0) = I.</p>
+  <p>1. Bentuk pasangan terkendali (<em>A<sub>c</sub>, B<sub>c</sub>, C<sub>c</sub></em>). 2. Lakukan dualitas: <em>A<sub>o</sub> = A<sub>c</sub><sup>T</sup></em>, <em>B<sub>o</sub> = C<sub>c</sub><sup>T</sup></em>, <em>C<sub>o</sub> = B<sub>c</sub><sup>T</sup></em>.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integrator ganda A = [[0, 1], [0, 0]] bersifat nilpoten (A^2 = 0). Maka e^(At) = I + At = [[1, t], [0, 1]]. Jika x(0) = [0, 2]^T, maka x(t) = [2t, 2]^T. Latihan: hitung e^(At) untuk matriks nilpoten orde-3.</p>
+  <p><strong>Contoh:</strong> Untuk <em>G(s) = (s + 5)/(s<sup>2</sup> + 3s + 2)</em>: <em>A<sub>o</sub> = [[0, -2], [1, -3]]</em>, <em>B<sub>o</sub> = [[5], [1]]</em>, <em>C<sub>o</sub> = [0, 1]</em>. <strong>Latihan:</strong> Berapa nilai <em>det(sI - A<sub>o</sub>)</em> dibanding <em>det(sI - A<sub>c</sub>)</em>? <em>Jawaban:</em> Identik (<em>s<sup>2</sup> + 3s + 2</em>).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Perhitungan deret numerik untuk matriks non-nilpoten besar tidak disarankan langsung karena pembatalan angka (catastrophic cancellation).</p>
+  <p>Tidak mencakup bentuk kanonis multi-input multi-output (MIMO) lanjut.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Fondasi dari seluruh penyelesaian persamaan keadaan di Bab 6. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
+  <p>Melanjutkan hasil Bab 1.D (<em>Bentuk kanonis terkendali (controllable canonical form)</em>) dan memasok landasan bagi Bab 1.F (<em>Transformasi keserupaan (similarity transformation) dan bentuk diagonal</em>). Rujukan: [S1] Bab 9.2; [S6] Bab 2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Mengira e^(A+B)t selalu sama dengan e^(At) e^(Bt), padahal hanya berlaku jika A dan B saling komutatif (AB = BA).</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Metode Transformasi Laplace untuk Menghitung Φ(t)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan invers Laplace dari matriks resolvent (sI - A)^(-1).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan Φ(t) analitik untuk sistem orde-2 dan orde-3 menggunakan Laplace.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Transformasi x(t) → X(s) = (sI - A)^(-1) x(0).</li>
-    <li>Langkah invers (sI - A)^(-1) melalui kofaktor dan determinan.</li>
-    <li>Pecahan parsial untuk setiap entri matriks.</li>
-    <li>Pemeriksaan cepat hasil di t = 0 harus sama dengan I.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Φ(t) = L^(-1){(sI - A)^(-1)}.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) bentuk sI - A; (2) hitung det(sI - A) dan adj(sI - A); (3) uraikan pecahan parsial per entri; (4) terapkan invers Laplace; (5) verifikasi Φ(0) = I dan Φ'(0) = A.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]]. (sI - A)^(-1) = (1/((s+1)(s+2))) [[s+3, 1], [-2, s]]. Entri (1,1): (s+3)/((s+1)(s+2)) = 2/(s+1) - 1/(s+2) → 2e^(-t) - e^(-2t). Di t = 0 bernilai 1. Latihan: selesaikan 3 entri sisanya dan verifikasi Φ'(0) = A.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cocok untuk perhitungan analitik orde kecil (n ≤ 3).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memanfaatkan identitas resolvent Bab 1D; menyiapkan penyelesaian paksa Bab 6A. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mentranspos matriks kofaktor saat membentuk adjugate sehingga entri (1,2) dan (2,1) tertukar.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Perhitungan Φ(t) Melalui Diagonalisasi dan Blok Jordan</h3></summary>
-
-  <p><strong>Catatan:</strong> Memanfaatkan bentuk sederhana Bab 4 untuk memperoleh ekspresi tertutup e^(At).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung e^(At) = P e^(Λt) P^(-1) dan bentuk eksponensial blok Jordan 2×2.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Eksponensial matriks diagonal: e^(Λt) = diag(e^(λ_1 t), ..., e^(λ_n t)).</li>
-    <li>Eksponensial blok Jordan 2×2: e^(λt) [[1, t], [0, 1]].</li>
-    <li>Transformasi balik: Φ(t) = P e^(Jt) P^(-1).</li>
-    <li>Makna fisik masing-masing mode dalam matriks transisi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>J = [[λ, 1], [0, λ]] ⇒ e^(Jt) = [[e^(λt), t e^(λt)], [0, e^(λt)]].</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) hitung P dan J (atau Λ); (2) bentuk e^(Jt); (3) kalikan P e^(Jt) P^(-1); (4) cek Φ(0) = I.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]], P = [[1, 1], [-1, -2]], P^(-1) = [[2, 1], [-1, -1]], Λ = diag(-1, -2). Entri (1,1) dari P diag(e^(-t), e^(-2t)) P^(-1) = 2e^(-t) - e^(-2t), identik dengan Bab 5B! Latihan: hitung e^(Jt) untuk J = [[-1, 1, 0], [0, -1, 1], [0, 0, -1]].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Memerlukan perhitungan eigenvector yang akurat; rentan bila matriks hampir defective.</p>
-  <h4>Keterkaitan</h4>
-  <p>Aplikasi langsung dari Bab 4B dan Bab 4D. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 2; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan P^(-1) e^(Λt) P (urutan invers terbalik) sehingga menghasilkan hasil salah.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Teorema Cayley-Hamilton untuk Eksponensial Matriks</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung e^(At) sebagai polinomial berderajat ≤ n - 1 dalam matriks A tanpa inversi P.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan koefisien α_0(t), ..., α_(n-1)(t) dengan mencocokkan nilai eigen pada fungsi e^(λt).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pernyataan teorema: Δ(A) = 0.</li>
-    <li>Reduksi deret tak hingga e^(At) menjadi ∑_(k=0)^(n-1) α_k(t) A^k.</li>
-    <li>Sistem persamaan linear untuk nilai eigen berbeda.</li>
-    <li>Penggunaan turunan terhadap λ untuk nilai eigen berulang.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>e^(λ_i t) = α_0(t) + α_1(t) λ_i + ... + α_(n-1)(t) λ_i^(n-1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk n = 2 dengan λ_1 ≠ λ_2: selesaikan 2 persamaan e^(λ_1 t) = α_0 + α_1 λ_1 dan e^(λ_2 t) = α_0 + α_1 λ_2, lalu hitung Φ(t) = α_0(t) I + α_1(t) A.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: λ_1 = -1, λ_2 = -2. α_1 = (e^(-t) - e^(-2t))/(-1 - (-2)) = e^(-t) - e^(-2t), α_0 = 2e^(-t) - e^(-2t). Untuk A = [[0, 1], [-2, -3]], entri (1,2) langsung = α_1(t) = e^(-t) - e^(-2t). Latihan: terapkan untuk λ_1 = λ_2 = -2 menggunakan turunan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kurang efisien untuk perhitungan numerik orde besar dibanding algoritma Padé scaling-and-squaring.</p>
-  <h4>Keterkaitan</h4>
-  <p>Alternatif aljabar murni yang bebas dari pencarian eigenvector. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan persamaan turunan saat terdapat nilai eigen berulang sehingga sistem persamaan kekurangan baris.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Sifat Aljabar dan Komputasi Numerik Φ(t)</h3></summary>
-
-  <p><strong>Catatan:</strong> Merangkum identitas fundamental Φ(t) dan catatan algoritma numerik modern.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memakai sifat semigroup, inversi balik waktu, dan mengetahui alasan penggunaan metode Padé scaling-and-squaring.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sifat identitas Φ(0) = I dan komutatifitas A Φ(t) = Φ(t) A.</li>
-    <li>Sifat semigroup Φ(t_1 + t_2) = Φ(t_1) Φ(t_2).</li>
-    <li>Sifat keterbalikan Φ^(-1)(t) = Φ(-t) (selalu tak-singular!).</li>
-    <li>Catatan numerik: metode Padé + scaling-and-squaring pada MATLAB/SciPy expm.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>det(Φ(t)) = e^(trace(A) · t) &gt; 0 untuk semua t ∈ R.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji kewajaran hasil komputasi: verifikasi det(Φ(t)) = e^(trace(A)t) dan Φ(t) Φ(-t) = I.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk A = [[0, 1], [-2, -3]], trace(A) = -3, sehingga det(Φ(t)) wajib sama dengan e^(-3t) untuk setiap t. Pada t = 1 s, det(Φ(1)) = e^(-3) ≈ 0,04979. Latihan: periksa determinan dari matriks Φ(t) hasil Bab 5B.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan detail orde aproksimasi Padé (Moler &amp; Van Loan).</p>
-  <h4>Keterkaitan</h4>
-  <p>Penutup Bab 5 sebelum komputasi diskritisasi ZOH di Bab 6D. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira matriks transisi Φ(t) bisa menjadi singular jika A singular (seperti A = [[0, 1], [0, 0]]). Padahal e^(0) = I selalu invertible.</p>
-  </details>
+  <p>Menukar urutan baris dan kolom saat mentranspos matriks <em>A<sub>c</sub></em> sehingga koefisien <em>a<sub>0</sub></em> berpindah ke posisi yang salah.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Penyelesaian Persamaan Keadaan Kontinu dan Diskrit (ZOH)</h2></summary>
+<summary><h3>F. Transformasi keserupaan (similarity transformation) dan bentuk diagonal</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini menurunkan solusi lengkap (respons bebas + respons paksa) pada waktu kontinu, mengonversi model kontinu ke waktu diskrit dengan Zero-Order Hold (ZOH), serta menganalisis respons konvolusi.</p>
-
-  <details>
-  <summary><h3>A. Solusi Lengkap Persamaan Keadaan Kontinu</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggabungkan zero-input response dan zero-state response dalam satu integral konvolusi.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung x(t) dan y(t) untuk input tangga (step) atau impuls pada sistem LTI orde-2.</p>
+  <p>Memanfaatkan perubahan basis <em>x = Pz</em> untuk menyederhanakan matriks <em>A</em> menjadi diagonal atau Jordan sambil mempertahankan kutub sistem.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Suku respons bebas: Φ(t - t_0) x(t_0).</li>
-    <li>Suku respons paksa (integral Duhamel/konvolusi): ∫ Φ(t - τ) B u(τ) dτ.</li>
-    <li>Respons keluaran: y(t) = C x(t) + D u(t).</li>
-    <li>Prinsip superposisi linear untuk memisahkan efek kondisi awal dan input.</li>
+    <li>Matriks transformasi tak singular <em>P</em></li>
+    <li>Invariansi nilai eigen, fungsi alih, dan sifat keterkendalian</li>
+    <li>Dekomposisi modal menggunakan vektor eigen</li>
+    <li>Kasus nilai eigen kembar dan blok Jordan</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>x(t) = e^(A(t-t_0)) x(t_0) + ∫_(t_0)^t e^(A(t-τ)) B u(τ) dτ.</p>
+  <p><em>P</em> ∈ ℝ<sup><em>n×n</em></sup> (<em>det(P) ≠ 0</em>) = matriks transformasi; <em>Ã = P<sup>-1</sup>AP</em>; <em>B̃ = P<sup>-1</sup>B</em>; <em>C̃ = CP</em>.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk u(t) = u_0 konstan (step) dan A invertible, integral tertutup menjadi: ∫_0^t e^(A(t-τ)) dτ B u_0 = A^(-1)(e^(At) - I) B u_0.</p>
+  <p>1. Hitung nilai eigen dan vektor eigen <em>A</em>. 2. Susun vektor eigen sebagai kolom matriks <em>P</em>. 3. Pastikan <em>det(P) ≠ 0</em> lalu hitung <em>(Ã, B̃, C̃)</em>.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: skalar x' = -2x + 4u, x(0) = 1, u(t) = 1 (step). Solusi: x(t) = e^(-2t)·1 + (-1/2)(e^(-2t) - 1)·4 = 2 - e^(-2t). Di t = 0: x = 1; t → ∞: x = 2. Latihan: selesaikan untuk x' = -2x + 4u dengan input u(t) = e^(-t).</p>
+  <p><strong>Contoh:</strong> Dengan <em>A = [[0, 1], [-2, -3]]</em>, vektor eigen untuk λ = -1 dan -2 membentuk <em>P = [[1, 1], [-1, -2]]</em>, menghasilkan <em>Ã = diag(-1, -2)</em>. <strong>Latihan:</strong> Apakah fungsi alih <em>G(s)</em> berubah akibat transformasi <em>P</em>? <em>Jawaban:</em> Tidak berubah (invarian).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada matriks A, B, C, D tak-ubah waktu (LTI).</p>
+  <p>Tidak membahas teknik kondisioning numerik untuk matriks nyaris defektif.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Memakai Φ(t) Bab 5 secara langsung; dipakai untuk mendiskretkan plant di Bab 6D. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 4.</p>
+  <p>Melanjutkan hasil Bab 1.E (<em>Bentuk kanonis teramati (observable canonical form)</em>) dan memasok landasan bagi Bab 2.A (<em>Sifat fundamental matriks transisi keadaan e^(At)</em>). Rujukan: [S5] Bab 3; [S7] Bab 6.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus A^(-1)(e^(At) - I) pada sistem ber-integrator murni ketika det(A) = 0.</p>
-  </details>
+  <p>Menggunakan rumus <em>PAP<sup>-1</sup></em> terbalik dengan <em>P<sup>-1</sup>AP</em> saat menerapkan substitusi <em>x = Pz</em>.</p>
 
-  <details>
-  <summary><h3>B. Respons Impuls dan Respons Undak (Step Response) dalam Ruang Keadaan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghubungkan integral konvolusi dengan matriks respons impuls h(t) = C e^(At) B + D δ(t).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengekstrak matriks penguatan DC (steady-state gain) dan respons transien dari (A, B, C, D).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi h(t) = C e^(At) B untuk t &gt; 0.</li>
-    <li>Penguatan DC untuk sistem stabil: G(0) = -C A^(-1) B + D.</li>
-    <li>Evaluasi nilai awal y(0^+) = C x(0) + D u(0^+) dan nilai akhir y(∞).</li>
-    <li>Identifikasi overshoot dan settling time dari lokasi eigenvalue dominan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>G_dc = lim_(t→∞) y_step(t) = D - C A^(-1) B (bila Re(λ(A)) &lt; 0).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) pastikan seluruh Re(λ(A)) &lt; 0; (2) hitung A^(-1) B; (3) kalikan -C A^(-1) B + D.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]], B = [[0], [1]], C = [1, 0], D = 0. A^(-1) = (1/2)[[-3, -1], [2, 0]]. A^(-1)B = [-0,5, 0]^T. G_dc = -[1, 0][-0,5, 0]^T = 0,5 (sesuai G(0) = 1/2). Latihan: hitung G_dc jika C = [4, 2].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus G_dc tidak berlaku jika A memiliki eigenvalue di sumbu imajiner atau RHP.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar penghitungan prefilter N untuk tracking reference di Bab 14A. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa tanda minus pada rumus -C A^(-1) B sehingga arah steady-state terbalik.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Representasi Ruang Keadaan Waktu Diskrit</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyajikan persamaan beda (difference equation) x[k+1] = A_d x[k] + B_d u[k].</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung lintasan keadaan x[k] secara rekursif dan menggunakan bentuk tertutup A_d^k.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi cuplik t = k T_s dengan periode sampling T_s.</li>
-    <li>Solusi rekursif: x[k] = A_d^k x[0] + ∑_(j=0)^(k-1) A_d^(k-1-j) B_d u[j].</li>
-    <li>Syarat kestabilan diskrit: seluruh |λ_i(A_d)| &lt; 1 (di dalam lingkaran satuan).</li>
-    <li>Fungsi alih pulsa G(z) = C(zI - A_d)^(-1) B_d + D.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>A_d ∈ R^(n×n), B_d ∈ R^(n×m), indeks k = 0, 1, 2, ...</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Iterasi maju satu langkah: x[k+1] = A_d x[k] + B_d u[k], y[k] = C x[k] + D u[k].</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A_d = [[0,5, 0], [0, 0,8]], B_d = [[1], [1]], x[0] = [0, 0]^T, u = [1, 0, 0, ...]. Diperoleh x[1] = [1, 1]^T, x[2] = [0,5, 0,8]^T, x[3] = [0,25, 0,64]^T. Latihan: cek apakah sistem stabil secara asimtotik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas quantization error dan limit cycle aritmetika titik-tetap.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyarat untuk memahami diskretisasi ZOH Bab 6D dan dampak sampling terhadap controllability (Bab 8D). Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 4; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan syarat kestabilan kontinu Re(λ) &lt; 0 pada matriks diskrit A_d alih-alih syarat lingkaran satuan |λ| &lt; 1.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Diskretisasi Zero-Order Hold (ZOH) Tepat</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan pasangan (A_d, B_d) eksak untuk plant kontinu yang dikendalikan mikrokontroler/DAC.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung A_d = e^(A T_s) dan B_d = ∫_0^(T_s) e^(Aτ) dτ · B secara tepat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Asumsi input u(t) = u[k] konstan pada k T_s ≤ t &lt; (k+1) T_s.</li>
-    <li>Rumus blok eksponensial Van Loan (berguna meski A singular!).</li>
-    <li>Hubungan nilai eigen λ_d = e^(λ_c T_s).</li>
-    <li>Perbedaan dengan aproksimasi Euler maju I + A T_s.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>A_d = e^(A T_s); B_d = (∫_0^(T_s) e^(Aτ) dτ) B; matriks blok M = [[A, B], [0, 0]].</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus Van Loan: hitung e^(M T_s) = [[A_d, B_d], [0, I]]. Keunggulan: bekerja mulus bahkan saat A singular (seperti integrator ganda).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integrator ganda A = [[0, 1], [0, 0]], B = [[0], [1]], T_s = 0,1 s. A_d = [[1, 0,1], [0, 1]]. B_d = ∫_0^(0,1) [τ, 1]^T dτ = [0,005, 0,1]^T. Bandingkan dengan Euler maju yang memberi B_d = [0, 0,1]^T (kehilangan suku posisi!). Latihan: hitung untuk T_s = 0,2 s.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas First-Order Hold maupun tunda komputasi fraksional (fractional delay).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dipakai untuk menganalisis hilangnya controllability akibat sampling di Bab 8D. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan B_d = B·T_s pada T_s yang besar sehingga akurasi model diskrit meleset jauh dari plant nyata.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Respons Energi Terbatas dan Intuisi Pengarah Keadaan (Steering)</h3></summary>
-
-  <p><strong>Catatan:</strong> Membangun intuisi bagaimana input u(t) menggerakkan x(0) menuju x_f dalam waktu t_f.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memformulasikan masalah steering waktu diskrit sebagai sistem persamaan linear.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penulisan x[N] - A_d^N x[0] = [B_d, A_d B_d, ..., A_d^(N-1) B_d] · U.</li>
-    <li>Hubungan langsung antara keterpecahan persamaan steering dan rank matriks controllability.</li>
-    <li>Konsep input deadbeat pada sistem diskrit untuk N = n.</li>
-    <li>Pengantar intuisi energi minimum (penjelasan konseptual tanpa LQR penuh).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Vektor urutan input U = [u[N-1]^T, ..., u[0]^T]^T ∈ R^(Nm).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) tetapkan target x[N] = 0; (2) susun C_o,d U = -A_d^N x[0]; (3) selesaikan U jika rank(C_o,d) = n.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk integrator ganda diskrit T_s = 1 s: A_d = [[1, 1], [0, 1]], B_d = [0,5, 1]^T. C_o,d = [[0,5, 1,5], [1, 1]] (det = -1 ≠ 0). Untuk x[0] = [1, 0]^T menuju [0, 0]^T dalam 2 langkah, selesaikan C_o,d [u[1], u[0]]^T = [-1, 0]^T → u[0] = -1, u[1] = +1. Latihan: verifikasi x[1] dan x[2].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Optimasi energi J = ∫ u^T u dt secara umum masuk wilayah kendali optimal (Buku 78).</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan langsung menuju definisi formal controllability di Bab 7. Sumber: Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira jika sistem butuh 2 langkah untuk steering di orde-2, sembarang input acak pasti menghentikan posisi dan kecepatan bersamaan.</p>
-  </details>
+</details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Konsep Controllability dan Kriteria Rank Kalman</h2></summary>
+<summary><h2>Bab 2: Matriks Transisi Keadaan dan Solusi Persamaan Keadaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini memformalkan definisi controllability/reachability, menurunkan kriteria rank Kalman, menafsirkan ruang jangkau (controllable subspace), serta memetakan keterbatasan numeriknya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas solusi eksak respons bebas maupun respons paksa sistem LTI melalui matriks eksponensial <em>e<sup>At</sup></em>.</p>
 
-  <details>
-  <summary><h3>A. Definisi Formal Controllability dan Reachability</h3></summary>
+<details>
+<summary><h3>A. Sifat fundamental matriks transisi keadaan e^(At)</h3></summary>
 
-  <p><strong>Catatan:</strong> Membedakan konsep membawa keadaan ke nol (controllability) dan mencapai keadaan target dari nol (reachability).</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyatakan definisi formal keduanya dan memahami kapan keduanya ekuivalen.</p>
+  <p>Menguraikan enam sifat aljabar utama matriks eksponensial yang mengatur evolusi vektor keadaan dari waktu ke waktu.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi controllability: ∃ u(t) pada [0, t_1] sehingga x(0) → x(t_1) = 0.</li>
-    <li>Definisi reachability: ∃ u(t) pada [0, t_1] sehingga x(0) = 0 → x(t_1) = x_f.</li>
-    <li>Pada sistem kontinu LTI, controllability ≡ reachability karena e^(At) selalu invertible.</li>
-    <li>Pada sistem diskrit LTI, A_d singular dapat membuat sistem controllable tetapi tidak reachable.</li>
+    <li>Definisi deret pangkat matriks</li>
+    <li>Sifat identitas <em>Φ(0) = I</em></li>
+    <li>Sifat semigrup <em>Φ(t<sub>1</sub> + t<sub>2</sub>) = Φ(t<sub>1</sub>)Φ(t<sub>2</sub>)</em></li>
+    <li>Invers eksak <em>Φ(t)<sup>-1</sup> = Φ(-t)</em></li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Himpunan reachable R(t_1) = { ∫_0^(t_1) e^(A(t_1-τ)) B u(τ) dτ }.</p>
+  <p><em>Φ(t) = e<sup>At</sup></em> = matriks transisi keadaan; <em>I</em> = matriks identitas ukuran <em>n × n</em>.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji pembeda diskrit: periksa apakah det(A_d) = 0. Jika A_d nilpoten, semua keadaan menuju 0 secara alami (controllable to 0), meski sebagian arah tak dapat dicapai dari 0.</p>
+  <p>1. Cek syarat komutatif <em>AB = BA</em> sebelum memecah eksponensial. 2. Gunakan sifat <em>Φ(t) = e<sup>At</sup></em> hanya untuk sistem LTI.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sistem diskrit A_d = [[0, 0], [0, 0,5]], B_d = [[0], [1]]. Dari x[0] = [1, 0]^T, dalam 1 langkah x_1[1] = 0 tanpa input (controllable ke 0), tetapi mustahil mencapai x_1 = 1 dari [0, 0]^T (tidak reachable!). Latihan: cek rank([B_d, A_d B_d]).</p>
+  <p><strong>Contoh:</strong> Pada <em>A = [[0, 1], [-2, -3]]</em>, evaluasi pada <em>t</em> = 0,5 s memberi <em>Φ(0,5) = [[0,8452, 0,2387], [-0,4773, 0,1292]]</em>. <strong>Latihan:</strong> Hitung <em>Φ(0)</em> untuk sistem orde-3. <em>Jawaban:</em> Matriks identitas <em>I<sub>3</sub></em>.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas controllability sistem linear berubah-waktu (LTV).</p>
+  <p>Khusus untuk matriks keadaan konstan (LTI).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Berangkat dari intuisi steering Bab 6E; menjadi fondasi Bab 7B. Sumber: Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
+  <p>Melanjutkan hasil Bab 1.F (<em>Transformasi keserupaan (similarity transformation) dan bentuk diagonal</em>) dan memasok landasan bagi Bab 2.B (<em>Perhitungan e^(At) dengan transformasi Laplace</em>). Rujukan: [S1] Bab 9.4; [S5] Bab 4.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan begitu saja controllability dan reachability pada sistem diskrit yang memiliki eigenvalue nol.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Penurunan Kriteria Rank Matriks Controllability Kalman</h3></summary>
-
-  <p><strong>Catatan:</strong> Membuktikan syarat perlu dan cukup rank([B, AB, ..., A^(n-1)B]) = n dengan Cayley-Hamilton.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun matriks C_o ∈ R^(n×nm) dan menyimpulkan keterkendalian penuh.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Matriks controllability C_o = [B, AB, ..., A^(n-1)B].</li>
-    <li>Mengapa pangkat A^n ke atas tidak menambah dimensi ruang kolom (Teorema Cayley-Hamilton).</li>
-    <li>Syarat perlu dan cukup: rank(C_o) = n.</li>
-    <li>Perbedaan bentuk persegi (SISO: det ≠ 0) vs persegi panjang (MIMO: rank baris penuh).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>C_o ∈ R^(n×nm); controllable subspace R = Im(C_o) ⊆ R^n.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) hitung B, AB, ..., A^(n-1)B; (2) gabungkan secara horizontal; (3) hitung rank melalui eliminasi Gauss atau SVD; (4) jika rank = n, sistem terkendali penuh.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: motor DC yang disederhanakan A = [[-1, 1], [0, -2]], B = [[0], [1]]. AB = [[1], [-2]]. C_o = [[0, 1], [1, -2]]. det(C_o) = -1 ≠ 0 → rank = 2 (terkendali penuh). Latihan: uji A = [[-1, 0], [0, -2]], B = [[1], [0]].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup kendala batas saturasi aktuator |u(t)| ≤ u_max.</p>
-  <h4>Keterkaitan</h4>
-  <p>Berlandaskan Cayley-Hamilton (Bab 5D); paralel dengan kriteria observabilitas Bab 9B. Sumber: Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Berhenti menghitung hanya sampai AB untuk sistem orde-3 (seharusnya sampai A^2 B).</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Makna Fisik Subruang Terkendali dan Tak Terkendali</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan arti geometris ketika rank(C_o) = r &lt; n pada mekanisme nyata.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan antara keterkendalian penuh (controllable) dan keterstabilan (stabilizable).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Dimensi r = rank(C_o) menyatakan banyaknya arah keadaan yang dapat dipengaruhi aktuator.</li>
-    <li>Mode di luar Im(C_o) berevolusi bebas tanpa terpengaruh u(t).</li>
-    <li>Definisi stabilizability: semua mode tak terkendali sudah stabil (Re(λ) &lt; 0).</li>
-    <li>Kasus praktis: pendulum ganda simetris atau tangki paralel identik.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>r = dim(Im(C_o)) &lt; n; n - r adalah jumlah mode tak terkendali.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) jika rank(C_o) &lt; n, bentuk basis ortonormal Im(C_o); (2) periksa eigenvalue mode sisanya; (3) jika seluruhnya di LHP, sistem tetap stabilizable (masih boleh dipakai regulator!).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua tangki paralel identik dengan satu pompa pengisi yang terbagi simetris: A = [[-1, 0], [0, -1]], B = [[1], [1]]. C_o = [[1, -1], [1, -1]] (rank 1 &lt; 2). Selisih ketinggian x_1 - x_2 tidak terkendali, tetapi mode tersebut meluruh e^(-t) sehingga sistem STABILIZABLE. Latihan: ubah menjadi dua integrator murni dan nilai ulang stabilizability.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Belum membahas dekomposisi blok formal 4 subruang (Bab 10).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar penting untuk memilih aktuator dan memahami batas pole placement Bab 11. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung membuang desain kendali saat rank(C_o) &lt; n tanpa memeriksa apakah mode tak terkendali sudah stabil secara alami.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Peringatan Numerik: Biner vs Derajat Keterkendalian</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan kelemahan kriteria rank Kalman murni pada komputasi floating-point.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi rasio singular value matriks C_o untuk menilai seberapa 'mahal' energi mengendalikan suatu mode.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rank adalah sifat ya/tidak, bukan ukuran kemudahan kontrol.</li>
-    <li>Kasus nearly uncontrollable: det(C_o) ≈ 10^(-6) membutuhkan usaha kontrol sangat besar.</li>
-    <li>Penggunaan Singular Value Decomposition (SVD) dan rasio σ_min / σ_max.</li>
-    <li>Bahaya mengandalkan rank(C_o) tanpa toleransi numerik.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Angka kondisi κ(C_o) = σ_max(C_o) / σ_min(C_o).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji: (1) hitung singular values σ_1 ≥ ... ≥ σ_n dari C_o; (2) periksa σ_n/σ_1. Jika sangat kecil (&lt; 10^(-4)), periksa ulang penempatan aktuator atau normalisasi skala.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika B = [1, 0,001]^T pada A = diag(-1, -2), secara aljabar rank = 2 (terkendali), tetapi energi yang diperlukan untuk menggerakkan mode x_2 berlipat 10^6 kali lipat dibanding x_1. Latihan: hitung det(C_o) untuk sistem tersebut.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas indeks controllability energi penuh berbasis Gramian sampai Bab 8B.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan diagnostik skala Bab 2E; mengantar langsung ke Bab 8B (Gramian). Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap dua sistem dengan rank = n memiliki kinerja usaha kontrol yang sama mudahnya.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Controllability Keluaran (Output Controllability)</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedakan tujuan mengendalikan seluruh vektor state x vs hanya mengendalikan keluaran y.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung matriks controllability keluaran dan menyimpulkan keterkendalian y.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi: ∃ u(t) agar y(t_1) = y_f untuk sembarang target y_f.</li>
-    <li>Matriks C_out = [CB, CAB, ..., CA^(n-1)B, D].</li>
-    <li>Output controllability bisa terpenuhi meskipun state controllability gagal.</li>
-    <li>Peran matriks umpan-maju D pada keterkendalian keluaran.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>C_out ∈ R^(p×(n+1)m); syarat perlu dan cukup: rank(C_out) = p.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: bentuk [C·C_o, D] dan periksa apakah rank barisnya sama dengan jumlah keluaran p.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = diag(-1, -2), B = [1, 0]^T, C = [1, 0], D = 0. State tidak terkendali (rank C_o = 1 &lt; 2), tetapi keluaran y = x_1 sepenuhnya terkendali karena C_out = [1, -1, 0] memiliki rank 1 = p. Latihan: uji jika C = [0, 1].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengendalikan y saja tidak menjamin kestabilan internal state yang tak teramati.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terkait langsung dengan desain servo/tracking pada Bab 14. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyangka state controllability gagal otomatis membuat output tidak bisa dikendalikan sama sekali.</p>
-  </details>
+  <p>Mengasumsikan <em>e<sup>(A+B)t</sup> = e<sup>At</sup> e<sup>Bt</sup></em> berlaku umum padahal hanya benar jika <em>AB = BA</em>.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Uji PBH, Gramian Controllability, dan Pengaruh Sampling</h2></summary>
+<summary><h3>B. Perhitungan e^(At) dengan transformasi Laplace</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini melengkapi kriteria Kalman dengan uji spektral Popov-Belevitch-Hautus (PBH), Gramian energi controllability untuk kontrol energi minimum, serta syarat agar sampling tidak merusak controllability.</p>
-
-  <details>
-  <summary><h3>A. Uji PBH (Popov-Belevitch-Hautus) untuk Controllability</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguji setiap eigenvalue secara terpisah menggunakan matriks [λI - A, B].</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menemukan tepat mode eigenvalue mana yang tak terkendali menggunakan uji PBH.</p>
+  <p>Menghitung <em>e<sup>At</sup></em> secara sistematis dengan mengambil invers Laplace dari matriks resolven <em>(sI - A)<sup>-1</sup></em>.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Syarat PBH: sistem terkendali iff rank([λI - A, B]) = n untuk semua λ ∈ eig(A).</li>
-    <li>Bentuk ekuivalen eigenvector kiri: w^T A = λ w^T dan w^T B = 0 ⇒ tak terkendali.</li>
-    <li>Keunggulan utama: mengidentifikasi tepat mode mana yang stabilizable atau tidak.</li>
-    <li>Keandalan numerik PBH lebih baik daripada pangkat matriks C_o.</li>
+    <li>Pembentukan matriks resolven <em>(sI - A)</em></li>
+    <li>Invers matriks dan pecahan parsial tiap elemen</li>
+    <li>Verifikasi batas awal <em>t → 0<sup>+</sup></em></li>
+    <li>Pemeriksaan turunan <em>dΦ/dt = AΦ(t)</em></li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Matriks PBH H(λ) = [λI - A, B] ∈ C^(n×(n+m)).</p>
+  <p><em>(sI - A)<sup>-1</sup></em> = matriks resolven; <em>L<sup>-1</sup>{·}</em> = transformasi Laplace invers.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) cari seluruh eigenvalue A; (2) substitusikan masing-masing λ_i ke [λ_i I - A, B]; (3) periksa apakah rank = n; (4) mode gagal adalah mode tak terkendali.</p>
+  <p>1. Bentuk <em>sI - A</em>. 2. Hitung invers <em>adj(sI-A)/det(sI-A)</em>. 3. Ambil Laplace invers elemen per elemen dan uji <em>Φ(0) = I</em>.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[-1, 0], [0, 2]], B = [[1], [0]]. Untuk λ = -1: [[0, 0, 1], [0, -3, 0]] → rank 2 (terkendali). Untuk λ = 2: [[3, 0, 1], [0, 0, 0]] → rank 1 &lt; 2 (mode tak stabil λ = 2 tak terkendali ⇒ tidak stabilizable!). Latihan: ubah B menjadi [1, 1]^T dan uji ulang.</p>
+  <p><strong>Contoh:</strong> Untuk <em>A = [[0, 1], [-2, -3]]</em>, determinan <em>det(sI - A) = (s+1)(s+2)</em> dan elemen (1,1) adalah <em>2e<sup>-t</sup> - e<sup>-2t</sup></em> = 0,8452 saat <em>t</em> = 0,5 s. <strong>Latihan:</strong> Sebutkan nilai <em>Φ<sub>11</sub>(t)</em> saat <em>t</em> = 0. <em>Jawaban:</em> 2(1) - 1 = 1.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Hanya membutuhkan pengecekan pada λ ∈ eig(A), bukan seluruh bidang kompleks.</p>
+  <p>Praktis secara manual untuk sistem hingga orde-3.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Lebih informatif dibanding Kalman Bab 7B; mengantar ke uji stabilizability. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7.</p>
+  <p>Melanjutkan hasil Bab 2.A (<em>Sifat fundamental matriks transisi keadaan e^(At)</em>) dan memasok landasan bagi Bab 2.C (<em>Metode Cayley–Hamilton untuk menghitung fungsi matriks</em>). Rujukan: [S1] Bab 9.4; [S3] Bab 4.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Memasukkan nilai λ sembarangan (bukan eigenvalue A) dan mengira rank = n membuktikan sistem terkendali.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Gramian Controllability dan Energi Kontrol Minimum</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengukur kemudahan mengendalikan arah state tertentu menggunakan energi ∫ ||u(t)||^2 dt.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung Gramian W_c pada orde kecil dan memahami rumus energi kontrol minimum u*(t).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi W_c(t_1) = ∫_0^(t_1) e^(Aτ) B B^T e^(A^T τ) dτ.</li>
-    <li>Sifat simetris positif semidefinit; terkendali iff W_c &gt; 0.</li>
-    <li>Untuk sistem stabil, Gramian tak-hingga memenuhi persamaan Lyapunov A W_c + W_c A^T + B B^T = 0.</li>
-    <li>Energi minimum: E_min = x_f^T W_c^(-1) x_f.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>W_c ∈ R^(n×n); energi sinyal E = ∫_0^(t_1) u(t)^T u(t) dt.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah skalar/diagonal: selesaikan persamaan Lyapunov A W_c + W_c A^T = -B B^T untuk mendapatkan W_c tanpa menghitung integral secara eksplisit.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sistem skalar x' = -a x + b u (a &gt; 0). Lyapunov memberi -2a W_c = -b^2 ⇒ W_c = b^2/(2a). Energi minimum untuk mencapai x_f dari 0 adalah E_min = (2a/b^2) x_f^2. Makin cepat meluruh (a besar) atau makin lemah aktuator (b kecil), makin besar energi yang diperlukan! Latihan: hitung W_c untuk A = diag(-1, -4), B = [1, 1]^T.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan optimasi LQR umum (Buku 78).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjawab keterbatasan uji biner Kalman di Bab 7D dengan ukuran energi kuantitatif. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan persamaan Lyapunov A W_c + W_c A^T + B B^T = 0 untuk sistem yang memiliki eigenvalue di RHP atau sumbu imajiner.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Keterkendalian Akibat Pembatalan Pole-Zero pada Sistem SISO</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghubungkan sudut pandang domain waktu (rank Kalman) dengan domain frekuensi (coprime).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mendeteksi hilangnya controllability langsung dari akar bersama pembilang dan penyebut.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Jika (sI - A)^(-1)B memiliki faktor yang batal dengan polinomial karakteristik, mode tersebut tak terkendali.</li>
-    <li>Perbedaan antara pembatalan di aktuator (loss of controllability) dan di sensor (loss of observability).</li>
-    <li>Kasus praktis: dua subsistem terhubung seri dengan zero membatalkan pole.</li>
-    <li>Catatan keselamatan: pembatalan pada pole tak stabil sangat berbahaya.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Polinomial N(s) dan D(s) coprime jika tidak memiliki akar bersama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji cepat SISO: periksa faktorisasi G(s) untuk melihat apakah ada akar sama pada sisi masukan dan sistem dinamika.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sistem massa-pegas berpasangan bila gaya bekerja tepat di titik simpul (node) suatu mode getar; mode tersebut tidak tereksitasi sehingga secara aljabar terjadi pembatalan pole-zero dan rank C_o turun. Latihan: kaitkan contoh ini dengan uji PBH Bab 8A.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas coprime factorization matriks MIMO.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup lingkaran hubungan antara Bab 1D, Bab 3E, dan Bab 7B. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9; Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap setiap pembatalan pole-zero berasal dari kegagalan aktuator padahal bisa juga dari penempatan sensor.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Hilangnya Controllability Akibat Sampling (Teorema Kalman-Ho-Narendra)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan fenomena patologis ketika sistem kontinu terkendali menjadi tak terkendali setelah diskretisasi ZOH.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung periode sampling kritis T_s yang membuat dua eigenvalue kompleks konjugat berimpit di bidang-z.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Syarat cukup agar sampling mempertahankan controllability: tidak ada dua eigenvalue berbeda dengan Re(λ_i) = Re(λ_j) dan Im(λ_i - λ_j) = 2πk / T_s (k ≠ 0).</li>
-    <li>Makna fisik: sistem berosilasi tepat kelipatan integer siklus per periode cuplik (aliasing!).</li>
-    <li>Cara menghindarinya: pilih frekuensi sampling jauh di atas 2× frekuensi alami (aturan praktis ≥ 10×).</li>
-    <li>Catatan untuk sistem dengan eigenvalue real: sampling selalu mempertahankan controllability.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Frekuensi kritis T_s = 2π k / |ω_i - ω_j| dengan k = 1, 2, ...</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) hitung bagian imajiner seluruh eigen kompleks A; (2) untuk pasangan konjugat ±jω, hitung T_kritis = π / ω; (3) pastikan T_s ≠ T_kritis dan T_s ≪ T_kritis.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: osilator harmonis murni A = [[0, 1], [-1, 0]], B = [[0], [1]] memiliki eigen ±j (ω = 1 rad/s). Jika dipilih T_s = π s, maka A_d = -I dan B_d = [2, 0]^T. Matriks C_o,d = [[2, -2], [0, 0]] memiliki rank 1 &lt; 2 (HILANG controllability!). Latihan: cek rank C_o,d pada T_s = π/2 s.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi sampling seragam (uniform sampling) tanpa jitter.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan diskretisasi ZOH (Bab 6D) langsung dengan teori Kalman (Bab 7B). Sumber: Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih T_s secara sembarangan untuk sistem beresonansi tajam tanpa memeriksa kondisi aliasing eigenvalue.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Pelajaran Penempatan Aktuator pada Sistem Mekanis</h3></summary>
-
-  <p><strong>Catatan:</strong> Menerjemahkan hasil Bab 7–8 ke keputusan rekayasa pemilihan lokasi dan jumlah aktuator.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi dua kandidat posisi aktuator berdasarkan matriks C_o dan nilai singular minimum.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Aturan praktis: hindari menempatkan aktuator tepat di simpul getaran (mode shape = 0).</li>
-    <li>Pertimbangkan jumlah aktuator q ≥ multiplisitas geometris maksimum.</li>
-    <li>Evaluasi menggunakan σ_min(W_c) sebagai indikator efisiensi energi.</li>
-    <li>Trade-off biaya aktuator tambahan vs effort kontrol dan ketahanan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mode shape φ_k(x); torsi/gaya efektif b_k ∝ φ_k(x_act).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur desain: (1) petakan bentuk ragam mode dominan; (2) tempatkan aktuator di dekat antinode (amplitudo maksimum); (3) hitung σ_min(W_c) untuk membandingkan konfigurasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada balok lentur kantilever, aktuator piezoelektrik di pangkal (regangan maksimum) memberikan σ_min(W_c) jauh lebih besar daripada di ujung bebas (regangan mendekati nol). Latihan: bandingkan dua posisi gaya pada model 2-DOF.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada prinsip keterkendalian linear, bukan desain mekanis aktuator fisik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sintesis terapan Bab 7–8; menjadi pasangan desain penempatan sensor di Bab 18. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menambah satu aktuator baru secara sejajar dengan aktuator lama pada titik yang sama sehingga tidak memperluas ruang kolom B.</p>
-  </details>
+  <p>Lupa melakukan transpos matriks kofaktor saat menghitung adjoin untuk memperoleh invers <em>(sI - A)<sup>-1</sup></em>.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Konsep Observability, Constructibility, dan Uji Kalman</h2></summary>
+<summary><h3>C. Metode Cayley–Hamilton untuk menghitung fungsi matriks</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini menguraikan sisi dual dari controllability: kemampuan merekonstruksi keadaan internal dari rekaman keluaran y(t) menggunakan kriteria rank Kalman, uji PBH, dan Gramian observability.</p>
-
-  <details>
-  <summary><h3>A. Definisi Formal Observability dan Constructibility</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedakan kemampuan menentukan keadaan awal x(0) (observability) dan keadaan saat ini x(t_1) (constructibility).</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan keduanya secara formal serta syarat kapan keduanya ekuivalen.</p>
+  <p>Memanfaatkan teorema Cayley–Hamilton agar deret tak hingga <em>e<sup>At</sup></em> tereduksi menjadi polinomial matriks berderajat <em>n - 1</em>.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi observability: dari y(t) dan u(t) pada [0, t_1], x(0) dapat ditentukan secara unik.</li>
-    <li>Definisi constructibility: menentukan x(t_1) dari riwayat y(t) pada [0, t_1].</li>
-    <li>Ekuivalensi penuh pada sistem kontinu LTI karena Φ(t) selalu invertible.</li>
-    <li>Pembedaan pada sistem diskrit bila A_d memiliki eigenvalue nol.</li>
+    <li>Persamaan karakteristik <em>Δ(λ) = 0</em></li>
+    <li>Sisa pembagian <em>e<sup>λt</sup></em> terhadap <em>Δ(λ)</em></li>
+    <li>Penentuan koefisien <em>α<sub>0</sub>(t), ..., α<sub>n-1</sub>(t)</em></li>
+    <li>Modifikasi turunan untuk nilai eigen kembar</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan keluaran bebas: y_zi(t) = C e^(At) x(0).</p>
+  <p><em>Δ(λ) = det(λI - A)</em>; <em>α<sub>k</sub>(t)</em> = koefisien skalar fungsi waktu pada ekspansi <em>e<sup>At</sup> = Σ α<sub>k</sub>(t) A<sup>k</sup></em>.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk uji dasar: jika y_zi(t) ≡ 0 pada [0, t_1] selalu memaksa x(0) = 0, maka sistem sepenuhnya teramati.</p>
+  <p>1. Cari semua nilai eigen <em>A</em>. 2. Susun sistem persamaan linier untuk <em>α<sub>k</sub>(t)</em> dari <em>e<sup>λ<sub>i</sub>t</sup> = Σ α<sub>k</sub>(t) λ<sub>i</sub><sup>k</sup></em>. 3. Kalikan dengan pangkat matriks <em>A<sup>k</sup></em>.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pegas-massa tanpa redaman yang hanya diukur posisinya y = x_1. Karena x_2 = y', turunan pertama sinyal posisi sudah menentukan kecepatan secara unik → sistem teramati. Latihan: analisis jika sensor hanya mengukur kecepatan y = x_2 pada sistem massa-pegas tanpa pegas (m·y'' = u).</p>
+  <p><strong>Contoh:</strong> Untuk orde-2 (λ = -1, -2): <em>e<sup>At</sup> = α<sub>0</sub>(t)I + α<sub>1</sub>(t)A</em> dengan <em>α<sub>0</sub> = 2e<sup>-t</sup> - e<sup>-2t</sup></em> dan <em>α<sub>1</sub> = e<sup>-t</sup> - e<sup>-2t</sup></em>. <strong>Latihan:</strong> Evaluasi <em>α<sub>1</sub>(0,5)</em>. <em>Jawaban:</em> 0,6065 - 0,3679 = 0,2387.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Belum memperhitungkan keberadaan noise sensor yang mengganggu diferensiasi langsung.</p>
+  <p>Tidak mencakup implementasi algoritma Padé untuk komputasi numerik besar.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Dual langsung dari Bab 7A. Sumber: Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
+  <p>Melanjutkan hasil Bab 2.B (<em>Perhitungan e^(At) dengan transformasi Laplace</em>) dan memasok landasan bagi Bab 2.D (<em>Solusi respons input nol (zero-input) dan keadaan nol (zero-state)</em>). Rujukan: [S1] Bab 9.4; [S6] Bab 2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Mengira sistem yang hanya punya 1 sensor tidak mungkin teramati untuk state berdimensi n &gt; 1.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Kriteria Rank Matriks Observability Kalman</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan matriks O_b = [C; CA; ...; CA^(n-1)] dan uji rank = n.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun matriks O_b untuk sistem SISO maupun MIMO serta menghitung unobservable subspace.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Konstruksi vertikal O_b ∈ R^(pn×n).</li>
-    <li>Ruang tak teramati: null space Ker(O_b).</li>
-    <li>Syarat perlu dan cukup: rank(O_b) = n (setara det(O_b) ≠ 0 untuk SISO).</li>
-    <li>Konsep detectability: semua mode dalam Ker(O_b) stabil (Re(λ) &lt; 0).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>O_b = [C^T, A^T C^T, ..., (A^T)^(n-1) C^T]^T.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) hitung C, CA, ..., CA^(n-1); (2) tumpuk vertikal; (3) periksa rank kolom = n; (4) jika rank &lt; n, cari vektor v ∈ Ker(O_b) untuk memetakan mode tersembunyi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada motor DC A = [[-1, 1], [0, -2]], jika sensor hanya mengukur arus x_2 (C = [0, 1]), maka CA = [0, -2], sehingga O_b = [[0, 1], [0, -2]] (rank 1 &lt; 2: posisi/kecepatan x_1 tak teramati!). Jika C = [1, 0], maka CA = [-1, 1], O_b = [[1, 0], [-1, 1]] (det = 1, teramati penuh). Latihan: periksa detectability kasus C = [0, 1].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas observability sistem nonlinier (Lie derivatives).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dual dari Bab 7B; menjadi syarat wajib perancangan observer Bab 15. Sumber: Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyusun matriks observability secara horizontal [C, CA, ...] alih-alih vertikal sehingga dimensi salah.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Uji PBH untuk Observability dan Detectability</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan matriks [λI - A; C] untuk mengidentifikasi tepat mode eigenvalue yang tak teramati.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjalankan uji PBH observabilitas dan menyimpulkan sifat detectability.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Syarat PBH: sistem teramati iff rank([λI - A; C]) = n untuk semua λ ∈ eig(A).</li>
-    <li>Bentuk eigenvector kanan: A v = λ v dan C v = 0 ⇒ mode λ tak teramati.</li>
-    <li>Detectability: setiap eigenvalue yang gagal uji PBH memiliki Re(λ) &lt; 0.</li>
-    <li>Keuntungan: menghemat beban komputasi dan akurat secara numerik.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Matriks PBH observabilitas M(λ) = [λI - A; C] ∈ C^((n+p)×n).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: evaluasi [λ_i I - A; C] untuk setiap eigen λ_i; bila ada rank &lt; n, periksa apakah Re(λ_i) &lt; 0 untuk menilai detectability.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: melanjutkan motor DC dengan C = [0, 1], eigen A adalah -1 dan -2. Untuk λ = -1: [[0, -1], [0, 1], [0, 1]] → rank 1 &lt; 2 (mode λ = -1 tak teramati, namun stabil ⇒ sistem DETECTABLE). Latihan: uji bila A_11 = +1 (tak stabil).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya diterapkan pada sistem LTI.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dual langsung dari Bab 8A; menjadi syarat eksistensi observer asimtotik pada Bab 15. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan sistem tidak bisa diberi observer saat rank(O_b) &lt; n, padahal sistem yang detectable tetap bisa distabilisasi.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Gramian Observability dan Rekonstruksi Keadaan Awal</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengukur seberapa jelas masing-masing arah x(0) tercermin pada energi sinyal keluaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung W_o untuk sistem sederhana dan menjelaskan arti arah dengan singular value kecil.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi W_o(t_1) = ∫_0^(t_1) e^(A^T τ) C^T C e^(Aτ) dτ.</li>
-    <li>Energi keluaran bebas: ∫ ||y_zi(t)||^2 dt = x(0)^T W_o x(0).</li>
-    <li>Persamaan Lyapunov dual untuk sistem stabil: A^T W_o + W_o A + C^T C = 0.</li>
-    <li>Penggunaan σ_min(W_o) sebagai indikator kualitas penempatan sensor.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>W_o ∈ R^(n×n); rekonstruksi x(0) = W_o^(-1) ∫ e^(A^T τ) C^T y_zi(τ) dτ.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: untuk sistem stabil, selesaikan A^T W_o + W_o A = -C^T C guna mendapatkan matriks simetris W_o.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sistem skalar x' = -a x, y = c x (a &gt; 0). Lyapunov memberi -2a W_o = -c^2 ⇒ W_o = c^2/(2a). Makin kuat gain sensor c atau makin lambat peluruhan sinyal (a kecil), makin banyak energi informasi yang terekam sensor! Latihan: hitung W_o untuk A = diag(-1, -5), C = [1, 1].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rekonstruksi integral langsung peka terhadap noise sensor; implementasi praktis memakai observer Luenberger (Bab 15).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dual dari Gramian controllability Bab 8B. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap sinyal yang meluruh sangat cepat mudah diamati karena stabil, padahal energinya cepat hilang dalam noise.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Pengaruh Sampling dan Sensor terhadap Observability</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana periode sampling keliru dapat membuat dua mode berosilasi tampak sama di mata sensor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung batas periode sampling agar osilator teramati tetap observable setelah diskretisasi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kondisi patologis yang sama: |ω_i - ω_j| · T_s = 2πk.</li>
-    <li>Kasus klasik: osilator tercuplik setiap setengah periode menghasilkan y[k] = 0 terus jika mulai dari x_1(0) = 0.</li>
-    <li>Strategi praktis: sampling minimal 10× frekuensi tertinggi yang diamati.</li>
-    <li>Peran filter anti-aliasing sebelum ADC agar sinyal di atas Nyquist tidak mengacaukan state.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>T_kritis = π / ω untuk pasangan eigen ±jω.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji: hitung eigen dari A_d = e^(A T_s) dan cek rank([C; C A_d; ...; C A_d^(n-1)]).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-4, 0]] (ω = 2 rad/s), C = [1, 0]. Pada T_s = π/2 s, A_d = -I, sehingga O_b,d = [[1, 0], [-1, 0]] (rank 1 &lt; 2, kecepatan tidak bisa diamati!). Latihan: buktikan rank = 2 pada T_s = π/4 s.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas observer multi-rate atau asynchronous sensor fusion.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 8D dari sisi pengukuran; menjadi masukan penting bagi Bab 18. Sumber: Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menaikkan gain observer digital tanpa memperhatikan bahwa T_s sudah terlalu dekat dengan batas aliasing.</p>
-  </details>
+  <p>Melupakan penurunan persamaan tambahan terhadap <em>λ</em> saat muncul nilai eigen kembar sehingga koefisien tidak unik.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Dekomposisi Kalman Pengantar dan Realisasi Minimal</h2></summary>
+<summary><h3>D. Solusi respons input nol (zero-input) dan keadaan nol (zero-state)</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini membagi ruang keadaan LTI menjadi empat subruang kanonik Kalman (co, cō, c̄o, c̄ō) serta menunjukkan mengapa hanya bagian controllable &amp; observable yang muncul pada fungsi alih.</p>
-
-  <details>
-  <summary><h3>A. Empat Subruang Kanonik Kalman</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguraikan struktur blok segitiga atas dari (A, B, C) dalam koordinat terdekomposisi.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi blok mana saja yang memengaruhi masukan, keluaran, dan kestabilan internal.</p>
+  <p>Memisahkan evolusi total vektor keadaan <em>x(t)</em> menjadi komponen akibat kondisi awal dan komponen akibat masukan kontrol.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>x_co: terkendali &amp; teramati (muncul di G(s)).</li>
-    <li>x_cō: terkendali &amp; tak teramati.</li>
-    <li>x_c̄o: tak terkendali &amp; teramati.</li>
-    <li>x_c̄ō: tak terkendali &amp; tak teramati.</li>
+    <li>Respons bebas <em>x<sub>zi</sub>(t) = e<sup>At</sup> x(0)</em></li>
+    <li>Integral konvolusi <em>x<sub>zs</sub>(t)</em></li>
+    <li>Superposisi respons total pada sistem LTI</li>
+    <li>Persamaan keluaran total <em>y(t)</em></li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>R^n = X_co ⊕ X_cō ⊕ X_c̄o ⊕ X_c̄ō.</p>
+  <p><em>x<sub>zi</sub>(t)</em> = respons input nol; <em>x<sub>zs</sub>(t)</em> = respons keadaan nol; <em>τ</em> = variabel integrasi semu [s].</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bentuk blok matriks: G(s) = C_co (sI - A_co)^(-1) B_co + D. Tiga subruang lainnya tidak pernah muncul pada G(s).</p>
+  <p>1. Hitung <em>e<sup>At</sup></em>. 2. Kalikan dengan <em>x(0)</em> untuk respons bebas. 3. Integralkan <em>e<sup>A(t-τ)</sup> B u(τ) dτ</em> dari 0 hingga <em>t</em>.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sistem 4-state diagonal A = diag(-1, -2, -3, -4), B = [1, 1, 0, 0]^T, C = [1, 0, 1, 0] sudah terdekomposisi: x_1 ∈ co, x_2 ∈ cō, x_3 ∈ c̄o, x_4 ∈ c̄ō. Fungsi alihnya semata-mata G(s) = 1/(s+1). Latihan: tentukan stabilizability dan detectability sistem ini.</p>
+  <p><strong>Contoh:</strong> Untuk <em>x(0) = [1, 0]<sup>T</sup></em> dan <em>u(t) = 0</em>, pada <em>t</em> = 0,5 s diperoleh <em>x(0,5) = [0,8452, -0,4773]<sup>T</sup></em>. <strong>Latihan:</strong> Berapa nilai <em>x<sub>zs</sub>(0)</em> untuk masukan terbatas? <em>Jawaban:</em> Vektor nol [0, 0]<sup>T</sup>.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Dekomposisi umum numerik (staircase algorithm) hanya diperkenalkan secara konseptual.</p>
+  <p>Terbatas pada sinyal masukan terintegrasi secara lokal.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menyatukan konsep Bab 7 (C_o) dan Bab 9 (O_b) dalam satu peta besar. Sumber: Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
+  <p>Melanjutkan hasil Bab 2.C (<em>Metode Cayley–Hamilton untuk menghitung fungsi matriks</em>) dan memasok landasan bagi Bab 2.E (<em>Diskretisasi eksak persamaan keadaan (zero-order hold)</em>). Rujukan: [S2] Bab 3; [S5] Bab 4.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Mengira tiga subruang yang hilang dari G(s) tidak bisa menyebabkan sistem rusak atau jenuh di dunia nyata.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Prosedur Transformasi ke Bentuk Terkendali-Tak Terkendali</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyusun matriks transformasi P dari basis kolom C_o ditambah basis komplemen.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjalankan dekomposisi 2-blok (controllable vs uncontrollable) untuk sistem orde 2–3.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Jika rank(C_o) = r &lt; n, pilih r kolom bebas linear dari C_o.</li>
-    <li>Lengkapi dengan n - r vektor bebas linear untuk membentuk P ∈ R^(n×n).</li>
-    <li>Struktur blok segitiga atas: Ā_21 = 0 dan B̄_2 = 0.</li>
-    <li>Eigenvalue Ā_22 adalah mode tak terkendali.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>P = [P_c, P_uc] dengan dim(P_c) = r.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) hitung C_o dan cari r; (2) susun P; (3) hitung Ā = P^(-1) A P dan B̄ = P^(-1) B; (4) pastikan blok kiri-bawah Ā_21 dan blok bawah B̄_2 bernilai nol.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[1, 1], [0, 2]], B = [[1], [0]]. C_o = [[1, 1], [0, 0]] (rank 1). Pilih P = [[1, 0], [0, 1]] (sudah terpisah!). Ā_11 = 1 (terkendali), Ā_22 = 2 (tak terkendali). Karena 2 &gt; 0, sistem tidak stabilizable. Latihan: uji dengan A = [[1, 0], [1, 2]], B = [[1], [1]].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada orde kecil untuk perhitungan tangan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Langkah pertama dari dekomposisi penuh Kalman 4-blok. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah memilih vektor pelengkap yang ternyata masih bergantung linear pada kolom C_o sehingga P tidak invertible.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Prosedur Transformasi ke Bentuk Teramati-Tak Teramati</h3></summary>
-
-  <p><strong>Catatan:</strong> Menerapkan prinsip dual menggunakan ruang nol Ker(O_b) untuk memisahkan mode teramati.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjalankan dekomposisi 2-blok (observable vs unobservable) pada sistem orde 2–3.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Cari basis dari null space Ker(O_b) berdimensi n - q.</li>
-    <li>Lengkapi menjadi matriks transformasi P = [P_o, P_uo].</li>
-    <li>Struktur blok: Ā_12 = 0 dan C̄_2 = 0.</li>
-    <li>Eigenvalue Ā_22 adalah mode tak teramati.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>O_b v = 0 ⇒ v ∈ Ker(O_b).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) hitung O_b dan rank q; (2) cari basis Ker(O_b) sebagai kolom-kolom terakhir P; (3) hitung Ā = P^(-1) A P dan C̄ = C P.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[-1, 0], [1, -3]], C = [1, 0]. O_b = [[1, 0], [-1, 0]] (rank 1). Basis Ker(O_b) adalah [0, 1]^T. Dengan P = I, sudah terlihat Ā_12 = 0, C̄_2 = 0, dan mode tak teramati adalah λ = -3 (stabil ⇒ detectable!). Latihan: cari P dan Ā bila C = [1, 1].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengutamakan pemahaman struktur dibanding efisiensi algoritma numerik besar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dual dari Bab 10B; melengkapi pemahaman Bab 9B. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menempatkan vektor null space di kolom pertama P sehingga nol muncul di blok atas-kiri bukan di kanan.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Realisasi Minimal dan Kaitan dengan Fungsi Alih</h3></summary>
-
-  <p><strong>Catatan:</strong> Membuktikan bahwa realisasi ruang keadaan dari G(s) bersifat minimal iff controllable &amp; observable.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mereduksi realisasi tak minimal menjadi realisasi minimal dan memverifikasi kesamaan G(s).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Teorema realisasi minimal (Kalman): n_min iff rank(C_o) = n dan rank(O_b) = n.</li>
-    <li>Semua realisasi minimal untuk G(s) yang sama saling terhubung lewat transformasi similaritas unik.</li>
-    <li>Penghapusan mode cō, c̄o, c̄ō tidak mengubah respons input-output nol-awal.</li>
-    <li>Peringatan: penghapusan hanya sah jika mode tersebut stabil secara internal.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>G(s) = C_co (sI - A_co)^(-1) B_co + D.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah reduksi: (1) buang mode tak terkendali (jika stabil); (2) buang mode tak teramati (jika stabil); (3) verifikasi rank C_o dan O_b pada subsistem tersisa.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sistem 3-state diagonal A = diag(-1, -2, -5), B = [1, 1, 0]^T, C = [1, 0, 1] memiliki G(s) = 1/(s+1). Realisasi minimalnya berorde 1: x' = -x + u, y = x. Mode -2 (cō) dan -5 (c̄o) stabil sehingga tidak meledak. Latihan: periksa risiko bila mode c̄o adalah +5.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas realisasi minimal MIMO (algoritma Ho-Kalman).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjawab tuntas teka-teki pembatalan pole-zero Bab 1D &amp; Bab 3E. Sumber: Kalman (1960), IFAC Proc. Vol. 1(1), hlm. 491–502; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 5–6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyederhanakan model ke realisasi minimal tanpa memeriksa stabilitas mode yang dibuang.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Peta Integrasi Struktur LTI sebelum Desain Kendali</h3></summary>
-
-  <p><strong>Catatan:</strong> Merangkum keputusan desain dari Bab 1–10 sebagai gerbang sebelum masuk ke sintesis pole placement.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjalankan checklist audit struktural lengkap (A, B, C, D) sebelum menghitung K dan L.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gerbang 1: kestabilan loop terbuka dan dimensi n.</li>
-    <li>Gerbang 2: uji Kalman/PBH controllability (atau stabilizability).</li>
-    <li>Gerbang 3: uji Kalman/PBH observability (atau detectability).</li>
-    <li>Gerbang 4: angka kondisi numerik dan periode sampling T_s.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Status kelayakan: layak pole placement penuh iff controllable; layak observer penuh iff observable.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Checklist 4 langkah berurutan; bila gagal pada gerbang 2 atau 3, perbaiki arsitektur aktuator/sensor terlebih dahulu sebelum menulis satu baris kode kontroler.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada motor DC dengan hanya sensor arus (Bab 9B), gerbang 3 gagal untuk observability penuh, tetapi lulus detectability; artinya hanya kestabilan mode kecepatan alami yang bisa dipertahankan, tidak bisa diatur bebas oleh observer. Latihan: jalankan checklist 4 langkah pada model pendulum terbalik Bab 1C.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Merupakan gerbang sintesis untuk sistem LTI; belum mencakup spesifikasi waktu transien.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penutup Bagian I (Analisis, Bab 1–10) dan pintu masuk Bagian II (Sintesis, Bab 11–19). Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6–8; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung menggunakan fungsi place/acker di MATLAB/Python sebelum memeriksa rank controllability dan observability.</p>
-  </details>
+  <p>Menempatkan <em>e<sup>Aτ</sup></em> alih-alih <em>e<sup>A(t-τ)</sup></em> di dalam integral konvolusi respons paksa.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Umpan Balik Keadaan Penuh dan Regulator Otonom</h2></summary>
+<summary><h3>E. Diskretisasi eksak persamaan keadaan (zero-order hold)</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini memformulasikan hukum kendali u = -Kx untuk regulator otonom, mengaitkan spesifikasi waktu transien (overshoot dan settling time) ke lokasi pole target, serta menyoroti trade-off usaha kontrol.</p>
-
-  <details>
-  <summary><h3>A. Struktur Regulator Otonom u = -Kx</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan dinamika loop tertutup x' = (A - BK)x untuk mengembalikan sistem dari gangguan x(0) ≠ 0 ke nol.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan persamaan loop tertutup A_cl = A - BK dan menafsirkan peran setiap entri gain K.</p>
+  <p>Mengonversi model ruang keadaan kontinu menjadi persamaan beda diskret dengan waktu cuplik <em>T<sub>s</sub></em> untuk implementasi kontroler digital.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hukum umpan balik negatif proporsional terhadap seluruh state: u(t) = -K x(t).</li>
-    <li>Matriks loop tertutup A_cl = A - B K.</li>
-    <li>Teorema penempatan kutub: eigenvalue A_cl dapat diletakkan sembarang (pasangan konjugat) iff (A, B) controllable.</li>
-    <li>Asumsi sementara: seluruh vektor state x(t) tersedia tanpa noise.</li>
+    <li>Rumus matriks diskret <em>A<sub>d</sub> = e<sup>AT<sub>s</sub></sup></em></li>
+    <li>Integral matriks masukan <em>B<sub>d</sub></em></li>
+    <li>Penyederhanaan <em>B<sub>d</sub> = A<sup>-1</sup>(A<sub>d</sub> - I)B</em> bila <em>A</em> invertibel</li>
+    <li>Pemetaan kutub kontinu ke bidang-<em>z</em>: <em>z = e<sup>sT<sub>s</sub></sup></em></li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Matriks penguatan umpan balik K ∈ R^(m×n); sistem regulator otonom r(t) = 0.</p>
+  <p><em>T<sub>s</sub></em> = periode pencuplikan [s]; <em>A<sub>d</sub>, B<sub>d</sub></em> = matriks keadaan dan masukan diskret pada indeks <em>k</em>.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) pastikan (A, B) controllable; (2) bentuk A - BK; (3) pilih K agar seluruh Re(λ(A - BK)) &lt; 0 sesuai spesifikasi transien.</p>
+  <p>1. Pilih <em>T<sub>s</sub></em> minimal 10× lebih cepat dari konstanta waktu tercepat. 2. Hitung <em>A<sub>d</sub> = e<sup>AT<sub>s</sub></sup></em>. 3. Hitung <em>B<sub>d</sub></em> dengan integral eksak.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integrator ganda A = [[0, 1], [0, 0]], B = [[0], [1]], K = [k_1, k_2]. A_cl = [[0, 1], [-k_1, -k_2]] dengan polinomial karakteristik s^2 + k_2 s + k_1. Artinya k_1 bertindak sebagai kekakuan pegas virtual dan k_2 sebagai peredam virtual! Latihan: hitung K untuk k_1 = 9 dan k_2 = 6.</p>
+  <p><strong>Contoh:</strong> Dengan <em>T<sub>s</sub></em> = 0,5 s dan <em>A = [[0, 1], [-2, -3]]</em>, kutub kontinu -1 dan -2 berpindah ke <em>z = e<sup>-0,5</sup></em> = 0,6065 dan <em>e<sup>-1</sup></em> = 0,3679 (keduanya di dalam lingkaran satuan). <strong>Latihan:</strong> Apakah sistem diskret tersebut stabil? <em>Jawaban:</em> Ya, karena |<em>z</em>| &lt; 1.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Belum mencakup input referensi r(t) ≠ 0 (dibahas di Bab 14) maupun estimasi state (Bab 15).</p>
+  <p>Mengasumsikan masukan konstan sepanjang interval cuplik (ZOH).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Berangkat dari gerbang struktur Bab 10E; menjadi dasar Bab 12 (metode perhitungan K). Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
+  <p>Melanjutkan hasil Bab 2.D (<em>Solusi respons input nol (zero-input) dan keadaan nol (zero-state)</em>) dan memasok landasan bagi Bab 3.A (<em>Definisi formal controllability keadaan dan keluaran</em>). Rujukan: [S4] Bab 8; [S7] Bab 6.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan tanda positif u = +Kx pada rumus A - BK sehingga arah umpan balik justru menjadi tak stabil.</p>
-  </details>
+  <p>Menggunakan aproksimasi Euler maju untuk <em>T<sub>s</sub></em> besar yang dapat mengubah kutub stabil kontinu menjadi tidak stabil di bidang-<em>z</em>.</p>
 
-  <details>
-  <summary><h3>B. Penerjemahan Spesifikasi Waktu ke Lokasi Pole Target</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengubah target %OS, settling time T_s, dan rise time menjadi koordinat bidang-s.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung pasangan pole dominan σ ± jω_d dari spesifikasi desain industri.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hubungan %OS = 100·exp(-πζ / √(1-ζ^2)).</li>
-    <li>Settling time kriteria 2%: T_s ≈ 4 / (ζ ω_n) = 4 / |σ|.</li>
-    <li>Frekuensi teredam ω_d = ω_n √(1 - ζ^2).</li>
-    <li>Penempatan pole non-dominan minimal 3×–5× lebih jauh ke kiri dibanding |σ|.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio redaman ζ ∈ (0, 1), frekuensi alami ω_n (rad/s), σ = -ζ ω_n.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) dari %OS cari ζ = -ln(%OS/100) / √(π^2 + ln^2(%OS/100)); (2) dari T_s hitung |σ| = 4/T_s; (3) hitung ω_n = |σ|/ζ dan ω_d = ω_n √(1-ζ^2).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: target %OS ≤ 4,32% (ζ = 0,707) dan T_s ≤ 2 s (kriteria 2%). Maka |σ| = 4/2 = 2 rad/s, ω_n = 2/0,707 = 2,828 rad/s, ω_d = 2 rad/s. Pole dominan target: s = -2 ± j2 → s^2 + 4s + 8. Latihan: hitung pole dominan untuk %OS = 16,3% (ζ = 0,5) dan T_s = 1 s.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus orde-2 bersifat pendekatan; adanya zero dekat sumbu imajiner dapat menaikkan %OS aktual.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dipakai langsung pada contoh numerik pole placement Bab 12 dan Bab 14. Sumber: Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 5; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira menempatkan 1 pole sangat jauh ke kiri menjamin %OS kecil tanpa memeriksa pengaruh pole lainnya atau zero sistem.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Trade-Off Kecepatan Respons versus Usaha Kontrol (Actuator Saturation)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan biaya fisik memaksa pole terlalu jauh ke kiri pada bidang-s.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi puncak sinyal kontrol u_max = ||K x(0)|| terhadap batas fisik aktuator.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kenaikan magnitudo gain K secara kuadratik/kubik saat |λ_target| diperbesar.</li>
-    <li>Risiko saturasi tegangan motor, torsi maksimum, atau laju perubahan katup.</li>
-    <li>Dampak pemaksaan pole cepat terhadap amplifikasi noise sensor.</li>
-    <li>Strategi praktis: pilih pole terpelan yang masih memenuhi spesifikasi transien.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Usaha kontrol awal u(0) = -K x(0); batas aktuator |u(t)| ≤ u_max.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji kewajaran: hitung u(0) = -K x(0) untuk gangguan kondisi awal terburuk x_worst. Pastikan |u(0)| ≤ 0,8 u_max agar tersedia margin linier.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada integrator ganda (Bab 11A) dengan x(0) = [1, 0]^T dan ζ = 0,707. Jika ω_n = 2 rad/s (s = -1,41 ± j1,41), k_1 = 4 → |u(0)| = 4. Jika dipaksa ω_n = 10 rad/s (5× lebih cepat), k_1 = 100 → |u(0)| = 100 (naik 25×!). Latihan: cek ω_n maksimum jika u_max = 16.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggunakan optimasi bobot Q dan R (domain LQR pada Buku 78).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pengingat rekayasa wajib sebelum menerapkan rumus Ackermann Bab 12C. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih pole -50 dan -60 secara sembarangan untuk plant mekanik dengan bandwidth alami 2 rad/s sehingga aktuator langsung jenuh.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Pengaruh Mode Tak Terkendali pada Sistem Stabilizable</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan perilaku regulator saat rank(C_o) &lt; n tetapi seluruh mode tak terkendali stabil.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi bahwa pole tak terkendali tidak berpindah akibat umpan balik K.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada dekomposisi Kalman, A_cl memiliki blok A_22 yang identik dengan A_22 loop terbuka.</li>
-    <li>Pole tak terkendali tetap diam di posisinya berapa pun gain K yang dipilih.</li>
-    <li>Regulator tetap sah selama seluruh pole A_22 memiliki Re(λ) &lt; 0.</li>
-    <li>Desain K hanya diterapkan pada subsistem terkendali (A_11, B_1).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>A_cl = [[A_11 - B_1 K_1, A_12 - B_1 K_2], [0, A_22]].</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) lakukan dekomposisi Bab 10B; (2) pastikan eig(A_22) di LHP; (3) rancang K_1 untuk (A_11, B_1) dan set K_2 = 0 (atau sesuai kebutuhan kopling).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[-1, 0], [0, -5]], B = [[1], [0]]. Mode -5 tak terkendali namun stabil. Memilih K = [3, 0] memindahkan mode -1 ke -4 tanpa mengganggu -5. Latihan: coba ubah K_2 menjadi 100 dan buktikan eigen tetap {-4, -5}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak berlaku jika ada satu saja mode tak terkendali dengan Re(λ) ≥ 0.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan dekomposisi Bab 10B langsung ke sintesis Bab 11A. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba memaksa algoritma pole placement memindahkan mode tak terkendali yang justru memicu pembagian nol atau galat numerik.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Efek Kondisi Awal dan Redaman Energi dalam Regulator</h3></summary>
-
-  <p><strong>Catatan:</strong> Menilai kinerja regulator melalui kurva penurunan norma ||x(t)|| dan energi sinyal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mensimulasikan respons bebas x(t) = e^((A-BK)t) x(0) secara konseptual dan mengidentifikasi arah pelemahan paling lambat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Selubung peluruhan ||x(t)|| ≤ M e^(αt) ||x(0)|| dengan α = max Re(λ(A_cl)).</li>
-    <li>Peran konstanta non-normalitas M akibat sudut eigenvector (transient growth!).</li>
-    <li>Pengaruh pemilihan pole berulang yang terlalu rapat (suku t·e^(λt)).</li>
-    <li>Pencegahan transient growth berlebih dengan memisahkan pole secukupnya.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Absisa spektral α(A_cl) = max_i Re(λ_i(A_cl)) &lt; 0.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi: selain memeriksa max Re(λ), periksa juga rasio ||K|| dan κ(V) dari matriks eigenvector A_cl. Jika κ(V) sangat besar, dapat terjadi lonjakan sementara (peaking phenomenon).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menempatkan dua pole tepat di s = -10 (A_cl = [[-10, 1], [0, -10]]) menghasilkan suku t·e^(-10t). Menempatkan sedikit terpisah di {-9, -11} menghilangkan suku sekuler sambil menjaga kecepatan peluruhan serupa. Latihan: hitung nilai puncak t·e^(-10t) dan waktu terjadinya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis transient growth berbasis pseudospectra penuh di luar cakupan pengantar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 11 sebelum masuk ke algoritma perhitungan K di Bab 12. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Berpikir bahwa semua pole real negatif menjamin norma ||x(t)|| selalu turun monoton tanpa lonjakan awal.</p>
-  </details>
+</details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Pole Placement SISO: Koefisien, Transformasi, dan Ackermann</h2></summary>
+<summary><h2>Bab 3: Konsep dan Uji Controllability (Keterkendalian)</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membedah tiga metode klasik perhitungan gain K untuk sistem SISO terkendali penuh: pencocokan koefisien langsung, transformasi CCF, dan rumus tertutup Ackermann.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan kriteria Kalman dan PBH untuk menentukan apakah seluruh mode sistem dapat digerakkan oleh masukan kontrol.</p>
 
-  <details>
-  <summary><h3>A. Metode 1: Pencocokan Koefisien Langsung</h3></summary>
+<details>
+<summary><h3>A. Definisi formal controllability keadaan dan keluaran</h3></summary>
 
-  <p><strong>Catatan:</strong> Menghitung entri K dengan menyamakan det(sI - (A - BK)) terhadap polinomial target α(s).</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan pencocokan koefisien dengan cepat untuk sistem orde 2 dan orde 3.</p>
+  <p>Membedakan antara kemampuan mengemudikan seluruh vektor keadaan (<em>state controllability</em>) dengan hanya mengarahkan keluaran (<em>output controllability</em>).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membentuk polinomial karakteristik target α(s) = ∏(s - μ_i).</li>
-    <li>Menyusun det(sI - A + BK) sebagai fungsi simbolik k_1, ..., k_n.</li>
-    <li>Menyamakan koefisien tiap pangkat s untuk memperoleh sistem persamaan linear dalam K.</li>
-    <li>Kelebihan: langsung dalam koordinat fisik tanpa transformasi.</li>
+    <li>Definisi perpindahan keadaan dalam waktu berhingga</li>
+    <li>Perbedaan <em>complete controllability</em> dan <em>stabilizability</em></li>
+    <li>Hubungan keterkendalian keadaan terhadap keluaran</li>
+    <li>Makna fisik mode tak terkendali</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>α(s) = s^n + α_1 s^(n-1) + ... + α_n; K = [k_1, ..., k_n].</p>
+  <p><em>x(t<sub>0</sub>) → x(t<sub>f</sub>)</em> = transisi keadaan terarah; <em>t<sub>f</sub> - t<sub>0</sub></em> = horizon waktu berhingga [s].</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) ekspansi det(sI - A + BK); (2) samakan koefisien s^(n-1) ... s^0 dengan α(s); (3) selesaikan untuk k_1, ..., k_n.</p>
+  <p>1. Tentukan apakah sasaran desain mengontrol seluruh keadaan internal atau hanya keluaran terukur. 2. Uji peringkat matriks Kalman yang sesuai.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]], B = [[0], [1]], target pole {-4, -5} → α(s) = s^2 + 9s + 20. A - BK = [[0, 1], [-(2+k_1), -(3+k_2)]]. Karakteristiknya s^2 + (3+k_2)s + (2+k_1). Samakan: k_1 = 18, k_2 = 6 → K = [18, 6]. Latihan: hitung K untuk target {-2 ± j2}.</p>
+  <p><strong>Contoh:</strong> Sistem dengan dua massa terhubung paralel identik terhadap satu gaya memiliki dua keadaan yang tak dapat digerakkan independen, sehingga tidak <em>state-controllable</em> penuh. <strong>Latihan:</strong> Apakah sistem <em>stabilizable</em> harus <em>controllable</em> penuh? <em>Jawaban:</em> Tidak, asalkan seluruh mode tak terkendali stabil.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Sangat cepat untuk n ≤ 3 tetapi rumit secara simbolik untuk n ≥ 4.</p>
+  <p>Tidak membahas kendali dengan kendala saturasi aktuator.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Aplikasi langsung dari Bab 11A; dibandingkan dengan dua metode berikutnya di Bab 12B–C. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
+  <p>Melanjutkan hasil Bab 2.E (<em>Diskretisasi eksak persamaan keadaan (zero-order hold)</em>) dan memasok landasan bagi Bab 3.B (<em>Matriks keterkendalian Kalman dan uji peringkat penuh</em>). Rujukan: [S1] Bab 9.6; [S8] Bag. 2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Melakukan kesalahan tanda aljabar saat mengekspansi determinan 3×3 simbolik.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Metode 2: Transformasi ke Controllable Canonical Form (CCF)</h3></summary>
-
-  <p><strong>Catatan:</strong> Memanfaatkan sifat sederhana CCF untuk memperoleh K pada orde berapa pun secara sistematis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung K = K_c T^(-1) menggunakan matriks transformasi T = C_o W dari Bab 2C.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hitung T = C_o W agar sistem berubah menjadi (A_c, B_c).</li>
-    <li>Di koordinat CCF, K_c = [α_n - a_n, ..., α_1 - a_1].</li>
-    <li>Transformasi balik ke koordinat fisik: K = K_c T^(-1).</li>
-    <li>Pembuktian invariansi polinomial karakteristik.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>K = [α_n - a_n, α_(n-1) - a_(n-1), ..., α_1 - a_1] · (C_o W)^(-1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) cek det(C_o) ≠ 0; (2) susun W dari Δ(s); (3) hitung T = C_o W; (4) bentuk K_c; (5) hitung K = K_c T^(-1).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]], B = [[0], [1]] sudah CCF sehingga T = I. Untuk target s^2 + 9s + 20: K = [20-2, 9-3] = [18, 6] (sama persis dengan Bab 12A!). Latihan: terapkan metode 2 untuk A = [[1, 2], [0, -1]], B = [[1], [1]] dengan target {-3, -4}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kurang akurat secara numerik bila κ(C_o) besar (lihat peringatan Bab 2E).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan langsung transformasi Bab 2C ke sintesis regulator Bab 11. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa membalik urutan indeks koefisien (α_n - a_n di kolom pertama, α_1 - a_1 di kolom terakhir).</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Metode 3: Rumus Ackermann</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyajikan ekspresi tertutup satu baris K = [0 ... 0 1] C_o^(-1) α(A).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung gain K secara akurat menggunakan evaluasi polinomial matriks α(A).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penurunan dari Cayley-Hamilton dalam koordinat CCF.</li>
-    <li>Evaluasi matriks α(A) = A^n + α_1 A^(n-1) + ... + α_n I.</li>
-    <li>Ekstraksi baris terakhir dari invers matriks controllability C_o^(-1).</li>
-    <li>Keunikan solusi K untuk sistem SISO terkendali penuh.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>K = e_n^T C_o^(-1) α(A) dengan e_n^T = [0, 0, ..., 0, 1].</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) hitung C_o dan C_o^(-1); (2) hitung α(A) = A^n + α_1 A^(n-1) + ... + α_n I; (3) kalikan baris terakhir C_o^(-1) dengan α(A).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]], B = [[0], [1]], target s^2 + 9s + 20. C_o = [[0, 1], [1, -3]], C_o^(-1) = [[3, 1], [1, 0]], baris terakhir = [1, 0]. A^2 = [[-2, -3], [6, 7]]. α(A) = A^2 + 9A + 20I = [[18, 6], [-12, 0]]. K = [1, 0] α(A) = [18, 6]! Latihan: verifikasi rumus Ackermann untuk A = [[0, 1], [10, 0]], B = [[0], [1]] (pendulum Bab 1C) dengan target {-3, -4}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku untuk sistem SISO (m = 1); tidak langsung berlaku untuk MIMO.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dipakai kembali melalui dualitas pada desain observer Luenberger Bab 15B. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengalikan α_n dengan matriks identitas I (menambahkan skalar langsung ke matriks).</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan Praktis Tiga Metode dan Algoritma Numerik</h3></summary>
-
-  <p><strong>Catatan:</strong> Membandingkan efisiensi, akurasi numerik, dan jangkauan pemakaian ketiga metode SISO.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih metode perhitungan K paling tepat berdasarkan orde sistem n dan ketersediaan perangkat lunak.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pencocokan koefisien: terbaik untuk perhitungan tangan n = 2–3.</li>
-    <li>Transformasi CCF: baik untuk pembuktian teoretis.</li>
-    <li>Ackermann: ringkas untuk kode skrip sederhana, namun rentan error untuk n &gt; 8.</li>
-    <li>Rekomendasi industri: metode Schur/Kautsky-Nichols-Van Dooren (fungsi place).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kompleksitas komputasi dasar O(n^3) hingga O(n^4).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Matriks keputusan: gunakan metode 1 untuk tangan n ≤ 3; Ackermann untuk verifikasi cepat n ≤ 5; fungsi place berbasis Schur untuk n &gt; 5 atau sistem MIMO.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada model suspensi 4-state atau fleksibel 8-state dengan perbedaan kekakuan 10^4, rumus Ackermann dapat menghasilkan pergeseran pole meleset beberapa persen dibanding metode Schur. Latihan: bandingkan hasil K Ackermann vs pencocokan koefisien pada sistem orde-3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan detail algoritma Kautsky-Nichols-Van Dooren.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum Bab 12A–C sebelum memperluas ke MIMO di Bab 13. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai fungsi acker pada sistem orde tinggi yang ill-conditioned tanpa memverifikasi ulang eig(A - BK).</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Verifikasi Pasca-Desain Pole Placement</h3></summary>
-
-  <p><strong>Catatan:</strong> Menetapkan protokol wajib pemeriksaan hasil K sebelum simulasi atau implementasi fisik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjalankan 4 pengujian pasca-desain untuk memastikan solusi K valid dan aman.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Uji 1: hitung ulang eig(A - BK) dan bandingkan selisih terhadap target μ_i.</li>
-    <li>Uji 2: evaluasi norma ||K|| dan puncak aktuator u_max.</li>
-    <li>Uji 3: uji sensitivitas pole terhadap variasi parameter ±10% pada matriks A.</li>
-    <li>Uji 4: periksa respons step dan overshoot aktual.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Galat spektral e_λ = max_i |λ_i(A - BK) - μ_i|.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Protokol: (1) pastikan e_λ &lt; 10^(-6) (numerik); (2) pastikan semua Re(λ) &lt; 0 pada variasi parameter ±10%; (3) pastikan |u(0)| &lt; u_max.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setelah memperoleh K = [18, 6] (Bab 12A), A_cl = [[0, 1], [-20, -9]]. trace = -9 (jumlah pole = -4 + -5 = -9), det = 20 (hasil kali = (-4)(-5) = 20). Keduanya cocok! Latihan: periksa apakah pole tetap di LHP bila entri A_21 turun 20%.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uji sensitivitas ±10% bersifat pemeriksaan awal, bukan analisis robust H-infinity.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 12 dengan kebiasaan verifikasi insinyur kendali. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung memprogram gain K ke mikrokontroler hanya karena script tidak memunculkan error.</p>
-  </details>
+  <p>Menyimpulkan bahwa setiap sistem yang stabil secara alami otomatis terkendali oleh masukan luar.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Pole Placement Pengantar Sistem MIMO</h2></summary>
+<summary><h3>B. Matriks keterkendalian Kalman dan uji peringkat penuh</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini memperkenalkan perbedaan mendasar antara pole placement SISO (solusi K unik) dan MIMO (derajat kebebasan ekstra pada K), reduksi ke input tunggal efektif, serta konsep eigenstructure assignment.</p>
-
-  <details>
-  <summary><h3>A. Ketidakunikan Matriks Gain K pada Sistem MIMO</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan mengapa sistem dengan m ≥ 2 input memiliki tak hingga banyak matriks K untuk pole yang sama.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung jumlah derajat kebebasan (mn - n) pada perancangan matriks K MIMO.</p>
+  <p>Menerapkan uji klasik Kalman <em>rank(C<sub>o</sub>) = n</em> untuk memastikan eksistensi sinyal kendali.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Jumlah entri K adalah m×n sedangkan jumlah pole target hanya n.</li>
-    <li>Kelebihan derajat kebebasan: n(m - 1) parameter bebas.</li>
-    <li>Pemanfaatan derajat kebebasan: meminimalkan norma ||K|| atau membentuk eigenvector.</li>
-    <li>Bandingkan dengan SISO (m = 1) di mana solusi K selalu unik.</li>
+    <li>Konstruksi matriks <em>C<sub>o</sub> = [B, AB, ..., A<sup>n-1</sup>B]</em></li>
+    <li>Uji determinan untuk sistem SISO</li>
+    <li>Uji peringkat kolom untuk sistem MIMO</li>
+    <li>Penerapan teorema Cayley–Hamilton untuk batas pangkat <em>n-1</em></li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>K ∈ R^(m×n); derajat kebebasan DoF = n(m - 1).</p>
+  <p><em>C<sub>o</sub></em> ∈ ℝ<sup><em>n×nm</em></sup> = matriks keterkendalian Kalman; <em>rank(C<sub>o</sub>)</em> = jumlah kolom bebas linier.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji dimensi: untuk n = 3 dan m = 2, K memiliki 6 entri untuk mengatur 3 pole → tersisa 3 derajat kebebasan desain.</p>
+  <p>1. Hitung <em>AB, A<sup>2</sup>B, ..., A<sup>n-1</sup>B</em>. 2. Gabungkan secara horizontal membentuk <em>C<sub>o</sub></em>. 3. Uji apakah <em>rank(C<sub>o</sub>) = n</em>.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]], B = [[1, 0], [0, 1]] (B = I). Untuk target eigen {-4, -5}, K_1 = [[4, 1], [-2, 2]] menghasilkan A - B K_1 = [[-4, 0], [0, -5]], sedangkan K_2 = [[5, 1], [-2, 1]] menghasilkan A - B K_2 = [[-5, 0], [0, -4]]. Keduanya memberikan pasangan eigenvalue identik {-4, -5}! Latihan: temukan matriks K_3 berbentuk segitiga atas yang juga menghasilkan eigenvalue {-4, -5}.</p>
+  <p><strong>Contoh:</strong> Pada <em>A = [[0, 1], [-2, -3]]</em> dan <em>B = [[0], [1]]</em>, diperoleh <em>C<sub>o</sub> = [[0, 1], [1, -3]]</em> dengan <em>det(C<sub>o</sub>) = -1 ≠ 0</em> dan <em>rank = 2</em> (terkendali penuh). <strong>Latihan:</strong> Bagaimana status bila <em>A = diag(-1, -2)</em> dan <em>B = [[1], [0]]</em>? <em>Jawaban:</em> <em>rank(C<sub>o</sub>) = 1 &lt; 2</em> (tidak terkendali).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tetap pada tingkat pengantar; optimasi norm berbasis LMI berada di luar cakupan.</p>
+  <p>Sensitif terhadap pembulatan numerik pada sistem berorde tinggi.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Memperluas Bab 12 ke sistem multi-aktuator. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7.</p>
+  <p>Melanjutkan hasil Bab 3.A (<em>Definisi formal controllability keadaan dan keluaran</em>) dan memasok landasan bagi Bab 3.C (<em>Uji Popov–Belevitch–Hautus (PBH) untuk identifikasi mode</em>). Rujukan: [S1] Bab 9.6; [S8] Bag. 3.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus Ackermann SISO secara paksa pada matriks B berukuran n×2.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Pendekatan Input Tunggal Efektif (Cyclic Design)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyederhanakan desain MIMO ke bentuk SISO dengan mengunci perbandingan input B_eff = B v.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih vektor bobot v ∈ R^m dan memeriksa controllability pasangan (A, B v).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pilih v ∈ R^m sehingga pasangan (A, B v) tetap controllable (bila A cyclic).</li>
-    <li>Selesaikan K_eff ∈ R^(1×n) menggunakan metode SISO Bab 12.</li>
-    <li>Bentuk gain MIMO penuh: K = v K_eff.</li>
-    <li>Kelemahan: tidak memanfaatkan derajat kebebasan ekstra untuk robustness.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>b_eff = B v ∈ R^(n×1); K = v K_eff ∈ R^(m×n).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) uji apakah A cyclic (setiap eigenvalue punya MG = 1); (2) pilih v; (3) cek rank C_o(A, B v) = n; (4) hitung K_eff lalu K = v K_eff.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[-1, 0], [0, -2]], B = [[1, 0], [0, 1]]. Pilih v = [1, 1]^T → b_eff = [1, 1]^T. C_o(A, b_eff) = [[1, -1], [1, -2]] (det = -1, terkendali!). Target {-3, -4} → K_eff dapat dihitung dengan Ackermann, lalu K = [K_eff; K_eff]. Latihan: hitung K_eff untuk kasus ini.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Gagal bila A memiliki blok Jordan paralel dengan eigenvalue sama (MG &gt; 1) sehingga (A, B v) tidak pernah terkendali untuk v mana pun.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjembatani metode SISO Bab 12 ke masalah MIMO secara cepat. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih vektor v = [1, 0]^T tanpa memeriksa apakah input kedua justru dibutuhkan untuk mengendalikan mode tertentu.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Pengantar Eigenstructure Assignment (Penentuan Eigenvector)</h3></summary>
-
-  <p><strong>Catatan:</strong> Memanfaatkan derajat kebebasan MIMO untuk mengarahkan eigenvector loop tertutup v_i.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mengapa arah eigenvector menentukan kopling antar variabel keluaran (decoupling).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan (μ_i I - A) v_i = -B w_i dengan w_i = K v_i.</li>
-    <li>Setiap eigenvector v_i harus berada di dalam subruang kolom (μ_i I - A)^(-1) B.</li>
-    <li>Rekonstruksi K = -[w_1, ..., w_n] [v_1, ..., v_n]^(-1).</li>
-    <li>Tujuan fisik: meminimalkan interaksi silang antara kanal pitch dan yaw atau x dan y.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>w_i = K v_i ∈ R^m; matriks modal V = [v_1, ..., v_n].</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) pilih target μ_i; (2) pilih pasangan (v_i, w_i) dari kerangka (μ_i I - A) v_i + B w_i = 0; (3) pastikan V invertible; (4) hitung K = -W V^(-1).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk A = [[-1, 0], [0, -2]], B = I, jika diinginkan decoupling penuh pada pole {-4, -5}, pilih v_1 = [1, 0]^T dan v_2 = [0, 1]^T. Persamaan memberi w_1 = -[-3, 0]^T = [3, 0]^T dan w_2 = [0, 3]^T, sehingga K = diag(3, 3) → A - BK = diag(-4, -5). Latihan: rancang K agar v_1 = [1, 1]^T.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pengantar konseptual; kasus eigen kompleks dan proyeksi ortogonal lanjut dibahas di literatur spesialis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas intuisi Bab 4B (modal form) ke sintesis MIMO. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih sembarang vektor v_i yang tidak berada dalam subruang yang dapat dicapai oleh (μ_i I - A)^(-1) B.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Sensitivitas Eigenvalue dan Bilangan Kondisi Matriks Eigenvector</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana pemilihan pole MIMO yang baik dapat menurunkan sensitivitas terhadap gangguan model.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung bilangan kondisi κ(V) sebagai ukuran ketahanan (robustness) pole placement.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Teorema Bauer-Fike: batas pergeseran eigen |Δλ| ≤ κ(V) · ||ΔA||.</li>
-    <li>κ(V) = 1 tercapai bila eigenvector saling ortogonal (matriks normal).</li>
-    <li>Algoritma robust pole placement (place) berusaha meminimalkan κ(V).</li>
-    <li>Bandingkan sensitivitas pole terhadap variasi massa/gesekan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>κ_2(V) = σ_max(V) / σ_min(V) ≥ 1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji perbandingan: antara dua matriks K_1 dan K_2 yang memberi pole sama, pilih K dengan κ(V) terkecil dan ||K|| terkecil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila ||ΔA|| = 0,1 dan K_1 menghasilkan κ(V) = 20 sedangkan K_2 menghasilkan κ(V) = 2, maka batas pergeseran pole maksimum untuk K_1 adalah ±2,0 (bisa melompat ke RHP!), sementara K_2 hanya ±0,2. Latihan: cek κ(V) untuk kasus decoupling diag(-4, -5) (κ = 1!).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan analisis robust μ-synthesis maupun H-infinity.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan audit numerik pasca-desain Bab 12E untuk sistem MIMO. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya membandingkan dua desain MIMO dari lokasi pole nominal tanpa memeriksa κ(V).</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Keterbatasan Penempatan Pole MIMO dan Pengantar Peran LQR</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan kapan perancangan pole placement manual MIMO tidak lagi praktis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali gejala ledakan kompleksitas dan memutuskan kapan beralih ke metode optimal LQR (Buku 78).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesulitan memilih secara manual n pole target plus arah eigenvector untuk n ≥ 6.</li>
-    <li>Ketidakpastian jaminan margin fasa/penguatan (gain margin) pada pole placement sembarangan.</li>
-    <li>Keunggulan konseptual LQR: menukar bobot Q dan R memberi margin stabilitas terjamin.</li>
-    <li>Penempatan Buku 75 sebagai fondasi wajib sebelum mempelajari Buku 78.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Margin fasa &amp; penguatan hanya disebut sebagai kriteria pembeda terhadap LQR.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Checklist transisi: bila n &gt; 6 atau m &gt; 3 dan penempatan manual gagal menghasilkan κ(V) &lt; 10 dengan ||K|| wajar, rekomendasikan beralih ke LQR (Buku 78).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada kendali sikap satelit 3-sumbu (n = 6, m = 3), memilih 12 derajat kebebasan tambahan secara manual jauh lebih rumit daripada membobot Q dan R pada LQR. Latihan: identifikasi apakah plant 2-DOF Anda cukup dengan pole placement.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan rumus ARE (Algebraic Riccati Equation).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjaga batas cakupan tegas terhadap Buku 78 sesuai Bab 1F. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memaksakan pole placement murni untuk sistem multi-input besar yang membutuhkan kompromi energi-akurasi otomatis.</p>
-  </details>
+  <p>Hanya menguji sampai matriks <em>A<sup>n</sup>B</em> tanpa menyadari pangkat di atas <em>n-1</em> selalu kombinasi linier dari kolom sebelumnya.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Desain Servo dan Tracking Reference Pengantar</h2></summary>
+<summary><h3>C. Uji Popov–Belevitch–Hautus (PBH) untuk identifikasi mode</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini memperluas regulator otonom (r = 0) menjadi sistem servo yang mengikuti sinyal referensi undak r(t) menggunakan prefilter umpan-maju N dan penambahan aksi integral.</p>
-
-  <details>
-  <summary><h3>A. Masalah Galat Keadaan Tunak pada Regulator u = -Kx + r</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan mengapa memasukkan r langsung tanpa penskalaan menghasilkan steady-state error.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung nilai akhir y(∞) untuk u = -Kx + r dan membuktikan perlunya prefilter N.</p>
+  <p>Menggunakan uji peringkat PBH pada tiap nilai eigen untuk menemukan mode spesifik mana yang tidak terkendali.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan loop tertutup: x' = (A - BK)x + Br.</li>
-    <li>Penguatan DC tertutup: G_cl(0) = -C(A - BK)^(-1) B + D.</li>
-    <li>Bila G_cl(0) ≠ 1, keluaran tunak y(∞) ≠ r.</li>
-    <li>Perbedaan regulasi (gangguan ditolak ke nol) dan tracking (keluaran mengikuti referensi).</li>
+    <li>Formulasi <em>rank([λ<sub>i</sub>I - A, B]) = n</em></li>
+    <li>Identifikasi vektor eigen kiri yang ortogonal terhadap <em>B</em></li>
+    <li>Keunggulan uji PBH dibanding uji Kalman</li>
+    <li>Keterkaitan langsung dengan uji <em>stabilizability</em></li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Galat tunak e_ss = r - y(∞) = (1 - G_cl(0)) r.</p>
+  <p><em>λ<sub>i</sub></em> = nilai eigen matriks <em>A</em>; <em>v<sub>i</sub><sup>T</sup></em> = vektor eigen kiri sehingga <em>v<sub>i</sub><sup>T</sup>A = λ<sub>i</sub>v<sub>i</sub><sup>T</sup></em>.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) hitung A_cl = A - BK; (2) pastikan stabil; (3) hitung G_cl(0) = -C A_cl^(-1) B (jika D = 0); (4) nilai e_ss.</p>
+  <p>1. Hitung seluruh nilai eigen <em>λ<sub>i</sub></em> dari <em>A</em>. 2. Bentuk matriks <em>[λ<sub>i</sub>I - A, B]</em>. 3. Periksa peringkatnya untuk setiap <em>λ<sub>i</sub></em>.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]], B = [[0], [1]], C = [1, 0], K = [18, 6]. A_cl = [[0, 1], [-20, -9]]. A_cl^(-1) B = [-1/20, 0]^T. G_cl(0) = 1/20 = 0,05! Tanpa prefilter, untuk r = 1, y(∞) hanya mencapai 0,05 (galat 95%!). Latihan: hitung e_ss jika C = [5, 0].</p>
+  <p><strong>Contoh:</strong> Pada <em>A = diag(-1, -2)</em> dan <em>B = [[1], [0]]</em>, uji untuk <em>λ = -2</em> memberi <em>[[-1, 0, 1], [0, 0, 0]]</em> dengan peringkat 1 &lt; 2, menunjukkan mode -2 tak terkendali. <strong>Latihan:</strong> Apakah sistem tersebut <em>stabilizable</em>? <em>Jawaban:</em> Ya, karena mode tak terkendali berada di <em>λ = -2 &lt; 0</em>.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas referensi step konstan r(t) = r_0.</p>
+  <p>Memerlukan nilai eigen <em>A</em> sudah diketahui terlebih dahulu.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menggunakan rumus G_dc Bab 6B secara langsung pada A_cl Bab 11A. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
+  <p>Melanjutkan hasil Bab 3.B (<em>Matriks keterkendalian Kalman dan uji peringkat penuh</em>) dan memasok landasan bagi Bab 3.D (<em>Hubungan pencoretan kutub-nol dan hilangnya controllability</em>). Rujukan: [S5] Bab 6; [S6] Bab 2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Memasukkan r langsung ke penjumlah input dan menganggap gain umpan balik K saja sudah membuat y(∞) = r.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Penguatan Umpan-Maju (Prefilter) N = -(C(A - BK)^(-1)B)^(-1)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan rumus skalar/matriks penskala referensi N agar y(∞) = r secara eksak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung N untuk sistem SISO dan memahami kelemahannya terhadap ketidakpastian parameter.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hukum kontrol: u = -K x + N r.</li>
-    <li>Syarat tracking tepat: -C(A - BK)^(-1) B N = I ⇒ N = -(C(A - BK)^(-1) B)^(-1).</li>
-    <li>Untuk SISO dengan D = 0, N = 1 / G_cl(0).</li>
-    <li>Kelemahan utama: N bergantung pada model (A, B, C) sehingga error parameter menyebabkan e_ss ≠ 0.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Skalar prefilter N_r (atau N̄) ∈ R untuk SISO; matriks N ∈ R^(m×p) untuk MIMO persegi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) rancang K untuk A_cl; (2) hitung G_cl(0) = -C A_cl^(-1) B; (3) jika G_cl(0) ≠ 0, tetapkan N = 1 / G_cl(0).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: melanjutkan Bab 14A (G_cl(0) = 0,05), diperoleh N = 1 / 0,05 = 20. Dengan u = -18x_1 - 6x_2 + 20r, nilai akhir y(∞) = 1,00 tepat untuk r = 1! Namun jika massa/parameter A_21 meleset +10%, y(∞) akan bergeser dari 1,00. Latihan: hitung pergeseran y(∞) bila A_21 berubah dari -2 ke -4.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Gagal jika plant memiliki zero di titik asal s = 0 (sehingga G_cl(0) = 0).</p>
-  <h4>Keterkaitan</h4>
-  <p>Solusi paling sederhana sebelum beralih ke aksi integral Bab 14C. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira prefilter N juga menolak gangguan beban konstan d(t) pada plant (padahal N hanya mengompensasi skala referensi r).</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Desain Servo dengan Aksi Integral (Integral Action / Augmented System)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menambahkan state integrator z' = r - y untuk menjamin galat tunak nol terhadap variasi parameter maupun gangguan beban.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun sistem diperluas (A_a, B_a) berukuran (n+1)×(n+1) dan merancang gain [K, -K_i].</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi state galat terintegrasi: z' = r - C x.</li>
-    <li>Matriks diperluas: A_a = [[A, 0], [-C, 0]], B_a = [[B], [0]].</li>
-    <li>Hukum kontrol: u = -K x + K_i z (atau -K_a x_a dengan K_a = [K, -K_i]).</li>
-    <li>Keunggulan: y(∞) = r tepat meski parameter (A, B) berubah atau ada gangguan beban konstan d.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Vektor state diperluas x_a = [x^T, z]^T ∈ R^(n+1); gain K_a = [K, -K_i].</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) susun (A_a, B_a); (2) uji controllability sistem diperluas (syarat tambahan: tidak ada zero transmisi di s = 0); (3) pilih n+1 pole target; (4) hitung K_a dengan metode Bab 12.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: plant orde-1 x' = -2x + u, y = x. A_a = [[-2, 0], [-1, 0]], B_a = [[1], [0]]. C_o,a = [[1, -2], [0, -1]] (det = -1, terkendali!). Target pole {-3, -4} → s^2 + 7s + 12. Dari A_a - B_a K_a = [[-2-k, k_i], [-1, 0]], karakteristik s^2 + (2+k)s + k_i → k = 5, k_i = 12! Latihan: verifikasi y(∞) = r meski ada gangguan konstan d = 2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya menjamin galat nol untuk referensi dan gangguan step konstan (bukan ramp).</p>
-  <h4>Keterkaitan</h4>
-  <p>Prinsip inti servo industri yang kebal terhadap ketidakpastian model Bab 14B. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah menaruh tanda minus pada blok -C di matriks A_a atau membalik tanda K_i sehingga integrator justru mendorong sistem ke saturasi.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Syarat Keterkendalian Sistem Diperluas untuk Servo Integral</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan kapan penambahan state integrator gagal dikendalikan oleh pole placement.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa syarat matriks blok [[A, B], [-C, 0]] ber-rank n + p.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penambahan integrator menambah p mode di titik asal s = 0.</li>
-    <li>Menurut uji PBH di λ = 0, sistem diperluas terkendali iff (A, B) controllable dan rank([[A, B], [-C, 0]]) = n + p.</li>
-    <li>Secara fisik: plant tidak boleh memiliki zero transmisi di s = 0 (seperti diferensiator murni).</li>
-    <li>Pemeriksaan cepat untuk sistem SISO sebelum menghitung K_a.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Matriks uji PBH di titik asal: M_0 = [[A, B], [-C, 0]] ∈ R^((n+p)×(n+m)).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) pastikan (A, B) controllable; (2) hitung rank(M_0); (3) bila rank &lt; n + p, aksi integral tidak dapat diimplementasikan langsung.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: plant dengan diferensiator y = x_2 pada sistem A = [[0, 1], [-2, -3]], B = [[0], [1]], C = [0, 1] (G(s) = s/(s^2+3s+2) punya zero di s = 0!). Baris ke-3 dari M_0 adalah [0, -1, 0], baris ke-1 adalah [0, 1, 0] → bergantung linear (rank 2 &lt; 3)! Sistem tidak dapat dipaksa mengikuti step konstan. Latihan: uji bila C = [1, 0].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada pelacakan referensi step (tipe 1).</p>
-  <h4>Keterkaitan</h4>
-  <p>Aplikasi langsung dari uji PBH Bab 8A pada sistem diperluas Bab 14C. Sumber: Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang kontroler integral pada sistem yang secara fisik tidak dapat mempertahankan keluaran DC non-nol.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Anti-Windup Pengantar untuk Servo Ber-Integrator</h3></summary>
-
-  <p><strong>Catatan:</strong> Mencegah akumulasi galat integrator berlebih saat aktuator mengalami saturasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mekanisme back-calculation anti-windup secara konseptual dan menuliskan persamaan modifikasinya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penyebab windup: saat u terpotong pada ±u_max, galat e = r - y tetap besar sehingga z terus membesar.</li>
-    <li>Gejala: overshoot sangat tinggi dan pemulihan lambat setelah saturasi berakhir.</li>
-    <li>Solusi back-calculation: z' = (r - y) + (1/T_t)(u_sat - u_raw).</li>
-    <li>Pemilihan awal konstanta waktu tracking T_t (sekitar 0,2–1× waktu dominan).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>u_raw = -Kx + K_i z; u_sat = sat(u_raw, ±u_max).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Implementasi diskrit: setiap siklus sampling, hitung u_raw, terapkan saturasi menjadi u_sat, lalu perbarui integrator menggunakan selisih (u_sat - u_raw).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada motor DC bertegangan maksimum 24 V (Bab 1B), jika u_raw meminta 60 V sementara u_sat = 24 V, selisih -36 V segera menarik laju z' turun sehingga integrator tidak membesar liar selama akselerasi. Latihan: sebutkan efek jika T_t dipilih terlalu besar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas metode anti-windup berbasis LMI modern.</p>
-  <h4>Keterkaitan</h4>
-  <p>Lapisan proteksi praktis wajib untuk servo integral Bab 14C. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 11; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melakukan simulasi linear servo integral tanpa memasukkan blok saturasi aktuator sehingga windup baru terdeteksi di lapangan.</p>
-  </details>
+  <p>Menguji peringkat <em>[λI - A, B]</em> pada nilai skalar sembarang alih-alih tepat di seluruh nilai eigen matriks <em>A</em>.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Observer Luenberger Orde Penuh (Identity Observer)</h2></summary>
+<summary><h3>D. Hubungan pencoretan kutub-nol dan hilangnya controllability</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini menguraikan konstruksi observer Luenberger orde penuh untuk mengestimasi seluruh vektor state x̂(t) dari sinyal u(t) dan y(t), dinamika galat estimasi, serta perhitungan gain L melalui dualitas.</p>
-
-  <details>
-  <summary><h3>A. Motivasi dan Struktur Persamaan Observer Orde Penuh</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengatasi ketiadaan sensor untuk seluruh state dengan menjalankan model kembar terkoreksi.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis persamaan observer Luenberger d(x̂)/dt = A x̂ + B u + L(y - C x̂) dan mengidentifikasi suku inovasi.</p>
+  <p>Menunjukkan bagaimana pembatalan faktor pembilang dan penyebut pada fungsi alih mengindikasikan mode internal yang terputus dari masukan.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kelemahan simulator terbuka d(x̂)/dt = A x̂ + B u (galat awal x(0) - x̂(0) tak pernah terkoreksi bila A lambat/tak stabil).</li>
-    <li>Penambahan umpan balik koreksi keluaran L(y - ŷ) dengan ŷ = C x̂.</li>
-    <li>Makna fisik y - C x̂ sebagai sinyal inovasi/residu.</li>
-    <li>Syarat struktur: matriks (A, B, C) diasumsikan diketahui.</li>
+    <li>Analisis realisasi tak minimal</li>
+    <li>Contoh pembatalan kutub-nol pada orde-2</li>
+    <li>Bahaya pencoretan kutub tidak stabil di separuh kanan bidang-<em>s</em></li>
+    <li>Perbedaan bentuk <em>controllable</em> vs <em>observable</em> saat ada pencoretan</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Estimasi keadaan x̂(t) ∈ R^n; matriks gain observer L ∈ R^(n×p).</p>
+  <p><em>z<sub>k</sub> = p<sub>k</sub></em> = kondisi pembatalan nol dan kutub pada fungsi alih <em>G(s)</em>.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan lengkap: d(x̂)/dt = (A - L C) x̂ + B u + L y.</p>
+  <p>1. Faktorkan pembilang dan penyebut <em>G(s)</em>. 2. Periksa faktor yang sama. 3. Uji matriks <em>C<sub>o</sub></em> dan <em>O<sub>b</sub></em> pada realisasi ruang keadaan terkait.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada motor DC dengan hanya sensor posisi θ (y = x_1), observer menggunakan θ terukur dan tegangan input v_a untuk merekonstruksi kecepatan ω̂ dan arus î secara halus tanpa diferensiasi langsung yang penuh noise. Latihan: gambar diagram blok interkoneksi plant dan observer.</p>
+  <p><strong>Contoh:</strong> Untuk <em>G(s) = (s + 2)/[(s + 1)(s + 2)]</em>, realisasi orde-2 selalu gagal minimal (entah kehilangan <em>controllability</em> atau <em>observability</em> pada mode <em>λ = -2</em>). <strong>Latihan:</strong> Apakah mode <em>λ = -2</em> terlihat di respons keluaran jika kondisi awal nol? <em>Jawaban:</em> Tidak.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas observer deterministik Luenberger (bukan filter Kalman stokastik berbasis kovarians).</p>
+  <p>Terbatas pada sistem LTI SISO.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Berangkat dari prinsip dualitas Bab 3B dan observability Bab 9B. Sumber: Luenberger (1971), IEEE TAC 16(6), hlm. 596–602; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
+  <p>Melanjutkan hasil Bab 3.C (<em>Uji Popov–Belevitch–Hautus (PBH) untuk identifikasi mode</em>) dan memasok landasan bagi Bab 3.E (<em>Kondisioning numerik dan Gramian keterkendalian</em>). Rujukan: [S1] Bab 9.6; [S3] Bab 12.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Mencoba mengestimasi kecepatan dengan turunan numerik langsung Δθ/Δt pada sinyal encoder beresolusi rendah yang bising.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Dinamika Galat Estimasi dan Perhitungan Gain L</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan persamaan galat e = x - x̂ sehingga e' = (A - LC) e secara independen dari u(t).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung gain L agar galat estimasi meluruh menuju nol pada laju pole observer target.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kurangkan persamaan plant dengan persamaan observer → e' = (A - L C) e.</li>
-    <li>Input u(t) saling menghapus sepenuhnya dalam dinamika galat!</li>
-    <li>Syarat penempatan pole observer sembarang: (A, C) observable.</li>
-    <li>Perhitungan L melalui dualitas: (A^T, C^T) → K_d → L = K_d^T (termasuk rumus Ackermann dual).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Galat estimasi e(t) = x(t) - x̂(t); L = α_obs(A) O_b^(-1) e_n.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus Ackermann dual (SISO): L = α_obs(A) O_b^(-1) [0, ..., 0, 1]^T dengan α_obs(s) adalah polinomial target observer.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]], C = [1, 0]. O_b = [[1, 0], [0, 1]] = I. Target pole observer {-8, -10} → α_obs(s) = s^2 + 18s + 80. A^2 + 18A + 80I = [[78, 18], [-36, 26]]. Kolom terakhir = [18, 26]^T → L = [18, 26]^T. Cek: A - LC = [[-18, 1], [-28, -3]], trace = -21? Tunggu! -18 + (-3) = -21? Cek: polinomial (-8, -10) punya jumlah -18, bukan -21! Mengapa? Karena entri (1,1) dari A^2 + 18A + 80I: A^2 = [[-2, -3], [6, 7]], 18A = [[0, 18], [-36, -54]], 80I = [[80, 0], [0, 80]]. Jumlah (1,1) = 78, (1,2) = 15 (bukan 18!), (2,1) = -30, (2,2) = 33. Jadi L = [15, 33]^T! Cek A - LC = [[-15, 1], [-35, -3]]: trace = -18 = -8-10, det = 45+35 = 80 = (-8)(-10)! Latihan: verifikasi dengan pencocokan koefisien.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi parameter A, B, C tepat sama dengan plant fisik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Aplikasi langsung dari rumus Ackermann Bab 12C melalui dualitas Bab 3B. Sumber: Luenberger (1971), IEEE TAC 16(6), hlm. 596–602; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira input u(t) memengaruhi konvergensi galat estimasi e(t) pada model linear tanpa mismatch.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Pemilihan Pole Observer: Kecepatan versus Sensitivitas Noise</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan kompromi mendasar saat meletakkan pole observer relatif terhadap pole regulator.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih rasio kecepatan pole observer (2×–5× lebih cepat dari pole kendali) tanpa memperburuk noise.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Aturan awal klasik: letakkan pole observer 2× sampai 5× lebih cepat dari pole dominan regulator.</li>
-    <li>Mengapa terlalu lambat buruk: galat estimasi lambat pulih sehingga transien regulator memburuk.</li>
-    <li>Mengapa terlalu cepat buruk: gain L membesar sehingga noise pengukuran y langsung diteruskan ke x̂.</li>
-    <li>Kaitannya dengan rasio bandwidth sensor terhadap noise frekuensi tinggi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio kecepatan observer ρ = min|Re(λ_obs)| / min|Re(λ_cl)|.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Panduan penalaan: mulai dengan ρ = 3, periksa respons terhadap noise pengukuran puncak pada simulasi, lalu turunkan ke ρ = 2 jika aktuator bergetar (chattering).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika pole regulator dominan adalah -2 ± j2 (|σ| = 2 rad/s), maka pole observer awal yang seimbang berada di kisaran -6 hingga -10 rad/s, bukan -100 rad/s. Latihan: bandingkan norma ||L|| untuk pole {-6, -8} vs {-40, -50} pada plant Bab 15B.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Optimasi noise stokastik formal masuk wilayah filter Kalman (di luar cakupan Buku 75).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pendamping langsung dari aturan trade-off regulator Bab 11C. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih pole observer 20× lebih cepat demi mengejar konvergensi instan sehingga sinyal kontrol penuh derau frekuensi tinggi.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Efek Ketidakpastian Model (Plant-Model Mismatch) pada Observer</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan mengapa bias parameter (ΔA, ΔB) memicu galat estimasi tunak tak-nol.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menganalisis suku pengganggu ΔA x + ΔB u dalam persamaan dinamika galat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Jika plant sebenarnya A + ΔA, maka e' = (A - LC) e + ΔA x + ΔB u.</li>
-    <li>Observer menjadi sensitif terhadap kesalahan gesekan, inersia, atau offset sensor.</li>
-    <li>Peran gain L yang cukup besar untuk menekan efek ΔA x.</li>
-    <li>Ide pengantar estimasi gangguan (disturbance observer) secara konseptual.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suku gangguan model δ_m(t) = ΔA x(t) + ΔB u(t).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Analisis sensitivitas: jalankan simulasi observer dengan menaikkan/menurunkan parameter A sebesar ±15% sambil menjaga model observer nominal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika redaman mekanik b aktual 20% lebih tinggi dari model observer, kecepatan estimasi ω̂ akan sedikit bias di atas kecepatan aktual selama akselerasi. Latihan: tunjukkan entri matriks mana yang berubah akibat bias konstanta pegas k.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain disturbance observer adaptif penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan batas ideal Bab 15B dengan realitas implementasi mesin Bab 19. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8; Luenberger (1971), IEEE TAC 16(6), hlm. 596–602.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyalahkan kode observer saat terjadi bias estimasi tanpa memvalidasi kecocokan parameter (A, B) plant terlebih dahulu.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Implementasi Diskrit Observer Luenberger pada Mikrokontroler</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengonversi observer kontinu menjadi algoritma rekursif waktu diskrit (prediction vs current observer).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menuliskan langkah komputasi observer diskrit x̂[k+1] = A_d x̂[k] + B_d u[k] + L_d(y[k] - C x̂[k]).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemakaian model diskrit ZOH (A_d, B_d) dari Bab 6D.</li>
-    <li>Syarat kestabilan galat diskrit: seluruh |λ(A_d - L_d C)| &lt; 1.</li>
-    <li>Perbedaan predictor observer (tunda 1 sampel) vs current observer.</li>
-    <li>Urutan eksekusi dalam interrupt timer: baca y[k], hitung x̂[k], kirim u[k], prediksi x̂[k+1].</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>L_d ∈ R^(n×p) untuk sistem diskrit (A_d, C).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah diskretisasi: (1) diskretkan plant ke (A_d, B_d); (2) petakan pole target s_i ke z_i = e^(s_i T_s); (3) hitung L_d sehingga eig(A_d - L_d C) = {z_i}.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika pole kontinu observer adalah -10 rad/s dan T_s = 0,02 s, maka pole diskrit target adalah z = e^(-0,2) ≈ 0,8187 (di dalam lingkaran satuan!). Latihan: hitung posisi pole diskrit jika T_s = 0,01 s.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas fixed-point scaling detail (milik rumpun Sistem Tertanam).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 6D (ZOH) dengan Bab 15B untuk implementasi tertanam. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan nilai gain L kontinu langsung ke persamaan beda diskrit tanpa menghitung ulang dengan (A_d, C).</p>
-  </details>
+  <p>Mencoret kutub tidak stabil dengan nol tepat di sebelahnya pada diagram blok tanpa menyadari mode internal tetap membengkak.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Observer Luenberger Orde Tereduksi (Reduced-Order Observer)</h2></summary>
+<summary><h3>E. Kondisioning numerik dan Gramian keterkendalian</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini menurunkan observer berorde n - p yang memanfaatkan pengukuran sensor bebas-noise secara langsung sehingga hanya mengestimasi state yang benar-benar tidak terukur.</p>
-
-  <details>
-  <summary><h3>A. Motivasi Pengurangan Orde dari n Menjadi n - p</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghindari estimasi ulang variabel yang sudah diukur langsung oleh sensor akurat.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan beban komputasi dan dimensi state antara observer orde penuh dan orde tereduksi.</p>
+  <p>Mengukur seberapa mudah keadaan digerakkan menggunakan nilai singular matriks Kalman dan Gramian keterkendalian <em>W<sub>c</sub></em>.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Jika y = C x mengukur p variabel langsung tanpa noise berat, tersisa n - p state tak terukur.</li>
-    <li>Orde observer turun menjadi n - p (menghemat memori dan siklus CPU).</li>
-    <li>Potensi respons estimasi cepat pada variabel tak terukur.</li>
-    <li>Trade-off: lebih rentan terhadap noise sensor karena mengandung turunan implisit y.</li>
+    <li>Definisi Gramian <em>W<sub>c</sub>(t)</em> untuk sistem stabil</li>
+    <li>Energi kontrol minimum berbasis <em>W<sub>c</sub><sup>-1</sup></em></li>
+    <li>Bilangan kondisi (<em>condition number</em>) sebagai ukuran praktis</li>
+    <li>Bahaya mengandalkan peringkat biner di komputer</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Orde observer tereduksi r = n - p dengan p = rank(C).</p>
+  <p><em>W<sub>c</sub> = ∫ e<sup>Aτ</sup> BB<sup>T</sup> e<sup>A<sup>T</sup>τ</sup> dτ</em>; <em>κ(C<sub>o</sub>) = σ<sub>max</sub>/σ<sub>min</sub></em> = bilangan kondisi.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Partisi vektor keadaan: x = [x_a^T, x_b^T]^T dengan x_a = y ∈ R^p (terukur) dan x_b ∈ R^(n-p) (tidak terukur).</p>
+  <p>1. Selesaikan persamaan Lyapunov <em>AW<sub>c</sub> + W<sub>c</sub>A<sup>T</sup> + BB<sup>T</sup> = 0</em> untuk sistem stabil. 2. Periksa rasio nilai eigen terbesar ke terkecil.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: motor DC 3-state (θ, ω, i) dengan sensor encoder posisi (θ) dan sensor arus (i). Tersisa hanya 1 state tak terukur (ω) sehingga cukup observer orde-1! Latihan: sebutkan orde observer tereduksi untuk sistem 4-state dengan 2 sensor independen.</p>
+  <p><strong>Contoh:</strong> Meskipun secara teoritis <em>rank(C<sub>o</sub>) = n</em>, bila <em>κ(C<sub>o</sub>) &gt; 10<sup>8</sup></em> maka usaha aktuator nyata untuk memindahkan kutub akan menyebabkan saturasi ekstrem. <strong>Latihan:</strong> Apakah <em>W<sub>c</sub></em> selalu definit positif untuk sistem stabil yang terkendali? <em>Jawaban:</em> Ya.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak cocok jika sinyal sensor y sangat bising tanpa pra-penyaringan.</p>
+  <p>Tidak membahas optimasi penempatan aktuator lanjut (Buku 78).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Pengembangan langsung dari observer identitas Bab 15A. Sumber: Luenberger (1971), IEEE TAC 16(6), hlm. 596–602; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
+  <p>Melanjutkan hasil Bab 3.D (<em>Hubungan pencoretan kutub-nol dan hilangnya controllability</em>) dan memasok landasan bagi Bab 4.A (<em>Definisi observability dan peran pengukuran keluaran</em>). Rujukan: [S4] Bab 7; [S7] Bab 7.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan observer orde tereduksi untuk menghemat 1 state pada sinyal potensiometer yang sangat berderau sehingga kecepatan estimasi bergetar liar.</p>
-  </details>
+  <p>Menyimpulkan sistem mudah dikontrol hanya karena <em>det(C<sub>o</sub>) = 10<sup>-12</sup> ≠ 0</em> secara aritmetika presisi ganda.</p>
 
-  <details>
-  <summary><h3>B. Partisi Matriks Sistem dan Persamaan Sub-Sistem</h3></summary>
-
-  <p><strong>Catatan:</strong> Memecah (A, B) menjadi blok (A_aa, A_ab, A_ba, A_bb) agar x_b berperan sebagai state virtual yang teramati.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menuliskan persamaan dinamika x_b dan sinyal pengukuran virtual y_v = y' - A_aa y - B_a u.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan x_a': A_aa x_a + A_ab x_b + B_a u ⇒ A_ab x_b = y' - A_aa y - B_a u.</li>
-    <li>Persamaan x_b': A_bb x_b + (A_ba y + B_b u).</li>
-    <li>Korespondensi analogi terhadap sistem penuh: A → A_bb, C → A_ab.</li>
-    <li>Syarat observabilitas: (A_bb, A_ab) observable iff (A, C) observable.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>A_bb ∈ R^((n-p)×(n-p)); A_ab ∈ R^(p×(n-p)).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah partisi: susun ulang urutan state sehingga y = [I_p, 0] x; baca keempat blok matriks A dan dua blok matriks B.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A = [[0, 1], [-2, -3]], B = [[0], [1]], C = [1, 0]. Diperoleh A_aa = 0, A_ab = 1, A_ba = -2, A_bb = -3, B_a = 0, B_b = 1. Perhatikan (A_bb, A_ab) = (-3, 1) pasti observable! Latihan: partisi sistem orde-3 dengan C = [1, 0, 0].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bila C tidak berbentuk [I_p, 0], perlu transformasi koordinat awal agar p baris C menjadi [I_p, 0].</p>
-  <h4>Keterkaitan</h4>
-  <p>Persiapan aljabar menuju penghilangan turunan y' pada Bab 16C. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira matriks A_aa dan B_a ikut diabaikan dalam perhitungan sinyal koreksi.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Penghilangan Turunan Keluaran y' dengan Variabel Bantu w</h3></summary>
-
-  <p><strong>Catatan:</strong> Mendefinisikan variabel bantu w = x̂_b - L_e y agar implementasi bebas dari diferensiasi eksplisit sinyal sensor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan persamaan diferensial variabel w dan merekonstruksi x̂_b = w + L_e y.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Subtitusi definisi w = x̂_b - L_e y ke persamaan observer orde tereduksi.</li>
-    <li>Suku L_e y' di kedua sisi saling menghapus secara eksak!</li>
-    <li>Dinamika galat e_b = x_b - x̂_b memenuhi e_b' = (A_bb - L_e A_ab) e_b.</li>
-    <li>Perhitungan gain L_e memakai rumus pole placement orde n - p.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gain observer tereduksi L_e ∈ R^((n-p)×p); variabel bantu w ∈ R^(n-p).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan akhir bebas turunan: w' = (A_bb - L_e A_ab) w + (A_bb L_e - L_e A_ab L_e + A_ba - L_e A_aa) y + (B_b - L_e B_a) u; x̂_b = w + L_e y.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: melanjutkan Bab 16B (A_bb = -3, A_ab = 1, A_ba = -2, A_aa = 0, B_b = 1, B_a = 0). Ingin pole observer di s = -10: A_bb - L_e A_ab = -3 - L_e = -10 ⇒ L_e = 7. Persamaan akhir: w' = -10w - 72y + u; x̂_2 = w + 7y. Cek: (-3·7 - 7·1·7 - 2) = -21 - 49 - 2 = -72! Latihan: verifikasi galat e_2' = -10 e_2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Meskipun bebas turunan eksplisit, suku L_e y tetap menyalurkan noise y secara langsung (proportional feedthrough).</p>
-  <h4>Keterkaitan</h4>
-  <p>Inti teknis observer orde tereduksi Luenberger (1971). Sumber: Luenberger (1971), IEEE TAC 16(6), hlm. 596–602; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa suku kuadratik -L_e A_ab L_e saat menyubstitusikan x̂_b = w + L_e y ke persamaan w'.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Penggabungan Observer Orde Tereduksi dengan State Feedback</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyusun hukum kendali u = -K_a y - K_b x̂_b menggunakan variabel terukur dan estimasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi pole gabungan dari sistem berorde 2n - p.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penggantian x_a oleh y langsung dan x_b oleh x̂_b.</li>
-    <li>Prinsip pemisahan tetap berlaku: pole gabungan = eig(A - BK) ∪ eig(A_bb - L_e A_ab).</li>
-    <li>Bentuk kompensator dinamis orde n - p (lebih hemat dibanding orde n).</li>
-    <li>Pemeriksaan awal kondisi awal w(0) = -L_e y(0).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Vektor umpan balik terpartisi K = [K_a, K_b].</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) rancang K = [K_a, K_b] untuk (A, B); (2) rancang L_e untuk (A_bb, A_ab); (3) susun persamaan u = -K_a y - K_b(w + L_e y) = -(K_a + K_b L_e)y - K_b w.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada Bab 16C dengan K = [18, 6], u = -(18 + 6·7)y - 6w = -60y - 6w, dan w' = -10w - 72y + u = -16w - 132y. Kompensator berorde 1 saja! Latihan: hitung fungsi alih kompensator G_c(s) = -U(s)/Y(s).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan keperluan filter anti-aliasing sebelum ADC.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pendamping Bab 17 (prinsip pemisahan orde penuh). Sumber: Luenberger (1971), IEEE TAC 16(6), hlm. 596–602; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah menggabungkan tanda pada K_a + K_b L_e ketika y ikut menggeser input w'.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Memilih Antara Observer Orde Penuh dan Orde Tereduksi</h3></summary>
-
-  <p><strong>Catatan:</strong> Memberikan panduan praktis pemilihan arsitektur observer pada sistem mekanis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membenarkan pemilihan observer orde penuh atau tereduksi berdasarkan profil noise dan beban CPU.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Orde penuh: memberikan efek penyaringan (low-pass filtering) pada sinyal sensor y yang bising.</li>
-    <li>Orde tereduksi: lebih ringan (n - p state) dan tidak meniru pengukuran yang sudah bersih.</li>
-    <li>Pada prosesor modern ARM Cortex-M4/M7, selisih CPU orde 2 vs 1 hampir tak terasa.</li>
-    <li>Rekomendasi praktis: gunakan orde penuh bila noise pengukuran signifikan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Perbandingan orde kompensator: n (penuh) vs n - p (tereduksi).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan keputusan: ukur SNR sensor y. Bila SNR tinggi (mis. encoder optik resolusi tinggi) dan memori sangat sempit → orde tereduksi; bila noise sensor terasa → orde penuh.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada sistem kemudi dengan sensor potensiometer analog yang penuh derau frekuensi tinggi, observer orde penuh menghasilkan sinyal torsi motor jauh lebih mulus daripada orde tereduksi. Latihan: pilih arsitektur observer untuk giroskop MEMS bising.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pendekatan kuantitatif optimal terhadap noise ada pada filter Kalman.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16 dan menyiapkan pembahasan menyeluruh prinsip pemisahan di Bab 17. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih observer orde tereduksi hanya karena tampak lebih ringkas tanpa menguji amplifikasi noise sensor.</p>
-  </details>
+</details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Prinsip Pemisahan dan Kompensator Berbasis Observer</h2></summary>
+<summary><h2>Bab 4: Konsep dan Uji Observability (Keteramatan)</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membuktikan secara matriks mengapa desain K dan L dapat dipisahkan (Separation Principle), menurunkan struktur kompensator keluaran dinamis, serta membahas sensitivitas robustness-nya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas syarat agar seluruh keadaan internal dapat direkonstruksi secara unik dari riwayat masukan dan keluaran terukur.</p>
 
-  <details>
-  <summary><h3>A. Pembuktian Matriks Prinsip Pemisahan (Separation Principle)</h3></summary>
+<details>
+<summary><h3>A. Definisi observability dan peran pengukuran keluaran</h3></summary>
 
-  <p><strong>Catatan:</strong> Menggunakan koordinat [x; e] dengan e = x - x̂ untuk membentuk matriks blok segitiga atas.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan bahwa polinomial karakteristik gabungan berorde 2n sama dengan hasil kali polinomial regulator dan observer.</p>
+  <p>Merumuskan konsep kemampuan menentukan kondisi awal <em>x(0)</em> secara unik dari pengukuran <em>y(t)</em> dan <em>u(t)</em> selama waktu berhingga.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Substitusi u = -K x̂ = -K(x - e) ke persamaan plant: x' = (A - BK)x + BK e.</li>
-    <li>Persamaan galat tetap independen: e' = (A - LC)e.</li>
-    <li>Matriks gabungan: A_gab = [[A - BK, BK], [0, A - LC]].</li>
-    <li>Determinan blok segitiga atas: det(sI - A_gab) = det(sI - (A - BK)) · det(sI - (A - LC)).</li>
+    <li>Masalah rekonstruksi keadaan dari sensor terbatas</li>
+    <li>Perbedaan <em>observability</em> dan <em>detectability</em></li>
+    <li>Peran matriks <em>C</em> sebagai proyeksi sensor</li>
+    <li>Implikasi bagi desain pengamat keadaan</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Vektor gabungan [x^T, e^T]^T ∈ R^(2n).</p>
+  <p><em>y(t) = Cx(t) + Du(t)</em>; <em>x(0)</em> = vektor keadaan awal yang hendak diidentifikasi.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bukti: karena blok kiri-bawah bernilai nol, nilai eigen sistem gabungan persis merupakan gabungan {λ_reg} ∪ {λ_obs}.</p>
+  <p>1. Tentukan sinyal apa saja yang diukur sensor fisik. 2. Periksa apakah semua dinamika internal terpantul pada <em>y(t)</em> atau turunannya.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika A - BK punya pole {-4, -5} dan A - LC punya pole {-15, -18}, maka sistem tertutup 4-state pasti memiliki pole {-4, -5, -15, -18} tanpa pergeseran sedikit pun (pada model nominal). Latihan: tuliskan matriks A_gab 4×4 secara eksplisit.</p>
+  <p><strong>Contoh:</strong> Pada sistem massa–pegas–peredam dengan hanya sensor posisi (<em>C = [1, 0]</em>), kecepatan tetap dapat diamati karena kecepatan merupakan turunan langsung posisi. <strong>Latihan:</strong> Bagaimana bila hanya sensor kecepatan yang dipasang? <em>Jawaban:</em> Posisi tidak dapat diamati (konstanta integrasi hilang).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku eksak pada sistem linear LTI nominal tanpa mismatch atau saturasi aktuator.</p>
+  <p>Mengasumsikan sinyal pengukuran bebas derau acak.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Teorema sentral kendali ruang keadaan modern. Sumber: Luenberger (1971), IEEE TAC 16(6), hlm. 596–602; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
+  <p>Melanjutkan hasil Bab 3.E (<em>Kondisioning numerik dan Gramian keterkendalian</em>) dan memasok landasan bagi Bab 4.B (<em>Matriks keteramatan Kalman dan uji peringkat baris</em>). Rujukan: [S1] Bab 9.6; [S8] Bag. 4.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Mengira prinsip pemisahan tetap menjamin stabilitas saat sistem mengalami saturasi aktuator atau ketidakpastian parameter besar.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Fungsi Alih Kompensator Berbasis Observer (Output Feedback)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan bahwa gabungan regulator + observer sebenarnya adalah kompensator lead-lag dinamis berorde n.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan C_c(s) = K(sI - A + BK + LC)^(-1) L dari persamaan ruang keadaan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Substitusi u = -K x̂ ke persamaan observer: x̂' = (A - BK - LC) x̂ + L y.</li>
-    <li>Transformasi Laplace untuk menghubungkan Y(s) dengan U(s) = -K X̂(s).</li>
-    <li>Kaitan langsung dengan kompensator klasik (bisa berupa lead atau bahkan tak stabil!).</li>
-    <li>Pemeriksaan pole internal kompensator eig(A - BK - LC).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>C_c(s) = K(sI - (A - BK - LC))^(-1) L (dengan umpan balik negatif u = -C_c(s) y).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) hitung matriks A_comp = A - BK - LC; (2) evaluasi C_c(s) = K(sI - A_comp)^(-1) L; (3) periksa apakah pole kompensator stabil (strong stabilization).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk motor DC orde-2 (Bab 12A &amp; 15B), K = [18, 6], L = [15, 33]^T. A - BK - LC = [[-15, 1], [-53, -9]]. C_c(s) adalah kompensator orde-2 yang menghubungkan y ke u. Latihan: cek eigen dari A - BK - LC (apakah stabil?).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas syarat strong stabilization Youla-Bongiorno secara teoretis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan sudut pandang ruang keadaan (Buku 75) dengan domain frekuensi klasik. Sumber: Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Tidak memeriksa stabilitas kompensator sendiri (A - BK - LC bisa tak stabil meski loop tertutup stabil!).</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Respons Tracking dengan Observer dan Prefilter N</h3></summary>
-
-  <p><strong>Catatan:</strong> Menempatkan referensi N r pada plant dan observer secara konsisten agar galat estimasi tetap nol.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memasang sinyal u = -K x̂ + N r dengan benar sehingga prinsip pemisahan tidak terganggu.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada u = -K x̂ + N r, observer wajib menerima u yang sama persis (termasuk suku N r!).</li>
-    <li>Jika suku N r lupa dimasukkan ke observer, muncul bias galat e' = (A - LC)e + B N r.</li>
-    <li>Sinyal galat tetap e' = (A - LC) e saat u diterapkan simetris.</li>
-    <li>Keberadaan observer tidak mengubah rumus N = -(C(A - BK)^(-1)B)^(-1).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>u = -K x̂ + N r; persamaan observer: x̂' = A x̂ + B u + L(y - C x̂).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji: pastikan input aktuator yang dikirim ke observer adalah u_aktual (bahkan setelah saturasi, jika terjadi!).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika prefilter N = 20 dan r = 1, maka u = -K x̂ + 20. Memasukkan u yang sama ke model observer membuat x̂' = (A - BK - LC)x̂ + L y + 20B sehingga x̂ melacak x tanpa offset. Latihan: hitung galat tunak jika observer keliru menerima u = -K x̂ saja.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain feedforward untuk referensi sinusoidal atau ramp.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan servo prefilter Bab 14B dengan observer Bab 15A. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghubungkan hanya -K x̂ ke blok masukan observer dan melupakan komponen prefilter atau saturasi aktuator.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Erosi Margin Stabilitas akibat Observer (Pelajaran Doyle 1978)</h3></summary>
-
-  <p><strong>Catatan:</strong> Memperingatkan bahwa gabungan regulator-observer bisa memiliki margin stabilitas jauh lebih kecil daripada regulator murni.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa margin penguatan dan margin fasa sistem loop terbuka C_c(s) G(s) pasca-gabungan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Regulator full-state feedback biasanya punya margin fasa baik.</li>
-    <li>Menambahkan observer memodifikasi fungsi transfer loop terbuka menjadi L(s) = C_c(s) G(s).</li>
-    <li>Ketidakpastian gain kecil saja dapat merusak kestabilan bila pole observer salah pilih.</li>
-    <li>Pentingnya selalu memeriksa plot Bode/Nyquist loop terbuka pasca-integrasi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Loop gain L(s) = C_c(s) G(s); margin penguatan GM dan margin fasa PM.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur verifikasi wajib: (1) hitung G(s) dan C_c(s); (2) hitung GM dan PM dari L(s) = C_c(s) G(s); (3) target praktis PM ≥ 45° dan GM ≥ 6 dB.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada sistem dengan pole tak stabil cepat, memindahkan pole observer terlalu dekat dengan pole regulator dapat memangkas PM dari 60° menjadi di bawah 20°. Latihan: jelaskan mengapa simulasi model nominal saja tidak cukup menangkap erosi margin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan teknik pemulihan margin penuh LQG/LTR (domain kendali optimal lanjut).</p>
-  <h4>Keterkaitan</h4>
-  <p>Peringatan rekayasa krusial untuk melengkapi pembuktian ideal Bab 17A. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8 &amp; 10; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Berhenti memverifikasi sistem setelah membuktikan eig(A_gab) = {λ_reg} ∪ {λ_obs} di lingkungan simulasi tanpa noise dan variasi gain.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Anti-Windup dan Saturasi pada Arsitektur Regulator-Observer</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjamin observer tetap sinkron dengan plant nyata ketika sinyal kontrol menyentuh batas saturasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memodifikasi sambungan umpan balik observer agar menerima u_sat, bukan u_raw.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa observer divergen bila menerima u_raw saat plant hanya menerima u_sat.</li>
-    <li>Aturan emas: observer selalu mengambil masukan dari sisi SESUDAH blok saturasi.</li>
-    <li>Menggabungkan anti-windup servo (Bab 14E) dengan pengumpanan u_sat ke observer.</li>
-    <li>Dampak pemulihan cepat setelah aktuator keluar dari batas saturasi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>u_sat = sat(u_raw, u_min, u_max); input observer = u_sat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan kode kontroler: (1) hitung u_raw = -K x̂ + N r; (2) potong ke u_sat; (3) kirim u_sat ke aktuator fisik DAN ke pembaruan x̂[k+1].</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada lengan robot bermotor torsi maks 10 N·m, saat error awal meminta 25 N·m, memberi 25 N·m ke observer membuat model mengira lengan berakselerasi 2,5× lebih cepat dari kenyataan sehingga x̂ melonjak jauh. Latihan: gambar ulang diagram blok Bab 17C dengan blok saturasi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya menangani saturasi input sederhana; tidak membahas backlash atau hysteresis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi proteksi anti-windup Bab 14E untuk arsitektur observer Bab 17. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 11; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan sinyal u sebelum saturasi masuk ke model observer karena menganggap saturasi hanya kejadian sementara.</p>
-  </details>
+  <p>Mengira semua variabel keadaan harus dipasang sensor fisik tersendiri agar dapat digunakan dalam umpan balik keadaan.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Keterbatasan Pengukuran, Sensor Minimal, dan Noise</h2></summary>
+<summary><h3>B. Matriks keteramatan Kalman dan uji peringkat baris</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini menerjemahkan teori observability ke persoalan rekayasa praktis: menentukan himpunan sensor minimal, menilai sensitivitas terhadap noise, serta memilih lokasi sensor optimal.</p>
-
-  <details>
-  <summary><h3>A. Penentuan Jumlah dan Jenis Sensor Minimal</h3></summary>
-
-  <p><strong>Catatan:</strong> Menerapkan kriteria Kalman/PBH untuk mencari kombinasi sensor paling ekonomis yang tetap membuat sistem observable.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi beberapa skenario kombinasi sensor (posisi vs kecepatan vs arus) berdasarkan rank O_b.</p>
+  <p>Menerapkan uji peringkat matriks <em>O<sub>b</sub></em> guna membuktikan apakah sistem teramati penuh.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Secara matematis, sistem SISO yang controllable sering cukup diamati dengan 1 sensor.</li>
-    <li>Mengukur posisi saja biasanya observable (kecepatan muncul dari turunan).</li>
-    <li>Mengukur kecepatan saja sering gagal mengamati posisi mutlak (mode λ = 0 tak teramati!).</li>
-    <li>Daftar periksa eliminasi sensor berbiaya mahal menggunakan observer.</li>
+    <li>Struktur matriks <em>O<sub>b</sub> = [C; CA; ...; CA<sup>n-1</sup>]</em></li>
+    <li>Uji determinan untuk sistem satu keluaran</li>
+    <li>Uji peringkat untuk sistem multi-keluaran</li>
+    <li>Interpretasi ruang nol (<em>nullspace</em>) dari <em>O<sub>b</sub></em></li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Matriks C_kandidat mewakili himpunan sensor yang diuji; syarat minimal rank(O_b(A, C_kandidat)) = n.</p>
+  <p><em>O<sub>b</sub></em> ∈ ℝ<sup><em>np×n</em></sup> = matriks keteramatan Kalman; <em>ker(O<sub>b</sub>)</em> = subruang tak teramati.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) daftarkan seluruh sensor kandidat; (2) uji kombinasi 1-sensor terlebih dahulu; (3) jika ada mode tak teramati atau tak detectable, naikkan ke 2-sensor.</p>
+  <p>1. Hitung <em>CA, CA<sup>2</sup>, ..., CA<sup>n-1</sup></em>. 2. Tumpuk secara vertikal membentuk <em>O<sub>b</sub></em>. 3. Uji apakah <em>rank(O<sub>b</sub>) = n</em>.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada troli bermassa m tanpa pegas (x_1 = posisi, x_2 = kecepatan), jika hanya dipasang takometer (y = x_2, C = [0, 1]), maka CA = [0, -b/m] → rank O_b = 1 &lt; 2 (posisi tak pernah diketahui dan mode λ = 0 tak stabil/marginal!). Dengan 1 encoder posisi (y = x_1, C = [1, 0]), rank O_b = 2! Latihan: analisis kasus 2-DOF pegas-massa.</p>
+  <p><strong>Contoh:</strong> Untuk <em>A = [[0, 1], [-2, -3]]</em> dan <em>C = [1, 0]</em>, diperoleh <em>O<sub>b</sub> = [[1, 0], [0, 1]]</em> dengan <em>det(O<sub>b</sub>) = 1</em> dan <em>rank = 2</em> (teramati penuh). <strong>Latihan:</strong> Berapa peringkat <em>O<sub>b</sub></em> bila <em>C = [0, 1]</em>? <em>Jawaban:</em> <em>rank([[0, 1], [-2, -3]]) = 2</em> (pada sistem dengan pegas <em>k ≠ 0</em>).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan sensor keamanan redundan yang diwajibkan standar fungsional mesin (domain keselamatan mesin).</p>
+  <p>Tidak mencakup analisis sensitivitas derau pengukuran.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Aplikasi langsung dari Bab 9B &amp; 9C pada arsitektur instrumentasi. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
+  <p>Melanjutkan hasil Bab 4.A (<em>Definisi observability dan peran pengukuran keluaran</em>) dan memasok landasan bagi Bab 4.C (<em>Uji PBH untuk keteramatan dan sifat detectability</em>). Rujukan: [S1] Bab 9.6; [S3] Bab 12.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Menghemat biaya dengan menghapus sensor posisi dan hanya memasang sensor kecepatan untuk tugas pemosisian presisi.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Dampak Noise Pengukuran dan Resolusi Kuantisasi ADC</h3></summary>
-
-  <p><strong>Catatan:</strong> Menilai bagaimana ketidaksempurnaan sensor membatasi kecepatan pole observer yang layak dipakai.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung amplifikasi noise statis dari norma gain observer ||L|| dan galat kuantisasi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Galat kuantisasi ADC/encoder Δq masuk sebagai sinyal gangguan v(t) pada y.</li>
-    <li>Nilai puncak noise yang diteruskan ke laju x̂' sebanding dengan ||L|| · σ_v.</li>
-    <li>Trade-off: resolusi sensor rendah memaksa observer lebih lambat agar u tidak bergetar.</li>
-    <li>Manfaat menambahkan sensor kecepatan langsung untuk mengurangi ketergantungan pada ||L|| tinggi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Resolusi kuantisasi q = FSR / 2^B (ADC B-bit); standar deviasi noise σ_q ≈ q / √12.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Estimasi cepat: periksa σ_x̂ ≈ ||L|| · σ_q / |λ_obs| atau uji dengan menambahkan noise putih beramplitudo 3σ_q ke sinyal y pada simulasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: encoder 1000 PPR (4000 hitungan/putaran) memiliki resolusi 2π/4000 ≈ 1,57×10^(-3) rad. Jika ||L|| = 36, lonjakan sesaat pada koreksi laju mencapai ~0,056 rad/s^2 per hitungan. Latihan: hitung pengurangan σ_q jika encoder dinaikkan ke 4000 PPR.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukan analisis varians minimum stokastik penuh (Kalman filter).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperdalam aspek praktis pemilihan pole observer Bab 15C. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8; Luenberger (1971), IEEE TAC 16(6), hlm. 596–602.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menilai kualitas observer hanya dari simulasi sensor ideal tanpa menambahkan noise kuantisasi.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Penempatan Sensor Optimal Berdasarkan Gramian Observability</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan σ_min(W_o) untuk membandingkan lokasi sensor kandidat pada struktur mekanis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih titik pasang sensor yang memaksimalkan energi informasi mode paling lemah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menghindari simpul getaran (node) di mana mode shape bernilai nol.</li>
-    <li>Evaluasi nilai singular minimum σ_min(W_o) dan determinant det(W_o).</li>
-    <li>Perbedaan kriteria lokasi sensor untuk kontrol getaran vs pemantauan posisi DC.</li>
-    <li>Integrasi hasil bersama aturan penempatan aktuator Bab 8E.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>W_o dari Bab 9D; indeks kualitas J_o = σ_min(W_o).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) bangun matriks C_kandidat untuk setiap lokasi sensor; (2) hitung W_o (atau O_b bila ada integrator); (3) pilih lokasi dengan σ_min terbesar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada struktur jembatan atau balok terjepit-bebas, menempatkan akselerometer dekat ujung bebas menghasilkan sinyal mode pertama yang kuat, sedangkan dekat tumpuan sinyal mendekati nol (σ_min(W_o) kecil). Latihan: bandingkan dua posisi sensor pada model massa-pegas 2-DOF.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas optimasi kombinatorial sensor untuk jaringan skala sangat besar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pasangan langsung dari Bab 8E (penempatan aktuator). Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang sensor di dekat pusat rotasi atau simpul getar hanya karena pemasangan mekanisnya lebih mudah.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Dampak Tunda Pengukuran (Measurement Delay) dan Bias Sensor</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis gangguan nyata akibat latensi komunikasi sensor dan offset DC yang tidak dikalibrasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali gejala bias x̂ akibat offset sensor dan menuliskan model augmentasi sederhana.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Offset DC konstan b_y pada sensor posisi langsung diterjemahkan menjadi kesalahan titik setimbang.</li>
-    <li>Tunda waktu τ_d mengurangi margin fasa efektif observer-regulator.</li>
-    <li>Strategi mitigasi: kalibrasi titik nol (zeroing) saat startup dan pastikan T_s ≫ τ_d (atau kompensasi model).</li>
-    <li>Deteksi dini kerusakan sensor menggunakan ambang residu |y - C x̂|.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Model sensor nyata: y_m(t) = C x(t - τ_d) + b_y + v(t).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji residu diagnostik: pada operasi normal, rata-rata waktu |y - C x̂| berada di sekitar 3σ_v. Lonjakan persisten menandakan bias sensor atau kerusakan mekanis.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika sensor sudut memiliki offset +2°, regulator servo akan menjaga posisi fisik aktual di -2° dari target tanpa memunculkan alarm pada galat y - r. Latihan: rancang ambang alarm sederhana dari sinyal residu.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas isolasi kesalahan (FDI) multi-sensor tingkat lanjut.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori residu Bab 15A ke keandalan operasi lapangan. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Meningkatkan gain observer L untuk 'memperbaiki' offset sensor DC, padahal observer justru akan memercayai sensor yang salah.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Keterbatasan Pengukuran pada Sistem Berbatas Redundansi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menilai risiko keandalan ketika satu-satunya sensor minimal mengalami kegagalan (loss of signal).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang respons fail-safe dasar saat residu sensor melonjak tak wajar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Konsekuensi single-point-of-failure pada arsitektur 1-sensor minimal.</li>
-    <li>Perbedaan antara sensor minimal teoritis (controlability/observability) dan redundansi keselamatan.</li>
-    <li>Mekanisme watchdog: mendeteksi nilai beku (stuck-at) atau out-of-range pada y[k].</li>
-    <li>Tindakan aman: beralih ke mode open-loop aman atau pematian terkendali.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Batas kewajaran sinyal y_min ≤ y[k] ≤ y_max dan batas laju |Δy| ≤ Δy_max.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Checklist watchdog: (1) periksa rentang fisik y; (2) periksa laju perubahan maksimum fisik; (3) periksa residu |y - C x̂| terhadap ambang; (4) aktifkan prosedur fail-safe bila melanggar selama k siklus beruntun.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika kabel encoder motor terputus sehingga y terbaca konstan 0 sementara u tetap besar, selisih |y - C x̂| melonjak melebihi ambang dalam beberapa siklus dan memicu penghentian motor sebelum kecepatan berlebih. Latihan: tulis pseudokode deteksi kabel putus 3 baris.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada batas instrumentasi kendali; bukan perancangan SIL/PL keselamatan fungsional penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penutup analitis Bab 18 sebelum sintesis studi kasus menyeluruh Bab 19. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 8; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap pengurangan sensor ke jumlah minimal matematis selalu merupakan pilihan terbaik untuk mesin produksi.</p>
-  </details>
+  <p>Menyusun matriks <em>O<sub>b</sub></em> secara horizontal seperti <em>C<sub>o</sub></em> sehingga dimensi tidak sesuai untuk sistem multi-keluaran.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Sintesis Studi Kasus Mekanikal dan Daftar Periksa Desain</h2></summary>
+<summary><h3>C. Uji PBH untuk keteramatan dan sifat detectability</h3></summary>
 
-<p><strong>Catatan:</strong> Bab penutup ini merangkai seluruh alur kerja Buku 75 (pemodelan, uji Kalman/PBH, pole placement, prefilter/integral, observer, dan verifikasi) pada studi kasus terpadu sistem mekanikal.</p>
-
-  <details>
-  <summary><h3>A. Studi Kasus 1: Pemodelan dan Uji Struktural Pendulum Terbalik di Kereta</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjalankan langkah Bab 1–10 secara utuh pada sistem tak stabil klasik.</p>
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan model terlinearisasi, memeriksa controllability/observability, dan memutuskan arsitektur sensor.</p>
+  <p>Menggunakan uji PBH untuk memetakan mode mana yang tersembunyi dari sensor dan apakah mode tersebut stabil secara alami.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>State x = [p, p', θ, θ']^T dan gaya u pada kereta.</li>
-    <li>Uji controllability penuh oleh 1 aktuator gaya kereta (rank C_o = 4).</li>
-    <li>Perbandingan sensor posisi kereta (observable penuh!) vs sensor sudut saja (posisi p tak teramati!).</li>
-    <li>Implikasi fisik terhadap keterbatasan sensor minimal.</li>
+    <li>Formulasi <em>rank([λ<sub>i</sub>I - A; C]) = n</em></li>
+    <li>Identifikasi vektor eigen kanan yang berada di <em>ker(C)</em></li>
+    <li>Definisi <em>detectability</em> bagi mode tak teramati</li>
+    <li>Perbandingan ketahanan numerik dengan <em>O<sub>b</sub></em></li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Massa kereta M, massa bandul m, panjang lengan l, gravitasi g.</p>
+  <p><em>v<sub>i</sub></em> = vektor eigen kanan <em>A</em>; syarat tak teramati: <em>Cv<sub>i</sub> = 0</em>.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) linearisasi di θ = 0 (atas); (2) bentuk A, B, C_p = [1, 0, 0, 0] dan C_θ = [0, 0, 1, 0]; (3) evaluasi rank C_o dan rank O_b.</p>
+  <p>1. Cari nilai eigen <em>λ<sub>i</sub></em> dari <em>A</em>. 2. Tumpuk <em>λ<sub>i</sub>I - A</em> di atas <em>C</em>. 3. Uji peringkat kolomnya.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh hasil konseptual (m = 0,2 kg, M = 1 kg, l = 0,5 m, g = 10 m/s^2): terdapat 1 pole positif (tak stabil) dan 1 pole nol. Uji PBH menunjukkan C_θ gagal mengamati pole λ = 0 (posisi kereta dapat hanyut tak terbatas!). C_p mengamati seluruh 4 state. Latihan: verifikasi apakah kombinasi [p, θ] meningkatkan σ_min(W_o).</p>
+  <p><strong>Contoh:</strong> Jika suatu mode tak teramati berada di <em>λ = -5</em> (separuh kiri bidang-<em>s</em>), sistem tidak <em>observable</em> namun tetap <em>detectable</em> sehingga error pengamat tetap meluruh ke nol. <strong>Latihan:</strong> Bolehkah membangun pengamat untuk mode tak teramati di <em>λ = +1</em>? <em>Jawaban:</em> Tidak boleh (tidak <em>detectable</em>).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Mengasumsikan sudut deviasi kecil |θ| &lt; 15°; swing-up nonlinier masuk wilayah Buku 80.</p>
+  <p>Tidak menggantikan filter Kalman penuh untuk estimasi stokastik.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Integrasi Bab 1C, Bab 7B, Bab 8A, dan Bab 9B. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6–8; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
+  <p>Melanjutkan hasil Bab 4.B (<em>Matriks keteramatan Kalman dan uji peringkat baris</em>) dan memasok landasan bagi Bab 4.D (<em>Prinsip dualitas Kalman antara controllability dan observability</em>). Rujukan: [S5] Bab 6; [S9] Bag. 2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Mencoba menstabilkan posisi dan sudut kereta hanya dengan sensor sudut θ lalu heran mengapa kereta menabrak ujung rel.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Studi Kasus 1 (Lanjutan): Desain Regulator dan Observer Pendulum Terbalik</h3></summary>
-
-  <p><strong>Catatan:</strong> Melengkapi sintesis Bab 11–17 pada pendulum terbalik dengan satu sensor atau dua sensor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih pole target regulator dan observer yang realistis serta memverifikasi gaya dorong puncak.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan 4 pole regulator dominan berdasarkan waktu pulih dan batas gaya motor kereta.</li>
-    <li>Perhitungan K menggunakan metode numerik/place.</li>
-    <li>Pemilihan 4 pole observer 3× lebih cepat dari pole dominan.</li>
-    <li>Pemeriksaan margin stabilitas gabungan L(s) = C_c(s) G(s).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Vektor gain K ∈ R^(1×4); matriks gain observer L ∈ R^(4×p).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) tentukan target pole regulator; (2) hitung K dan cek gaya puncak u(0) untuk θ(0) = 5°; (3) rancang L; (4) uji respons tertutup 8-state (4 plant + 4 observer).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk kereta bermotor maksimum 20 N, menempatkan pole regulator di kisaran -2 hingga -4 rad/s menjaga gaya awal jauh di bawah batas saturasi dibanding pole -10 rad/s. Latihan: hitung ulang jika panjang pendulum diperpendek setengahnya (dinamika lebih cepat).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan fokus pada stabilisasi vertikal; bukan lintasan optimal energi (Buku 78).</p>
-  <h4>Keterkaitan</h4>
-  <p>Integrasi Bab 11, Bab 12, Bab 15, dan Bab 17. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7–8; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan saturasi gaya motor kereta pada simulasi awal sehingga di prototipe fisik bandul langsung jatuh.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Studi Kasus 2: Kontrol Kecepatan &amp; Posisi Motor DC Berbasis Observer</h3></summary>
-
-  <p><strong>Catatan:</strong> Menerapkan servo tracking (prefilter vs integral) dan perbandingan observer orde penuh vs tereduksi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membangun sistem kendali motor DC lengkap dari pemodelan hingga implementasi diskrit ZOH.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Model 3-state (θ, ω, i) dari Bab 1B dengan hanya sensor encoder posisi θ.</li>
-    <li>Perancangan servo dengan aksi integral untuk menolak gangguan torsi beban konstan.</li>
-    <li>Perbandingan observer orde penuh (3-state) vs tereduksi (2-state).</li>
-    <li>Diskretisasi ZOH pada T_s = 1 ms atau 2 ms.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Plant motor DC (J, b, K_t, K_e, R, L); batas tegangan ±24 V.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) cek rank C_o = 3 dan O_b = 3; (2) bentuk sistem diperluas orde-4 untuk servo integral; (3) hitung K_a; (4) diskretkan observer dengan T_s = 2 ms.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada T_s = 2 ms (500 Hz), jika pole observer tercepat berada di -50 rad/s, nilai pole diskrit z = e^(-0,1) ≈ 0,905 (nyaman di dalam lingkaran satuan dengan ≥ 10× margin sampling). Latihan: uji apa yang terjadi jika T_s diperbesar ke 50 ms.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memasukkan efek backlash gear atau gesekan Coulomb nonlinier.</p>
-  <h4>Keterkaitan</h4>
-  <p>Integrasi Bab 1B, Bab 6D, Bab 14C, Bab 15E, dan Bab 16. Sumber: Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melakukan tuning pole arus dan pole mekanis dengan rasio terlalu dekat sehingga memicu overshoot arus.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Studi Kasus 3: Suspensi Aktif 1/4 Kendaraan (Pengantar)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan penerapan pole placement pada sistem mekanis 2-DOF (4-state) yang beresonansi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu meredam osilasi massa bodi dan roda secara bersamaan menggunakan model 4-state.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>State: defleksi suspensi, kecepatan bodi, defleksi ban, kecepatan roda.</li>
-    <li>Pemilihan sensor minimal (akselerometer bodi vs sensor defleksi suspensi).</li>
-    <li>Kompromi kecepatan peluruhan getaran terhadap batas gaya aktuator.</li>
-    <li>Pemeriksaan angka kondisi κ(C_o) akibat perbedaan kekakuan ban vs suspensi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Massa sprung m_s, unsprung m_u, pegas k_s, peredam c_s, kekakuan ban k_t.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) susun A, B, C berukuran 4-state; (2) periksa perbedaan magnitudo eigen (mode bodi ~1–2 Hz vs roda ~10–15 Hz); (3) pilih pole target yang menghormati pemisahan skala waktu alami.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: karena frekuensi alami roda ~10× frekuensi bodi, skala waktu matriks A cukup kaku (stiff); disarankan memeriksa κ(C_o) dan menggunakan algoritma Schur (place), bukan Ackermann manual! Latihan: evaluasi apakah sensor akselerometer bodi saja dapat mengamati seluruh 4 state.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada model linear 1/4 kendaraan; desain optimal kenyamanan-handling masuk Buku 78 (LQR).</p>
-  <h4>Keterkaitan</h4>
-  <p>Integrasi Bab 2E, Bab 7D, Bab 12D, dan Bab 18C. Sumber: Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11; Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus Ackermann orde-4 langsung pada satuan SI campuran tanpa memverifikasi eig(A - BK).</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Ringkasan Alur Kerja End-to-End dan Daftar Periksa Validasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyediakan SOP 10 langkah yang dapat dipakai ulang pembaca pada proyek kendali ruang keadaan nyata.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengaudit kelengkapan desain kendali ruang keadaan miliknya sebelum masuk tahap pengujian perangkat keras.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Langkah 1–3: pemodelan/linearisasi, konversi satuan SI, dan pemeriksaan stabilitas terbuka.</li>
-    <li>Langkah 4–6: uji Kalman/PBH, dekomposisi/realisasi minimal, dan penilaian κ(C_o)/κ(O_b).</li>
-    <li>Langkah 7–8: penempatan pole regulator (K), servo prefilter/integral, dan anti-windup.</li>
-    <li>Langkah 9–10: perancangan observer (L), uji margin GM/PM, uji mismatch/noise, dan diskretisasi ZOH.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Daftar periksa verifikasi 10 gerbang desain (Go/No-Go).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Setiap gerbang memiliki bukti kuantitatif: rank, determinan/SVD, nilai eigen, GM/PM, u_max, dan respons simulasi berderau.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: proyek servo tidak boleh dinyatakan 'siap uji fisik' sebelum melewati gerbang 10 (uji simulasi diskrit dengan saturasi, noise 3σ_q, dan variasi parameter ±10%). Latihan: isi 10 gerbang ini untuk tugas proyek motor DC Bab 19C.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Daftar periksa berfokus pada verifikasi teori kendali ruang keadaan, bukan sertifikasi keselamatan mesin.</p>
-  <h4>Keterkaitan</h4>
-  <p>Rangkuman seluruh perjalanan Buku 75 (Bab 1–18). Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 6–8; Ogata (2009/2022), Modern Control Engineering (ed. 5), Bab 9–10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melompati uji margin stabilitas dan uji noise lalu langsung memprogram prototipe fisik.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Jembatan Menuju Topik Lanjutan: LQR, Filter Kalman, dan Kendali Nonlinier</h3></summary>
-
-  <p><strong>Catatan:</strong> Memetakan langkah belajar pembaca setelah menuntaskan ruang keadaan linear deterministik Buku 75.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merumuskan prasyarat yang telah dikuasai dan memilih buku lanjutan yang tepat di rumpun Teori Sistem Kendali.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Dari pole placement (Buku 75) ke optimasi energi-galat LQR/Riccati (Buku 78).</li>
-    <li>Dari observer Luenberger deterministik (Buku 75) ke filter Kalman stokastik berbasis kovarians Q/R.</li>
-    <li>Dari linearisasi lokal (Buku 75) ke kendali nonlinier global/Lyapunov/sliding mode (Buku 80).</li>
-    <li>Peta jalur pembelajaran lanjutan untuk insinyur kontrol.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Prasyarat tuntas: controllability, observability, pole placement, Luenberger observer, separation principle.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan arah lanjutan berdasarkan tantangan plant nyata: (a) banyak input/output sulit dituning → LQR; (b) sinyal penuh noise stokastik → Kalman Filter; (c) daerah kerja sangat lebar &amp; nonlinier → Kendali Nonlinier.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setelah mampu menstabilkan pendulum terbalik secara lokal (Bab 19B), langkah alami berikutnya adalah mempelajari swing-up nonlinier (Buku 80) atau mengoptimalkan konsumsi energi kereta dengan LQR (Buku 78). Latihan: pilih satu proyek pribadi dan tentukan buku lanjutan paling relevan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya memetakan jalur belajar tanpa membahas penurunan teknis materi buku lanjutan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penutup resmi Buku 75 yang mengunci konsistensi seri Teori Sistem Kendali. Sumber: Åström &amp; Murray (2021), Feedback Systems (ed. 2), Bab 7–8; Chen (2013/2020), Linear System Theory and Design (ed. 4), Bab 7; Dorf &amp; Bishop (2022), Modern Control Systems (ed. 14), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mempelajari LQR atau filter Kalman tanpa benar-benar menguasai arti controllability, observability, dan prinsip pemisahan terlebih dahulu.</p>
-  </details>
+  <p>Menerapkan vektor eigen kiri alih-alih vektor eigen kanan saat mencari mode yang hilang dari sensor keluaran.</p>
 
 </details>
+
+<details>
+<summary><h3>D. Prinsip dualitas Kalman antara controllability dan observability</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memanfaatkan simetri matematis antara pasangan <em>(A, B)</em> dan pasangan dual <em>(A<sup>T</sup>, C<sup>T</sup>)</em> untuk mempercepat analisis dan desain.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemetaan dual <em>A ↔ A<sup>T</sup></em> dan <em>B ↔ C<sup>T</sup></em></li>
+    <li>Kesetaraan <em>O<sub>b</sub>(A, C) = C<sub>o</sub>(A<sup>T</sup>, C<sup>T</sup>)<sup>T</sup></em></li>
+    <li>Aplikasi langsung rumus <em>pole placement</em> untuk desain gain pengamat <em>L</em></li>
+    <li>Keuntungan menguasai satu algoritma untuk dua tugas</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>(A<sub>d</sub>, B<sub>d</sub>) = (A<sup>T</sup>, C<sup>T</sup>)</em> = sistem dual untuk perancangan pengamat <em>L = K<sub>dual</sub><sup>T</sup></em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Substitusikan <em>A<sup>T</sup></em> dan <em>C<sup>T</sup></em> ke prosedur desain <em>pole placement</em>. 2. Transpos vektor gain hasil untuk memperoleh matriks <em>L</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk sistem <em>A = [[0, 1], [-2, -3]]</em> dan <em>C = [1, 0]</em>, dualitas memastikan nilai eigen <em>A - LC</em> sama persis dengan <em>A<sup>T</sup> - C<sup>T</sup>L<sup>T</sup></em>. <strong>Latihan:</strong> Jika <em>K<sub>dual</sub> = [19, 61]</em>, tuliskan matriks <em>L</em>. <em>Jawaban:</em> <em>L = [[19], [61]]</em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku tepat untuk sistem linier berdimensi hingga.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 4.C (<em>Uji PBH untuk keteramatan dan sifat detectability</em>) dan memasok landasan bagi Bab 4.E (<em>Pemilihan sensor minimal dan kasus tak teramati fisik</em>). Rujukan: [S1] Bab 9.6; [S8] Bag. 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan operasi transpos akhir saat mengubah gain <em>K<sub>dual</sub></em> menjadi gain pengamat <em>L</em>.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Pemilihan sensor minimal dan kasus tak teramati fisik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan kombinasi sensor fisik terkecil yang tetap menjamin peringkat penuh matriks <em>O<sub>b</sub></em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi kandidat sensor posisi, kecepatan, arus</li>
+    <li>Deteksi simetri fisik yang merusak keteramatan</li>
+    <li>Biaya perangkat keras versus kekokohan pengamatan</li>
+    <li>Studi ringkas bandul terbalik dan motor DC</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>p<sub>min</sub></em> = jumlah sensor minimum agar <em>rank(O<sub>b</sub>) = n</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Daftar semua sensor yang tersedia secara fisik. 2. Uji peringkat <em>O<sub>b</sub></em> dari kombinasi 1 sensor sebelum menambah sensor kedua.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada motor DC terbebani (posisi θ, kecepatan ω, arus i), pengukuran posisi sudut θ saja secara teori sudah memberi <em>rank(O<sub>b</sub>) = 3</em> (teramati penuh). <strong>Latihan:</strong> Mengapa sering tetap ditambahkan sensor arus di industri? <em>Jawaban:</em> Untuk menolak derau numerik dan proteksi torsi lebih.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penempatan sensor optimal berbasis kovarians derau.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 4.D (<em>Prinsip dualitas Kalman antara controllability dan observability</em>) dan memasok landasan bagi Bab 5.A (<em>Empat subruang struktural dekomposisi Kalman</em>). Rujukan: [S2] Bab 11; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang sensor mahal di titik simetri mekanis yang membuat dua mode getaran berlawanan saling meniadakan pada bacaan sensor.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Dekomposisi Kalman Pengantar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memisahkan ruang keadaan secara struktural menjadi empat subruang berdasarkan kombinasi sifat terkendali dan teramati.</p>
+
+<details>
+<summary><h3>A. Empat subruang struktural dekomposisi Kalman</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami partisi vektor keadaan menjadi komponen <em>co</em>, <em>cō</em>, <em>c̄o</em>, dan <em>c̄ō</em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Subruang terkendali dan teramati (<em>co</em>)</li>
+    <li>Subruang terkendali namun tak teramati (<em>cō</em>)</li>
+    <li>Subruang tak terkendali namun teramati (<em>c̄o</em>)</li>
+    <li>Subruang tak terkendali dan tak teramati (<em>c̄ō</em>)</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>R<sub>c</sub></em> = subruang terkendali (<em>im(C<sub>o</sub>)</em>); <em>N<sub>o</sub></em> = subruang tak teramati (<em>ker(O<sub>b</sub>)</em>).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung basis <em>R<sub>c</sub></em> dan <em>N<sub>o</sub></em>. 2. Bentuk irisan dan komplemen ortogonal untuk menyusun basis transformasi <em>T</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Hanya blok subruang <em>co</em> (terkendali dan teramati) yang berkontribusi pada fungsi alih input–output <em>G(s) = C<sub>co</sub>(sI - A<sub>co</sub>)<sup>-1</sup>B<sub>co</sub> + D</em>. <strong>Latihan:</strong> Subruang mana yang terhubung ke keluaran tetapi kebal terhadap masukan? <em>Jawaban:</em> <em>c̄o</em> (tak terkendali namun teramati).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada pengantar konseptual dan contoh orde rendah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 4.E (<em>Pemilihan sensor minimal dan kasus tak teramati fisik</em>) dan memasok landasan bagi Bab 5.B (<em>Konstruksi transformasi dekomposisi keterkendalian</em>). Rujukan: [S5] Bab 6; [S6] Bab 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira keempat subruang harus selalu memiliki dimensi lebih dari nol pada setiap sistem fisik.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Konstruksi transformasi dekomposisi keterkendalian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membangun matriks transformasi <em>P</em> untuk memisahkan bagian terkendali dari bagian yang terputus dari masukan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan <em>r</em> kolom bebas linier dari <em>C<sub>o</sub></em></li>
+    <li>Penambahan <em>n - r</em> vektor bebas linier sembarang</li>
+    <li>Bentuk blok segitiga atas matriks <em>(Ã, B̃, C̃)</em></li>
+    <li>Uji kutub tetap (<em>fixed modes</em>) pada blok tak terkendali</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>r = rank(C<sub>o</sub>)</em> = dimensi subruang terkendali; <em>A<sub>c̄</sub></em> = matriks dinamika mode tetap.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Susun basis kolom <em>C<sub>o</sub></em> menjadi <em>P<sub>1</sub></em>. 2. Lengkapi dengan <em>P<sub>2</sub></em> hingga <em>P = [P<sub>1</sub>, P<sub>2</sub>]</em> tak singular. 3. Hitung <em>Ã = P<sup>-1</sup>AP</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada bentuk hasil transformasi, blok kanan-bawah <em>A<sub>22</sub></em> memiliki nilai eigen yang tidak dapat digeser oleh umpan balik keadaan <em>u = -Kx</em> apa pun. <strong>Latihan:</strong> Bagaimana isi blok bawah <em>B̃<sub>2</sub></em>? <em>Jawaban:</em> Seluruhnya nol.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas implementasi SVD stabil untuk matriks berdimensi ratusan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 5.A (<em>Empat subruang struktural dekomposisi Kalman</em>) dan memasok landasan bagi Bab 5.C (<em>Konstruksi transformasi dekomposisi keteramatan</em>). Rujukan: [S5] Bab 6.3; [S6] Bab 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih vektor pelengkap <em>P<sub>2</sub></em> yang masih bergantung linier pada kolom <em>P<sub>1</sub></em> sehingga <em>P</em> menjadi singular.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Konstruksi transformasi dekomposisi keteramatan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memisahkan keadaan yang dapat dilihat oleh sensor dari keadaan yang berada di ruang nol matriks <em>O<sub>b</sub></em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencarian basis ruang nol <em>ker(O<sub>b</sub>)</em></li>
+    <li>Struktur blok segitiga bawah hasil transformasi</li>
+    <li>Pemeriksaan <em>C̃<sub>2</sub> = 0</em> pada blok tak teramati</li>
+    <li>Interpretasi respons sensor terhadap kondisi awal internal</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>q = rank(O<sub>b</sub>)</em> = dimensi subruang teramati; <em>n - q</em> = dimensi <em>ker(O<sub>b</sub>)</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cari basis <em>ker(O<sub>b</sub>)</em> sebagai kolom terakhir matriks transformasi. 2. Lengkapi dengan vektor bebas linier hingga penuh.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika suatu keadaan berada di <em>ker(O<sub>b</sub>)</em>, perubahan nilainya pada <em>t</em> = 0 tidak akan pernah muncul di sinyal keluaran <em>y(t)</em> untuk waktu berapa pun. <strong>Latihan:</strong> Apakah mode tak teramati muncul di fungsi alih? <em>Jawaban:</em> Tidak.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk sistem LTI kontinu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 5.B (<em>Konstruksi transformasi dekomposisi keterkendalian</em>) dan memasok landasan bagi Bab 5.D (<em>Realisasi minimal dan sifat sistem irreducible</em>). Rujukan: [S5] Bab 6.3; [S6] Bab 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan vektor ruang nol pada bagian kiri matriks transformasi sehingga blok nol berada di sisi yang tertukar.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Realisasi minimal dan sifat sistem irreducible</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan syarat agar suatu representasi ruang keadaan berukuran sekecil mungkin yang masih tepat mewakili fungsi alih <em>G(s)</em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Teorema Kalman: minimal jika dan hanya jika <em>co</em></li>
+    <li>Penghapusan mode <em>cō, c̄o, c̄ō</em></li>
+    <li>Keunikan realisasi minimal hingga transformasi keserupaan</li>
+    <li>Keterkaitan dengan derajat McMillan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>n<sub>min</sub></em> = orde realisasi minimal = dimensi blok <em>co</em> dalam dekomposisi Kalman.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lakukan dekomposisi Kalman. 2. Ekstrak sub-model <em>(A<sub>co</sub>, B<sub>co</sub>, C<sub>co</sub>, D)</em>. 3. Pastikan kedua peringkat <em>C<sub>o</sub></em> dan <em>O<sub>b</sub></em> sama dengan <em>n<sub>min</sub></em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Model orde-3 yang memiliki satu mode tak terkendali dan stabil cukup diwakili oleh realisasi minimal orde-2 untuk perancangan fungsi alih. <strong>Latihan:</strong> Apakah dua realisasi minimal dari fungsi alih yang sama selalu serupa? <em>Jawaban:</em> Ya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas reduksi model hampiran (<em>balanced truncation</em>).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 5.C (<em>Konstruksi transformasi dekomposisi keteramatan</em>) dan memasok landasan bagi Bab 5.E (<em>Implikasi dekomposisi Kalman bagi kendali industri</em>). Rujukan: [S5] Bab 6; [S8] Bag. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuang mode tak terkendali atau tak teramati yang tidak stabil (separuh kanan bidang-<em>s</em>) dari model keselamatan sistem nyata.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Implikasi dekomposisi Kalman bagi kendali industri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghubungkan teori empat subruang dengan praktik rekayasa seperti deteksi kegagalan sensor dan pemilihan aktuator.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Analisis mode resonansi struktur tersembunyi</li>
+    <li>Dampak <em>fixed modes</em> pada sistem terdistribusi</li>
+    <li>Checklist audit sebelum desain <em>pole placement</em></li>
+    <li>Keterkaitan antara dekomposisi Kalman dan keamanan operasi</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Fixed Mode</em> = nilai eigen sistem di blok <em>c̄</em> yang tidak terpengaruh oleh umpan balik keadaan linier.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa seluruh nilai eigen pada blok selain <em>co</em>. 2. Pastikan semuanya memiliki bagian riil negatif tegas sebelum melanjutkan desain.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Apabila motor tidak mampu menggerakkan mode getar rangka yang berfrekuensi tinggi namun meredam cepat, insinyur cukup memastikan mode tersebut berada di subruang <em>c̄</em> yang stabil. <strong>Latihan:</strong> Apa syarat mutlak agar blok <em>c̄</em> boleh diabaikan saat desain regulator? <em>Jawaban:</em> Seluruh nilai eigennya stabil.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain kendali adaptif untuk perubahan parameter fisik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 5.D (<em>Realisasi minimal dan sifat sistem irreducible</em>) dan memasok landasan bagi Bab 6.A (<em>Konsep umpan balik keadaan penuh dan dinamika lingkar tertutup</em>). Rujukan: [S5] Bab 6; [S7] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap mode <em>cō</em> yang tidak tampak di sensor aman untuk dibiarkan berosilasi tak terkendali hingga merusak struktur.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Desain Regulator dengan Pole Placement</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menurunkan hukum umpan balik keadaan penuh <em>u = -Kx</em> untuk menempatkan seluruh kutub lingkar tertutup di lokasi target.</p>
+
+<details>
+<summary><h3>A. Konsep umpan balik keadaan penuh dan dinamika lingkar tertutup</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan matriks sistem lingkar tertutup <em>A<sub>cl</sub> = A - BK</em> dan pengaruhnya terhadap kestabilan serta kecepatan respons.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Topologi diagram blok <em>u = -Kx</em></li>
+    <li>Persamaan karakteristik target <em>det(sI - A + BK) = 0</em></li>
+    <li>Teorema eksistensi penempatan kutub sebarang</li>
+    <li>Perbedaan dengan umpan balik keluaran PID klasik</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>K</em> ∈ ℝ<sup><em>m×n</em></sup> = matriks penguatan umpan balik keadaan; <em>A<sub>cl</sub> = A - BK</em> = matriks lingkar tertutup.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji syarat <em>rank(C<sub>o</sub>) = n</em>. 2. Tentukan lokasi kutub target <em>{p<sub>1</sub>, ..., p<sub>n</sub>}</em> sesuai spesifikasi transien. 3. Selesaikan untuk <em>K</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan <em>A = [[0, 1], [-2, -3]]</em>, <em>B = [[0], [1]]</em>, dan target kutub <em>-4, -5</em> (<em>s<sup>2</sup> + 9s + 20 = 0</em>), diperoleh <em>K = [18, 6]</em>. <strong>Latihan:</strong> Berapa nilai <em>A<sub>cl</sub></em>? <em>Jawaban:</em> <em>[[0, 1], [-20, -9]]</em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan seluruh keadaan <em>x(t)</em> dapat diukur sempurna tanpa derau.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 5.E (<em>Implikasi dekomposisi Kalman bagi kendali industri</em>) dan memasok landasan bagi Bab 6.B (<em>Penempatan kutub dengan penyamaan koefisien karakteristik</em>). Rujukan: [S1] Bab 10.2; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan tanda positif <em>A + BK</em> saat menurunkan matriks lingkar tertutup dari hukum kontrol negatif <em>u = -Kx</em>.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Penempatan kutub dengan penyamaan koefisien karakteristik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan penguatan <em>K</em> secara langsung dengan menyamakan koefisien polinomial <em>det(sI - A + BK)</em> terhadap polinomial target.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembentukan polinomial target dari <em>ζ</em> dan <em>ω<sub>n</sub></em></li>
+    <li>Penyusunan sistem persamaan linier untuk <em>k<sub>1</sub>, ..., k<sub>n</sub></em></li>
+    <li>Penggunaan praktis untuk orde-2 dan orde-3</li>
+    <li>Pemeriksaan kembali nilai eigen hasil</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>φ(s) = s<sup>n</sup> + α<sub>1</sub>s<sup>n-1</sup> + ... + α<sub>n</sub></em> = polinomial karakteristik lingkar tertutup yang diinginkan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ekspansi <em>det(sI - (A - BK))</em> secara simbolik. 2. Samakan koefisien tiap pangkat <em>s</em> dengan <em>φ(s)</em>. 3. Pecahkan untuk <em>k<sub>i</sub></em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Target <em>s = -4, -5</em> menghasilkan <em>2 + k<sub>1</sub> = 20 ⇒ k<sub>1</sub> = 18</em> dan <em>3 + k<sub>2</sub> = 9 ⇒ k<sub>2</sub> = 6</em>. <strong>Latihan:</strong> Cari <em>K</em> bila target kutub adalah <em>-3, -3</em> (<em>s<sup>2</sup> + 6s + 9</em>). <em>Jawaban:</em> <em>K = [7, 3]</em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menjadi panjang secara aljabar untuk sistem di atas orde-3.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 6.A (<em>Konsep umpan balik keadaan penuh dan dinamika lingkar tertutup</em>) dan memasok landasan bagi Bab 6.C (<em>Metode transformasi ke bentuk kanonis terkendali</em>). Rujukan: [S1] Bab 10.2; [S3] Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Keliru menjumlahkan tanda negatif pada suku <em>(s + 3 + k<sub>2</sub>)</em> saat menghitung determinan matriks 2×2.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Metode transformasi ke bentuk kanonis terkendali</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung <em>K</em> pada basis kanonis <em>(A<sub>c</sub>, B<sub>c</sub>)</em> yang mudah lalu mengembalikannya ke basis fisik semula.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan matriks transformasi <em>T = C<sub>o</sub> W</em></li>
+    <li>Perhitungan selisih koefisien <em>α<sub>i</sub> - a<sub>i</sub></em></li>
+    <li>Pengembalian basis <em>K = K<sub>c</sub> T<sup>-1</sup></em></li>
+    <li>Keunggulan sistematis untuk sistem orde menengah</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>K<sub>c</sub> = [α<sub>n</sub> - a<sub>n</sub>, ..., α<sub>1</sub> - a<sub>1</sub>]</em>; <em>T</em> = matriks transformasi dari bentuk fisik ke kanonis terkendali.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cari koefisien karakteristik terbuka <em>a<sub>i</sub></em> dan target <em>α<sub>i</sub></em>. 2. Bentuk <em>T</em> dan pastikan tak singular. 3. Hitung <em>K = [α<sub>n</sub> - a<sub>n</sub>, ..., α<sub>1</sub> - a<sub>1</sub>] T<sup>-1</sup></em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk sistem yang sudah berbentuk kanonis terkendali, <em>T = I</em> sehingga <em>k<sub>1</sub> = 20 - 2 = 18</em> dan <em>k<sub>2</sub> = 9 - 3 = 6</em> langsung terbaca. <strong>Latihan:</strong> Apakah rumus ini berlaku jika <em>C<sub>o</sub></em> singular? <em>Jawaban:</em> Tidak berlaku.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk sistem SISO.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 6.B (<em>Penempatan kutub dengan penyamaan koefisien karakteristik</em>) dan memasok landasan bagi Bab 6.D (<em>Rumus Ackermann untuk penempatan kutub SISO</em>). Rujukan: [S1] Bab 10.2; [S5] Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan <em>K<sub>c</sub></em> dengan <em>T</em> alih-alih <em>T<sup>-1</sup></em> ketika mengembalikan penguatan ke koordinat fisik.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Rumus Ackermann untuk penempatan kutub SISO</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan formula tertutup Ackermann untuk menghitung vektor penguatan <em>K</em> secara langsung tanpa transformasi koordinat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi polinomial matriks <em>φ(A)</em></li>
+    <li>Struktur baris pemilih <em>e<sub>n</sub><sup>T</sup> = [0 ... 0 1]</em></li>
+    <li>Pembuktian ringkas melalui Cayley–Hamilton</li>
+    <li>Peringatan kondisioning numerik untuk <em>n &gt; 6</em></li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>K = [0 ... 0 1] C<sub>o</sub><sup>-1</sup> φ(A)</em> = rumus Ackermann (1972) untuk sistem SISO.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung <em>C<sub>o</sub><sup>-1</sup></em>. 2. Evaluasi matriks <em>φ(A) = A<sup>n</sup> + α<sub>1</sub>A<sup>n-1</sup> + ... + α<sub>n</sub>I</em>. 3. Kalikan dari kiri dengan baris terakhir <em>C<sub>o</sub><sup>-1</sup></em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan <em>φ(A) = A<sup>2</sup> + 9A + 20I</em> pada <em>A = [[0, 1], [-2, -3]]</em> dan <em>C<sub>o</sub> = [[0, 1], [1, -3]]</em>, hasil eksak adalah <em>K = [18, 6]</em>. <strong>Latihan:</strong> Apakah <em>φ(A)</em> bernilai nol bila kutub target sama dengan kutub terbuka? <em>Jawaban:</em> Ya (Cayley–Hamilton), sehingga <em>K = [0, 0]</em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk satu masukan (SISO); untuk MIMO gunakan metode penempatan eigenstruktur.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 6.C (<em>Metode transformasi ke bentuk kanonis terkendali</em>) dan memasok landasan bagi Bab 6.E (<em>Pemilihan lokasi kutub target dan kendala usaha aktuator</em>). Rujukan: [S1] Bab 10.2; [S10] Hal. 297.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan konstanta skalar <em>α<sub>n</sub></em> tanpa mengalikannya dengan matriks identitas <em>I</em> saat mengevaluasi <em>φ(A)</em>.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Pemilihan lokasi kutub target dan kendala usaha aktuator</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerjemahkan spesifikasi <em>overshoot</em> dan <em>settling time</em> menjadi posisi kutub dominan sambil menjaga sinyal kontrol tetap realistis.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan <em>%OS</em> dengan rasio redaman <em>ζ</em></li>
+    <li>Hubungan <em>t<sub>s</sub>(2%) ≈ 4/(ζω<sub>n</sub>)</em></li>
+    <li>Pertukaran antara kecepatan respons dan saturasi aktuator</li>
+    <li>Penempatan kutub tak dominan (rasio 5×–10×)</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>ζ</em> = rasio redaman; <em>ω<sub>n</sub></em> = frekuensi alami [rad/s]; <em>u<sub>max</sub></em> = batas saturasi aktuator.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung <em>ζω<sub>n</sub></em> dari target waktu turun/tetap. 2. Hitung <em>K</em>. 3. Uji puncak <em>u(0) = -Kx(0)</em> agar tidak menjenuhkan aktuator.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Memindahkan kutub dari -1, -2 ke -4, -5 menghasilkan <em>K = [18, 6]</em>; bila digeser terlalu jauh ke -20, -25, nilai <em>k<sub>1</sub></em> melonjak ke 498 dan rawan saturasi. <strong>Latihan:</strong> Berapa perkiraan <em>t<sub>s</sub>(2%)</em> untuk pasangan kutub kompleks <em>-2 ± j2</em>? <em>Jawaban:</em> Sekitar 4 / 2 = 2 detik.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pemilihan optimal secara otomatis (LQR) dibahas di Buku 78.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 6.D (<em>Rumus Ackermann untuk penempatan kutub SISO</em>) dan memasok landasan bagi Bab 7.A (<em>Perbedaan masalah regulator otonom dan pelacakan referensi</em>). Rujukan: [S2] Bab 11; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan kutub lingkar tertutup 20× lebih cepat dari dinamika alami sehingga penguatan <em>K</em> membengkak dan memperkuat derau sensor.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Regulator Otonom dan Sistem Servo (Tracking Reference)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperluas desain regulator agar keluaran sistem mampu mengikuti referensi tangga dengan galat keadaan tunak nol.</p>
+
+<details>
+<summary><h3>A. Perbedaan masalah regulator otonom dan pelacakan referensi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan tujuan stabilisasi keadaan ke titik nol (regulator) dari pelacakan nilai set-point tak nol (servo).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sasaran <em>x(t) → 0</em> pada regulator</li>
+    <li>Sasaran <em>y(t) → r(t)</em> pada sistem servo</li>
+    <li>Konsekuensi galat tunak jika memakai <em>u = -Kx + r</em> mentah</li>
+    <li>Struktur pengumpanan maju referensi <em>N̄r</em></li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>r(t)</em> = sinyal referensi; <em>e<sub>ss</sub> = lim<sub>t→∞</sub>(r - y)</em> = galat keadaan tunak.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek apakah <em>y<sub>ss</sub> = r</em> pada persamaan <em>0 = (A - BK)x<sub>ss</sub> + Br</em>. 2. Tambahkan penskala referensi <em>N̄</em> atau aksi integral bila diperlukan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Tanpa <em>N̄</em> pada sistem <em>K = [18, 6]</em>, referensi <em>r</em> = 1 hanya menghasilkan <em>y<sub>ss</sub></em> = 1/20 = 0,05 (galat 95%). <strong>Latihan:</strong> Mengapa nilai <em>y<sub>ss</sub></em> mengecil saat <em>k<sub>1</sub></em> diperbesar? <em>Jawaban:</em> Karena penguatan DC lingkar tertutup berbanding terbalik dengan <em>2 + k<sub>1</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada referensi tangga konstan (tipe-0 dan tipe-1).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 6.E (<em>Pemilihan lokasi kutub target dan kendala usaha aktuator</em>) dan memasok landasan bagi Bab 7.B (<em>Perancangan prefilter feedforward N̄ untuk penguatan DC kesatuan</em>). Rujukan: [S1] Bab 10.3; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hukum <em>u = r - Kx</em> otomatis menghilangkan galat keadaan tunak seperti pada umpan balik keluaran kesatuan.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Perancangan prefilter feedforward N̄ untuk penguatan DC kesatuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung faktor pengali referensi skalar <em>N̄</em> agar penguatan DC lingkar tertutup tepat sama dengan satu.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan <em>N̄ = -1 / [C(A - BK)<sup>-1</sup>B]</em></li>
+    <li>Syarat sistem tidak memiliki nol transmisi di <em>s = 0</em></li>
+    <li>Kelemahan terhadap perubahan parameter dan gangguan konstan</li>
+    <li>Alternatif kombinasi <em>N<sub>x</sub></em> dan <em>N<sub>u</sub></em></li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>N̄</em> = konstanta prefilter referensi feedforward (skalar untuk SISO).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung <em>A<sub>cl</sub> = A - BK</em>. 2. Selesaikan <em>N̄ = -1 / (C A<sub>cl</sub><sup>-1</sup> B)</em>. 3. Terapkan <em>u = -Kx + N̄r</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk <em>A<sub>cl</sub> = [[0, 1], [-20, -9]]</em>, <em>B = [[0], [1]]</em>, dan <em>C = [1, 0]</em>, diperoleh nilai eksak <em>N̄ = 20,0</em> sehingga <em>y<sub>ss</sub> = r</em>. <strong>Latihan:</strong> Apa yang terjadi jika parameter pegas <em>k</em> berubah 10% di lapangan? <em>Jawaban:</em> Muncul galat tunak baru karena <em>N̄</em> tidak memiliki aksi integral.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak tahan terhadap gangguan beban konstan (gunakan subbab C).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 7.A (<em>Perbedaan masalah regulator otonom dan pelacakan referensi</em>) dan memasok landasan bagi Bab 7.C (<em>Penambahan aksi integral pada ruang keadaan (servo tipe-1)</em>). Rujukan: [S4] Bab 7.5; [S7] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan tanda minus di depan pecahan saat menghitung <em>N̄ = -1/[C(A-BK)<sup>-1</sup>B]</em> sehingga keluaran menuju <em>-r</em>.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Penambahan aksi integral pada ruang keadaan (servo tipe-1)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memperluas vektor keadaan dengan integrator galat <em>x<sub>i</sub></em> guna menjamin galat tunak nol terhadap referensi maupun gangguan tangga.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi keadaan integral <em>ẋ<sub>i</sub> = r - y = r - Cx</em></li>
+    <li>Pembentukan matriks teraugmentasi orde <em>n + 1</em></li>
+    <li>Syarat keterkendalian pasangan <em>(Ā, B̄)</em></li>
+    <li>Posisi titik nol di <em>s = 0</em> sebagai syarat perlu</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>x<sub>i</sub></em> = keadaan integral galat; <em>k<sub>i</sub></em> = penguatan aksi integral; <em>Ā, B̄</em> = matriks sistem teraugmentasi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bentuk <em>Ā = [[A, 0], [-C, 0]]</em> dan <em>B̄ = [[B], [0]]</em>. 2. Uji peringkat keterkendalian pasangan teraugmentasi. 3. Lakukan <em>pole placement</em> untuk <em>n + 1</em> kutub.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk sistem massa–pegas–peredam orde-2, penambahan integrator mengubah orde desain menjadi 3 sehingga menghasilkan <em>u = -k<sub>1</sub>x<sub>1</sub> - k<sub>2</sub>x<sub>2</sub> + k<sub>i</sub>x<sub>i</sub></em>. <strong>Latihan:</strong> Apa syarat nol transmisi agar integrator tidak membuat sistem tak terkendali? <em>Jawaban:</em> Plant tidak boleh memiliki nol di titik asal <em>s = 0</em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas mekanisme <em>anti-windup</em> saturasi lanjutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 7.B (<em>Perancangan prefilter feedforward N̄ untuk penguatan DC kesatuan</em>) dan memasok landasan bagi Bab 7.D (<em>Penolakan gangguan beban konstan secara analitis</em>). Rujukan: [S1] Bab 10.3; [S4] Bab 7.5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang integrator ketika plant sudah memiliki nol transmisi di <em>s = 0</em> sehingga menciptakan pasangan tak terkendali.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Penolakan gangguan beban konstan secara analitis</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan performa <em>N̄</em> versus kontrol integral ketika muncul gangguan beban <em>d(t) = d<sub>0</sub></em> di masukan plant.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model persamaan dengan gangguan <em>ẋ = Ax + Bu + Ed</em></li>
+    <li>Respons tunak gangguan pada regulator dengan <em>N̄</em></li>
+    <li>Penghapusan penuh efek gangguan oleh <em>x<sub>i</sub></em></li>
+    <li>Verifikasi lewat contoh numerik</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>d(t)</em> = sinyal gangguan eksternal; <em>E</em> = matriks distribusi gangguan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Masukkan suku gangguan ke persamaan lingkar tertutup. 2. Setel <em>ẋ = 0</em> pada kondisi tunak. 3. Pecahkan untuk <em>y<sub>ss</sub></em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada <em>u = -Kx + N̄r</em> dengan gangguan konstan <em>d<sub>0</sub> = 1</em>, keluaran bergeser sebesar <em>1/20 = 0,05</em>; dengan aksi integral, <em>y<sub>ss</sub></em> kembali tepat ke <em>r</em>. <strong>Latihan:</strong> Apakah aksi integral juga menolak gangguan sinusoid berfrekuensi tinggi? <em>Jawaban:</em> Tidak, hanya efektif pada frekuensi sangat rendah / DC.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada gangguan deterministik bertingkat tangga.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 7.C (<em>Penambahan aksi integral pada ruang keadaan (servo tipe-1)</em>) dan memasok landasan bagi Bab 7.E (<em>Evaluasi transien sistem servo dan kompromi overshoot</em>). Rujukan: [S2] Bab 11; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan letak masuknya gangguan (masukan plant vs. keluaran sensor) saat menganalisis penolakan gangguan.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Evaluasi transien sistem servo dan kompromi overshoot</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai pengaruh lokasi nol tambahan dan penempatan kutub integrator terhadap lonjakan awal respons tangga.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Efek <em>k<sub>i</sub></em> terlalu besar terhadap redaman transien</li>
+    <li>Aturan praktis posisi kutub integrator</li>
+    <li>Perbandingan waktu naik dan puncak sinyal kontrol</li>
+    <li>Simulasi konseptual respon tangga servo</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>t<sub>r</sub></em> = waktu naik (10%–90%); <em>%OS</em> = lonjakan maksimum; <em>t<sub>s</sub></em> = waktu penetapan (2%).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Letakkan kutub integrator sedikit di kiri kutub dominan atau sebanding dengan bagian riilnya. 2. Cek batas puncak torsi atau gaya aktuator.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Menempatkan kutub integrator 5× lebih jauh ke kiri dibanding kutub dominan umumnya memperkecil osilasi lambat tanpa memicu <em>overshoot</em> berlebih. <strong>Latihan:</strong> Apa akibat jika kutub integrator ditempatkan terlalu dekat sumbu imajiner? <em>Jawaban:</em> Waktu penetapan menjadi sangat lambat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pemilihan bobot energi optimal dibahas pada Buku 78 (LQR).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 7.D (<em>Penolakan gangguan beban konstan secara analitis</em>) dan memasok landasan bagi Bab 8.A (<em>Arsitektur pengamat keadaan orde penuh (full-order observer)</em>). Rujukan: [S3] Bab 12; [S7] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan nilai <em>k<sub>i</sub></em> yang sangat besar untuk mempercepat penghapusan galat sehingga respons menjadi berosilasi tajam.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Observer Luenberger dan Prinsip Pemisahan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini merancang pengamat keadaan orde penuh (Luenberger) untuk mengestimasi keadaan internal yang tidak diukur sensor.</p>
+
+<details>
+<summary><h3>A. Arsitektur pengamat keadaan orde penuh (full-order observer)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan prinsip kerja tiruan model plant yang dikoreksi secara kontinu oleh galat estimasi keluaran <em>y - ŷ</em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Struktur persamaan <em>ẋ̂ = Ax̂ + Bu + L(y - Cx̂)</em></li>
+    <li>Peran penguatan koreksi <em>L</em></li>
+    <li>Mengapa umpan balik <em>y - ŷ</em> mengalahkan simulasi lingkar terbuka</li>
+    <li>Persyaratan awal keteramatan pasangan <em>(A, C)</em></li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>x̂(t)</em> = vektor estimasi keadaan; <em>ŷ = Cx̂</em> = keluaran terestimasi; <em>L</em> ∈ ℝ<sup><em>n×p</em></sup> = matriks penguatan pengamat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan <em>(A, C)</em> teramati (atau minimal <em>detectable</em>). 2. Bentuk persamaan pengamat yang menyalin <em>(A, B, C)</em>. 3. Tambahkan suku koreksi <em>L(y - Cx̂)</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika model plant tepat dan <em>L = 0</em>, galat awal <em>e(0) = x(0) - x̂(0)</em> tidak pernah hilang apabila plant memiliki kutub marjinal atau tidak stabil. <strong>Latihan:</strong> Sinyal mana saja yang masuk ke blok pengamat? <em>Jawaban:</em> Masukan kontrol <em>u(t)</em> dan keluaran terukur <em>y(t)</em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup filter Kalman stokastik untuk derau Gaussian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 7.E (<em>Evaluasi transien sistem servo dan kompromi overshoot</em>) dan memasok landasan bagi Bab 8.B (<em>Dinamika galat estimasi dan kecepatan konvergensi</em>). Rujukan: [S1] Bab 10.4; [S9] Bag. 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memasukkan masukan <em>u(t)</em> yang sama ke dalam model pengamat sehingga galat estimasi terus membengkak saat sistem beraksi.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Dinamika galat estimasi dan kecepatan konvergensi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan persamaan otonom galat estimasi <em>ė = (A - LC)e</em> dan aturan praktis penempatan kutub pengamat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan <em>ė = (A - LC)e</em></li>
+    <li>Kebebasan memilih kecepatan peluruhan galat</li>
+    <li>Aturan praktis kutub pengamat 2×–5× lebih cepat dari pengontrol</li>
+    <li>Batas atas karena penguatan derau sensor</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>e(t) = x(t) - x̂(t)</em> = galat estimasi keadaan; <em>A<sub>obs</sub> = A - LC</em> = matriks dinamika pengamat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kurangkan persamaan <em>ẋ̂</em> dari <em>ẋ</em>. 2. Tentukan polinomial target <em>φ<sub>obs</sub>(s)</em>. 3. Pilih kutub 2×–5× lebih kiri dari kutub dominan pengontrol.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk kutub pengontrol di <em>-4, -5</em>, penempatan kutub pengamat di <em>-10, -12</em> memberi <em>φ<sub>obs</sub>(s) = s<sup>2</sup> + 22s + 120</em>, menghasilkan <em>L = [[19], [61]]</em>. <strong>Latihan:</strong> Berapa nilai eigen <em>A - LC</em>? <em>Jawaban:</em> -10 dan -12.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan model <em>(A, B, C)</em> bebas ketidakpastian parameter besar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 8.A (<em>Arsitektur pengamat keadaan orde penuh (full-order observer)</em>) dan memasok landasan bagi Bab 8.C (<em>Perhitungan penguatan L melalui dualitas dan Ackermann</em>). Rujukan: [S1] Bab 10.4; [S9] Bag. 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan kutub pengamat 20× lebih cepat dari pengontrol sehingga derau sensor kecil langsung diamplifikasi ke sinyal aktuator.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Perhitungan penguatan L melalui dualitas dan Ackermann</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan rumus tertutup Ackermann versi pengamat untuk sistem satu keluaran (SO) secara cepat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dualitas <em>(A, C) ↔ (A<sup>T</sup>, C<sup>T</sup>)</em></li>
+    <li>Rumus <em>L = φ<sub>obs</sub>(A) O<sub>b</sub><sup>-1</sup> [0 ... 0 1]<sup>T</sup></em></li>
+    <li>Verifikasi manual untuk orde-2</li>
+    <li>Pengecekan nilai eigen <em>A - LC</em></li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>O<sub>b</sub></em> = matriks keteramatan Kalman; <em>φ<sub>obs</sub>(A)</em> = evaluasi polinomial target pengamat pada matriks <em>A</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung <em>O<sub>b</sub><sup>-1</sup></em>. 2. Evaluasi <em>φ<sub>obs</sub>(A)</em>. 3. Kalikan dengan kolom terakhir <em>O<sub>b</sub><sup>-1</sup></em> untuk memperoleh <em>L</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada <em>A = [[0, 1], [-2, -3]]</em> dan <em>C = [1, 0]</em> (<em>O<sub>b</sub> = I</em>), <em>φ<sub>obs</sub>(A) = A<sup>2</sup> + 22A + 120I</em> memberikan kolom terakhir <em>L = [[19], [61]]</em>. <strong>Latihan:</strong> Periksa <em>trace(A - LC)</em>. <em>Jawaban:</em> -19 - 3 = -22 = (-10) + (-12).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk sistem dengan satu keluaran terukur.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 8.B (<em>Dinamika galat estimasi dan kecepatan konvergensi</em>) dan memasok landasan bagi Bab 8.D (<em>Prinsip pemisahan (separation principle) dan bukti blok segitiga</em>). Rujukan: [S1] Bab 10.4; [S10] Hal. 299.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan matriks <em>O<sub>b</sub><sup>-1</sup></em> di sisi kiri <em>φ<sub>obs</sub>(A)</em> alih-alih di sisi kanan.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Prinsip pemisahan (separation principle) dan bukti blok segitiga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa nilai eigen sistem gabungan pengontrol + pengamat adalah gabungan bebas dari nilai eigen <em>(A - BK)</em> dan <em>(A - LC)</em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Transformasi ke koordinat <em>[x; e]</em></li>
+    <li>Struktur matriks blok segitiga atas orde <em>2n</em></li>
+    <li>Pemfaktoran determinan karakteristik</li>
+    <li>Implikasi desain modular terpisah</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>det(sI<sub>2n</sub> - A<sub>tot</sub>) = det(sI - A + BK) · det(sI - A + LC)</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Rancang <em>K</em> seolah semua keadaan terukur. 2. Rancang <em>L</em> secara terpisah. 3. Gabungkan hukum kontrol <em>u = -Kx̂</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan <em>K = [18, 6]</em> dan <em>L = [[19], [61]]</em>, keempat kutub sistem gabungan orde-4 tetap tepat berada di <em>-4, -5, -10, -12</em>. <strong>Latihan:</strong> Apakah prinsip pemisahan berlaku jika ada ketidakpastian model besar? <em>Jawaban:</em> Tidak tepat; interaksi dapat menurunkan margin stabilitas.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku eksak hanya untuk sistem LTI ideal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 8.C (<em>Perhitungan penguatan L melalui dualitas dan Ackermann</em>) dan memasok landasan bagi Bab 8.E (<em>Fungsi alih kompensator pengontrol–pengamat</em>). Rujukan: [S1] Bab 10.5; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan <em>u = -Kx̂</em> lalu secara salah menyangka kutub pengamat tidak memengaruhi bentuk respons transien bila <em>e(0) ≠ 0</em>.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Fungsi alih kompensator pengontrol–pengamat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mewujudkan gabungan pengontrol <em>K</em> dan pengamat <em>L</em> sebagai satu kompensator dinamis dari keluaran <em>y</em> ke masukan <em>u</em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan ruang keadaan kompensator orde-<em>n</em></li>
+    <li>Bentuk <em>G<sub>c</sub>(s) = K(sI - A + BK + LC)<sup>-1</sup>L</em></li>
+    <li>Pemeriksaan stabilitas internal kompensator</li>
+    <li>Penerapan praktis di mikroprosesor atau PLC</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>G<sub>c</sub>(s)</em> = fungsi alih kompensator umpan balik keluaran dinamis.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Substitusi <em>u = -Kx̂</em> ke dalam persamaan pengamat. 2. Susun <em>ẋ̂ = (A - BK - LC)x̂ + Ly</em>. 3. Ekstrak fungsi alih dari <em>y</em> ke <em>-u</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada sistem orde-2, kompensator memiliki orde-2 sehingga mirip dengan filter <em>lead-lag</em> orde ganda. <strong>Latihan:</strong> Bolehkah nilai eigen <em>A - BK - LC</em> berada di sebelah kanan bidang-<em>s</em>? <em>Jawaban:</em> Diupayakan stabil agar implementasi kompensator mudah dirawat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada perancangan linier tanpa penjadwalan penguatan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 8.D (<em>Prinsip pemisahan (separation principle) dan bukti blok segitiga</em>) dan memasok landasan bagi Bab 9.A (<em>Motivasi efisiensi pengamat orde tereduksi</em>). Rujukan: [S4] Bab 7; [S7] Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memperbarui suku <em>-BKx̂</em> di dalam dinamika kompensator sehingga terbentuk fungsi alih dengan polaritas terbalik.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Pengamat Orde Tereduksi (Reduced-Order Observer)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini merancang pengamat berorde <em>n - p</em> yang hanya mengestimasi keadaan tak terukur untuk menghemat komputasi.</p>
+
+<details>
+<summary><h3>A. Motivasi efisiensi pengamat orde tereduksi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan pengamat orde penuh dengan orde tereduksi ketika sebagian keadaan telah diukur secara akurat oleh sensor.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Reduksi beban hitung dari orde <em>n</em> menjadi <em>n - p</em></li>
+    <li>Menghindari estimasi ulang variabel terukur</li>
+    <li>Trade-off sensitivitas derau pengukuran langsung</li>
+    <li>Kapan orde tereduksi lebih disukai</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>p</em> = jumlah keluaran independen terukur; <em>n - p</em> = jumlah keadaan yang belum terukur.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pisahkan vektor keadaan menjadi <em>x<sub>a</sub></em> (terukur) dan <em>x<sub>b</sub></em> (tak terukur). 2. Cek apakah sensor <em>y</em> memiliki tingkat derau rendah.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada sistem massa–pegas–peredam dengan sensor posisi (<em>n = 2, p = 1</em>), pengamat orde tereduksi hanya membutuhkan orde-1 untuk mengestimasi kecepatan. <strong>Latihan:</strong> Mengapa orde penuh lebih sering dipakai bila derau sensor tinggi? <em>Jawaban:</em> Karena orde penuh memfilter juga variabel terukur.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik penyaringan derau digital terpisah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 8.E (<em>Fungsi alih kompensator pengontrol–pengamat</em>) dan memasok landasan bagi Bab 9.B (<em>Partisi matriks dan persamaan pengamat orde n-p</em>). Rujukan: [S1] Bab 10.4; [S9] Bag. 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pengamat orde tereduksi langsung pada bacaan sensor yang sangat berderau sehingga derau mengalir mentah ke hukum kontrol.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Partisi matriks dan persamaan pengamat orde n-p</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan struktur blok matriks <em>(A<sub>aa</sub>, A<sub>ab</sub>, A<sub>ba</sub>, A<sub>bb</sub>)</em> dan hukum estimasi <em>x̂<sub>b</sub></em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Partisi vektor <em>x = [x<sub>a</sub>; x<sub>b</sub>]</em></li>
+    <li>Peran turunan keluaran <em>ẏ</em> sebagai pengukuran semu</li>
+    <li>Transformasi penghilang turunan <em>η = x̂<sub>b</sub> - L<sub>r</sub> y</em></li>
+    <li>Bentuk realisasi tanpa diferensiator murni</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>L<sub>r</sub></em> ∈ ℝ<sup><em>(n-p)×p</em></sup> = penguatan pengamat orde tereduksi; <em>η</em> = variabel keadaan bantu.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Susun blok <em>A<sub>aa</sub>, A<sub>ab</sub>, A<sub>ba</sub>, A<sub>bb</sub></em>. 2. Rancang <em>L<sub>r</sub></em> sehingga nilai eigen <em>A<sub>bb</sub> - L<sub>r</sub> A<sub>ab</sub></em> berada di lokasi target.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada sistem <em>A = [[0, 1], [-2, -3]]</em>, diperoleh <em>A<sub>bb</sub> = -3</em> dan <em>A<sub>ab</sub> = 1</em>; agar kutub pengamat berada di <em>-10</em>, pilih <em>L<sub>r</sub> = 7</em>. <strong>Latihan:</strong> Berapa orde persamaan diferensial untuk <em>η</em>? <em>Jawaban:</em> <em>n - p = 1</em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan <em>C = [I<sub>p</sub>, 0]</em> (dapat dicapai lewat transformasi awal).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 9.A (<em>Motivasi efisiensi pengamat orde tereduksi</em>) dan memasok landasan bagi Bab 9.C (<em>Uji keteramatan sub-pasangan (A_bb, A_ab)</em>). Rujukan: [S1] Bab 10.4; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengimplementasikan suku turunan <em>ẏ</em> langsung secara digital tanpa eliminasi melalui variabel bantu <em>η</em>.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Uji keteramatan sub-pasangan (A_bb, A_ab)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa keteramatan pasangan penuh <em>(A, C)</em> menjamin keteramatan pasangan tereduksi <em>(A<sub>bb</sub>, A<sub>ab</sub>)</em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat peringkat penuh untuk <em>(A<sub>bb</sub>, A<sub>ab</sub>)</em></li>
+    <li>Contoh kasus orde-2 dan orde-3</li>
+    <li>Implikasi bagi penempatan kutub <em>L<sub>r</sub></em></li>
+    <li>Verifikasi melalui dualitas</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>O<sub>r</sub> = [A<sub>ab</sub>; A<sub>ab</sub>A<sub>bb</sub>; ...]</em> = matriks keteramatan sub-sistem tereduksi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ekstrak blok <em>A<sub>bb</sub></em> dan <em>A<sub>ab</sub></em>. 2. Uji apakah <em>rank(O<sub>r</sub>) = n - p</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Karena <em>A<sub>ab</sub> = 1 ≠ 0</em> pada contoh massa–pegas–peredam, sub-pasangan skalar <em>(-3, 1)</em> otomatis teramati penuh. <strong>Latihan:</strong> Apakah sistem mungkin teramati penuh tetapi <em>(A<sub>bb</sub>, A<sub>ab</sub>)</em> tidak? <em>Jawaban:</em> Tidak mungkin.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada partisi <em>C = [I<sub>p</sub>, 0]</em>.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 9.B (<em>Partisi matriks dan persamaan pengamat orde n-p</em>) dan memasok landasan bagi Bab 9.D (<em>Bukti prinsip pemisahan untuk pengamat orde tereduksi</em>). Rujukan: [S5] Bab 6; [S6] Bab 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan transformasi basis untuk menukar <em>C</em> tetapi lupa ikut mengubah vektor <em>B</em> dan <em>A</em>.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Bukti prinsip pemisahan untuk pengamat orde tereduksi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan kutub sistem gabungan orde <em>2n - p</em> tetap merupakan gabungan bebas dari pengontrol dan pengamat tereduksi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Koordinat error <em>e<sub>b</sub> = x<sub>b</sub> - x̂<sub>b</sub></em></li>
+    <li>Struktur blok segitiga atas matriks total</li>
+    <li>Verifikasi <em>n + (n - p)</em> kutub</li>
+    <li>Kestabilan asimtotik total</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>A<sub>cl,red</sub></em> = matriks sistem gabungan orde <em>2n - p</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gabungkan hukum kontrol <em>u = -K<sub>a</sub>y - K<sub>b</sub>x̂<sub>b</sub></em>. 2. Periksa seluruh nilai eigen matriks gabungan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan <em>K = [18, 6]</em> dan <em>L<sub>r</sub> = 7</em>, ketiga kutub gabungan tepat berada di <em>-4, -5, -10</em>. <strong>Latihan:</strong> Berapa orde total sistem lingkar tertutup? <em>Jawaban:</em> 2 + 1 = 3.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup ketidakpastian model atau saturasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 9.C (<em>Uji keteramatan sub-pasangan (A_bb, A_ab)</em>) dan memasok landasan bagi Bab 9.E (<em>Perbandingan praktis orde penuh versus orde tereduksi</em>). Rujukan: [S1] Bab 10.4; [S9] Bag. 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menghubungkan bagian gain <em>K<sub>a</sub></em> ke <em>x̂<sub>b</sub></em> alih-alih langsung ke pengukuran <em>y</em>.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Perbandingan praktis orde penuh versus orde tereduksi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memberi pedoman keputusan bagi insinyur kendali dalam memilih arsitektur pengamat sesuai spesifikasi proyek.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Beban CPU dan memori di sistem tertanam</li>
+    <li>Kekebalan terhadap derau pengukuran frekuensi tinggi</li>
+    <li>Sensitivitas terhadap perubahan parameter plant</li>
+    <li>Rekomendasi untuk industri</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Noise Gain</em> = amplifikasi variansi derau sensor ke sinyal estimasi dan kontrol.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan rasio sinyal terhadap derau (SNR) sensor. 2. Pilih orde penuh bila derau tinggi atau komputasi memadai; pilih orde tereduksi bila SNR tinggi dan CPU terbatas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada mikrokontroler berdaya rendah yang mengukur posisi enkoder bersih, pengamat orde tereduksi memangkas jumlah operasi matriks sekitar 40%–50%. <strong>Latihan:</strong> Mana yang lebih mudah menahan derau kuantisasi? <em>Jawaban:</em> Pengamat orde penuh.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas filter Kalman penuh (di luar cakupan buku).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 9.D (<em>Bukti prinsip pemisahan untuk pengamat orde tereduksi</em>) dan memasok landasan bagi Bab 9.F (<em>Verifikasi implementasi diskret pengamat keadaan</em>). Rujukan: [S4] Bab 7; [S7] Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan pengamat orde tereduksi untuk menghemat sedikit memori sambil mengorbankan ketahanan terhadap derau.</p>
+
+</details>
+
+<details>
+<summary><h3>F. Verifikasi implementasi diskret pengamat keadaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan urutan eksekusi kode pengamat saat diimplementasikan pada waktu cuplik tetap <em>T<sub>s</sub></em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk pengamat prediksi (<em>predictor</em>) vs. terkini (<em>current</em>)</li>
+    <li>Urutan baca sensor, hitung <em>u[k]</em>, perbarui <em>x̂[k+1]</em></li>
+    <li>Pencegahan keterlambatan komputasi</li>
+    <li>Pengujian dengan sinyal tangga dan gangguan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>x̂[k|k]</em> = estimasi terkini; <em>x̂[k+1|k]</em> = estimasi satu langkah ke depan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Diskretisasi <em>(A, B, C)</em> ke <em>(A<sub>d</sub>, B<sub>d</sub>, C<sub>d</sub>)</em>. 2. Rancang <em>L<sub>d</sub></em> di dalam lingkaran satuan |<em>z</em>| &lt; 1.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk <em>T<sub>s</sub></em> = 0,01 s, menempatkan kutub diskret pengamat di <em>z ≈ 0,8–0,9</em> menjaga keseimbangan antara kecepatan dan kekebalan derau. <strong>Latihan:</strong> Apa akibat jika kutub pengamat diskret ditempatkan di <em>z = -0,9</em>? <em>Jawaban:</em> Respons berosilasi berganti tanda tiap cuplikan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemrograman driver ADC/DAC secara rinci.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 9.E (<em>Perbandingan praktis orde penuh versus orde tereduksi</em>) dan memasok landasan bagi Bab 10.A (<em>Sensitivitas nilai eigen terhadap variasi matriks A</em>). Rujukan: [S4] Bab 8; [S7] Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan nilai gain kontinu <em>L</em> langsung di persamaan beda diskret tanpa transformasi ulang di bidang-<em>z</em>.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Analisis Sensitivitas Parameter dan Ketangguhan Dasar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memeriksa bagaimana variasi parameter fisik <em>A</em> dan <em>B</em> menggeser kutub lingkar tertutup dan hasil estimasi.</p>
+
+<details>
+<summary><h3>A. Sensitivitas nilai eigen terhadap variasi matriks A</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengukur laju perubahan kutub sistem akibat gangguan kecil matriks keadaan melalui vektor eigen kiri dan kanan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Turunan tingkat pertama nilai eigen <em>dλ<sub>i</sub> = w<sub>i</sub><sup>T</sup> dA v<sub>i</sub></em></li>
+    <li>Normalisasi biorthogonal <em>w<sub>i</sub><sup>T</sup> v<sub>i</sub> = 1</em></li>
+    <li>Kondisi sensitivitas tinggi pada kutub kembar</li>
+    <li>Pemetaan elemen matriks paling kritis</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>S<sub>ij</sub><sup>(k)</sup> = ∂λ<sub>k</sub>/∂a<sub>ij</sub></em> = matriks sensitivitas kutub ke-<em>k</em>; <em>w<sub>k</sub>, v<sub>k</sub></em> = vektor eigen kiri dan kanan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung <em>v<sub>k</sub></em> dan <em>w<sub>k</sub></em> sehingga <em>w<sub>k</sub><sup>T</sup>v<sub>k</sub> = 1</em>. 2. Evaluasi hasil kali luar <em>w<sub>k</sub> v<sub>k</sub><sup>T</sup></em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Bila rasio norma <em>‖w‖‖v‖ = 15</em>, gangguan 0,01 pada elemen <em>A</em> berpotensi menggeser kutub hingga 0,15 rad/s. <strong>Latihan:</strong> Kapan sensitivitas mencapai minimum absolut? <em>Jawaban:</em> Saat matriks <em>A</em> bersifat normal (vektor eigen saling ortogonal).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup analisis nilai singular terstruktur <em>μ</em> (Buku 78).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 9.F (<em>Verifikasi implementasi diskret pengamat keadaan</em>) dan memasok landasan bagi Bab 10.B (<em>Pergeseran kutub akibat kesalahan massa dan redaman</em>). Rujukan: [S5] Bab 3; [S6] Bab 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menilai ketangguhan hanya dari jarak kutub ke sumbu imajiner tanpa memeriksa bilangan kondisi matriks vektor eigennya.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Pergeseran kutub akibat kesalahan massa dan redaman</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung seberapa jauh kutub lingkar tertutup melenceng saat massa beban bertambah 20% atau gesekan menurun.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemodelan perturbasi <em>A<sub>real</sub> = A<sub>nom</sub> + ΔA</em></li>
+    <li>Evaluasi ulang <em>det(sI - A<sub>real</sub> + BK)</em></li>
+    <li>Bandingkan redaman nominal terhadap kondisi beban maksimum</li>
+    <li>Batas aman perubahan koefisien pegas</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Δm</em> = deviasi massa [%]; <em>Δb</em> = variasi koefisien redaman [%]; <em>ζ<sub>min</sub></em> = batas bawah rasio redaman.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung <em>A<sub>real</sub></em> pada massa +20% dan -20%. 2. Evaluasi nilai eigen <em>A<sub>real</sub> - BK</em> untuk kedua kasus ekstrem.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan <em>K = [18, 6]</em> tetap, jika massa naik 25% maka <em>a<sub>21</sub></em> dan <em>a<sub>22</sub></em> terbagi 1,25 sehingga frekuensi alami turun dan kutub bergerak mendekati sumbu imajiner. <strong>Latihan:</strong> Apakah kenaikan massa biasanya memperlambat atau mempercepat respons? <em>Jawaban:</em> Memperlambat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk variasi parameter konstan (<em>time-invariant</em>).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 10.A (<em>Sensitivitas nilai eigen terhadap variasi matriks A</em>) dan memasok landasan bagi Bab 10.C (<em>Ketahanan pengamat saat parameter plant meleset</em>). Rujukan: [S2] Bab 4; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyetel penguatan <em>K</em> hanya pada massa kosong lalu lupa menguji stabilitas pada kondisi beban penuh.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Ketahanan pengamat saat parameter plant meleset</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis timbulnya galat estimasi tunak apabila matriks model di dalam pengamat berbeda dari plant sebenarnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan galat terkopling <em>ė = (A - LC)e + ΔAx + ΔBu</em></li>
+    <li>Peran penguatan <em>L</em> besar dalam menekan efek <em>ΔA</em></li>
+    <li>Bahaya kopling balik antara <em>e</em> dan keadaan <em>x</em></li>
+    <li>Kompromi penolakan kesalahan model vs. derau</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>ΔA = A<sub>p</sub> - A<sub>m</sub></em> = selisih matriks plant terhadap model; <em>ΔB = B<sub>p</sub> - B<sub>m</sub></em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kurangkan persamaan pengamat bermodel <em>(A<sub>m</sub>, B<sub>m</sub>)</em> dari plant <em>(A<sub>p</sub>, B<sub>p</sub>)</em>. 2. Identifikasi suku pemaksa <em>ΔAx + ΔBu</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Kesalahan 15% pada resistansi jangkar motor membuat estimasi arus bias saat torsi beban konstan, namun bias mengecil seiring naiknya <em>‖L‖</em>. <strong>Latihan:</strong> Apakah prinsip pemisahan tetap eksak bila <em>ΔA ≠ 0</em>? <em>Jawaban:</em> Tidak eksak.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pengamat gangguan (<em>disturbance observer</em>) lanjut.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 10.B (<em>Pergeseran kutub akibat kesalahan massa dan redaman</em>) dan memasok landasan bagi Bab 10.D (<em>Pemeriksaan margin penguatan dan fasa ekivalen</em>). Rujukan: [S4] Bab 7; [S7] Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pengamat Luenberger otomatis tahan terhadap kesalahan model 50% hanya karena nilai eigen <em>A - LC</em> sangat cepat.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Pemeriksaan margin penguatan dan fasa ekivalen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi lingkar <em>u = -Kx̂</em> kembali ke domain frekuensi untuk membaca margin penguatan (GM) dan margin fasa (PM).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi alih lingkar terbuka <em>L(s) = K(sI - A)<sup>-1</sup>B</em></li>
+    <li>Aturan GM ≥ 6 dB dan PM ≥ 45°</li>
+    <li>Hilangnya jaminan margin ideal saat pengamat ditambahkan</li>
+    <li>Plot Bode dan Nyquist kompensator penuh</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>GM</em> = margin penguatan [dB]; <em>PM</em> = margin fasa [°]; <em>ω<sub>cp</sub></em> = frekuensi persilangan penguatan [rad/s].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bentuk <em>L(s)</em> di titik masukan aktuator. 2. Evaluasi magnitudo dan fasa pada diagram Bode/Nyquist.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Umpan balik keadaan penuh ideal tanpa pengamat tidak menjamin <em>PM</em> besar bila kutub ditempatkan sembarangan; gabungan dengan pengamat bahkan bisa menurunkan <em>PM</em> di bawah 30°. <strong>Latihan:</strong> Di mana titik potong lingkar untuk memeriksa GM dan PM sistem SISO? <em>Jawaban:</em> Tepat di saluran masukan plant <em>u(t)</em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teknik pemulihan LTR (<em>Loop Transfer Recovery</em>) berada di Buku 78.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 10.C (<em>Ketahanan pengamat saat parameter plant meleset</em>) dan memasok landasan bagi Bab 10.E (<em>Uji skenario terburuk (worst-case corner analysis)</em>). Rujukan: [S4] Bab 7; [S7] Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan uji margin frekuensi karena merasa semua nilai eigen lingkar tertutup sudah negatif.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Uji skenario terburuk (worst-case corner analysis)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun matriks kombinasi sudut ekstrem parameter untuk menjamin kestabilan sebelum pengujian perangkat keras.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan batas atas/bawah untuk tiap parameter</li>
+    <li>Pemetaan 2<sup><em>q</em></sup> kombinasi sudut ekstrem</li>
+    <li>Verifikasi batas lonjakan <em>u<sub>max</sub></em> dan <em>%OS</em></li>
+    <li>Dokumentasi amplop operasi aman</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>q</em> = jumlah parameter tak pasti; <em>2<sup>q</sup></em> = jumlah titik sudut uji pada hiperkubus parameter.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan rentang toleransi manufaktur tiap parameter. 2. Uji stabilitas dan puncak sinyal kendali pada seluruh sudut ekstrem.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk 3 parameter tak pasti (<em>m, b, k</em>), evaluasi 2<sup>3</sup> = 8 titik sudut mengonfirmasi tidak ada kutub melintasi sumbu imajiner. <strong>Latihan:</strong> Berapa kombinasi sudut untuk 4 parameter bebas? <em>Jawaban:</em> 16 kombinasi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukan pengganti sertifikasi robus formal berbasis <em>H<sub>∞</sub></em>.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 10.D (<em>Pemeriksaan margin penguatan dan fasa ekivalen</em>) dan memasok landasan bagi Bab 11.A (<em>Kriteria peringkat keteramatan untuk seleksi sensor</em>). Rujukan: [S2] Bab 11; [S7] Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memvariasikan satu parameter setiap kali uji dan melewatkan interaksi terburuk saat semua parameter bergeser bersamaan.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Keterbatasan Pengukuran dan Desain Sensor Minimal</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas pemilihan titik ukur fisik, dampak resolusi sensor, serta trade-off jumlah sensor versus kinerja kendali.</p>
+
+<details>
+<summary><h3>A. Kriteria peringkat keteramatan untuk seleksi sensor</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyaring daftar kandidat sensor fisik berdasarkan peringkat matriks <em>O<sub>b</sub></em> dan nilai singular terkecilnya <em>σ<sub>min</sub></em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi <em>σ<sub>min</sub>(O<sub>b</sub>)</em> tiap kandidat sensor</li>
+    <li>Ranking kombinasi satu versus dua sensor</li>
+    <li>Biaya perangkat keras versus kekokohan estimasi</li>
+    <li>Eliminasi penempatan sensor buta</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>σ<sub>min</sub>(O<sub>b</sub>)</em> = nilai singular terkecil matriks keteramatan; <em>SNR</em> = rasio sinyal terhadap derau [dB].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Susun matriks <em>C<sub>i</sub></em> untuk tiap opsi sensor. 2. Hitung peringkat dan <em>σ<sub>min</sub></em>. 3. Pilih sensor dengan <em>σ<sub>min</sub></em> terbesar dalam batas anggaran.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada sistem dua massa berpegas lunak, memasang sensor posisi di massa ke-2 menghasilkan <em>σ<sub>min</sub></em> lebih tinggi dibanding memasangnya di titik tumpu kaku. <strong>Latihan:</strong> Apakah sensor kedua selalu wajib bila <em>rank(O<sub>b</sub>) = n</em> sudah tercapai? <em>Jawaban:</em> Tidak wajib, kecuali untuk menekan amplifikasi derau.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas alokasi jaringan sensor nirkabel.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 10.E (<em>Uji skenario terburuk (worst-case corner analysis)</em>) dan memasok landasan bagi Bab 11.B (<em>Pengaruh derau kuantisasi ADC pada estimasi kecepatan</em>). Rujukan: [S5] Bab 6; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghabiskan anggaran pada dua sensor identik di lokasi yang sama sehingga tidak menambah informasi keteramatan mode internal.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Pengaruh derau kuantisasi ADC pada estimasi kecepatan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengukur besarnya riak sinyal kecepatan hasil pengamat ketika input posisi berasal dari enkoder atau ADC beresolusi terbatas.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah kuantisasi <em>Δq = FS / 2<sup>N</sup></em></li>
+    <li>Variansi derau kuantisasi <em>Δq<sup>2</sup> / 12</em></li>
+    <li>Amplifikasi derau melalui matriks penguatan <em>L</em></li>
+    <li>Pilihan filter <em>low-pass</em> pra-pengamat</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>N</em> = resolusi bit ADC; <em>FS</em> = rentang penuh tegangan/posisi; <em>Δq</em> = resolusi langkah terkecil.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung <em>Δq</em> dari jumlah pulsa enkoder per putaran. 2. Simulasikan sinyal tangga diskret masuk ke pengamat untuk mengamati riak kecepatan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Enkoder 1000 PPR menghasilkan langkah 0,36°; bila pengamat disetel terlalu cepat (<em>l<sub>2</sub> = 61</em>), lonjakan 0,36° memicu pulsa torsi tinggi sesaat. <strong>Latihan:</strong> Berapa faktor pengurangan derau saat resolusi naik dari 10-bit ke 12-bit? <em>Jawaban:</em> Turun 4× lipat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup desain konverter analog-digital.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 11.A (<em>Kriteria peringkat keteramatan untuk seleksi sensor</em>) dan memasok landasan bagi Bab 11.C (<em>Keterlambatan pengukuran (time delay) dan dampaknya</em>). Rujukan: [S4] Bab 8; [S7] Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan kutub pengamat setinggi mungkin untuk respon cepat tanpa mengecek ukuran pulsa kuantisasi enkoder di lapangan.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Keterlambatan pengukuran (time delay) dan dampaknya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis degradasi margin fasa akibat jeda komunikasi bus, penyaringan digital, dan waktu konversi sensor.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model hampiran Padé orde-1 untuk jeda <em>e<sup>-sτ<sub>d</sub></sup></em></li>
+    <li>Pengurangan fasa <em>Δφ = -ω τ<sub>d</sub></em> [rad]</li>
+    <li>Batas maksimum jeda yang masih menjaga stabilitas</li>
+    <li>Kompensasi ruang keadaan dengan menambah keadaan tunda</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>τ<sub>d</sub></em> = keterlambatan murni sensor/jaringan [s]; <em>Δφ</em> = kehilangan margin fasa [°].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ukur jeda total dari pembacaan ADC hingga pembaruan PWM. 2. Hitung kehilangan fasa pada frekuensi persilangan <em>ω<sub>cp</sub></em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jeda 20 ms pada sistem dengan <em>ω<sub>cp</sub></em> = 15 rad/s mengurangi margin fasa sebesar 17,2°, cukup untuk memicu osilasi tajam. <strong>Latihan:</strong> Jika batas kehilangan fasa adalah 10° pada <em>ω<sub>cp</sub></em> = 10 rad/s, berapa jeda maksimum? <em>Jawaban:</em> Sekitar 17,5 ms.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas prediktor Smith khusus waktu tunda besar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 11.B (<em>Pengaruh derau kuantisasi ADC pada estimasi kecepatan</em>) dan memasok landasan bagi Bab 11.D (<em>Deteksi kehilangan sinyal sensor pada sistem teramati</em>). Rujukan: [S2] Bab 10; [S7] Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memodelkan sensor bus lapangan seolah instan tanpa menyertakan latensi siklus PLC atau filter anti-aliasing.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Deteksi kehilangan sinyal sensor pada sistem teramati</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memanfaatkan residu inovasi <em>r(t) = y(t) - Cx̂(t)</em> untuk mengenali putus kabel, macet nilai, atau penyimpangan sensor.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembentukan sinyal residu <em>r = y - ŷ</em></li>
+    <li>Nilai ambang alarm dan jendela waktu <em>debounce</em></li>
+    <li>Membedakan gangguan beban vs. gagal sensor</li>
+    <li>Prosedur beralih ke mode berhenti aman</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>r(t) = y(t) - Cx̂(t)</em> = residu pengamat; <em>r<sub>th</sub></em> = ambang deteksi kesalahan terukur.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pantau amplitudo <em>|r(t)|</em> selama operasi normal. 2. Tetapkan <em>r<sub>th</sub></em> di atas 3× puncak derau alami. 3. Picu alarm jika terlampaui berurutan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Ketika kabel enkoder putus (sinyal terbaca konstan nol) saat motor terus berputar, residu <em>|y - ŷ|</em> melonjak tajam dalam beberapa pulsa cuplik. <strong>Latihan:</strong> Mengapa dibutuhkan waktu <em>debounce</em> sebelum alarm aktif? <em>Jawaban:</em> Untuk mencegah alarm palsu akibat satu lonjakan derau acak.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada diagnostik tunggal, bukan isolasi multikesalahan (FDI) lanjut.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 11.C (<em>Keterlambatan pengukuran (time delay) dan dampaknya</em>) dan memasok landasan bagi Bab 11.E (<em>Panduan praktis menentukan titik pasang sensor</em>). Rujukan: [S4] Bab 7; [S7] Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan sinyal sensor bernilai beku masuk terus ke hukum kontrol <em>u = -Kx̂</em> hingga motor berlari tak terkendali.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Panduan praktis menentukan titik pasang sensor</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum daftar periksa mekanis, elektris, dan dinamis sebelum mengunci lokasi pemasangan sensor di mesin nyata.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hindari simpul getaran mekanik (<em>vibration nodes</em>)</li>
+    <li>Minimalkan panjang kabel sinyal analog sensitif</li>
+    <li>Kemudahan kalibrasi dan perawatan berkala</li>
+    <li>Sinkronisasi antara koordinat fisik dan matriks <em>C</em></li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Co-located Sensor</em> = sensor yang dipasang tepat pada titik kerja yang sama dengan aktuator gaya/torsi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa lokasi terhadap kekakuan braket. 2. Uji peringkat keteramatan dan <em>σ<sub>min</sub></em> pada posisi final. 3. Kunci definisi <em>C</em> di dokumen model.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pemasangan sensor <em>co-located</em> pada lengan fleksibel menghasilkan fasa lebih bersahabat sehingga penguatan kendali aman dinaikkan lebih tinggi dibanding sensor di ujung jauh. <strong>Latihan:</strong> Apa risiko memasang enkoder pada poros belakang yang terpisah kopling karet lunak? <em>Jawaban:</em> Menambah dinamika resonansi tak termodelkan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas mekanisme pelindung IP atau tahan ledak.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 11.D (<em>Deteksi kehilangan sinyal sensor pada sistem teramati</em>) dan memasok landasan bagi Bab 12.A (<em>Pemodelan ruang keadaan motor DC arus-kecepatan-posisi</em>). Rujukan: [S2] Bab 4; [S3] Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah posisi fisik sensor di bengkel tanpa memperbarui baris matriks <em>C</em> pada perangkat lunak pengamat.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Implementasi Sistem Ruang Keadaan untuk Motor DC</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan konsep keterkendalian, keteramatan, <em>pole placement</em>, dan pengamat pada model elektromekanik motor DC.</p>
+
+<details>
+<summary><h3>A. Pemodelan ruang keadaan motor DC arus-kecepatan-posisi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan model linier orde-3 dengan variabel posisi sudut <em>θ</em>, kecepatan sudut <em>ω</em>, dan arus jangkar <em>i<sub>a</sub></em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hukum tegangan Kirchhoff pada kumparan jangkar</li>
+    <li>Persamaan torsi mekanik beban inersia <em>J</em></li>
+    <li>Konstanta ggl balik <em>K<sub>e</sub></em> dan torsi <em>K<sub>t</sub></em></li>
+    <li>Susunan matriks 3×3 dari parameter lembar data</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>R<sub>a</sub></em> [Ω], <em>L<sub>a</sub></em> [H], <em>J</em> [kg·m²], <em>b</em> [N·m·s/rad], <em>K<sub>t</sub></em> [N·m/A], <em>K<sub>e</sub></em> [V·s/rad].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Substitusikan <em>v<sub>a</sub> = R<sub>a</sub>i<sub>a</sub> + L<sub>a</sub>(di<sub>a</sub>/dt) + K<sub>e</sub>ω</em>. 2. Hubungkan <em>Jω̇ + bω = K<sub>t</sub>i<sub>a</sub></em>. 3. Tambahkan <em>θ̇ = ω</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan <em>R<sub>a</sub></em>=1 Ω, <em>L<sub>a</sub></em>=0,5 H, <em>J</em>=0,01, <em>b</em>=0,1, <em>K<sub>t</sub>=K<sub>e</sub></em>=0,01, diperoleh tiga kutub terbuka di 0, -2, dan -10 rad/s. <strong>Latihan:</strong> Sebutkan jumlah variabel keadaan motor DC bila posisi sudut diabaikan. <em>Jawaban:</em> 2 (<em>ω</em> dan <em>i<sub>a</sub></em>).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan saturasi magnetik dan gesekan statis Coulomb.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 11.E (<em>Panduan praktis menentukan titik pasang sensor</em>) dan memasok landasan bagi Bab 12.B (<em>Uji Kalman dan PBH dengan satu sensor enkoder</em>). Rujukan: [S1] Bab 3; [S3] Bab 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur satuan kecepatan rpm langsung ke persamaan diferensial tanpa mengonversi ke rad/s.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Uji Kalman dan PBH dengan satu sensor enkoder</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan keterkendalian tegangan jangkar dan keteramatan penuh seluruh tiga keadaan hanya dari pembacaan posisi sudut <em>θ</em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi <em>rank(C<sub>o</sub>) = 3</em> dari tegangan <em>v<sub>a</sub></em></li>
+    <li>Evaluasi <em>rank(O<sub>b</sub>) = 3</em> dari sensor <em>θ</em></li>
+    <li>Pemeriksaan mode di titik asal <em>λ = 0</em></li>
+    <li>Perhitungan bilangan kondisi kedua matriks</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>C = [1, 0, 0]</em> = matriks keluaran enkoder posisi sudut tunggal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bentuk <em>C<sub>o</sub> = [B, AB, A<sup>2</sup>B]</em> dan hitung determinan. 2. Bentuk <em>O<sub>b</sub> = [C; CA; CA<sup>2</sup>]</em> dan periksa peringkatnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Selama <em>K<sub>t</sub> ≠ 0</em> dan <em>L<sub>a</sub> &gt; 0</em>, motor DC teruji <em>controllable</em> penuh terhadap tegangan input sekaligus <em>observable</em> penuh dari enkoder posisi. <strong>Latihan:</strong> Apa yang terjadi pada keterkendalian bila <em>K<sub>t</sub> = 0</em>? <em>Jawaban:</em> Peringkat jatuh karena torsi terputus dari arus.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan parameter listrik dan mekanik diketahui cukup akurat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 12.A (<em>Pemodelan ruang keadaan motor DC arus-kecepatan-posisi</em>) dan memasok landasan bagi Bab 12.C (<em>Desain penguatan umpan balik keadaan untuk kontrol posisi</em>). Rujukan: [S1] Bab 9.6; [S5] Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa melakukan penskalaan satuan saat menghitung <em>det(C<sub>o</sub>)</em> karena <em>L<sub>a</sub></em> dan <em>J</em> berskala milimili sehingga terbaca nyaris nol.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Desain penguatan umpan balik keadaan untuk kontrol posisi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menempatkan ketiga kutub lingkar tertutup motor DC agar posisi sudut merespons cepat tanpa lonjakan berlebih.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan pasangan kutub dominan dari target <em>t<sub>s</sub></em></li>
+    <li>Penempatan kutub listrik ketiga jauh di kiri</li>
+    <li>Perhitungan vektor <em>K = [k<sub>θ</sub>, k<sub>ω</sub>, k<sub>i</sub>]</em></li>
+    <li>Pengecekan batas tegangan catu daya 24 V</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>k<sub>θ</sub></em> [V/rad], <em>k<sub>ω</sub></em> [V·s/rad], <em>k<sub>i</sub></em> [V/A] = tiga elemen penguatan umpan balik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan kutub target (misal <em>-4±j4, -20</em>). 2. Terapkan rumus Ackermann untuk memperoleh <em>K</em>. 3. Tambahkan prefilter <em>N̄</em> untuk referensi sudut.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk langkah sudut 1 rad, verifikasi awal memastikan tegangan puncak <em>u(0) = N̄r</em> tidak melampaui batas pasokan catu daya penggerak motor. <strong>Latihan:</strong> Bagaimana cara menjaga tegangan awal agar tidak saturasi? <em>Jawaban:</em> Geser kutub dominan lebih dekat atau batasi laju referensi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup <em>anti-windup</em> arus berlebih penggerak H-bridge.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 12.B (<em>Uji Kalman dan PBH dengan satu sensor enkoder</em>) dan memasok landasan bagi Bab 12.D (<em>Desain pengamat arus dan kecepatan berbasis enkoder</em>). Rujukan: [S1] Bab 10.2; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang kutub ketiga melampaui frekuensi PWM penggerak motor sehingga timbul interferensi switching.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Desain pengamat arus dan kecepatan berbasis enkoder</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membangun pengamat orde penuh untuk mengestimasi kecepatan dan arus motor sehingga tidak perlu membeli takometer dan sensor arus eksternal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penempatan tiga kutub pengamat 3× lebih cepat dari pengontrol</li>
+    <li>Perhitungan vektor <em>L = [l<sub>1</sub>, l<sub>2</sub>, l<sub>3</sub>]<sup>T</sup></em></li>
+    <li>Uji peluruhan galat dari <em>x̂(0) = 0</em></li>
+    <li>Analisis kekebalan terhadap lonjakan torsi beban</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>x̂ = [θ̂, ω̂, î<sub>a</sub>]<sup>T</sup></em> = vektor estimasi internal motor DC.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bentuk polinomial target pengamat orde-3. 2. Hitung <em>L</em> lewat dualitas. 3. Verifikasi seluruh nilai eigen <em>A - LC</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Saat poros ditahan mendadak (torsi beban eksternal naik), estimasi arus <em>î<sub>a</sub></em> dapat berbeda dari arus asli kecuali ditambahkan gangguan keadaan teraugmentasi. <strong>Latihan:</strong> Variabel mana yang tetap wajib diukur fisik pada konfigurasi ini? <em>Jawaban:</em> Posisi sudut <em>θ</em> melalui enkoder.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukan pengganti proteksi arus hubung singkat perangkat keras.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 12.C (<em>Desain penguatan umpan balik keadaan untuk kontrol posisi</em>) dan memasok landasan bagi Bab 12.E (<em>Analisis perbandingan dengan kontrol PID kaskade</em>). Rujukan: [S1] Bab 10.4; [S9] Bag. 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan estimasi arus pengamat sebagai satu-satunya sakelar proteksi hubung singkat penggerak motor.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Analisis perbandingan dengan kontrol PID kaskade</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan kelebihan dan kelemahan pendekatan ruang keadaan terhadap arsitektur standar industri PID posisi–kecepatan–arus.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kemudahan penalaan lapangan (<em>tuning</em>) di pabrik</li>
+    <li>Transparansi batas saturasi internal tiap lingkar</li>
+    <li>Keunggulan ruang keadaan pada dinamika terkopling</li>
+    <li>Panduan kapan memilih PID vs. ruang keadaan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Cascade PID</em> = tiga lingkar umpan balik seri (arus dalam, kecepatan tengah, posisi luar).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nilai ketersediaan sensor arus/kecepatan. 2. Pertimbangkan tingkat pengetahuan tim perawatan mesin sebelum menentukan arsitektur akhir.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada servo industri tunggal yang sudah memiliki driver arus internal, PID kaskade jauh lebih mudah dibatasi arusnya; ruang keadaan unggul saat dua atau lebih sumbu terkopling kuat. <strong>Latihan:</strong> Apa kelebihan utama PID kaskade untuk keselamatan arus? <em>Jawaban:</em> Batas saturasi arus dapat dijepit eksplisit di referensi lingkar dalam.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penyetelan otomatis PID berbasis relai.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 12.D (<em>Desain pengamat arus dan kecepatan berbasis enkoder</em>) dan memasok landasan bagi Bab 13.A (<em>Penurunan matriks keadaan orde-4 dari hukum Newton</em>). Rujukan: [S2] Bab 11; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti driver servo siap pakai dengan kontroler ruang keadaan kustom tanpa menyediakan pembatas arus perangkat keras.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Implementasi untuk Sistem Massa–Pegas–Peredam Ganda</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas sistem mekanik orde-4 dua derajat kebebasan untuk menunjukkan interaksi antar-mode getaran.</p>
+
+<details>
+<summary><h3>A. Penurunan matriks keadaan orde-4 dari hukum Newton</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun model ruang keadaan dua kereta bermassa terhubung pegas dan peredam secara eksak.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Diagram benda bebas massa <em>m<sub>1</sub></em> dan <em>m<sub>2</sub></em></li>
+    <li>Pemilihan vektor keadaan <em>[q<sub>1</sub>, q̇<sub>1</sub>, q<sub>2</sub>, q̇<sub>2</sub>]<sup>T</sup></em></li>
+    <li>Matriks kekakuan dan redaman terkopling</li>
+    <li>Pemeriksaan simetri energi total</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>m<sub>1</sub>, m<sub>2</sub></em> [kg]; <em>k<sub>1</sub>, k<sub>2</sub></em> [N/m]; <em>b<sub>1</sub>, b<sub>2</sub></em> [N·s/m]; <em>u</em> = gaya pada massa pertama [N].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis kedua persamaan Newton orde-2. 2. Nyatakan percepatan <em>q̈<sub>1</sub>, q̈<sub>2</sub></em> terpisah. 3. Susun dalam matriks 4×4.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dua pasang kutub kompleks konjugat muncul sesuai dua frekuensi alami getaran (mode sefase berfrekuensi rendah dan mode berlawanan berfrekuensi tinggi). <strong>Latihan:</strong> Berapa ukuran matriks <em>B</em> untuk satu gaya tunggal? <em>Jawaban:</em> 4 × 1.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada pegas linier Hukum Hooke.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 12.E (<em>Analisis perbandingan dengan kontrol PID kaskade</em>) dan memasok landasan bagi Bab 13.B (<em>Identifikasi mode gerak sefase dan berlawanan fase</em>). Rujukan: [S1] Bab 2; [S3] Bab 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menuliskan tanda gaya pegas kopel <em>k<sub>2</sub>(q<sub>2</sub> - q<sub>1</sub>)</em> antara massa pertama dan kedua.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Identifikasi mode gerak sefase dan berlawanan fase</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami makna fisik vektor eigen untuk mengetahui massa mana yang bergerak paling aktif pada tiap frekuensi alami.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Frekuensi alami <em>ω<sub>n1</sub></em> dan <em>ω<sub>n2</sub></em></li>
+    <li>Rasio amplitudo vektor eigen <em>v<sub>1</sub></em> dan <em>v<sub>2</sub></em></li>
+    <li>Perbedaan redaman antar-mode</li>
+    <li>Visualisasi respon impuls bebas</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>ω<sub>n1</sub> &lt; ω<sub>n2</sub></em> = dua frekuensi alami sistem orde-4 [rad/s].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung nilai eigen dan vektor eigen <em>A</em>. 2. Bandingkan tanda elemen posisi <em>q<sub>1</sub></em> dan <em>q<sub>2</sub></em> pada tiap vektor eigen.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Mode pertama memiliki tanda yang sama (bergerak sefase bersama), sedangkan mode kedua berlawanan tanda (saling mendekat–menjauh). <strong>Latihan:</strong> Mode mana yang biasanya lebih cepat meredam? <em>Jawaban:</em> Mode berlawanan fase karena peredam tengah bekerja maksimal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup analisis elemen hingga kontinu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 13.A (<em>Penurunan matriks keadaan orde-4 dari hukum Newton</em>) dan memasok landasan bagi Bab 13.C (<em>Uji keterkendalian dengan satu aktuator gaya tunggal</em>). Rujukan: [S2] Bab 3; [S5] Bab 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan sistem dua massa terkopel lunak menjadi satu massa tunggal lalu terkejut saat muncul resonansi kedua.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Uji keterkendalian dengan satu aktuator gaya tunggal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memeriksa apakah satu gaya pada massa pertama cukup untuk mengontrol kedua mode getaran secara bebas.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembentukan matriks <em>C<sub>o</sub></em> ukuran 4×4</li>
+    <li>Kondisi kehilangan keterkendalian bila <em>k<sub>2</sub> = 0</em></li>
+    <li>Dampak kelemahan pegas kopel pada <em>σ<sub>min</sub></em></li>
+    <li>Evaluasi dengan uji PBH</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>rank(C<sub>o</sub>) = 4</em> = syarat kendali penuh keempat variabel keadaan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung <em>B, AB, A<sup>2</sup>B, A<sup>3</sup>B</em>. 2. Periksa determinan dan bilangan kondisi <em>C<sub>o</sub></em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Saat <em>k<sub>2</sub> &gt; 0</em> dan <em>b<sub>2</sub> &gt; 0</em>, satu gaya pada <em>m<sub>1</sub></em> mampu mengontrol seluruh 4 keadaan; bila pegas kopel putus (<em>k<sub>2</sub>=b<sub>2</sub>=0</em>), peringkat jatuh menjadi 2. <strong>Latihan:</strong> Mengapa pegas lunak menghasilkan bilangan kondisi besar? <em>Jawaban:</em> Karena energi lambat mengalir ke massa kedua.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan batas gaya maksimum aktuator.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 13.B (<em>Identifikasi mode gerak sefase dan berlawanan fase</em>) dan memasok landasan bagi Bab 13.D (<em>Keteramatan ketika hanya posisi massa kedua yang diukur</em>). Rujukan: [S1] Bab 9.6; [S5] Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan satu gaya pada <em>m<sub>1</sub></em> untuk meredam cepat getaran <em>m<sub>2</sub></em> yang terhubung lewat pegas sangat lunak tanpa mengecek gaya puncak.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Keteramatan ketika hanya posisi massa kedua yang diukur</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis kelayakan mengukur posisi beban ujung <em>q<sub>2</sub></em> saja untuk mengestimasi posisi dan kecepatan kedua massa.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembentukan <em>O<sub>b</sub></em> dengan <em>C = [0, 0, 1, 0]</em></li>
+    <li>Bandingkan <em>σ<sub>min</sub></em> sensor di <em>m<sub>1</sub></em> vs <em>m<sub>2</sub></em></li>
+    <li>Efek kekakuan kopel pada keteramatan</li>
+    <li>Implikasi bagi desain peredam aktif</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>C = [0, 0, 1, 0]</em> = sensor non-<em>co-located</em> pada beban massa kedua.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bentuk <em>O<sub>b</sub></em> 4×4 untuk masing-masing opsi sensor. 2. Bandingkan nilai singular terkecil.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Selama <em>k<sub>2</sub> &gt; 0</em>, kedua opsi (sensor di <em>m<sub>1</sub></em> atau di <em>m<sub>2</sub></em>) memberi peringkat penuh 4, tetapi konfigurasi non-<em>co-located</em> lebih sensitif terhadap fasa tunda. <strong>Latihan:</strong> Mana yang secara klasik lebih mudah distabilkan terhadap perubahan parameter? <em>Jawaban:</em> Sensor <em>co-located</em> pada <em>m<sub>1</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup model getaran balok fleksibel orde tak hingga.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 13.C (<em>Uji keterkendalian dengan satu aktuator gaya tunggal</em>) dan memasok landasan bagi Bab 13.E (<em>Penempatan kutub untuk peredaman aktif getaran</em>). Rujukan: [S4] Bab 7; [S5] Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan uji stabilitas saat beban massa kedua berubah beratnya pada konfigurasi sensor non-<em>co-located</em>.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Penempatan kutub untuk peredaman aktif getaran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggeser dua pasang kutub kompleks berredaman tipis ke sebelah kiri agar osilasi cepat mereda.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan rasio redaman target <em>ζ = 0,707</em></li>
+    <li>Penggunaan Ackermann/komputer untuk orde-4</li>
+    <li>Verifikasi usaha gaya puncak <em>u<sub>max</sub></em></li>
+    <li>Perbandingan energi getaran sebelum dan sesudah</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>ζ<sub>target</sub> = 0,707</em> = rasio redaman kompromi cepat dan minim lonjakan (≈ 4,3% OS).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan dua pasang kutub target berredaman 0,707. 2. Hitung vektor <em>K = [k<sub>1</sub>, k<sub>2</sub>, k<sub>3</sub>, k<sub>4</sub>]</em>. 3. Simulasikan respons awal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Menaikkan redaman efektif dari <em>ζ = 0,05</em> ke <em>0,7</em> memangkas waktu penetapan getaran lebih dari 10× lipat tanpa perlu menambah peredam mekanik berat. <strong>Latihan:</strong> Berapa perkiraan lonjakan untuk pasangan kutub dengan <em>ζ = 0,707</em>? <em>Jawaban:</em> Sekitar 4,3%.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan peredaman aktif optimal berbasis LQR tersedia di Buku 78.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 13.D (<em>Keteramatan ketika hanya posisi massa kedua yang diukur</em>) dan memasok landasan bagi Bab 14.A (<em>Linierisasi lokal di sekitar sudut tegak θ ≈ 0</em>). Rujukan: [S1] Bab 10.2; [S2] Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan seluruh redaman mekanis fisik karena mengandalkan peredaman aktif saja yang hilang saat daya listrik padam.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Implementasi pada Sistem Bandul Terbalik (Inverted Pendulum)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mendemonstrasikan stabilisasi sistem tak stabil terbuka di sekitar titik keseimbangan atas menggunakan umpan balik keadaan.</p>
+
+<details>
+<summary><h3>A. Linierisasi lokal di sekitar sudut tegak θ ≈ 0</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan model linier orde-4 kereta–bandul dengan pendekatan <em>sin(θ) ≈ θ</em> dan <em>cos(θ) ≈ 1</em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan gerak Euler–Lagrange kereta dan batang</li>
+    <li>Pengabaian suku kuadrat kecepatan sudut <em>θ̇<sup>2</sup></em></li>
+    <li>Matriks <em>A</em> dan <em>B</em> dalam parameter fisik</li>
+    <li>Batas validitas sudut ±10°–15°</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>M</em> = massa kereta [kg]; <em>m</em> = massa bandul [kg]; <em>l</em> = jarak ke pusat massa [m]; <em>θ</em> = deviasi sudut dari vertikal [rad].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Linierkan <em>sin(θ) → θ</em>, <em>cos(θ) → 1</em>, <em>θ̇<sup>2</sup> → 0</em>. 2. Isolasi <em>ẍ</em> dan <em>θ̈</em> dalam bentuk matriks ruang keadaan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada <em>θ</em> = 10° (0,1745 rad), galat aproksimasi <em>sin(θ)</em> hanya 0,5%, sehingga model linier masih cukup akurat di dekat posisi tegak. <strong>Latihan:</strong> Berapa persen galat <em>sin(θ)</em> saat sudut mencapai 45°? <em>Jawaban:</em> Sekitar 11% (model linier mulai menyimpang).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas algoritma ayun-naik nonlinier (<em>swing-up</em>) di Buku 80.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 13.E (<em>Penempatan kutub untuk peredaman aktif getaran</em>) dan memasok landasan bagi Bab 14.B (<em>Analisis kutub tidak stabil terbuka di separuh kanan bidang-s</em>). Rujukan: [S1] Bab 3; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan model linier tegak atas saat bandul masih tergantung di posisi bawah atau berayun pada sudut besar.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Analisis kutub tidak stabil terbuka di separuh kanan bidang-s</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi nilai eigen positif nyata yang menyebabkan bandul jatuh secara eksponensial tanpa kendali.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keberadaan satu kutub positif <em>+√(g/l)</em></li>
+    <li>Satu kutub di titik asal <em>λ = 0</em> akibat posisi kereta</li>
+    <li>Konsekuensi ketidakstabilan lingkar terbuka</li>
+    <li>Syarat perlu frekuensi cuplik minimum</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>p<sub>u</sub> ≈ +√[(M+m)g / (Ml)]</em> = laju jatuh eksponensial bandul [rad/s].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung determinan <em>det(sI - A)</em>. 2. Temukan nilai eigen positif. 3. Hitung konstanta waktu jatuh <em>τ<sub>u</sub> = 1/p<sub>u</sub></em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Batang sepanjang <em>l</em> = 0,5 m jatuh dengan konstanta waktu sekitar 0,23 s; kontroler harus bertindak jauh lebih cepat dari angka tersebut. <strong>Latihan:</strong> Bandul yang lebih panjang lebih mudah atau lebih sulit diseimbangkan? <em>Jawaban:</em> Lebih mudah karena laju jatuh <em>p<sub>u</sub></em> lebih kecil.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Khusus pada bidang gerak satu sumbu horizontal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 14.A (<em>Linierisasi lokal di sekitar sudut tegak θ ≈ 0</em>) dan memasok landasan bagi Bab 14.C (<em>Uji keterkendalian dan keteramatan sensor posisi kereta</em>). Rujukan: [S2] Bab 3; [S7] Bab 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bandul dapat diseimbangkan dengan frekuensi cuplik lambat yang mendekati konstanta waktu jatuhnya.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Uji keterkendalian dan keteramatan sensor posisi kereta</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memverifikasi apakah gaya kereta tunggal mampu menyeimbangkan batang dan apakah sensor posisi kereta cukup untuk mengamati sudut.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji Kalman <em>C<sub>o</sub></em> ukuran 4×4</li>
+    <li>Perbandingan <em>C</em> sensor posisi kereta saja vs. kereta + sudut</li>
+    <li>Alasan mekanis mengapa posisi kereta saja cukup secara teori</li>
+    <li>Kebutuhan sensor sudut praktis karena batas linierisasi</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>C = [1, 0, 0, 0]</em> = hanya mengukur posisi kereta <em>x</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji peringkat <em>C<sub>o</sub></em> dan <em>O<sub>b</sub></em> untuk opsi satu sensor. 2. Uji perubahan jika hanya sudut <em>θ</em> yang diukur (tanpa posisi kereta).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika hanya sudut <em>θ</em> yang diukur, posisi kereta menjadi tak teramati (kereta dapat meluncur menjauh tanpa terdeteksi). <strong>Latihan:</strong> Sensor minimal mana yang menjamin <em>rank(O<sub>b</sub>) = 4</em> secara teori? <em>Jawaban:</em> Posisi kereta <em>x</em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teori murni tanpa mempertimbangkan gesekan rel kereta.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 14.B (<em>Analisis kutub tidak stabil terbuka di separuh kanan bidang-s</em>) dan memasok landasan bagi Bab 14.D (<em>Perancangan regulator penyeimbang dengan pole placement</em>). Rujukan: [S1] Bab 9.6; [S5] Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang hanya giroskop/enkoder sudut pada batang lalu terkejut melihat kereta bergerak terus hingga menabrak ujung rel.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Perancangan regulator penyeimbang dengan pole placement</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menempatkan keempat kutub di separuh kiri bidang-<em>s</em> untuk menahan bandul tegak sekaligus membawa kereta kembali ke tengah rel.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan dua pasang kutub dominan stabil</li>
+    <li>Perhitungan <em>K = [k<sub>x</sub>, k<sub>ẋ</sub>, k<sub>θ</sub>, k<sub>θ̇</sub>]</em></li>
+    <li>Tanda berlawanan antara penguatan kereta dan sudut</li>
+    <li>Verifikasi arah gerak awal (respons fasa tak minimum)</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>k<sub>x</sub>, k<sub>θ</sub></em> = penguatan posisi kereta dan sudut bandul.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung <em>K</em> dengan rumus Ackermann. 2. Cek bahwa kereta bergerak mundur sesaat untuk menopang bandul yang condong ke depan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Saat bandul miring sedikit ke kanan (+θ), hukum <em>u = -Kx</em> memberi dorongan kereta ke kanan lebih dahulu untuk mengembalikan pusat massa ke atas titik tumpu. <strong>Latihan:</strong> Bolehkah menukar tanda <em>k<sub>x</sub></em> secara manual? <em>Jawaban:</em> Tidak boleh, kereta akan bergerak kabur menjauh dari pusat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada stabilisasi di titik tetap <em>x = 0, θ = 0</em>.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 14.C (<em>Uji keterkendalian dan keteramatan sensor posisi kereta</em>) dan memasok landasan bagi Bab 14.E (<em>Batas sudut linierisasi dan kegagalan saat gangguan besar</em>). Rujukan: [S1] Bab 10.2; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menolak fenomena kereta bergerak berlawanan sesaat di awal perintah langkah sebagai kerusakan kontroler.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Batas sudut linierisasi dan kegagalan saat gangguan besar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis mengapa regulator linier kehilangan stabilitas bila gangguan dorongan melampaui batas sudut dan batas gaya motor.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi <em>u<sub>sat</sub></em> terhadap sudut awal maksimum</li>
+    <li>Daerah tarikan (<em>region of attraction</em>) lokal</li>
+    <li>Prosedur proteksi pemutus darurat saat <em>|θ| &gt; 25°</em></li>
+    <li>Kebutuhan kendali nonlinier untuk pemulihan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>θ<sub>max</sub></em> = sudut deviasi terbesar sebelum gaya pemulih menjenuhkan motor.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung gaya minimum untuk menahan gravitasi <em>u<sub>req</sub> ≈ (M+m)g tan(θ)</em>. 2. Bandingkan dengan gaya puncak motor.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada bandul dengan batas dorong motor terbatas, dorongan impuls yang melebihi sudut 20° memicu saturasi aktuator sehingga regulator tak mampu menyelamatkan batang. <strong>Latihan:</strong> Apa langkah aman perangkat lunak saat sudut melampaui ambang? <em>Jawaban:</em> Nonaktifkan daya penggerak agar kereta tidak menghantam pembatas rel.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kendali nonlinier dan ayun-naik dibahas pada Buku 80.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 14.D (<em>Perancangan regulator penyeimbang dengan pole placement</em>) dan memasok landasan bagi Bab 15.A (<em>Pemodelan ruang keadaan dua-kompartemen termal</em>). Rujukan: [S7] Bab 5; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengevaluasi desain bandul terbalik hanya dengan simulasi linier tak terbatas sehingga kegagalan saturasi motor baru muncul di bangku uji.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Implementasi pada Sistem Termal dan Proses Berwaktu Lambat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengadaptasi teknik ruang keadaan untuk sistem dua-zona termal dengan konstanta waktu orde menit.</p>
+
+<details>
+<summary><h3>A. Pemodelan ruang keadaan dua-kompartemen termal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun persamaan kesetimbangan energi dua ruang bersekat untuk mendapatkan model ruang keadaan orde-2.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kapasitansi termal <em>C<sub>1</sub>, C<sub>2</sub></em> [J/K]</li>
+    <li>Resistansi termal dinding <em>R<sub>12</sub></em> dan luar <em>R<sub>2a</sub></em> [K/W]</li>
+    <li>Variabel deviasi suhu <em>ΔT = T - T<sub>amb</sub></em></li>
+    <li>Susunan matriks keadaan simetris</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>C<sub>i</sub></em> = kapasitas panas ruang [J/K]; <em>R<sub>ij</sub></em> = hambatan panas antar-ruang [K/W]; <em>q</em> = daya pemanas [W].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis <em>C<sub>1</sub>Ṫ<sub>1</sub> = q - (T<sub>1</sub>-T<sub>2</sub>)/R<sub>12</sub></em>. 2. Tulis <em>C<sub>2</sub>Ṫ<sub>2</sub> = (T<sub>1</sub>-T<sub>2</sub>)/R<sub>12</sub> - (T<sub>2</sub>-T<sub>a</sub>)/R<sub>2a</sub></em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan nilai <em>RC</em> ratusan detik, kutub alami berada dekat titik asal (misal -0,002 dan -0,008 rad/s). <strong>Latihan:</strong> Mengapa suhu lingkungan <em>T<sub>amb</sub></em> diperlakukan sebagai gangguan eksternal? <em>Jawaban:</em> Karena nilainya berubah di luar kendali pemanas.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan radiasi termal tak linier <em>T<sup>4</sup></em>.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 14.E (<em>Batas sudut linierisasi dan kegagalan saat gangguan besar</em>) dan memasok landasan bagi Bab 15.B (<em>Analisis keterkendalian dengan satu pemanas bersama</em>). Rujukan: [S1] Bab 4; [S3] Bab 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai suhu Celsius mentah tanpa mendefinisikan suhu deviasi sehingga muncul suku offset konstan yang terlewat.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Analisis keterkendalian dengan satu pemanas bersama</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguji apakah satu elemen pemanas di kompartemen pertama mampu mengatur suhu kedua ruangan sekaligus.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji peringkat <em>C<sub>o</sub></em> terhadap hambatan sekat <em>R<sub>12</sub></em></li>
+    <li>Keterbatasan fisis bila pemanas hanya memanaskan (<em>u ≥ 0</em>)</li>
+    <li>Kehilangan keterkendalian bila sekat terisolasi sempurna</li>
+    <li>Pertukaran energi satu arah</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>0 ≤ u(t) ≤ P<sub>max</sub></em> = kendala unipolar daya elemen pemanas listrik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji <em>rank(C<sub>o</sub>) = 2</em>. 2. Periksa bahwa <em>R<sub>12</sub></em> berhingga agar panas dapat mengalir ke ruang kedua.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Secara aljabar model teruji terkendali penuh, namun secara fisik pemanas tidak dapat mendinginkan lebih cepat daripada laju rugi panas alami ke udara luar. <strong>Latihan:</strong> Bagaimana cara mengatasi kendala pendinginan lambat bila diperlukan? <em>Jawaban:</em> Tambahkan kipas pembuang atau pendingin aktif.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kendali model prediktif (MPC) berkendala.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 15.A (<em>Pemodelan ruang keadaan dua-kompartemen termal</em>) dan memasok landasan bagi Bab 15.C (<em>Desain servo tipe-1 untuk pelacakan suhu tanpa galat tunak</em>). Rujukan: [S1] Bab 9.6; [S2] Bab 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan suhu dapat turun secepat saat dipanaskan hanya karena persamaan linier memperbolehkan nilai <em>u</em> negatif.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Desain servo tipe-1 untuk pelacakan suhu tanpa galat tunak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menambahkan aksi integral pada ruang keadaan agar suhu ruang target tetap tepat meskipun suhu lingkungan turun drastis.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Augmentasi keadaan integral galat suhu</li>
+    <li>Penolakan perubahan suhu ruangan luar</li>
+    <li>Penyesuaian skala satuan waktu (detik ke menit)</li>
+    <li>Uji batas daya pemanas maksimum</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>e<sub>T</sub> = T<sub>set</sub> - T<sub>2</sub></em> [K] = galat suhu ruang target.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Skalakan matriks ke satuan menit agar koefisien lebih terkelola. 2. Rancang penguatan orde-3 untuk menempatkan kutub sedikit lebih cepat dari dinamika alami.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan aksi integral, penurunan mendadak suhu udara luar sebesar 5 °C tidak meninggalkan galat tunak di ruang kedua. <strong>Latihan:</strong> Apa efek jika <em>P<sub>max</sub></em> terlalu kecil? <em>Jawaban:</em> Pemanas menjenuh di 100% dan integrator berisiko <em>windup</em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembatasan <em>anti-windup</em> dibahas di literatur implementasi lanjutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 15.B (<em>Analisis keterkendalian dengan satu pemanas bersama</em>) dan memasok landasan bagi Bab 15.D (<em>Pengamat suhu ruang internal berbasis sensor dinding luar</em>). Rujukan: [S1] Bab 10.3; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merancang laju respons 10× lebih cepat dari kemampuan pemanas fisik sehingga terjadi <em>overshoot</em> termal yang lama mendingin.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Pengamat suhu ruang internal berbasis sensor dinding luar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengestimasi suhu bagian inti ruang yang sulit dipasang sensor termokopel menggunakan bacaan suhu permukaan luar.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji keteramatan dari sensor ruang kedua</li>
+    <li>Penempatan kutub pengamat lambat agar kebal derau termokopel</li>
+    <li>Sensitivitas terhadap perubahan isolasi dinding</li>
+    <li>Verifikasi konvergensi saat pemanasan awal</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>T̂<sub>1</sub></em> = estimasi suhu inti ruang [°C]; <em>T<sub>2</sub></em> = suhu terukur sensor dinding luar [°C].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan <em>rank(O<sub>b</sub>) = 2</em>. 2. Tempatkan kutub pengamat 2×–3× lebih cepat dari kutub pengontrol termal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Karena laju sinyal termal sangat lambat, filter pengamat otomatis menolak fluktuasi derau acak sensor termokopel berfrekuensi tinggi. <strong>Latihan:</strong> Apa akibat jika dinding isolasi mengalami kerusakan mendadak? <em>Jawaban:</em> Nilai <em>R<sub>12</sub></em> berubah sehingga estimasi <em>T̂<sub>1</sub></em> meleset.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup model difusi panas persamaan diferensial parsial.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 15.C (<em>Desain servo tipe-1 untuk pelacakan suhu tanpa galat tunak</em>) dan memasok landasan bagi Bab 15.E (<em>Pemilihan waktu cuplik diskret yang sesuai dinamika lambat</em>). Rujukan: [S1] Bab 10.4; [S9] Bag. 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai konstanta ruang kosong untuk mengestimasi suhu oven yang sedang terisi penuh muatan logam berat.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Pemilihan waktu cuplik diskret yang sesuai dinamika lambat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung periode pencuplikan <em>T<sub>s</sub></em> yang optimal untuk sistem termal tanpa membuang sumber daya CPU.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan 1/10–1/20 konstanta waktu dominan</li>
+    <li>Hindari <em>T<sub>s</sub></em> terlalu kecil pada presisi <em>float32</em></li>
+    <li>Masalah pembulatan <em>A<sub>d</sub> ≈ I</em> saat <em>T<sub>s</sub></em> sangat kecil</li>
+    <li>Sinkronisasi dengan siklus switching PWM lambat</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>τ<sub>dom</sub></em> = konstanta waktu termal dominan [s]; <em>T<sub>s</sub></em> = waktu cuplik kontroler [s].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung <em>τ<sub>dom</sub> = 1/|Re(λ<sub>dom</sub>)|</em>. 2. Tetapkan <em>T<sub>s</sub></em> antara <em>τ<sub>dom</sub>/20</em> hingga <em>τ<sub>dom</sub>/10</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk oven berkonstanta waktu 500 s, pencuplikan setiap 10–25 s sudah memadai dan menghindari galat pembulatan matriks eksponensial. <strong>Latihan:</strong> Apa risiko memakai <em>T<sub>s</sub></em> = 1 ms pada sistem oven lambat? <em>Jawaban:</em> Matriks <em>A<sub>d</sub></em> kehilangan perbedaan dari identitas pada aritmetika presisi tunggal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penyetelan perangkat keras solid-state relay.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 15.D (<em>Pengamat suhu ruang internal berbasis sensor dinding luar</em>) dan memasok landasan bagi Bab 16.A (<em>Salah tafsir rank biner tanpa memeriksa condition number</em>). Rujukan: [S4] Bab 8; [S7] Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan frekuensi cuplik cepat khas motor servo untuk proses suhu lambat tanpa memakai aritmetika presisi ganda.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Diagnostik Masalah Numerik dan Salah Tafsir Lazim</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini merangkum jebakan umum dalam pemodelan ruang keadaan, perhitungan matriks, dan pengujian komputer.</p>
+
+<details>
+<summary><h3>A. Salah tafsir rank biner tanpa memeriksa condition number</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bahaya fungsi <code>rank()</code> bawaan komputer yang bergantung pada ambang toleransi tersembunyi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan peringkat aljabar dan numerik</li>
+    <li>Peran dekomposisi nilai singular (SVD)</li>
+    <li>Kasus matriks nyaris singular dengan <em>σ<sub>min</sub> ≈ 10<sup>-10</sup></em></li>
+    <li>Interpretasi praktis bagi energi kendali</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>SVD</em> = <em>Singular Value Decomposition</em>; <em>σ<sub>1</sub> ≥ ... ≥ σ<sub>n</sub></em> = nilai singular matriks.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Selalu cetak seluruh nilai singular <em>σ<sub>i</sub></em> dari <em>C<sub>o</sub></em> dan <em>O<sub>b</sub></em>. 2. Waspadai bila rasio <em>σ<sub>1</sub>/σ<sub>n</sub> &gt; 10<sup>6</sup></em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Sebuah sistem bisa saja terbaca <em>rank = 4</em> oleh komputer padahal membutuhkan torsi sejuta kali lebih besar untuk menggerakkan mode keempat. <strong>Latihan:</strong> Nilai apa yang harus selalu diperiksa selain <em>rank</em>? <em>Jawaban:</em> Bilangan kondisi <em>κ = σ<sub>max</sub>/σ<sub>min</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup pustaka presisi sebarang (<em>arbitrary precision</em>).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 15.E (<em>Pemilihan waktu cuplik diskret yang sesuai dinamika lambat</em>) dan memasok landasan bagi Bab 16.B (<em>Kesalahan pencoretan kutub-nol tak stabil dalam model</em>). Rujukan: [S5] Bab 6; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan jawaban ya/tidak dari determinan <em>det(C<sub>o</sub>) ≠ 0</em> pada matriks berorde tinggi tanpa melihat skalanya.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Kesalahan pencoretan kutub-nol tak stabil dalam model</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengingatkan risiko fatal menghapus faktor sama <em>(s - a)</em> dengan <em>a &gt; 0</em> saat menyederhanakan diagram blok.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Beda stabilitas input–output vs. stabilitas internal</li>
+    <li>Contoh mode laten membengkak eksponensial</li>
+    <li>Uji eksistensi realisasi minimal</li>
+    <li>Prosedur audit fungsi alih</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Internal Stability</em> = seluruh nilai eigen matriks keadaan berada di separuh kiri bidang-<em>s</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jangan pernah mencoret faktor tak stabil secara simbolik. 2. Periksa selalu nilai eigen dari matriks gabungan keseluruhan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Walaupun fungsi alih tampak stabil karena pencoretan <em>(s - 2)</em>, setiap gangguan kecil di kondisi awal tetap membuat variabel keadaan internal tumbuh sebagai <em>e<sup>2t</sup></em>. <strong>Latihan:</strong> Apakah sistem dengan pencoretan kutub-nol tak stabil aman diimplementasikan? <em>Jawaban:</em> Tidak aman.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk model linier.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 16.A (<em>Salah tafsir rank biner tanpa memeriksa condition number</em>) dan memasok landasan bagi Bab 16.C (<em>Risiko pole placement terlalu agresif terhadap derau</em>). Rujukan: [S1] Bab 9.6; [S3] Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan persamaan secara otomatis dengan perangkat lunak simbolik tanpa meninjau faktor apa yang dicoret.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Risiko pole placement terlalu agresif terhadap derau</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung peningkatan amplifikasi derau saat insinyur memaksa kutub lingkar tertutup berpindah terlalu jauh ke kiri.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan kubik atau kuadrat antara lokasi kutub dan besar <em>K</em></li>
+    <li>Kenaikan lebar pita (<em>bandwidth</em>) yang memasukkan derau</li>
+    <li>Dampak pada keausan aktuator dan pemanasan motor</li>
+    <li>Batas kecepatan realistis 2×–4× dinamika alami</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>ω<sub>bw</sub></em> = lebar pita lingkar tertutup [rad/s]; <em>K<sub>rms</sub></em> = penguatan amplifikasi derau.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan <em>‖K‖</em> untuk beberapa pilihan lokasi kutub. 2. Hentikan pergeseran ke kiri begitu sinyal kontrol mulai didominasi derau.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Memindahkan dua kutub dari -1, -2 menjadi -10, -10 menaikkan <em>k<sub>1</sub></em> dari 18 menjadi 98 (lebih dari 5× lipat). <strong>Latihan:</strong> Apa tanda di perangkat keras bahwa <em>K</em> terlalu tinggi? <em>Jawaban:</em> Aktuator berdengung panas meskipun referensi diam.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas filter adaptif penghilang derau.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 16.B (<em>Kesalahan pencoretan kutub-nol tak stabil dalam model</em>) dan memasok landasan bagi Bab 16.D (<em>Dampak pemilihan skala satuan fisik yang tidak seragam</em>). Rujukan: [S4] Bab 7; [S7] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih lokasi kutub di -50 rad/s hanya agar grafik simulasi ideal bebas derau terlihat selesai dalam sekejap.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Dampak pemilihan skala satuan fisik yang tidak seragam</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan bagaimana pencampuran milimeter, kilometer, volt, dan mega-ohm merusak akurasi perhitungan komputer.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyebab matriks berisikan angka 10<sup>-6</sup> sekaligus 10<sup>6</sup></li>
+    <li>Normalisasi variabel ke rentang nominal orde-1</li>
+    <li>Dampak penskalaan pada <em>C<sub>o</sub></em> dan rumus Ackermann</li>
+    <li>Pengembalian gain ke satuan fisik</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>D<sub>s</sub></em> = matriks diagonal penskala sehingga <em>x<sub>norm</sub> = D<sub>s</sub><sup>-1</sup> x</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bagi tiap variabel keadaan dengan nilai kerja nominalnya. 2. Lakukan semua uji peringkat dan desain <em>K, L</em> pada variabel ternormalisasi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Normalisasi tegangan (24 V), sudut (1 rad), dan arus (5 A) sering menurunkan bilangan kondisi matriks <em>C<sub>o</sub></em> hingga ribuan kali lipat. <strong>Latihan:</strong> Apakah nilai eigen sistem berubah akibat penskalaan diagonal <em>D<sub>s</sub></em>? <em>Jawaban:</em> Tidak berubah (transformasi keserupaan).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup optimasi prasyarat otomatis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 16.C (<em>Risiko pole placement terlalu agresif terhadap derau</em>) dan memasok landasan bagi Bab 16.E (<em>Daftar periksa verifikasi numerik sebelum implementasi</em>). Rujukan: [S5] Bab 4; [S7] Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan fungsi <code>acker()</code> langsung pada model sistem listrik–mekanik mentah tanpa menormalisasi satuan terlebih dahulu.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Daftar periksa verifikasi numerik sebelum implementasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyediakan 6 gerbang pemeriksaan akhir yang harus lulus sebelum kode kendali diunduh ke perangkat keras.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji ulang <em>rank</em> dan <em>κ</em> matriks <em>C<sub>o</sub>, O<sub>b</sub></em></li>
+    <li>Cek seluruh nilai eigen <em>A - BK</em> dan <em>A - LC</em></li>
+    <li>Uji respon puncak aktuator terhadap batas saturasi</li>
+    <li>Verifikasi diskretisasi dan margin frekuensi</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Pre-Flight Checklist</em> = daftar verifikasi biner (Lulus/Gagal) pra-uji bangku.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jalankan skrip verifikasi otomatis untuk keenam gerbang. 2. Pastikan seluruh metrik berada di dalam batas aman tertulis.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Menjalankan verifikasi nilai eigen <em>A - LC</em> secara independen mencegah kesalahan penempatan tanda atau urutan transpos saat perhitungan manual. <strong>Latihan:</strong> Langkah apa yang harus diulang bila waktu cuplik <em>T<sub>s</sub></em> diubah? <em>Jawaban:</em> Diskretisasi ulang dan verifikasi ulang lokasi kutub di bidang-<em>z</em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan uji keselamatan perangkat keras (LOTO/E-stop).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 16.D (<em>Dampak pemilihan skala satuan fisik yang tidak seragam</em>) dan memasok landasan bagi Bab 17.A (<em>Uji respons impuls dan tangga pada model ruang keadaan</em>). Rujukan: [S4] Bab 7; [S7] Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin nilai penguatan langsung dari catatan kertas ke mikrokontroler tanpa verifikasi ulang nilai eigen di komputer.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Verifikasi Simulasi dan Prosedur Uji Bangku (Bench Test)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menguraikan alur validasi model, pengontrol, dan pengamat dari simulasi ideal hingga pengujian perangkat keras.</p>
+
+<details>
+<summary><h3>A. Uji respons impuls dan tangga pada model ruang keadaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memverifikasi dinamika dasar model lingkar terbuka dan tertutup terhadap ekspektasi teoretis sebelum menyertakan pengamat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bandingkan <em>t<sub>s</sub>, %OS, e<sub>ss</sub></em> terhadap hitungan analitis</li>
+    <li>Verifikasi tanda arah respon awal</li>
+    <li>Pemeriksaan ketercapaian <em>y<sub>ss</sub> = r</em></li>
+    <li>Simpan kurva acuan (<em>baseline</em>)</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>t<sub>r</sub></em> = waktu naik; <em>%OS</em> = lonjakan maksimum; <em>t<sub>s</sub>(2%)</em> = waktu penetapan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Berikan masukan tangga satuan dengan kondisi awal nol. 2. Bandingkan hasil grafik dengan spesifikasi penempatan kutub target.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Untuk target kutub <em>-4, -5</em> tanpa nol tambahan, respon tangga dengan <em>N̄ = 20</em> harus bersifat teredam penuh tanpa <em>overshoot</em>. <strong>Latihan:</strong> Apa tanda adanya kesalahan tanda <em>N̄</em> di grafik simulasi? <em>Jawaban:</em> Keluaran melesat menuju nilai negatif referensi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Belum mencakup pengaruh derau dan saturasi perangkat keras.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 16.E (<em>Daftar periksa verifikasi numerik sebelum implementasi</em>) dan memasok landasan bagi Bab 17.B (<em>Injeksi galat kondisi awal untuk memvalidasi pengamat</em>). Rujukan: [S2] Bab 5; [S3] Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menguji model tertutup kompleks di perangkat keras tanpa memvalidasi respon tangga lingkar terbuka terlebih dahulu.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Injeksi galat kondisi awal untuk memvalidasi pengamat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguji kecepatan konvergensi <em>x̂ → x</em> dengan memberi nilai awal pengamat yang sengaja disimpangkan dari plant.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tetapkan <em>x(0) ≠ 0</em> dan <em>x̂(0) = 0</em></li>
+    <li>Pantau grafik peluruhan norma galat <em>‖e(t)‖</em></li>
+    <li>Bandingkan waktu peluruhan terhadap <em>4/|Re(λ<sub>obs</sub>)|</em></li>
+    <li>Uji kondisi ketika sistem juga diberi referensi</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>‖e(t)‖ = ‖x(t) - x̂(t)‖</em> = norma vektor galat estimasi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Setel <em>e(0)</em> sesuai deviasi terburuk yang mungkin terjadi saat startup. 2. Pastikan <em>‖e(t)‖</em> meluruh mulus mendekati nol.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan kutub pengamat di <em>-10, -12</em>, galat kondisi awal harus menyusut lebih dari 98% dalam waktu sekitar 0,4 detik. <strong>Latihan:</strong> Berapa faktor keamanan jika <em>x̂(0)</em> disetel sama dengan <em>x(0)</em> saat simulasi? <em>Jawaban:</em> Tidak menguji kestabilan pengamat sama sekali.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan model pengamat cocok dengan plant.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 17.A (<em>Uji respons impuls dan tangga pada model ruang keadaan</em>) dan memasok landasan bagi Bab 17.C (<em>Evaluasi ketangguhan terhadap derau putih dan bias sensor</em>). Rujukan: [S1] Bab 10.4; [S9] Bag. 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menyimulasikan pengamat dari kondisi awal identik sehingga kesalahan penulisan tanda matriks <em>L</em> tidak pernah terlihat.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Evaluasi ketangguhan terhadap derau putih dan bias sensor</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menambahkan sumber derau acak dan offset DC pada sinyal keluaran terukur guna menilai kehalusan sinyal aktuator.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemodelan variansi derau sesuai lembar data sensor</li>
+    <li>Pengamatan puncak riak sinyal kontrol <em>u(t)</em></li>
+    <li>Uji dampak offset DC (bias) pada keluaran tunak</li>
+    <li>Penyesuaian ulang kutub pengamat bila terlalu kasar</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>σ<sub>noise</sub></em> = simpangan baku derau sensor; <em>b<sub>offset</sub></em> = bias tetap bacaan sensor.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tambahkan derau Gaussian ber-<em>σ<sub>noise</sub></em> sesuai kenyataan. 2. Periksa agar riak <em>u(t)</em> tidak melampaui 5%–10% rentang aktuator.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika riak sinyal kontrol melampaui 10% dari rentang PWM pada saat referensi diam, geser kutub pengamat sedikit mendekati sumbu imajiner. <strong>Latihan:</strong> Apakah aksi integral dapat menghilangkan bias tetap pada sensor posisi sendiri? <em>Jawaban:</em> Tidak, keluaran fisik akan bergeser sebesar bias tersebut.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup desain filter Kalman optimal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 17.B (<em>Injeksi galat kondisi awal untuk memvalidasi pengamat</em>) dan memasok landasan bagi Bab 17.D (<em>Verifikasi batas saturasi torsi dan tegangan aktuator</em>). Rujukan: [S4] Bab 7; [S7] Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan simulasi derau hingga tahap pengujian motor nyata yang menyebabkan getaran kasar dan panas berlebih.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Verifikasi batas saturasi torsi dan tegangan aktuator</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memasukkan blok pembatas (<em>clipping</em>) eksplisit pada keluaran kontroler serta memastikan sinyal pembatas yang sama masuk ke pengamat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Umpan sinyal <em>u<sub>sat</sub></em> ke model pengamat</li>
+    <li>Pencegahan divergensi estimasi saat jenuh</li>
+    <li>Pengamatan waktu pemulihan setelah saturasi</li>
+    <li>Uji lonjakan referensi maksimum</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>u<sub>sat</sub> = clip(u, u<sub>min</sub>, u<sub>max</sub>)</em> = sinyal kontrol aktual yang dikirim ke aktuator.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Letakkan blok saturasi tepat sebelum plant. 2. Ambil umpan masukan pengamat dari titik <em>setelah</em> blok saturasi, bukan sebelumnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika pengamat menerima <em>u</em> ideal sementara motor hanya menerima <em>u<sub>sat</sub></em>, selisih keduanya dianggap sebagai kesalahan dinamika sehingga estimasi melenceng jauh. <strong>Latihan:</strong> Ke mana jalur masukan <em>u</em> untuk pengamat harus disambungkan? <em>Jawaban:</em> Setelah blok pembatas saturasi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas mekanisme pemulihan anti-windup tingkat lanjut.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 17.C (<em>Evaluasi ketangguhan terhadap derau putih dan bias sensor</em>) dan memasok landasan bagi Bab 17.E (<em>Dokumentasi parameter desain untuk serah terima tim</em>). Rujukan: [S4] Bab 7; [S7] Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan masukan pengamat ke sinyal sebelum pembatas daya sehingga pengamat berhalusinasi motor memberi gaya melebihi batas fisiknya.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Dokumentasi parameter desain untuk serah terima tim</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun lembar rangkuman parameter final agar teknisi perawatan dan pengembang berikutnya dapat memahami rancangan tanpa menebak.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tabel parameter fisik dan satuan baku</li>
+    <li>Daftar matriks <em>(A, B, C, K, L, N̄)</em> beserta versi</li>
+    <li>Rekaman kurva uji bangku (acuan)</li>
+    <li>Catatan batas aman operasi dan kode alarm</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Design Dossier</em> = paket dokumentasi teknis serah terima desain kendali.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lampirkan skrip komputasi reproduksi matriks. 2. Cantumkan tanggal revisi dan nama pemeriksa pada berkas arsip.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Mencatat waktu cuplik <em>T<sub>s</sub></em>, batas saturasi, dan urutan tanda matriks <em>K, L</em> mencegah kesalahan fatal saat migrasi ke papan pengendali generasi berikutnya. <strong>Latihan:</strong> Sebutkan satu parameter wajib dicatat selain <em>K</em> dan <em>L</em>. <em>Jawaban:</em> Periode pencuplikan diskret <em>T<sub>s</sub></em> dan faktor skala sensor.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas prosedur manajemen mutu korporasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 17.D (<em>Verifikasi batas saturasi torsi dan tegangan aktuator</em>) dan memasok landasan bagi Bab 18.A (<em>Spesifikasi kebutuhan dan pemodelan meja posisi presisi</em>). Rujukan: [S2] Bab 11; [S7] Bab 1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan deretan angka matriks <em>K</em> dan <em>L</em> sebagai konstanta mentah di kode tanpa catatan model dan satuan asalnya.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Studi Kasus Terpadu: Perancangan Sistem Servo Presisi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyatukan seluruh tahapan dari pemodelan hingga verifikasi akhir dalam satu studi kasus meja posisi linier.</p>
+
+<details>
+<summary><h3>A. Spesifikasi kebutuhan dan pemodelan meja posisi presisi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menetapkan sasaran waktu penetapan, akurasi tunak, dan model ruang keadaan meja berulir bola.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Massa kereta, kekakuan transmisi, dan gesekan viskos</li>
+    <li>Target <em>t<sub>s</sub> ≤ 0,6 s</em>, <em>%OS ≤ 5%</em>, <em>e<sub>ss</sub> = 0</em></li>
+    <li>Batas gaya puncak motor linier</li>
+    <li>Pembentukan matriks orde-2 dan penskalaan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>t<sub>s,req</sub> = 0,6 s</em>; <em>%OS<sub>max</sub> = 5%</em>; <em>F<sub>max</sub></em> = batas gaya dorong motor linier [N].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ukur parameter mekanik meja. 2. Terjemahkan spesifikasi transien menjadi daerah target kutub bidang-<em>s</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Target <em>t<sub>s</sub> ≤ 0,6 s</em> mensyaratkan bagian riil kutub dominan paling tidak di sebelah kiri <em>-6,7 rad/s</em>. <strong>Latihan:</strong> Berapa rasio redaman minimum untuk menjaga <em>%OS ≤ 5%</em>? <em>Jawaban:</em> Sekitar <em>ζ ≥ 0,69</em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup efek kelenturan rangka pondasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 17.E (<em>Dokumentasi parameter desain untuk serah terima tim</em>) dan memasok landasan bagi Bab 18.B (<em>Verifikasi keterkendalian, keteramatan, dan skala matriks</em>). Rujukan: [S1] Bab 10; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan spesifikasi <em>t<sub>s</sub></em> sangat cepat tanpa memeriksa batas daya dorong puncak motor linier yang dipilih.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Verifikasi keterkendalian, keteramatan, dan skala matriks</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjalankan pemeriksaan lengkap peringkat, nilai singular, dan bilangan kondisi sebelum merancang pengontrol.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi <em>C<sub>o</sub></em> dan <em>O<sub>b</sub></em> pada meja linier</li>
+    <li>Penskalaan satuan meter ke milimeter untuk kerapian</li>
+    <li>Pemeriksaan mode tersembunyi</li>
+    <li>Keputusan penggunaan enkoder linier tunggal</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>res<sub>enc</sub></em> = resolusi enkoder linier optik [µm]; <em>κ</em> = bilangan kondisi ternormalisasi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung peringkat Kalman dan PBH. 2. Periksa <em>σ<sub>min</sub></em> dan pastikan jauh dari ambang presisi komputer.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pemilihan enkoder optik 1 µm menjaga derau kuantisasi tetap sangat kecil sehingga memungkinkan penggunaan pengamat dengan laju cepat. <strong>Latihan:</strong> Apakah meja posisi teruji <em>observable</em> penuh dari enkoder posisi saja? <em>Jawaban:</em> Ya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan transmisi bebas kelonggaran (<em>backlash</em>).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 18.A (<em>Spesifikasi kebutuhan dan pemodelan meja posisi presisi</em>) dan memasok landasan bagi Bab 18.C (<em>Desain gabungan servo integral dan pengamat orde penuh</em>). Rujukan: [S1] Bab 9.6; [S5] Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan pengecekan kekakuan kopling saat menyederhanakan sistem meja menjadi satu massa kaku.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Desain gabungan servo integral dan pengamat orde penuh</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merancang pengontrol servo tipe-1 orde-3 dan pengamat orde-2 lalu memverifikasi prinsip pemisahan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan 3 kutub pengontrol termasuk integrator</li>
+    <li>Pemilihan 2 kutub pengamat 3× lebih cepat</li>
+    <li>Perhitungan <em>K, k<sub>i</sub>, L</em></li>
+    <li>Uji gabungan nilai eigen orde-5</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>A<sub>tot</sub></em> ∈ ℝ<sup>5×5</sup> = matriks sistem gabungan servo integral + pengamat orde penuh.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Rancang <em>[K, k<sub>i</sub>]</em> untuk sistem teraugmentasi. 2. Rancang <em>L</em> untuk <em>(A, C)</em>. 3. Periksa kelima kutub sistem gabungan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Hasil verifikasi memastikan kelima kutub lingkar tertutup duduk tepat pada lokasi target yang ditentukan tanpa saling bergeser. <strong>Latihan:</strong> Berapa orde total kompensator hasil gabungan tersebut? <em>Jawaban:</em> 3 (2 dari pengamat + 1 dari integrator).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup mekanisme <em>anti-windup</em> kompleks.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 18.B (<em>Verifikasi keterkendalian, keteramatan, dan skala matriks</em>) dan memasok landasan bagi Bab 18.D (<em>Analisis pergeseran kutub akibat beban benda kerja berubah</em>). Rujukan: [S1] Bab 10.3–10.5; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang integrator di luar pengamat dengan tanda umpan balik yang terbalik sehingga sistem menjadi tak stabil.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Analisis pergeseran kutub akibat beban benda kerja berubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguji ketangguhan desain meja posisi saat massa benda kerja berubah dari kondisi kosong hingga muatan maksimum 3× lipat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji sudut ekstrem pada <em>m<sub>min</sub></em> dan <em>m<sub>max</sub></em></li>
+    <li>Evaluasi penurunan redaman dan lonjakan</li>
+    <li>Pemeriksaan margin penguatan dan fasa</li>
+    <li>Batas aman perubahan beban yang diizinkan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>m<sub>ratio</sub> = m<sub>max</sub> / m<sub>min</sub></em> = rasio variasi beban massa kerja.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ganti nilai massa di matriks <em>A</em> dan <em>B</em>. 2. Evaluasi ulang nilai eigen matriks orde-5 terhadap kedua kondisi beban.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Saat beban dinaikkan 3× lipat, kutub dominan bergerak lebih lambat dan <em>%OS</em> naik sedikit namun tetap di dalam batas aman 10%. <strong>Latihan:</strong> Kapan sistem penjadwalan penguatan (<em>gain scheduling</em>) mulai diperlukan? <em>Jawaban:</em> Saat variasi massa begitu besar hingga mengancam stabilitas.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penjadwalan penguatan lanjutan berada di luar lingkup buku ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 18.C (<em>Desain gabungan servo integral dan pengamat orde penuh</em>) dan memasok landasan bagi Bab 18.E (<em>Ringkasan hasil pengujian dan catatan operasional</em>). Rujukan: [S2] Bab 11; [S7] Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memvalidasi meja posisi saat kosong lalu mengirim mesin ke lini yang memuat cetakan baja berat.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Ringkasan hasil pengujian dan catatan operasional</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum pencapaian spesifikasi meja posisi beserta daftar pantau perawatan untuk tim operasi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tabel perbandingan target vs. hasil aktual</li>
+    <li>Verifikasi deviasi kalibrasi titik nol</li>
+    <li>Rekomendasi pemeriksaan rel dan pelumasan</li>
+    <li>Arsip parameter digital terverifikasi</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Acceptance Sheet</em> = lembar penutupan teknis pengujian studi kasus meja posisi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tandai setiap spesifikasi awal (Lulus/Gagal). 2. Lampirkan kurva respon tangga aktual dan catatan beban maksimum.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Meja posisi memenuhi sasaran <em>t<sub>s</sub> ≤ 0,6 s</em>, <em>%OS ≤ 5%</em>, dan galat tunak nol tanpa melampaui batas arus driver motor. <strong>Latihan:</strong> Tindakan apa yang wajib dilakukan jika rel linier mulai kering dan gesekan naik? <em>Jawaban:</em> Periksa pelumasan dan verifikasi ulang residu pengamat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perhitungan biaya siklus hidup (LCC).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 18.D (<em>Analisis pergeseran kutub akibat beban benda kerja berubah</em>) dan memasok landasan bagi Bab 19.A (<em>Ringkasan alur keputusan desain ruang keadaan</em>). Rujukan: [S4] Bab 7; [S7] Bab 1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menutup laporan pengujian tanpa menyertakan batas puncak tegangan/arus yang benar-benar terukur saat uji tangga.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Sintesis dan Jembatan ke Topik Kendali Lanjutan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menutup cakupan buku dengan merangkum peta keputusan dan mengarahkan pembaca ke buku lanjutan dalam seri Teknik Mesin.</p>
+
+<details>
+<summary><h3>A. Ringkasan alur keputusan desain ruang keadaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyajikan peta alur ringkas mulai dari pemodelan LTI hingga implementasi pengontrol–pengamat diskret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tahap pemodelan dan penskalaan satuan</li>
+    <li>Gerbang uji Kalman, PBH, dan <em>condition number</em></li>
+    <li>Pemilihan regulator vs. servo integral</li>
+    <li>Validasi terpadu sebelum uji bangku</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Workflow Gate</em> = urutan langkah wajib sebelum pindah ke tahap desain berikutnya.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Verifikasi model dan stabilitas terbuka. 2. Uji peringkat penuh. 3. Rancang <em>K</em> dan <em>L</em> terpisah. 4. Validasi ketangguhan dan saturasi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Mengikuti urutan ini mencegah kegagalan paling umum seperti merancang pengamat pada sistem yang ternyata tidak teramati. <strong>Latihan:</strong> Gerbang mana yang tidak boleh dilewati sebelum menghitung rumus Ackermann? <em>Jawaban:</em> Uji peringkat keterkendalian dan bilangan kondisi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada ruang lingkup sistem linier waktu tak berubah (LTI).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 18.E (<em>Ringkasan hasil pengujian dan catatan operasional</em>) dan memasok landasan bagi Bab 19.B (<em>Kapan berpindah dari pole placement ke kendali optimal LQR</em>). Rujukan: [S1] Bab 9–10; [S4] Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompat langsung ke penulisan kode kontroler tanpa melewati tahap verifikasi peringkat dan analisis sensitivitas.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Kapan berpindah dari pole placement ke kendali optimal LQR</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan keterbatasan memilih lokasi kutub secara manual pada sistem berorde tinggi dan peran optimasi energi LQR.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesulitan menebak lokasi kutub untuk <em>n ≥ 6</em> atau MIMO</li>
+    <li>Konsep fungsi biaya kuadratik <em>Q</em> dan <em>R</em></li>
+    <li>Jaminan margin stabilitas bawaan LQR (GM=∞, PM≥60°)</li>
+    <li>Jembatan langsung menuju Buku 78</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>J = ∫ (x<sup>T</sup>Qx + u<sup>T</sup>Ru) dt</em> = indeks kinerja kuadratik linier (LQR).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gunakan <em>pole placement</em> untuk sistem SISO orde rendah yang fokus pada bentuk transien. 2. Beralih ke LQR bila sistem berorde tinggi atau membutuhkan kompromi energi terukur.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada sistem MIMO 6 keadaan dengan 3 aktuator, <em>pole placement</em> memberi kebebasan tak unik yang sulit ditangani manual, sementara LQR menyelesaikan penguatan unik secara otomatis. <strong>Latihan:</strong> Mengapa LQR tidak dibahas mendalam di buku ini? <em>Jawaban:</em> Karena menjadi pokok utama Buku 78.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berupa panduan transisi; penurunan persamaan Riccati ada di Buku 78.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 19.A (<em>Ringkasan alur keputusan desain ruang keadaan</em>) dan memasok landasan bagi Bab 19.C (<em>Kapan filter Kalman stokastik dibutuhkan di atas Luenberger</em>). Rujukan: [S1] Bab 10.6; [S4] Bab 7.7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menebak 8 lokasi kutub secara manual pada sistem multi-input besar yang menghasilkan usaha aktuator tidak seimbang.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Kapan filter Kalman stokastik dibutuhkan di atas Luenberger</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan antara pengamat deterministik Luenberger dengan estimator optimal berbasis kovarians derau (filter Kalman).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Peran kovarians derau proses <em>Q<sub>n</sub></em> dan ukur <em>R<sub>n</sub></em></li>
+    <li>Trade-off matematis penempatan kutub <em>L</em> tetap vs. optimal</li>
+    <li>Kapan Luenberger sudah memadai di industri</li>
+    <li>Catatan batas cakupan seri</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Q<sub>n</sub>, R<sub>n</sub></em> = matriks kovarians derau proses dan derau sensor.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gunakan Luenberger ketika SNR sensor tinggi dan model cukup akurat. 2. Pertimbangkan filter Kalman bila derau pengukuran stokastik mendominasi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pada posisi servo enkoder bersih di lantai pabrik, pengamat Luenberger sudah cukup cepat dan ringan komputasinya dibanding menghitung pembaruan matriks kovarians setiap siklus. <strong>Latihan:</strong> Apa perbedaan utama masukan informasi desain antara Luenberger dan Kalman? <em>Jawaban:</em> Luenberger memakai lokasi kutub target, sedangkan Kalman memakai statistik kovarians derau.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Filter Kalman penuh berada di luar cakupan seri ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 19.B (<em>Kapan berpindah dari pole placement ke kendali optimal LQR</em>) dan memasok landasan bagi Bab 19.D (<em>Kesiapan dasar menuju analisis sistem nonlinier</em>). Rujukan: [S4] Bab 7; [S7] Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan filter Kalman penuh tanpa data statistik derau yang terukur sehingga matriks kovarians hanya ditebak sembarangan.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Kesiapan dasar menuju analisis sistem nonlinier</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan konsep mana dari teori linier yang tetap berlaku lokal dan mana yang harus digantikan saat memasuki ranah nonlinier.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keabsahan linierisasi Jacobian di sekitar titik setimbang</li>
+    <li>Hilangnya prinsip superposisi dan pemisahan</li>
+    <li>Kebutuhan metode langsung Lyapunov</li>
+    <li>Pengantar ke cakupan Buku 80</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>ẋ = f(x, u)</em> = model sistem dinamis nonlinier umum; <em>J<sub>f</sub></em> = matriks Jacobian.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi titik setimbang <em>f(x<sub>0</sub>, u<sub>0</sub>) = 0</em>. 2. Hitung matriks linier lokal <em>(A, B)</em> dari turunan parsial <em>f</em>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pengetahuan tentang nilai eigen dan kestabilan lokal di buku ini menjadi syarat wajib sebelum mempelajari fungsi energi Lyapunov di ranah nonlinier. <strong>Latihan:</strong> Apakah prinsip superposisi berlaku untuk sistem nonlinier? <em>Jawaban:</em> Tidak berlaku.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Analisis nonlinier penuh menjadi bahasan Buku 80.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil Bab 19.C (<em>Kapan filter Kalman stokastik dibutuhkan di atas Luenberger</em>) dan memasok landasan bagi Bab 19.E (<em>Peta keterkaitan ke Buku 78 dan Buku 80 pada cabang yang sama</em>). Rujukan: [S7] Bab 5; [S5] Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan uji kestabilan nilai eigen Jacobian untuk menyimpulkan kestabilan global saat sistem beroperasi jauh dari titik setimbang.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Peta keterkaitan ke Buku 78 dan Buku 80 pada cabang yang sama</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menutup Buku 75 dengan menunjukkan batas tanggung jawab yang tegas terhadap buku pendamping di rumpun Teori Sistem Kendali.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cakupan tuntas Buku 75 (LTI, Kalman, pole placement, Luenberger)</li>
+    <li>Rujukan ke Buku 78 untuk LQR dan kendali optimal lanjutan</li>
+    <li>Rujukan ke Buku 80 untuk analisis dan kendali sistem nonlinier</li>
+    <li>Rekomendasi latihan integratif lanjutan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Series Map</em> = batas ruang lingkup antar-buku rumpun <em>Teori Sistem Kendali</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan pemahaman penuh uji <em>C<sub>o</sub>, O<sub>b</sub></em>, Ackermann, dan prinsip pemisahan. 2. Lanjutkan ke Buku 78 atau Buku 80 sesuai kebutuhan proyek Anda.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan menuntaskan buku ini, pembaca memiliki fondasi aljabar dan fisik yang kokoh untuk merancang regulator dan pengamat standar sekaligus siap melangkah ke kendali optimal dan nonlinier. <strong>Latihan:</strong> Buku mana yang tepat dibuka bila proyek Anda memerlukan minimisasi konsumsi daya berbasis matriks bobot? <em>Jawaban:</em> Buku 78.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Buku 75 tanpa mencampur isi teknis Buku 78 maupun Buku 80.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab penutup ini melanjutkan sintesis dari Bab 19.D (<em>Kesiapan dasar menuju analisis sistem nonlinier</em>) sekaligus menutup cakupan Buku 75 dan mengarahkan pembaca ke Buku 78 (LQR) dan Buku 80 (Kendali Nonlinier). Rujukan: [S1] Bab 10; [S4] Bab 7; [S7] Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menyelesaikan masalah kendali nonlinier global atau optimasi energi multi-variabel hanya dengan rumus penempatan kutub dasar.</p>
+
+</details>
+
+</details>
+
+<h2>Daftar Pustaka</h2>
+
+<ul>
+  <li><strong>[S1]</strong> Ogata, K. (2010). <em>Modern Control Engineering</em> (5th ed.). Prentice Hall.</li>
+  <li><strong>[S2]</strong> Dorf, R. C., &amp; Bishop, R. H. (2022). <em>Modern Control Systems</em> (14th ed.). Pearson.</li>
+  <li><strong>[S3]</strong> Nise, N. S. (2019). <em>Control Systems Engineering</em> (8th ed.). Wiley.</li>
+  <li><strong>[S4]</strong> Franklin, G. F., Powell, J. D., &amp; Emami-Naeini, A. (2019). <em>Feedback Control of Dynamic Systems</em> (8th ed.). Pearson.</li>
+  <li><strong>[S5]</strong> Chen, C.-T. (2013). <em>Linear System Theory and Design</em> (4th ed.). Oxford University Press.</li>
+  <li><strong>[S6]</strong> Kailath, T. (1980). <em>Linear Systems</em>. Prentice Hall.</li>
+  <li><strong>[S7]</strong> Åström, K. J., &amp; Murray, R. M. (2021). <em>Feedback Systems: An Introduction for Scientists and Engineers</em> (2nd ed.). Princeton University Press.</li>
+  <li><strong>[S8]</strong> Kalman, R. E. (1960). On the General Theory of Control Systems. <em>Proceedings of the 1st IFAC World Congress</em>, 1, 481–492.</li>
+  <li><strong>[S9]</strong> Luenberger, D. G. (1964). Observing the State of a Linear System. <em>IEEE Transactions on Military Electronics</em>, 8(2), 74–80.</li>
+  <li><strong>[S10]</strong> Ackermann, J. (1972). Der Entwurf linearer Regelungssysteme im Zustandsraum. <em>Regelungstechnik und Prozess-Datenverarbeitung</em>, 20(7), 297–300.</li>
+</ul>
