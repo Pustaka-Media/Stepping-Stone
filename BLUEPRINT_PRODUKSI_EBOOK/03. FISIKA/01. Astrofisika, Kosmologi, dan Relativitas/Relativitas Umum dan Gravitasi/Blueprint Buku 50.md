@@ -282,7 +282,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menginterpretasikan komponen R^i_0j0 sebagai tensor gaya pasang surut gravitasi Newtonian dalam batas medan lemah.</p>
   <h4>Poin bahasan</h4><p>Gerak relatif vektor pemisah S^μ antara dua geodesik berdekatan; interpretasi fisik efek regangan radial dan kompresi tangensial (spaghetifikasi); keterkaitan langsung dengan batas tensor kelengkungan.</p>
   <h4>Definisi &amp; notasi</h4><p>S^μ: vektor pemisah infinitesimal antar dua geodesik tetangga; D²S^μ/dτ²: percepatan relatif kovarian.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Persamaan deviasi geodesik: D²S^μ/dτ² = R^μ_νρσ U^ν U^ρ S^σ. Dalam batas Newtonian di dekat massa M, berlaku R^i_0j0 ≈ (1/c²)·∂²Φ/(∂x^i∂x^j). Prosedur: evaluasi turunan kedua potensial Φ = −GM/r sepanjang sumbu radial dan tangensial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persamaan deviasi geodesik (konvensi Carroll 2004): D²S^μ/dτ² = R^μ_νρσ U^ν U^ρ S^σ = −R^μ_νσρ U^ν U^ρ S^σ. Dalam batas Newtonian di dekat massa M, berlaku R^i_0j0 ≈ (1/c²)·∂²Φ/(∂x^i∂x^j), sehingga D²S^i/dτ² ≈ −(∂²Φ/∂x^i∂x^j)S^j (untuk indeks U^ν U^ρ S^σ dengan tanda D²S^μ/dτ² = −R^μ_νρσ U^ν S^ρ U^σ). Prosedur: evaluasi turunan kedua potensial Φ = −GM/r sepanjang sumbu radial dan tangensial.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk benda jatuh radial ke massa M, regangan pasang surut radial adalah a_r ≈ +(2GM/r³)Δr, sedangkan himpitan tangensial adalah a_θ ≈ −(GM/r³)Δx_θ; jumlah jejaknya nol (2 − 1 − 1 = 0) sesuai kondisi vakum R_00 = 0! Latihan: hitung rasio besar percepatan pasang surut pada jarak r dan 2r dari sebuah planet bermassa M.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan secara rinci persamaan Raychaudhuri untuk kongruensi geodesik penuh.</p>
   <h4>Keterkaitan</h4><p>Memberikan arti laboratorium langsung atas tensor Riemann dan melandasi batas medan lemah di Bab 9. <strong>Sumber:</strong> Carroll (2004, Bab 3); Misner, Thorne, &amp; Wheeler (1973, Bab 1).</p>
@@ -676,7 +676,7 @@
   <h4>Poin bahasan</h4><p>Keseimbangan rapuh Λ_E = 4πGρ/c² dalam alam semesta statis; penemuan ekspansi Hubble (1929); penemuan percepatan ekspansi dari Supernova Tipe Ia (1998); konfirmasi presisi oleh misi Planck.</p>
   <h4>Definisi &amp; notasi</h4><p>Λ_E: nilai kritis Einstein untuk alam semesta statis tertutup.</p>
   <h4>Rumus &amp; prosedur</h4><p>Keseimbangan statis menuntut ä = 0 sehingga ρ + 3P/c² − Λc²/(4πG) = 0; namun sedikit saja gangguan memperbesar/mengecilkan ρ membuat alam semesta langsung mengembang atau runtuh tak terkendali. Prosedur: bandingkan keseimbangan tersebut dengan alam semesta dinamis ΛCDM.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada model standar ΛCDM modern, bukan hanya alam semesta tidak statis—ekspansinya justru bertransisi dari melambat menjadi dipercepat sekitar z ≈ 0,66 (a = (Ω_m / 2Ω_Λ)^(1/3) ≈ 0,60). Latihan: gunakan nilai Ω_m = 0,315 dan Ω_Λ = 0,685 untuk memeriksa nilai pergeseran merah transisi z ≈ 0,66.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada model standar ΛCDM modern, bukan hanya alam semesta tidak statis—ekspansinya justru bertransisi dari melambat menjadi dipercepat sekitar z ≈ 0,63 (a = (Ω_m / 2Ω_Λ)^(1/3) ≈ 0,613). Latihan: gunakan nilai Ω_m = 0,315 dan Ω_Λ = 0,685 untuk memeriksa nilai pergeseran merah transisi z ≈ 0,66.</p>
   <h4>Batas Cakupan</h4><p>Detail pengamatan supernova dan spektrum daya CMB bukan fokus utama buku ini.</p>
   <h4>Keterkaitan</h4><p>Menjadi latar pengamatan bagi nilai konstanta Λ di Subbab D. <strong>Sumber:</strong> Planck Collaboration (2020, A&amp;A 641, A1); Classics Review (2026).</p>
   </details>
@@ -1145,7 +1145,7 @@
   <h4>Poin bahasan</h4><p>Hubungan 1 + z = √((1 − r_s/r₂)/(1 − r_s/r₁)); batas r₂ → ∞ memberi 1 + z = (1 − r_s/r₁)^(−1/2); makna fisik bukan sebagai 'foton melambat', melainkan perbedaan laju waktu jam pemancar dan penerima.</p>
   <h4>Definisi &amp; notasi</h4><p>z: pergeseran merah gravitasi tak berdimensi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk emisi dari permukaan bintang lemah (r₁ = R, r₂ → ∞): z ≈ r_s/(2R) = GM/(Rc²). Prosedur: hitung z dari rasio massa/jari-jari bintang → periksa apakah pergeseran terukur melampaui lebar garis Doppler termal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada permukaan Matahari, pergeseran merah gravitasi bernilai z ≈ 2,12×10⁻⁶ (setara pergeseran Doppler ~0,64 km/s). Pada bintang neutron kompak (r_s/(2R) ≈ 0,17), z melompat ke ~0,21! Latihan: hitung nilai z eksak bila foton dipancarkan tepat dari bola foton r = 1,5 r_s menuju pengamat di tak hingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada permukaan Matahari, pergeseran merah gravitasi bernilai z ≈ 2,12×10⁻⁶ (setara pergeseran Doppler ~0,64 km/s). Pada bintang neutron kompak (r_s/(2R) ≈ 0,17 atau r_s/R ≈ 0,34), z melompat ke ~0,23! Latihan: hitung nilai z eksak bila foton dipancarkan tepat dari bola foton r = 1,5 r_s menuju pengamat di tak hingga.</p>
   <h4>Batas Cakupan</h4><p>Pergeseran merah kosmologis akibat ekspansi ruang bukan topik bab ini.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan secara fisik mekanisme memudarnya cahaya di horizon Bab 14E. <strong>Sumber:</strong> Carroll (2004, Bab 5); Einstein (1916).</p>
   </details>
