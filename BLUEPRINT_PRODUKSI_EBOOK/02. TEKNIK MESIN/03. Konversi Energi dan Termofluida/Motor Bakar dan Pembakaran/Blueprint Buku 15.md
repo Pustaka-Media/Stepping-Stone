@@ -10,7 +10,7 @@
 <li>Bab 4: Tangki Bahan Bakar, Filtrasi, dan Sistem EVAP (5 subbab)</li>
 <li>Bab 5: Pompa Bahan Bakar dan Regulator Tekanan (5 subbab)</li>
 <li>Bab 6: Sensor Penentu Massa Udara, Beban, dan Umpan Balik Lambda (5 subbab)</li>
-<li>Bab 7: Injeksi Bensin Port (PFI / MPI): Prinsip dan Perhitungan (6 subbab)</li>
+<li>Bab 7: Injeksi Bensin Port (PFI / MPI): Prinsip dan Perhitungan (5 subbab)</li>
 <li>Bab 8: Injeksi Langsung Bensin (GDI / SIDI) (5 subbab)</li>
 <li>Bab 9: Sistem Injeksi Diesel: Mekanis hingga Common-Rail (CRS) (6 subbab)</li>
 <li>Bab 10: Strategi Kontrol ECU: Open-Loop, Closed-Loop, dan Fuel Trim (5 subbab)</li>
@@ -505,19 +505,6 @@
   <h4>Keterkaitan</h4><p>Menutup Bab 7 sebelum melangkah ke injeksi langsung GDI di Bab 8. Sumber: Bosch Automotive Handbook (2018) PFI; Heywood (2018) Ch. 7.</p>
   <h4>Kesalahan umum</h4><p>Mencampur satu injektor <em>Low-Z</em> di antara tiga injektor <em>High-Z</em> tanpa memperhatikan perbedaan arus dan <em>dead time</em>.</p>
   </details>
-  <details>
-  <summary><h3>F. Pengujian Flow-Bench dan Pencocokan Set Injektor Port</h3></summary>
-  <p><strong>Catatan:</strong> Memahami prosedur pengujian statis, pola semprotan, dan pencocokan debit antar-injektor PFI sebelum pemasangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi keseragaman debit dan pola semprotan injektor port serta menilai apakah satu set injektor layak dipasang.</p>
-  <h4>Poin bahasan</h4><ul><li>Pengujian statis (<em>static flow test</em>) pada tekanan diferensial referensi 3,0 bar untuk membandingkan debit antar-silinder.</li><li>Pengujian dinamis pada durasi pulsa pendek (2&ndash;4 ms) guna mendeteksi penyimpangan waktu mati (<em>dead time</em>).</li><li>Inspeksi pola kerucut semprotan (<em>spray pattern</em>) dan uji kebocoran tetes (<em>leak-down test</em>) di bawah tekanan kerja.</li><li>Toleransi pencocokan set injektor (umumnya &plusmn;1&ndash;3% antar-silinder pada unit presisi; penyimpangan lebih besar memicu ketidakseimbangan rasio udara-bahan bakar).</li><li>Pengaruh pengotoran ujung nosel (<em>injector fouling</em>) terhadap debit aktual dan koreksi trim bahan bakar jangka panjang (<em>LTFT</em>).</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Flow-bench, <em>static flow</em>, <em>dynamic flow</em>, <em>leak-down test</em>, LTFT (<em>Long-Term Fuel Trim</em>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tekan rel uji pada tekanan konstan <em>&Delta;P</em> = 3,0 bar menggunakan fluida uji non-flammable berviskositas setara bensin; catat volume tiap injektor selama 60 detik penuh, lalu bandingkan deviasi relatif: <code>dev_i = (Q_i &minus; Q_rata) / Q_rata &times; 100%</code>. Lanjutkan dengan 1.000 pulsa 3,0 ms untuk menguji respons katup dinamis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: empat injektor diukur selama 60 detik pada 3,0 bar menghasilkan debit [251, 250, 249, 232] cc/menit. Rata-rata tiga unit sehat adalah 250 cc/menit; unit keempat menyimpang &minus;7,2%, jauh melampaui batas &plusmn;3%, sehingga wajib dibersihkan ultrasonik atau diganti. Latihan: bila setelah pembersihan debit unit keempat naik menjadi 246 cc/menit, hitung deviasi barunya terhadap rata-rata keempat injektor.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kalibrasi internal pabrik injektor atau uji atomisasi laser Doppler.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pembahasan desain dan penggerak injektor di Bab 7 sebelum beralih ke injeksi langsung GDI di Bab 8. Sumber: Bosch Automotive Handbook (10th ed., Wiley, 2018). Sumber: Bosch Automotive Handbook (2018) PFI; Heywood (2018) Ch. 7.</p>
-  <h4>Kesalahan umum</h4><p>Hanya menguji debit statis tanpa pengujian pulsa pendek, sehingga injektor yang pegasnya mulai lemah lolos padahal menyebabkan pincang pada putaran stasioner.</p>
-  </details>
 </details>
 <details>
 <summary><h2>Bab 8: Injeksi Langsung Bensin (GDI / SIDI)</h2></summary>
@@ -661,13 +648,13 @@
   <p><strong>Catatan:</strong> Menjelaskan dampak udara terperangkap pada sistem common-rail bertekanan tinggi dan urutan pembuangan udara yang aman.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menerapkan langkah <em>priming</em> dan <em>bleeding</em> tanpa merusak pompa tekanan tinggi atau membahayakan teknisi.</p>
-  <h4>Poin bahasan</h4><ul><li>Sifat kompresibilitas udara yang menghambat pembentukan tekanan rel di atas ambang start ECU (umumnya 150&ndash;300 bar).</li><li>Risiko pelumasan kering (<em>dry running</em>) pada pompa tekanan tinggi (mis. Bosch CP3/CP4) saat bahan bakar tidak mengalir.</li><li>Peran pompa angkat listrik di tangki dan fungsi <em>priming</em> otomatis/manual melalui pemindai diagnostik.</li><li>Prosedur keselamatan: larangan keras melonggarkan pipa tekanan tinggi saat mesin berputar karena risiko cedera penetrasi fluida (<em>hydraulic injection injury</em>).</li></ul>
-  <h4>Definisi &amp; notasi</h4><p><em>Air-lock</em>, <em>priming</em>, <em>bleeding</em>, <em>dry running</em>, <em>hydraulic injection injury</em>.</p>
+  <h4>Poin bahasan</h4><ul><li>Sifat kompresibilitas udara yang menghambat pembentukan tekanan rel di atas ambang start ECU (umumnya 150&ndash;300 bar).</li><li>Risiko pelumasan kering (<em>dry running</em>) pada pompa tekanan tinggi (mis. Bosch CP3/CP4) saat bahan bakar tidak mengalir.</li><li>Peran pompa angkat listrik di tangki dan fungsi <em>priming</em> otomatis/manual melalui pemindai diagnostik.</li><li>Prosedur keselamatan tekanan tinggi mengikuti protokol di Bab 18A; di sini fokusnya adalah menjaga kontinuitas pengisian sisi tekanan rendah.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p><em>Air-lock</em>, <em>priming</em>, <em>bleeding</em>, <em>dry running</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan filter solar baru terisi penuh bahan bakar bersih sebelum start; aktifkan pompa angkat listrik selama 30&ndash;60 detik (atau gunakan pompa tangan hingga terasa berat) untuk membuang udara di sisi tekanan rendah. Jika masih sulit start, verifikasi tekanan rel aktual melalui data langsung ECU, jangan mengandalkan pembukaan pipa tekanan tinggi secara manual.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: setelah penggantian filter solar, tekanan rel saat <em>cranking</em> tertahan di 80 bar sementara target start ECU 250 bar. Setelah siklus <em>priming</em> pompa angkat selama 3 &times; 30 detik, tekanan rel naik ke 280 bar dan mesin hidup normal. Latihan: identifikasi dua komponen yang paling rentan aus bila teknisi terus memaksa <em>cranking</em> kering selama 30 detik berulang-ulang.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perbaikan internal katup pembatas tekanan rel atau rekondisi pompa CP4.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pemahaman hidraulik common-rail di Bab 9 dan terhubung langsung dengan keselamatan kerja serta diagnostik di Bab 15 dan 16. Sumber: Bosch Mobility, Solenoid-Valve Injector CRI2 (https://www.bosch-mobility.com/en/solutions/injectors/solenoid-valve-injector-cri2/). Sumber: Bosch Mobility CRI2-25 &amp; CRS3-25; Heywood (2018) Ch. 10.</p>
-  <h4>Kesalahan umum</h4><p>Melonggarkan mur pipa common-rail saat mesin distarter mengikuti kebiasaan lama diesel mekanis; semburan solar bertekanan tinggi dapat menembus kulit dan menyebabkan kerusakan jaringan serius.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman hidraulik common-rail di Bab 9 dan terhubung langsung dengan keselamatan kerja serta diagnostik di Bab 15 dan 16. Sumber: Bosch Mobility CRI2-25 &amp; CRS3-25; Heywood (2018) Ch. 10.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menstarter berulang setelah mengganti filter solar tanpa siklus <em>priming</em>, sehingga memicu <em>dry running</em> pada pompa tekanan tinggi dan mempercepat keausan plunyer.</p>
   </details>
 </details>
 <details>
@@ -1231,7 +1218,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan tabel ringkas berikut sebagai titik awal pemeriksaan kesesuaian spesifikasi sebelum membaca manual servis pabrikan tertentu. Pastikan selalu membedakan tekanan diferensial (terhadap manifold) dan tekanan absolut/relatif terhadap atmosfer saat mengkalibrasi sensor tekanan bahan bakar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada pemeriksaan lapangan, pembacaan sensor tekanan rel 3,5 bar pada mesin PFI mengindikasikan kondisi normal, sedangkan nilai 3,5 bar pada rel GDI saat idle menandakan pompa tekanan tinggi gagal bekerja (karena seharusnya sekitar 40&ndash;80 bar saat idle dan hingga 200&ndash;350 bar pada beban tinggi). Latihan: tentukan mode sistem suplai jika buku manual mencantumkan tekanan uji rel 1.800 bar.</p>
   <h4>Batas Cakupan</h4><p>Angka rentang bersifat tipikal lintas pabrikan dan tidak menggantikan spesifikasi tepat kode mesin tertentu.</p>
-  <h4>Keterkaitan</h4><p>Menutup sintesis perbandingan di Bab 17 sebelum beralih ke peta studi kasus dan tren masa depan di Bab 18. Sumber: Delphi Auto Parts GDi Systems (https://www.delphiautoparts.com/products-technologies/gasoline-fuel-systems/fuel-injection-system/gdi-systems); Bosch Mobility CRI2 (https://www.bosch-mobility.com/en/solutions/injectors/solenoid-valve-injector-cri2/). Sumber: Heywood (2018) Ch. 7 &amp; Ch. 10; Bosch Mobility CRS3-25.</p>
+  <h4>Keterkaitan</h4><p>Menutup sintesis perbandingan di Bab 17 sebelum beralih ke peta studi kasus dan tren masa depan di Bab 18. Sumber: Heywood (2018) Ch. 7 &amp; Ch. 10; Bosch Mobility CRS3-25.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan tekanan suplai pompa angkat tangki (~3&ndash;5 bar) dengan tekanan kerja rel tinggi GDI atau common-rail saat membaca diagram alir diagnostik.</p>
   </details>
 </details>
