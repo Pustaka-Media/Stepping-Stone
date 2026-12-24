@@ -2,2505 +2,2545 @@
 
 <h2>Daftar Bab Buku 21</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku ini membahas karakterisasi atmosfer eksoplanet melalui spektroskopi saat transit primer (transmisi), okultasi sekunder (emisi termal), kurva fase spektroskopik, spektroskopi resolusi tinggi dengan korelasi silang, pengamatan atmosfer atas (helium 1083 nm dan Lyman-alfa), awan dan kabut (haze), efek kontaminasi bintang (Transit Light Source Effect), reduksi data spektrofotometri, peran JWST, inferensi Bayesian (atmospheric retrieval), degenerasi parameter, biosignature spektroskopik serta false positive, dan pengantar spektroskopi cahaya pantul untuk direct imaging. Buku ini TIDAK membahas perancangan optik maupun perangkat keras spektrograf (milik Buku 13 pada rumpun Astronomi Observasional dan Astrofotografi), geometri deteksi kurva cahaya transit murni (Buku 18), penurunan massa dengan metode kecepatan radial (Buku 19), astrometri/mikrolensing (Buku 20), fisika iklim zona layak huni secara menyeluruh (Buku 22), serta evolusi dan migrasi planet (Buku 23). Seluruh uraian isi menggunakan ejaan baku KBBI "atmosfer" sedangkan judul katalog dipertahankan apa adanya.</p>
-
+<p><strong>Batas Cakupan:</strong> Spektrum transmisi: bintang yang dilewati planet; fitur serapan (H2O, Na, CO2, CH4); spektroskopi emisi dan kecepatan tinggi; biosignature dan false positive; peran JWST; batasan awan dan haze; spektroskopi reflected light direct imaging. TIDAK membahas instrumentasi spektrograf (milik Buku 13 (Astrofisika, Kosmologi, dan Relativitas)), tidak membahas astrobiologi detail (di luar 12 bidang: bidang 06 BIOLOGI).</p>
 
 <details>
 <summary><h2>Bab 1: Peta dan Kedudukan Spektroskopi Atmosfer Eksoplanet</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memetakan tiga geometri pengamatan atmosfer planet transit, tonggak sejarah spektroskopi transmisi, kedudukannya terhadap metode lain, konvensi satuan SI, batas cakupan terhadap buku tetangga, serta metrik seleksi target TSM dan ESM.</p>
+<p><strong>Catatan:</strong> Bab ini memetakan peran spektroskopi saat transit dalam ekosistem karakterisasi atmosfer eksoplanet, membedakan informasi yang diperoleh dari transmisi, emisi termal, dan cahaya pantul, serta menetapkan batas terhadap instrumentasi spektrograf dan astrobiologi rinci.</p>
 <details>
-<summary><h3>A. Tiga Geometri Pengamatan Atmosfer Planet Transit</h3></summary>
-<p><strong>Brief:</strong> Memetakan konfigurasi transit primer, okultasi sekunder, dan kurva fase sebagai tiga jendela komplementer.</p>
+<summary><h3>A. Spektrum Transmisi sebagai Jendela Komposisi Atmosfer</h3></summary>
+<p><strong>Brief:</strong> Memahami prinsip fisik bagaimana atmosfer planet memodulasi radius efektif bintang yang tertutup saat transit primer.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membedakan informasi fisik yang dihasilkan oleh transit primer, gerhana sekunder, dan variasi fase orbit.</p>
+<p>Pembaca mampu menjelaskan mekanisme penyerapan selektif panjang gelombang oleh limb planet saat transit primer dan membedakan informasi transmisi dari radius bolometrik.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Transit primer memindai cincin terminator siang-malam melalui cahaya bintang yang tertransmisi</li>
-<li>Gerhana sekunder (okultasi) memisahkan fluks emisi termal sisi siang planet saat planet berada di belakang bintang</li>
-<li>Kurva fase merekam perubahan fluks gabungan sepanjang orbit penuh untuk memetakan distribusi suhu longitudinal</li>
-<li>Pemilihan konfigurasi pengamatan berdasarkan rasio radius planet-bintang dan suhu kesetimbangan</li>
+<li>Saat transit primer, cahaya fotosfer bintang melewati cincin atmosfer tipis di sekitar terminator planet (limb) sebelum mencapai pengamat</li>
+<li>Spesies atom atau molekul yang menyerap foton pada panjang gelombang tertentu membuat atmosfer lebih opak sehingga radius efektif planet tampak lebih besar</li>
+<li>Perbandingan kedalaman transit terhadap panjang gelombang membentuk spektrum transmisi yang memuat sidik jari kimia serta tinggi skala atmosfer</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Fluks sistem terukur dinyatakan sebagai F_tot(t, λ) = F_*(λ) + F_p(t, λ) dengan F_* fluks bintang dan F_p fluks planet dalam satuan W m^-2 μm^-1; fase orbit φ = 0 didefinisikan saat transit primer dan φ = 0,5 saat okultasi sekunder.</p>
+<p>Radius efektif planet R_p(λ) [m], radius bintang R_* [m], kedalaman transit δ(λ) [tanpa dimensi], selisih kedalaman Δδ [ppm], serta luas penampang proyeksi A_p(λ) = π R_p(λ)².</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Spektrum transmisi dihitung dari selisih ternormalisasi: D(λ) = [F_luar(λ) − F_transit(λ)] / F_luar(λ) ≈ [R_p(λ) / R_*]^2.</li>
-<li>Kontras emisi pada okultasi sekunder diukur lewat: E(λ) = [F_luar(λ) − F_okultasi(λ)] / F_okultasi(λ) = F_p,siang(λ) / F_*(λ).</li>
-<li>Sinyal fase diperoleh dengan mencocokkan F_tot(φ, λ) sebagai deret harmonik kosinus-sinus terhadap φ.</li>
+<li>Kedalaman transit monokromatik: δ(λ) = (R_p(λ) / R_*)².</li>
+<li>Perkirakan selisih sinyal atmosfer: Δδ ≈ 2 R_p · Δz / R_*², dengan Δz = N_H · H adalah tambahan tinggi atmosfer opak.</li>
+<li>Bandingkan nilai Δδ terhadap batas derau fotometrik per saluran panjang gelombang untuk menilai kelayakan deteksi.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada Jupiter panas dengan R_p = 1,2 R_J, R_* = 1,0 R_Sun, maka kedalaman transit sekitar (0,123)^2 ≈ 1,52 × 10^-2, sedangkan kontras emisi inframerah pada 4,5 μm berada pada orde 10^-3. Latihan: Tentukan jenis geometri pengamatan yang paling cocok bila peneliti ingin mengukur suhu sisi malam dan memetakan pergeseran titik panas dari sebuah planet periodik 3 hari.</p>
+<p>Contoh: Planet gas panas dengan R_p = 1,2 R_J (8,58 × 10^7 m) mengorbit bintang R_* = 1,0 R_Sun (6,96 × 10^8 m). Jika satu tinggi skala H = 500 km menambah Δz = 4H = 2,0 × 10^6 m, maka Δδ ≈ 2 × 8,58×10^7 × 2,0×10^6 / (6,96×10^8)² ≈ 7,08 × 10^-4 ≈ 708 ppm. Latihan 1: Hitung Δδ untuk Bumi-analoga (R_p = 6.371 km, R_* = R_Sun, H = 8,5 km, Δz = 3H). Latihan 2: Mengapa planet kecil di sekitar bintang katai M menghasilkan Δδ jauh lebih besar daripada di sekitar bintang tipe G?</p>
 <h4>Batas Cakupan</h4>
-<p>Membatasi uraian pada pengenalan geometri; penurunan rumus transfer radiasi dan kurva fase dibahas berturut-turut di Bab 3, Bab 10, dan Bab 11.</p>
+<p>Hanya memetakan konsep dasar spektroskopi transmisi; penurunan panjang lintasan miring dibahas pada Bab 2, sedangkan ekstraksi kurva cahaya dibahas pada Bab 12.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi fondasi bagi seluruh bab buku ini serta terhubung ke geometri deteksi transit pada Buku 18.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyamakan kedalaman transit optik sebagai ukuran langsung suhu atmosfer, padahal transmisi terutama peka terhadap komposisi terminator dan tinggi skala.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617 (arXiv:1904.03190); Seager, S., & Sasselov, D. D. (2000), ApJ, 537, 916-921.</p>
+<p>Menjadi landasan konseptual bagi geometri transit pada Bab 2 dan terhubung langsung dengan definisi tinggi skala pada Bab 3.</p>
+<p><strong>Sumber:</strong> Seager &amp; Sasselov (2000), Theoretical Transmission Spectra during Extrasolar Giant Planet Transits, ApJ 537:916–921.</p>
 </details>
 <details>
-<summary><h3>B. Tonggak Sejarah: Dari Natrium HD 209458 b hingga Era JWST</h3></summary>
-<p><strong>Brief:</strong> Menelusuri evolusi pengamatan atmosfer eksoplanet dari deteksi pertama HST hingga spektrum inframerah luas JWST.</p>
+<summary><h3>B. Perbandingan Tiga Mode: Transmisi, Emisi, dan Cahaya Pantul</h3></summary>
+<p><strong>Brief:</strong> Membedakan geometri pengamatan, wilayah atmosfer yang disampling, dan keunggulan komparatif ketiga mode spektroskopi utama.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengurutkan tonggak empiris utama spektroskopi atmosfer eksoplanet beserta instrumen dan terobosannya.</p>
+<p>Pembaca mampu memilih mode spektroskopi yang tepat (transmisi, emisi sekunder, atau pantulan langsung) berdasarkan orbit, temperatur, dan tujuan fisis.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Prediksi teoretis spektrum transmisi raksasa gas oleh Seager & Sasselov (2000)</li>
-<li>Deteksi atmosfer eksoplanet pertama pada garis doblet Na I 589,3 nm di HD 209458 b oleh Charbonneau et al. (2002)</li>
-<li>Deteksi foton termal langsung melalui okultasi sekunder inframerah (Deming et al. 2005)</li>
-<li>Era teleskop luar angkasa JWST: deteksi CO2 dan SO2 fotokimia pada WASP-39 b (2023)</li>
+<li>Transmisi menyampling wilayah terminator pada tekanan rendah (sekitar 0,1–100 mbar) dengan lintasan optik miring yang panjang</li>
+<li>Emisi termal saat gerhana sekunder menyampling sisi siang planet pada tekanan lebih dalam (0,01–1 bar) dan peka terhadap profil temperatur vertikal</li>
+<li>Spektroskopi cahaya pantul melalui pencitraan langsung memisahkan foton bintang secara spasial sehingga dapat menjangkau planet non-transit pada jarak orbit lebar</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Presisi spektrofotometri dinyatakan dalam bagian per juta (ppm), dengan 1 ppm = 10^-6. Resolusi spektral R = λ / Δλ.</p>
+<p>Geometri sudut fase α [rad], fluks planet terhadap bintang F_p/F_*, kedalaman gerhana sekunder δ_sec(λ), kontras pantulan C(λ) = A_g(λ) Φ(α) (R_p / a)².</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Susun garis waktu kronologis: 2000 (teori transmisi) → 2002 (Na HST/STIS) → 2005 (emisi Spitzer) → 2010 (CO resolusi tinggi VLT/CRIRES) → 2014 (awan GJ 1214 b) → 2023 (CO2 & SO2 JWST).</li>
-<li>Bandingkan presisi amplitudo deteksi Na HD 209458 b: selisih kedalaman (2,32 ± 0,57) × 10^-4 (232 ± 57 ppm) terhadap presisi modern JWST puluhan ppm per kanal.</li>
+<li>Tentukan apakah planet mengalami transit primer dan gerhana sekunder (sin i ≈ 1, jarak orbit relatif dekat).</li>
+<li>Evaluasi rasio sinyal dominan: untuk atmosfer bersuhu tinggi di inframerah tengah gunakan emisi sekunder; untuk penelusuran jejak molekul di terminator gunakan transmisi.</li>
+<li>Untuk planet berjarak sudut lebar dari bintang terang (a ≫ R_*), gunakan pendekatan cahaya pantul direct imaging.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengamatan HST/STIS terhadap HD 209458 b antara 581–638 nm mencapai akurasi fotometrik mendekati 100 mikromagnitudo (~92 ppm). Latihan: Bandingkan peningkatan jumlah molekul terdeteksi ketika rentang panjang gelombang bergeser dari HST/WFC3 (1,1–1,7 μm) ke JWST NIRSpec PRISM (0,6–5,3 μm).</p>
+<p>Contoh: Untuk Jupiter panas dengan T_eq = 1.500 K pada λ = 4,5 μm, kontras emisi termal mencapai ~1.500–2.500 ppm, jauh di atas kontras cahaya pantul optik (~50–100 ppm). Latihan 1: Hitung kontras pantulan Bumi-Matahari pada kuadratur (α = 90°, Φ ≈ 1/π, A_g = 0,30, R_p/a = 4,26 × 10^-5). Latihan 2: Mengapa awan lebih mudah menutupi fitur pada spektrum transmisi dibandingkan emisi?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas sejarah penemuan planet pertama 51 Pegasi b secara rinci karena sudah ditangani Buku 17.</p>
+<p>Fokus pada perbandingan tingkat sistem; fisika detail emisi dibahas di Bab 9 dan cahaya pantul di Bab 17.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi jembatan konteks menuju pembahasan detail atom Na di Bab 4, resolusi tinggi di Bab 12, dan JWST di Bab 9.</p>
-<p><strong>Sumber:</strong> Charbonneau, D. et al. (2002), ApJ, 568, 377; Deming, D. et al. (2005), Nature, 434, 740-743; JWST ERS Team (2023), Nature, 614, 649-652.</p>
+<p>Melengkapi Subbab 1A dan menjadi peta navigasi menuju Bab 9 (emisi) serta Bab 17 (direct imaging).</p>
+<p><strong>Sumber:</strong> Madhusudhan (2019), Exoplanetary Atmospheres: Key Insights, Challenges, and Prospects, ARA&amp;A 57:617–663.</p>
 </details>
 <details>
-<summary><h3>C. Kedudukan Spektroskopi Transmisi dibanding Metode Karakterisasi Lain</h3></summary>
-<p><strong>Brief:</strong> Membandingkan keunggulan dan keterbatasan transmisi terhadap emisi termal, resolusi tinggi, dan pencitraan langsung.</p>
+<summary><h3>C. Tonggak Historis: Dari Prediksi Teoretis hingga Deteksi Na HD 209458b</h3></summary>
+<p><strong>Brief:</strong> Menelusuri evolusi awal spektroskopi transit dari prediksi Seager &amp; Sasselov (2000) dan Brown (2001) menuju deteksi pertama Charbonneau dkk. (2002).</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memilih kombinasi metode spektroskopi yang tepat sesuai ukuran, jarak orbit, dan kecerahan bintang induk.</p>
+<p>Pembaca mampu menjelaskan urutan pembuktian sejarah spektroskopi atmosfer eksoplanet pertama dan alasan teknis dipilihnya doublet Natrium.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Transmisi unggul pada planet bergravitasi rendah dengan rasio radius besar terhadap bintang dingin</li>
-<li>Emisi termal peka terhadap suhu lapisan dalam dan keberadaan inversi suhu tanpa gangguan kuat awan terminator</li>
-<li>Resolusi tinggi berbasis darat menembus hambatan awan pada inti garis molekuler melalui pergeseran Doppler</li>
-<li>Pencitraan langsung menarget planet muda berjarak jauh di luar jangkauan geometri transit</li>
+<li>Prediksi teoretis tahun 2000 menunjukkan atom alkali Na I dan K I mendominasi serapan optik Jupiter panas karena temperatur tinggi mencegah kondensasi</li>
+<li>Observasi HST/STIS terhadap empat transit HD 209458b menemukan tambahan kedalaman transit 2,32 × 10^-4 pada pita 589,3 nm dengan signifikansi sekitar 4σ</li>
+<li>Amplitudo terukur ternyata sekitar sepertiga lebih kecil daripada prediksi model jernih, memicu kesadaran dini mengenai peran awan dan fotoionisasi</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Rasio sinyal terhadap derau (SNR) ditentukan oleh rasio amplitudo sinyal atmosfer ΔD terhadap ketidakpastian fotometrik σ_D: SNR = ΔD / σ_D.</p>
+<p>Panjang gelombang doublet Na I D2/D1: λ = 588,995 nm dan 589,592 nm; ekses kedalaman transit Δδ_Na = (232 ± 57) ppm.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Evaluasi probabilitas transit geometris P_tr ≈ R_* / a untuk menyeleksi populasi planet yang layak bagi transmisi.</li>
-<li>Bandingkan wilayah atmosfer yang disampling: transmisi (terminator, tekanan ~10^-4 sampai 10^-2 bar) vs emisi (sisi siang, ~10^-2 sampai 1 bar).</li>
+<li>Bandingkan fluks pita sempit (Δλ ≈ 1,2 nm berpusat di 589,3 nm) terhadap pita kontinum pembanding biru dan merah di sekitarnya.</li>
+<li>Verifikasi bahwa sinyal hanya muncul pada fase transit primer dan tidak berkorelasi dengan aktivitas kromosfer bintang.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Planet GJ 1214 b memiliki P_tr tinggi namun spektrum transmisinya datar akibat awan pada tekanan mikrobar, sehingga kombinasi emisi mid-IR JWST menjadi krusial. Latihan: Tentukan dua metode yang paling saling melengkapi untuk mengkarakterisasi Jupiter ultra-panas bertemperatur 2.500 K.</p>
+<p>Contoh: Pada HD 209458b, radius R_p ≈ 1,35 R_J dan R_* ≈ 1,15 R_Sun, sehingga kedalaman transit kontinum sekitar 1,45% (14.500 ppm) dan ekses Na hanya ~232 ppm (~1,6% dari kedalaman transit). Latihan 1: Konversikan ekses 232 ppm menjadi ketebalan cincin atmosfer Δz dalam kilometer. Latihan 2: Faktor fisik apa yang menyebabkan amplitudo Na terukur lebih rendah daripada prediksi model bebas awan?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas prosedur teknis koronagrafi deteksi awal (Buku 20) maupun prinsip kecepatan radial pengukur massa (Buku 19).</p>
+<p>Terbatas pada sejarah deteksi awal hingga era HST/STIS; detail fisika garis alkali disajikan pada Bab 5 dan hasil JWST di Bab 15.</p>
 <h4>Keterkaitan</h4>
-<p>Berhubungan langsung dengan Bab 10 (emisi), Bab 12 (resolusi tinggi), dan Bab 17 (cahaya pantul).</p>
-<p><strong>Sumber:</strong> Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508 (doi:10.1007/978-3-319-55333-7_16); Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Membangun konteks historis sebelum pembahasan panjang lintasan miring di Bab 2 dan fitur alkali di Bab 5.</p>
+<p><strong>Sumber:</strong> Charbonneau et al. (2002), Detection of an Extrasolar Planet Atmosphere, ApJ 568:377–384; Snellen et al. (2008), A&amp;A 487:357–362.</p>
 </details>
 <details>
-<summary><h3>D. Terminologi Inti, Satuan SI, dan Konvensi Penulisan</h3></summary>
-<p><strong>Brief:</strong> Menyeragamkan simbol astrofisika, konversi satuan panjang gelombang, tekanan, dan kelimpahan kimia sepanjang buku.</p>
+<summary><h3>D. Parameter Klasifikasi Target: TSM dan ESM untuk Penjadwalan Pengamatan</h3></summary>
+<p><strong>Brief:</strong> Mengenal metrik kuantitatif Transmission Spectroscopy Metric (TSM) dan Emission Spectroscopy Metric (ESM) untuk memilih target pengamatan terbaik.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengonversi satuan praktis astronomi ke satuan SI dan menafsirkan notasi tekanan-rasio pencampuran secara konsisten.</p>
+<p>Pembaca mampu menghitung dan menginterpretasikan TSM serta ESM guna memprioritaskan eksoplanet dalam survei spektroskopi ruang angkasa.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Konversi panjang gelombang: Ångström (Å), nanometer (nm), mikrometer (μm), dan bilangan gelombang (cm^-1)</li>
-<li>Konversi tekanan atmosfer: bar, milibar (mbar), mikrobar (μbar), dan pascal (Pa) dengan 1 bar = 10^5 Pa</li>
-<li>Rasio pencampuran volume (VMR, X_i) dan logaritma basis 10 (log10 X_i)</li>
-<li>Standarisasi ejaan baku bahasa Indonesia 'atmosfer' untuk isi teks teknis</li>
+<li>TSM menggabungkan faktor skala tinggi atmosfer, kedalaman transit, serta kecerahan bintang induk pada pita J (1,25 μm) untuk memprediksi SNR JWST</li>
+<li>ESM mengukur rasio sinyal terhadap derau yang diharapkan dalam gerhana sekunder JWST/MIRI LRS pada 7,5 μm berdasarkan fluks benda hitam</li>
+<li>Faktor pengali skala dikalibrasi secara empiris berdasarkan kelas ukuran planet (terestrial, sub-Neptunus, Neptunus, dan raksasa gas)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Tetapan Boltzmann k_B = 1,380649 × 10^-23 J K^-1; satuan massa atom u = 1,660539 × 10^-27 kg; jari-jari Jupiter R_J = 7,1492 × 10^7 m; jari-jari Matahari R_Sun = 6,957 × 10^8 m.</p>
+<p>TSM = s_faktor × (R_p³ T_eq) / (M_p R_*²) × 10^(-m_J / 5); ESM = 4,29 × 10^6 × (B_7,5(T_day) / B_7,5(T_*)) × (R_p / R_*)² × 10^(-m_K / 10).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Konversi panjang gelombang ke bilangan gelombang: ν̃ [cm^-1] = 10^4 / λ [μm].</li>
-<li>Konversi tekanan: P [Pa] = 10^5 × P [bar], sehingga 1 mbar = 100 Pa dan 10 μbar = 1 Pa.</li>
+<li>Tentukan kelas radius planet untuk memilih faktor skala s_faktor (misalnya 0,190 untuk R_p &lt; 1,5 R_Earth; 1,26 untuk 1,5–2,75 R_Earth; 1,15 untuk &gt; 4 R_Earth).</li>
+<li>Substitusi radius (satuan Bumi), massa (satuan Bumi), temperatur ekuilibrium (K), radius bintang (satuan Matahari), dan magnitudo tampak pita J.</li>
+<li>Urutkan kandidat berdasarkan TSM tertinggi untuk prioritas transit atau ESM tertinggi untuk gerhana sekunder.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pita serapan CO2 pada λ = 4,3 μm setara dengan ν̃ = 10^4 / 4,3 ≈ 2.325,6 cm^-1. Sebuah model menemukan log10(X_H2O) = −3,2, berarti VMR uap air sekitar 6,31 × 10^-4 atau 631 ppm. Latihan: Konversi 589,3 nm ke μm dan cm^-1, serta 0,5 mbar ke Pa.</p>
+<p>Contoh: Target sub-Neptunus dengan R_p = 2,6 R_Earth, M_p = 8,6 M_Earth, T_eq = 280 K, R_* = 0,44 R_Sun, m_J = 9,8 (s_faktor = 1,26) memberi TSM = 1,26 × (17,58 × 280) / (8,6 × 0,1936) × 10^-1,96 ≈ 40,8. Latihan 1: Hitung perubahan TSM jika planet serupa mengorbit bintang dengan m_J = 11,8 (dua magnitudo lebih redup). Latihan 2: Mengapa planet kecil bertemperatur dingin memerlukan bintang katai M dekat agar memiliki TSM kompetitif?</p>
 <h4>Batas Cakupan</h4>
-<p>Hanya memuat konvensi satuan yang dipakai di karakterisasi atmosfer; analisis galat instrumental diulas pada Bab 8.</p>
+<p>Metrik ini merupakan aproksimasi urutan pertama untuk penapisan target, bukan pengganti simulasi radiative transfer penuh atau alat PandExo.</p>
 <h4>Keterkaitan</h4>
-<p>Digunakan di seluruh persamaan kuantitatif dari Bab 2 hingga Bab 18.</p>
-<h4>Kesalahan umum</h4>
-<p>Mencampur satuan CGS (cm, erg, dyn cm^-2) dengan satuan SI (m, J, Pa) saat menghitung tinggi skala sehingga hasil meleset beberapa orde besaran.</p>
-<p><strong>Sumber:</strong> SI Brochure (BIPM, edisi ke-9) untuk tetapan eksak; Tennyson, J., & Yurchenko, S. N. (2022), Front. Astron. Space Sci., 8, 795040.</p>
+<p>Menghubungkan sifat fisis orbit dari Buku 18–19 ke pemilihan target studi kasus JWST pada Bab 15.</p>
+<p><strong>Sumber:</strong> Kempton et al. (2018), A Framework for Prioritizing Small Transiting Exoplanets for JWST, PASP 130:114401.</p>
 </details>
 <details>
-<summary><h3>E. Peta Batas Cakupan terhadap Buku Tetangga</h3></summary>
-<p><strong>Brief:</strong> Menegaskan garis pemisah materi antara Buku 21 dengan rumpun Astronomi Observasional serta buku eksoplanet lainnya.</p>
+<summary><h3>E. Batas Cakupan Disiplin: Spektrografi Instrumen dan Astrobiologi</h3></summary>
+<p><strong>Brief:</strong> Menetapkan demarkasi tegas antara fisika atmosfer eksoplanet pada buku ini dengan rekayasa instrumen spektrograf dan kajian biologi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mengetahui rujukan tepat ketika membutuhkan pendalaman instrumentasi, deteksi transit, kecepatan radial, atau iklim zona layak huni.</p>
+<p>Pembaca mampu membedakan persoalan astrofisika radiatif-atmosfer dari perancangan optik spektrograf (Buku 13) maupun mekanisme metabolisme biologi (Bidang 06).</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Perancangan kisi difraksi, detektor CCD/HgCdTe, dan kalibrasi optik spektrograf berada di Buku 13</li>
-<li>Algoritma pencarian transit (BLS) dan konfirmasi kandidat planet berada di Buku 18 dan 24</li>
-<li>Pengukuran massa planet dan bias sudut inklinasi berada di Buku 19</li>
-<li>Evaluasi habitabilitas jangka panjang, umpan balik iklim es-albedo, dan batas zona layak huni berada di Buku 22</li>
+<li>Buku ini menggunakan keluaran spektrum terkalibrasi (fluks terhadap panjang gelombang) dan mengkaji proses fisis transfer radiatif, kimia, serta dinamika atmosfer</li>
+<li>Rancangan kisi difraksi, echelle, detektor CCD/HgCdTe, dan sistem optik adaptif dipelajari tersendiri pada Buku 13</li>
+<li>Pembahasan biosignature dibatasi pada sifat spektroskopi gas, keseimbangan termodinamika, dan mekanisme false positive abiotik tanpa masuk ke biokimia seluler</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Batas cakupan fungsional buku ini didefinisikan pada keluaran produk data: masukan berupa spektrum/deret waktu terkalibrasi, keluaran berupa profil kimia, suhu, aerosol, dan batas deteksi.</p>
+<p>Resolusi spektral R = λ / Δλ sebagai parameter input; laju foton N_photon [s^-1] sebagai batas pengamatan; rasio pencampuran volume VMR [ppm atau mol/mol].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Gunakan diagram ketergantungan: Buku 18 (R_p/R_*) + Buku 19 (M_p → g) + Buku 13 (spektrograf) → Buku 21 (spektrum & retrieval) → Buku 22 (habitabilitas).</li>
+<li>Identifikasi apakah suatu pertanyaan menyangkut desain perangkat keras (alihkan ke Buku 13), proses atmosfer (bahas di sini), atau jalur metabolik makhluk hidup (alihkan ke Bidang 06).</li>
+<li>Gunakan parameter instrumen efektif (R, rentang λ, derau per bin) hanya sebagai kendala pengamatan.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika seorang analis menemui sinyal air pada planet katai-M, Buku 21 memandu uji efek sumber cahaya transit (TLSE) di Bab 7 dan retrieval Bayesian di Bab 14, sedangkan diskusi apakah air tersebut memungkinkan biosfer stabil diteruskan ke Buku 22. Latihan: Kelompokkan tiga topik berikut ke buku yang tepat: desain echelle grating, perhitungan SNR garis CO2, dan evolusi migrasi orbital Jupiter panas.</p>
+<p>Contoh: Menghitung apakah resolusi R = 100 memisahkan pita CO2 4,3 μm dari pita H2O termasuk cakupan buku ini, sedangkan merancang sudut blaze kisi echelle adalah cakupan Buku 13. Latihan 1: Klasifikasikan tiga topik berikut ke dalam domain yang tepat: (a) hamburan Mie oleh silikat MgSiO3, (b) stabilitas lapisan antirefleksi lensa ZnSe, (c) sintesis ATP oleh sianobakteri. Latihan 2: Mengapa analisis false positive tetap membutuhkan geokimia abiotik?</p>
 <h4>Batas Cakupan</h4>
-<p>Menyatakan secara tegas batas lintas buku agar tidak terjadi pengulangan pembahasan teori deteksi maupun pembentukan planet.</p>
+<p>Mencegah duplikasi materi terhadap Buku 13 (rumpun Astronomi Observasional) dan rumpun Biologi pada Bidang 06.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi panduan navigasi pembaca di seluruh cabang Astrofisika, Kosmologi, dan Relativitas.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; Kempton, E. M.-R. et al. (2018), PASP, 130, 114401.</p>
-</details>
-<details>
-<summary><h3>F. Metrik Prioritas Target: TSM dan ESM</h3></summary>
-<p><strong>Brief:</strong> Mengkuantifikasi kelayakan pengamatan atmosfer target TESS memakai metrik standar Kempton et al. (2018).</p>
-<h4>Tujuan</h4>
-<p>Pembaca mampu menghitung dan menginterpretasikan Transmission Spectroscopy Metric (TSM) serta Emission Spectroscopy Metric (ESM) untuk memilih target pengamatan.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Motivasi penapisan ratusan kandidat planet agar waktu teleskop mahal terfokus pada target ber-SNR tinggi</li>
-<li>Parameter fisis pembentuk TSM: faktor skala, radius planet, suhu kesetimbangan, massa planet, radius bintang, dan magnitudo pita J</li>
-<li>Parameter pembentuk ESM: kedalaman gerhana sekunder benda hitam pada 7,5 μm dan magnitudo pita K bintang</li>
-<li>Ambang prioritas untuk empat kelompok ukuran planet (terestrial, sub-Neptunus kecil/besar, sub-Jovian)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>TSM = s × [(R_p^3 × T_eq) / (M_p × R_*^2)] × 10^(−0,2 m_J), dengan s faktor skala tanpa dimensi berdasarkan kelas radius (0,190 untuk R_p < 1,5 R_⊕; 1,26 untuk 1,5–2,75 R_⊕; 1,28 untuk 2,75–4,0 R_⊕; 1,15 untuk 4,0–10 R_⊕). ESM = 4,29 × 10^6 × [B_7,5(T_day) / B_7,5(T_eff)] × (R_p / R_*)^2 × 10^(−0,2 m_K).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Pastikan R_p dan M_p dalam satuan Bumi (R_⊕, M_⊕), R_* dalam R_Sun, dan T_eq dalam Kelvin.</li>
-<li>Gunakan ambang seleksi standar Kempton et al. (2018): TSM > 10 (terestrial), TSM > 90 (sub-Neptunus & sub-Jovian), atau ESM > 7,5 (emisi terestrial).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk planet sub-Neptunus (s = 1,26) dengan R_p = 2,5 R_⊕, M_p = 7,0 M_⊕, T_eq = 600 K, R_* = 0,6 R_Sun, dan m_J = 9,0: TSM = 1,26 × [(15,625 × 600) / (7,0 × 0,36)] × 10^(−1,8) ≈ 1,26 × 3.720,2 × 0,01585 ≈ 74,3 (di bawah ambang 90 namun masih menarik untuk target lanjutan). Latihan: Hitung TSM jika radius bintang turun dari 0,6 ke 0,4 R_Sun dengan parameter lain tetap.</p>
-<h4>Batas Cakupan</h4>
-<p>Metrik TSM mengasumsikan atmosfer bebas awan dan massa diketahui; ketidakpastian estimasi massa dari relasi M–R menambah galat seleksi.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan hasil penemuan TESS (Buku 18) dengan perencanaan strategi pengamatan JWST di Bab 9.</p>
-<h4>Kesalahan umum</h4>
-<p>Memasukkan nilai radius planet dalam satuan Jupiter ke rumus TSM tanpa konversi ke satuan Bumi sehingga menghasilkan angka yang keliru ribuan kali lipat.</p>
-<p><strong>Sumber:</strong> Kempton, E. M.-R. et al. (2018), PASP, 130, 114401 (doi:10.1088/1538-3873/aadf6f).</p>
+<p>Menutup peta pengantar Bab 1 sebelum masuk ke formulasi matematis lintasan optik pada Bab 2.</p>
+<p><strong>Sumber:</strong> Burrows (2014), Spectra as Windows into Exoplanet Atmospheres, PNAS 111:12601–12609.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Fisika Dasar Spektrum Transmisi dan Tinggi Skala</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menurunkan mekanisme fisik mengapa radius tampak planet berubah terhadap panjang gelombang, mulai dari geometri cincin terminator hingga hubungan amplitudo sinyal dengan tinggi skala tekanan dan berat molekul rata-rata.</p>
+<summary><h2>Bab 2: Geometri Transit dan Transfer Radiatif Lintasan Miring</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan secara kuantitatif lintasan cahaya bintang yang menembus limb atmosfer planet pada sudut datang miring (slant path), menghubungkan kedalaman optik tangensial dengan radius efektif dan pembesaran sinyal terhadap lintasan vertikal.</p>
 <details>
-<summary><h3>A. Geometri Cincin Terminator dan Radius Tampak Bergantung Panjang Gelombang</h3></summary>
-<p><strong>Brief:</strong> Menurunkan kontribusi cincin atmosfer tipis terhadap perubahan luas penampang penghalang cahaya bintang.</p>
+<summary><h3>A. Panjang Lintasan Miring (Slant Path) pada Atmosfer Isothermal</h3></summary>
+<p><strong>Brief:</strong> Menurunkan aproksimasi panjang lintasan efektif L_s ≈ √(2π R_p H) yang ditempuh berkas foton bintang di sekitar terminator planet.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menyatakan selisih luas bayangan planet terhadap panjang gelombang sebagai fungsi tebal lapisan atmosfer efektif.</p>
+<p>Pembaca mampu menurunkan hubungan antara jarak dampak b, ketebalan atmosfer H, dan kedalaman optik tangensial τ_s.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pembedaan inti buram planet (R_0) dan cincin atmosfer semitransparan dengan ketebalan Δz(λ)</li>
-<li>Pendekatan cincin tipis ketika Δz(λ) ≪ R_p</li>
-<li>Alasan bintang kecil (katai-M) memperkuat perubahan relatif kedalaman transit</li>
+<li>Dalam geometri transit, foton menembus atmosfer sejajar sumbu pengamatan pada parameter dampak b = R_p + z</li>
+<li>Untuk profil kerapatan eksponensial ρ(r) = ρ_0 exp(-(r - R_p)/H) dan H ≪ R_p, integral lintasan sepanjang garis pandang menghasilkan faktor penguatan √(2π R_p / H)</li>
+<li>Penguatan geometri inilah yang membuat atmosfer tipis tetap tampak sangat opak saat diamati secara transit dibandingkan pengamatan nadir</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>R_p(λ) = R_0 + Δz(λ) adalah radius efektif planet pada panjang gelombang λ; luas cakram bintang A_* = π R_*^2 dan luas cincin atmosfer ΔA(λ) = π [R_p(λ)^2 − R_0^2].</p>
+<p>Parameter dampak b [m], koordinat sepanjang garis pandang x [m], tinggi skala H [m], radius referensi R_p [m], rapat kolom miring N_s [m^-2].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung selisih kedalaman transit: ΔD(λ) = [R_p(λ)^2 − R_0^2] / R_*^2 = [2 R_0 Δz(λ) + Δz(λ)^2] / R_*^2.</li>
-<li>Terapkan hampiran cincin tipis Δz(λ) ≪ R_0 sehingga ΔD(λ) ≈ 2 R_0 Δz(λ) / R_*^2.</li>
+<li>Nyatakan jari-jari radial sebagai r(x) = √(b² + x²) ≈ b + x² / (2b).</li>
+<li>Integralkan n(x) = n(b) exp(-x² / (2bH)) dari x = −∞ hingga +∞ menggunakan integral Gaussian ∫ exp(-α x²) dx = √(π/α).</li>
+<li>Peroleh rapat kolom miring N_s(b) = n(b) √(2π b H) dan rasio penguatan terhadap kolom vertikal N_s / N_v = √(2π b / H).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika planet beradius R_0 = 1,0 R_J (7,149 × 10^7 m) mengelilingi bintang R_* = 1,0 R_Sun (6,957 × 10^8 m) dan ketebalan atmosfer efektif naik sebesar Δz = 1.500 km, maka ΔD ≈ 2 × (7,149 × 10^7) × (1,5 × 10^6) / (6,957 × 10^8)^2 ≈ 4,43 × 10^-4 (443 ppm). Latihan: Hitung ΔD untuk Δz yang sama bila bintang induknya adalah katai-M beradius 0,25 R_Sun.</p>
+<p>Contoh: Pada Jupiter panas (R_p = 7,0 × 10^7 m, H = 5,0 × 10^5 m), faktor penguatan lintasan miring adalah √(2π × 7,0×10^7 / 5,0×10^5) = √(879,6) ≈ 29,7 kali kolom vertikal. Latihan 1: Hitung faktor penguatan untuk Bumi (R_p = 6.371 km, H = 8,5 km). Latihan 2: Apa yang terjadi pada asumsi r ≈ b + x²/(2b) untuk planet kerdil ber-gravitasi rendah dengan atmosfer mengembang (H/R_p ~ 0,1)?</p>
 <h4>Batas Cakupan</h4>
-<p>Mengabaikan pembiasan cahaya (refraksi) atmosfer atas dan ketidaksamaan tinggi antara belahan terminator pagi-sore.</p>
+<p>Mengasumsikan atmosfer simetris bola, isothermal lokal, dan mengabaikan pembiasan (refraksi) cahaya bintang.</p>
 <h4>Keterkaitan</h4>
-<p>Mendahului penurunan tinggi skala tekanan pada subbab B dan transfer radiasi geometris pada Bab 3.</p>
-<h4>Kesalahan umum</h4>
-<p>Melupakan faktor 2 pada ΔD ≈ 2 R_0 Δz / R_*^2 akibat kekeliruan menurunkan turunan d(R_p^2)/dR_p = 2 R_p.</p>
-<p><strong>Sumber:</strong> Seager, S., & Sasselov, D. D. (2000), ApJ, 537, 916-921; Brown, T. M. (2001), ApJ, 553, 1006.</p>
+<p>Menurunkan dasar fisis untuk persamaan kedalaman optik tangensial di Subbab 2B.</p>
+<p><strong>Sumber:</strong> Fortney (2005), The Effect of Condensates on the Detectability of Transit Spectroscopy, MNRAS 364:649–653.</p>
 </details>
 <details>
-<summary><h3>B. Penurunan Tinggi Skala Tekanan Hidrostatis</h3></summary>
-<p><strong>Brief:</strong> Menurunkan parameter skala vertikal atmosfer H dari persamaan kesetimbangan hidrostatis dan hukum gas ideal.</p>
+<summary><h3>B. Kedalaman Optik Tangensial dan Transmisi Limb</h3></summary>
+<p><strong>Brief:</strong> Menghitung fraksi foton bintang yang diteruskan pada setiap parameter dampak b melalui hukum Beer-Lambert di lintasan miring.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menurunkan profil tekanan eksponensial isotermal serta menghitung tinggi skala H untuk berbagai komposisi gas.</p>
+<p>Pembaca mampu menghitung kedalaman optik τ_s(b, λ) dan mengintegrasikannya terhadap cincin konsentris untuk memperoleh radius efektif R_p(λ).</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kesetimbangan gaya gravitasi dan gradien tekanan vertikal</li>
-<li>Persamaan keadaan gas ideal dinyatakan dalam berat molekul rata-rata μ</li>
-<li>Ketergantungan H terhadap suhu terminator T, gravitasi permukaan g, dan μ</li>
+<li>Intensitas yang melewati cincin pada jarak b berkurang secara eksponensial menurut exp(−τ_s(b, λ))</li>
+<li>Kedalaman optik efektif pada b dijumlahkan atas semua spesies absorpsi dan hamburan: τ_s(b, λ) = ∑ n_i(b) σ_i(λ) √(2π b H)</li>
+<li>Kontribusi total atmosfer terhadap area tertutup dinyatakan sebagai integral luas cincin 2πb [1 − exp(−τ_s)] db</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Persamaan hidrostatis dP/dz = −ρ g, hukum gas ideal P = ρ k_B T / (μ m_u), gravitasi g = G M_p / R_p^2, dan tinggi skala H = k_B T / (μ m_u g) dalam meter.</p>
+<p>Kedalaman optik tangensial τ_s(b, λ) [tanpa dimensi], penampang lintang total σ(λ) [m^2], kerapatan jumlah n_0 [m^-3], transmitansi T(b, λ) = e^(-τ_s).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Substitusi ρ = P μ m_u / (k_B T) ke dalam dP/dz = −ρ g sehingga diperoleh dP/P = −dz / H.</li>
-<li>Integrasi dengan asumsi T, μ, g konstan menghasilkan profil barometrik P(z) = P_0 exp(−z / H).</li>
+<li>Hitung σ(λ) untuk setiap molekul/atom pada temperatur dan tekanan lapisan limb.</li>
+<li>Evaluasi τ_s(b, λ) = τ_eq · exp(-(b - R_0)/H) dengan τ_eq = n_0 σ(λ) √(2π R_0 H).</li>
+<li>Substitusi ke persamaan radius efektif R_p(λ)² = R_0² + 2 ∫_{R_0}^∞ [1 − exp(−τ_s(b, λ))] b db.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jupiter panas bersuhu T = 1.200 K, g = 9,8 m s^-2, dan atmosfer H2/He (μ = 2,3) memiliki H = (1,3806 × 10^-23 × 1.200) / (2,3 × 1,6605 × 10^-27 × 9,8) ≈ 4,43 × 10^5 m (443 km). Latihan: Bandingkan nilai H tersebut dengan atmosfer nitrogen murni (μ = 28) pada suhu dan gravitasi identik.</p>
+<p>Contoh: Nilai τ_s ≈ 0,56 adalah ambang ekuivalen di mana ekspresi analitik radius efektif Lecavelier des Etangs bernilai z(λ) = H ln(τ_s(R_0, λ) / 0,56). Jika rasio σ di pusat pita terhadap kontinum adalah 100 dan H = 400 km, tambahan tinggi efektif Δz = 400 × ln(100) ≈ 1.842 km. Latihan 1: Buktikan numerik bahwa ∫_0^∞ [1 − exp(-e^-u)] du = γ_E ≈ 0,5772 (konstanta Euler-Mascheroni) sehingga e^-γ_E ≈ 0,561. Latihan 2: Mengapa tekanan yang tersampling oleh pita serapan kuat jauh lebih rendah daripada di sayap garis?</p>
 <h4>Batas Cakupan</h4>
-<p>Berlaku pada atmosfer isotermal non-ionisasi dengan variasi gravitasi terhadap ketinggian yang kecil (z ≪ R_p).</p>
+<p>Terbatas pada absorbsi murni dan hamburan tunggal tanpa emisi termal internal atmosfer planet.</p>
 <h4>Keterkaitan</h4>
-<p>Digunakan langsung untuk menurunkan amplitudo fitur serapan di subbab C dan interpretasi kemiringan Rayleigh di Bab 6.</p>
-<p><strong>Sumber:</strong> Lecavelier des Etangs, A. et al. (2008), A&A, 481, L83 (arXiv:0802.3228); Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Meneruskan hasil Subbab 2A dan menjadi rumus kerja bagi slope hamburan Rayleigh pada Bab 8.</p>
+<p><strong>Sumber:</strong> Lecavelier des Etangs et al. (2008), Rayleigh Scattering in the Transit Spectrum of HD 189733b, A&amp;A 481:L83–L86.</p>
 </details>
 <details>
-<summary><h3>C. Amplitudo Sinyal Transmisi dalam Satuan Tinggi Skala</h3></summary>
-<p><strong>Brief:</strong> Menghubungkan ukuran fitur spektral dengan kelipatan tinggi skala N_H yang lazim bernilai 1–5.</p>
+<summary><h3>C. Persamaan Analitik Radius Efektif terhadap Panjang Gelombang</h3></summary>
+<p><strong>Brief:</strong> Menggunakan pendekatan analitik z(λ) untuk membaca secara langsung bagaimana tinggi skala H dan opasitas κ(λ) membentuk kontur spektrum.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat memperkirakan sinyal maksimum suatu pita serapan molekul dari parameter massa, radius, suhu, dan berat molekul.</p>
+<p>Pembaca mampu memakai solusi analitik de Wit &amp; Seager / Lecavelier des Etangs untuk membalikkan gradien spektrum menjadi temperatur atau berat molekul rata-rata.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Rentang khas jumlah tinggi skala efektif N_H untuk fitur molekul kuat pada planet jernih vs berawan</li>
-<li>Pengaruh gravitasi rendah (planet 'puffy') dalam memperbesar amplitudo transmisi</li>
-<li>Kaitan langsung sinyal ΔD terhadap estimasi SNR pengamatan</li>
+<li>Radius efektif berubah secara logaritmik terhadap penampang lintang serapan σ(λ) dengan kemiringan sebanding terhadap tinggi skala H</li>
+<li>Sifat logaritmik ini menyebabkan variasi kelimpahan kimia sebesar satu orde besaran hanya menggeser tinggi atmosfer sekitar 2,3 H</li>
+<li>Hubungan z(λ) memisahkan ketergantungan bentuk (H) dari offset vertikal (R_0, P_0, μ)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>ΔD_H ≈ 2 N_H R_p H / R_*^2 = 2 N_H R_p k_B T / (μ m_u g R_*^2), dengan N_H jumlah tinggi skala yang terbentang antara dasar kontinum dan puncak pita serapan.</p>
+<p>Tinggi atmosfer di atas radius referensi z(λ) = R_p(λ) − R_0 [m], tekanan referensi P_0 [Pa], konstanta Euler-Mascheroni γ_E ≈ 0,5772, konstanta Boltzmann k_B = 1,3806 × 10^-23 J/K.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Tentukan satu tinggi skala dalam kedalaman transit: ΔD_1H = 2 R_p H / R_*^2.</li>
-<li>Perkirakan amplitudo pita H2O atau CO2 kuat pada atmosfer jernih dengan rentang praktis N_H ≈ 3–5.</li>
+<li>Tulis σ(λ) ∝ λ^α untuk hukum pangkat hamburan atau gunakan tabel σ(λ) molekular.</li>
+<li>Gunakan relasi z(λ) = H ln(ξ_i P_0 σ_i(λ) √(2π R_0 H) / (k_B T · e^-γ_E)).</li>
+<li>Turunkan terhadap ln λ untuk memperoleh dz / d(ln λ) = α H.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Bagi WASP-39 b (R_p ≈ 1,27 R_J, g ≈ 4,3 m s^-2, T_eq ≈ 1.120 K, μ ≈ 2,3, R_* ≈ 0,90 R_Sun), tinggi skala H ≈ 9,41 × 10^5 m (941 km), menghasilkan ΔD_1H ≈ 2 × (9,08 × 10^7) × (9,41 × 10^5) / (6,26 × 10^8)^2 ≈ 4,36 × 10^-4 (436 ppm). Fitur 4 tinggi skala mencapai ~1.740 ppm. Latihan: Jika planet memiliki M_p dua kali lebih besar pada radius sama, hitung perubahan ΔD_1H.</p>
+<p>Contoh: Pada atmosfer H2/He (μ = 2,3 u), hamburan Rayleigh memiliki α = −4 sehingga kemiringan dz/d(ln λ) = −4H. Jika pada rentang 0,35–0,70 μm radius turun sebesar 1.400 km, maka −4H = −1.400 / ln(2) ≈ −2.020 km, memberi H ≈ 505 km. Latihan 1: Dari H = 505 km dan g = 21,5 m/s², tentukan temperatur efektif limb T. Latihan 2: Mengapa pengukuran H sendiri tidak dapat memisahkan degenerasi T/μ secara tunggal?</p>
 <h4>Batas Cakupan</h4>
-<p>Pendekatan cepat untuk estimasi orde besaran; tidak menggantikan solusi transfer radiasi numerik berbasis daftar garis molekul.</p>
+<p>Tidak berlaku jika terjadi perubahan komposisi vertikal tajam, gradien temperatur curam, atau permukaan opak padat memotong integral di z_cloud.</p>
 <h4>Keterkaitan</h4>
-<p>Memperkuat perhitungan metrik TSM pada Bab 1F dan mendasari metode penentuan massa MassSpec pada Bab 15C.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengasumsikan amplitudo fitur serapan tetap sama meskipun terdapat lapisan awan tinggi yang memangkas nilai efektif N_H menjadi di bawah 1.</p>
-<p><strong>Sumber:</strong> de Wit, J., & Seager, S. (2013), Science, 342, 1473-1477; Sing, D. K. et al. (2016), Nature, 529, 59-62.</p>
+<p>Menjembatani integral numerik Subbab 2B ke Bab 3 (degenerasi T/μ) dan Bab 8 (kemiringan haze).</p>
+<p><strong>Sumber:</strong> de Wit &amp; Seager (2013), Constraining Exoplanet Mass from Transmission Spectroscopy, Science 342:1473–1477.</p>
 </details>
 <details>
-<summary><h3>D. Panjang Lintasan Miring (Slant Optical Depth) dan Faktor Fortney</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan mengapa geometri pengamatan transit jauh lebih peka terhadap gas jejak daripada pengamatan vertikal.</p>
+<summary><h3>D. Efek Pembiasan (Refraction) Atmosfer dan Batas Tekanan Terdalam</h3></summary>
+<p><strong>Brief:</strong> Menilai kapan pembelokan berkas cahaya bintang oleh gradien indeks bias atmosfer membatasi kedalaman lapisan terendah yang dapat diamati saat transit.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung faktor penguatan lintasan miring √(2π R_p / H) dan menjelaskan implikasinya terhadap deteksi jejak molekul.</p>
+<p>Pembaca mampu menghitung sudut belok refraksi δθ dan tekanan kritis P_ref untuk menentukan apakah permukaan planet terestrial dapat disentuh oleh transmisi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Definisi lintasan cahaya tangensial (chord) menembus atmosfer pada parameter dampak b = R_p</li>
-<li>Derivasi hampiran integral Gauss sepanjang sumbu pengamatan s</li>
-<li>Perbandingan sensitivitas gas jejak pada transmisi versus geometri nadir (emisi)</li>
+<li>Cahaya bintang yang menembus lapisan gas padat mengalami refraksi ke arah dalam menuju pusat planet akibat peningkatan indeks bias terhadap kerapatan</li>
+<li>Untuk pengamat yang sangat jauh, terdapat lapisan batas tekanan di mana berkas cahaya dari tepi jauh bintang dibelokkan melampaui sudut pengamatan</li>
+<li>Pada planet dingin bertemperatur rendah di sekitar bintang tipe G/K, refraksi menghalangi transit menyampling troposfer bawah dan permukaan padat</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kedalaman optik tangensial τ_s(b, λ) = ∫_{-∞}^{∞} n(r) σ(λ) ds dengan r = √(b^2 + s^2) dan kerapatan jumlah n(r) = n_0 exp[−(r − R_0)/H].</p>
+<p>Refraktivitas gas ν = n − 1, sudut defleksi α_r ≈ ν √(2π R_p / H) [rad], rasio sudut bintang R_* / a [rad], tekanan batas refraksi P_ref [bar].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Gunakan ekspansi Taylor r − b ≈ s^2 / (2b) untuk s ≪ b.</li>
-<li>Integrasi Gauss menghasilkan faktor penguatan lintasan miring: τ_s(b, λ) ≈ τ_nadir(b, λ) × √(2π b / H).</li>
+<li>Ambil refraktivitas standar pada STP (misalnya N2: ν_0 ≈ 2,98 × 10^-4; H2: ν_0 ≈ 1,38 × 10^-4; CO2: ν_0 ≈ 4,49 × 10^-4).</li>
+<li>Bandingkan sudut defleksi kritis α_crit = (R_* + R_p) / a terhadap α_r(P) = (P / P_STP)(T_STP / T) ν_0 √(2π R_p / H).</li>
+<li>Selesaikan P_ref ketika α_r(P_ref) = α_crit.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah Jupiter panas dengan R_p = 7,15 × 10^7 m dan H = 4,43 × 10^5 m memiliki faktor penguatan √(2π R_p / H) ≈ √(1.014) ≈ 31,8. Artinya, gas dengan τ_nadir = 0,02 sudah mencapai τ_s ≈ 0,64 pada lintasan transit. Latihan: Hitung faktor penguatan untuk planet mirip Bumi (R_p = 6.371 km, H = 8,5 km).</p>
+<p>Contoh: Untuk Bumi-analoga (R_* = R_Sun, a = 1 AU, R_p = 6.371 km, H = 8,5 km, T = 250 K), sudut kritis α_crit = R_Sun / 1 AU ≈ 4,65 × 10^-3 rad. Pada atmosfer N2, √(2π R_p / H) ≈ 68,6, sehingga P_ref ≈ (4,65×10^-3 / (2,98×10^-4 × 68,6)) × (250/273) ≈ 0,21 bar (lapisan bawah 1 bar tertutup refraksi!). Latihan 1: Hitung P_ref untuk planet serupa yang mengorbit katai M (R_* = 0,2 R_Sun, a = 0,05 AU). Latihan 2: Bagaimana efek sayap refraksi muncul sesaat sebelum kontak pertama (ingress) dan sesudah kontak keempat (egress)?</p>
 <h4>Batas Cakupan</h4>
-<p>Berlaku bila R_p ≫ H dan refraksi atmosfer dapat diabaikan; pada planet sangat kecil atau atmosfer panas mengembang, suku orde tinggi perlu disertakan.</p>
+<p>Berlaku pada atmosfer transparan tanpa awan tebal; bila awan berada di atas P_ref maka batas observasi ditentukan oleh awan.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan geometri fisik Bab 2 dengan persamaan transfer radiasi penuh pada Bab 3.</p>
-<p><strong>Sumber:</strong> Fortney, J. J. (2005), MNRAS, 364, 649-653; Lecavelier des Etangs, A. et al. (2008), A&A, 481, L83.</p>
+<p>Menjadi batas fisik penting bagi studi biosignature Bumi-analoga pada Bab 16.</p>
+<p><strong>Sumber:</strong> Bétrémieux &amp; Kaltenegger (2014), Impact of Atmospheric Refraction: How Deeply Can We Probe Exoplanet Atmospheres during Primary Eclipse?, ApJ 791:7.</p>
 </details>
 <details>
-<summary><h3>E. Efek Berat Molekul Rata-rata pada Atmosfer Primer vs Sekunder</h3></summary>
-<p><strong>Brief:</strong> Membedakan ciri spektrum planet kaya hidrogen/helium dari planet atmosfer sekunder kaya H2O, CO2, atau N2.</p>
+<summary><h3>E. Asimetri Limb Pagi dan Sore (Morning vs Evening Terminator)</h3></summary>
+<p><strong>Brief:</strong> Mengenali konsekuensi transfer radiatif 3D ketika perbedaan temperatur dan awan antara terminator fajar dan senja memengaruhi profil kurva cahaya transit.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengevaluasi seberapa besar perubahan sinyal transmisi ketika komposisi atmosfer beralih dari primer ke sekunder.</p>
+<p>Pembaca mampu menjelaskan perbedaan kimia/awan di terminator pagi dan sore serta dampaknya terhadap residu ingress dan egress.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Komposisi primer H2/He (μ ≈ 2,3 u) pada raksasa gas dan banyak sub-Neptunus</li>
-<li>Komposisi sekunder (uap air μ = 18 u, nitrogen μ = 28 u, karbon dioksida μ = 44 u) pada planet berbatu</li>
-<li>Konsekuensi praktis rasio μ terhadap kebutuhan waktu pengamatan teleskop (proporsional terhadap μ^2 pada SNR tetap)</li>
+<li>Pada planet terkunci pasang surut (tidal locking), angin superrotasi ekuatorial membawa gas panas dari sisi siang ke terminator sore dan gas dingin dari sisi malam ke terminator pagi</li>
+<li>Terminator sore cenderung lebih panas, memiliki tinggi skala H lebih besar, dan relatif lebih bebas awan dibandingkan terminator pagi yang lebih dingin dan berkabut</li>
+<li>Asimetri ini menyebabkan bentuk ingress sedikit berbeda dari egress dan memunculkan bias pada retrieval 1D</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Berat molekul rata-rata μ = Σ X_i μ_i, dengan X_i fraksi mol spesies ke-i dan μ_i massa molekul relatif dalam satuan massa atom u.</p>
+<p>Radius terminator pagi R_p,m(λ) dan sore R_p,e(λ), parameter asimetri ΔR = R_p,e − R_p,m [m], deviasi waktu pusat transit Δt_c [s].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung rasio tinggi skala dua komposisi: H_1 / H_2 = μ_2 / μ_1.</li>
-<li>Untuk SNR berbasis derau foton yang meningkat seperti √t_exp, waktu integrasi yang dibutuhkan untuk mendeteksi satu tinggi skala meningkat sebanding dengan μ^2.</li>
+<li>Modelkan kurva transit terpisah untuk setengah lingkaran depan (ingress) dan belakang (egress) dengan radius berbeda.</li>
+<li>Periksa residu simetris berlawanan tanda saat kontak 1–2 dibandingkan kontak 3–4 (tanda khas perbedaan tinggi limb).</li>
+<li>Evaluasi potensi bias temperatur retrieval 1D jika rata-rata linear diterapkan pada spektrum dua limb yang kontras.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada planet sub-Neptunus bersuhu 500 K, atmosfer kaya H2/He (μ = 2,3) memiliki tinggi skala 12,2 kali lebih besar daripada atmosfer kaya N2 (μ = 28). Jika planet H2 membutuhkan 1 transit untuk SNR 5, atmosfer N2 murni akan memerlukan hampir 148 kali lebih banyak waktu (jika semua hal lain sama). Latihan: Hitung μ untuk campuran 50% H2, 40% H2O, dan 10% CO2.</p>
+<p>Contoh: Perbedaan temperatur ΔT = 400 K pada Jupiter panas ultrapanas (WASP-76b, g = 6,5 m/s², μ = 2,3 u) memicu selisih tinggi skala ΔH ≈ 220 km; untuk 3 tinggi skala, ΔR ≈ 660 km atau selisih luas cincin yang terukur oleh JWST NIRSpec sebagai residu ingress-egress beberapa puluh ppm. Latihan 1: Mengapa asimetri limb berkurang pada planet berotasi cepat non-terkunci pasang surut? Latihan 2: Bedakan tanda residu asimetri limb dengan tanda lintasan bintik bintang (starspot crossing).</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas evolusi kimia kehilangan atmosfer primer menjadi sekunder yang menjadi domain Bab 13 dan Buku 23.</p>
+<p>Fokus pada geometri transit; dinamika angin superrotasi dan sirkulasi 3D penuh dibahas pada Bab 10.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi prasyarat bagi pembedaan ambiguitas metalitas vs awan di Bab 15B dan studi sub-Neptunus K2-18 b di Bab 9D.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyimpulkan spektrum datar sub-Neptunus pasti disebabkan oleh atmosfer ber-μ tinggi tanpa mempertimbangkan skenario alternatif awan tinggi pada atmosfer H2/He.</p>
-<p><strong>Sumber:</strong> Miller-Ricci, E., Seager, S., & Sasselov, D. (2009), ApJ, 690, 1056-1067.</p>
+<p>Menghubungkan geometri transit Bab 2 ke efek 3D di Bab 10 dan bias retrieval di Bab 14.</p>
+<p><strong>Sumber:</strong> Line &amp; Parmentier (2016), The Influence of Nonuniform Cloud Cover on Transit Transmission Spectra, ApJ 820:78.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Transfer Radiasi di Terminator Planet</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas model matematis perambatan cahaya bintang menembus terminator planet, sumber data penampang lintang molekul, teknik komputasi opasitas, pelebaran garis spektral, dan penentuan radius referensi tekanan.</p>
+<summary><h2>Bab 3: Tinggi Skala Atmosfer, Gravitasi, dan Profil Tekanan-Temperatur</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkaji parameter termodinamika fundamental yang mengendalikan ketebalan atmosfer—tinggi skala H, massa molekul rata-rata μ, gravitasi permukaan g, temperatur ekuilibrium T_eq, serta keseimbangan radiatif-konvektif.</p>
 <details>
-<summary><h3>A. Persamaan Transfer Radiasi untuk Geometri Transmisi</h3></summary>
-<p><strong>Brief:</strong> Menghitung transmitansi cahaya bintang murni secara penyerapan tanpa emisi termal internal planet.</p>
+<summary><h3>A. Keseimbangan Hidrostatik dan Tinggi Skala H</h3></summary>
+<p><strong>Brief:</strong> Menurunkan tinggi skala tekanan atmosfer dari keseimbangan hidrostatik dan hukum gas ideal beserta batas validitasnya.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menurunkan luas efektif planet R_p(λ)^2 sebagai integral transmitansi cincin atmosfer konsentris.</p>
+<p>Pembaca mampu menghitung tinggi skala H untuk atmosfer primer (H2/He) maupun sekunder (N2, CO2, H2O) secara presisi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pengabaian suku sumber emisi termal planet karena T_p ≪ T_* pada sebagian besar kasus transit primer</li>
-<li>Formulasi Hukum Beer-Lambert sepanjang lintasan paralel parameter dampak b</li>
-<li>Integrasi silinder atas seluruh cakram bayangan planet</li>
+<li>Keseimbangan hidrostatik menyatakan gradien tekanan ke atas mengimbangi berat kolom gas per satuan luas</li>
+<li>Penggabungan hukum gas ideal menghasilkan penurunan tekanan eksponensial dengan panjang karakteristik H = k_B T / (μ m_u g)</li>
+<li>Perubahan massa molekul rata-rata μ dari 2,3 u (H2/He) ke 28 u (N2) atau 44 u (CO2) menyusutkan tinggi skala lebih dari satu orde besaran</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Transmitansi T(b, λ) = exp[−τ_s(b, λ)], dengan luas penghalang efektif A_eff(λ) = π R_0^2 + 2π ∫_{R_0}^{∞} [1 − exp(−τ_s(b, λ))] b db.</p>
+<p>Tekanan P [Pa], densitas ρ [kg/m³], gravitasi g = G M_p / R_p² [m/s²], massa atom satuan m_u = 1,6605 × 10^-27 kg, massa molekul rata-rata μ [u].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bagi atmosfer menjadi kulit-kulit bola konsentris dengan parameter dampak diskret b_j.</li>
-<li>Hitung kedalaman optik tangensial τ_s(b_j, λ) dari penjumlahan lintasan Δs_jk × κ(r_k, λ) di setiap lapisan k.</li>
-<li>Dapatkan radius efektif spektral R_p(λ) = √[A_eff(λ) / π].</li>
+<li>Hitung gravitasi permukaan g dari massa dan radius planet terukur.</li>
+<li>Hitung μ = ∑ X_i μ_i berdasarkan fraksi mol komponen dominan (misalnya 0,85×2 + 0,15×4 ≈ 2,3 u untuk H2/He solar).</li>
+<li>Substitusi ke H = k_B T / (μ m_u g) dengan seluruh besaran dalam SI.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Bila τ_s = 0,56 maka transmitansi e^(−0,56) ≈ 0,57, sehingga 43% fluks bintang pada anulus tersebut diserap. Level τ_s,eq = 0,56 sering dipakai sebagai hampiran radius efektif klasik. Latihan: Hitung persentase serapan untuk τ_s = 0,1, 0,56, dan 3,0.</p>
+<p>Contoh: Super-Earth GJ 1214b memiliki g = 8,48 m/s² dan T_eq ≈ 580 K. Untuk atmosfer H2/He (μ = 2,3 u), H = (1,3806×10^-23 × 580) / (2,3 × 1,6605×10^-27 × 8,48) ≈ 247 km. Untuk atmosfer uap air murni (μ = 18 u), H menyusut menjadi ≈ 31,6 km (rasio 7,8 kali lebih tipis!). Latihan 1: Hitung tinggi skala atmosfer Venus (T = 737 K, μ = 43,4 u, g = 8,87 m/s²) dan bandingkan dengan Bumi. Latihan 2: Mengapa pengukuran massa M_p dari RV diperlukan sebelum menafsirkan μ?</p>
 <h4>Batas Cakupan</h4>
-<p>Asumsi simetri bola 1D tanpa hamburan jamak (multiple scattering) yang diarahkan balik ke garis pandang.</p>
+<p>Asumsi isothermal lokal dan gravitasi konstan g(z) ≈ g_0 berlaku untuk ketebalan atmosfer Δz ≪ R_p.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi mesin hitung inti (forward model) bagi analisis fitur Bab 4–5 dan mesin retrieval Bab 14.</p>
-<p><strong>Sumber:</strong> Brown, T. M. (2001), ApJ, 553, 1006; Lecavelier des Etangs, A. et al. (2008), A&A, 481, L83.</p>
+<p>Meneruskan geometri Bab 2 dan menjadi dasar analisis degenerasi H di Subbab 3B.</p>
+<p><strong>Sumber:</strong> Seager (2010), Exoplanet Atmospheres: Physical Processes, Princeton University Press, Bab 2–3.</p>
 </details>
 <details>
-<summary><h3>B. Penampang Lintang Serapan dan Daftar Garis Molekul ExoMol</h3></summary>
-<p><strong>Brief:</strong> Mengenal anatomi data spektroskopi laboratorium dan komputasi kuantum yang dibutuhkan untuk menghitung opasitas.</p>
+<summary><h3>B. Temperatur Ekuilibrium (T_eq) dan Albedo Bond</h3></summary>
+<p><strong>Brief:</strong> Menghitung estimasi temperatur planet dari kesetimbangan radiatif antara fluks bintang yang diserap dan radiasi termal yang dipancarkan.</p>
 <h4>Tujuan</h4>
-<p>Pembaca memahami peran basis data ExoMol dan HITRAN dalam menentukan kekuatan, posisi, dan ketidakpastian garis spektral.</p>
+<p>Pembaca mampu menghitung T_eq di bawah asumsi redistribusi panas penuh maupun sisi siang semata, serta mengevaluasi pengaruh albedo Bond A_B.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Perbedaan pita transisi elektronik (UV–optik), getaran-rotasi (inframerah dekat–menengah), dan rotasi murni (inframerah jauh)</li>
-<li>Struktur basis data daftar garis: frekuensi transisi, energi tingkat bawah, faktor degenarasi, dan koefisien Einstein A</li>
-<li>Kebutuhan jutaan hingga miliaran transisi pada suhu tinggi (>1.000 K) dibanding data suhu ruang HITRAN</li>
+<li>Daya yang diserap planet adalah π R_p² (1 − A_B) F_inc, dengan F_inc = L_* / (4π a²)</li>
+<li>Jika panas terdistribusi merata ke seluruh permukaan (f_rad = 4π R_p²), diperoleh faktor redistribusi f = 1/4</li>
+<li>Pada planet tanpa atmosfer yang memancarkan kembali dari sisi siang saja, temperatur sisi siang meningkat sebesar 2^(1/4) hingga (8/3)^(1/4)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Penampang lintang serapan σ(ν, P, T) dalam cm^2 molekul^-1 atau m^2 molekul^-1; fungsi partisi Q(T) dan konstanta energi tingkat bawah E".</p>
+<p>Temperatur efektif bintang T_* [K], radius bintang R_* [m], sumbu semimayor a [m], albedo Bond A_B [0–1], faktor redistribusi panas f [1/4 hingga 2/3].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung intensitas garis pada suhu T dari suhu referensi T_0: S(T) = S(T_0) [Q(T_0)/Q(T)] × exp[−hcE"/k_B (1/T − 1/T_0)] × [1 − exp(−hcν_0/k_B T)] / [1 − exp(−hcν_0/k_B T_0)].</li>
-<li>Kalikan intensitas garis S(T) dengan profil garis ternormalisasi Φ(ν − ν_0, P, T).</li>
+<li>Tentukan fluks insolasi S = (R_*/a)² σ_SB T_*^4.</li>
+<li>Terapkan kesetimbangan energi: T_eq = T_* √(R_* / (2a)) · (1 − A_B)^(1/4) untuk redistribusi global penuh.</li>
+<li>Untuk planet terkunci tanpa redistribusi, ganti faktor √(1/2) sesuai faktor redistribusi Lambertian T_day = T_* √(R_*/a) · (2/3)^(1/4) (1 − A_B)^(1/4).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Daftar garis H2O dan CH4 pada suhu 1.500 K mencakup ratusan juta 'hot bands' yang tidak muncul di HITRAN suhu kamar 296 K, sehingga ketidaklengkapan basis data menyebabkan kegagalan deteksi pada spektroskopi resolusi tinggi. Latihan: Mengapa ketidaktelitian posisi garis sebesar 0,05 cm^-1 merusak fungsi korelasi silang R = 100.000 lebih parah dibanding spektrum R = 100?</p>
+<p>Contoh: Bumi (T_* = 5.778 K, R_*/a = 4,65 × 10^-3, A_B = 0,30) menghasilkan T_eq = 5.778 × √(2,325×10^-3) × (0,70)^(1/4) ≈ 254,8 K (sekitar 33 K lebih dingin dari suhu permukaan 288 K akibat efek rumah kaca). Latihan 1: Hitung T_day maksimum (tanpa redistribusi, A_B = 0,1) bagi TRAPPIST-1b (T_* = 2.566 K, R_*/a = 0,0483). Latihan 2: Mengapa perbedaan antara T_day terukur dan T_eq menjadi bukti keberadaan atau ketiadaan atmosfer tebal?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas fisika mekanika kuantum perhitungan ab initio permukaan energi potensial molekul.</p>
+<p>T_eq mengabaikan pemanasan internal planet (panas sisa pembentukan atau pemanasan pasang surut) dan efek rumah kaca.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi sumber data berbahaya sekaligus penting yang ditinjau kembali pada Bab 12 (HRS) dan Bab 18D (kesenjangan laboratorium).</p>
-<h4>Kesalahan umum</h4>
-<p>Memakai daftar garis suhu kamar (296 K) untuk memodelkan Jupiter panas bersuhu 1.800 K sehingga pita hot-band hilang seluruhnya.</p>
-<p><strong>Sumber:</strong> Tennyson, J., & Yurchenko, S. N. (2022), Front. Astron. Space Sci., 8, 795040 (doi:10.3389/fspas.2021.795040).</p>
+<p>Digunakan langsung untuk menafsirkan pengukuran emisi JWST TRAPPIST-1b/c pada Bab 9 dan Bab 15.</p>
+<p><strong>Sumber:</strong> Greene et al. (2023), Thermal emission from the Earth-sized exoplanet TRAPPIST-1 b using JWST, Nature 618:39–42.</p>
 </details>
 <details>
-<summary><h3>C. Pendekatan Garis-demi-Garis (LBL) versus Correlated-k</h3></summary>
-<p><strong>Brief:</strong> Membandingkan akurasi dan efisiensi komputasi dua metode utama evaluasi opasitas spektral.</p>
+<summary><h3>C. Struktur Profil Tekanan-Temperatur (P–T): Troposfer, Stratosfer, Termosfer</h3></summary>
+<p><strong>Brief:</strong> Memahami bentuk fisik profil P–T vertikal dan peran opasitas inframerah serta penyerap optik/UV dalam membentuk inversi termal.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memilih antara line-by-line (LBL) dan correlated-k sesuai resolusi spektral dan kebutuhan retrieval.</p>
+<p>Pembaca mampu membedakan profil P–T menurun (non-inverted), isotermal, dan inversi termal (stratosfer) serta pengaruhnya pada garis spektral.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>LBL menghitung opasitas pada kisi frekuensi sangat rapat (R ~ 10^6) untuk menangkap tiap garis individual</li>
-<li>Correlated-k mengelompokkan distribusi kumulatif opasitas dalam jendela lebar guna mempercepat evaluasi ribuan kali</li>
-<li>Asumsi korelasi peringkat opasitas antar-lapisan tekanan/suhu yang menjadi keterbatasan correlated-k</li>
+<li>Pada lapisan dalam bertekanan tinggi, transpor konvektif menjaga gradien adiabatik di mana temperatur menurun terhadap ketinggian</li>
+<li>Pada tekanan menengah (~1–100 mbar), keseimbangan radiatif menghasilkan zona hampir isotermal atau inversi termal bila ada penyerap UV/optik kuat seperti TiO, VO, FeH, atau O3</li>
+<li>Temperatur inversi menghasilkan fitur emisi molekular pada gerhana sekunder alih-alih fitur serapan</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Fungsi distribusi opasitas kumulatif g(k) ∈ [0, 1] dengan transmitansi rata-rata pita ⟨T⟩ = ∫_0^1 exp[−k(g) u] dg, di mana u adalah massa kolom absorber.</p>
+<p>Gradien suhu adiabatik (d ln T / d ln P)_ad = R / (μ c_p) = ∇_ad, kapasitas kalor molar c_p [J/(mol·K)], kedalaman optik tampak terhadap inframerah γ = κ_vis / κ_IR.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Untuk resolusi tinggi (R ≥ 25.000), wajib gunakan LBL agar pergeseran Doppler dan lebar garis tidak terdistorsi.</li>
-<li>Untuk retrieval cepat resolusi rendah (R ≤ 3.000, misalnya HST/JWST PRISM), gunakan tabel correlated-k yang telah dihitung terlebih dahulu pada kisi (P, T).</li>
+<li>Gunakan kriteria Schwarzschild: konveksi terjadi bila |dT/dz| aktual &gt; |dT/dz|_ad.</li>
+<li>Terapkan model analitik Guillot (2010) dua-pita: parameter γ &gt; 1 memicu inversi termal di atmosfer atas; γ &lt; 1 menghasilkan temperatur turun monoton.</li>
+<li>Cek apakah suhu lokal pada puncak tekanan fitur (1–10 mbar) meningkat atau menurun terhadap ketinggian.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di dalam kode petitRADTRANS, mode correlated-k dengan 1.000 titik spektral menyelesaikan satu spektrum transmisi dalam hitungan milidetik, sementara mode LBL dengan 10^6 titik membutuhkan beberapa detik per evaluasi. Latihan: Tentukan metode opasitas yang tepat untuk memproses data CARMENES R = 80.000 vs JWST NIRSpec PRISM R = 100.</p>
+<p>Contoh: Pada gas diatomik ideal H2 (derajat kebebasan f = 5), c_p/R = 7/2 sehingga ∇_ad ≈ 0,286. Jika tekanan di troposfer turun dari 10 bar ke 1 bar (Δ ln P = −2,30), suhu adiabatik turun dengan faktor exp(−0,286 × 2,30) ≈ 0,52 kali suhu awal. Latihan 1: Bandingkan ∇_ad untuk gas monoatomik He (c_p/R = 5/2) terhadap CO2 triatomik. Latihan 2: Mengapa TiO dan VO memicu inversi termal pada Jupiter ultrapanas?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas metode sampling opasitas acak/GPU secara spesifik arsitektur perangkat keras.</p>
+<p>Parameterisasi analitik 1D mengasumsikan rata-rata horizontal dan mengabaikan pemanasan dinamis gelombang atau arus ekuatorial.</p>
 <h4>Keterkaitan</h4>
-<p>Terhubung langsung ke pembahasan ekosistem perangkat lunak retrieval di Bab 14D.</p>
-<p><strong>Sumber:</strong> Mollière, P. et al. (2019), A&A, 627, A67; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Mendasari interpretasi fitur emisi atau serapan pada Bab 9 (emisi termal) dan parameterisasi retrieval Bab 14.</p>
+<p><strong>Sumber:</strong> Guillot (2010), On the Radiative Equilibrium of Irradiated Planetary Atmospheres, A&amp;A 520:A27.</p>
 </details>
 <details>
-<summary><h3>D. Pelebaran Garis: Doppler, Tekanan, dan Profil Voigt</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan mekanisme fisik yang memperlebar garis serapan diskret menjadi sayap kontinum.</p>
+<summary><h3>D. Degenerasi Massa-Radius-Atmosfer dan Peran Berat Molekul μ</h3></summary>
+<p><strong>Brief:</strong> Menganalisis bagaimana ketidakpastian massa planet dan degenerasi T–μ–R_0 membatasi inferensi kelimpahan kimia pada spektrum transmisi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membedakan rezim dominasi pelebaran Doppler pada tekanan rendah dan pelebaran Lorentz pada tekanan tinggi.</p>
+<p>Pembaca mampu menjelaskan degenerasi utama antara tekanan referensi P_0, kelimpahan gas, μ, dan keberadaan awan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pelebaran termal Doppler menghasilkan inti garis berbentuk Gaussian</li>
-<li>Pelebaran tumbukan (tekanan) dengan gas latar H2/He menghasilkan sayap garis Lorentzian yang luas</li>
-<li>Konvolusi kedua mekanisme membentuk profil Voigt standar</li>
-<li>Fenomena deviasi sub-Lorentzian pada sayap jauh garis alkali dan molekul</li>
+<li>Panjang tinggi skala H hanya membatasi rasio T / (μ g); tanpa kendala massa planet M_p dari RV atau TTV, atmosfer tipis bersuhu panas sulit dibedakan dari atmosfer tebal bersuhu dingin</li>
+<li>Pada planet sub-Neptunus, spektrum datar dapat disebabkan oleh awan tinggi pada atmosfer H2/He (μ = 2,3 u) maupun atmosfer sekunder kaya H2O/CO2 (μ ≥ 18 u)</li>
+<li>Pengukuran lintas panjang gelombang luas (optik hingga inframerah tengah) membantu memecah degenerasi melalui bentuk sayap pita serapan dan rasio tinggi fitur</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Lebar Doppler Δν_D = (ν_0 / c) √(2 k_B T / m); lebar Lorentz γ_L ∝ P × (T_0 / T)^n dengan n bergantung pada jenis tumbukan.</p>
+<p>Rasio amplitudo spektral A_spec ∝ H / R_*² = k_B T / (μ m_u g R_*²); ketidakpastian relatif σ_g / g = √[(σ_M / M)² + (2 σ_R / R)²].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Evaluasi rasio a = γ_L / Δν_D untuk menilai dominasi profil: bila a ≪ 1 (tekanan rendah, termosfer), inti Gaussian mendominasi.</li>
-<li>Pada tekanan 1 mbar–1 bar (troposfer/stratosfer), sayap Lorentzian mendominasi dan menyumbang serapan di luar pusat pita.</li>
+<li>Propagasikan galat massa dan radius ke ketidakpastian gravitasi permukaan g.</li>
+<li>Periksa apakah ketidakpastian g mendominasi ketidakpastian H sebelum mengklaim metalisitas atmosfer.</li>
+<li>Gunakan korelasi fitur serapan ganda (misalnya rasio H2O 1,4 μm terhadap CO2 4,3 μm) untuk membatasi μ.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk molekul H2O (m = 18 u) pada λ = 1,4 μm (ν_0 ≈ 7.143 cm^-1) dan T = 1.000 K, lebar Doppler Δν_D ≈ 0,023 cm^-1. Pada tekanan 1 bar, lebar Lorentz bisa mendekati 0,1 cm^-1 sehingga sayap Lorentzian jauh lebih lebar dari inti termal. Latihan: Mengapa sayap garis Na I 589 nm bisa meluas hingga puluhan nanometer pada atmosfer Jupiter panas yang jernih?</p>
+<p>Contoh: Jika massa planet hanya diketahui dengan galat 30% dan radius 3%, maka galat gravitasi g ≈ √(0,30² + 0,06²) ≈ 30,6%, membatasi ketelitian penentuan μ setidaknya pada tingkat ±30% bahkan untuk spektrum sempurna. Latihan 1: Berapa batas galat massa maksimum agar galat g berada di bawah 10%? Latihan 2: Mengapa pengukuran H2O saja tidak selalu mampu memisahkan atmosfer 10× solar dari 100× solar?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada fisika profil garis standar; efek non-LTE pada atmosfer sangat tipis dibahas di Bab 4D.</p>
+<p>Terbatas pada degenerasi tingkat analitik; pemecahan berbasis distribusi posterior dibahas lengkap di Bab 14.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi kunci interpretasi sayap tekanan Na/K di Bab 4A–B dan garis resolusi tinggi di Bab 12.</p>
-<p><strong>Sumber:</strong> Fortney, J. J. et al. (2003), ApJ, 589, 615 (arXiv:astro-ph/0208263); Tennyson, J., & Yurchenko, S. N. (2022), Front. Astron. Space Sci., 8, 795040.</p>
+<p>Menghubungkan sinergi RV+Transit (Buku 19) dengan karakterisasi awan GJ 1214b pada Bab 8.</p>
+<p><strong>Sumber:</strong> Benneke &amp; Seager (2012), Atmospheric Retrieval for Super-Earths: Uniquely Constraining the Atmospheric Composition with Transmission Spectroscopy, ApJ 753:100.</p>
 </details>
 <details>
-<summary><h3>E. Ketinggian Referensi R_0(P_0) dan Kedalaman Optik Ekuivalen</h3></summary>
-<p><strong>Brief:</strong> Menyelesaikan normalisasi pasangan (R_0, P_0) dalam pemetaan radius optik planet ke koordinat tekanan.</p>
+<summary><h3>E. Kehilangan Atmosfer (Atmospheric Escape) dan Batas Eksosfer</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan dampak radiasi XUV bintang terhadap evaporasi termal dan pengaruhnya terhadap populasi atmosfer yang masih tersisa saat transit.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menjelaskan mengapa R_0 dan P_0 tidak dapat ditentukan secara independen tanpa asumsi referensi yang konsisten.</p>
+<p>Pembaca mampu menghitung energi lepas Jeans dan mengenali indikator garis He I 1083 nm serta Ly-α sebagai pelacak kehilangan atmosfer.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tidak adanya permukaan padat pada raksasa gas mengharuskan penetapan level tekanan referensi (misalnya P_0 = 10 bar atau 1 mbar)</li>
-<li>Sensitivitas kedalaman optik ekuivalen τ_eq ≈ 0,56 dalam hubungan analitik Lecavelier des Etangs</li>
-<li>Implikasi pergeseran P_0 terhadap nilai radius efektif dan gravitasi permukaan g</li>
+<li>Radiasi ekstrem ultraviolet (EUV) dan sinar-X (XUV) memanaskan termosfer hingga ribuan kelvin sehingga partikel ringan (H, He) mencapai kecepatan lepas</li>
+<li>Parameter Jeans λ_J membandingkan energi potensial gravitasi terhadap energi termal rata-rata di eksosfer</li>
+<li>Aliran keluar gas membentuk ekor kometaris yang menyebabkan transit dalam dan asimetris pada garis Lyman-α (121,6 nm) maupun triplet metastabil He I (1083 nm)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>τ_s(z_eq) = τ_eq ≈ 0,56; perubahan tekanan referensi dari P_0 ke P'_0 menggeser ketinggian sebesar Δz = H ln(P_0 / P'_0).</p>
+<p>Parameter Jeans λ_J = G M_p m / (k_B T_exo R_exo); laju kehilangan energi-terbatas Ṁ ≈ ε π F_XUV R_p³ / (G M_p) [kg/s].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Tetapkan nilai tetap R_0 lalu bebaskan P_0 dalam retrieval (atau sebaliknya, tetap P_0 dan bebaskan R_0).</li>
-<li>Pastikan kelimpahan spesies yang diambil tidak tergeser akibat korelasi (degenerasi) dengan pasangan (R_0, P_0).</li>
+<li>Evaluasi λ_J di radius eksosfer di mana lintasan bebas rata-rata setara tinggi skala.</li>
+<li>Jika λ_J &lt; 2–3, atmosfer berada dalam rezim escape hidrodinamik (blow-off).</li>
+<li>Perkirakan waktu hidup atmosfer t_esc = M_atm / Ṁ dan bandingkan dengan usia sistem bintang.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Menggeser tekanan referensi P_0 dari 1 bar ke 10 bar pada atmosfer ber-H = 440 km menambah kedalaman kolom sebesar ln(10) ≈ 2,30 tinggi skala, yaitu sekitar 1.013 km perbedaan radius. Latihan: Jika dua penelitian melaporkan radius transit WASP-39 b yang berbeda 0,02 R_J, faktor konvensi apa yang harus diperiksa terlebih dahulu?</p>
+<p>Contoh: Untuk Jupiter panas tipe HD 209458b (M_p = 0,69 M_J, R_p = 1,35 R_J, F_XUV ≈ 5 W/m², ε = 0,15), laju kehilangan massa energi-terbatas Ṁ ≈ 0,15 × π × 5 × (9,65×10^7)³ / (6,674×10^-11 × 1,31×10^27) ≈ 2,4 × 10^7 kg/s (~7,6 × 10^14 g/tahun). Latihan 1: Hitung waktu yang dibutuhkan untuk menghilangkan selubung H2 bermassa 1% M_Earth pada laju 10^7 kg/s. Latihan 2: Mengapa garis He I 1083 nm lebih mudah diamati dari Bumi daripada garis Lyman-α?</p>
 <h4>Batas Cakupan</h4>
-<p>Pendalaman statistik tentang degenerasi (R_0, P_0, P_cloud) diselesaikan secara penuh di Bab 15A.</p>
+<p>Tidak membahas evolusi sejarah XUV bintang selama miliar tahun (cakupan Astrofisika Bintang) maupun pemisahan lembah radius (Buku 20).</p>
 <h4>Keterkaitan</h4>
-<p>Mengakhiri fondasi transfer radiasi Bab 3 dan membuka jalan menuju fitur atomik di Bab 4.</p>
-<h4>Kesalahan umum</h4>
-<p>Membiarkan R_0 dan P_0 sekaligus menjadi parameter bebas pada retrieval tanpa kendala prior, sehingga rantai MCMC gagal konvergen karena degenerasi sempurna.</p>
-<p><strong>Sumber:</strong> Lecavelier des Etangs, A. et al. (2008), A&A, 481, L83; Benneke, B., & Seager, S. (2012), ApJ, 753, 100-121.</p>
+<p>Menutup analisis struktur atmosfer Bab 3 sebelum memasuki mekanika kuantum transisi optik pada Bab 4.</p>
+<p><strong>Sumber:</strong> Vidal-Madjar et al. (2003), An extended upper atmosphere around the extrasolar planet HD209458b, Nature 422:143–146; Oklopčić &amp; Hirata (2018), ApJ 855:L11.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Fitur Serapan Atom dan Alkali pada Spektrum Optik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas tanda spektroskopi atom netral dan ion di rentang optik serta ultraviolet dekat, khususnya doblet natrium Na I 589 nm, kalium K I 767/770 nm, efek ionisasi non-LTE, dan penekanan garis oleh kondensat.</p>
+<summary><h2>Bab 4: Transisi Optik, Penampang Lintang Serapan, dan Basis Data Garis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menghubungkan fisika atom-molekul dengan spektrum transmisi dan emisi melalui struktur rovibrasional, profil pelebaran garis (Doppler, Lorentz, Voigt), dan penggunaan basis data opasitas modern.</p>
 <details>
-<summary><h3>A. Doblet Resonansi Natrium (Na I, 589 nm) dan Kasus HD 209458 b</h3></summary>
-<p><strong>Brief:</strong> Membedah pengamatan historis doblet Na I D1/D2 pada 589,0 dan 589,6 nm sebagai deteksi atmosfer eksoplanet perdana.</p>
+<summary><h3>A. Spektrum Rotasi, Vibrasi, dan Elektronik Molekul</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan rentang panjang gelombang khas bagi ketiga jenis transisi molekular dalam atmosfer eksoplanet.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan struktur halus doblet Na I dan menafsirkan selisih kedalaman transit di dalam versus di luar pita.</p>
+<p>Pembaca mampu memetakan transisi elektronik (UV–optik), rovibrasional (NIR–MIR), dan rotasional murni (FIR–submm) beserta syarat momen dipol.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Transisi elektronik 3s → 3p natrium netral menghasilkan D2 (588,995 nm) dan D1 (589,592 nm)</li>
-<li>Strategi fotometri pita sempit-menengah HST/STIS oleh Charbonneau et al. (2002)</li>
-<li>Diskrepansi antara prediksi model bebas awan (470 ppm) dan pengamatan aktual (232 ± 57 ppm)</li>
+<li>Transisi elektronik membutuhkan energi beberapa elektronvolt dan muncul di UV–optik (misalnya TiO, O3 Hartley/Chappuis)</li>
+<li>Transisi vibrasi-rotasi berada pada orde 0,1–1 eV sehingga mendominasi inframerah dekat hingga tengah (0,7–15 μm) untuk H2O, CO2, CH4, CO</li>
+<li>Molekul simetris tanpa momen dipol permanen seperti H2 dan N2 tidak memiliki pita vibrasi-rotasi aktif dipol listrik yang kuat, kecuali melalui tabrakan</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Selisih kedalaman pita ΔD_Na = D(588,7–589,9 nm) − ½ [D(pita biru) + D(pita merah)].</p>
+<p>Energi transisi E = hν = hc / λ; bilangan gelombang ν̃ = 1/λ [cm^-1]; momen dipol μ_d [C·m]; konstanta rotasi B_e = h / (8π² c I).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bandingkan lebar pita pengamatan: pita sempit (1,2 nm) peka terhadap inti garis termosfer, sedangkan pita lebar (10 nm) peka terhadap sayap tekanan.</li>
-<li>Kurangkan kontribusi penggelapan tepi bintang menggunakan referensi pita kontinum berdekatan agar tidak timbul bias positif palsu.</li>
+<li>Gunakan relasi konversi energi-panjang gelombang: λ [μm] = 1,2398 / E [eV].</li>
+<li>Periksa apakah molekul memiliki momen dipol permanen (aktif rotasi murni) atau perubahan momen dipol saat vibrasi (aktif IR).</li>
+<li>Identifikasi cabang P (ΔJ = −1), Q (ΔJ = 0), dan R (ΔJ = +1) pada struktur pita rovibrasional.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Model jernih awal memprediksi ΔD_Na = 4,7 × 10^-4 pada HD 209458 b, sedangkan pengukuran HST/STIS mendapati (2,32 ± 0,57) × 10^-4 (sekitar setengahnya). Pengukuran lebih lanjut oleh Fortney et al. (2003) menunjukkan selisih itu mencerminkan keberadaan awan silikat/besi atau penipisan natrium. Latihan: Mengapa pengukuran Na pita sempit dari darat sangat peka terhadap derau garis natrium telurik dan lampu kota?</p>
+<p>Contoh: Pita vibrasi fundamental asimetris ν3 molekul CO2 terletak pada ν̃ = 2.349 cm^-1, setara dengan panjang gelombang λ = 10^4 / 2.349 ≈ 4,26 μm (fitur ikonik JWST pada WASP-39b). Latihan 1: Konversikan pita rotasi-vibrasi CO pada 2.143 cm^-1 ke dalam mikrometer dan energi elektronvolt. Latihan 2: Mengapa H2 tetap menghasilkan opasitas kontinum di atmosfer raksasa gas meski tidak memiliki momen dipol permanen?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas metode deteksi transit dasar HST yang menjadi topik Buku 18.</p>
+<p>Tidak menurunkan mekanika kuantum penyelesaian persamaan Schrödinger penuh untuk osilator anharmonik (cakupan Fisika Atom-Molekul).</p>
 <h4>Keterkaitan</h4>
-<p>Merupakan penerapan langsung persamaan transfer radiasi Bab 3 untuk transisi atomik.</p>
-<p><strong>Sumber:</strong> Charbonneau, D. et al. (2002), ApJ, 568, 377; Fortney, J. J. et al. (2003), ApJ, 589, 615 (arXiv:astro-ph/0208263).</p>
+<p>Menjadi landasan fisis bagi analisis spesies Na/K (Bab 5), H2O/CO2/CO (Bab 6), dan CH4/NH3 (Bab 7).</p>
+<p><strong>Sumber:</strong> Tennyson &amp; Yurchenko (2018), ExoMol: Molecular Line Lists for Exoplanet and Other Atmospheres, Atoms 6:26.</p>
 </details>
 <details>
-<summary><h3>B. Garis Resonansi Kalium (K I, 767/770 nm) dan Sayap Tekanan</h3></summary>
-<p><strong>Brief:</strong> Menganalisis tanda serapan kalium netral sebagai pelengkap diagnostik alkali pada rentang optik-merah.</p>
+<summary><h3>B. Pelebaran Garis: Doppler, Tekanan (Lorentz), dan Profil Voigt</h3></summary>
+<p><strong>Brief:</strong> Menghitung lebar garis spektral akibat gerak termal dan tumbukan antarmolekul pada rentang tekanan atmosfer eksoplanet.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membandingkan amplitudo dan profil sayap garis K I terhadap Na I dalam mendiagnosis kejernihan atmosfer.</p>
+<p>Pembaca mampu menghitung HWHM termal dan tumbukan serta memilih profil Voigt saat kedua efek sebanding.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Doblet kalium 4s → 4p pada 766,5 nm (D2) dan 769,9 nm (D1)</li>
-<li>Potensi kontaminasi kuat pita oksigen telurik A-band (760–766 nm) pada observasi berbasis darat</li>
-<li>Rasio Na/K sebagai indikator kondensasi alkali dan suhu lapisan 1–10 mbar</li>
+<li>Pada tekanan rendah (atmosfer atas), gerak termal molekul mendominasi profil Gaussian dengan lebar Doppler sebanding terhadap √(T/m)</li>
+<li>Pada tekanan lebih tinggi, tumbukan antarmolekul memendekkan waktu hidup keadaan tereksitasi sehingga menghasilkan sayap Lorentzian lebar yang turun sebagai 1/(Δν)²</li>
+<li>Konvolusi profil Doppler dan Lorentz membentuk profil Voigt yang digunakan pada semua kode radiative transfer atmosfer</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Lebar ekuivalen pita EW = ∫ [1 − T(λ)] dλ dan batas deteksi rasio kelimpahan [Na/K] relatif terhadap kelimpahan Matahari.</p>
+<p>Lebar Doppler HWHM α_D = (ν_0 / c) √(2 ln 2 · k_B T / m); lebar tekanan α_L = γ_L (P / P_0) (T_0 / T)^n_T.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Periksa keberadaan sayap tekanan luas di sekitar 767 nm; kemunculan sayap lebar mengindikasikan atmosfer relatif bebas awan hingga tekanan ~10 mbar.</li>
-<li>Untuk data darat, hindari atau modelkan pita O2 A-band sebelum mengintegrasikan fluks pita kalium.</li>
+<li>Hitung α_D dari temperatur lapisan T dan massa molekul m.</li>
+<li>Ambil koefisien pelebaran tekanan γ_L (udara atau H2/He) dan eksponen suhu n_T dari basis data garis.</li>
+<li>Evaluasi parameter redaman Voigt a = √(ln 2) · (α_L / α_D) untuk menentukan apakah inti atau sayap garis yang dominan.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada WASP-31 b, deteksi kalium kuat bersamaan dengan kabut Rayleigh menunjukkan komposisi aerosol selektif dan rasio Na/K sub-surya. Latihan: Mengapa satelit HST/JWST tidak terkena gangguan pita O2 A-band saat mengamati kalium?</p>
+<p>Contoh: Garis H2O pada ν̃_0 = 7.000 cm^-1 (λ ≈ 1,43 μm, m = 18 u) pada T = 1.000 K memiliki α_D = (7.000 / 3×10^8) × √(1,386 × 1,3806×10^-23 × 1.000 / (18 × 1,6605×10^-27)) ≈ 0,0187 cm^-1. Jika γ_L = 0,05 cm^-1/atm pada P = 1 atm, maka α_L &gt; α_D sehingga sayap Lorentzian mendominasi absorpsi jauh dari pusat garis. Latihan 1: Pada tekanan berapa α_L menjadi sama dengan α_D untuk kasus di atas? Latihan 2: Mengapa koefisien pelebaran H2/He harus dibedakan dari pelebaran N2/O2 (udara Bumi)?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas perangkat koreksi atmosfer bumi (telluric software) secara teknis perangkat lunak; prosedur reduksi dibahas di Bab 8 dan 12.</p>
+<p>Mengabaikan pelebaran Zeeman magnetik dan pelebaran Stark yang hanya relevan di atmosfer ultrapanas terionisasi atau fotosfer bintang.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi pembahasan Na I pada subbab A dan membuka kontinum atmosfer jernih-berawan Bab 6C.</p>
-<p><strong>Sumber:</strong> Sing, D. K. et al. (2016), Nature, 529, 59-62 (doi:10.1038/nature16068).</p>
+<p>Mendasari profil sayap Na/K sub-Lorentzian di Bab 5 serta pemisahan garis tunggal pada HRCCS di Bab 11.</p>
+<p><strong>Sumber:</strong> Grimm et al. (2021), HELIOS-K 2.0 Opacity Calculator and Open-source Opacity Database for Exoplanetary Atmospheres, ApJS 253:30.</p>
 </details>
 <details>
-<summary><h3>C. Gas Ion dan Transisi Logam pada Jupiter Ultra-Panas</h3></summary>
-<p><strong>Brief:</strong> Memetakan keragaman garis atom berat (Fe I, Fe II, Ti I, Mg I, Ca II) pada planet bersuhu sisi siang >2.000 K.</p>
+<summary><h3>C. Collision-Induced Absorption (CIA): H2–H2 dan H2–He</h3></summary>
+<p><strong>Brief:</strong> Memahami bagaimana tumbukan sesaat antara pasangan molekul non-polar menciptakan dipol induksi dan serapan kontinum di inframerah.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan mengapa molekul seperti H2O terdisosiasi termal sementara logam netral/ion mendominasi spektrum optik Jupiter ultra-panas.</p>
+<p>Pembaca mampu menjelaskan ketergantungan kuadrat tekanan (∝ P²) dari serapan CIA dan mengenali lokasi pita H2–H2 dominan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Disosiasi termal hidrogen dan uap air pada T > 2.200 K memunculkan kontinum opasitas H-minus</li>
-<li>Kaya transisi Fe I, Fe II, dan Ca II pada spektrum transmisi optik resolusi tinggi (misalnya WASP-121 b)</li>
-<li>Perbedaan kelimpahan logam refraktori antara sisi siang panas dan terminator fajar lebih dingin akibat kondensasi dingin (cold trap)</li>
+<li>Pasangan molekul simetris H2–H2 dan H2–He membentuk momen dipol sementara selama tumbukan</li>
+<li>Karena melibatkan dua partikel, koefisien serapan CIA sebanding terhadap hasil kali kerapatan jumlah (n_A · n_B ∝ P²)</li>
+<li>Pita CIA menghasilkan serapan kontinum halus di sekitar 2,1–2,5 μm dan 10–17 μm yang sering menjadi lantai opasitas pada atmosfer raksasa gas</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Fraksi ionisasi Saha n_{i+1} n_e / n_i = (2 Q_{i+1}/Q_i) (2π m_e k_B T / h^2)^{3/2} exp(−χ_i / k_B T), dengan χ_i energi ionisasi.</p>
+<p>Koefisien absorpsi CIA α_CIA(λ, T) = ∑ κ_{A-B}(λ, T) · n_A · n_B [m^-1], dengan satuan penampang lintang biner κ_{A-B} [m^5].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Evaluasi suhu kondensasi (T_cond) besi (~1.500–1.800 K pada 1 mbar) terhadap profil P–T terminator untuk memprediksi keberadaan uap Fe.</li>
-<li>Gunakan templat Fe I dan Fe II terpisah dalam korelasi silang untuk melacak gradasi suhu vertikal.</li>
+<li>Ambil tabel biner κ_{H2-H2}(λ, T) dan κ_{H2-He}(λ, T) (misalnya dari basis data HITRAN CIA).</li>
+<li>Kalikan dengan n_H2² dan n_H2·n_He pada setiap lapisan tekanan-temperatur.</li>
+<li>Jumlahkan bersama opasitas molekular untuk membentuk lantai kontinum spektrum.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada Jupiter ultra-panas bersuhu >2.400 K, besi berada dalam fase uap atomik di sisi siang dan terminator senja, tetapi dapat mengembun di sisi malam sehingga menciptakan asimetri fajar-senja. Latihan: Gunakan persamaan Saha secara kualitatif untuk menjelaskan mengapa Fe II lebih mudah terdeteksi pada tekanan lebih rendah (10^-5 bar) dibanding 1 bar pada suhu konstan.</p>
+<p>Contoh: Pada atmosfer H2/He (85% H2, 15% He) pada P = 1 bar dan T = 1.000 K, n_tot = P/(k_B T) ≈ 7,24 × 10^24 m^-3. Peningkatan tekanan sebesar 10 kali (menjadi 10 bar) meningkatkan absorpsi CIA hingga 100 kali lipat akibat faktor n_A·n_B. Latihan 1: Mengapa kontribusi CIA H2–H2 sangat kuat memengaruhi spektrum emisi sekunder di sekitar 2,2 μm pada planet masif dingin? Latihan 2: Mengapa CIA bukan merupakan fitur tajam seperti pita CO2?</p>
 <h4>Batas Cakupan</h4>
-<p>Pendalaman sirkulasi 3D dan perbedaan terminator fajar-senja dilanjutkan pada Bab 11C.</p>
+<p>Fokus pada CIA H2–H2 dan H2–He; CIA N2–N2 dan CO2–CO2 hanya disinggung sebagai pembanding atmosfer terestrial.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan spektroskopi atom optik dengan teknik korelasi silang resolusi tinggi di Bab 12.</p>
-<p><strong>Sumber:</strong> Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Menjadi lantai opasitas referensi ketika membaca amplitudo H2O dan CH4 pada Bab 6 dan Bab 7.</p>
+<p><strong>Sumber:</strong> Abel et al. (2011), Collision-Induced Absorption by H2 Pairs: From Hundreds to Thousands of Kelvin, J. Phys. Chem. A 115:6805–6812.</p>
 </details>
 <details>
-<summary><h3>D. Efek Ionisasi UV dan Non-LTE pada Tekanan Sub-Milibar</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan kapan asumsi kesetimbangan termodinamika lokal (LTE) runtuh pada inti garis atomik atmosfer atas.</p>
+<summary><h3>D. Basis Data Opasitas Modern: ExoMol, HITRAN, dan HITEMP</h3></summary>
+<p><strong>Brief:</strong> Membandingkan cakupan temperatur, kelengkapan garis lemah, dan kesesuaian penggunaan basis data ExoMol, HITRAN, dan HITEMP.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali tekanan batas tempat foton UV bintang mengionisasi alkali dan mendominasi populasi tingkat energi atom.</p>
+<p>Pembaca mampu memilih basis data garis molekular yang sah berdasarkan temperatur target dan resolusi instrumen.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Ketidakcukupan laju tumbukan dibandingkan laju radiasi spontan dan fotoionisasi pada P < 0,5 mbar</li>
-<li>Pemisahan dampak ionisasi alkali terhadap kedalaman garis Na I dari dampak penghalangan awan</li>
-<li>Implikasi pemanasan termosfer terhadap pelebaran inti garis Na D</li>
+<li>HITRAN dirancang untuk atmosfer Bumi (~296 K) dan sangat akurat di suhu dingin tetapi tidak lengkap pada pita panas (hot bands) di atas ~500 K</li>
+<li>HITEMP memperluas HITRAN dengan jutaan garis berenergi tinggi untuk molekul utama seperti H2O, CO2, CO, CH4 hingga ~2.000–4.000 K</li>
+<li>ExoMol menyediakan daftar garis ab initio berskala miliaran transisi khusus untuk atmosfer panas eksoplanet dan katai cokelat</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Laju ionisasi foto Γ_ion = ∫ (F_UV(λ) / hν) σ_ion(λ) dλ; syarat LTE terpenuhi bila laju tumbukan C_ij ≫ koefisien radiasi Einstein A_ij.</p>
+<p>Jumlah transisi N_lines, energi keadaan bawah E″ [cm^-1], intensitas garis S(T) [cm^-1/(molecule·cm^-2)], fungsi partisi Q(T).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bandingkan kedalaman pita Na sebelum dan sesudah penyertaan lapisan ionisasi UV pada P ≲ 0,5 mbar.</li>
-<li>Periksa apakah model non-LTE diperlukan jika pengamatan beresolusi tinggi memindai inti garis sempit (Δλ < 0,1 nm).</li>
+<li>Periksa rentang temperatur validitas basis data terhadap T_eq planet target.</li>
+<li>Untuk JWST beresolusi rendah-menengah (R ≈ 100–3.000), gunakan pendekatan correlated-k atau opacity sampling dengan kisi resolusi memadai.</li>
+<li>Untuk HRCCS (R ≥ 25.000), pastikan posisi panjang gelombang pusat garis telah terkalibrasi secara eksperimental (MARVEL/empiris).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada analisis HD 209458 b oleh Fortney et al. (2003), menaikkan batas ionisasi Na tanpa awan hanya menurunkan kedalaman Na menjadi 2,87 × 10^-4 (masih lebih dalam dari pengamatan 2,32 × 10^-4), membuktikan ionisasi hanyalah efek sekunder. Latihan: Mengapa densitas elektron yang rendah pada 1 μbar memperbesar penyimpangan populasi dari distribusi Boltzmann?</p>
+<p>Contoh: Pada T = 1.500 K, daftar garis CH4 yang hanya menggunakan HITRAN meremehkan serapan pita panas di 1,6–3,5 μm secara drastis dibandingkan ExoMol (Yurchenko &amp; Tennyson) yang memuat ~10 miliar transisi. Latihan 1: Kapan HITRAN masih lebih disukai daripada ExoMol untuk planet beriklim sedang (T ≈ 280 K)? Latihan 2: Apa risiko memakai daftar garis murni ab initio tanpa koreksi empiris pada korelasi silang R = 100.000?</p>
 <h4>Batas Cakupan</h4>
-<p>Rincian mekanisme fotoevaporasi dan kehilangan massa hidrogen/helium dibahas terpisah pada Bab 13.</p>
+<p>Tidak membahas teknik komputasi kuantum kimia ab initio di balik pembuatan daftar garis tersebut.</p>
 <h4>Keterkaitan</h4>
-<p>Mengoreksi asumsi LTE yang dipakai pada Bab 3D untuk lapisan atmosfer teratas.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap seluruh pelemahan garis Na D pada 589 nm disebabkan oleh fotoionisasi UV tanpa menguji skenario awan silikat di ketinggian mbar.</p>
-<p><strong>Sumber:</strong> Fortney, J. J. et al. (2003), ApJ, 589, 615 (arXiv:astro-ph/0208263).</p>
+<p>Menjadi panduan teknis standar sebelum memakai opasitas pada Bab 5–7 dan retrieval di Bab 14.</p>
+<p><strong>Sumber:</strong> Gordon et al. (2022), The HITRAN2020 molecular spectroscopic database, JQSRT 277:107949; Tennyson et al. (2020), JQSRT 255:107228.</p>
 </details>
 <details>
-<summary><h3>E. Penekanan Kedalaman Garis Na oleh Kondensat dan Awan</h3></summary>
-<p><strong>Brief:</strong> Menganalisis interaksi antara profil P–T terminator, kurva kondensasi, dan amplitudo garis alkali.</p>
+<summary><h3>E. Pendekatan Opasitas dalam Model: Line-by-Line, Opacity Sampling, dan Correlated-k</h3></summary>
+<p><strong>Brief:</strong> Membandingkan akurasi, beban komputasi, dan artefak numerik dari tiga metode penghitungan transfer radiatif.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membedakan garis Na yang lemah akibat awan tinggi versus akibat deplesi kimia unsur natrium.</p>
+<p>Pembaca mampu memilih metode penghitungan opasitas yang seimbang antara kecepatan dan ketelitian untuk analisis spektrum.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Definisi raksasa gas Kelas V (Sudarsky) di mana awan silikat dan besi terbentuk pada tekanan mbar</li>
-<li>Sayap garis Na menyusut drastis lebih cepat dibanding inti garis saat dek awan dinaikkan</li>
-<li>Mengukur tinggi awan dengan membandingkan amplitudo inti sempit Na terhadap sayap lebar dan pita H2O</li>
+<li>Line-by-line (LBL) menghitung setiap garis individu pada kisi sangat rapat (Δν̃ ~ 0,001–0,01 cm^-1); paling akurat tetapi sangat mahal secara komputasi</li>
+<li>Opacity sampling (OS) mengambil sampel acak atau berjarak tetap dari opasitas LBL pada resolusi sedang (R ~ 10.000–20.000) yang cocok bagi forward model retrieval</li>
+<li>Correlated-k mengurutkan distribusi opasitas kumulatif g(k) dalam setiap bin panjang gelombang sehingga menghemat waktu ribuan kali untuk survei beresolusi rendah</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Perbandingan kedalaman ΔD_inti / ΔD_sayap; dek awan buram pada tekanan P_cloud memotong radius tampak minimum R_p(λ) ≥ R(P_cloud).</p>
+<p>Resolusi kisi R_grid, fungsi distribusi kumulatif g(k) ∈ [0,1], bobot kuadratur Gaussian w_j, jumlah titik kuadratur N_g (biasanya 8–20).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Plot profil P–T terminator bersama kurva kondensasi MgSiO3, Fe, dan Na2S.</li>
-<li>Jika inti Na tetap tampak tajam tetapi sayap menghilang, identifikasi keberadaan dek awan pada P ≈ 1–10 mbar.</li>
+<li>Evaluasi kebutuhan resolusi instrumen R_obs: untuk HRCCS wajib LBL atau OS resolusi tinggi (R_grid ≥ 10 × R_obs).</li>
+<li>Untuk JWST NIRSpec/PRISM (R ~ 100), gunakan correlated-k dengan pencampuran acak (random overlap) atau tabel precomputed.</li>
+<li>Verifikasi konvergensi dengan membandingkan hasil akhir terhadap uji patok LBL.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada HD 209458 b, Fortney et al. (2003) mendapati suhu 1.280 K pada 1 mbar dan 950 K pada 10 μbar sehingga kondensat silikat dapat menekan kedalaman pita Na tanpa menghilangkan inti atomik sepenuhnya. Latihan: Buat skenario profil P–T yang menghasilkan sayap Na lebar sekaligus pita H2O yang dalam.</p>
+<p>Contoh: Menghitung satu spektrum 0,6–5 μm dengan metode LBL pada R = 10^6 memerlukan jutaan titik frekuensi, sementara correlated-k dengan 200 bin dan 16 titik g hanya memerlukan 3.200 evaluasi transfer radiatif (~1.000× lebih cepat). Latihan 1: Mengapa asumsi korelasi vertikal sempurna pada correlated-k dapat gagal bila gradien temperatur sangat curam? Latihan 2: Seberapa besar kesalahan sistematis jika memakai kisi OS beresolusi terlalu rendah (R_grid = 1.000) untuk instrumen R = 3.000?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada interaksi kondensat dengan garis alkali; kajian lengkap hamburan Rayleigh dan kontinum aerosol disajikan di Bab 6.</p>
+<p>Hanya menjelaskan prinsip pemilihan metode transfer radiatif; tidak membahas arsitektur paralelisasi GPU.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan fitur atomik Bab 4 langsung ke teori awan dan kabut di Bab 6.</p>
-<p><strong>Sumber:</strong> Fortney, J. J. et al. (2003), ApJ, 589, 615; Sing, D. K. et al. (2016), Nature, 529, 59-62.</p>
+<p>Mendasari implementasi forward model pada Atmospheric Retrieval di Bab 14.</p>
+<p><strong>Sumber:</strong> Garland &amp; Irwin (2019), An Evaluation of the Correlated-k Approximation in Exoplanet Retrieval, MNRAS 484:321–335.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Fitur Serapan Molekul Inframerah Dekat dan Menengah</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memetakan molekul penanda utama dalam spektrum transmisi inframerah (0,8–12 μm), meliputi uap air, karbon dioksida, metana, karbon monoksida, belerang dioksida fotokimia, dan spesies jejak minor.</p>
+<summary><h2>Bab 5: Fitur Serapan Atom Alkali: Natrium (Na I) dan Kalium (K I)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkaji fisika spektroskopi atom alkali (terutama doublet resonansi Na I D dan K I) yang mendominasi jendela optik atmosfer planet panas, mulai dari sayap tekanan sub-Lorentzian hingga efek pengurangan amplitudo oleh awan dan pelarian eksosfer.</p>
 <details>
-<summary><h3>A. Pita Uap Air (H2O) sebagai Penanda Opasitas Utama</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan peran dominan pita vibrasi-rotasi H2O dalam membentuk spektrum transmisi inframerah dekat.</p>
+<summary><h3>A. Struktur Halus Doublet Resonansi Na I (589 nm) dan K I (767/770 nm)</h3></summary>
+<p><strong>Brief:</strong> Mengidentifikasi panjang gelombang presisi dan rasio kekuatan osilator transisi kopling spin-orbit atom alkali.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali lokasi panjang gelombang pita utama H2O (0,94; 1,15; 1,4; 1,9; dan 2,7 μm) serta menafsirkan rasio amplitudo terhadap tinggi skala.</p>
+<p>Pembaca mampu mengenali doublet Na I D2/D1 dan K I pada spektrum transmisi optik serta menghitung rasio kekuatan garis.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Struktur pita harmonik dan kombinasi getaran O–H pada 1,1–1,7 μm (jendela HST/WFC3)</li>
-<li>Pita dasar kuat di 2,7 μm dan 6,3 μm yang dijangkau JWST NIRSpec serta MIRI</li>
-<li>Penggunaan indeks kekuatan H2O untuk menguji keberadaan awan vs kelimpahan oksigen rendah</li>
+<li>Kopling spin-orbit memecah tingkat tereksitasi 3p (Na) dan 4p (K) menjadi dua sublevel P_3/2 dan P_1/2</li>
+<li>Pada Na I, transisi D2 (588,995 nm) memiliki bobot statistik dua kali lebih kuat daripada D1 (589,592 nm)</li>
+<li>Pada K I, pemisahan lebih lebar yaitu 766,490 nm (D2) dan 769,896 nm (D1) sehingga lebih mudah dipisahkan oleh spektrograf beresolusi menengah</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Rasio fitur air A_H2O = (D_1,4μm − D_1,25μm) / ΔD_1H, membandingkan tinggi puncak pita air terhadap kontinum jernih.</p>
+<p>Panjang gelombang vakum/udara λ_D2, λ_D1 [nm]; kekuatan osilator f_D2 ≈ 0,641 dan f_D1 ≈ 0,320 (Na I); pemisahan doublet Δλ_Na = 0,597 nm, Δλ_K = 3,406 nm.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Identifikasi apakah puncak pada 1,4 μm diikuti oleh pita penguat di 1,9 μm dan 2,7 μm untuk memastikan sinyal memang H2O, bukan kesalahan kalibrasi.</li>
-<li>Bandingkan nilai A_H2O observasi terhadap prediksi model bebas awan berkomposisi surya.</li>
+<li>Ubah panjang gelombang antara standar udara dan vakum bila membandingkan data tanah dengan satelit.</li>
+<li>Periksa apakah resolusi instrumen R mampu memisahkan kedua garis: R_min ≈ λ / Δλ (~987 untuk Na I, ~225 untuk K I).</li>
+<li>Cek apakah profil teramati menampilkan rasio inti mendekati 1:1 (tanda garis jenuh optik tebal).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Survei 10 Jupiter panas oleh Sing et al. (2016) membuktikan amplitudo pita H2O 1,4 μm berkorelasi kuat dengan indeks ΔZ_{UB-LM}, menolak deplesi air primordial sebagai penyebab tunggal sinyal lemah pada signifikansi 5,9σ. Latihan: Mengapa jendela 1,1–1,7 μm saja sering gagal membedakan H2O konsentrasi rendah dari atmosfer berawan?</p>
+<p>Contoh: Untuk resolusi R = 100 pada JWST/NIRSpec PRISM, Δλ = 589 nm / 100 = 5,89 nm, jauh lebih lebar daripada Δλ_Na = 0,597 nm sehingga doublet Na tampak sebagai satu fitur tergabung. Pada ESPRESSO (R = 140.000), Δλ = 0,0042 nm sehingga keduanya terpisah sempurna hingga ~140 piksel resolusi. Latihan 1: Hitung resolusi minimum spektrograf untuk memisahkan doublet K I di 768 nm. Latihan 2: Mengapa pada inti garis jenuh perbandingan kedalaman D2/D1 mendekati 1 alih-alih 2?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas metode pencarian tanda air sebagai syarat habitabilitas permukaan (milik Buku 22).</p>
+<p>Terbatas pada garis resonansi utama Na I dan K I; spesies alkali jarang seperti Li I (670,8 nm) dan Rb I tidak dikaji mendalam.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi titik tolak untuk mempelajari spesies karbon di subbab B–C dan evaluasi awan di Bab 6C.</p>
-<p><strong>Sumber:</strong> Sing, D. K. et al. (2016), Nature, 529, 59-62 (doi:10.1038/nature16068); Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Menerapkan konsep transisi atom Bab 4 ke fitur optik pertama yang terdeteksi secara historis (Bab 1C).</p>
+<p><strong>Sumber:</strong> Sing et al. (2008), Hubble Space Telescope STIS Optical Transit Transmission Spectra of HD 209458b, ApJ 686:658–666.</p>
 </details>
 <details>
-<summary><h3>B. Karbon Dioksida (CO2) pada 4,3 μm dan Tonggak WASP-39 b</h3></summary>
-<p><strong>Brief:</strong> Menganalisis pita serapan CO2 pada 4,3 μm sebagai indikator tajam metalitas atmosfer eksoplanet.</p>
+<summary><h3>B. Pelebaran Sayap Tekanan Non-Lorentzian oleh Tumbukan H2/He</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa sayap jauh garis Na I dan K I pada atmosfer raksasa gas menyimpang dari profil Lorentzian sederhana.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan kepekaan super-linear kelimpahan CO2 terhadap metalitas [M/H] dan memaparkan hasil deteksi perdana JWST pada WASP-39 b.</p>
+<p>Pembaca mampu membedakan sayap inti dekat (Lorentzian) dari sayap jauh quasi-static (potensial interaksi Na-H2/He) dan pengaruhnya terhadap kontinum optik.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Mode regangan asimetris ν_3 molekul linear CO2 pada λ = 4,3 μm</li>
-<li>Ketergantungan kimia kesetimbangan CO2 terhadap metalitas mendekati skala kuadratik (X_CO2 ∝ [M/H]^2)</li>
-<li>Deteksi perdana CO2 pada WASP-39 b dengan JWST NIRSpec PRISM pada signifikansi tinggi (26σ)</li>
+<li>Pada jarak detuning ratusan nanometer dari pusat garis, tumbukan tidak dapat dianggap sesaat (impact approximation runtuh)</li>
+<li>Perhitungan kuantum kurva potensial interaksi Na–H2 dan K–H2 memprediksi asimetri sayap biru dan merah serta pemotongan eksponensial di sayap jauh</li>
+<li>Penggunaan profil Lorentzian murni terlalu melebih-lebihkan absorpsi kontinum optik dan dapat menyembunyikan kemiringan hamburan Rayleigh</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Metalitas atmosfer log10(Z / Z_Sun) dan rasio kelimpahan karbon-terhadap-oksigen C/O = n_C / n_O.</p>
+<p>Detuning Δσ = |ν̃ − ν̃_0| [cm^-1], radius kritis Weisskopf, faktor deviasi quasi-static dibandingkan Lorentzian.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Ukur kedalaman pita 4,3 μm di atas kontinum 3,5–4,0 μm dan 4,6–5,0 μm.</li>
-<li>Pasangkan kendala pita CO2 4,3 μm dengan H2O 2,7 μm dan CO 4,7 μm untuk mempersempit [M/H] serta C/O.</li>
+<li>Identifikasi zona validitas impact approximation (Δλ &lt; beberapa nm) terhadap zona quasi-static (Δλ &gt; 10–100 nm).</li>
+<li>Gunakan tabel sayap potensial Allard dkk. untuk Na–H2/He dan K–H2/He dalam pemodelan 0,4–1,0 μm.</li>
+<li>Periksa apakah sayap merah K I memanjang hingga ~0,9–1,0 μm dan berinteraksi dengan pita H2O.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengamatan JWST Early Release Science terhadap WASP-39 b (T_eq ≈ 1.120 K) mengungkap fitur CO2 raksasa pada 4,3 μm yang sesuai dengan metalitas ~10× Matahari. Latihan: Jika metalitas suatu atmosfer H2/He meningkat 3 kali lipat pada suhu dan tekanan tetap, perkirakan faktor peningkatan X_CO2 secara hampiran.</p>
+<p>Contoh: Pada atmosfer jernih WASP-96b (T_eq ≈ 1.285 K, P_limb ~ 1–100 mbar), sayap Na I melebar sangat jauh (FWHM mencapai puluhan nanometer) dan secara jelas mengalahkan hamburan Rayleigh, yang menjadi bukti atmosfer nyaris bebas awan. Latihan 1: Bagaimana cara membedakan pelebaran sayap Na yang lebar akibat tekanan tinggi dari kelimpahan Na yang besar? Latihan 2: Mengapa sayap K I pada 0,8–0,9 μm dapat mengganggu penentuan baseline pita air di 0,94 μm?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada fisika pita spektral; rincian konfigurasi instrumen JWST disajikan di Bab 9A–C.</p>
+<p>Tidak menurunkan integral potensial ab initio Born-Oppenheimer pasangan Na–H2.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan pembahasan H2O (subbab A) ke kimia karbon dan fotokimia sulfur pada subbab berikutnya.</p>
-<h4>Kesalahan umum</h4>
-<p>Menafsirkan kedalaman pita CO2 4,3 μm secara terpisah dari CO 4,7 μm padahal sayap kedua pita saling bersinggungan di atas 4,5 μm.</p>
-<p><strong>Sumber:</strong> JWST Transiting Exoplanet Community ERS Team (2023), Nature, 614, 649-652; Rustamkulov, Z. et al. (2023), Nature, 614, 659-663.</p>
+<p>Melengkapi teori pelebaran Voigt di Bab 4B dan menjadi diagnostik penting untuk awan pada Bab 8.</p>
+<p><strong>Sumber:</strong> Nikolov et al. (2018), An absolute sodium abundance for a cloud-free 'hot Saturn' exoplanet, Nature 557:526–529; Allard et al. (2019), A&amp;A 628:A120.</p>
 </details>
 <details>
-<summary><h3>C. Metana (CH4) dan Karbon Monoksida (CO) sebagai Kunci Kimia Karbon</h3></summary>
-<p><strong>Brief:</strong> Memetakan transisi dominasi karbon antara CH4 pada suhu rendah dan CO pada suhu tinggi.</p>
+<summary><h3>C. Kondisi Kondensasi, Fotoionisasi, dan Batas Temperatur Alkali</h3></summary>
+<p><strong>Brief:</strong> Menentukan kapan Na dan K berada dalam fase gas bebas versus terkondensasi ke dalam Na2S/KCl atau terionisasi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan batas suhu-tekanan kesetimbangan reaksi CO ↔ CH4 dan mengidentifikasi pita diagnostik keduanya.</p>
+<p>Pembaca mampu memprediksi keberadaan fitur Na I dan K I pada spektrum transmisi berdasarkan kurva kondensasi dan fluks UV bintang.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pita kuat CH4 pada 1,66; 2,3; 3,3; dan 7,7 μm serta pita CO pada 2,35 dan 4,7 μm</li>
-<li>Reaksi kesetimbangan termokimia CH4 + H2O ⇌ CO + 3 H2</li>
-<li>Efek quenching vertikal ketika waktu pencampuran lebih cepat daripada waktu reaksi kimia</li>
+<li>Di bawah T ≈ 900–1.100 K, natrium terkondensasi menjadi Na2S(s) dan kalium menjadi KCl(s) sehingga fitur gas optiknya menghilang dari terminator</li>
+<li>Pada planet ultrapanas (T &gt; 2.200 K), Na I dan K I mulai terionisasi secara termal (Saha) dan oleh radiasi UV bintang menjadi Na II/K II yang tidak memiliki garis resonansi optik</li>
+<li>Keberadaan Na I yang kuat menjadi jendela termal tidak langsung untuk membatasi suhu atmosfer atas</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Konstanta kesetimbangan K_eq(T) = (X_CO X_H2^3) / (X_CH4 X_H2O); level quench P_q ditentukan saat τ_mix = τ_chem.</p>
+<p>Temperatur kondensasi T_cond(P) [K], potensial ionisasi I_Na = 5,139 eV dan I_K = 4,341 eV, persamaan keseimbangan Saha.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Identifikasi apakah rasio CH4/CO yang teramati lebih rendah daripada prediksi kesetimbangan (indikasi pencampuran vertikal kuat atau suhu dalam lebih panas).</li>
-<li>Gunakan pita 3,3 μm untuk memisahkan CH4 dari H2O yang sama-sama menyerap kuat di dekat 1,4 dan 2,3 μm.</li>
+<li>Bandingkan profil P–T limb terhadap kurva stabilitas kondensasi Na2S dan KCl.</li>
+<li>Periksa tingkat ionisasi termal dengan persamaan Saha n_ion / n_0 ∝ T^(3/2) exp(-I / (k_B T)).</li>
+<li>Pastikan absennya Na bukan disebabkan oleh penutup awan silikat pada ketinggian lebih tinggi.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada T = 1.000 K dan P = 1 bar, kesetimbangan termokimia menempatkan karbon lebih dominan dalam CO pada tekanan rendah (1 mbar) dan dalam CH4 pada tekanan tinggi (10 bar). Pencampuran vertikal dapat mengangkut CH4 dari bawah atau CO dari atas hingga tampak di spektrum transmisi. Latihan: Mengapa deteksi CO sekaligus CH4 di K2-18 b atau sub-Neptunus dingin menjadi uji penting teori quenching?</p>
+<p>Contoh: Energi ionisasi kalium (4,34 eV) lebih rendah daripada natrium (5,14 eV), sehingga pada atmosfer ultrapanas T = 2.500 K dan P = 1 mbar, fraksi ionisasi K jauh melampaui Na. Latihan 1: Urutkan spesies Na, K, dan Fe berdasarkan kecenderungan terkondensasi lebih awal saat atmosfer mendingin. Latihan 2: Bagaimana cara membedakan deplesi Na akibat kondensasi Na2S dibandingkan penyembunyian oleh kabut foto-kimia?</p>
 <h4>Batas Cakupan</h4>
-<p>Pendalaman pemodelan kimia disequilibrium 1D/3D secara komputasional di luar ruang lingkup buku ini.</p>
+<p>Reaksi kimia kondensasi heterogen pada permukaan butir debu dibahas secara rinci pada Bab 8.</p>
 <h4>Keterkaitan</h4>
-<p>Terhubung langsung ke studi K2-18 b di Bab 9D dan pasangan biosignature CH4 di Bab 16A.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; Alderson, L. et al. (2023), Nature, 614, 664-669.</p>
+<p>Mengkaitkan keseimbangan termal Bab 3 dengan deteksi kabut/awan Bab 8.</p>
+<p><strong>Sumber:</strong> Visscher et al. (2010), Atmospheric Chemistry in Giant Planets, Brown Dwarfs, and Low-Mass Dwarf Stars. II, ApJ 716:1060.</p>
 </details>
 <details>
-<summary><h3>D. Spesies Fotokimia Belerang Dioksida (SO2) pada 4,05 dan 7,7–8,5 μm</h3></summary>
-<p><strong>Brief:</strong> Membahas penemuan SO2 sebagai bukti empiris langsung terjadinya fotokimia aktif di atmosfer eksoplanet panas.</p>
+<summary><h3>D. Inti Garis Na I Resolusi Tinggi sebagai Pelacak Termosfer</h3></summary>
+<p><strong>Brief:</strong> Memanfaatkan pengamatan darat beresolusi tinggi (R ≥ 45.000) untuk menyampling ketinggian ekstrem di atas level milibar.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan mengapa kesetimbangan termokimia tidak mampu menghasilkan SO2 dalam jumlah teramati dan bagaimana jalur fotolisis membentuknya.</p>
+<p>Pembaca mampu menghitung kedalaman inti garis sempit Na I dan menghubungkannya dengan profil suhu termosfer.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kelimpahan SO2 termokimia (<1 ppb) vs hasil produksi fotokimia dari H2O dan H2S (1–10 ppm)</li>
-<li>Jalur reaksi oksidasi belerang oleh radikal OH hasil fotolisis H2O oleh fluks UV bintang</li>
-<li>Deteksi fitur SO2 pada 4,05 μm (NIRSpec) serta fitur lebar 7,7 dan 8,5 μm (MIRI/LRS) di WASP-39 b</li>
+<li>Pada resolusi tinggi, inti sempit D2 dan D1 tetap sangat opak hingga tekanan mikrobar (10^-6 bar), jauh di atas zona yang dijangkau spektrum beresolusi rendah</li>
+<li>Perbedaan tinggi serapan antara sayap dan inti garis memungkinkan pemetaan gradien temperatur vertikal di atmosfer atas</li>
+<li>Pergeseran Doppler dan pelebaran garis inti mengungkap kecepatan angin malam-ke-siang atau atmosfer atas yang sedang memuai</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Rasio pencampuran SO2 dalam ppm (10^-6) atau ppb (10^-9); kedalaman fluks UV bintang F_UV(100–200 nm).</p>
+<p>Kedalaman relatif F_in/F_out(λ), pergeseran kecepatan Δv = c Δλ / λ_0 [km/s], pita integrasi sempit (misalnya 0,15 Å dan 0,75 Å).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bandingkan VMR SO2 hasil retrieval terhadap keluaran kisi model termokimia bebas fotokimia.</li>
-<li>Gunakan kelimpahan SO2 fotokimia bersama CO2 untuk memperketat estimasi metalitas atmosfer (pada WASP-39 b terukur ~7,1–8,0× surya dari data MIRI).</li>
+<li>Koreksi garis tellurik H2O dan O2 sekitar 589 nm menggunakan model atmosfer Bumi atau pembagian kurva out-of-transit.</li>
+<li>Ukur kedalaman transit inti Na pada beberapa lebar pita (misalnya 0,15 Å, 0,30 Å, 0,75 Å).</li>
+<li>Koreksi efek Rossiter-McLaughlin bintang agar tidak mengontaminasi sinyal inti planet.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada WASP-39 b (~1.100 K), model kesetimbangan termokimia hanya memprediksi SO2 < 1 ppb, tetapi JWST mendeteksi fitur serapan jelas pada 4,05 μm serta 7,7 dan 8,5 μm yang sesuai dengan 1–10 ppm SO2 hasil fotokimia. Latihan: Sebutkan dua parameter bintang induk yang sangat memengaruhi laju pembentukan SO2 pada planet bersuhu sama.</p>
+<p>Contoh: Pengamatan HARPS terhadap HD 189733b mengukur ekses serapan inti Na D2 sebesar ~0,64% dalam pita sempit 0,15 Å, menunjukkan termosfer jauh lebih panas (~3.000 K) dibanding suhu ekuilibrium (1.200 K). Latihan 1: Berapa pergeseran panjang gelombang Δλ untuk angin berkecepatan 4 km/s pada garis Na D2 (588,995 nm)? Latihan 2: Mengapa bintik bintang dapat menciptakan sinyal Na palsu jika garis D bintang bervariasi?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas kimia sulfur planet berbatu gunung berapi secara geologis.</p>
+<p>Detail korelasi silang molekul dan deteksi angin kecepatan tinggi dibahas secara penuh pada Bab 11.</p>
 <h4>Keterkaitan</h4>
-<p>Menunjukkan keberhasilan sinergi JWST NIRSpec dan MIRI yang dibahas menyeluruh di Bab 9C.</p>
-<p><strong>Sumber:</strong> Tsai, S.-M. et al. (2023), Nature, 617, 483-487; arXiv:2407.07965 (2024), Sulphur dioxide in the mid-infrared transmission spectrum of WASP-39b.</p>
+<p>Menjadi jembatan dari spektroskopi resolusi rendah menuju metode resolusi tinggi Bab 11.</p>
+<p><strong>Sumber:</strong> Wyttenbach et al. (2015), Spectrally resolved detection of sodium in the atmosphere of HD 189733b with the HARPS spectrograph, A&amp;A 577:A62.</p>
 </details>
 <details>
-<summary><h3>E. Jejak Molekul Minor (HCN, NH3, H2S) dan Tumpang Tindih Pita</h3></summary>
-<p><strong>Brief:</strong> Menilai batas deteksi spesies minor yang sering tersembunyi di bawah pita H2O, CH4, dan CO2.</p>
+<summary><h3>E. Kesalahan Tafsir Umum: Aktivitas Kromosfer Bintang vs Atmosfer Planet</h3></summary>
+<p><strong>Brief:</strong> Mengidentifikasi bahaya salah mengira variasi garis Na I dan K I pada bintang aktif sebagai atmosfer planet.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengevaluasi apakah bukti suatu molekul minor bersifat unik atau hasil tumpang tindih opasitas pita.</p>
+<p>Pembaca mampu memverifikasi keaslian sinyal alkali menggunakan kontrol garis bintang seperti Ca II H&amp;K atau H-α.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Lokasi pita utama NH3 (10,5 μm), HCN (3,0 dan 14 μm), dan H2S (3,8 μm)</li>
-<li>Risiko degenerasi pita H2S/CO2/SO2 di rentang 3,8–4,2 μm pada resolusi rendah</li>
-<li>Keunggulan resolusi tinggi (R ≥ 25.000) dan cakupan inframerah menengah (MIRI) untuk memisahkan garis minor</li>
+<li>Garis Na I D juga terbentuk kuat di fotosfer dan kromosfer bintang induk; fluktuasi magnetik atau flare dapat mengubah kedalaman inti garis selama transit</li>
+<li>Efek Rossiter-McLaughlin (CLV+RM) mendistorsi profil garis bintang ketika planet menutupi bagian cakram bintang yang berotasi atau memiliki limb darkening berbeda</li>
+<li>Kontaminasi ini sering muncul sebagai pola berbentuk 'W' atau 'M' pada spektrum transmisi resolusi tinggi</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Statistik perbedaan bukti Bayesian Δ ln Z = ln Z(model dengan spesies i) − ln Z(model tanpa spesies i).</p>
+<p>Pergeseran kecepatan proyeksi bintang v sin i [km/s], indeks aktivitas kromosfer log R'_HK, rasio fluks inti terhadap sayap.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Jalankan retrieval uji 'leave-one-out': buang satu molekul minor dan amati perubahan χ^2 dan Δ ln Z.</li>
-<li>Periksa matriks korelasi posterior antara VMR molekul minor dengan spesies mayor (H2O, CH4, CO2).</li>
+<li>Plot spektrum transmisi dalam kerangka bintang maupun kerangka planet (sinyal planet harus membentuk jejak diagonal mengikuti kecepatan orbital K_p sin φ).</li>
+<li>Periksa garis kontrol non-planet (seperti Fe I terisolasi atau Ca II) untuk mendeteksi anomali kromosfer.</li>
+<li>Simulasikan model center-to-limb variation (CLV) bersama RM sebelum mengklaim deteksi.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: HCN memiliki pita di sekitar 3,0 μm yang bertumpang tindih kuat dengan sayap H2O 2,7 μm, sehingga klaim deteksi HCN pada R = 100 menuntut kehati-hatian tinggi kecuali pita unik 14 μm atau garis resolusi tinggi turut terukur. Latihan: Tentukan instrumen dan rentang panjang gelombang optimal untuk mengonfirmasi NH3 secara bebas tumpang tindih.</p>
+<p>Contoh: Pada planet tipe Jupiter panas di sekitar bintang aktif (v sin i = 10 km/s), planet yang lewat dapat menimbulkan distorsi spektral semu hingga ratusan ppm pada garis Na D tanpa adanya Na planet sama sekali. Latihan 1: Bagaimana jejak waktu-kecepatan sinyal sejati planet berbeda dari distorsi garis bintang stasioner? Latihan 2: Mengapa transit yang melewati bintik bintang gelap cenderung memperbesar sinyal Na terukur?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas klaim biosignature molekul organik kompleks seperti DMS secara biologis (dibahas secara kehati-hatian spektral di Bab 16D).</p>
+<p>Pembahasan umum tentang efek kontaminasi bintik/fakula pita lebar (TLSE) diselesaikan pada Bab 13.</p>
 <h4>Keterkaitan</h4>
-<p>Membuka kebutuhan pengujian statistik retrieval Bayesian di Bab 14E.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengklaim deteksi spesies jejak minor hanya berdasarkan peningkatan Δχ^2 kecil tanpa melakukan uji perbandingan bukti Bayesian leave-one-out.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; Tennyson, J., & Yurchenko, S. N. (2022), Front. Astron. Space Sci., 8, 795040.</p>
+<p>Mengantisipasi kajian kontaminasi bintang pada Bab 13 dan korelasi silang Bab 11.</p>
+<p><strong>Sumber:</strong> Casasayas-Barris et al. (2020), Is there Na I in the atmosphere of HD 209458b?, A&amp;A 635:A205.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Hamburan Rayleigh, Awan, dan Kabut (Haze)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas peran partikel aerosol sebagai faktor dominan peredam fitur molekuler dalam spektrum transmisi, mencakup kemiringan hamburan Rayleigh, dek awan abu-abu, kontinum atmosfer, dan kurva kondensasi.</p>
+<summary><h2>Bab 6: Molekul Pembawa Oksigen dan Karbon: H2O, CO2, dan CO</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pita vibrasi-rotasi utama tiga molekul paling diagnostik bagi metalisitas dan rasio C/O atmosfer eksoplanet: uap air (H2O), karbon dioksida (CO2), dan karbon monoksida (CO).</p>
 <details>
-<summary><h3>A. Kemiringan Hamburan Rayleigh dan Estimasi Suhu Terminator</h3></summary>
-<p><strong>Brief:</strong> Menurunkan gradien spektral optik akibat hamburan partikel kecil dibandingkan panjang gelombang cahaya.</p>
+<summary><h3>A. Pita Serapan Uap Air (H2O) pada Inframerah Dekat dan Tengah</h3></summary>
+<p><strong>Brief:</strong> Memetakan pita overtone dan fundamental H2O serta memahami mengapa ia menjadi molekul pertama yang paling sering terdeteksi pada Jupiter panas.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menghitung kemiringan dR_p / d(ln λ) dan menaksir suhu terminator atmosfer untuk indeks hamburan tertentu.</p>
+<p>Pembaca mampu mengenali lokasi pita H2O utama (0,94; 1,15; 1,4; 1,9; 2,7; 6,3 μm) dan menghitung rasio tinggi relatif antar pita.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Penampang lintang hamburan Rayleigh σ(λ) = σ_0 (λ / λ_0)^α dengan α = −4</li>
-<li>Hubungan linear antara radius tampak planet R_p(λ) dan logaritma panjang gelombang ln λ</li>
-<li>Pemanfaatan kemiringan 'super-Rayleigh' (|α| > 4) sebagai penanda gradien aerosol atau kontaminasi bintik bintang</li>
+<li>Pita H2O pada 1,4 μm (overtone/kombinasi) berada tepat di tengah jendela kepekaan HST/WFC3 (1,1–1,7 μm), menjadikannya penanda historis utama</li>
+<li>Jendela yang lebih kuat terletak pada 1,9 μm, 2,7 μm (pita fundamental ν1/ν3), serta 6,3 μm (bending mode ν2) yang kini teramati tajam oleh JWST</li>
+<li>Perbandingan kedalaman pita 1,4 μm terhadap 2,7 μm membantu menguji apakah suatu pelemahan sinyal disebabkan oleh awan atau kelimpahan rendah</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kemiringan spektral dR_p / d(ln λ) = α H = α k_B T / (μ m_u g), sehingga T = (μ m_u g / (α k_B)) × [dR_p / d(ln λ)].</p>
+<p>Panjang gelombang pusat pita H2O: 1,40 μm, 1,87 μm, 2,67 μm, 6,27 μm; fraksi pencampuran volume log(X_H2O).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Ubah sumbu panjang gelombang ke ln λ dan cocokkan regresi linear terhadap R_p(λ) di pita optik-UV (0,3–1,0 μm).</li>
-<li>Konversi kemiringan menjadi suhu T dengan mengasumsikan α = −4 dan nilai μ, g yang diketahui.</li>
+<li>Ukur tinggi pita 1,4 μm relatif terhadap baseline 1,25 μm (indeks kedalaman H2O).</li>
+<li>Periksa apakah pita 2,7 μm tumpang tindih dengan pita CO2 di 2,7–2,8 μm sebelum mengaitkan seluruh sinyal ke H2O.</li>
+<li>Gunakan model kontinum pada rentang lebar (1–6 μm) untuk membatasi tekanan puncak awan.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Lecavelier des Etangs et al. (2008) menerapkan hubungan ini pada data HST/ACS HD 189733 b (0,55–1,05 μm) dan mendapati kemiringan sesuai hamburan Rayleigh pada suhu ~1.340 ± 150 K oleh partikel enstatit sub-mikron. Latihan: Jika sebuah atmosfer H2/He menghasilkan kemiringan yang menyiratkan suhu 2.800 K padahal T_eq planet hanya 1.000 K, dua penyebab alternatif apa yang perlu diperiksa?</p>
+<p>Contoh: Pada survei HST/WFC3, kedalaman pita H2O 1,4 μm pada WASP-17b mencapai sekitar 1,5–2 tinggi skala di atas kontinum 1,25 μm, sedangkan pada HD 209458b hanya ~0,8 tinggi skala akibat awan sebagian. Latihan 1: Urutkan kekuatan relatif penampang lintang serapan H2O pada 0,94 μm, 1,4 μm, dan 2,7 μm. Latihan 2: Mengapa pengukuran pita 1,4 μm semata sulit membedakan kelimpahan H2O 1× solar dari 100× solar?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada fisika hamburan; alternatif bintik dingin bintang (TLSE) diulas menyeluruh pada Bab 7.</p>
+<p>Terbatas pada identifikasi pita spektral dan diagnostik dasar H2O; detail studi kasus WASP-39b disajikan di Bab 15.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan tinggi skala Bab 2B dengan diagnostik kabut pada subbab B dan C.</p>
-<p><strong>Sumber:</strong> Lecavelier des Etangs, A. et al. (2008), A&A, 481, L83 (arXiv:0802.3228).</p>
+<p>Membangun struktur inti spektroskopi inframerah sebelum membahas CO2 (6B) dan rasio C/O (6D).</p>
+<p><strong>Sumber:</strong> Deming et al. (2013), Infrared Transmission Spectroscopy of the Exoplanets HD 209458b and XO-1b Using HST/WFC3, ApJ 774:95.</p>
 </details>
 <details>
-<summary><h3>B. Awan Abu-abu (Grey Cloud Deck) vs Kabut Partikel Sub-Mikron</h3></summary>
-<p><strong>Brief:</strong> Membedakan sifat optik dua kelas utama aerosol dalam pemodelan parametrik transmisi.</p>
+<summary><h3>B. Pita Karbon Dioksida (CO2) 4,3 μm sebagai Indikator Metalisitas</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan sensitivitas ekstrem pita ν3 CO2 di 4,3 μm terhadap peningkatan unsur berat (metalisitas [M/H]) atmosfer.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali perbedaan tanda spektral antara dek awan buram tak bergantung panjang gelombang dan kabut penghambur kuat.</p>
+<p>Pembaca mampu menurunkan secara kimia mengapa kelimpahan CO2 berskala kuadratis terhadap metalisitas (X_CO2 ∝ Z²).</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Dek awan abu-abu memotong seluruh fitur serapan gas di bawah tekanan P_cloud tanpa kemiringan optik</li>
-<li>Kabut fotokimia (haze) partikel sub-mikron (<0,1 μm) menghasilkan kemiringan kuat di UV–optik dan melemahkan sayap inframerah</li>
-<li>Parameterisasi standar dua-sektor untuk awan tak merata (patchy clouds) dengan fraksi penutupan f_cloud</li>
+<li>Reaksi keseimbangan gas-air CO + H2O ⇌ CO2 + H2 mengontrol fraksi mol CO2 di atmosfer ber-H2</li>
+<li>Karena CO dan H2O masing-masing membawa satu atom berat (C/O), peningkatan metalisitas Z sebesar 10× menaikkan kelimpahan CO2 sekitar 100×</li>
+<li>Pita ν3 CO2 di 4,2–4,5 μm merupakan salah satu pita molekul terkuat di seluruh inframerah sehingga terdeteksi pertama kali oleh JWST/NIRSpec pada WASP-39b (26σ)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Opasitas kabut κ_haze(λ) = a κ_0 (λ / λ_0)^γ, dengan faktor peningkatan a dan indeks daya γ (γ = −4 untuk Rayleigh murni); dek awan κ_cloud = ∞ untuk P ≥ P_cloud.</p>
+<p>Konstanta kesetimbangan K_eq(T) = (X_CO2 X_H2) / (X_CO X_H2O); pita fundamental ν3 pada 4,26 μm dan pita kombinasi 2,7 μm serta 2,0 μm; pita bending ν2 pada 15 μm.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Periksa bentuk kontinum dari 0,3 μm sampai 5 μm: datar dari optik ke IR menandakan partikel besar (awan abu-abu), sedangkan miring naik ke arah biru menandakan partikel kecil (kabut).</li>
-<li>Uji model awan tak merata f_cloud ∈ [0, 1] bila puncak pita molekuler tampak lebih lebar namun dangkal dibanding model awan penuh.</li>
+<li>Tulis hukum aksi massa CO + H2O ⇌ CO2 + H2 dalam atmosfer dominan H2 (X_H2 ≈ konstan).</li>
+<li>Substitusi X_CO ∝ Z dan X_H2O ∝ Z untuk memperoleh ketergantungan X_CO2 ∝ K_eq(T) · Z².</li>
+<li>Bandingkan rasio amplitudo pita CO2 4,3 μm terhadap H2O 2,7 μm untuk menurunkan metalisitas efektif atmosfer.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah planet bertemperatur 700 K dengan indeks γ = −3,8 dan a = 100 memperlihatkan kemiringan tajam hingga 1 μm namun menyisakan fitur H2O kecil pada 1,4 μm dan pita CO2 jelas pada 4,3 μm. Latihan: Mengapa awan silikat pada 10 mbar mampu menutupi hampir seluruh pita H2O 1,4 μm tetapi masih memperbolehkan sebagian pita CO2 4,3 μm menembus di atasnya?</p>
+<p>Contoh: Jika metalisitas atmosfer naik dari 1× solar ke 10× solar pada T = 1.100 K (di mana CO dan H2O naik ~10×), kelimpahan CO2 meningkat sekitar 100× dan menghasilkan lonjakan kedalaman transit drastis pada 4,3 μm (~400–600 ppm di atas baseline pada Saturnus panas WASP-39b). Latihan 1: Bagaimana perilaku pita CO2 4,3 μm ketika metalisitas naik melampaui ~300× solar sehingga H2 tidak lagi dominan? Latihan 2: Mengapa pita 15 μm CO2 sangat berguna pada gerhana sekunder TRAPPIST-1b dan c?</p>
 <h4>Batas Cakupan</h4>
-<p>Pendekatan parametrik optik; fisika mikrofisika nukleasi dan koagulasi tetes awan diulas secara ringkas pada subbab E.</p>
+<p>Fokus pada kesetimbangan kimia pita CO2; perdebatan keberadaan atmosfer CO2 pada planet berbatu dibahas pada Bab 15.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi komponen penting bagi matriks parameterisasi aerosol di model retrieval Bab 14A.</p>
-<p><strong>Sumber:</strong> Sing, D. K. et al. (2016), Nature, 529, 59-62; MacDonald, R. J., & Madhusudhan, N. (2017), MNRAS, 469, 1979.</p>
+<p>Meneruskan 6A dan menjadi penanda metalisitas paling tajam pada studi JWST Bab 15.</p>
+<p><strong>Sumber:</strong> JWST Transiting Exoplanet Community Early Release Science Team (2023), Identification of carbon dioxide in an exoplanet atmosphere, Nature 614:649–652.</p>
 </details>
 <details>
-<summary><h3>C. Kontinum Atmosfer Jernih hingga Berawan (Sing et al. 2016)</h3></summary>
-<p><strong>Brief:</strong> Menelaah studi komparatif populasi 10 Jupiter panas HST/Spitzer yang membuktikan keberadaan spektrum kontinum aerosol.</p>
+<summary><h3>C. Karbon Monoksida (CO) pada 2,3 μm dan 4,7 μm</h3></summary>
+<p><strong>Brief:</strong> Mengenali struktur pita rovibrasional CO yang unik serta peran CO sebagai penyimpan karbon dominan pada atmosfer panas.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung dan menafsirkan indeks ΔZ_{UB-LM} dalam mengklasifikasikan kejernihan atmosfer raksasa gas.</p>
+<p>Pembaca mampu membedakan fitur pita overtone CO (2,35 μm) dan fundamental (4,67 μm) serta memanfaatkannya dalam memisahkan CO dari CO2.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sampel 10 Jupiter panas (termasuk WASP-39 b, HD 209458 b, HD 189733 b, HAT-P-12 b, WASP-12 b) pada rentang 0,3–5 μm</li>
-<li>Definisi metrik perbedaan ketinggian optik-biru (U/B) terhadap inframerah-tengah (L/M) dalam satuan tinggi skala</li>
-<li>Korelasi terbalik antara ΔZ_{UB-LM} dan kekuatan pita uap air 1,4 μm</li>
+<li>Karena energi ikat triple bond yang sangat kuat, CO tetap stabil secara termokimia hingga di atas 3.000 K</li>
+<li>Pada suhu tinggi dan tekanan rendah (T ≳ 1.100 K pada 1 bar), CO mengalahkan CH4 sebagai reservoir utama karbon</li>
+<li>Pita CO 4,7 μm memiliki struktur cabang P dan R khas yang mudah dikenali oleh JWST maupun spektrograf resolusi tinggi darat</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>ΔZ_{UB-LM} / H_eq = [R_p(0,3–0,5 μm) − R_p(3,6–4,5 μm)] / H_eq.</p>
+<p>Pusat pita fundamental CO v=1–0 pada 4,67 μm (2.143 cm^-1); overtone pertama v=2–0 pada 2,35 μm (4.260 cm^-1); rasio pencampuran X_CO.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung selisih radius efektif antara pita biru optik dan pita Spitzer 3,6/4,5 μm dalam satuan tinggi skala kesetimbangan H_eq.</li>
-<li>Nilai ΔZ_{UB-LM}/H_eq tinggi (>2) menunjukkan kabut/awan kuat yang menenggelamkan fitur H2O, sedangkan nilai dekat 0 atau negatif menandakan atmosfer relatif jernih.</li>
+<li>Identifikasi perpotongan kestabilan CO = CH4 pada ruang P–T (garis transisi termokimia).</li>
+<li>Pisahkan sinyal CO (4,5–5,0 μm) dari sayap merah CO2 (4,2–4,5 μm) dan pita H2O.</li>
+<li>Di resolusi tinggi, gunakan daftar garis rapat CO di 2,35 μm untuk cross-correlation.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: WASP-39 b berada di ujung jernih spektrum dengan fitur Na, K, dan H2O yang sangat menonjol, sementara HAT-P-12 b dan WASP-12 b menunjukkan kemiringan hamburan kuat dengan pita H2O sangat lemah. Latihan: Mengapa cakupan panjang gelombang lebar 0,3–5 μm sangat penting untuk menarik kesimpulan populasi ini dibanding hanya mengamati pita 1,1–1,7 μm?</p>
+<p>Contoh: Pada batas kesetimbangan termokimia CO + 3H2 ⇌ CH4 + H2O di T = 1.000 K dan P = 1 bar, keduanya setara secara orde besaran; menaikkan T menjadi 1.500 K menggeser karbon secara mutlak ke CO. Latihan 1: Mengapa pada pengamatan Spitzer/IRAC 4,5 μm (pita fotometri lebar 4,0–5,0 μm) sinyal CO dan CO2 tidak dapat dipisahkan? Latihan 2: Seberapa besar kontribusi CO pada spektrum 2,35 μm dibanding 4,67 μm?</p>
 <h4>Batas Cakupan</h4>
-<p>Berfokus pada populasi Jupiter panas; perilaku berbeda pada sub-Neptunus dijelaskan pada subbab D.</p>
+<p>Terbatas pada identifikasi pita; kegunaan CO untuk mengukur kecepatan angin Doppler pada HRCCS dibahas di Bab 11.</p>
 <h4>Keterkaitan</h4>
-<p>Memperkuat temuan pita H2O di Bab 5A dan menjelaskan bias pemilihan target di Bab 1F.</p>
-<p><strong>Sumber:</strong> Sing, D. K. et al. (2016), Nature, 529, 59-62 (doi:10.1038/nature16068).</p>
+<p>Menghubungkan kimia karbon CO–CH4 ke Bab 7 dan rasio C/O di Subbab 6D.</p>
+<p><strong>Sumber:</strong> Snellen et al. (2010), The orbital motion, absolute mass and high-altitude winds of exoplanet HD 209458b, Nature 465:1049–1051.</p>
 </details>
 <details>
-<summary><h3>D. Kasus Datar GJ 1214 b dan Bukti Awan Ketinggian Tinggi</h3></summary>
-<p><strong>Brief:</strong> Membedah pengamatan presisi tinggi HST/WFC3 terhadap super-Bumi/sub-Neptunus GJ 1214 b.</p>
+<summary><h3>D. Rasio C/O sebagai Pelacak Lokasi Pembentukan Planet</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan hubungan antara rasio karbon terhadap oksigen (C/O) atmosfer dengan garis salju (snowlines) di cakram protoplanet.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menjelaskan bagaimana spektrum datar menyingkirkan model bebas awan berbagai komposisi gas hingga signifikansi >5σ.</p>
+<p>Pembaca mampu menghitung rasio C/O dari kelimpahan terukur H2O, CO2, CO, dan CH4 serta menafsirkan implikasi migrasinya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tantangan pengamatan atmosfer planet sub-Neptunus (R_p ≈ 2,68 R_⊕, T_eq ≈ 550 K) di sekitar bintang katai-M</li>
-<li>Pengamatan 15 transit HST/WFC3 menghasilkan spektrum datar tak berfitur pada presisi ~30 ppm per kanal</li>
-<li>Penyingkiran atmosfer bebas awan kaya H2O, CH4, CO, N2, maupun CO2 pada tingkat kepercayaan >5σ</li>
+<li>Pada cakram protoplanet, kondensasi bertahap H2O, CO2, dan CO membentuk variasi spasial rasio C/O dalam fase gas dan padat</li>
+<li>Planet yang mengakresi gas di luar garis salju H2O tetapi di dalam garis salju CO cenderung memiliki C/O gas super-solar (&gt; 0,55)</li>
+<li>Pengukuran bersamaan atas pembawa oksigen (H2O) dan karbon (CO, CO2, CH4) memungkinkan estimasi C/O atmosfer secara pengamatan</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Statistik kecocokan model χ^2_red = [1 / (N − k)] Σ [(D_obs,i − D_mod,i) / σ_i]^2.</p>
+<p>C/O = (X_CO + X_CO2 + X_CH4) / (X_H2O + X_CO + 2 X_CO2); nilai solar referensi C/O_☉ ≈ 0,55.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Uji hipotesis nol (spektrum datar: D(λ) = konstan) dibandingkan model bebas awan berbagai μ.</li>
-<li>Jika χ^2_model jauh melampaui batas kritis >5σ sementara garis datar lolos χ^2_red ≈ 1, maka atmosfer wajib mengandung aerosol buram pada tekanan sangat rendah (<0,1 mbar).</li>
+<li>Ekstrak median dan rentang kredibel 68% dari masing-masing fraksi mol gas (X_i) hasil retrieval.</li>
+<li>Hitung distribusi posterior C/O menggunakan seluruh sampel rantai MCMC/nested sampling (bukan sekadar nilai median terpisah).</li>
+<li>Bandingkan C/O atmosfer terhadap nilai C/O bintang induknya.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Kreidberg et al. (2014) menyingkirkan atmosfer murni uap air maupun karbon dioksida bebas awan pada GJ 1214 b dengan kepercayaan lebih dari 5σ, membuktikan bahwa awan/kabut (seperti KCl atau ZnS) dapat mendominasi hingga ketinggian sub-milibar. Latihan: Jika suatu spektrum datar masih memiliki ketidakpastian 150 ppm per kanal dan sinyal H2O model CO2 murni hanya 40 ppm, apakah awan sudah terbukti?</p>
+<p>Contoh: Jika suatu planet memiliki X_H2O = 2×10^-4, X_CO = 5×10^-4, X_CO2 = 1×10^-5, dan X_CH4 = 1×10^-6, maka C/O = (5,11×10^-4) / (7,2×10^-4) ≈ 0,71 (super-solar). Latihan 1: Bagaimana nilai C/O berubah jika X_H2O menurun menjadi 5×10^-5 sementara X_CO tetap? Latihan 2: Mengapa erosi inti padat atau polusi planetesimal es dapat membalikkan interpretasi C/O tinggi?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada bukti spektroskopik transmisi; pengamatan emisi termal MIRI GJ 1214 b sebagai tindak lanjut berada di konteks Bab 10.</p>
+<p>Kaitan ketat dengan teori pembentukan cakram dibahas secara penuh pada Buku 17 dan 22; di sini hanya fokus pada pengukurannya dari spektrum.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi contoh nyata paling jelas untuk degenerasi awan vs berat molekul rata-rata di Bab 15B.</p>
-<p><strong>Sumber:</strong> Kreidberg, L. et al. (2014), Nature, 505, 69-72 (doi:10.1038/nature12888).</p>
+<p>Mengintegrasikan ketiga molekul Bab 6 ke dalam satu metrik astrofisika pembentukan planet.</p>
+<p><strong>Sumber:</strong> Öberg et al. (2011), The Effects of Snowlines on C/O in Planetary Atmospheres, ApJ 743:L16.</p>
 </details>
 <details>
-<summary><h3>E. Kondensat Silikat, Besi, dan Senyawa Belerang pada Kurva P–T</h3></summary>
-<p><strong>Brief:</strong> Menghubungkan jenis kimia aerosol dengan suhu kesetimbangan planet melalui perpotongan kurva P–T dan kondensasi.</p>
+<summary><h3>E. Kesetimbangan Termokimia vs Tumpang Tindih Pita di Inframerah</h3></summary>
+<p><strong>Brief:</strong> Menelaah risiko salah identifikasi ketika pita H2O, CO2, dan CO tumpang tindih pada spektrograf beresolusi rendah.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat memprediksi spesies awan utama berdasarkan kelas suhu planet (sangat panas, hangat, dingin).</p>
+<p>Pembaca mampu mengevaluasi degenerasi spektral di wilayah 2,7 μm dan 4,5 μm serta menentukan lebar jendela pengamatan optimal.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Awan refraktori pada planet panas (>1.300 K): korundum (Al2O3), besi (Fe), enstatit (MgSiO3), forsterit (Mg2SiO4)</li>
-<li>Awan garam dan sulfida pada planet sedang (600–1.100 K): MnS, Na2S, ZnS, KCl</li>
-<li>Peran pencampuran vertikal K_zz dan superrotasi khatulistiwa dalam mengangkat partikel melampaui level kondensasi</li>
+<li>Pada 2,6–2,9 μm, pita kuat H2O dan pita kombinasi CO2 bertumpuk hampir sempurna di resolusi R ≤ 100</li>
+<li>Pada 4,2–5,0 μm, transisi tajam CO2 4,3 μm menyambung ke sayap CO 4,7 μm dan fitur SO2 4,05 μm</li>
+<li>Pengamatan kontinu dengan cakupan lebar (misalnya 1–5 μm NIRSpec/G395H) jauh lebih kuat memecah degenerasi dibanding pengukuran satu pita</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kurva tekanan uap jenuh P_sat(T) dan koefisien difusi pusaran vertikal K_zz (cm^2 s^-1 atau m^2 s^-1).</p>
+<p>Lebar resolusi spektral Δλ = λ / R; indeks korelasi antar parameter posterior ρ(X_CO2, X_H2O).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Plot profil P–T terminator bersamaan dengan kurva kondensasi kesetimbangan.</li>
-<li>Periksa perpotongan kurva: spesies yang memotong profil P–T pada tekanan 10^-4 hingga 1 bar berpotensi membentuk dek awan teramati.</li>
+<li>Periksa matriks kovarians posterior antara X_H2O, X_CO2, dan X_CO.</li>
+<li>Lakukan uji Bayes factor (Δ ln Z) antara model penuh dan model tanpa satu spesies untuk mengukur signifikansi deteksi setiap molekul.</li>
+<li>Verifikasi bahwa fitur terdeteksi tidak berasal dari artefak pengurangan latar instrumen.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada WASP-39 b (~1.120 K), profil P–T terminator dapat memotong daerah kondensasi MgSiO3/MnS di sisi dingin sambil menyisakan gas terbuka di sisi hangat, sehingga model awan tak merata (patchy) sesuai dengan data. Latihan: Mengapa planet HAT-P-12 b yang lebih dingin (~960 K) dapat tampak berkabut bahkan di ketinggian yang tidak memotong kurva kondensasi silikat?</p>
+<p>Contoh: Sebelum JWST, kelebihan kedalaman transit pada pita Spitzer 4,5 μm (dibanding 3,6 μm) dapat dijelaskan baik oleh CO, CO2, maupun keduanya secara bersamaan. Dengan NIRSpec G395H (R ≈ 2.700), puncak CO2 di 4,3 μm dan puncak SO2 di 4,05 μm terpisah jelas. Latihan 1: Berapa beda panjang gelombang minimum antara puncak SO2 4,05 μm dan CO2 4,26 μm, serta berapa resolusi R minimum untuk memisahkannya? Latihan 2: Mengapa uji leave-one-out Bayes factor wajib dilakukan sebelum mengumumkan deteksi molekul?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas perhitungan mikrofisika koagulasi lengkap (distribusi ukuran partikel Mie secara rinci).</p>
+<p>Tidak membahas teknik statistik nested sampling secara algoritmik (dibahas pada Bab 14).</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan kondisi fisik atmosfer Bab 6 dengan transportasi awan 3D di Bab 11D.</p>
-<p><strong>Sumber:</strong> Sing, D. K. et al. (2016), Nature, 529, 59-62; Fortney, J. J. et al. (2003), ApJ, 589, 615.</p>
+<p>Menutup analisis molekul C/O utama sebelum memasuki metana dan fotokimia non-ekuilibrium pada Bab 7.</p>
+<p><strong>Sumber:</strong> Madhusudhan (2012), C/O Ratio as a Dimension for Characterizing Exoplanetary Atmospheres, ApJ 758:36.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Efek Kontaminasi Bintang (Transit Light Source Effect)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas ancaman sistematis paling serius bagi planet di sekitar bintang aktif (terutama katai-M): heterogenitas fotosfer bintang yang memalsukan fitur molekul dan menggeser kemiringan spektrum transmisi.</p>
+<summary><h2>Bab 7: Metana (CH4), Amonia (NH3), dan Fotokimia Non-Ekuilibrium</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas spektroskopi molekul tereduksi (CH4, NH3) serta proses non-ekuilibrium utama—pencampuran vertikal (quenching) dan fotodisosiasi UV—yang membentuk produk fotokimia seperti SO2 dan HCN.</p>
 <details>
-<summary><h3>A. Ketidakhomogenan Fotosfer: Bintik Gelap dan Fakula Terang</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan mengapa asumsi bintang berfotosfer seragam gagal saat planet melintas di depan pita bintang yang bebas bintik.</p>
+<summary><h3>A. Pita Serapan Metana (CH4) pada 1,66; 2,3; 3,3; dan 7,7 μm</h3></summary>
+<p><strong>Brief:</strong> Memetakan lokasi dan kekuatan relatif pita rovibrasional metana serta menjelaskan anomali deplesi CH4 historis pada Jupiter panas.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membedakan efek geometris bintik yang terokultasi planet (spot crossing) dari kontaminasi tidak terokultasi (unocculted spots/faculae).</p>
+<p>Pembaca mampu mengenali fitur CH4 utama pada rentang inframerah dekat-tengah dan membedakannya dari fitur H2O dan CO.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Perbedaan suhu efektif antara fotosfer tenang (T_phot), bintik dingin (T_spot < T_phot), dan fakula panas (T_fac > T_phot)</li>
-<li>Bintik gelap tak terokultasi membuat spektrum bintang rata-rata lebih dingin dari garis lintas transit → kedalaman transit tampak lebih besar</li>
-<li>Fakula terang tak terokultasi menyebabkan efek sebaliknya → menurunkan kedalaman transit secara semu terutama di UV–optik</li>
+<li>Metana memiliki mode regangan C–H fundamental ν3 yang sangat kuat di 3,31 μm dan mode tekuk ν4 di 7,65 μm</li>
+<li>Pada atmosfer bersuhu T ≲ 800 K di bawah keseimbangan termokimia, CH4 mendominasi karbon dan menghasilkan serapan dramatis pada 3,3 μm</li>
+<li>Sebelum era JWST, beberapa planet dingin seperti GJ 436b dan WASP-107b menunjukkan ketiadaan CH4 yang mengejutkan, memicu hipotesis pemanasan internal dan quenching</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Fraksi tutupan bintik f_spot ∈ [0, 1] dan fraksi fakula f_fac ∈ [0, 1] pada belahan bintang yang tampak.</p>
+<p>Pusat pita CH4: 1,66 μm (2ν3), 2,20–2,35 μm, 3,31 μm (ν3), 7,65 μm (ν4); fraksi pencampuran volume log(X_CH4).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Identifikasi anomaly bump naik pada kurva cahaya (tanda planet melintasi bintik dingin) dan pisahkan dari efek garis dasar spektral.</li>
-<li>Ingat bahwa meskipun kurva cahaya mulus tanpa bump, bintik di luar jalur transit tetap memengaruhi kedalaman transit bergantung panjang gelombang.</li>
+<li>Bandingkan puncak transmisi di 3,3 μm terhadap jendela transparan di 3,8–4,0 μm.</li>
+<li>Periksa apakah sinyal 2,3 μm tercampur oleh overtone CO di 2,35 μm.</li>
+<li>Cocokkan kelimpahan CH4 terhadap prediksi termokimia pada suhu ekuilibrium dan tekanan 1–10 mbar.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada bintang katai-M aktif (T_phot ≈ 3.100 K) dengan bintik bersuhu 2.600 K, fotosfer bintik memiliki molekul H2O yang jauh lebih pekat dibanding fotosfer tenang. Jika planet melintasi daerah bebas bintik, H2O dari bintik luar menipu analis menjadi fitur air planet. Latihan: Jelaskan mengapa efek fakula terang paling mencolok di panjang gelombang biru dibanding inframerah.</p>
+<p>Contoh: Pada sub-Neptunus K2-18b (T_eq ≈ 255 K), JWST NIRISS dan NIRSpec mendeteksi pita CH4 tajam di 1,7 μm, 2,3 μm, dan 3,3 μm dengan fraksi mol sekitar ~1% (log X_CH4 ≈ −2). Latihan 1: Hitung pergeseran energi dari pita fundamental ν3 (3,31 μm) ke overtone pertama 2ν3 (1,66 μm). Latihan 2: Mengapa deteksi CH4 pada planet bersuhu ~1.000 K sangat peka terhadap rasio C/O dan metalisitas?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas fisika dinamo magnetik bintang maupun siklus bintik jangka panjang.</p>
+<p>Tidak membahas spektroskopi CH4 pada atmosfer Tata Surya secara komparatif (cakupan Buku 24).</p>
 <h4>Keterkaitan</h4>
-<p>Menjelaskan penyebab non-planet di balik kemiringan super-Rayleigh Bab 6A dan risiko false positive Bab 16C.</p>
-<p><strong>Sumber:</strong> Rackham, B. V., Apai, D., & Giampapa, M. S. (2018), ApJ, 853, 122 (arXiv:1711.05691).</p>
+<p>Menghubungkan sistem karbon CO/CO2 (Bab 6) ke fotokimia dan studi kasus K2-18b pada Bab 15.</p>
+<p><strong>Sumber:</strong> Madhusudhan et al. (2023), Carbon-bearing Molecules in a Possible Hycean Atmosphere, ApJL 956:L13 (arXiv:2309.05566).</p>
 </details>
 <details>
-<summary><h3>B. Formulasi Faktor Kontaminasi Spektral</h3></summary>
-<p><strong>Brief:</strong> Menurunkan persamaan kuantitatif Transit Light Source Effect (TLSE) yang mengalikan spektrum transmisi sejati planet.</p>
+<summary><h3>B. Amonia (NH3) sebagai Pelacak Interior dan Metalisitas Nitrogen</h3></summary>
+<p><strong>Brief:</strong> Mengenal pita serapan NH3 di 1,5; 2,0; 3,0; dan 10,5 μm serta implikasi non-deteksi NH3 pada sub-Neptunus.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung faktor kontaminasi ε(λ) dari spektrum referensi fotosfer, bintik, dan fakula serta fraksi luasnya.</p>
+<p>Pembaca mampu menggunakan kehadiran atau absennya NH3 untuk membedakan skenario atmosfer dingin dalam, laut air, maupun lautan magma.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Relasi antara spektrum transmisi teramati D_obs(λ) dan spektrum sejati planet D_true(λ)</li>
-<li>Penurunan faktor pengali ε(λ) untuk sistem dengan komponen bintik dan fakula</li>
-<li>Sensitivitas ε(λ) terhadap kontras suhu bintang dan panjang gelombang</li>
+<li>NH3 memiliki pita kuat di 10,5 μm (ν2) dan fitur lebih lemah di 1,51 μm, 1,98 μm, serta 3,0 μm</li>
+<li>Karena kelimpahan nitrogen total jauh lebih rendah daripada oksigen dan karbon, fitur NH3 sering kali tersembunyi di bawah pita H2O atau CH4</li>
+<li>Pada sub-Neptunus dingin, non-deteksi NH3 dapat berarti pelarutan ke dalam samudra air cair (hipotesis Hycean) atau pelarutan ke dalam lautan magma dalam</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>D_obs(λ) = ε(λ) × D_true(λ), dengan ε(λ) = 1 / [1 − f_spot (1 − F_spot(λ)/F_phot(λ)) − f_fac (1 − F_fac(λ)/F_phot(λ))].</p>
+<p>Pusat pita NH3: 1,51 μm, 1,98 μm, 2,99 μm, 10,47 μm; konstanta kelarutan Henry K_H(T) [mol/(L·atm)].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Ambil kisi spektrum fotosfer teoretis (misalnya PHOENIX) pada suhu T_phot, T_spot, dan T_fac.</li>
-<li>Hitung ε(λ) pada setiap panjang gelombang λ dan terapkan sebagai pengali terhadap model transmisi atmosfer planet.</li>
+<li>Cari jendela 10,3–10,7 μm pada pengamatan JWST MIRI LRS di mana interferensi H2O/CH4 minimal.</li>
+<li>Bandingkan batas atas kelimpahan NH3 hasil retrieval terhadap prediksi termokimia atmosfer H2/He tanpa batas permukaan.</li>
+<li>Uji dua hipotesis alternatif: pelarutan di laut cair dangkal vs pelarutan/reaksi pada batas selubung-magma.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Bila F_spot/F_phot = 0,25 pada suatu pita optik dan f_spot = 0,15 (tanpa fakula), maka ε = 1 / [1 − 0,15(0,75)] = 1 / 0,8875 ≈ 1,127. Artinya kedalaman transit teramati menggelembung 12,7% melampaui ukuran sejati planet. Latihan: Hitung ε jika terdapat pula fakula f_fac = 0,10 dengan rasio fluks F_fac/F_phot = 1,40.</p>
+<p>Contoh: Pada K2-18b, batas atas log(X_NH3) &lt; −4,5–−5 jauh di bawah ekspektasi model mini-Neptunus dingin tanpa pelarutan (~10^-4), memicu perdebatan aktif antara model Hycean dan mini-Neptunus ber-magma. Latihan 1: Mengapa NH3 sangat rentan mengalami fotolisis UV di lapisan atas atmosfer (&lt; 1 mbar)? Latihan 2: Mengapa panjang gelombang 10,5 μm lebih baik untuk mendeteksi NH3 dibanding 1,51 μm?</p>
 <h4>Batas Cakupan</h4>
-<p>Persamaan di atas berlaku untuk jalur transit di fotosfer tenang; bila planet melintasi bintik, parameter f_spot lokal harus dikoreksi.</p>
+<p>Terbatas pada interpretasi spektroskopi atmosfer; kimia geologi dalam mantel silikat dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi persamaan modul standar pada retrieval gabungan bintang-planet di Bab 14.</p>
-<p><strong>Sumber:</strong> Rackham, B. V., Apai, D., & Giampapa, M. S. (2018), ApJ, 853, 122.</p>
+<p>Terkait langsung dengan perdebatan K2-18b antara Madhusudhan (2023), Wogan (2024), dan Shorttle (2024) di Bab 15.</p>
+<p><strong>Sumber:</strong> Wogan et al. (2024), JWST Observations of K2-18b Can Be Explained by a Gas-rich Mini-Neptune with No Habitable Surface, ApJL 963:L7.</p>
 </details>
 <details>
-<summary><h3>C. Risiko Fitur Air Palsu dan Bias Densitas pada Planet Katai-M</h3></summary>
-<p><strong>Brief:</strong> Mengevaluasi dampak kuantitatif TLSE terhadap sistem berbatu seperti TRAPPIST-1.</p>
+<summary><h3>C. Pencampuran Vertikal (Vertical Mixing) dan Tingkat Quench</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mekanisme di mana transpor eddy K_zz mengunci rasio pencampuran kimia dari lapisan panas dalam ke atmosfer atas.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan bagaimana kontaminasi bintang tidak hanya meniru sinyal uap air tetapi juga membias estimasi densitas massal planet.</p>
+<p>Pembaca mampu menghitung skala waktu pencampuran τ_mix dan membandingkannya dengan skala waktu kimia τ_chem untuk menemukan level quench.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Ukuran fitur H2O palsu akibat bintik katai-M dapat menandingi atau melampaui sinyal atmosfer sekunder planet terestrial</li>
-<li>Penggelembungan radius optik sejati menyebabkan densitas ρ_p tampak lebih rendah dari nilai sebenarnya</li>
-<li>Estimasi bias densitas pada planet TRAPPIST-1 sebesar −3% (+3%/−8%) akibat heterogenitas bintang</li>
+<li>Jika laju pencampuran vertikal lebih cepat daripada laju reaksi konversi kimia, komposisi gas membeku pada nilai keseimbangan lapisan yang lebih dalam (quench level)</li>
+<li>Mekanisme quenching sering menaikkan kelimpahan CO dan menurunkan CH4 di atmosfer atas planet dingin, atau sebaliknya menaikkan NH3</li>
+<li>Pengamatan rasio CO/CH4 secara langsung mengukur kekuatan difusi eddy K_zz di atmosfer eksoplanet</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bias densitas relatif Δρ/ρ ≈ −3 ΔR_p / R_p untuk massa planet tetap.</p>
+<p>Koefisien difusi eddy K_zz [m²/s atau cm²/s], skala waktu pencampuran τ_mix ≈ H² / K_zz [s], skala waktu kimia τ_chem [s].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung selisih radius akibat ε(λ) pada pita optik yang dipakai untuk mengukur R_p/R_*.</li>
-<li>Propagasikan galat radius ke perhitungan densitas curah ρ_p = 3 M_p / (4π R_p^3) sebelum menyimpulkan kandungan volatil interior.</li>
+<li>Hitung profil τ_mix(P) = H(P)² / K_zz untuk asumsi K_zz (misalnya 10^4 hingga 10^7 m²/s).</li>
+<li>Evaluasi τ_chem(P, T) untuk reaksi konversi CO ⇌ CH4.</li>
+<li>Tentukan tekanan quench P_q pada titik potong τ_mix(P_q) = τ_chem(P_q); di atas P_q, fraksi mol dipertahankan konstan.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika kontaminasi bintang menggelembungkan radius tampak planet terestrial sebesar 2%, maka densitas terhitung turun sekitar 6% (Δρ/ρ ≈ −6%), sehingga planet berbatu murni bisa keliru diklaim kaya air/volatil. Latihan: Mengapa planet terestrial di sekitar katai-M jauh lebih rentan terhadap bias fitur H2O palsu dibanding Jupiter panas di sekitar bintang tipe-G?</p>
+<p>Contoh: Untuk H = 300 km = 3 × 10^5 m dan K_zz = 10^5 m²/s (10^9 cm²/s), τ_mix = (3×10^5)² / 10^5 = 9 × 10^5 s (~10,4 hari). Jika pada 10 bar reaksi CO→CH4 membutuhkan τ_chem = 10^7 s, maka komposisi ter-quench di bawah tekanan 10 bar. Latihan 1: Bagaimana nilai τ_mix berubah jika K_zz meningkat sebesar 100 kali? Latihan 2: Mengapa planet dengan pemanasan internal tinggi (seperti WASP-107b) cenderung menunjukkan deplesi CH4 yang ekstrem?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas struktur interior inti-mantel planet (di luar cakupan spektroskopi atmosfer).</p>
+<p>Menggunakan pendekatan skala waktu 1D; transpor horizontal 3D (zonal quenching) dikaji pada Bab 10.</p>
 <h4>Keterkaitan</h4>
-<p>Berhubungan langsung dengan validasi biosignature palsu di Bab 16C.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap pita serapan 1,4 μm pada planet katai-M pasti milik planet tanpa terlebih dulu mencocokkan model TLSE terhadap aktivitas bintik bintang.</p>
-<p><strong>Sumber:</strong> Rackham, B. V., Apai, D., & Giampapa, M. S. (2018), ApJ, 853, 122 (arXiv:1711.05691).</p>
+<p>Mendasari alasan mengapa model kesetimbangan termokimia murni gagal pada banyak planet JWST.</p>
+<p><strong>Sumber:</strong> Zahnle &amp; Marley (2014), Methane, Carbon Monoxide, and Ammonia in Brown Dwarfs and Self-Luminous Giant Planets, ApJ 797:41.</p>
 </details>
 <details>
-<summary><h3>D. Kontaminasi Bintang Mirip Matahari (TLSE II)</h3></summary>
-<p><strong>Brief:</strong> Memperluas kerangka TLSE ke bintang induk bertipe F, G, dan K.</p>
+<summary><h3>D. Fotokimia UV dan Deteksi Belerang Dioksida (SO2) di WASP-39b</h3></summary>
+<p><strong>Brief:</strong> Menguraikan mekanisme fotolisis yang menghasilkan spesies non-ekuilibrium seperti SO2 dan mengaitkannya dengan hasil ikonik JWST.</p>
 <h4>Tujuan</h4>
-<p>Pembaca memahami bahwa bintang mirip Matahari tetap berpotensi menimbulkan kontaminasi spektral pada presisi JWST.</p>
+<p>Pembaca mampu menjelaskan jalur reaksi H2S → SO2 oleh foton UV bintang dan mengidentifikasi fitur SO2 pada 4,05; 7,7; dan 8,5 μm.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Riset TLSE II (Rackham et al. 2019) memodelkan variasi bintik dan fakula pada bintang F–K</li>
-<li>Meskipun fraksi bintik bintang FGK lebih kecil dibanding katai-M, amplitudonya masih sebanding dengan presisi puluhan ppm JWST</li>
-<li>Kontaminasi menonjol pada panjang gelombang biru-optik (0,3–0,8 μm) sebagai kemiringan naik atau turun</li>
+<li>Foton UV bintang memecah H2O menjadi radikal OH dan H di atmosfer atas; radikal OH kemudian mengoksidasi H2S menjadi sulfur monoksida dan SO2</li>
+<li>Dalam keseimbangan termokimia murni, kelimpahan SO2 pada T ≈ 1.100 K sangat kecil (&lt; 10^-9) dan tidak terdeteksi</li>
+<li>Deteksi fitur SO2 pada 4,05 μm (NIRSpec G395H) serta 7,7 dan 8,5 μm (MIRI LRS) di WASP-39b menjadi bukti langsung pertama fotokimia aktif di eksoplanet</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kontras fluks bintik FGK C_s(λ) = 1 − F_spot(λ)/F_phot(λ) dan deviasi kedalaman ΔD_TLSE = D_true (ε(λ) − 1).</p>
+<p>Pita SO2: 4,05 μm (ν1+ν3), 7,7 μm (ν3 asimetris), 8,5 μm (ν1 simetris); fluks UV bintang F_UV(λ); fraksi mol SO2 ~ 1–10 ppm.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Gunakan variabilitas fotometrik jangka panjang bintang (misalnya dari TESS/Kepler) untuk membatasi nilai atas f_spot.</li>
-<li>Bandingkan ΔD_TLSE terhadap σ_D target JWST: bila ΔD_TLSE ≥ 1σ_D, koreksi TLSE wajib dimasukkan ke analisis.</li>
+<li>Bandingkan spektrum observasi di 4,05 μm dan 7,5–9,0 μm terhadap model termokimia tanpa fotokimia.</li>
+<li>Integrasikan jaringan reaksi fotokimia (misalnya kode VULCAN) dengan input fluks UV bintang induk.</li>
+<li>Gunakan kelimpahan SO2 terukur untuk memperketat estimasi metalisitas atmosfer (SO2 sangat peka terhadap Z ≈ 7–10× solar).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada bintang tipe-K aktif dengan f_spot = 0,03 dan Jupiter panas D_true = 1,5%, kontaminasi optik 1% terhadap D_true sudah menciptakan deviasi 150 ppm—jauh di atas derau foton instrumen modern. Latihan: Mengapa bintang tipe-G yang tampak sangat tenang di pita optik tetap perlu diperiksa variabilitas garis Ca II H & K?</p>
+<p>Contoh: Pada WASP-39b, JWST MIRI/LRS mendeteksi dua pita lebar SO2 di 7,7 μm dan 8,5 μm yang sesuai dengan metalisitas atmosfer sekitar 7,1–8,0 kali solar (Powell et al., 2024). Latihan 1: Mengapa fitur SO2 4,05 μm lebih lemah di atmosfer bersuhu sangat panas (&gt; 1.800 K) dibanding ~1.100 K? Latihan 2: Mengapa kelimpahan SO2 meningkat tajam seiring naiknya metalisitas atmosfer?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada dampak terhadap spektrum transmisi; dampak aktivitas bintang pada kecepatan radial sudah dibahas di Buku 19.</p>
+<p>Fokus pada spektroskopi fotokimia SO2; fotokimia kabut hidrokarbon kompleks dibahas pada Bab 8.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi studi kasus katai-M (subbab C) untuk populasi target JWST Bab 9.</p>
-<p><strong>Sumber:</strong> Rackham, B. V., Apai, D., & Giampapa, M. S. (2019), AJ, 157, 96.</p>
+<p>Meneruskan 7C dan terhubung langsung ke studi kasus menyeluruh WASP-39b pada Bab 15.</p>
+<p><strong>Sumber:</strong> Powell et al. (2024), Sulfur dioxide in the mid-infrared transmission spectrum of WASP-39b, Nature 626:979–983 (doi:10.1038/s41586-024-07040-9).</p>
 </details>
 <details>
-<summary><h3>E. Strategi Pemisahan Sinyal Bintang dan Planet pada Retrieval</h3></summary>
-<p><strong>Brief:</strong> Menyusun alur kerja terpadu untuk memutus degenerasi antara heterogenitas bintang dan fitur atmosfer planet.</p>
+<summary><h3>E. Hidrogen Sianida (HCN) dan Spesies Nitril sebagai Pelacak Rasio C/O Tinggi</h3></summary>
+<p><strong>Brief:</strong> Mengetahui peran spektral HCN dan C2H2 sebagai tanda kimia khas atmosfer kaya karbon (C/O &gt; 1).</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menerapkan pemodelan gabungan bintang-planet dan memanfaatkan pengamatan luar-transit sebagai kendala tambahan.</p>
+<p>Pembaca mampu mengenali fitur pita HCN (3,0; 14 μm) dan membedakan asal fotokimia dari keseimbangan C/O tinggi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pemanfaatan spektrum luar-transit beresolusi sedang/tinggi untuk mengestimasi suhu serta tutupan bintik bintang saat itu</li>
-<li>Pemisahan ciri spektral bintang (kemiringan optik dan pita TiO/H2O) dari fitur molekul planet yang berputar Doppler</li>
-<li>Parameterisasi simultan (f_spot, T_spot, f_fac, T_fac) di dalam kerangka retrieval Bayesian</li>
+<li>Pada atmosfer dominan H2 dengan C/O &gt; 0,8–1,0, kekurangan oksigen menyisakan atom karbon bebas yang bereaksi dengan nitrogen membentuk HCN</li>
+<li>HCN juga dapat dihasilkan oleh fotolisis CH4 dan NH3 di atmosfer atas meskipun C/O dekat solar</li>
+<li>Pita kuat HCN di 14 μm dan 3,0 μm (tumpang tindih dengan C2H2/H2O) memerlukan resolusi tinggi atau cakupan inframerah tengah untuk konfirmasi tegas</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Fungsi likelihood gabungan L_tot = L_transmisi(θ_planet, θ_bintang) × L_luar(θ_bintang).</p>
+<p>Pusat pita HCN: 3,02 μm (regangan C–H), 14,0 μm (tekuk ν2); C2H2 pada 3,04 μm dan 13,7 μm.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Masukkan θ_bintang = {f_spot, T_spot, f_fac, T_fac} sebagai parameter nuisance dengan prior realistis dari fotometri dan spektroskopi bintang.</li>
-<li>Bandingkan bukti Bayesian Δ ln Z antara model 'hanya bintang (TLSE saja)' melawan model 'bintang + atmosfer planet'.</li>
+<li>Periksa apakah model dengan C/O &gt; 0,9 lebih cocok dibanding model C/O = 0,55 di sekitar 3,0 μm dan 14 μm.</li>
+<li>Lakukan pemisahan garis tunggal pada HRCCS (R ≥ 25.000) untuk membedakan HCN dari H2O.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika data spektrum transmisi planet berbatu cocok dengan model 'bintang aktif saja' (tanpa atmosfer planet) pada Δ ln Z < 3 dibanding model 'bintang + atmosfer H2O', maka keberadaan atmosfer planet belum dapat diklaim secara sah. Latihan: Data observasi pendukung apakah yang dapat memperketat prior T_spot dan f_spot sebelum pengamatan transit dilakukan?</p>
+<p>Contoh: Pada atmosfer panas dengan T = 1.500 K dan P = 1 mbar, menaikkan C/O dari 0,55 menjadi 1,0 dapat meningkatkan kelimpahan HCN beberapa orde besaran dari ~10^-8 menjadi ~10^-4. Latihan 1: Bagaimana cara membedakan HCN yang berasal dari fotokimia permukaan atas vs rasio C/O bulk tinggi? Latihan 2: Molekul karbon apa selain HCN yang ikut melonjak saat C/O melampaui 1?</p>
 <h4>Batas Cakupan</h4>
-<p>Aspek teknis algoritma sampling nested Bayesian diulas mendalam di Bab 14B.</p>
+<p>Tidak membahas kimia prebiotik berbasis HCN di permukaan planet (domain Bidang 06/07).</p>
 <h4>Keterkaitan</h4>
-<p>Menutup evaluasi sumber gangguan fisis eksternal dan mengantar pembaca menuju reduksi data aktual di Bab 8.</p>
-<p><strong>Sumber:</strong> Rackham, B. V., Apai, D., & Giampapa, M. S. (2018), ApJ, 853, 122; Rackham, B. V., Apai, D., & Giampapa, M. S. (2019), AJ, 157, 96.</p>
+<p>Menutup kelompok molekul gas Bab 5–7 sebelum memasuki partikel padat/cair (awan dan haze) pada Bab 8.</p>
+<p><strong>Sumber:</strong> Moses et al. (2013), Chemical Diversity in the Atmospheres of Hot Jupiters, ApJ 763:25.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Reduksi Data dan Ekstraksi Spektrum Transmisi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan tahapan pemrosesan dari citra spektrofotometri deret waktu (time-series observations) hingga menjadi spektrum transmisi terkalibrasi beserta validasi silang antar-pipeline independen.</p>
+<summary><h2>Bab 8: Hamburan Rayleigh, Awan Kondensasi, dan Kabut Fotokimia (Haze)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkaji aerosol padat dan cair yang menjadi penghalang utama spektroskopi transit, membedakan hamburan Rayleigh, hamburan Mie, dek awan abu-abu, serta pelajaran penting dari GJ 1214b dan survei Sing dkk. (2016).</p>
 <details>
-<summary><h3>A. Dari Citra Spektrofotometri Time-Series ke Kurva Cahaya Putih</h3></summary>
-<p><strong>Brief:</strong> Menguraikan langkah awal kalibrasi detektor, penghapusan kosmik, dan ekstraksi spektrum 1D berurutan waktu.</p>
+<summary><h3>A. Hamburan Rayleigh dan Kemiringan Spektrum Optik</h3></summary>
+<p><strong>Brief:</strong> Menurunkan kemiringan biru pada spektrum transmisi ketika ukuran partikel jauh lebih kecil daripada panjang gelombang cahaya (parameter ukuran x ≪ 1).</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menyusun alur reduksi dasar untuk menghasilkan kurva cahaya terintegrasi panjang gelombang (white-light curve).</p>
+<p>Pembaca mampu menghitung kemiringan dR_p/d(ln λ) untuk hamburan Rayleigh murni dan mendeteksi keberadaan aerosol halus di optik.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Koreksi bias, dark current, flat-field, dan non-linearitas detektor CCD/HgCdTe</li>
-<li>Penapisan piksel rusak (bad pixels) dan sinar kosmik melalui interpolasi median/spasial</li>
-<li>Ekstraksi spektrum optimal (Horne) vs apertur kotak serta koreksi latar belakang langit</li>
-<li>Integrasi seluruh kanal panjang gelombang menjadi satu white-light curve ber-SNR tertinggi</li>
+<li>Hamburan Rayleigh memiliki penampang lintang σ_R ∝ λ^-4, sehingga atmosfer tampak jauh lebih besar di panjang gelombang biru/UV dibanding merah</li>
+<li>Dalam persamaan radius efektif analitik, kemiringan Rayleigh murni menghasilkan dR_p / d(ln λ) = −4 H</li>
+<li>Pada HD 189733b, kemiringan biru tajam dari 0,3–1,0 μm diinterpretasikan sebagai kabut partikel silikat halus atau efek kontaminasi bintik bintang</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Fluks kanal waktu f(λ_i, t_k) dalam elektron s^-1; jumlah foton total N_tot = ∑_i f(λ_i, t_k) Δt.</p>
+<p>Parameter ukuran Mie x = 2π a_p / λ; jari-jari butir a_p [m]; indeks kemiringan efektif α dengan dz/d(ln λ) = α H (α = −4 untuk Rayleigh).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Lakukan kalibrasi citra 2D → deteksi jejak spektral → ekstraksi 1D per bingkai waktu.</li>
-<li>Jumlahkan seluruh kanal bebas masalah tepi untuk membentuk kurva cahaya putih guna mengunci parameter geometri transit (T_0, a/R_*, b).</li>
+<li>Plot R_p(λ) terhadap ln λ pada rentang optik 0,3–0,9 μm bebas pita alkali kuat.</li>
+<li>Lakukan regresi linear untuk mendapatkan kemiringan S = dR_p / d(ln λ).</li>
+<li>Bandingkan nilai |S| terhadap 4 H_gas: jika |S| ≈ 4 H konsisten dengan Rayleigh; jika |S| ≫ 4 H curigai kontaminasi bintik bintang (Bab 13).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengamatan JWST MIRI/LRS WASP-39 b selama 7,94 jam (termasuk transit 2,8 jam) menghasilkan deret ratusan integrasi yang diekstrak menjadi spektrum 5–12 μm dan satu kurva putih. Latihan: Mengapa penentuan parameter orbit a/R_* dan T_0 lebih akurat memakai kurva cahaya putih daripada tiap kanal sempit terpisah?</p>
+<p>Contoh: Untuk HD 189733b (g = 21,4 m/s², T_eq ≈ 1.200 K, μ = 2,3 u), tinggi skala H = 201 km sehingga kemiringan Rayleigh teoretis adalah −4H ≈ −804 km per e-fold panjang gelombang. Penurunan radius dari λ = 0,4 μm ke λ = 0,8 μm adalah ΔR ≈ −804 × ln(2) ≈ −557 km. Latihan 1: Berapa nilai parameter ukuran x untuk butir debu berukuran a_p = 10 nm pada λ = 500 nm? Latihan 2: Mengapa kemiringan yang terlalu curam (misalnya α = −10) sulit dijelaskan oleh hamburan Rayleigh murni?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas desain elektronik detektor maupun kalibrasi optik internal spektrograf (ranah Buku 13).</p>
+<p>Terbatas pada rezim partikel kecil x ≪ 1; hamburan oleh partikel seukuran panjang gelombang dibahas di Subbab 8B.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi jembatan dari observasi mentah menuju pemodelan sistematika di subbab B.</p>
-<p><strong>Sumber:</strong> arXiv:2407.07965 (2024), Sulphur dioxide in the mid-infrared transmission spectrum of WASP-39b; Rustamkulov, Z. et al. (2023), Nature, 614, 659-663.</p>
+<p>Menerapkan langsung persamaan z(λ) dari Bab 2C ke masalah aerosol.</p>
+<p><strong>Sumber:</strong> Lecavelier des Etangs et al. (2008), Rayleigh Scattering in the Transit Spectrum of HD 189733b, A&amp;A 481:L83–L86.</p>
 </details>
 <details>
-<summary><h3>B. Pemodelan Sistematika Instrumen dan Derau Foton</h3></summary>
-<p><strong>Brief:</strong> Memisahkan sinyal fisis transit planet dari variasi instrumental seperti pergeseran posisi PSF dan ramp eksponensial.</p>
+<summary><h3>B. Hamburan Mie, Ukuran Partikel, dan Opasitas Dek Awan Abu-Abu</h3></summary>
+<p><strong>Brief:</strong> Memahami transisi dari hamburan Rayleigh ke hamburan Mie ketika ukuran butir aerosol sebanding atau lebih besar dari panjang gelombang.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengevaluasi model sistematika yang tepat serta mengukur seberapa dekat residu data terhadap batas derau foton.</p>
+<p>Pembaca mampu menghitung efisiensi hamburan Q_ext dan menjelaskan mengapa awan berbutir besar menghasilkan spektrum transmisi datar (gray deck).</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sumber sistematika umum: ramp penangkapan muatan (charge trapping), pergeseran sub-piksel, dan efek pernapasan termal</li>
-<li>Pendekatan parametrik (polinomial, eksponensial) vs non-parametrik (Gaussian Process)</li>
-<li>Uji rasio sebaran residu terhadap derau foton teoretis dan uji autokorelasi deret waktu (red noise)</li>
+<li>Saat ukuran butir a_p mendekati atau melebihi λ/(2π), opasitas menjadi relatif independen terhadap panjang gelombang (gray opacity)</li>
+<li>Dek awan padat memotong lintasan miring pada tekanan P_cloud sehingga fitur molekul di bawah ketinggian awan hilang total</li>
+<li>Di inframerah tengah (λ &gt; 5–10 μm), butir silikat sub-mikron kembali memasuki rezim Rayleigh dan menampilkan puncak serapan resonansi Si–O sekitar 8,5–10 μm</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Model kurva cahaya F(t) = F_0 × M_transit(t; θ_orb, R_p/R_*) × S(t; θ_sys), dengan S(t) fungsi sistematika dan β = σ_obs / σ_foton.</p>
+<p>Efisiensi ekstingsi Q_ext(x, n_r + i k_i), indeks bias kompleks m = n_r + i k_i, tekanan puncak awan P_cloud [bar].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Gunakan waktu sebelum dan sesudah transit (baseline) untuk memisahkan tren S(t) dari kedalaman transit.</li>
-<li>Periksa rasio β terhadap prediksi derau foton serta plot RMS vs ukuran bin waktu (Allan variance) guna mendeteksi derau merah.</li>
+<li>Hitung parameter ukuran x = 2π a_p / λ pada rentang optik hingga inframerah tengah.</li>
+<li>Jika x ≫ 1, modelkan awan sebagai lantai buram pada tekanan P_cloud (T = 0 untuk P &gt; P_cloud).</li>
+<li>Jika x ~ 1, terapkan teori Mie untuk mendapatkan puncak resonansi dan penurunan ekstingsi bertahap menuju inframerah jauh.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika sebaran residu luar-transit pada suatu kanal JWST mencapai 1,12× derau foton yang diprediksi, sistematika instrumental sudah tertangani dengan baik. Sebaliknya, nilai 2,5× menunjukkan adanya tren yang belum terjelaskan. Latihan: Mengapa membuang 30 menit pertama integrasi pada pengamatan inframerah sering kali memperkecil bias kurva cahaya?</p>
+<p>Contoh: Butir awan silikat enstatit (MgSiO3) berukuran a_p = 1 μm memiliki x = 2π(1)/0,5 ≈ 12,6 pada λ = 0,5 μm (abu-abu), x ≈ 1,3 pada 5 μm (transisi Mie), dan x ≈ 0,52 pada 12 μm (kembali menurun tajam dan menembus awan!). Latihan 1: Pada panjang gelombang berapa butir kabut berukuran a_p = 0,1 μm beralih dari rezim Mie ke rezim Rayleigh (x ≈ 0,5)? Latihan 2: Mengapa pita serapan Si–O di 9–10 μm berguna untuk mengidentifikasi komposisi kimia awan?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas teknik pencitraan diferensial untuk direct imaging (ranah Buku 20).</p>
+<p>Tidak menurunkan fungsi Bessel bola kompleks pada ekspansi deret Mie.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi prasyarat bagi ekstraksi kedalaman transit per kanal bebas bias di subbab D.</p>
-<p><strong>Sumber:</strong> Rustamkulov, Z. et al. (2023), Nature, 614, 659-663; Alderson, L. et al. (2023), Nature, 614, 664-669.</p>
+<p>Menjelaskan secara fisis mengapa spektrum GJ 1214b datar pada Bab 8D.</p>
+<p><strong>Sumber:</strong> Wakeford &amp; Sing (2015), Transmission spectral properties of clouds for hot Jupiter exoplanets, A&amp;A 573:A122.</p>
 </details>
 <details>
-<summary><h3>C. Parameter Penggelapan Tepi (Limb Darkening) per Kanal</h3></summary>
-<p><strong>Brief:</strong> Menganalisis pengaruh distribusi kecerahan cakram bintang terhadap bentuk melengkung dasar kurva transit.</p>
+<summary><h3>C. Kimia Kondensasi Awan dan Pembentukan Kabut Fotokimia</h3></summary>
+<p><strong>Brief:</strong> Membedakan dua mekanisme utama pembentuk aerosol eksoplanet: kondensasi termokimia di atmosfer dalam dan fotokimia UV di atmosfer atas.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memilih hukum penggelapan tepi (kuadratik atau empat-parameter) dan memahami kapan koefisiennya harus dibebaskan dalam pencocokan.</p>
+<p>Pembaca mampu memetakan spesies kondensat dominan berdasarkan temperatur ekuilibrium planet (dari es H2O hingga silikat dan besi).</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Alasan bintang tampak lebih redup di tepi (ekstremitas optik lebih dangkal/dingin) dibanding pusat cakram</li>
-<li>Hukum penggelapan tepi kuadratik vs non-linear 4-parameter berbasis model atmosfer bintang 3D</li>
-<li>Korelasi kuat antara parameter limb darkening, rasio R_p/R_*, dan parameter dampak b di panjang gelombang optik</li>
+<li>Pada planet dingin (T &lt; 300 K) terbentuk awan es H2O dan NH3; pada planet sedang (400–900 K) terbentuk KCl, ZnS, dan Na2S</li>
+<li>Pada Jupiter panas (T &gt; 1.200 K), kondensat refraktori seperti MgSiO3 (enstatit), Mg2SiO4 (forsterit), Fe, dan Al2O3 mendominasi dek awan</li>
+<li>Kabut fotokimia (tholins/soots) terbentuk akibat fotolisis CH4, CO, atau H2S oleh UV bintang di tekanan rendah (&lt; 1 mbar) dan turun secara gravitasi</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Profil intensitas I(μ)/I(1) = 1 − u_1(1 − μ) − u_2(1 − μ)^2 dengan μ = cos θ = √(1 − r^2/R_*^2).</p>
+<p>Temperatur kondensasi T_cond(P) [K], kecepatan pengendapan terminal v_term [m/s], waktu jatuh τ_fall ≈ H / v_term.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Ambil nilai prior (u_1, u_2) dari model atmosfer bintang (misalnya PHOENIX atau Stagger 3D) yang sesuai dengan T_eff, log g, dan [Fe/H] bintang.</li>
-<li>Pada presisi tinggi JWST di atas 1 μm, uji apakah membebaskan (u_1, u_2) atau memakai parameterisasi ulang Kipping memperbaiki χ^2.</li>
+<li>Bandingkan profil P–T planet dengan kurva tekanan uap jenuh setiap kondensat.</li>
+<li>Periksa apakah eddy mixing K_zz cukup kuat untuk menjaga partikel melayang (τ_mix &lt; τ_fall).</li>
+<li>Untuk planet T_eq &lt; 900 K dengan fluks UV bintang tinggi, evaluasi potensi produksi kabut hidrokarbon.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di pita optik 0,5 μm, penggelapan tepi bintang tipe-G sangat tajam sehingga kesalahan u_1 sebesar 0,1 dapat membiaskan R_p/R_* beberapa ratusan ppm. Pada 8 μm (MIRI), profil cakram jauh lebih datar sehingga korelasinya jauh mengecil. Latihan: Mengapa kurva transit inframerah tampak berbentuk lebih mirip 'kotak' daripada kurva optik?</p>
+<p>Contoh: Pada Jupiter panas dengan T_eq = 1.600 K, profil P–T memotong kurva kondensasi MgSiO3 sekitar 10–100 mbar sehingga awan silikat dapat menyelimuti terminator. Di bawah 800 K, awan MgSiO3 tenggelam sangat dalam (&gt; 100 bar) digantikan oleh Na2S/KCl di ketinggian menengah. Latihan 1: Urutkan kondensat berikut dari temperatur kondensasi tertinggi ke terendah: H2O, KCl, Mg2SiO4, Al2O3. Latihan 2: Mengapa planet dengan gravitasi permukaan rendah lebih mudah mempertahankan kabut di atmosfer atas?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada penanganan limb darkening dalam ekstraksi spektrum; penurunan fisika atmosfer bintang ada di rumpun Astrofisika Bintang.</p>
+<p>Detail mikrofisika nukleasi heterogen dan koagulasi butir berada di luar ruang lingkup pengantar spektroskopi ini.</p>
 <h4>Keterkaitan</h4>
-<p>Mengunci ketepatan bentuk kurva transit sebelum menghitung nilai kedalaman akhir pada subbab D.</p>
-<p><strong>Sumber:</strong> Ahrer, E.-M. et al. (2023), Nature, 614, 653-658; Feinstein, A. D. et al. (2023), Nature, 614, 670-675.</p>
+<p>Melengkapi pemahaman kondensasi Na2S/KCl pada Bab 5C.</p>
+<p><strong>Sumber:</strong> Gao et al. (2020), Aerosol composition of hot giant exoplanets dominated by silicates and hydrocarbon hazes, Nature Astronomy 4:951–956.</p>
 </details>
 <details>
-<summary><h3>D. Ekstraksi Spektrum Transmisi dan Propagasi Galat</h3></summary>
-<p><strong>Brief:</strong> Menghasilkan pasangan data (λ_j, Δλ_j, D_j, σ_Dj) akhir dengan penggabungan kanal yang memperhitungkan kovarians.</p>
+<summary><h3>D. Studi Kasus Spektrum Datar: GJ 1214b dan Kontinum Jernih-Berawan</h3></summary>
+<p><strong>Brief:</strong> Menelaah dua hasil monumental HST/Spitzer: spektrum datar GJ 1214b (Kreidberg dkk. 2014) dan survei 10 Jupiter panas (Sing dkk. 2016).</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menerapkan pembobotan kanal (binning) dan propagasi ketidakpastian penuh ke tahap retrieval.</p>
+<p>Pembaca mampu menjelaskan bukti empiris bahwa pelemahan pita H2O umumnya berasal dari penyembunyian awan/haze, bukan deplesi air primordial.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pencocokan kurva cahaya spektrofotometri setiap kanal λ_j dengan parameter orbit tetap dari white-light curve</li>
-<li>Uji trade-off antara resolusi spektral tinggi (bin sempit, SNR rendah) dan bin lebar (risiko menghaluskan fitur tajam)</li>
-<li>Risiko korelasi antar-kanal (covariant noise) akibat penghapusan mode sistematika bersama</li>
+<li>Pengamatan 15 transit GJ 1214b dengan HST/WFC3 menghasilkan spektrum datar sempurna yang menyingkirkan model bebas awan (H2O, CH4, CO2, N2) di atas 5σ</li>
+<li>Survei Sing dkk. (2016) terhadap 10 Jupiter panas pada 0,3–5 μm menunjukkan kontinum mulus dari atmosfer jernih (WASP-39b, WASP-17b) hingga sangat berkabut (HD 189733b, HAT-P-12b)</li>
+<li>Korelasi kuat antara indeks perbedaan radius optik-IR (ΔZ_UB−LM) dan amplitudo H2O (5,9σ) membuktikan bahwa awan/haze mengaburkan pita air</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Vektor kedalaman D = (R_p/R_*)^2(λ_j) dan matriks kovarians Σ_D dengan elemen diagonal σ_Dj^2 serta elemen luar-diagonal Cov(D_j, D_k).</p>
+<p>Indeks spektral ΔZ_UB−LM = [R_p(0,3–0,5 μm) − R_p(3,6–4,5 μm)] / H; signifikansi statistik σ.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bekukan T_0, a/R_*, dan i pada nilai terbaik white-light curve (atau masukkan sebagai prior Gaussian).</li>
-<li>Sertakan ketidakpastian hasil model sistematika pada MCMC/Nested Sampling sehingga galat σ_Dj tidak diremehkan.</li>
+<li>Ukur amplitudo fitur H2O 1,4 μm dalam satuan tinggi skala H.</li>
+<li>Hitung ΔZ_UB−LM untuk memisahkan efek hamburan aerosol optik dari kelimpahan air rendah.</li>
+<li>Bandingkan observasi terhadap kisi model jernih vs berawan dengan P_cloud bervariasi.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika dua kanal bertetangga sama-sama memakai satu koreksi pernapasan termal bersama, mengabaikan elemen luar-diagonal Σ_D akan membuat signifikansi fitur serapan tampak terlalu tinggi. Latihan: Hitung SNR per kanal apabila penggabungan 4 piksel identik menurunkan σ_D dari 120 ppm menjadi 60 ppm, sementara amplitudo fitur turun dari 300 ppm ke 260 ppm.</p>
+<p>Contoh: Pada GJ 1214b (T_eq ≈ 580 K), presisi kedalaman transit HST mencapai ~30–40 ppm per saluran spektral, namun variasi yang teramati tetap datar; pengamatan lanjutan JWST MIRI LRS (5–12 μm) baru akhirnya mengonfirmasi kabut fotokimia tinggi dan metalisitas sangat tinggi. Latihan 1: Mengapa spektrum datar pada HST WFC3 (1,1–1,7 μm) tetap menyisakan dua solusi (awan tinggi vs μ besar)? Latihan 2: Mengapa planet dengan H2O lemah tetap memperlihatkan penurunan radius dari optik ke IR?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas pembuatan citra 2D spektroskopi bintang.</p>
+<p>Terbatas pada diagnosis aerosol lewat transmisi; komplementaritas emisi sekunder dibahas di Bab 9.</p>
 <h4>Keterkaitan</h4>
-<p>Menghasilkan produk data akhir yang menjadi masukan utama pemodelan retrieval di Bab 14.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggabungkan spektrum dari dua instrumen berbeda (misalnya NIRSpec dan MIRI) dengan menerapkan offset bebas sewenang-wenang tanpa mencatat ketidakpastian offset tersebut.</p>
-<p><strong>Sumber:</strong> Alderson, L. et al. (2023), Nature, 614, 664-669; arXiv:2407.07965 (2024).</p>
+<p>Membangun alasan kuat mengapa panjang gelombang lebih panjang (JWST MIRI) mutlak diperlukan untuk menembus kabut.</p>
+<p><strong>Sumber:</strong> Kreidberg et al. (2014), Clouds in the atmosphere of the super-Earth exoplanet GJ 1214b, Nature 505:69–72; Sing et al. (2016), Nature 529:59–62 (doi:10.1038/nature16068).</p>
 </details>
 <details>
-<summary><h3>E. Validasi Silang Multi-Pipeline Reduksi Independen</h3></summary>
-<p><strong>Brief:</strong> Menetapkan standar keandalan hasil spektroskopi melalui perbandingan minimal dua hingga tiga pipeline reduksi independen.</p>
+<summary><h3>E. Strategi Menembus Awan dan Kabut dalam Pengamatan</h3></summary>
+<p><strong>Brief:</strong> Menyusun strategi pengamatan multipanjang gelombang dan multimode untuk tetap membatasi komposisi planet yang tertutup awan.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mendiagnosis apakah suatu fitur spektral bersifat nyata secara astrofisika atau merupakan artefak perangkat lunak.</p>
+<p>Pembaca mampu memilih strategi observasi terbaik (IR tengah, emisi sekunder, atau HRCCS) ketika spektrum transmisi optik/NIR datar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Contoh pipeline komunitas terbuka JWST: Eureka!, Tiberius, FIREFLy, dan TransitSpectroscopy</li>
-<li>Sumber perbedaan antar-pipeline: metode ekstraksi spektrum, penapisan outlier, dan parameterisasi sistematika</li>
-<li>Kriteria konsistensi: kesesuaian nilai D(λ) antar-pipeline di dalam rentang 1–2σ pada seluruh pita fitur utama</li>
+<li>Pada geometri gerhana sekunder (nadir), lintasan optik vertikal jauh lebih pendek daripada lintasan miring transit (~1/30 kalinya), sehingga lebih mudah menembus awan tipis</li>
+<li>Pada panjang gelombang inframerah tengah (5–12 μm), opasitas hamburan partikel kecil menurun tajam sementara pita molekular fundamental (SO2, CO2, H2O, CH4) tetap sangat kuat</li>
+<li>Spektroskopi resolusi tinggi (HRCCS) menyampling inti garis molekular di atas dek awan pada tekanan milibar atau mikrobar</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Statistik deviasi normal antar-pipeline z_j = [D_A(λ_j) − D_B(λ_j)] / √(σ_A,j^2 + σ_B,j^2).</p>
+<p>Rasio kedalaman optik vertikal terhadap miring τ_v / τ_s = √(H / (2π R_p)); kontras inti-ke-dek awan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bandingkan spektrum reduksi dari minimal dua pipeline independen pada kisi panjang gelombang seragam.</li>
-<li>Tandai kanal dengan |z_j| > 2 sebagai zona sensitif terhadap asumsi reduksi dan laporkan secara transparan dalam publikasi.</li>
+<li>Periksa apakah dek awan bersifat tipis/bercelah (patchy clouds) dengan menganalisis bentuk sayap pita 4,3 μm.</li>
+<li>Alihkan strategi ke gerhana sekunder MIRI atau korelasi silang darat jika amplitudo transmisi &lt; 2σ.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada studi WASP-39 b MIRI/LRS, tiga pipeline independen (termasuk Eureka!) sepakat mendeteksi pita SO2 pada 7,7 dan 8,5 μm dalam batas 1σ, tetapi menandai penurunan tiba-tiba di atas 10 μm sebagai fitur yang masih belum pasti secara astrofisika. Latihan: Mengapa fitur CO2 4,3 μm WASP-39 b dianggap luar biasa kokoh di komunitas?</p>
+<p>Contoh: Pada planet berkabut dengan τ_s = 3 di transit pada λ = 1,4 μm, kedalaman optik vertikal di geometri emisi hanyalah τ_v ≈ 3 / 30 = 0,10 (transparan!), sehingga radiasi termal dari lapisan dalam tetap dapat lolos. Latihan 1: Berapa faktor pengurangan kedalaman optik awan saat berpindah dari transit ke emisi pada Bumi (R_p = 6.371 km, H = 8,5 km)? Latihan 2: Mengapa kombinasi transit + emisi sangat ampuh untuk menguji komposisi GJ 1214b?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas instalasi maupun sintaks baris perintah masing-masing perangkat lunak reduksi.</p>
+<p>Tidak membahas teknik instrumen korongraf/starshade (dibahas di Bab 17).</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi alur kerja reduksi Bab 8 dan mempersiapkan pembaca untuk audit data JWST di Bab 9 dan Bab 18B.</p>
-<p><strong>Sumber:</strong> arXiv:2407.07965 (2024); JWST Transiting Exoplanet Community ERS Team (2023), Nature, 614, 649-652.</p>
+<p>Menjadi motivasi langsung bagi pembahasan emisi sekunder pada Bab 9.</p>
+<p><strong>Sumber:</strong> Fortney et al. (2013), A Framework for Characterizing the Atmospheres of Low-Mass Low-Density Transiting Planets, ApJ 775:80.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Spektroskopi Transmisi dengan JWST</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas lompatan kapabilitas teleskop luar angkasa JWST untuk karakterisasi atmosfer eksoplanet, mencakup mode instrumen, desain pengamatan, hasil tonggak WASP-39 b dan K2-18 b, serta batas presisi dan saturasi detektor.</p>
+<summary><h2>Bab 9: Spektroskopi Emisi Termal dan Gerhana Sekunder</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkaji bagaimana pemisahan cahaya sisi siang planet tepat sebelum dan sesudah gerhana sekunder mengukur temperatur kecerahan, mendeteksi inversi termal, serta membatasi ketebalan atmosfer planet berbatu.</p>
 <details>
-<summary><h3>A. Cakupan Panjang Gelombang dan Mode Instrumen JWST</h3></summary>
-<p><strong>Brief:</strong> Memetakan empat instrumen utama JWST beserta rentang spektral dan resolusinya untuk pengamatan deret waktu.</p>
+<summary><h3>A. Geometri Gerhana Sekunder dan Rasio Fluks Planet-Bintang</h3></summary>
+<p><strong>Brief:</strong> Menghitung kedalaman gerhana sekunder δ_sec(λ) sebagai fungsi temperatur kecerahan sisi siang planet dan spektrum bintang.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memilih kombinasi instrumen JWST paling optimal untuk mendeteksi molekul sasaran dari 0,6 hingga 12 μm.</p>
+<p>Pembaca mampu menurunkan dan memakai rumus kedalaman gerhana sekunder benda hitam untuk memprediksi sinyal inframerah.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>NIRISS/SOSS: 0,6–2,8 μm (R ~ 700), unggul untuk H2O, K, dan kemiringan kabut optik-NIR</li>
-<li>NIRSpec/PRISM: 0,6–5,3 μm (R ~ 100), mencakup H2O, CO2, CO, CH4, dan SO2 dalam satu transit tunggal (rawan saturasi bintang terang)</li>
-<li>NIRSpec/G395H: 2,87–5,14 μm (R ~ 2.700), resolusi tinggi untuk bintang terang dan pemisahan tajam CO2, CO, SO2, CH4</li>
-<li>NIRCam (2,4–5,0 μm) dan MIRI/LRS (5–12 μm) untuk mid-IR bebas saturasi dan spesies seperti SO2, NH3, dan awan silikat</li>
+<li>Saat gerhana sekunder (fase φ = 0,5), planet menghilang di belakang bintang sehingga penurunan fluks sistem secara langsung mengukur radiasi termal sisi siang planet</li>
+<li>Pada pendekatan benda hitam, kedalaman gerhana sekunder sebanding dengan rasio fluks Planck planet terhadap bintang dikali (R_p/R_*)²</li>
+<li>Di batas Rayleigh-Jeans (inframerah panjang), δ_sec(λ) mendekati (R_p/R_*)² (T_day / T_*), tidak bergantung pada panjang gelombang</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kapasitas cakupan spektral instrumen ditentukan oleh (λ_min, λ_max, R = λ/Δλ, J_sat/K_sat).</p>
+<p>Kedalaman gerhana sekunder δ_sec(λ) = F_p(λ) / (F_*(λ) + F_p(λ)) ≈ (B_λ(T_day) / B_λ(T_*)) (R_p / R_*)²; temperatur kecerahan T_b(λ) [K].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Periksa magnitudo pita J/K bintang terhadap batas saturasi masing-masing mode sebelum memilih PRISM vs G395H.</li>
-<li>Pasangkan instrumen NIR (0,6–5 μm) dengan MIRI/LRS (5–12 μm) untuk memecah degenerasi awan dan kelimpahan.</li>
+<li>Hitung fluks bintang F_*(λ) dari model atmosfer bintang (misalnya PHOENIX/Kurucz), bukan hanya benda hitam bila terdapat pita CO bintang.</li>
+<li>Substitusi B_λ(T) = (2hc²/λ^5) / (exp(hc/(λ k_B T)) − 1).</li>
+<li>Inversikan δ_sec(λ) terukur pada tiap saluran untuk memperoleh spektrum temperatur kecerahan T_b(λ).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk bintang tipe-G terang (J = 7), NIRSpec/PRISM langsung saturasi di atas ~1 μm sehingga NIRSpec/G395H dan NIRCam/F322W2 dipilih sebagai gantinya. Bagi WASP-39 b (J ≈ 10,7), keempat instrumen dapat digunakan secara komplementer. Latihan: Instrumen JWST mana yang paling cocok untuk memantau pita SO2 8,5 μm sekaligus H2O 6,3 μm?</p>
+<p>Contoh: Untuk TRAPPIST-1b (R_p/R_* = 0,085, T_* = 2.566 K) pada λ = 15 μm (JWST MIRI F1500W), asumsi batuan telanjang tanpa redistribusi memberi T_day ≈ 503 K. Rasio Planck B_15(503)/B_15(2566) ≈ 0,12, sehingga δ_sec ≈ 0,12 × (0,085)² ≈ 867 ppm (terukur oleh Greene et al. 2023 sebesar 861 ± 99 ppm!). Latihan 1: Hitung δ_sec jika planet memiliki atmosfer tebal yang mendistribusikan panas sehingga T_day = 390 K. Latihan 2: Mengapa gerhana sekunder jauh lebih lemah pada λ = 1 μm dibanding λ = 15 μm untuk planet bersuhu 500 K?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas arsitektur optik cermin primer berilium 6,5 m maupun kontrol termal L2 secara rekayasa.</p>
+<p>Mengabaikan kontribusi cahaya pantul optik yang umumnya jauh lebih kecil dari emisi termal di λ &gt; 3 μm.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi panduan pemilihan instrumen lanjutan setelah metrik TSM/ESM pada Bab 1F.</p>
-<p><strong>Sumber:</strong> Greene, T. P. et al. (2016), ApJ, 817, 17; Feinstein, A. D. et al. (2023), Nature, 614, 670-675.</p>
+<p>Melengkapi perbandingan mode di Bab 1B dan terhubung langsung ke kasus TRAPPIST-1b/c pada Bab 15.</p>
+<p><strong>Sumber:</strong> Greene et al. (2023), Thermal emission from the Earth-sized exoplanet TRAPPIST-1 b using JWST, Nature 618:39–42.</p>
 </details>
 <details>
-<summary><h3>B. Desain Strategi Pengamatan Transmisi Ruang Angkasa</h3></summary>
-<p><strong>Brief:</strong> Merencanakan durasi baseline, jumlah grup per integrasi, dan estimasi jumlah transit agar mencapai SNR sasaran.</p>
+<summary><h3>B. Fungsi Kontribusi dan Sensitivitas Tekanan terhadap Profil P–T</h3></summary>
+<p><strong>Brief:</strong> Memahami bagaimana panjang gelombang berbeda menyampling kedalaman tekanan berbeda pada spektrum emisi termal.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menyusun spesifikasi rencana pengamatan waktu-nyata (observation budget) untuk satu target transit.</p>
+<p>Pembaca mampu menafsirkan mengapa fitur molekul tampak sebagai cekungan (serapan) atau puncak (emisi) berdasarkan tanda dT/dP.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Penetapan baseline pra-transit dan pasca-transit minimal setara 1–1,5× durasi transit T_14</li>
-<li>Pemilihan jumlah grup (groups per integration) untuk memaksimalkan efisiensi tanpa menyentuh batas saturasi piksel</li>
-<li>Estimasi peningkatan SNR secara √N_transit dan kendala jadwal orbit</li>
+<li>Radiasi yang keluar dari atmosfer berasal dari lapisan sekitar kedalaman optik vertikal τ_v ≈ 2/3 (puncak fungsi kontribusi)</li>
+<li>Di pusat pita molekul yang sangat opak, radiasi muncul dari lapisan atas bertekanan rendah; di jendela kontinum, radiasi lolos dari lapisan dalam bertekanan tinggi</li>
+<li>Oleh sebab itu, jika suhu menurun terhadap ketinggian, pusat pita tampak lebih dingin (serapan); jika terjadi inversi termal, pusat pita tampak lebih panas (emisi)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Durasi pengamatan total T_obs = T_pre + T_14 + T_post + T_settle; SNR_N = SNR_1 × √N_transit.</p>
+<p>Fungsi kontribusi CF(P, λ) = B_λ(T(P)) · d(e^−τ_v)/d(ln P); kedalaman optik vertikal τ_v(λ, P).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung waktu integrasi maksimal sebelum saturasi sumur elektron (full-well capacity) tercapai.</li>
-<li>Gunakan simulator resmi (seperti PandExo) untuk memproyeksikan σ_D(λ) terhadap amplitudo fitur model target.</li>
+<li>Hitung τ_v(λ, P) dari atas atmosfer ke bawah.</li>
+<li>Tentukan puncak kurva CF(P, λ) untuk memetakan tekanan efektif P_eff(λ).</li>
+<li>Bandingkan T_b(λ_pita) terhadap T_b(λ_kontinum): selisih positif menunjukkan inversi termal.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk sebuah planet dengan T_14 = 2,8 jam, alokasi pengamatan JWST yang baik mencakup minimal 1,5 jam pra-transit, 2,8 jam transit, 1,5 jam pasca-transit, plus margin waktu penguncian instrumen (~2 jam), menghasilkan total ~7,8 jam. Latihan: Berapa kali transit yang dibutuhkan untuk meningkatkan SNR dari 2,5σ menjadi 5,0σ bila derau bersifat murni foton?</p>
+<p>Contoh: Pada Jupiter panas dengan T(1 bar) = 1.600 K dan T(1 mbar) = 1.100 K (non-inverted), jendela 3,8 μm melihat ~1 bar (T_b ≈ 1.600 K) sedangkan pita CO2 4,3 μm melihat ~1 mbar (T_b ≈ 1.100 K), menciptakan cekungan serapan dalam. Latihan 1: Bagaimana bentuk fitur CO2 4,3 μm berubah jika lapisan stratosfer di 1 mbar memanas hingga 2.200 K? Latihan 2: Mengapa spektrum emisi murni atmosfer isotermal menyerupai kurva benda hitam datar tanpa fitur molekular?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas prosedur pengajuan proposal waktu teleskop (GO/DDT) secara administratif.</p>
+<p>Terbatas pada pengamatan sisi siang disk-integrated; variasi longitudinal dibahas pada Bab 10.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan teori desain sinyal dengan hasil reduksi praktis Bab 8.</p>
-<p><strong>Sumber:</strong> Greene, T. P. et al. (2016), ApJ, 817, 17; arXiv:2407.07965 (2024).</p>
+<p>Menerapkan struktur profil P–T dari Bab 3C secara langsung ke diagnostik spektrum emisi.</p>
+<p><strong>Sumber:</strong> Line et al. (2016), No Thermal Inversion and a Solar Water Abundance for the Hot Jupiter HD 209458b, AJ 152:203.</p>
 </details>
 <details>
-<summary><h3>C. Hasil Studi Awal WASP-39 b: Dari 0,6 hingga 12 μm</h3></summary>
-<p><strong>Brief:</strong> Menelaah satu-satunya benchmark spektrum transmisi eksoplanet terlengkap dari program JWST Early Release Science.</p>
+<summary><h3>C. Spektroskopi Emisi sebagai Uji Atmosfer Planet Berbatu</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa pengamatan fotometri/spektroskopi emisi inframerah tengah menjadi cara tercepat menguji keberadaan atmosfer pada planet terestrial katai M.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu merangkum daftar spesies terdeteksi di WASP-39 b beserta implikasi kimia dan metalitasnya.</p>
+<p>Pembaca mampu menggunakan temperatur kecerahan 15 μm untuk memisahkan permukaan batuan telanjang dari atmosfer kaya CO2.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Deteksi CO2 pada 4,3 μm, H2O pada banyak pita, Na dan K optik, CO pada 4,7 μm, serta SO2 fotokimia pada 4,05; 7,7; dan 8,5 μm</li>
-<li>Estimasi metalitas super-surya (~7–10× Matahari) dan rasio C/O sub-surya</li>
-<li>Konsistensi luar biasa antar empat mode instrumen (NIRISS, NIRCam, NIRSpec PRISM & G395H, MIRI/LRS)</li>
+<li>Atmosfer tebal mendistribusikan panas dari sisi siang ke sisi malam sehingga menurunkan T_day terukur di bawah temperatur permukaan tanpa atmosfer</li>
+<li>Selain itu, pita tekuk CO2 di 15 μm menyerap radiasi hangat permukaan dan memancarkan kembali dari lapisan atas yang lebih dingin, makin menurunkan fluks 15 μm</li>
+<li>Pengamatan MIRI F1500W terhadap TRAPPIST-1b dan TRAPPIST-1c berhasil menyingkirkan atmosfer tebal kaya CO2 dalam waktu hanya beberapa gerhana sekunder</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Metalitas terinferensi [M/H] ≈ +0,85 hingga +1,0 dex (≈7–10× Z_Sun) pada suhu kesetimbangan ~1.100 K.</p>
+<p>Fluks emisi F_15μm, albedo permukaan basaltik vs granit (A_g ≈ 0,05–0,2), tekanan CO2 ambang P_CO2 [bar].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Cocokkan spektrum gabungan 0,6–12 μm terhadap kisi model kesetimbangan termokimia serta model fotokimia.</li>
-<li>Periksa residu di sekitar 4,05 μm dan 7,7–8,5 μm sebelum dan sesudah menyertakan jaringan reaksi fotokimia sulfur.</li>
+<li>Bandingkan nilai δ_sec terukur pada 15 μm terhadap prediksi permukaan batuan gelap tanpa redistribusi.</li>
+<li>Periksa apakah model atmosfer tebal CO2 (1–10 bar) dapat ditolak pada signifikansi ≥ 3σ.</li>
+<li>Evaluasi degenerasi antara atmosfer tipis (&lt; 0,1 bar) rendah CO2 vs permukaan batuan bereflektansi lebih tinggi.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengamatan gabungan JWST membuktikan bahwa SO2 pada WASP-39 b tidak dapat diproduksi oleh kimia kesetimbangan, melainkan akibat fotolisis H2O dan H2S oleh cahaya UV bintang induk. Latihan: Mengapa fitur H2O, CO2, dan SO2 pada WASP-39 b bersama-sama memberi kendala metalitas yang jauh lebih sempit dibanding satu pita H2O saja?</p>
+<p>Contoh: Pada TRAPPIST-1c, Zieba dkk. (2023) mengukur δ_sec(15 μm) = 421 ± 94 ppm (T_b ≈ 380 K), lebih rendah dari permukaan batuan gelap murni tetapi cukup tinggi untuk menyingkirkan atmosfer Venus-analoga kaya CO2 di atas ~10 bar (model atmosfer 10 bar CO2 memberi hanya ~250 ppm). Latihan 1: Mengapa ketidakhadiran atmosfer tebal CO2 pada TRAPPIST-1c tidak otomatis berarti planet itu sepenuhnya tanpa atmosfer? Latihan 2: Bandingkan jumlah waktu teleskop yang dibutuhkan untuk mengukur emisi 15 μm dibanding transmisi 4,3 μm pada planet berbatu.</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada temuan spektroskopik WASP-39 b; diskusi asal migrasi planet diteruskan ke Buku 23.</p>
+<p>Pembahasan mendalam mengenai kondisi layak huni dan potensi biosignature TRAPPIST-1 dibahas pada Bab 15–16.</p>
 <h4>Keterkaitan</h4>
-<p>Merangkum seluruh konsep molekul Bab 5 ke dalam satu studi kasus observasi terpadu.</p>
-<p><strong>Sumber:</strong> JWST ERS Team (2023), Nature, 614, 649-652; Rustamkulov, Z. et al. (2023), Nature, 614, 659-663; Tsai, S.-M. et al. (2023), Nature, 617, 483-487; arXiv:2407.07965 (2024).</p>
+<p>Menghubungkan keseimbangan energi Bab 3B ke penemuan JWST TRAPPIST-1 pada Bab 15.</p>
+<p><strong>Sumber:</strong> Zieba et al. (2023), No thick carbon dioxide atmosphere on the rocky exoplanet TRAPPIST-1 c, Nature 620:746–749 (arXiv:2306.10150).</p>
 </details>
 <details>
-<summary><h3>D. Studi Sub-Neptunus Sedang: K2-18 b (CH4 dan CO2)</h3></summary>
-<p><strong>Brief:</strong> Menganalisis implikasi spektroskopi transmisi JWST pada sub-Neptunus berzona layak huni K2-18 b.</p>
+<summary><h3>D. Albedo Geometris dan Kontaminasi Cahaya Pantul pada Gerhana Sekunder Optik</h3></summary>
+<p><strong>Brief:</strong> Memisahkan radiasi termal dari cahaya bintang yang dipantulkan pada panjang gelombang optik hingga inframerah dekat (0,4–1,5 μm).</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membedakan temuan kokoh (CH4 dan CO2) dari interpretasi hipotetis yang masih diperdebatkan (lautan Hycean atau DMS).</p>
+<p>Pembaca mampu menghitung batas atas albedo geometris A_g dari pengamatan gerhana sekunder optik (Kepler/TESS/CHEOPS).</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Deteksi tegas metana (CH4) dan karbon dioksida (CO2) pada spektrum transmisi NIRISS/NIRSpec K2-18 b (Madhusudhan et al. 2023)</li>
-<li>Tidak terdeteksinya NH3 sebagai petunjuk potensial pelarutan atau kimia suhu dalam</li>
-<li>Pentingnya kehati-hatian metodologis saat menguji klaim spesies jejak lemah (DMS) pada batas derau</li>
+<li>Pada λ &lt; 1 μm untuk planet dengan T_eq &lt; 1.500 K, emisi termal sangat kecil sehingga kedalaman gerhana sekunder didominasi oleh cahaya pantul</li>
+<li>Pengukuran gerhana sekunder Jupiter panas umumnya mengungkap albedo geometris sangat rendah (A_g &lt; 0,1) akibat serapan atom alkali dan tiadanya awan reflektif di sisi siang</li>
+<li>Pada planet dingin berawan atau ber-silikat reflektif (misalnya Kepler-7b), A_g dapat mencapai 0,3–0,5</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>K2-18 b: planet sub-Neptunus dengan atmosfer kaya H2 (μ kecil) sehingga tinggi skala cukup besar untuk spektroskopi transmisi JWST.</p>
+<p>Albedo geometris A_g, kontribusi pantul δ_ref = A_g (R_p / a)²; kontribusi total δ_sec = δ_therm + δ_ref.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Periksa konsistensi rasio CH4/CO2/CO/NH3 terhadap berbagai model struktur interior (dunia Hycean, mini-Neptunus atmosfer dalam panas).</li>
-<li>Lakukan uji perbandingan bukti Bayesian Δ ln Z sebelum memasukkan spesies jejak pada spektrum ber-SNR rendah.</li>
+<li>Hitung prediksi δ_therm pada bandpass instrumen menggunakan T_day yang terukur di IR.</li>
+<li>Kurangkan δ_therm dari δ_sec terukur untuk mengisolasi δ_ref.</li>
+<li>Selesaikan A_g = δ_ref · (a / R_p)².</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Madhusudhan et al. (2023) melaporkan keberadaan CH4 dan CO2 pada K2-18 b dengan tidak adanya NH3 yang menonjol, namun berbagai studi lanjutan menekankan perlunya data tambahan sebelum memastikan ada tidaknya spesies jejak organik. Latihan: Mengapa ketiadaan NH3 saja belum cukup menjadi bukti mutlak adanya lautan air cair global di bawah atmosfer H2?</p>
+<p>Contoh: Untuk Jupiter panas dengan R_p = 1,3 R_J (9,3×10^7 m) pada a = 0,04 AU (5,98×10^9 m), rasio (R_p/a)² = 2,42 × 10^-4. Jika A_g = 0,10, maka δ_ref ≈ 24 ppm. Latihan 1: Berapa nilai A_g jika gerhana sekunder Kepler pada 0,6 μm mencatat δ_sec = 73 ppm dan kontribusi termal diabaikan? Latihan 2: Mengapa planet seperti WASP-12b memiliki A_g ekstrem rendah (&lt; 0,06)?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada batas bukti spektroskopi; diskusi kelayakan biologis dan debat DMS diulas lebih tajam pada Bab 16D.</p>
+<p>Ketergantungan sudut fase fungsi Φ(α) dikaji lebih lanjut pada Bab 10 dan Bab 17.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan teori atmosfer H2/He sub-Neptunus Bab 2E dengan uji klaim biosignature Bab 16.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. et al. (2023), ApJL, 956, L13 (sebagaimana dirujuk dalam literatur K2-18 b 2023–2025).</p>
+<p>Menjadi jembatan dari emisi termal ke spektroskopi cahaya pantul pada Bab 17.</p>
+<p><strong>Sumber:</strong> Heng &amp; Demory (2013), Understanding Trends Associated with Clouds in Irradiated Exoplanets, ApJ 777:100.</p>
 </details>
 <details>
-<summary><h3>E. Batas Presisi, Saturasi Detektor, dan Perbandingan HST/Spitzer</h3></summary>
-<p><strong>Brief:</strong> Menilai lantai derau sistematis (noise floor) yang membatasi penggabungan puluhan transit JWST.</p>
+<summary><h3>E. Koreksi Waktu Gerhana dan Efek Eksentrisitas Orbit</h3></summary>
+<p><strong>Brief:</strong> Mengenali pergeseran waktu pusat gerhana sekunder Δt_sec akibat orbit eksentrik dan waktu tempuh cahaya (Rømer delay).</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membandingkan kinerja fotometrik HST/Spitzer terhadap JWST dan menghitung batas deteksi realistis.</p>
+<p>Pembaca mampu menghitung prediksi waktu gerhana sekunder agar tidak meleset dalam penjadwalan pengamatan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Perbandingan cakupan spektral dan stabilitas termal: HST (0,3–1,7 μm, terputus gerhana Bumi), Spitzer (fotometri 3,6/4,5 μm), JWST (0,6–12+ μm kontinu di L2)</li>
-<li>Konsep lantai derau sistematis (noise floor) sekitar 10–30 ppm pada pengamatan JWST</li>
-<li>Batasan praktis pengamatan planet berbatu kecil di sekitar katai-M akibat derau bintang dan lantai derau instrumen</li>
+<li>Pada orbit lingkaran sempurna, gerhana sekunder terjadi tepat setengah periode (φ = 0,5) setelah transit primer</li>
+<li>Jika orbit memiliki eksentrisitas e &gt; 0, waktu gerhana sekunder bergeser proporsional terhadap e cos ω</li>
+<li>Di luar itu, terdapat jeda tempuh cahaya melintasi diameter orbit Δt_light = 2a / c (sekitar 30–60 detik untuk Jupiter panas)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Ketidakpastian efektif gabungan σ_eff = √(σ_foton^2 / N + σ_floor^2).</p>
+<p>Pergeseran fase Δφ ≈ (2/π) e cos ω; jeda waktu tempuh cahaya Δt_light = (2a / c) (1 − e²)/(1 − e sin ω).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung jumlah transit maksimum efektif ketika σ_foton / √N mendekati σ_floor.</li>
-<li>Ingat bahwa menambah transit melebihi titik jenuh tersebut tidak lagi menurunkan galat secara signifikan.</li>
+<li>Ambil nilai e dan ω dari solusi RV (Buku 19) atau gerhana sekunder sebelumnya.</li>
+<li>Hitung waktu tengah gerhana prediksi t_sec = t_0 + P (0,5 + (2/π) e cos ω) + 2a/c.</li>
+<li>Periksa apakah selisih t_sec terukur membatasi e cos ω lebih tajam daripada RV.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Apabila σ_foton = 60 ppm per transit dan σ_floor = 20 ppm, maka 1 transit memberi σ_eff = 63,2 ppm, 4 transit memberi 36,1 ppm, 9 transit memberi 28,3 ppm, tetapi 100 transit pun tetap tertahan di ~20,9 ppm. Latihan: Mengapa target planet berbatu dengan sinyal CO2 25 ppm akan sangat menantang bahkan untuk teleskop sekelas JWST?</p>
+<p>Contoh: Untuk Jupiter panas dengan P = 3,5 hari, a = 0,045 AU (6,73×10^9 m), e cos ω = 0,01, pergeseran fase adalah Δφ ≈ 0,00637 (setara ≈ 32 menit!), sedangkan jeda Rømer 2a/c ≈ 44,9 detik. Latihan 1: Berapa nilai batas atas |e cos ω| jika gerhana sekunder terdeteksi tepat pada φ = 0,5000 ± 0,0002? Latihan 2: Mengapa pada planet eksentrik pemanasan sisi siang berubah sepanjang orbit sehingga profil P–T menjadi bergantung waktu?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas proyeksi anggaran maupun jadwal peluncuran misi masa depan.</p>
+<p>Tidak menurunkan persamaan Kepler umum (cakupan Mekanika Klasik dan Buku 19).</p>
 <h4>Keterkaitan</h4>
-<p>Menutup pembahasan transmisi ruang angkasa dan mengantar pembaca menuju spektroskopi emisi termal Bab 10.</p>
-<h4>Kesalahan umum</h4>
-<p>Memproyeksikan SNR 100 transit dengan rumus √N murni tanpa memasukkan lantai derau sistematis instrumen maupun variabilitas bintang.</p>
-<p><strong>Sumber:</strong> Greene, T. P. et al. (2016), ApJ, 817, 17; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Menutup analisis gerhana sekunder Bab 9 sebelum memasuki pemetaan seluruh orbit pada Bab 10.</p>
+<p><strong>Sumber:</strong> Charbonneau et al. (2005), Detection of Thermal Emission from an Extrasolar Planet, ApJ 626:523–529.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Spektroskopi Emisi Termal dan Gerhana Sekunder</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengalihkan fokus dari terminator ke sisi siang planet menggunakan okultasi sekunder, mencakup kontras fluks F_p/F_*, suhu kecerahan, inversi termal (stratosfer), penyerap optik TiO/VO dan H-minus, serta sinergi emisi-transmisi.</p>
+<summary><h2>Bab 10: Kurva Fase Spektroskopi dan Sirkulasi Atmosfer 3D</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana pengamatan kontinu sepanjang satu periode orbit penuh memetakan distribusi temperatur, angin superrotasi ekuatorial, dan tutupan awan sisi malam secara tiga dimensi.</p>
 <details>
-<summary><h3>A. Geometri Okultasi dan Kontras Fluks Planet-Bintang</h3></summary>
-<p><strong>Brief:</strong> Menurunkan hubungan antara kedalaman gerhana sekunder dengan suhu radiatif sisi siang planet.</p>
+<summary><h3>A. Kurva Fase Termal: Amplitudo Siang-Malam dan Pergeseran Titik Panas</h3></summary>
+<p><strong>Brief:</strong> Mengukur efisiensi redistribusi panas atmosfer dari selisih fluks siang-malam dan pergeseran fase puncak emisi sebelum gerhana sekunder.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung kedalaman okultasi sekunder pada panjang gelombang inframerah menggunakan pendekatan benda hitam.</p>
+<p>Pembaca mampu menghitung amplitudo fase dan menafsirkan pergeseran ke arah timur (eastward hotspot offset) sebagai bukti angin zonal.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pengukuran selisih fluks tepat sebelum/sesudah planet menghilang di belakang cakram bintang (φ = 0,5)</li>
-<li>Skala kontras fluks F_p/F_* yang meningkat tajam dari optik (~10^-6) ke inframerah-tengah (~10^-3)</li>
-<li>Waktu okultasi t_sec sebagai pengukur langsung eksentrisitas orbit e cos ω</li>
+<li>Saat planet mengorbit dari transit (sisi malam menghadap pengamat) ke gerhana sekunder (sisi siang), fluks termal berubah secara halus membentuk kurva fase</li>
+<li>Pada planet terkunci pasang surut dengan atmosfer tebal, jet superrotasi ekuatorial mendorong titik terpanas ke arah timur titik substelar sehingga puncak fluks muncul sebelum fase 0,5</li>
+<li>Planet dengan efisiensi radiasi sangat cepat (τ_rad ≪ τ_adv) memiliki kontras siang-malam ekstrem dan pergeseran titik panas mendekati nol</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kontras emisi F_p(λ)/F_*(λ) = (R_p/R_*)^2 × [B_λ(T_p) / B_λ(T_*)], dengan fungsi Planck B_λ(T) = (2hc^2/λ^5) / [exp(hc / λ k_B T) − 1].</p>
+<p>Amplitudo fase A_phase = F_max − F_min [ppm]; pergeseran fase hotspot Δφ_hot = 0,5 − φ_max [derajat bujur = 360° × Δφ_hot].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Pada limit Rayleigh-Jeans (λ besar, hc ≪ λ k_B T), sederhanakan menjadi F_p/F_* ≈ (R_p/R_*)^2 × (T_p/T_*).</li>
-<li>Untuk inframerah dekat (<5 μm), wajib gunakan fungsi Planck lengkap agar tidak menghasilkan bias besar.</li>
+<li>Modelkan kurva fase sebagai deret harmonik Fourier f(φ) = F_0 + C_1 cos(2πφ) + D_1 sin(2πφ) + ...</li>
+<li>Tentukan lokasi puncak φ_max dan konversikan ke pergeseran bujur timur titik panas.</li>
+<li>Bandingkan kontras temperatur siang-malam T_day − T_night terhadap prediksi General Circulation Model (GCM).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah Jupiter panas (R_p/R_* = 0,12, T_p = 1.500 K, T_* = 5.800 K) memiliki kontras limit Rayleigh-Jeans ≈ 0,0144 × (1.500/5.800) ≈ 3.720 ppm. Namun di 2,0 μm, eksponensial Wien menekan rasio Planck jauh di bawah angka tersebut. Latihan: Mengapa planet berbatu hangat (500 K) lebih mudah diamati melalui okultasi sekunder di MIRI 15 μm daripada di NIRSpec 2 μm?</p>
+<p>Contoh: Kurva fase Spitzer 8 μm pada HD 189733b mencatat puncak emisi muncul ~2,3 jam sebelum gerhana sekunder (P = 2,219 hari), setara pergeseran bujur titik panas ~16° ke arah timur dengan kontras suhu sekitar ~250 K. Latihan 1: Konversikan pergeseran fase Δφ = 0,05 ke dalam satuan derajat bujur planet. Latihan 2: Mengapa pergeseran titik panas ke arah barat (westward offset) dapat terjadi pada planet dengan awan sisi pagi reflektif atau gaya Lorentz magnetik?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas metode deteksi kecepatan radial untuk menghitung eksentrisitas e (milik Buku 19).</p>
+<p>Fokus pada ekstraksi parameter fisis dari kurva fase; dinamika fluida dasar persamaan Navier-Stokes dibahas pada Bidang 02/03.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi geometri transit primer Bab 1A dan menjadi dasar pengukuran suhu kecerahan subbab B.</p>
-<p><strong>Sumber:</strong> Deming, D. et al. (2005), Nature, 434, 740-743; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Meneruskan pengamatan titik tunggal gerhana sekunder Bab 9 menjadi peta bujur 360°.</p>
+<p><strong>Sumber:</strong> Knutson et al. (2007), A map of the day–night contrast of the extrasolar planet HD 189733b, Nature 447:183–186.</p>
 </details>
 <details>
-<summary><h3>B. Pengukuran Suhu Kecerahan dan Struktur Vertikal P–T</h3></summary>
-<p><strong>Brief:</strong> Mengonversi spektrum emisi termal menjadi pemetaan suhu sebagai fungsi tekanan atmosfer (fungsi kontribusi).</p>
+<summary><h3>B. Skala Waktu Radiatif (τ_rad) vs Skala Waktu Adveksi (τ_adv)</h3></summary>
+<p><strong>Brief:</strong> Menggunakan perbandingan dua skala waktu atmosfer untuk memprediksi efisiensi redistribusi panas di seluruh kelas Jupiter panas.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan bagaimana panjang gelombang berbeda menyampling kedalaman tekanan berbeda di atmosfer sisi siang.</p>
+<p>Pembaca mampu mengestimasi τ_rad dan τ_adv serta menjelaskan mengapa kontras siang-malam meningkat tajam pada Jupiter ultrapanas.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Konsep suhu kecerahan T_b(λ) yang mewakili suhu efektif lapisan pada kedalaman optik nadir τ ≈ 2/3</li>
-<li>Pada jendela transparan (opasitas rendah), radiasi lolos dari lapisan dalam panas; pada pita serapan kuat, radiasi berasal dari lapisan atas lebih dingin</li>
-<li>Bentuk fungsi kontribusi vertikal (contribution function) untuk tiap saluran panjang gelombang</li>
+<li>τ_rad mengukur seberapa cepat paket gas kehilangan panas melalui radiasi termal; nilainya sangat sensitif terhadap suhu (∝ T^−3)</li>
+<li>τ_adv = R_p / u_wind mengukur waktu yang dibutuhkan angin zonal untuk membawa gas dari sisi siang ke sisi malam</li>
+<li>Bila τ_rad ≪ τ_adv, gas mendingin sebelum mencapai sisi malam sehingga redistribusi panas sangat lemah</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Persamaan suhu kecerahan: B_λ(T_b) = [F_p(λ)/F_*(λ)] × (R_*/R_p)^2 × B_λ(T_*).</p>
+<p>τ_rad ≈ (P c_p) / (4 g σ_SB T³) [s]; τ_adv ≈ R_p / u_wind [s]; bilangan tak berdimensi ε_rad = τ_rad / τ_adv.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Balikkan fungsi Planck terhadap F_p(λ) yang diukur untuk memperoleh kurva T_b(λ).</li>
-<li>Bandingkan T_b(λ) di pusat pita H2O/CO2 terhadap jendela kontinum guna menilai gradien suhu vertikal dT/d(ln P).</li>
+<li>Hitung τ_rad pada tekanan fotosfer emisi (misalnya P = 0,1 bar) menggunakan suhu sisi siang.</li>
+<li>Perkirakan kecepatan jet zonal u_wind (~1–3 km/s untuk Jupiter panas) untuk mendapatkan τ_adv.</li>
+<li>Bandingkan rasio τ_rad / τ_adv: nilai ≫ 1 menghasilkan atmosfer seragam secara bujur; nilai ≪ 1 menghasilkan sisi malam sangat dingin.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Bila T_b pada jendela kontinum 1,6 μm adalah 1.700 K tetapi di pusat pita H2O 1,4 μm turun menjadi 1.350 K, hal itu menunjukkan suhu menurun terhadap ketinggian (gradien negatif, tanpa inversi termal). Latihan: Bagaimana spektrum T_b(λ) tampak jika seluruh atmosfer sisi siang bersifat isotermal?</p>
+<p>Contoh: Pada T = 1.000 K (P = 0,1 bar, g = 10 m/s², c_p = 1,4×10^4 J/kg·K), τ_rad ≈ (10^4 × 1,4×10^4) / (4 × 10 × 5,67×10^-8 × 10^9) ≈ 6,2 × 10^4 s (~17 jam). Jika T naik menjadi 2.500 K, τ_rad turun 15,6 kali menjadi ~4.000 s (~1,1 jam), jauh lebih pendek dari τ_adv (~7×10^4 s untuk R_p = 7×10^7 m, u = 1 km/s). Latihan 1: Hitung rasio τ_rad(3.000 K) / τ_rad(1.000 K). Latihan 2: Mengapa disosiasi dan rekombinasi H2 ⇌ 2H membantu memanaskan sisi malam Jupiter ultrapanas?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada interpretasi vertikal 1D sisi siang; variasi longitudinal diulas di Bab 11.</p>
+<p>Merupakan aproksimasi skala orde-pertama tanpa memperhitungkan transfer radiatif non-abu-abu 3D.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi prasyarat untuk memahami tanda inversi termal pada subbab C.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N., & Seager, S. (2009), ApJ, 707, 24-39; Line, M. R. et al. (2013), ApJ, 775, 137 (arXiv:1304.5561).</p>
+<p>Menjelaskan secara fisis tren empiris amplitudo kurva fase yang diukur Spitzer dan JWST.</p>
+<p><strong>Sumber:</strong> Showman &amp; Guillot (2002), Atmospheric circulation and tides of '51 Pegasus b-like' planets, A&amp;A 385:166–180.</p>
 </details>
 <details>
-<summary><h3>C. Inversi Termal (Stratosfer) pada Atmosfer Teriradiasi Kuat</h3></summary>
-<p><strong>Brief:</strong> Menganalisis pembalikan profil suhu (dT/dz > 0) yang mengubah pita serapan menjadi pita emisi terang.</p>
+<summary><h3>C. Spektroskopi Fase-Terurai (Phase-Resolved Emission) dan Peta Kimia</h3></summary>
+<p><strong>Brief:</strong> Melakukan retrieval spektrum pada beberapa titik fase orbit untuk melihat perubahan komposisi kimia dan awan antara sisi siang dan malam.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membedakan tanda spektral emisi dari pita serapan pada gerhana sekunder.</p>
+<p>Pembaca mampu membedakan tanda disosiasi termal H2O dan perubahan kimia CO–CH4 sepanjang bujur planet.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Mekanisme pembentukan stratosfer: penyerap optik/UV kuat memanaskan lapisan atas pada tekanan mbar</li>
-<li>Ketika T meningkat terhadap ketinggian, pita molekul kuat (H2O, CO, CO2) memancarkan fluks lebih tinggi dari kontinum</li>
-<li>Kasus klasik perdebatan inversi termal HD 209458 b hingga penemuan inversi tegas pada Jupiter ultra-panas</li>
+<li>Dengan JWST NIRSpec/MIRI, kurva fase kini dapat diukur secara spektroskopis pada ratusan saluran panjang gelombang sekaligus</li>
+<li>Sisi malam yang lebih dingin dapat memicu pembentukan ulang awan silikat dan pergeseran kesetimbangan dari CO ke CH4 atau pengurangan disosiasi H2O</li>
+<li>Perbandingan spektrum pada fase 0,25 (pagi), 0,5 (siang), dan 0,75 (sore) memetakan gradien vertikal dan horizontal secara serentak</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Gradien suhu vertikal dT/d(ln P) < 0 menandakan adanya inversi termal (suhu naik ke arah tekanan lebih kecil).</p>
+<p>Spektrum emisi terurai fase F_p(λ, φ) / F_*(λ), indeks amplitudo spektral sebagai fungsi fase φ.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Periksa apakah T_b di pusat pita CO 4,7 μm atau H2O 2,7 μm lebih tinggi daripada kontinum di sekitarnya.</li>
-<li>Pastikan pita emisi tidak disalahartikan sebagai penurunan kontinum akibat ketidaktelitian pemodelan spektrum bintang F_*.</li>
+<li>Bagi deret waktu orbit penuh menjadi beberapa segmen fase atau terapkan pemodelan harmonik per saluran panjang gelombang.</li>
+<li>Lakukan retrieval terpisah pada sisi siang, terminator, dan sisi malam.</li>
+<li>Periksa konsistensi metalisitas dan C/O global di semua fase (harus sama bila pencampuran horizontal efisien).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada Jupiter ultra-panas bersuhu >2.200 K, spektrum emisi sisi siang memperlihatkan fitur CO pada 4,7 μm dan H2O yang memuncak di atas kontinum, menandakan lapisan stratosfer yang ratusan kelvin lebih panas dari lapisan di bawahnya. Latihan: Gambarkan secara kualitatif beda bentuk spektrum emisi F_p/F_* untuk planet berinversi vs tanpa inversi.</p>
+<p>Contoh: Kurva fase spektroskopi WASP-43b dengan JWST MIRI LRS (5–12 μm) mengungkap awan tebal di sisi malam (~860 K) sementara sisi siang relatif jernih (~1.520 K) dan adanya deplesi/quenching metana yang kuat. Latihan 1: Mengapa kurva fase pada panjang gelombang pita CO2 4,3 μm memiliki amplitudo lebih kecil daripada jendela 3,8 μm? Latihan 2: Apa yang terjadi pada kurva fase jika awan reflektif terkonsentrasi hanya di sisi barat titik substelar?</p>
 <h4>Batas Cakupan</h4>
-<p>Pendalaman dinamika radiatif murni perhitungan GCM 3D berada di luar ruang lingkup subbab ini.</p>
+<p>Pemodelan GCM penuh (seperti SPARC/MITgcm) tidak diturunkan dari persamaan awal pada buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Berhubungan erat dengan kajian penyerap optik TiO/VO dan H-minus pada subbab D.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyimpulkan suatu planet tidak memiliki uap air hanya karena pita 1,4 μm tampak datar, padahal suhu sisi siang bisa hampir isotermal.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N., & Seager, S. (2009), ApJ, 707, 24-39; Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508.</p>
+<p>Menggabungkan keahlian spektrum transmisi (Bab 2) dan emisi (Bab 9) dalam konteks 3D penuh.</p>
+<p><strong>Sumber:</strong> Bell et al. (2024), Nightside clouds and disequilibrium chemistry on the hot Jupiter WASP-43b, Nature Astronomy 8:879–889.</p>
 </details>
 <details>
-<summary><h3>D. Penyerap Optik Tinggi (TiO/VO) dan H-minus pada Jupiter Ultra-Panas</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan agen fisik pemicu inversi termal dan penekan fitur air pada sisi siang ekstrem.</p>
+<summary><h3>D. Disosiasi Molekul dan Transportasi Panas Laten pada Jupiter Ultrapanas</h3></summary>
+<p><strong>Brief:</strong> Memahami bagaimana disosiasi H2 dan H2O di sisi siang mengubah struktur termal dan kurva fase planet bertemperatur &gt; 2.200 K.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan peran oksida logam (TiO/VO) serta opasitas ion hidrogen negatif (H^−) dalam membentuk spektrum emisi ultra-panas.</p>
+<p>Pembaca mampu menghitung efek termodinamika disosiasi H2 ⇌ 2H terhadap penurunan gradien suhu siang-malam.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pita serapan elektronik kuat TiO dan VO di rentang optik yang menangkap sebagian besar energi iradiasi bintang</li>
-<li>Disosiasi termal H2O menjadi OH + H dan H2 menjadi 2 H yang memicu terbentuknya ion H^−</li>
-<li>Opasitas terikat-bebas (bound-free) dan bebas-bebas (free-free) H^− meratakan kontinum inframerah dekat</li>
+<li>Pada suhu sisi siang melebihi ~2.500 K, energi ikat H2 terpecah menjadi atom hidrogen bebas (reaksi endotermik besar)</li>
+<li>Ketika angin membawa atom H ke sisi malam yang lebih dingin, mereka berekombinasi kembali menjadi H2 dan melepaskan panas laten yang besar</li>
+<li>Proses ini memangkas amplitudo kontras suhu siang-malam dibanding model gas non-disosiatif</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Ambang termal disosiasi signifikan H2O dan H2 pada tekanan mbar umumnya dimulai di atas T ≈ 2.200–2.500 K.</p>
+<p>Energi disosiasi H2: ΔH_diss ≈ 436 kJ/mol (~4,52 eV); konstanta disosiasi K_d(T, P).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Evaluasi rasio kelimpahan TiO/VO dan keberadaan perangkap dingin sisi malam (cold trap) yang dapat mengendapkan TiO keluar dari atmosfer atas.</li>
-<li>Sertakan opasitas H^− dan disosiasi kimia saat memodelkan spektrum sisi siang planet ber-T_eq > 2.000 K.</li>
+<li>Evaluasi fraksi disosiasi H2 sebagai fungsi T dan P di sisi siang.</li>
+<li>Bandingkan energi laten per kilogram terhadap panas sensibel c_p ΔT.</li>
+<li>Identifikasi melemahnya fitur H2O di 1,4 μm pada spektrum emisi sisi siang sebagai bukti disosiasi termal H2O.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada planet ultra-panas sisi siang 2.700 K, model yang mengabaikan opasitas H^− memprediksi pita H2O yang jauh terlalu dalam dibanding pengamatan sebenarnya; penyertaan disosiasi H2O + opasitas H^− mendamaikan data. Latihan: Mengapa TiO dapat berada di atmosfer atas planet 2.400 K tetapi hilang pada planet 1.500 K?</p>
+<p>Contoh: Disosiasi H2 pada 3.000 K menyerap energi sebesar 436 kJ/mol (~218 MJ/kg), jauh melebihi kapasitas kalor sensibel H2 (c_p ΔT ≈ 14 MJ/kg untuk ΔT = 1.000 K). Oleh sebab itu, sedikit saja fraksi H2 yang terdisosiasi mampu menyangga perubahan suhu sisi siang-malam secara drastis. Latihan 1: Berapa fraksi massa H2 yang perlu berekombinasi di sisi malam untuk mengimbangi penurunan suhu 500 K? Latihan 2: Mengapa pada planet ultrapanas kelimpahan H2O sisi siang tampak jauh lebih rendah dari sisi malam?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas evolusi kimiawi pembentukan bintang tipe awal yang menyinari planet.</p>
+<p>Tidak membahas interaksi magnetohidrodinamika (drag Lorentz) secara mendalam.</p>
 <h4>Keterkaitan</h4>
-<p>Terhubung ke bahasan logam atomik ultra-panas di Bab 4C dan korelasi silang di Bab 12.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; Line, M. R. et al. (2013), ApJ, 775, 137.</p>
+<p>Menjelaskan anomali spektrum planet ultrapanas (WASP-121b, KELT-9b) sebelum memasuki HRCCS di Bab 11.</p>
+<p><strong>Sumber:</strong> Bell &amp; Cowan (2018), Increased Heat Transport in Ultra-hot Jupiter Atmospheres through H2 Dissociation and Recombination, ApJL 857:L20.</p>
 </details>
 <details>
-<summary><h3>E. Sinergi Spektrum Emisi dengan Transmisi</h3></summary>
-<p><strong>Brief:</strong> Menggabungkan dua jendela pengamatan berbeda untuk mengunci komposisi kimia dan memecah degenerasi awan.</p>
+<summary><h3>E. Bias Model 1D pada Pengamatan Disk-Integrated</h3></summary>
+<p><strong>Brief:</strong> Mengevaluasi risiko sistematis ketika spektrum gabungan dari daerah panas dan dingin dianalisis dengan satu profil P–T 1D.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan keuntungan ilmiah menggabungkan data transmisi terminator dan emisi sisi siang pada satu planet target.</p>
+<p>Pembaca mampu mengenali bias estimasi kelimpahan C/O atau metalisitas akibat ketidakhomogenan horizontal sisi siang/terminator.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Awan tinggi di terminator meredam transmisi namun sisi siang panas sering kali bebas awan sehingga emisi tetap berfitur</li>
-<li>Kombinasi keduanya mengukur gradien kimia dan suhu antara zona siang dan zona terminator</li>
-<li>Mempersempit rasio C/O dan metalitas jauh melampaui kemampuan satu metode tunggal</li>
+<li>Pada geometri transit, setengah lingkaran terminator yang berbeda suhu dapat membuat model 1D membiaskan temperatur ke nilai rata-rata yang tidak merepresentasikan satu pun wilayah fisik</li>
+<li>Pada emisi, radiasi sebanding dengan T^4 (atau eksponensial di Wien) sehingga wilayah terpanas mendominasi fluks disk-integrated</li>
+<li>Retrieval 2D/3D terparameterisasi atau pengujian terhadap spektrum sintetis GCM wajib dilakukan untuk memvalidasi keandalan hasil 1D</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Likelihood gabungan L_gab = L_transmisi(θ) × L_emisi(θ) dengan parameter bersama seperti [M/H] dan C/O.</p>
+<p>Selisih bias Δ[M/H], Δ(C/O), deviasi temperatur retrieval ΔT_bias = T_1D − T_mass_weighted.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Pastikan model gabungan mengizinkan profil P–T terpisah bagi terminator dan sisi siang sambil tetap berbagi parameter komposisi bulk bila diasumsikan tercampur baik.</li>
-<li>Uji keselarasan kelimpahan H2O/CO2 antara hasil transmisi dan emisi; selisih tajam menjadi tanda dinamika 3D atau disosiasi.</li>
+<li>Bangun spektrum transmisi/emisi sintetis dari simulasi GCM 3D dengan dua rezim suhu berbeda.</li>
+<li>Jalankan retrieval 1D standar pada spektrum sintetis tersebut.</li>
+<li>Catat besaran bias yang muncul pada parameter kelimpahan utama.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada GJ 1214 b yang spektrum transmisinya datar akibat awan tinggi, pengamatan emisi inframerah menengah dapat mengukur panas sisi siang langsung dan membantu memisahkan komposisi metalitas tinggi dari awan reflektif. Latihan: Sebutkan dua parameter yang jauh lebih ketat terkendala bila suatu Jupiter panas memiliki data JWST transmisi dan emisi sekaligus.</p>
+<p>Contoh: Pada planet ultrapanas dengan kontras suhu sisi siang-terminator sebesar 1.000 K, retrieval 1D terhadap spektrum transmisi sering kali menghasilkan rasio H2O/CO palsu akibat disosiasi H2O yang hanya terjadi di bagian limb terpanas. Latihan 1: Mengapa efek bias T^4 pada sisi siang lebih mendominasi di pita panjang gelombang pendek (Wien) dibanding panjang (Rayleigh-Jeans)? Latihan 2: Parameter tambahan apa yang dapat ditambahkan ke model 1D untuk meniru efek 2D dengan biaya komputasi rendah?</p>
 <h4>Batas Cakupan</h4>
-<p>Pengembangan retrieval 3D penuh dilanjutkan di Bab 11E.</p>
+<p>Solusi statistik Bayesian lengkap dibahas secara khusus pada Bab 14.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 10 dan menjembatani pembaca menuju pemetaan longitudinal kurva fase di Bab 11.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; Kreidberg, L. et al. (2014), Nature, 505, 69-72.</p>
+<p>Menjadi peringatan metodologis yang wajib dipahami sebelum mempraktikkan retrieval pada Bab 14.</p>
+<p><strong>Sumber:</strong> Caldas et al. (2019), Effects of a fully 3D atmospheric structure on exoplanet transmission spectra, A&amp;A 623:A161.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Kurva Fase Spektroskopik dan Sirkulasi 3D</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengeksplorasi struktur tiga dimensi atmosfer planet terkunci pasang surut melalui kurva fase sepanjang orbit, superrotasi khatulistiwa, asimetri terminator fajar-senja, dan bias pemodelan 1D.</p>
+<summary><h2>Bab 11: Spektroskopi Resolusi Tinggi (HRCCS) dan Korelasi Silang</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas teknik spektroskopi resolusi tinggi darat (R ≥ 25.000) yang mengandalkan pergeseran Doppler orbital planet untuk memisahkan sinyal atmosfer dari garis bintang dan atmosfer Bumi (tellurik).</p>
 <details>
-<summary><h3>A. Variasi Fluks Terhadap Fase Orbit dan Peta Longitudinal</h3></summary>
-<p><strong>Brief:</strong> Memetakan bagaimana kontras suhu sisi siang-malam termanifestasi sebagai kurva sinusoid halus sepanjang satu periode orbit.</p>
+<summary><h3>A. Prinsip Pergeseran Doppler Orbital dan Pemisahan Tellurik</h3></summary>
+<p><strong>Brief:</strong> Memahami mengapa perubahan cepat kecepatan radial planet selama transit/gerhana memungkinkan deteksi langsung molekul di balik atmosfer Bumi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengekstrak amplitudo variasi siang-malam dan pergeseran fase puncak kecerahan dari kurva fase inframerah.</p>
+<p>Pembaca mampu menghitung perubahan kecepatan orbital Δv_p selama transit dan membandingkannya terhadap lebar elemen resolusi spektrograf.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Planet berperiode pendek terkunci secara pasang surut (tidally locked): satu belahan selalu menghadap bintang</li>
-<li>Pemetaan longitudinal (eclipse mapping) dari variasi fluks F_p(φ) pada 0 ≤ φ < 1</li>
-<li>Perhitungan efisiensi redistribusi panas ε_red antara sisi siang dan sisi malam</li>
+<li>Selama beberapa jam pengamatan transit, kecepatan radial bintang dan garis serapan tellurik Bumi hampir diam (perubahan &lt; 0,1 km/s)</li>
+<li>Sebaliknya, Jupiter panas berkecepatan orbital K_p ~ 100–200 km/s mengalami pergeseran kecepatan radial puluhan km/s (Δv ≈ 20–60 km/s) selama transit</li>
+<li>Pergeseran ini menyeret ribuan garis molekular planet melintasi puluhan piksel detektor sehingga dapat dipisahkan secara matematis dari derau stasioner</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Model harmonik orde pertama F_p(φ)/F_* = F_0 + C_1 cos(2π φ) + S_1 sin(2π φ), dengan amplitudo A = √(C_1^2 + S_1^2) dan offset fase δφ = arctan2(S_1, C_1) / (2π).</p>
+<p>Kecepatan orbital K_p = (2π a / P) sin i [km/s]; kecepatan radial planet v_p(φ) = v_sys + K_p sin(2πφ) [km/s]; lebar piksel Δv_res = c / R [km/s].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Cocokkan kurva fase bersih dari sistematika detektor untuk memperoleh F_siang (φ = 0,5) dan F_malam (φ = 0).</li>
-<li>Hitung rasio redistribusi T_malam / T_siang: nilai mendekati 1 menandakan redistribusi sangat efisien, sedangkan nilai rendah menandakan radiasi lebih cepat dari adveksi.</li>
+<li>Hitung K_p dari periode P dan sumbu semimayor a (atau dari K_* · M_*/M_p).</li>
+<li>Tentukan rentang kecepatan Δv_p selama durasi transit t_14: Δv_p ≈ 2 K_p sin(π t_14 / P).</li>
+<li>Pastikan Δv_p jauh melampaui lebar resolusi Δv_res = c / R.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika puncak kurva fase terjadi pada φ = 0,43 (lebih awal daripada okultasi sekunder φ = 0,50), maka titik panas planet tergeser sebesar 0,07 × 360° ≈ 25,2° ke arah timur dari titik sub-bintang. Latihan: Jelaskan mengapa amplitudo kurva fase Jupiter ultra-panas umumnya jauh lebih besar daripada Jupiter hangat.</p>
+<p>Contoh: Pada HD 209458b (P = 3,525 hari, a = 0,0475 AU, t_14 = 3,07 jam), kecepatan orbital K_p ≈ 146 km/s. Pergeseran kecepatan planet selama transit adalah Δv_p ≈ 2 × 146 × sin(π × 3,07 / 84,6) ≈ 33,2 km/s. Pada VLT/CRIRES+ (R = 100.000, Δv_res = 3 km/s), sinyal bergeser melintasi ~11 elemen resolusi penuh! Latihan 1: Berapa pergeseran Δv_p untuk Bumi-analoga selama transit 13 jam (K_p = 29,8 km/s, P = 365,25 hari)? Latihan 2: Mengapa metode korelasi silang darat jauh lebih sulit diterapkan pada planet berperiode panjang?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas evolusi penguncian pasang surut (tidal locking) secara mekanika langit (ranah Buku 23).</p>
+<p>Tidak membahas teknik optik desain echelle atau kalibrasi laser frequency comb (cakupan Buku 13).</p>
 <h4>Keterkaitan</h4>
-<p>Memperluas konsep emisi sisi siang Bab 10 menjadi dimensi longitudinal.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; Greene, T. P. et al. (2016), ApJ, 817, 17.</p>
+<p>Menjadi landasan matematis untuk teknik pengurangan tellurik (11B) dan fungsi korelasi silang (11C).</p>
+<p><strong>Sumber:</strong> Birkby (2018), Spectroscopic Direct Detection of Exoplanets, Handbook of Exoplanets (arXiv:1806.04617).</p>
 </details>
 <details>
-<summary><h3>B. Pergeseran Titik Panas dan Superrotasi Khatulistiwa</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan dinamika angin global yang menggeser puncak termal ke arah timur pada planet terkunci pasang surut.</p>
+<summary><h3>B. Penghapusan Garis Tellurik: SysRem dan PCA</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan algoritma dekomposisi matriks untuk menghapus sinyal stasioner bintang dan atmosfer Bumi tanpa menghapus garis planet yang bergerak.</p>
 <h4>Tujuan</h4>
-<p>Pembaca memahami mekanisme gelombang ekuatorial Rossby-Kelvin yang memicu jet angin superrotasi ke timur.</p>
+<p>Pembaca mampu memilih jumlah komponen PCA/SysRem yang optimal agar sinyal planet tidak ikut tergerus (self-subtraction).</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pemanasan tidak merata antara sisi siang dan malam memicu gelombang planetary-scale stasioner</li>
-<li>Transportasi momentum sudut ke khatulistiwa membentuk jet angin superrotasi timur berkecepatan beberapa km s^-1</li>
-<li>Kompetisi antara skala waktu radiatif τ_rad dan skala waktu advektif τ_adv = R_p / v_wind</li>
+<li>Data spektral deret waktu disusun sebagai matriks 2D (waktu × panjang gelombang)</li>
+<li>Variasi airmass, fluktuasi uap air Bumi, dan garis fotosfer bintang bersifat koheren dalam waktu pada panjang gelombang tetap, sehingga terkonsentrasi pada mode singular pertama</li>
+<li>Algoritma seperti PCA (Principal Component Analysis) atau SysRem menghilangkan mode dominan tersebut, menyisakan sinyal planet yang bergerak secara diagonal serta derau acak</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Rasio skala waktu κ_dyn = τ_rad / τ_adv; bila τ_rad ≪ τ_adv, energi langsung dipancarkan sebelum angin sempat menggesernya.</p>
+<p>Matriks residu R(t, λ), jumlah komponen terbuang N_comp (biasanya 3–10), varians dijelaskan per mode.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bandingkan offset fase pada dua panjang gelombang berbeda: panjang gelombang yang menyampling tekanan lebih tinggi (τ_rad pendek) cenderung memiliki offset lebih kecil.</li>
-<li>Cocokkan kecepatan angin model GCM terhadap pengukuran pergeseran Doppler langsung (Bab 12D).</li>
+<li>Normalisasi setiap spektrum terhadap kontinumnya dan masker panjang gelombang dengan absorpsi tellurik ekstrem (&gt; 80%).</li>
+<li>Terapkan PCA atau iterasi SysRem secara berurutan pada matriks log-fluks.</li>
+<li>Lakukan uji injeksi-pemulihan (injection-recovery) model planet untuk mengukur tingkat degradasi sinyal pada setiap pilihan N_comp.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada planet ber-R_p = 8 × 10^7 m dengan angin khatulistiwa v_wind = 4 km s^-1, skala waktu advektif τ_adv ≈ 2 × 10^4 s (~5,6 jam). Di tekanan 1 bar tempat τ_rad jauh lebih panjang, angin membawa panas jauh ke sisi malam. Latihan: Apa yang terjadi pada offset titik panas jika suhu atmosfer dinaikkan drastis hingga τ_rad turun seperti T^-3?</p>
+<p>Contoh: Pada dataset CRIRES dengan 60 eksposur dan 1.024 piksel panjang gelombang, pembuangan 4–6 komponen SysRem umumnya meredam garis tellurik H2O/CO2 hingga di bawah batas derau foton. Membuang terlalu banyak komponen (misalnya N_comp = 20) akan mulai memakan sinyal planet yang bergeser lambat. Latihan 1: Mengapa pemrosesan PCA harus ikut diterapkan pada template model saat menghitung likelihood HRCCS? Latihan 2: Apa perbedaan praktis antara PCA standar dan SysRem (pembobotan galat per piksel)?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada interpretasi observasional; solusi persamaan primitif hidrodinamika 3D GCM di luar cakupan buku ini.</p>
+<p>Fokus pada aplikasi penghapusan tellurik dalam HRCCS; bukan pengantar umum aljabar linear.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi penyebab fisis langsung asimetri terminator fajar-senja yang diuraikan pada subbab C.</p>
-<p><strong>Sumber:</strong> Sing, D. K. et al. (2016), Nature, 529, 59-62; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Meneruskan 11A dan langsung menghasilkan matriks residu untuk korelasi silang pada Subbab 11C.</p>
+<p><strong>Sumber:</strong> Tamuz et al. (2005), Correcting systematic effects in a large set of photometric light curves, MNRAS 356:1466–1470; Brogi &amp; Line (2019), AJ 157:114.</p>
 </details>
 <details>
-<summary><h3>C. Perbedaan Terminator Fajar dan Senja pada Spektrum Transmisi</h3></summary>
-<p><strong>Brief:</strong> Menganalisis dampak asimetri suhu dan kimia antara tepi pagi (dingin) dan tepi sore (panas) terhadap bentuk kurva transit.</p>
+<summary><h3>C. Fungsi Korelasi Silang (CCF) dan Peta K_p–V_sys</h3></summary>
+<p><strong>Brief:</strong> Menggabungkan sinyal dari ratusan hingga ribuan garis molekular individu untuk menghasilkan satu puncak deteksi ber-SNR tinggi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali perbedaan tanda ingress vs egress yang memisahkan spektrum terminator fajar dan senja.</p>
+<p>Pembaca mampu menghitung fungsi korelasi silang, menggesernya ke kerangka diam planet, dan membaca peta signifikansi K_p–V_sys.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Angin superrotasi timur mengangkut udara panas ke terminator senja (egress) dan udara dingin ke terminator fajar (ingress)</li>
-<li>Konsekuensi fisis: terminator senja memiliki tinggi skala H lebih besar (lebih mengembang) dan cenderung lebih jernih dari kondensat</li>
-<li>Sinyal perbedaan radius ingress-egress terukur sebagai sedikit pergeseran waktu tengah transit atau bentuk kurva asimetris</li>
+<li>Satu garis molekul planet terlalu redup di tengah derau foton, tetapi mengkorelasikan spektrum residu terhadap template yang memuat N_line garis memperkuat SNR kira-kira sebanding dengan √N_line</li>
+<li>CCF dihitung untuk tiap eksposur pada rentang pergeseran kecepatan radial, lalu dijumlahkan sepanjang jejak orbital percobaan pada kisi parameter (K_p, V_sys)</li>
+<li>Deteksi valid muncul sebagai puncak terang tunggal tepat pada kombinasi K_p dan V_sys planet yang diketahui secara independen</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Radius efektif rata-rata terminator R_p(λ) ≈ ½ [R_fajar(λ) + R_senja(λ)] dalam hampiran pertama.</p>
+<p>CCF(t, v) = ∑ [d_i(t) − d̄] [m_i(v) − m̄] / √(∑ d_i² ∑ m_i²); penguatan sinyal SNR ≈ √N_line × SNR_single_line.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Pisahkan pemodelan ingress (memindai tepi depan/fajar) dan egress (tepi belakang/senja) bila SNR memungkinkan.</li>
-<li>Periksa apakah selisih suhu terminator memicu perbedaan pita H2O atau keberadaan awan hanya di satu belahan.</li>
+<li>Buat kisi kecepatan sistemik v_sys (misalnya −50 hingga +50 km/s) dan semi-amplitudo K_p (misalnya 0 hingga 300 km/s).</li>
+<li>Geser CCF setiap eksposur sebesar v_shift(t) = v_sys + K_p sin(2πφ(t)) − v_bary(t) lalu jumlahkan.</li>
+<li>Konversikan peta jumlah CCF menjadi peta SNR (atau gunakan kerangka likelihood log L Brogi &amp; Line) untuk menilai signifikansi.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika terminator senja bersuhu 1.400 K dan fajar 900 K pada atmosfer H2/He, tinggi skala senja sekitar 1,56 kali lebih tinggi daripada fajar sehingga menghasilkan jari-jari tampak yang tidak simetris selama transit. Latihan: Mengapa perbedaan fajar-senja lebih mudah dideteksi dengan spektrum JWST NIRSpec/G395H berpresisi tinggi dibanding data optik lama?</p>
+<p>Contoh: Jika satu garis CO individu memiliki SNR = 0,25 tetapi terdapat N_line = 400 garis kuat yang terresolusi pada pita 2,3 μm, penggabungan melalui korelasi silang menaikkan SNR kolektif menjadi 0,25 × √400 = 5,0σ. Latihan 1: Berapa banyak garis sebanding yang diperlukan untuk menaikkan SNR dari 0,15 menjadi 6,0σ? Latihan 2: Mengapa munculnya puncak kuat di V_sys yang jauh berbeda dari kecepatan sistemik bintang harus dicurigai sebagai artefak?</p>
 <h4>Batas Cakupan</h4>
-<p>Rincian kode transfer radiasi 3D penuh berada di luar kebutuhan buku pengantar ini.</p>
+<p>Terbatas pada kerangka CCF dasar; penggabungan penuh Bayesian bersama data resolusi rendah dibahas di Bab 11E.</p>
 <h4>Keterkaitan</h4>
-<p>Mengoreksi asumsi simetri bola 1D dari Bab 2A dan Bab 3A.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508.</p>
+<p>Mendasari deteksi historis CO Snellen dkk. (2010) dan pemetaan angin atmosfer di Subbab 11D.</p>
+<p><strong>Sumber:</strong> Snellen et al. (2010), The orbital motion, absolute mass and high-altitude winds of exoplanet HD 209458b, Nature 465:1049–1051.</p>
 </details>
 <details>
-<summary><h3>D. Transportasi Vertikal dan Pendistribusian Awan dari Sisi Malam</h3></summary>
-<p><strong>Brief:</strong> Menghubungkan sirkulasi atmosfer 3D dengan kehadiran awan dan kabut di terminator.</p>
+<summary><h3>D. Pengukuran Angin Berkecepatan Tinggi dan Rotasi Planet</h3></summary>
+<p><strong>Brief:</strong> Membaca pergeseran biru (blueshift) dan pelebaran profil puncak korelasi silang untuk mengukur dinamika atmosfer secara langsung.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan bagaimana awan yang terbentuk di sisi malam yang dingin terbawa angin ke wilayah pengamatan transmisi.</p>
+<p>Pembaca mampu membedakan tanda angin global siang-ke-malam dari rotasi sumbu planet serta variasi kecepatan antar terminator.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sirkulasi global mengangkut gas kondensabel dari sisi siang panas ke sisi malam dingin hingga mengembun menjadi awan</li>
-<li>Angin timur membawa awan tersebut melintasi terminator fajar menuju sisi siang tempat ia perlahan menguap</li>
-<li>Pencampuran vertikal menahan partikel aerosol agar tidak langsung mengendap ke lapisan dalam akibat gravitasi</li>
+<li>Pergeseran biru bersih (misalnya Δv ≈ −2 km/s) pada sinyal transit menunjukkan gas berkecepatan tinggi mengalir dari sisi siang panas menuju sisi malam di sepanjang terminator</li>
+<li>Rotasi planet di sekitar sumbunya memperlebar profil CCF karena satu limb bergerak mendekati pengamat sementara limb lainnya menjauh</li>
+<li>Pada resolusi tinggi, pemisahan antara sinyal transit awal (ingress) dan akhir (egress) memungkinkan pengukuran perbedaan kecepatan angin pagi dan sore</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kecepatan pengendapan Stokes/terminal partikel v_settle vs kecepatan gerak naik atmosfer w ≈ K_zz / H.</p>
+<p>Pergeseran Doppler angin Δv_wind = v_obs − v_sys [km/s]; kecepatan rotasi ekuatorial v_rot = 2π R_p / P_rot [km/s].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bandingkan kurva P–T sisi malam terhadap sisi siang untuk memprediksi keberadaan 'awan dingin' pada terminator fajar.</li>
-<li>Gunakan parameter fraksi tutupan awan f_cloud dalam model transmisi sebagai cerminan ketidakseragaman 3D tersebut.</li>
+<li>Ukur pusat puncak CCF dalam kerangka diam planet (dengan v_sys dan koreksi barycentric yang sangat akurat).</li>
+<li>Bandingkan lebar FWHM puncak CCF terhadap fungsi autokorelasi template model tanpa rotasi.</li>
+<li>Periksa apakah spesies berbeda (misalnya Fe I vs CO) memiliki pergeseran angin berbeda akibat perbedaan ketinggian.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sing et al. (2016) menyoroti bahwa superrotasi khatulistiwa ke arah timur memungkinkan awan yang mengembun di sisi malam diangkut ke terminator sehingga memperkuat sinyal aerosol bahkan pada planet yang sisi siangnya cukup panas. Latihan: Mengapa terminator fajar cenderung lebih berawan dibandingkan terminator senja pada Jupiter panas?</p>
+<p>Contoh: Pada HD 209458b (R_p = 1,35 R_J, P = 3,525 hari), kecepatan rotasi sinkron (terkunci pasang surut) di ekuator adalah v_rot = 2π × 9,65×10^7 / 3,045×10^5 ≈ 1,99 km/s. Pengukuran CRIRES menemukan pergeseran biru ~2 km/s yang ditafsirkan sebagai angin siang-ke-malam di lapisan atas. Latihan 1: Hitung v_rot untuk planet berotasi cepat β Pictoris b (R_p = 1,46 R_J, P_rot = 8,1 jam). Latihan 2: Mengapa pengukuran blueshift memerlukan akurasi waktu transit dan daftar garis lab hingga tingkat &lt; 0,5 km/s?</p>
 <h4>Batas Cakupan</h4>
-<p>Pendekatan kualitatif-konseptual; pemodelan mikrofisika awan 3D memerlukan simulasi superkomputer.</p>
+<p>Pemisahan tegas antara efek angin dan rotasi memerlukan pemodelan 3D yang konsisten dengan Bab 10.</p>
 <h4>Keterkaitan</h4>
-<p>Memperkaya pemahaman kondensat Bab 6E dengan konteks dinamika global.</p>
-<p><strong>Sumber:</strong> Sing, D. K. et al. (2016), Nature, 529, 59-62 (doi:10.1038/nature16068).</p>
+<p>Menghubungkan spektroskopi resolusi tinggi dengan sirkulasi atmosfer 3D pada Bab 10.</p>
+<p><strong>Sumber:</strong> Brogi et al. (2016), Rotation and Winds of Exoplanet HD 189733 b Measured with High-Dispersion Transmission Spectroscopy, ApJ 817:106.</p>
 </details>
 <details>
-<summary><h3>E. Efek Bias Pemodelan 1D pada Atmosfer Planet 3D</h3></summary>
-<p><strong>Brief:</strong> Mengevaluasi kesalahan sistematis yang timbul ketika model retrieval 1D isotermal diterapkan pada spektrum planet dengan gradien suhu ekstrem.</p>
+<summary><h3>E. Sinergi Hybrid: Menggabungkan HRCCS Darat dan Spektroskopi Ruang Angkasa</h3></summary>
+<p><strong>Brief:</strong> Memahami kekuatan kerangka likelihood Brogi &amp; Line (2019) untuk menyatukan data JWST/HST beresolusi rendah dengan data HRCCS darat.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali gejala bias suhu rendah dan bias kelimpahan palsu akibat mengabaikan variasi 3D.</p>
+<p>Pembaca mampu menjelaskan informasi komplementer apa yang masing-masing disumbangkan oleh data resolusi rendah dan resolusi tinggi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Retrieval 1D dapat mengkompensasi perbedaan suhu terminator fajar-senja dengan menaikkan metalitas atau menurunkan suhu rata-rata</li>
-<li>Potensi munculnya estimasi rasio C/O palsu dari campuran kimia heterogen sisi siang-terminator</li>
-<li>Mitigasi praktis menggunakan parameterisasi dua-sektor (pagi/sore atau jernih/berawan) pada retrieval</li>
+<li>Data resolusi rendah (HST/JWST) sangat unggul dalam mengukur kedalaman transit absolut dan mengunci lantai kontinum/awan tetapi sulit memisahkan spesies bertumpuk</li>
+<li>HRCCS darat sangat unggul dalam mengidentifikasi molekul spesifik, isotopolog (misalnya 13CO), dan struktur termal inti garis, namun kehilangan informasi kontinum absolut akibat PCA</li>
+<li>Penjumlahan log-likelihood keduanya (ln L_total = ln L_LRS + ln L_HRS) memperketat batas kelimpahan kimia dan rasio C/O jauh melampaui masing-masing metode sendiri</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Selisih parameter bias Δθ = θ_retrieval_1D − θ_rata-rata_3D.</p>
+<p>ln L_total(θ) = ln L_LRS(θ) + ln L_HRS(θ); metrik kelimpahan isotopolog 12C/13C.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Lakukan uji injeksi-pemulihan (injection-recovery): bangkitkan spektrum sintetis dari model 3D lalu jalankan retrieval 1D untuk mengukur besaran bias.</li>
-<li>Bandingkan bukti Bayesian Δ ln Z antara model terminator seragam 1D dan model 2-sektor asimetris.</li>
+<li>Pastikan kedua dataset menggunakan forward model atmosfer yang konsisten (daftar garis dan profil P–T identik).</li>
+<li>Terapkan pemrosesan PCA yang sama pada forward model saat mengevaluasi ln L_HRS.</li>
+<li>Jalankan nested sampling gabungan dan bandingkan lebar posterior terhadap retrieval LRS maupun HRS secara terpisah.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada planet ultra-panas dengan satu belahan ber-H2O utuh dan belahan lain terdisosiasi menjadi OH/H, pencocokan 1D tunggal sering memberikan estimasi kelimpahan H2O maupun suhu yang melenceng beberapa ratus kelvin. Latihan: Tanda residual spektral apakah yang patut dicurigai sebagai indikasi kegagalan hampiran 1D isotermal?</p>
+<p>Contoh: Gabungan data HST/Spitzer dengan VLT/CRIRES dan Gemini-S/IGRINS mampu membatasi kelimpahan H2O, CO, dan rasio C/O dengan presisi &lt; 0,1–0,2 dex sekaligus memecah degenerasi awan tinggi vs metalisitas. Latihan 1: Mengapa data HRCCS saja rentan terhadap bias kelimpahan absolut jika tekanan awan tidak diketahui? Latihan 2: Informasi astrofisika unik apa yang dapat diukur dari rasio isotop 12CO/13CO?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas kode simulasi hidrodinamika 3D lengkap.</p>
+<p>Algoritma statistik retrieval dibahas menyeluruh pada Bab 14.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi peringatan metodologis krusial sebelum masuk ke retrieval Bayesian di Bab 14.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; MacDonald, R. J., & Madhusudhan, N. (2017), MNRAS, 469, 1979.</p>
+<p>Menutup kelompok fisika/metode observasi sebelum memasuki reduksi data instrumen Bab 12.</p>
+<p><strong>Sumber:</strong> Brogi &amp; Line (2019), Retrieving Temperatures and Abundances of Exoplanet Atmospheres with High-Resolution Cross-Correlation Spectroscopy, AJ 157:114.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Spektroskopi Resolusi Tinggi dan Korelasi Silang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas teknik deteksi langsung garis molekul individu dari observatorium berbasis darat (R ≈ 25.000–100.000) dengan memanfaatkan pergeseran Doppler planet untuk memisahkan sinyal atmosfer dari garis telurik Bumi.</p>
+<summary><h2>Bab 12: Ekstraksi Kurva Cahaya Spektroskopi dan Koreksi Sistematis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan alur kerja praktis untuk mengubah data citra deret waktu (TSO) dari satelit atau darat menjadi spektrum transmisi final yang bebas bias instrumen dan galat berkorelasi.</p>
 <details>
-<summary><h3>A. Prinsip Pergeseran Doppler Planet dan Pemisahan Garis Telurik</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana gerak orbital cepat planet memisahkan ribuan garis serapan planet dari garis diam bintang dan atmosfer Bumi.</p>
+<summary><h3>A. Reduksi Citra TSO ke Spektrum 1D dan Pembagian Saluran Panjang Gelombang</h3></summary>
+<p><strong>Brief:</strong> Memahami tahapan utama dari bingkai mentah detektor hingga ekstraksi kurva cahaya spektroskopi (light curves) pada tiap bin λ.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung pergeseran kecepatan radial planet selama transit dan membedakannya dari laju gerak telurik.</p>
+<p>Pembaca mampu memetakan langkah reduksi standar (kalibrasi dark/flat/bias, pengurangan latar, ekstraksi optimal) dan mengidentifikasi sumber derau.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kecepatan orbital Jupiter panas mencapai v_p ~ 150 km s^-1, berubah cepat sebesar puluhan km s^-1 selama transit</li>
-<li>Garis telurik Bumi bersifat hampir stasioner (v_tel ≈ 0) dan garis bintang bergerak sangat lambat (~0,1 km s^-1)</li>
-<li>Keunggulan resolusi tinggi (R ~ 50.000–100.000): ribuan garis molekul terpisah dan dapat dijumlahkan secara koheren</li>
+<li>Pipeline seperti jwst, Eureka!, Tiberius, atau SPARTA mengekstrak spektrum 1D dari tiap integrasi waktu menggunakan apertur tetap atau ekstraksi optimal Horne</li>
+<li>Untuk memantau perubahan sistematis global secara akurat, dibuat terlebih dahulu 'white light curve' dengan menjumlahkan seluruh fluks panjang gelombang</li>
+<li>Spektrum 1D kemudian dibagi menjadi saluran sempit (binning) yang mengoptimalkan keseimbangan antara resolusi spektral dan SNR per titik</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kecepatan radial planet v_p(φ) = K_p sin(2π φ) + v_sys − v_bary(t), dengan K_p = (2π a / P) sin i.</p>
+<p>Fluks mentah F(t, λ), rasio sinyal-terhadap-derau foton SNR = √N_e, jumlah elektron N_e, faktor derau baca σ_read.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung perubahan kecepatan Δv_p selama transit dari fase −φ_1 sampai +φ_1.</li>
-<li>Bandingkan Δv_p terhadap lebar satu piksel resolusi spektrograf Δv_res = c / R; syarat sukses adalah Δv_p ≫ Δv_res.</li>
+<li>Lakukan koreksi bias, saturasi, lompatan sinar kosmik, dan pengurangan latar belakang langit/instrumen.</li>
+<li>Terapkan ekstraksi optimal dengan pembobotan profil spasial untuk meminimalkan varians.</li>
+<li>Periksa perbandingan derau residu terhadap batas derau foton teoretis (harus mendekati ~1,0–1,3×).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jupiter panas dengan periode P = 3,5 hari dan K_p = 140 km s^-1 berubah kecepatan sekitar 44 km s^-1 selama transit berdurasi total 0,05 fase (±0,025 fase). Pada spektrograf R = 100.000 (Δv_res = 3 km s^-1), garis planet melintasi ~15 elemen resolusi sementara garis telurik tetap diam. Latihan: Mengapa teknik ini sangat sulit diterapkan pada planet berperiode panjang (P = 365 hari, K_p ≈ 30 km s^-1)?</p>
+<p>Contoh: Jika sebuah saluran spektral JWST mengumpulkan N_e = 10^6 elektron per integrasi, batas derau foton fundamental adalah σ_photon / F = 1 / √10^6 = 1.000 ppm per integrasi. Dengan 100 integrasi di dalam dan di luar transit, presisi kedalaman transit ideal mencapai ~100–140 ppm. Latihan 1: Berapa jumlah foton yang diperlukan dalam satu saluran untuk mencapai presisi 20 ppm pada spektrum Planet Bumi? Latihan 2: Mengapa analisis silang menggunakan minimal 2–3 pipeline independen penting dilakukan sebelum publikasi?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas konstruksi optik spektrograf echelle darat (ranah Buku 13).</p>
+<p>Tidak membahas elektronik penguat detektor HgCdTe secara fisik (cakupan Buku 13).</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi perluasan resolusi tinggi terhadap spektrum transmisi resolusi rendah Bab 2–5.</p>
-<p><strong>Sumber:</strong> Snellen, I. A. G. et al. (2010), Nature, 465, 1049; Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508.</p>
+<p>Menjadi tahap awal wajib sebelum pemodelan limb darkening (12B) dan koreksi sistematis (12C).</p>
+<p><strong>Sumber:</strong> Bell et al. (2022), Eureka!: An End-to-End Pipeline for JWST Time-Series Observations, JOSS 7:4503.</p>
 </details>
 <details>
-<summary><h3>B. Reduksi Deret Waktu Spektral: Penghapusan Telurik dan Alignment Sub-Piksel</h3></summary>
-<p><strong>Brief:</strong> Menguraikan langkah pascapemrosesan matriks spektrum waktu (wavelength × time) sebelum korelasi silang.</p>
+<summary><h3>B. Hukum Limb Darkening Bintang yang Bergantung Panjang Gelombang</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana profil kecerahan cakram bintang berubah terhadap λ dan mengapa perlakuan limb darkening yang salah membiaskan spektrum transmisi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan urutan pembersihan piksel buruk, penyelarasan sub-piksel, dan penghapusan garis telurik berbasis matriks.</p>
+<p>Pembaca mampu memilih hukum limb darkening (linear, kuadratik, 4-parameter) dan menilai kapan koefisiennya harus di-fit bebas vs dikunci.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Koreksi kolom dan piksel buruk (outlier >5σ) menggunakan interpolasi terhadap piksel tetangga yang sehat</li>
-<li>Penyelarasan sub-piksel antar-bingkai menggunakan korelasi silang terhadap spektrum referensi malam pengamatan</li>
-<li>Penghapusan komponen telurik stasioner dan bintang menggunakan SVD/PCA atau algoritma SYSREM</li>
+<li>Fotosfer bintang tampak lebih redup di tepi daripada di pusat karena garis pandang di tepi menyampling lapisan atas yang lebih dingin</li>
+<li>Efek limb darkening jauh lebih kuat pada panjang gelombang biru/optik dibandingkan inframerah tengah</li>
+<li>Koefisien limb darkening yang tidak akurat mendistorsi bentuk dasar kurva transit (U-shape) sehingga menggeser nilai (R_p/R_*)² terukur</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Matriks deret waktu spektral S(t_i, λ_j); pergeseran sub-piksel Δx diperoleh dari puncak fungsi Gaussian pada korelasi silang antar-bingkai.</p>
+<p>Hukum kuadratik I(μ)/I(1) = 1 − u_1(1 − μ) − u_2(1 − μ)², dengan μ = cos θ = √(1 − r²/R_*²).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Koreksi piksel buruk secara iteratif (misalnya 3–5 iterasi) agar tidak memunculkan puncak palsu pada CCF.</li>
-<li>Terapkan alignment sub-piksel dengan interpolasi linear/kubik ke kerangka telurik bingkai pertama sebelum menjalankan penghapusan PCA/SYSREM.</li>
+<li>Hitung prediksi teoretis u_1(λ), u_2(λ) dari model atmosfer bintang 3D/1D (misalnya STAGGER atau PHOENIX) yang dikonvolusi dengan bandpass saluran.</li>
+<li>Uji sensitivitas dengan membebaskan koefisien (atau menggunakan prior Gaussian ketat) selama fitting kurva cahaya.</li>
+<li>Bandingkan parameter geometri (a/R_*, b, i) agar konsisten di seluruh saluran panjang gelombang.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada pemrosesan spektrum waktu inframerah resolusi tinggi, sekitar ~0,2% piksel biasanya teridentifikasi sebagai outlier 5σ akibat sinar kosmik atau cacat detektor; menyaringnya secara tepat mencegah distorsi pada langkah penghapusan telurik berikutnya. Latihan: Apa bahayanya bila jumlah komponen PCA yang dihapus terlalu banyak?</p>
+<p>Contoh: Pada bintang tipe G (T_* = 5.800 K), di optik (0,5 μm) u_1 ≈ 0,48 dan u_2 ≈ 0,24 (kurva sangat melengkung), sementara di inframerah tengah (5 μm) u_1 ≈ 0,08 dan u_2 ≈ 0,12 (kurva hampir kotak datar!). Latihan 1: Mengapa kurva transit inframerah jauh lebih mudah diukur kedalamannya secara akurat dibanding optik? Latihan 2: Mengapa mengunci b dan a/R_* dari white light curve memperkecil galat kedalaman transit pada tiap saluran spektral?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada prinsip pengolahan data deret waktu; detail bahasa pemrograman skrip reduksi tidak diuraikan.</p>
+<p>Tidak membahas konstruksi model atmosfer bintang 3D hidrodinamika (cakupan Astrofisika Bintang).</p>
 <h4>Keterkaitan</h4>
-<p>Menghasilkan matriks residu bersih yang siap masuk ke algoritma korelasi silang di subbab C.</p>
-<p><strong>Sumber:</strong> Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508; van Sluijs, L. et al. (2023), MNRAS, 522, 2145-2170 (doi:10.1093/mnras/stad1103).</p>
+<p>Meneruskan ekstraksi 12A dan mendukung akurasi bentuk kurva transit di seluruh analisis.</p>
+<p><strong>Sumber:</strong> Kipping (2013), Efficient, uninformative sampling of limb darkening coefficients for two-parameter laws, MNRAS 435:2152–2160.</p>
 </details>
 <details>
-<summary><h3>C. Fungsi Korelasi Silang (CCF) dan Peta Kecepatan Kp–vsys</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan penggabungan koheren ribuan garis spektral lemah menjadi satu puncak deteksi tajam.</p>
+<summary><h3>C. Koreksi Derau Sistematis Instrumen: Ramp, Thermal Settling, dan Jitter</h3></summary>
+<p><strong>Brief:</strong> Mengidentifikasi tren instrumental khas pada observatorium ruang angkasa (HST, Spitzer, JWST) dan teknik pemodelannya.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung fungsi korelasi silang dan membaca peta signifikansi SNR pada bidang (K_p, v_sys).</p>
+<p>Pembaca mampu menerapkan model parametrik maupun Gaussian Processes (GP) untuk memisahkan sinyal transit dari tren detektor.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pembangkitan templat model spektrum resolusi tinggi (LBL) untuk satu spesies tertentu (CO, H2O, CH4, Fe)</li>
-<li>Pergeseran templat sepanjang grid kecepatan v_shift dan perhitungan koefisien korelasi Pearson per bingkai</li>
-<li>Penjumlahan CCF sepanjang lintasan orbit kandidat (K_p, v_sys) membentuk peta sinyal 2D</li>
+<li>Detektor inframerah mengalami efek penangkapan muatan (charge trapping/ramp) di awal pengamatan yang menghasilkan tren eksponensial terhadap waktu</li>
+<li>Pergeseran posisi kecil bintang pada detektor (pointing jitter) memicu variasi fluks akibat ketidakseragaman kepekaan piksel (intrapixel sensitivity)</li>
+<li>Penggunaan Gaussian Processes (GP) memungkinkan pemodelan derau berkorelasi secara non-parametrik dengan mengikutsertakan ketidakpastiannya ke dalam galat spektrum</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>CCF(t, v) = Σ_j [r(t, λ_j) − r̄] [m(λ_j(1+v/c)) − m̄] / √(Σ [r − r̄]^2 Σ [m − m̄]^2); SNR = [CCF_puncak − μ_luar] / σ_luar.</p>
+<p>Model eksponensial r(t) = 1 − a exp(−t/τ); kernel GP k(Δt) = σ² exp(−Δt / ℓ) (Matérn-3/2 atau squared exponential).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Uji berbagai kombinasi (K_p, v_sys) untuk membentuk peta 2D dan pastikan puncak terkuat jatuh tepat di nilai kecepatan orbit yang diketahui.</li>
-<li>Lakukan uji injeksi sinyal sintetis untuk memastikan penghapusan telurik tidak merusak bentuk CCF asli.</li>
+<li>Periksa grafik residu out-of-transit untuk mengidentifikasi tren waktu, pergeseran x/y, atau periodisitas orbit teleskop (misalnya 96 menit pada HST).</li>
+<li>Pilih model sistematis paling sederhana berdasarkan kriteria informasi BIC/AIC atau evidence Bayesian.</li>
+<li>Pastikan panjang skala korelasi GP tidak menyerap durasi transit itu sendiri.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Penggabungan N_garis = 1000 garis molekul identik meningkatkan SNR sebesar faktor √1000 ≈ 31,6 dibanding mencari satu garis tunggal, sehingga sinyal sangat lemah (<10^-4) pun dapat terdeteksi dari darat. Latihan: Jika puncak peta (K_p, v_sys) muncul pada K_p = 0 km s^-1 dan v_sys = 0 km s^-1, komponen apakah yang sebenarnya sedang terdeteksi?</p>
+<p>Contoh: Pada JWST MIRI/LRS, ramp eksponensial kuat biasanya terjadi dalam 20–40 menit pertama pengamatan sehingga para peneliti sering kali memotong integrasi awal tersebut sebelum memodelkan gerhana atau transit. Latihan 1: Risiko apa yang muncul jika model sistematis terlalu fleksibel (overfitting) saat dipasang ke kurva transit? Latihan 2: Mengapa metode 'divide-white' efektif menghilangkan tren umum yang sama di seluruh panjang gelombang?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada CCF klasik; konversi CCF ke fungsi likelihood Bayesian dibahas pada subbab E.</p>
+<p>Terbatas pada tren deret waktu fotometrik-spektroskopi; detail fisik cacat piksel silikon detektor dibahas pada Buku 13.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi metode inti di balik deteksi CO Snellen et al. (2010) pada subbab D.</p>
-<p><strong>Sumber:</strong> Snellen, I. A. G. et al. (2010), Nature, 465, 1049; Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508.</p>
+<p>Mendasari pembuatan spektrum transmisi final yang bebas artefak sebelum masuk ke retrieval Bab 14.</p>
+<p><strong>Sumber:</strong> Gibson et al. (2012), A Gaussian process framework for modelling instrumental systematics, MNRAS 419:2683–2694.</p>
 </details>
 <details>
-<summary><h3>D. Deteksi CO pada HD 209458 b dan Pengukuran Angin Ketinggian Tinggi</h3></summary>
-<p><strong>Brief:</strong> Menelaah studi klasik pertama deteksi langsung molekul inframerah berbasis darat sekaligus pengukuran angin planet.</p>
+<summary><h3>D. Penaksiran Galat Berkorelasi (Red Noise) dan Uji Allan Variance</h3></summary>
+<p><strong>Brief:</strong> Mengukur apakah galat residu kurva cahaya bersifat acak (white noise) atau memiliki korelasi waktu (red noise) yang memperbesar ketidakpastian.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menafsirkan pergeseran biru (blueshift) sinyal CCF sebagai ukuran langsung kecepatan angin siang-ke-malam.</p>
+<p>Pembaca mampu membuat plot binning Allan variance untuk menguji faktor inflasi galat β.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pengamatan VLT/CRIRES pada pita CO 2,3 μm selama transit HD 209458 b (Snellen et al. 2010)</li>
-<li>Pengukuran langsung gerak orbit K_p yang membuka cara penentuan massa absolut planet</li>
-<li>Temuan pergeseran biru ~2 km s^-1 pada puncak CCF sebagai bukti angin ketinggian tinggi dari sisi siang ke malam</li>
+<li>Untuk derau putih murni, deviasi standar residu yang di-bin sebanyak N titik turun sebagai 1/√N</li>
+<li>Derau berkorelasi (red noise) akibat atmosfer Bumi atau tren termal teleskop menyebabkan penurunan melambat sehingga galat kedalaman transit sebenarnya lebih besar dari estimasi naif</li>
+<li>Faktor koreksi β didefinisikan sebagai rasio deviasi standar residu ter-bin terhadap ekspektasi derau putih pada skala waktu durasi ingress/egress</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pergeseran kecepatan puncak Δv_wind = v_CCF_puncak − v_sys; nilai negatif menunjukkan aliran gas menuju pengamat (siang → malam saat transit).</p>
+<p>σ_N = √(σ_w² / N + σ_r²); faktor inflasi galat β = σ_N,aktual / σ_N,teori.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bandingkan nilai K_p dari CCF terhadap prediksi dari periode P, massa bintang M_*, dan hukum Kepler.</li>
-<li>Evaluasi apakah pergeseran negatif v_CCF melebihi ketidakpastian v_sys bintang induk sebelum mengklaim angin.</li>
+<li>Hitung deviasi standar residu model terbaik untuk berbagai ukuran bin waktu N (1, 2, 4, 8, ..., M).</li>
+<li>Plot log σ_N terhadap log N bersama garis referensi derau putih σ_1 / √N.</li>
+<li>Kalikan galat parameter kedalaman transit dengan faktor β maksimum bila β &gt; 1.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sinyal CO pada HD 209458 b memperlihatkan pergeseran biru sekitar −2 km s^-1 saat transit, sesuai dengan prediksi aliran angin siang-ke-malam yang kuat di tekanan milibar. Latihan: Mengapa gas yang mengalir dari sisi siang menuju sisi malam menghasilkan pergeseran biru tepat ketika planet berada di antara bintang dan pengamat?</p>
+<p>Contoh: Jika σ_1 = 400 ppm dan pada ukuran bin N = 16 titik (setara durasi ingress ~15 menit) diharapkan σ_16,teori = 400/√16 = 100 ppm, namun pengukuran aktual menunjukkan 135 ppm, maka β = 1,35 (galat kedalaman transit harus dinaikkan 35%!). Latihan 1: Pada kondisi apa σ_N mendatar (β terus membesar seiring N)? Latihan 2: Mengapa meremehkan red noise sering memicu klaim deteksi molekul palsu (overconfident)?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas metode pengukuran rotasi bintang maupun efek Rossiter-McLaughlin (ranah Buku 19).</p>
+<p>Fokus pada diagnostik derau kurva cahaya; metode Monte Carlo Bayesian penuh disajikan di Bab 14.</p>
 <h4>Keterkaitan</h4>
-<p>Memberikan verifikasi empiris langsung bagi model angin 3D yang dibahas pada Bab 11B.</p>
-<p><strong>Sumber:</strong> Snellen, I. A. G. et al. (2010), Nature, 465, 1049 (doi:10.1038/nature09111).</p>
+<p>Melengkapi 12C sebagai syarat kendali mutu sebelum spektrum dinyatakan siap untuk retrieval.</p>
+<p><strong>Sumber:</strong> Pont et al. (2006), The effect of red noise on planetary transit detection, MNRAS 373:231–242.</p>
 </details>
 <details>
-<summary><h3>E. Penggabungan Data Resolusi Rendah (LRS) dan Resolusi Tinggi (HRS)</h3></summary>
-<p><strong>Brief:</strong> Memadukan kekuatan kontinum luas ruang angkasa (HST/JWST) dengan ketajaman inti garis darat (VLT/ESPRESSO/CRIRES+).</p>
+<summary><h3>E. Offset Kedalaman Transit Antar-Instrumen dan Penggabungan Dataset</h3></summary>
+<p><strong>Brief:</strong> Menangani perbedaan tingkat dasar (vertical offset) ketika menggabungkan spektrum dari beberapa instrumen berbeda seperti HST/STIS, WFC3, NIRISS, dan NIRSpec.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menjelaskan mengapa penggabungan LRS + HRS memecah degenerasi awan dan kelimpahan yang gagal diselesaikan salah satu metode saja.</p>
+<p>Pembaca mampu menerapkan parameter offset bebas secara aman dan memverifikasi tumpang tindih panjang gelombang.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>LRS sensitif terhadap kontinum, awan/haze, dan tinggi skala rata-rata namun mengalami tumpang tindih pita</li>
-<li>HRS tidak sensitif terhadap kontinum (hilang saat penghapusan telurik) tetapi sangat tajam mengidentifikasi garis molekul spesifik dan kecepatan angin</li>
-<li>Kerangka likelihood gabungan (CCF-to-logL) dalam satu retrieval terpadu</li>
+<li>Variasi kecil parameter orbit yang digunakan, kalibrasi fluks, atau aktivitas bintang antar-epoch pengamatan dapat menggeser kedalaman transit keseluruhan satu instrumen relatif terhadap instrumen lain sebesar puluhan hingga ratusan ppm</li>
+<li>Penggabungan tanpa menguji offset dapat menciptakan 'lompatan' semu yang disalahartikan sebagai fitur molekular atau kemiringan aerosol</li>
+<li>Praktik terbaik mencakup tumpang tindih panjang gelombang (overlap region) dan pengenalan parameter prior offset selama retrieval</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Log-likelihood total ln L_total = ln L_LRS + ln L_HRS.</p>
+<p>Kedalaman terkoreksi δ_i,corr(λ) = δ_i(λ) + Δδ_offset,i; prior Gaussian/uniform terbatas untuk Δδ_offset,i.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Pastikan model forward LRS dan HRS menggunakan parameter atmosfer bersama (kelimpahan spesies, profil P–T) tetapi memperhitungkan resolusi dan efek pemrosesan data masing-masing.</li>
-<li>Gunakan data HRS untuk mengunci spesies ambigu (seperti CO vs CO2 atau jejak minor) lalu biarkan LRS mengunci tingkat awan dan metalitas.</li>
+<li>Identifikasi zona panjang gelombang tumpang tindih (misalnya 1,1–1,7 μm antara NIRISS dan HST/WFC3).</li>
+<li>Bandingkan nilai median dan distribusi residu antara kedua instrumen.</li>
+<li>Tambahkan parameter bebas Δδ_offset dalam model retrieval jika tidak ada jaminan mutlak ketiadaan aktivitas bintang antar-epoch.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada kasus Jupiter panas yang sebagian tertutup awan tipis, LRS hanya melihat fitur H2O teredam, sementara HRS menembus di atas dek awan melalui inti garis tajam pada tekanan mikrobar, mengonfirmasi kelimpahan gas secara tegas. Latihan: Informasi fisik apa yang hilang dari data HRS saat langkah normalisasi kontinum dan penghapusan PCA dijalankan?</p>
+<p>Contoh: Pada gabungan data HST/WFC3 dan JWST/NIRSpec G395H, perbedaan epoch 5 tahun pada bintang sedikit aktif dapat menggeser baseline sebesar ±50–150 ppm akibat berubahnya fraksi bintik bintang. Latihan 1: Bahaya apa yang timbul jika offset bebas diperbolehkan pada dua instrumen tanpa wilayah tumpang tindih sama sekali? Latihan 2: Bagaimana cara membedakan offset instrumental dari lonjakan fisik akibat pita serapan molekul?</p>
 <h4>Batas Cakupan</h4>
-<p>Implementasi teknis perangkat lunak gabungan spesifik berada di luar lingkup bab ini.</p>
+<p>Efek fisik bintik bintang sebagai penyebab offset dibahas mendalam pada Bab 13.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan spektroskopi darat Bab 12 dengan retrieval Bayesian komprehensif Bab 14.</p>
-<p><strong>Sumber:</strong> Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Menghubungkan pengolahan data Bab 12 dengan efek kontaminasi bintang Bab 13.</p>
+<p><strong>Sumber:</strong> Alderson et al. (2023), Early Release Science of the exoplanet WASP-39b with JWST NIRSpec G395H, Nature 614:664–669.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Atmosfer Atas, Escape Hidrodinamik, dan Garis Helium</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memindai lapisan teratas atmosfer planet (termosfer dan eksosfer) tempat radiasi ekstrem UV bintang memicu kehilangan massa hidrodinamik, menggunakan diagnostik Lyman-alfa dan triplet metastabil He I 1083 nm.</p>
+<summary><h2>Bab 13: Kontaminasi Bintang (Transit Light Source Effect)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah bagaimana ketidakseragaman fotosfer bintang induk—bintik dingin (starspots) dan fakula panas (faculae)—menciptakan sinyal spektral semu yang dapat meniru uap air atau kemiringan Rayleigh atmosfer planet.</p>
 <details>
-<summary><h3>A. Pemanasan Fotoevaporasi dan Struktur Termosfer/Eksosfer</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan mekanisme penyerapan foton EUV/X-ray yang memanaskan gas atmosfer atas hingga mencapai kecepatan lepas.</p>
+<summary><h3>A. Mekanisme Fisika Transit Light Source Effect (TLSE)</h3></summary>
+<p><strong>Brief:</strong> Menurunkan faktor kontaminasi spektral ε_λ ketika bintang yang tidak terokultasi memiliki spektrum berbeda dari pita transit.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membedakan kehilangan massa Jeans (termal partikel tunggal) dari escape hidrodinamik (aliran fluida kolektif).</p>
+<p>Pembaca mampu menurunkan persamaan ε_λ dan memprediksi kapan bintik dingin menimbulkan fitur serapan air palsu.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Penyerapan foton berenergi tinggi (XUV, λ < 91,2 nm) oleh atom H dan He pada tekanan nanobar–mikrobar</li>
-<li>Suhu termosfer melonjak hingga 5.000–10.000 K sehingga atmosfer mengembang melampaui radius Roche</li>
-<li>Estimasi laju kehilangan massa berbasis batas energi (energy-limited escape)</li>
+<li>Transit primer membandingkan fluks cahaya di dalam transit (yang terhalang di pita lintasan planet) terhadap rata-rata fluks seluruh cakram bintang di luar transit</li>
+<li>Jika planet melintasi wilayah fotosfer yang lebih terang dari rata-rata cakram (karena bintik dingin berada di luar lintasan), kedalaman transit tampak lebih besar pada panjang gelombang di mana bintik lebih gelap</li>
+<li>Pada bintang katai M dingin (T_* &lt; 3.500 K), bintik bintang mengandung molekul H2O yang dapat menyuntikkan fitur air palsu ke spektrum transmisi planet</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Laju kehilangan massa energy-limited: Ṁ = (η π R_p^3 F_XUV) / (G M_p K_tide), dengan η efisiensi pemanasan (~0,1–0,3) dan K_tide faktor koreksi pasang surut.</p>
+<p>Faktor kontaminasi ε_λ = 1 / [1 − f_spot(1 − F_spot/F_phot) − f_fac(1 − F_fac/F_phot)]; kedalaman teramati D_obs(λ) = ε_λ · D_true(λ).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung parameter Jeans λ_J = G M_p m / (k_B T R_p): bila λ_J ≲ 2–3, aliran hidrodinamik (blow-off) terjadi.</li>
-<li>Bandingkan energi total radiasi XUV yang diterima selama hidup bintang terhadap energi ikat gravitasi selubung gas.</li>
+<li>Tetapkan fraksi tutupan area bintik f_spot, fakula f_fac, serta selisih temperatur ΔT_spot dan ΔT_fac.</li>
+<li>Ambil spektrum fotosfer, bintik, dan fakula dari kisi model bintang (misalnya PHOENIX).</li>
+<li>Hitung ε_λ pada seluruh rentang panjang gelombang dan kalikan dengan kedalaman transit geometris planet.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Planet Jupiter panas yang menerima F_XUV = 5 × 10^4 erg s^-1 cm^-2 (50 W m^-2) dengan η = 0,15 dan R_p = 1,2 R_J mengalami kehilangan massa orde 10^10–10^11 g s^-1 (10^7–10^8 kg s^-1). Latihan: Mengapa sub-Neptunus lebih rentan kehilangan seluruh selubung H2/He dibanding Jupiter panas pada jarak orbit sama?</p>
+<p>Contoh: Pada bintang katai M dengan f_spot = 0,10 dan rasio fluks F_spot/F_phot = 0,5 di optik (0,6 μm), faktor kontaminasi adalah ε = 1 / (1 − 0,10 × 0,5) = 1 / 0,95 ≈ 1,053 (+5,3% pembesaran kedalaman transit semu!). Pada 4,5 μm di mana F_spot/F_phot = 0,8, ε hanya ~1,020. Latihan 1: Bagaimana tanda kemiringan spektral berubah jika fakula panas (F_fac &gt; F_phot) mendominasi di luar lintasan transit? Latihan 2: Mengapa TLSE jauh lebih parah pada bintang katai M dibanding bintang tipe G?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada fisika dasar atmosfer atas; dampak evolusioner jangka panjang pada populasi radius planet dibahas di Buku 23.</p>
+<p>Fokus pada bintik/fakula tak terokultasi; lintasan langsung di atas bintik (spot crossing) dibahas pada Subbab 13B.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi pengantar langsung bagi diagnostik Lyman-alfa (subbab B) dan He I 1083 nm (subbab C).</p>
-<p><strong>Sumber:</strong> Spake, J. J. et al. (2018), Nature, 557, 68-70; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Menjadi prasyarat penting untuk menafsirkan klaim atmosfer pada planet zona layak huni katai M (Bab 15–16).</p>
+<p><strong>Sumber:</strong> Rackham et al. (2018), The Transit Light Source Effect: False Spectral Features and Incorrect Densities for M-dwarf Transiting Planets, ApJ 853:122.</p>
 </details>
 <details>
-<summary><h3>B. Diagnostik Garis Lyman-alfa dan Absorpsi Medium Antarbintang</h3></summary>
-<p><strong>Brief:</strong> Membahas kekuatan serta kendala utama pengamatan transit ultraviolet pada garis hidrogen Lyman-α (121,57 nm).</p>
+<summary><h3>B. Peristiwa Lintasan Bintik Bintang (Starspot Crossings)</h3></summary>
+<p><strong>Brief:</strong> Mengenali lonjakan fluks singkat (bump) di tengah kurva cahaya saat planet melewati bintik gelap atau fakula terang.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan mengapa inti garis Ly-α hilang diserap gas hidrogen antarbintang sehingga pengamatan harus bertumpu pada sayap garis.</p>
+<p>Pembaca mampu memodelkan anomali kurva cahaya spot crossing dan memanfaatkannya untuk mengukur suhu bintik bintang secara langsung.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kedalaman transit Ly-α dapat mencapai 10–50%—jauh melampaui transit optik 1–2%—karena awan hidrogen raksasa</li>
-<li>Absorpsi kuat oleh hidrogen netral medium antarbintang (ISM) menutupi rentang ±50–100 km s^-1 di sekitar inti garis</li>
-<li>Penambahan emisi geokorona Bumi yang membatasi presisi pada bagian inti spektrum HST/STIS</li>
+<li>Ketika planet menutupi bintik bintang yang lebih dingin dan redup dari fotosfer sekitarnya, fluks yang hilang berkurang sehingga muncul tonjolan positif pada kurva transit</li>
+<li>Sebaliknya, melewati fakula panas menghasilkan cekungan negatif tambahan</li>
+<li>Panjang gelombang memodulasi amplitudo tonjolan: sangat besar di panjang gelombang biru dan mengecil di inframerah</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Penampang serapan resonansi Ly-α pada 121,567 nm; kecepatan pergeseran Doppler sayap biru/merah yang lolos dari serapan ISM.</p>
+<p>Amplitudo tonjolan ΔF_spot ≈ (R_spot / R_*)² (1 − F_spot / F_phot); durasi lintasan Δt_spot.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hanya analisis fluks pada sayap biru (−200 sampai −50 km s^-1) dan sayap merah (+50 sampai +200 km s^-1) yang bebas serapan ISM.</li>
-<li>Bandingkan durasi transit Ly-α terhadap transit optik untuk mengukur ukuran ekor hidrogen asimetris.</li>
+<li>Identifikasi residu positif singkat yang konsisten di berbagai saluran panjang gelombang (berkurang ke arah merah).</li>
+<li>Masker titik waktu spot crossing atau modelkan bersama (misalnya kode fleck/ellc/catwoman).</li>
+<li>Ekstrak suhu bintik T_spot dari ketergantungan panjang gelombang amplitudo tonjolan.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengamatan Ly-α pada planet sub-Neptunus panas menunjukkan peredupan asimetris besar pada sayap biru yang berlangsung berjam-jam setelah akhir transit optik, menandakan ekor gas yang didorong angin bintang. Latihan: Mengapa teleskop luar angkasa mutlak diperlukan untuk pengamatan garis Ly-α?</p>
+<p>Contoh: Pada bintang aktif seperti HD 189733 atau TRAPPIST-1, melintasi bintik yang 30% lebih redup seluas ukuran planet dapat menciptakan tonjolan ~30% dari kedalaman transit (ratusan hingga ribuan ppm). Latihan 1: Bagaimana cara membedakan bump akibat spot crossing dari derau sinar kosmik sesaat? Latihan 2: Mengapa mengabaikan spot crossing saat fitting kedalaman transit dapat membuat radius planet tampak terlalu kecil?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas fisika medium antarbintang secara luas (ranah rumpun Galaksi dan Medium Antarbintang).</p>
+<p>Tidak membahas teori dinamo magnetik pembentukan bintik bintang.</p>
 <h4>Keterkaitan</h4>
-<p>Mengungkap keterbatasan UV yang dijawab oleh penanda inframerah helium pada subbab C.</p>
-<p><strong>Sumber:</strong> Spake, J. J. et al. (2018), Nature, 557, 68-70; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Meneruskan 13A dan memengaruhi ekstraksi kurva cahaya pada Bab 12.</p>
+<p><strong>Sumber:</strong> Pont et al. (2013), The prevalence of dust on the exoplanet HD 189733b from Hubble and Spitzer observations, MNRAS 432:2917–2944.</p>
 </details>
 <details>
-<summary><h3>C. Triplet Metastabil Helium (He I 1083 nm) sebagai Pelacak Erosi Atmosfer</h3></summary>
-<p><strong>Brief:</strong> Menganalisis terobosan pengamatan erosi atmosfer di inframerah dekat yang bebas absorpsi medium antarbintang.</p>
+<summary><h3>C. Kemiringan Optik Ekstrem: Membedakan TLSE dari Hamburan Rayleigh</h3></summary>
+<p><strong>Brief:</strong> Menyusun uji diagnostik untuk memastikan kemiringan biru pada 0,3–1,0 μm berasal dari kabut planet, bukan bintik bintang.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menjelaskan pembentukan tingkat metastabil helium 2^3S dan keunggulan observasi triplet 1083 nm dari ruang angkasa maupun darat.</p>
+<p>Pembaca mampu membandingkan amplitudo kemiringan terukur terhadap 4H dan menguji korelasi dengan variasi kecerahan fotometri bintang.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tiga komponen garis triplet: 1082,909 nm, 1083,025 nm, dan 1083,034 nm</li>
-<li>Bebas absorpsi ISM dan dapat diamati secara beresolusi tinggi oleh spektrograf darat (misalnya CARMENES, NIRSPEC) maupun HST/JWST</li>
-<li>Ketergantungan populasi tingkat metastabil pada rasio radiasi EUV pengion terhadap radiasi mid-UV (λ < 260 nm) pemecah keadaan</li>
+<li>Baik bintik dingin tak terokultasi maupun hamburan Rayleigh menghasilkan kenaikan kedalaman transit ke arah biru/UV</li>
+<li>Ciri khas kontaminasi bintik adalah kemiringan jauh melampaui −4H (sering −10H hingga −20H) disertai lompatan molekular bintang (TiO, FeH, H2O)</li>
+<li>Sebaliknya, fakula panas tak terokultasi dapat membalikkan kemiringan menjadi turun ke arah biru (blue-down slope)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Rasio kedalaman serapan ekstra ΔD_He = D(1083 nm) − D_kontinum; waktu hidup keadaan metastabil He I 2^3S sangat panjang (sekitar 2,2 jam).</p>
+<p>Indeks kemiringan efektif α_eff = (1/H) · dR_p/d(ln λ); ambang kecurigaan TLSE bila |α_eff| &gt; 4–6.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Periksa rasio fluks bintang F_EUV / F_midUV: bintang tipe-K biasanya menghasilkan rasio paling ideal untuk mempopulasi He I 2^3S.</li>
-<li>Pisahkan garis helium planet dari garis helium atas atmosfer Bumi (airglow) menggunakan pergeseran Doppler orbital.</li>
+<li>Hitung α_eff pada rentang optik 0,35–0,85 μm.</li>
+<li>Periksa apakah model bintang multi-suhu (1 fotosfer + 1 bintik + 1 fakula) mampu mereproduksi spektrum tanpa atmosfer planet sama sekali.</li>
+<li>Lakukan pemantauan fotometri jangka panjang di luar transit untuk menaksir amplitudo rotasi bintang akibat bintik.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Spake et al. (2018) pertama kali mendeteksi atmosfer menguap melalui triplet He I 1083 nm pada WASP-107 b memakai HST/WFC3, membuka era pelacakan erosi atmosfer dari darat dengan presisi tinggi. Latihan: Mengapa bintang katai-K aktif menjadi inang terbaik untuk mendeteksi He I 1083 nm dibanding bintang tipe-A panas?</p>
+<p>Contoh: Pada TRAPPIST-1b dan TRAPPIST-1g, beberapa pengamatan awal memperlihatkan kemiringan biru curam yang jauh melebihi batas tinggi skala planet berbatu; analisis TLSE menunjukkan kontaminasi bintang dapat menjelaskan fitur tersebut secara penuh. Latihan 1: Mengapa bintik dingin di luar lintasan menghasilkan kemiringan naik ke arah biru sementara fakula menghasilkan kemiringan turun? Latihan 2: Mengapa pengukuran spektrum di luar transit (out-of-transit baseline) sangat berguna untuk membatasi f_spot?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada fisika spektroskopi garis; simulasi magnetohidrodinamika ekor plasma dibahas ringkas di subbab E.</p>
+<p>Terbatas pada diagnostik tingkat spektrum; pemodelan retrieval bersama dibahas pada Subbab 13D.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan teknik resolusi tinggi Bab 12 dengan fenomena kehilangan massa subbab A.</p>
-<p><strong>Sumber:</strong> Spake, J. J. et al. (2018), Nature, 557, 68-70 (doi:10.1038/s41586-018-0067-5).</p>
+<p>Mengkritisi interpretasi awal hamburan Rayleigh pada Bab 8A.</p>
+<p><strong>Sumber:</strong> Lim et al. (2023), Atmospheric Reconnaissance of TRAPPIST-1 b with JWST/NIRISS: Evidence for Strong Stellar Contamination in the Transmission Spectra, ApJL 955:L22.</p>
 </details>
 <details>
-<summary><h3>D. Penentuan Laju Kehilangan Massa dan Ekor Kometaris</h3></summary>
-<p><strong>Brief:</strong> Memetakan hubungan antara kedalaman serta asimetri kurva cahaya He I/Ly-α terhadap laju erosi aktual planet.</p>
+<summary><h3>D. Pemodelan Bersama Atmosfer Planet dan Heterogenitas Bintang</h3></summary>
+<p><strong>Brief:</strong> Menjalankan retrieval gabungan yang menyertakan parameter bintik/fakula bintang secara langsung ke dalam ruang posterior Bayesian.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menggunakan model angin isotropik (Parker wind) dan asimetri ingress-egress untuk menaksir Ṁ.</p>
+<p>Pembaca mampu merumuskan likelihood gabungan dan membaca degenerasi antara kelimpahan H2O planet dengan fraksi bintik bintang.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Hampiran aliran angin isotropik isotermal (model Parker wind) sebagai model cepat estimasi Ṁ</li>
-<li>Tanda khas ekor kometaris: serapan ekstra berlangsung lebih lama pasca-egress dibanding pra-ingress</li>
-<li>Degenerasi antara suhu termosfer T_term dan laju kehilangan massa Ṁ</li>
+<li>Pengabaian TLSE saat menjalankan retrieval menghasilkan interval kredibel yang terlalu sempit dan klaim deteksi H2O palsu</li>
+<li>Memasukkan parameter (f_spot, T_spot, f_fac, T_fac) memungkinkan distribusi posterior menyebarkan ketidakpastian aktivitas bintang secara jujur</li>
+<li>Perbandingan Bayes factor antara model TLSE-murni (tanpa atmosfer) vs model TLSE+atmosfer menjadi standar wajib untuk planet kecil katai M</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Radius sonik r_s = G M_p / (2 c_s^2), dengan kecepatan suara c_s = √(k_B T_term / (μ m_u)).</p>
+<p>Vektor parameter diperluas θ = [θ_planet, f_spot, T_spot, f_fac, T_fac]; Bayes factor B = Z(TLSE+Atm) / Z(TLSE-only).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Cocokkan kedalaman dan lebar profil garis He I 1083 nm pada kisi parameter (Ṁ, T_term).</li>
-<li>Periksa pergeseran kecepatan puncak garis helium (blueshift beberapa km s^-1) sebagai bukti interaksi dengan angin bintang.</li>
+<li>Bangun model fluks kontaminasi ε_λ(f_spot, T_spot, f_fac, T_fac) pada tiap evaluasi forward model.</li>
+<li>Pastikan prior spektrum fotosfer konsisten dengan temperatur efektif T_* yang terukur secara spektroskopik.</li>
+<li>Evaluasi Δ ln Z: hanya klaim atmosfer jika Δ ln Z &gt; 3–5 (bukti kuat terhadap model bintang murni).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Bila sebuah planet sub-Neptunus menunjukkan peredupan ekstra 1,5% pada He I 1083 nm yang bertahan 45 menit setelah akhir transit optik, ekor kometaris planet tersebut terbentang ratusan ribu kilometer di belakang lintasan orbitnya. Latihan: Mengapa nilai T_term harus dibatasi secara terpisah agar estimasi Ṁ tidak melenceng satu orde besaran?</p>
+<p>Contoh: Pada LHS 1140b, analisis JWST NIRISS yang memodelkan TLSE bersama atmosfer N2/CO2 berhasil memisahkan kontaminasi bintik bintang di optik (&lt; 1,2 μm) dari sinyal potensial di atas ~2 μm. Latihan 1: Apa keuntungan mengambil spektrum baseline bintang out-of-transit resolusi tinggi sebelum menjalankan retrieval gabungan? Latihan 2: Mengapa dua kunjungan transit pada waktu berbeda dapat menunjukkan perbedaan amplitudo TLSE?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas evolusi kimia inti batuan sisa penguapan (super-Earth bare core).</p>
+<p>Implementasi teknis nested sampling Bayesian dikaji penuh pada Bab 14.</p>
 <h4>Keterkaitan</h4>
-<p>Berhubungan dengan interaksi angin bintang pada subbab E dan batas asumsi 1D pada Bab 15.</p>
-<p><strong>Sumber:</strong> Spake, J. J. et al. (2018), Nature, 557, 68-70; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Menjadi jembatan metodologis menuju retrieval Bayesian pada Bab 14 dan studi kasus TRAPPIST-1 pada Bab 15.</p>
+<p><strong>Sumber:</strong> Pinhas et al. (2018), Retrieval of planetary and stellar properties in transmission spectroscopy with Aura, MNRAS 480:5314–5331.</p>
 </details>
 <details>
-<summary><h3>E. Interaksi Angin Bintang dengan Atmosfer Atas Planet</h3></summary>
-<p><strong>Brief:</strong> Mengulas bagaimana tekanan dinamis angin bintang dan medan magnet membentuk morfologi ekor atmosfer atas.</p>
+<summary><h3>E. Variabilitas Aktivitas Bintang Antar-Epoch Pengamatan</h3></summary>
+<p><strong>Brief:</strong> Menilai konsekuensi rotasi bintang dan siklus magnetik ketika beberapa transit dari bulan atau tahun berbeda digabungkan.</p>
 <h4>Tujuan</h4>
-<p>Pembaca memahami pengaruh kecepatan, kerapatan, dan medan magnet angin bintang terhadap bentuk spektrum transit atmosfer atas.</p>
+<p>Pembaca mampu menentukan kriteria apakah beberapa kunjungan transit aman dirata-ratakan atau harus dianalisis terpisah.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pembentukan kejutan busur (bow shock) di depan planet ketika angin bintang bertumbukan dengan aliran fotoevaporasi</li>
-<li>Kemungkinan deteksi medan magnet planet melalui peredaman atau pembelokan aliran ion teramati</li>
-<li>Keterbatasan menyimpulkan kekuatan medan magnet secara unik tanpa memodelkan angin bintang secara bersamaan</li>
+<li>Karena bintang berotasi dan bintik berkembang dalam skala hari hingga bulan, setiap kunjungan transit melihat konfigurasi bintik/fakula berbeda</li>
+<li>Merata-ratakan kurva cahaya dari kunjungan yang sangat berbeda tingkat aktivitasnya dapat mengaburkan sinyal nyata atau meninggalkan residu sistematis</li>
+<li>Penggabungan terbaik dilakukan dengan memodelkan offset dan parameter TLSE terpisah per epoch sebelum menggabungkan kendala planet</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Tekanan dinamis angin bintang P_ram = ρ_w v_w^2 dibandingkan tekanan magnetik P_mag = B^2 / (2 μ_0).</p>
+<p>Periode rotasi bintang P_rot [hari], amplitudo fotometri ΔF_rot [%], parameter kunjungan k ∈ {1, ..., K}.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Gunakan profil garis asimetris resolusi tinggi pada He I 1083 nm dan Ly-α untuk melacak arah dorongan angin bintang.</li>
-<li>Perhatikan apakah fluks pra-ingress turut menunjukkan serapan (tanda bow shock melampaui depan planet).</li>
+<li>Pantau indeks rotasi dan fluks baseline absolut pada setiap epoch transit.</li>
+<li>Bandingkan spektrum transmisi antar-kunjungan secara pasangan menggunakan uji χ² tereduksi.</li>
+<li>Jika signifikan berbeda (&gt; 2–3σ), tahan penggabungan langsung dan terapkan retrieval multi-epoch.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pergeseran biru sebesar −10 km s^-1 pada inti garis helium tidak hanya mencerminkan laju fotoevaporasi murni, melainkan tekanan dinamis angin bintang yang menyapu aliran gas menjauhi bintang menuju pengamat saat transit. Latihan: Sebutkan dua parameter bintang yang sulit diukur namun sangat menentukan P_ram.</p>
+<p>Contoh: TRAPPIST-1 memiliki periode rotasi ~3,3 hari dan mengalami flare berulang. Dua kunjungan transit terpisah sebulan dapat berbeda kedalaman baseline sebesar beberapa puluh ppm serta memiliki bentuk kemiringan optik berbeda. Latihan 1: Kapan penggabungan multi-visit justru mutlak diperlukan meskipun terdapat risiko variabilitas? Latihan 2: Bagaimana cara mendeteksi dan memangkas flare bintang singkat selama integrasi TSO?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas teori astrofisika plasma angin bintang maupun fisika aurora magnetosfer secara penuh.</p>
+<p>Tidak membahas fisika flare koronal bintang secara rinci.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup pembahasan lapisan atmosfer teratas sebelum masuk ke mesin inferensi statistik Bab 14.</p>
-<p><strong>Sumber:</strong> Spake, J. J. et al. (2018), Nature, 557, 68-70; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Menutup isu kontaminasi bintang Bab 13 sebelum membahas inferensi Bayesian penuh pada Bab 14.</p>
+<p><strong>Sumber:</strong> Iyer &amp; Line (2020), The Influence of Stellar Contamination on the Interpretation of Near-infrared Transmission Spectra of Sub-Neptunes around M-dwarfs, ApJ 889:78.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Atmospheric Retrieval dan Inferensi Bayesian</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas metode statistik invers yang menerjemahkan spektrum teramati menjadi distribusi probabilitas posterior untuk suhu, kelimpahan molekul, sifat aerosol, dan kontaminasi bintang.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas kerangka statistik inversi yang mengubah spektrum observasi beserta ketidakpastiannya menjadi distribusi probabilitas posterior temperatur, komposisi kimia, dan sifat awan.</p>
 <details>
-<summary><h3>A. Perumusan Masalah Invers dari Spektrum ke Parameter Atmosfer</h3></summary>
-<p><strong>Brief:</strong> Membedakan pendekatan grid model maju (forward grid) dari retrieval bebas (free retrieval) berbasis teorema Bayes.</p>
+<summary><h3>A. Teorema Bayes, Prior, Likelihood, dan Evidence</h3></summary>
+<p><strong>Brief:</strong> Merumuskan persoalan inversi atmosfer secara probabilistik menggunakan teorema Bayes dan fungsi likelihood Gaussian.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menuliskan fungsi likelihood Gaussian dan merumuskan himpunan parameter θ beserta ruang priornya.</p>
+<p>Pembaca mampu menuliskan posterior P(θ|D,M), memilih prior tidak bias, dan menjelaskan makna evidence Z untuk seleksi model.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Teorema Bayes menghubungkan distribusi posterior P(θ | d), fungsi likelihood P(d | θ), prior P(θ), dan bukti Z</li>
-<li>Retrieval bebas membiarkan kelimpahan molekul X_i bebas tanpa mengunci kesetimbangan termokimia</li>
-<li>Perbedaan retrieval berbasis kisi (grid) yang cepat namun kaku dibanding retrieval bebas yang fleksibel namun berdimensi tinggi</li>
+<li>Forward model memetakan parameter fisis θ (suhu, kelimpahan gas, tekanan awan) menjadi prediksi spektrum M(θ)</li>
+<li>Teorema Bayes menggabungkan pengetahuan awal (prior P(θ)) dengan kecocokan data (likelihood L(D|θ)) untuk menghasilkan distribusi posterior</li>
+<li>Integral normalisasi atau evidence Z memungkinkan perbandingan objektif antar-model dengan jumlah parameter berbeda (pisau cukur Occam otomatis)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>P(θ | d) = [P(d | θ) P(θ)] / Z, dengan ln P(d | θ) = −½ Σ_i [(d_i − m_i(θ)) / σ_i]^2 − ½ Σ_i ln(2π σ_i^2).</p>
+<p>P(θ|D,M) = P(D|θ,M) P(θ|M) / Z; ln L = −½ ∑ [(d_i − m_i(θ))² / σ_i² + ln(2π σ_i²)]; Bayes factor B_12 = Z_1 / Z_2.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Tentukan daftar parameter minimum θ: {T, R_0/P_0, log10 X_H2O, log10 X_CO2, log10 X_CH4, log10 P_cloud, ...}.</li>
-<li>Jalankan forward model m(θ) (Bab 3) dan evaluasi ln P(d | θ) pada setiap langkah sampler.</li>
+<li>Tentukan parameter bebas θ dan batas prior fisik yang wajar (misalnya 10^-12 ≤ X_i ≤ 1 dengan syarat ∑ X_i ≤ 1).</li>
+<li>Definisikan fungsi log-likelihood termasuk matriks kovarians jika ada galat berkorelasi antar saluran.</li>
+<li>Hitung ln Z untuk setiap hipotesis model (dengan dan tanpa spesies tertentu) guna mengukur signifikansi deteksi.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada retrieval transmisi JWST NIRSpec PRISM 100 titik data, model standar sering memiliki 10–15 parameter bebas; bila matriks kovarians Σ_D tidak diagonal, gunakan −½ (d − m)^T Σ_D^-1 (d − m). Latihan: Sebutkan satu situasi ilmiah ketika retrieval bebas lebih unggul daripada pencocokan grid kesetimbangan kimia.</p>
+<p>Contoh: Jika model dengan CO2 menghasilkan ln Z_1 = −110,2 dan model tanpa CO2 menghasilkan ln Z_0 = −121,7, maka Δ ln Z = 11,5. Pada skala Jeffreys/Trotta, nilai Δ ln Z &gt; 5 dikategorikan sebagai bukti sangat kuat (~5σ deteksi CO2). Latihan 1: Mengapa penggunaan prior seragam linear vs prior log-uniform sangat memengaruhi batas atas molekul tak terdeteksi? Latihan 2: Mengapa nilai χ² minimum saja tidak cukup untuk memilih model terbaik?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada aplikasi astrofisika atmosfer; bukti formal teorema statistik Bayes dasar diasumsikan diketahui.</p>
+<p>Terbatas pada aplikasi astrofisika atmosfer; teori umum probabilitas Bayesian dibahas pada Bidang 01.</p>
 <h4>Keterkaitan</h4>
-<p>Mengintegrasikan seluruh forward model Bab 2–7 ke dalam satu mesin inferensi terpadu.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N., & Seager, S. (2009), ApJ, 707, 24-39; Benneke, B., & Seager, S. (2012), ApJ, 753, 100-121.</p>
+<p>Menyatukan semua komponen fisika Bab 2–13 ke dalam mesin inferensi tunggal.</p>
+<p><strong>Sumber:</strong> Madhusudhan (2018), Atmospheric Retrieval of Exoplanets, Handbook of Exoplanets (arXiv:1808.04848).</p>
 </details>
 <details>
-<summary><h3>B. Sampling Bersarang (Nested Sampling) dan Perhitungan Bukti Bayesian</h3></summary>
-<p><strong>Brief:</strong> Membandingkan algoritma MCMC terhadap Nested Sampling dalam menjelajahi ruang parameter multimodal dan menghitung bukti model Z.</p>
+<summary><h3>B. Algoritma Sampling: MCMC vs Nested Sampling</h3></summary>
+<p><strong>Brief:</strong> Membandingkan efisiensi, konvergensi, dan kemampuan menghitung evidence antara Markov Chain Monte Carlo (emcee) dan Nested Sampling (MultiNest/UltraNest).</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan mekanisme Nested Sampling dalam mengevaluasi integral bukti multidimensi secara efisien.</p>
+<p>Pembaca mampu memilih sampler yang tepat untuk dimensi parameter tinggi dan distribusi posterior multimodal.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Keunggulan Nested Sampling (Skilling 2006; MultiNest; dynesty) untuk menghitung Bayesian evidence Z secara otomatis</li>
-<li>Kemampuan menangani distribusi posterior multimodal (misalnya beberapa solusi awan vs berat molekul)</li>
-<li>Peran jumlah live points (N_live) dalam akurasi estimasi ln Z dan ketidakpastiannya</li>
+<li>MCMC menelusuri daerah berprobabilitas tinggi untuk memetakan posterior lokal, tetapi tidak secara langsung menghitung evidence Z dengan mudah</li>
+<li>Nested sampling menyusutkan volume prior secara berurutan ke cangkang likelihood lebih tinggi sehingga menghasilkan baik posterior maupun evidence Z sekaligus</li>
+<li>Pada retrieval atmosfer modern (10–25 parameter bebas dengan potensi degenerasi multimodal), nested sampling menjadi standar emas komunitas</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bukti Bayesian Z = ∫ L(θ) π(θ) dθ, dengan ln Z digunakan langsung untuk membandingkan dua model bersaing melalui faktor Bayes B_12 = Z_1 / Z_2.</p>
+<p>Jumlah live points N_live (biasanya 400–2.000), kriteria konvergensi dlogZ (≤ 0,5), acceptance fraction, autocorrelation time τ_auto.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Inisialisasi titik aktif (live points) dari distribusi prior π(θ), lalu secara iteratif ganti titik ber-likelihood terendah dengan titik baru yang memenuhi L > L_min.</li>
-<li>Pastikan jumlah live points memadai (biasanya 400–1.000 untuk retrieval 10–15 dimensi) dan periksa konvergensi galat ln Z.</li>
+<li>Gunakan MultiNest atau UltraNest jika tujuan utama mencakup penghitungan Bayes factor deteksi molekul.</li>
+<li>Gunakan MCMC (emcee) hanya jika fokus pada eksplorasi parameter model tunggal yang cepat dan unimodal.</li>
+<li>Selalu verifikasi konvergensi dengan memeriksa apakah menggandakan N_live menghasilkan posterior dan ln Z yang stabil.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di dalam kode modern seperti POSEIDON, petitRADTRANS, dan PLATON, Nested Sampling menjadi standar baku karena langsung memberikan peta sudut (corner plot) posterior sekaligus angka ln Z untuk uji deteksi molekul. Latihan: Mengapa MCMC klasik (seperti Metropolis-Hastings) sulit menghitung integral bukti Z secara akurat pada ruang 15 dimensi?</p>
+<p>Contoh: Retrieval standar 15 parameter bebas pada spektrum JWST NIRSpec G395H (200 bin panjang gelombang) dengan N_live = 1.000 umumnya membutuhkan 10^5–10^6 evaluasi forward model; oleh sebab itu tiap evaluasi harus selesai dalam milidetik. Latihan 1: Kapan posterior multimodal paling sering muncul dalam spektroskopi transmisi? Latihan 2: Mengapa nilai dlogZ yang terlalu longgar membuat estimasi signifikansi deteksi tidak akurat?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas detail optimisasi paralel MPI maupun perangkat keras klaster komputasi.</p>
+<p>Tidak membahas pembuktian matematis ergodisitas rantai Markov.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi mesin hitung di balik kriteria deteksi statistik subbab E.</p>
-<p><strong>Sumber:</strong> Benneke, B., & Seager, S. (2012), ApJ, 753, 100-121; Mollière, P. et al. (2019), A&A, 627, A67.</p>
+<p>Meneruskan 14A ke detail desain parameterisasi retrieval pada Subbab 14C.</p>
+<p><strong>Sumber:</strong> Buchner (2023), Nested Sampling Methods, Statistics Surveys 17:169–215.</p>
 </details>
 <details>
-<summary><h3>C. Pemilihan Prior dan Risiko Bias pada Rasio C/O</h3></summary>
-<p><strong>Brief:</strong> Menelaah bagaimana pemilihan prior yang tampak 'tidak informatif' tetap dapat membias hasil inferensi rasio unsur.</p>
+<summary><h3>C. Parameterisasi Retrieval: Profil P–T, Free Chemistry vs Equilibrium</h3></summary>
+<p><strong>Brief:</strong> Menentukan pilihan arsitektur forward model yang paling seimbang antara fleksibilitas dan risiko overfitting.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali bias matematis prior pada parameter turunan seperti rasio C/O dan menerapkan uji sensitivitas prior.</p>
+<p>Pembaca mampu membedakan retrieval kimia bebas (free retrieval) dari kimia kesetimbangan (C/O, [M/H]) beserta implikasinya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Prior log-seragam pada kelimpahan gas (log10 X_i ∈ [−12, −1]) vs prior CLR (centered log-ratio) agar jumlah Σ X_i ≤ 1</li>
-<li>Temuan Line et al. (2013): pada data fotometrik terbatas, prior tak informatif dapat membias rasio C/O ke arah nilai surya (~0,55) atau mendekati 1</li>
-<li>Pentingnya memvisualisasikan distribusi 'prior predictive' sebelum menafsirkan puncak posterior</li>
+<li>Free retrieval memperlakukan kelimpahan tiap molekul (H2O, CO2, CH4, CO, SO2) sebagai parameter konstan independen, sehingga mampu menangkap proses non-ekuilibrium tanpa asumsi awal</li>
+<li>Chemically consistent retrieval hanya memvariasikan metalisitas [M/H] dan rasio C/O lalu menghitung seluruh kelimpahan gas dari keseimbangan termokimia, menghemat banyak parameter tetapi bisa membiaskan sinyal fotokimia</li>
+<li>Profil P–T dapat diparameterisasi sebagai isotermal (untuk transmisi terbatas), Guillot 2-pita, atau profil node spline fleksibel</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Rasio C/O = (X_CO + X_CH4 + X_CO2) / (X_H2O + X_CO + 2 X_CO2).</p>
+<p>Metalisitas [M/H] = log10(Z/Z_☉), rasio C/O, parameter profil P–T (κ_IR, γ, T_int, T_irr), parameter awan/haze (P_cloud, a_haze, γ_haze).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bandingkan distribusi posterior terhadap distribusi prior secara langsung pada satu grafik.</li>
-<li>Bila bentuk posterior hampir identik dengan prior, artinya data tidak memiliki kandungan informasi memadai untuk mengunci parameter tersebut.</li>
+<li>Jalankan kedua skema (free chemistry dan equilibrium chemistry) pada setiap dataset baru.</li>
+<li>Bandingkan kelimpahan hasil free retrieval terhadap prediksi equilibrium untuk mendeteksi ketidakseimbangan (misalnya lonjakan SO2 atau deplesi CH4).</li>
+<li>Periksa apakah profil P–T bebas benar-benar didukung oleh peningkatan Δ ln Z.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Line et al. (2013) membuktikan bahwa ketika data hanya terdiri dari beberapa titik fotometri ber-SNR sedang, kombinasi log-uniform prior untuk H2O, CH4, dan CO secara matematis menumpuk probabilitas C/O di sekitar nilai surya dan 1, bukan karena planet benar-benar memiliki C/O itu. Latihan: Bagaimana cara menguji apakah kendala log10(X_CO2) = −4,5 ± 0,4 benar-benar didorong oleh data JWST?</p>
+<p>Contoh: Pada WASP-39b, retrieval kesetimbangan termokimia gagal menjelaskan puncak SO2 4,05 μm, sedangkan free retrieval dan model fotokimia konsisten langsung mengidentifikasi SO2 ~10^-5–10^-6. Latihan 1: Kapan asumsi profil P–T isotermal sudah cukup untuk spektrum transmisi? Latihan 2: Mengapa menambahkan terlalu banyak parameter node P–T pada spektrum ber-SNR rendah memperburuk batas kelimpahan molekul?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada interpretasi astrofisika prior; teori informasi Fisher dibahas secara kualitatif.</p>
+<p>Terbatas pada arsitektur retrieval 1D standar; bias horizontal telah dibahas pada Bab 10E.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan desain retrieval Bab 14 dengan risiko bias penentuan metalitas Bab 15B.</p>
-<p><strong>Sumber:</strong> Line, M. R. et al. (2013), ApJ, 775, 137 (arXiv:1304.5561); Benneke, B., & Seager, S. (2012), ApJ, 753, 100-121.</p>
+<p>Terkait langsung dengan pemodelan opasitas Bab 4E dan kimia non-ekuilibrium Bab 7.</p>
+<p><strong>Sumber:</strong> Barstow et al. (2020), A comparison of exoplanet spectroscopic retrieval tools, MNRAS 493:4884–4909.</p>
 </details>
 <details>
-<summary><h3>D. Ekosistem Kode Retrieval Modern</h3></summary>
-<p><strong>Brief:</strong> Memetakan perbandingan fungsional empat kerangka kerja retrieval terkemuka di komunitas astrofisika eksoplanet.</p>
+<summary><h3>D. Pembacaan Corner Plot, Korelasi Parameter, dan Interval Kredibel</h3></summary>
+<p><strong>Brief:</strong> Menginterpretasikan grafik distribusi posterior 1D dan 2D (corner plot) secara kritis untuk mendeteksi degenerasi tersembunyi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memilih kode retrieval yang tepat sesuai jenis data (transmisi/emisi, LRS/HRS, aerosol, TLSE).</p>
+<p>Pembaca mampu membedakan deteksi tegas (puncak Gaussian), batas atas (upper limit), dan degenerasi klasik (pisang/diagonal) pada corner plot.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>NEMESIS (Irwin et al. 2008): warisan tata surya dengan algoritma optimal estimation dan correlated-k</li>
-<li>CHIMERA (Line et al. 2013): pionir retrieval sistematis emisi dan transmisi berbasis MCMC/Nested Sampling</li>
-<li>POSEIDON (MacDonald & Madhusudhan 2017): unggul untuk transmisi 2D/patchy clouds dan modul kontaminasi bintang</li>
-<li>petitRADTRANS (Mollière et al. 2019): modular, mendukung mode correlated-k cepat maupun LBL untuk HRS</li>
+<li>Distribusi 1D simetris dengan ekor turun ke nol di kedua sisi menandakan parameter terukur tegas</li>
+<li>Distribusi 1D yang rata di batas kiri prior lalu turun tajam di kanan menunjukkan batas atas (non-deteksi); laporkan sebagai persentil ke-95 atau ke-99</li>
+<li>Kontur 2D miring memanjang menunjukkan korelasi kuat—misalnya hubungan klasik antara peningkatan log(X_H2O) dan kenaikan tekanan puncak awan log(P_cloud)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Perbandingan dimensi utama: mode opasitas (k-table/LBL), dimensi geometri (1D/2D), modul awan/haze, dan dukungan TLSE.</p>
+<p>Persentil posterior [16%, 50%, 84%] (±1σ), batas atas 99% (UL_99), koefisien korelasi Pearson r_ij.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Gunakan minimal dua kode retrieval independen untuk memverifikasi klaim deteksi penting seperti SO2 pada WASP-39 b.</li>
-<li>Periksa konsistensi sumber daftar garis (ExoMol vs HITRAN) saat membandingkan hasil antar kode.</li>
+<li>Periksa kontur 2D setiap pasangan parameter utama (T vs R_0, X_H2O vs P_cloud, X_CO2 vs X_H2O).</li>
+<li>Jangan melaporkan median sebagai 'deteksi' bila ekor posterior menyentuh batas bawah prior.</li>
+<li>Periksa grafik residu terstandarisasi (d_i − m_i) / σ_i untuk memastikan tidak ada struktur sistematik yang terlewat.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada studi WASP-39 b MIRI/LRS, tim penulis menjalankan enam kode retrieval bebas independen sekaligus dan melaporkan rentang batas 1σ terendah hingga tertinggi bagi kelimpahan SO2 agar kesimpulan kebal terhadap perbedaan implementasi perangkat lunak. Latihan: Kode mana yang paling sesuai bila peneliti ingin menguji model terminator asimetris dengan awan tak merata?</p>
+<p>Contoh: Pada corner plot transmisi khas, peningkatan log(X_H2O) sebesar +1 dex sering berkorelasi langsung dengan penurunan log(P_cloud) (awan lebih tinggi) sebesar ~0,5 dex sehingga mempertahankan tinggi pita relatif konstan. Latihan 1: Bagaimana bentuk kontur 2D antara radius referensi R_0 dan temperatur T pada spektrum transmisi? Latihan 2: Mengapa perbedaan hasil antar dua kode retrieval independen (misalnya POSEIDON vs petitRADTRANS) penting dievaluasi?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas instruksi instalasi Python atau dokumentasi API masing-masing paket.</p>
+<p>Fokus pada interpretasi output retrieval; bukan panduan sintaks pemrograman Python matplotlib.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi panduan praktis untuk memastikan validitas silang pada Bab 18B.</p>
-<p><strong>Sumber:</strong> Mollière, P. et al. (2019), A&A, 627, A67; MacDonald, R. J., & Madhusudhan, N. (2017), MNRAS, 469, 1979; Line, M. R. et al. (2013), ApJ, 775, 137.</p>
+<p>Menjadi alat baca wajib untuk mengevaluasi klaim ilmiah pada studi kasus Bab 15.</p>
+<p><strong>Sumber:</strong> MacDonald &amp; Madhusudhan (2017), HD 209458b in New Light: Evidence of Nitrogen Chemistry, Patchy Clouds and Sub-solar Water, MNRAS 469:1979–1996.</p>
 </details>
 <details>
-<summary><h3>E. Uji Kelayakan Statistik: Δ ln Z, Interval Kredibel, dan Signifikansi Deteksi</h3></summary>
-<p><strong>Brief:</strong> Menetapkan aturan baku komunitas untuk menyatakan apakah suatu molekul benar-benar 'terdeteksi', 'tentatif', atau 'non-deteksi'.</p>
+<summary><h3>E. Uji Validasi Lintas Kode dan Uji Sintetis (Injection-Recovery)</h3></summary>
+<p><strong>Brief:</strong> Menerapkan standar verifikasi ketat agar hasil retrieval kebal terhadap bug perangkat lunak atau perbedaan tabel opasitas.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengonversi perbedaan bukti Bayesian Δ ln Z menjadi tingkat signifikansi sigma (σ) dan membaca skala Jeffreys.</p>
+<p>Pembaca mampu merancang uji sintetis tertutup dan membandingkan konsistensi antar kode retrieval publik.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Perhitungan faktor Bayes B = exp(Δ ln Z) antara model penuh dan model tanpa spesies sasaran</li>
-<li>Interpretasi skala Jeffreys: Δ ln Z < 1 (tak signifikan), 1–2,5 (lemah), 2,5–5 (sedang), >5 (kuat, >3,6σ)</li>
-<li>Pelaporan interval kredibel 68% (1σ) untuk deteksi vs batas atas 95%/99% untuk non-deteksi</li>
+<li>Sebuah model retrieval wajib diuji dengan menghasilkan spektrum sintetis dari parameter yang diketahui, menambahkan derau realistis, lalu memulihkan parameter tersebut (closure test)</li>
+<li>Perbedaan kecil pada interpolasi opasitas, perlakuan gravitasi bervariasi ketinggian g(z), atau koefisien pelebaran H2/He dapat menggeser kelimpahan 0,2–0,5 dex</li>
+<li>Standar publikasi JWST umumnya membandingkan setidaknya 2–3 kode retrieval berbeda pada spektrum yang sama</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Konversi hampiran Trotta (2008) untuk satu derajat kebebasan: signifikansi ekivalen n_σ ≈ √(2 ln B) saat ln B ≳ 2.</p>
+<p>Offset parameter Δθ_rec = θ_retrieved − θ_true; z-score bias = |Δθ_rec| / σ_retrieved.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Jalankan model penuh M_1 (memuat spesies X) dan model referensi M_0 (tanpa spesies X) dengan prior dan data identik.</li>
-<li>Hitung Δ ln Z = ln Z_1 − ln Z_0; jangan mengklaim deteksi tegas apabila Δ ln Z < 5 (~3,6σ).</li>
+<li>Jalankan uji tutup (closure test) pada minimal tiga skenario: jernih, berawan, dan tinggi metalisitas.</li>
+<li>Bandingkan output dari minimal dua paket berbeda (misalnya petitRADTRANS, POSEIDON, TauREx, CHIMERA).</li>
+<li>Periksa apakah selisih hasil antar-kode lebih kecil daripada ketidakpastian statistik 1σ.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Bila model dengan CO2 menghasilkan ln Z_1 = 215,4 dan model tanpa CO2 menghasilkan ln Z_0 = 200,2, maka Δ ln Z = 15,2 → B ≈ 4,0 × 10^6 (signifikansi ~5,5σ, bukti sangat kuat). Sebaliknya, Δ ln Z = 1,4 hanya bukti lemah (~1,7σ). Latihan: Mengapa melaporkan nilai rata-rata ± 1σ untuk molekul dengan ekor posterior rata hingga 10^-12 bersifat menyesatkan?</p>
+<p>Contoh: Proyek perbandingan Barstow dkk. (2020) menunjukkan perbedaan asumsi dasar batas bawah opasitas CIA atau daftar garis CH4 dapat menggeser temperatur retrieval sebesar ~100 K pada data HST. Latihan 1: Mengapa mencocokkan nilai χ²_red ≈ 1,0 tidak menjamin absennya bias pada parameter kelimpahan? Latihan 2: Komponen fisik apa yang paling sering berbeda implementasinya antar kode retrieval 1D?</p>
 <h4>Batas Cakupan</h4>
-<p>Pendalaman statistik frequentist alternatif tidak diulas; standar utama retrieval modern adalah Bayesian.</p>
+<p>Tidak mengulas perbandingan performa kecepatan eksekusi antar-bahasa pemrograman.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi pembahasan deteksi molekul minor Bab 5E dan evaluasi klaim biosignature Bab 16E.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap peningkatan χ^2 sebesar 4 poin pada model berparameter tambahan sebagai 'deteksi 2σ kuat' tanpa penalti kompleksitas Bayesian Occam's razor.</p>
-<p><strong>Sumber:</strong> Benneke, B., & Seager, S. (2012), ApJ, 753, 100-121; Line, M. R. et al. (2013), ApJ, 775, 137.</p>
+<p>Menutup kerangka metodologi Bab 14 sebelum masuk ke aplikasi nyata JWST pada Bab 15.</p>
+<p><strong>Sumber:</strong> Welbanks &amp; Madhusudhan (2021), Aurora: A Generalized Retrieval Framework for Exoplanetary Transmission Spectra, ApJ 913:114.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Degenerasi Parameter dan Batas Penentuan Massa</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas jebakan korelasi antar-parameter yang menyebabkan beberapa model atmosfer berbeda tampak cocok identik terhadap data, sekaligus metode penentuan massa dari transmisi (MassSpec).</p>
+<summary><h2>Bab 15: Era JWST: Studi Kasus WASP-39b, K2-18b, dan TRAPPIST-1</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mensintesis terobosan observasional James Webb Space Telescope (JWST) melalui tiga tolok ukur utama yang mengubah pemahaman kita tentang atmosfer Saturnus panas, sub-Neptunus dingin, dan planet berbatu. Bab ini memiliki enam subbab untuk membedah setiap sistem beserta perdebatannya secara mendalam.</p>
 <details>
-<summary><h3>A. Degenerasi Kelimpahan Gas, Ketinggian Awan, dan Tekanan Referensi</h3></summary>
-<p><strong>Brief:</strong> Menganalisis segitiga degenerasi klasik yang mengaburkan nilai absolut VMR molekul dari satu pita tunggal.</p>
+<summary><h3>A. Kemampuan Spektroskopi JWST untuk TSO (NIRISS, NIRSpec, MIRI)</h3></summary>
+<p><strong>Brief:</strong> Memetakan cakupan panjang gelombang, resolusi spektral, dan keunggulan komplementer instrumen time-series JWST.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan bagaimana kenaikan kelimpahan gas, penurunan tekanan awan, dan pergeseran P_0 saling mengompensasi.</p>
+<p>Pembaca mampu memilih kombinasi instrumen JWST yang paling tepat untuk mendeteksi molekul tertentu dari 0,6 hingga 12 μm.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Menaikkan kelimpahan gas mendorong puncak pita lebih tinggi, namun menaikkan awan memotong dasar pita sehingga kontras bisa tetap serupa</li>
-<li>Korelasi kuat antara P_cloud, P_0, dan log10 X_H2O pada jendela sempit HST/WFC3 (1,1–1,7 μm)</li>
-<li>Peran fitur sayap tekanan dan pita multi-molekul dalam memutus korelasi tersebut</li>
+<li>NIRISS/SOSS mencakup 0,6–2,8 μm (R ≈ 700), optimal untuk mendeteksi H2O, K I, kemiringan haze, dan kontaminasi bintik bintang</li>
+<li>NIRSpec/G395H mencakup 2,87–5,14 μm (R ≈ 2.700), jendela utama untuk CH4, CO2 (4,3 μm), SO2 (4,05 μm), dan CO (4,7 μm), sedangkan PRISM mencakup 0,6–5,3 μm (R ≈ 100) untuk target bintang redup</li>
+<li>MIRI/LRS mencakup 5–12 μm (R ≈ 100), krusial bagi fotokimia SO2 (7,7 &amp; 8,5 μm), CH4 (7,7 μm), NH3 (10,5 μm), dan gerhana sekunder planet dingin (F1500W)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Korelasi linear pasangan parameter pada posterior ρ_{ij} = Cov(θ_i, θ_j) / (σ_i σ_j).</p>
+<p>Rentang λ [μm], resolusi R = λ/Δλ, batas kecerahan saturasi J_mag.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Inspeksi plot sudut (corner plot) posterior: kontur memanjang diagonal menandakan degenerasi kuat.</li>
-<li>Periksa apakah perluasan rentang panjang gelombang (misalnya 0,6–5,3 μm JWST) meruntuhkan kontur diagonal menjadi lingkaran rapat.</li>
+<li>Cocokkan magnitudo bintang target terhadap batas saturasi masing-masing mode instrumen.</li>
+<li>Pilih NIRSpec/PRISM jika bintang redup (misalnya J &gt; 10,5) agar seluruh rentang 0,6–5,3 μm didapat dalam satu transit.</li>
+<li>Gabungkan NIRISS + G395H + MIRI LRS untuk karakterisasi kimia menyeluruh pada bintang terang.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada data HST/WFC3 saja, peningkatan log10(X_H2O) sebanyak 2 dex sering kali dapat dikompensasi dengan menurunkan P_0 sebesar ~1 dex tanpa merusak kecocokan χ^2 secara berarti. Latihan: Gambarkan secara konseptual bentuk kontur posterior antara log10(X_H2O) dan log10(P_cloud) pada pengamatan pita sempit.</p>
+<p>Contoh: Untuk bintang katai M redup seperti K2-18 (J ≈ 9,8) dan TRAPPIST-1 (J ≈ 11,4), kombinasi NIRISS/SOSS + NIRSpec/G395H memberikan liputan kontinu 0,9–5,2 μm tanpa saturasi detektor. Latihan 1: Instrumen JWST mana yang paling optimal untuk mendeteksi pita fundamental CO2 4,3 μm sekaligus memisahkannya dari CO 4,7 μm? Latihan 2: Mengapa panjang gelombang MIRI 15 μm sangat ideal untuk mengukur emisi termal planet 300–500 K?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada degenerasi internal planet; degenerasi bintang-planet (TLSE) ditangani terpisah di Bab 7.</p>
+<p>Tidak membahas arsitektur cermin berilium, pelindung matahari 5-lapis, atau sistem optik internal JWST (cakupan Buku 13).</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi alasan kuat bagi strategi pengamatan multi-pita di subbab E.</p>
-<p><strong>Sumber:</strong> Benneke, B., & Seager, S. (2012), ApJ, 753, 100-121; Mollière, P. et al. (2019), A&A, 627, A67.</p>
+<p>Menjadi panduan teknis instrumen bagi seluruh studi kasus pada Subbab 15B–15F.</p>
+<p><strong>Sumber:</strong> Birkmann et al. (2022), The Near-Infrared Spectrograph (NIRSpec) on the James Webb Space Telescope IV: Capabilities and Predicted Performance for Exoplanet Characterization, A&amp;A 661:A83.</p>
 </details>
 <details>
-<summary><h3>B. Ambiguitas Berat Molekul Rata-rata vs Metalitas Atmosfer</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan hubungan non-linear antara peningkatan metalitas atmosfer dan perubahan tinggi skala spektrum.</p>
+<summary><h3>B. Studi Kasus I: WASP-39b dan Inventaris Kimia Lengkap (CO2, SO2, H2O, Na, K)</h3></summary>
+<p><strong>Brief:</strong> Menelaah spektrum transmisi terlengkap pertama dari program Early Release Science (ERS) pada Saturnus panas WASP-39b.</p>
 <h4>Tujuan</h4>
-<p>Pembaca memahami titik balik tempat penambahan logam justru mengecilkan amplitudo pita serapan karena peningkatan μ.</p>
+<p>Pembaca mampu merangkum hasil gabungan empat instrumen JWST pada WASP-39b beserta maknanya bagi metalisitas dan fotokimia.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pada metalitas rendah (1–10× surya), kenaikan [M/H] memperbesar fitur molekul karena μ masih didominasi H2/He (≈2,3)</li>
-<li>Pada metalitas sangat tinggi (>100× surya), berat molekul rata-rata μ melompat tajam mendekati 10–18 sehingga H menciut dan fitur melemah</li>
-<li>Akibatnya, satu amplitudo pita yang sama kadang dapat dijelaskan oleh dua nilai metalitas berbeda (solusi bimodal)</li>
+<li>Pengamatan WASP-39b (T_eq ≈ 1.120 K, M_p ≈ 0,28 M_J, R_p ≈ 1,27 R_J) menggabungkan NIRISS/SOSS, NIRSpec/PRISM, NIRSpec/G395H, NIRCam/F322W2, dan MIRI/LRS</li>
+<li>Untuk pertama kalinya terdeteksi CO2 (4,3 μm; 26σ) dan SO2 hasil fotokimia (4,05; 7,7; 8,5 μm), berdampingan dengan H2O, CO, Na, K, dan indikasi awan bercelah</li>
+<li>Kisi model fotokimia membatasi metalisitas atmosfer sekitar ~7–10× solar dengan rasio C/O sub-solar hingga mendekati solar</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Puncak kekuatan fitur biasanya terjadi sekitar 30–100× Z_Sun pada suhu sedang, lalu turun saat μ mendekati μ_H2O = 18 atau μ_CO2 = 44.</p>
+<p>Metalisitas Z ≈ 7,1–8,0 × Z_☉ (MIRI/LRS Powell et al. 2024), rasio C/O ≈ 0,3–0,6, fraksi mol SO2 ~1–10 ppm.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bandingkan bentuk sayap pita CO2 4,3 μm dan H2O 2,7 μm untuk memisahkan solusi metalitas rendah vs tinggi.</li>
-<li>Periksa adanya puncak ganda pada posterior log10(Z/Z_Sun).</li>
+<li>Posisikan fitur Na (0,59 μm), K (0,77 μm), H2O (1,15; 1,4; 1,9; 2,7 μm), SO2 (4,05; 7,7; 8,5 μm), CO2 (4,3 μm), dan CO (4,7 μm) pada satu sumbu panjang gelombang 0,5–12 μm.</li>
+<li>Verifikasi bahwa non-deteksi CH4 di 3,3 μm konsisten dengan suhu tinggi dan pencampuran vertikal.</li>
+<li>Integrasikan temuan lintas-instrumen untuk membatasi tekanan dek awan (~1–10 mbar).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah sub-Neptunus dengan pita H2O setinggi 150 ppm mungkin cocok dengan atmosfer 1× surya berawan tipis, atau atmosfer 300× surya bebas awan yang tinggi skalanya telah menyusut. Latihan: Mengapa rasio kedalaman relatif pita H2O/CO2 dapat memecahkan ambiguitas ini meski tinggi skala menyusut?</p>
+<p>Contoh: Pada spektrum transmisi MIRI/LRS WASP-39b (5–12 μm), Powell dkk. (2024) mengidentifikasi dua pita lebar SO2 di 7,7 μm (mode ν3 asimetris) dan 8,5 μm (mode ν1 simetris) bersama serapan H2O 5–7 μm. Latihan 1: Mengapa deteksi bersamaan CO2, H2O, dan SO2 memperkuat estimasi metalisitas lebih tajam daripada satu spesies saja? Latihan 2: Mengapa penurunan tajam kedalaman transit di atas 10 μm pada MIRI/LRS harus diperlakukan hati-hati sebagai potensi artefak detektor?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas proses akresi logam selama pembentukan planet di piringan protoplanet (ranah Buku 23).</p>
+<p>Terbatas pada aspek spektroskopi transmisi WASP-39b; mekanisme migrasi cakram dibahas di Buku 22.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan fisika berat molekul rata-rata Bab 2E ke konteks inferensi statistik.</p>
-<p><strong>Sumber:</strong> Benneke, B., & Seager, S. (2012), ApJ, 753, 100-121; Miller-Ricci, E., Seager, S., & Sasselov, D. (2009), ApJ, 690, 1056-1067.</p>
+<p>Menyatukan materi Bab 5 (Na/K), Bab 6 (H2O/CO2/CO), Bab 7D (SO2), dan Bab 8 (awan).</p>
+<p><strong>Sumber:</strong> Powell et al. (2024), Nature 626:979–983 (doi:10.1038/s41586-024-07040-9); Rustamkulov et al. (2023), Nature 614:659–663.</p>
 </details>
 <details>
-<summary><h3>C. Estimasi Massa Planet dari Spektrum Transmisi (MassSpec)</h3></summary>
-<p><strong>Brief:</strong> Membedah teknik penentuan massa planet secara langsung dari profil tinggi skala spektrum transmisi tanpa data RV.</p>
+<summary><h3>C. Studi Kasus II: K2-18b — Deteksi CH4 dan CO2 pada Sub-Neptunus Dingin</h3></summary>
+<p><strong>Brief:</strong> Mengkaji pengamatan JWST NIRISS+NIRSpec pada K2-18b (0,9–5,2 μm), planet zona layak huni pertama yang terdeteksi molekul pembawa karbonnya.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menurunkan persamaan hubungan massa planet M_p terhadap tinggi skala H, suhu, radius, dan berat molekul rata-rata.</p>
+<p>Pembaca mampu merinci fitur yang terdeteksi (CH4, CO2), non-deteksi (H2O, NH3, CO), dan argumen awal hipotesis dunia Hycean.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Ide dasar de Wit & Seager (2013): tinggi skala H mengandung gravitasi permukaan g = G M_p / R_p^2</li>
-<li>Jika T dan μ dapat dikunci dari bentuk relatif fitur spektrum dan kemiringan Rayleigh, maka massa M_p dapat diturunkan langsung</li>
-<li>Sinergi dan validasi silang hasil MassSpec terhadap metode kecepatan radial (Buku 19)</li>
+<li>K2-18b (R_p = 2,61 R_Earth, M_p = 8,63 M_Earth, T_eq ≈ 255 K) sebelumnya hanya diketahui memiliki satu fitur 1,4 μm dari HST/WFC3 yang sempat dikira uap air (H2O)</li>
+<li>JWST membuktikan bahwa fitur 1,4–1,7 μm tersebut sebagian besar berasal dari metana (CH4), disertai deteksi kuat CO2 (4,3 μm) dan kelimpahan masing-masing orde ~1% dalam atmosfer dominan H2</li>
+<li>Ketiadaan NH3, H2O, dan CO mendorong hipotesis awal dunia 'Hycean' (samudra air cair di bawah selubung H2 tipis)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>M_p = (k_B T R_p^2) / (G μ m_u H).</p>
+<p>Rentang 0,9–5,2 μm; log(X_CH4) ≈ −2,0; log(X_CO2) ≈ −2,0; batas atas log(X_NH3) &lt; −4,5; indikasi lemah DMS (~1σ, belum konklusif).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Ukur H dari kemiringan hamburan Rayleigh atau amplitudo relatif fitur pita jernih.</li>
-<li>Hitung propagasi galat massa: (σ_M/M)^2 ≈ (σ_T/T)^2 + (σ_μ/μ)^2 + (σ_H/H)^2 + 4 (σ_R/R)^2.</li>
+<li>Bandingkan interpretasi lama HST (H2O) terhadap bukti baru JWST (CH4 di 1,7; 2,3; 3,3 μm + CO2 di 4,3 μm).</li>
+<li>Evaluasi signifikansi statistik masing-masing spesies dan bedakan deteksi tegas (&gt; 3–5σ) dari klaim tentatif (~1σ seperti DMS).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika spektroskopi transmisi mengunci H = 450 ± 45 km (10%), T = 1.200 ± 120 K (10%), dan μ = 2,3 ± 0,1 (4,3%) pada planet R_p = 7,15 × 10^7 m, maka M_p ≈ 7,38 × 10^26 kg (≈0,39 M_J) dengan ketidakpastian sekitar 15% (sebelum galat awan). Latihan: Mengapa keberadaan awan yang meredam H membuat metode MassSpec menghasilkan batas bawah massa yang keliru (terlalu besar)?</p>
+<p>Contoh: Pada pengamatan K2-18b Program GO 2722, fitur CH4 dan CO2 di 0,9–5,2 μm menonjol jelas di atas batas derau, sedangkan indikasi awal dimetil sulfida (DMS) hanya berada pada tingkat ~1σ yang tidak memenuhi ambang konfirmasi statistik. Latihan 1: Mengapa fitur 1,4 μm HST/WFC3 sempat disalahartikan sebagai H2O sebelum adanya cakupan 3–5 μm JWST? Latihan 2: Mengapa klaim biomarker ~1σ tidak boleh diperlakukan sebagai penemuan kehidupan?</p>
 <h4>Batas Cakupan</h4>
-<p>Bukan pengganti metode RV presisi tinggi (Buku 19), melainkan pelengkap ketika bintang terlalu redup/aktif untuk RV.</p>
+<p>Diskusi kritis model alternatif non-Hycean disajikan secara berimbang di Subbab 15D.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan Buku 21 secara langsung ke penentuan densitas curah planet bersama Buku 18 dan 19.</p>
-<p><strong>Sumber:</strong> de Wit, J., & Seager, S. (2013), Science, 342, 1473-1477.</p>
+<p>Menerapkan pengetahuan CH4 dan NH3 dari Bab 7 pada target sub-Neptunus paling terkenal era JWST.</p>
+<p><strong>Sumber:</strong> Madhusudhan et al. (2023), Carbon-bearing Molecules in a Possible Hycean Atmosphere, ApJL 956:L13 (arXiv:2309.05566).</p>
 </details>
 <details>
-<summary><h3>D. Pengaruh Data Non-Deteksi dan Batas Atas Kelimpahan</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan nilai ilmiah yang tinggi dari non-deteksi spesies molekul dalam menyingkirkan hipotesis pembentukan dan kimia.</p>
+<summary><h3>D. Perdebatan K2-18b: Dunia Hycean vs Mini-Neptunus Kaya Gas</h3></summary>
+<p><strong>Brief:</strong> Menelaah secara objektif sanggahan fotokimia, termodinamika, dan analisis ulang data independen terhadap interpretasi Hycean K2-18b.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu melaporkan batas atas 95% (2σ) atau 99% (3σ) secara jujur tanpa melebih-lebihkan sinyal derau.</p>
+<p>Pembaca mampu membandingkan argumen ketiga hipotesis utama K2-18b: Hycean berpenghuni, Hycean tanpa kehidupan, dan mini-Neptunus 100× solar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Perbedaan mendasar antara 'tidak terbukti ada' (non-deteksi akibat SNR terbatas) dan 'terbukti sangat langka' (batas atas ketat)</li>
-<li>Contoh berharga: batas atas ketat log10(X_OH) < −3,5 (95% CI) atau ketiadaan CH4/NH3</li>
-<li>Pengaruh ukuran batas atas terhadap uji model fotokimia dan rasio C/O</li>
+<li>Wogan dkk. (2024) menunjukkan dunia Hycean tanpa kehidupan sulit mempertahankan ~1% CH4 karena fotolisis UV (prediksi &lt; 1 ppm CH4)</li>
+<li>Sebaliknya, model mini-Neptunus kaya gas dengan metalisitas ~100× solar secara alami menghasilkan ~4% CH4 dan ~0,1% CO2 melalui proses termokimia dalam dan pencampuran ke atas</li>
+<li>Hipotesis alternatif lautan magma (Shorttle dkk. 2024) menjelaskan non-deteksi NH3 lewat pelarutan nitrogen, sementara analisis ulang independen (Schmidt dkk. 2025) menguji sensitivitas terhadap pilihan reduksi data</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Batas atas 95% X_95 didefinisikan oleh integral kumulatif posterior ∫_{-∞}^{log X_95} P(log X | d) d(log X) = 0,95.</p>
+<p>Prediksi X_CH4(Hycean mati) &lt; 10^-6 vs X_CH4(mini-Neptune 100× solar) ≈ 0,04; rasio CO2/CH4.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung persentil ke-95 distribusi posterior apabila Δ ln Z < 2,5 (spesies tidak terdeteksi).</li>
-<li>Sertakan nilai X_95 bersama rentang priornya sehingga pembaca tahu apakah batas atas didorong oleh data.</li>
+<li>Susun tabel komparatif ketiga hipotesis berdasarkan kecocokan terhadap CH4, CO2, NH3, H2O, CO, dan stabilitas iklim.</li>
+<li>Periksa apakah prinsip kesederhanaan (Occam's razor) lebih mendukung model termokimia tanpa biosfer.</li>
+<li>Identifikasi observasi pembeda ke depan (misalnya pengukuran presisi CO dan batas ketat DMS).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Bila sebuah studi transmisi melaporkan tidak adanya deteksi NH3 di K2-18 b dengan batas atas X_NH3 < 10^-5 (95% CI), informasi tersebut tetap bernilai tinggi karena langsung menguji apakah gas NH3 terlarut di lautan bawah permukaan atau hancur secara fotokimia. Latihan: Mengapa ketiadaan puncak deteksi pada pita 1,4 μm ber-SNR rendah tidak dapat dilaporkan sebagai batas atas ketat X_H2O < 10^-8?</p>
+<p>Contoh: Ketidaksesuaian empat orde besaran antara prediksi fotokimia CH4 pada Hycean mati (&lt; 1 ppm) dan data pengamatan (~1%) memaksa model Hycean memanggil sumber metana biologis, sementara model mini-Neptunus 100× solar tidak memerlukan biosfer. Latihan 1: Spesies molekul apa yang paling tajam membedakan model Hycean dari mini-Neptunus kaya gas pada pengamatan lanjutan JWST? Latihan 2: Mengapa analisis ulang oleh tim independen wajib dalam klaim astrobiologi besar?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas metode statistik pemetaan populasi eksoplanet secara keseluruhan.</p>
+<p>Tidak membahas mekanisme asal-usul kehidupan (domain Bidang 06).</p>
 <h4>Keterkaitan</h4>
-<p>Memperkuat standar pelaporan ilmiah di Bab 18B.</p>
-<p><strong>Sumber:</strong> Line, M. R. et al. (2013), ApJ, 775, 137; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Menjadi studi kasus nyata dari risiko interpretasi berlebih yang akan dikaji secara sistematis pada Bab 16.</p>
+<p><strong>Sumber:</strong> Wogan et al. (2024), ApJL 963:L7; Schmidt et al. (2025), AJ 170:298 (doi:10.3847/1538-3881/ae019a).</p>
 </details>
 <details>
-<summary><h3>E. Desain Pengamatan Multi-Pita untuk Memecah Degenerasi</h3></summary>
-<p><strong>Brief:</strong> Menyusun prinsip sinergi panjang gelombang optik, inframerah dekat, dan inframerah menengah.</p>
+<summary><h3>E. Studi Kasus III: Sistem TRAPPIST-1 dan Ujian Atmosfer Planet Berbatu</h3></summary>
+<p><strong>Brief:</strong> Mengevaluasi temuan JWST terhadap planet-planet seukuran Bumi di sistem TRAPPIST-1, mulai dari emisi 15 μm hingga tantangan TLSE.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memilih kombinasi pita panjang gelombang yang meminimalkan korelasi antar-parameter posterior.</p>
+<p>Pembaca mampu merangkum status terbaru keberadaan atmosfer pada TRAPPIST-1b dan c serta hambatan observasi untuk planet zona layak huni (d, e, f).</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pita optik (0,3–0,9 μm) mengunci kemiringan Rayleigh, alkali, dan kontaminasi bintik bintang</li>
-<li>Pita inframerah dekat (1–5 μm) mengunci spesies karbon-oksigen mayor (H2O, CO2, CH4, CO)</li>
-<li>Pita inframerah menengah (5–12+ μm) mengunci suhu, SO2, NH3, dan sifat komposisi awan silikat</li>
+<li>Pengamatan MIRI F1500W terhadap TRAPPIST-1b (Greene dkk. 2023) konsisten dengan batuan gelap panas tanpa atmosfer tebal CO2</li>
+<li>Pengamatan MIRI F1500W terhadap TRAPPIST-1c (Zieba dkk. 2023) juga menyingkirkan atmosfer tebal Venus-analoga kaya CO2 (&gt; 10 bar)</li>
+<li>Pengamatan transmisi NIRISS/NIRSpec pada TRAPPIST-1b/c didominasi oleh kontaminasi bintik bintang (TLSE) yang menutup atau meniru sinyal atmosfer kecil</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kandungan informasi spektral diukur lewat determinan matriks kovarians posterior (lebih kecil = kendala lebih ketat).</p>
+<p>T_day(TRAPPIST-1b) ≈ 503 ± 26 K (δ_sec = 861 ± 99 ppm); T_day(TRAPPIST-1c) ≈ 380 ± 31 K (δ_sec = 421 ± 94 ppm).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Evaluasi cakupan panjang gelombang target terhadap daftar degenerasi yang ingin dipecahkan (awan, TLSE, [M/H], C/O).</li>
-<li>Prioritaskan perluasan rentang λ daripada hanya menumpuk SNR ekstra di satu jendela sempit yang sudah mengalami degenerasi.</li>
+<li>Bandingkan T_day terukur terhadap kurva model tanpa atmosfer, atmosfer 1 bar CO2, dan atmosfer 10 bar CO2.</li>
+<li>Evaluasi potensi bertahan atmosfer pada planet luar yang lebih dingin (TRAPPIST-1e, f, g) di mana fluks XUV kumulatif lebih rendah.</li>
+<li>Rancang strategi mitigasi TLSE dengan pemantauan garis kontrol bintang atau kurva fase.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Menambah satu transit MIRI/LRS (5–12 μm) pada data NIRSpec (0,6–5 μm) WASP-39 b memutus degenerasi SO2 dan menyingkirkan kemungkinan awan abu-abu tak terbatas dengan menguji fitur silikat dan pita H2O lebar. Latihan: Rancang kombinasi dua mode instrumen untuk memecah degenerasi bintik bintang vs kabut Rayleigh pada planet katai-M.</p>
+<p>Contoh: Pada TRAPPIST-1b, kedalaman gerhana sekunder 15 μm sebesar 861 ± 99 ppm cocok dengan batuan gelap tanpa redistribusi panas (~503 K), jauh di atas prediksi atmosfer 1 bar CO2 (~400 K, ~400 ppm). Latihan 1: Mengapa temuan ini tetap menyisakan peluang adanya atmosfer tipis rendah-CO2 (&lt; 0,1 bar)? Latihan 2: Mengapa TRAPPIST-1e dianggap target utama pencarian atmosfer planet berbatu zona layak huni?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas optimisasi jadwal alokasi waktu observatorium secara administratif.</p>
+<p>Tidak membahas dinamika stabilitas orbit resonansi rantai 7 planet TRAPPIST-1 (cakupan Buku 20).</p>
 <h4>Keterkaitan</h4>
-<p>Menutup analisis degenerasi dan menjadi jembatan menuju pengujian biosignature ketat di Bab 16.</p>
-<p><strong>Sumber:</strong> Sing, D. K. et al. (2016), Nature, 529, 59-62; Greene, T. P. et al. (2016), ApJ, 817, 17.</p>
+<p>Menyatukan teori emisi Bab 9C dan TLSE Bab 13 pada sistem planet berbatu paling dipelajari.</p>
+<p><strong>Sumber:</strong> Greene et al. (2023), Nature 618:39–42; Zieba et al. (2023), Nature 620:746–749.</p>
+</details>
+<details>
+<summary><h3>F. Pelajaran Lintas Target: Dari Jupiter Panas hingga Sub-Neptunus</h3></summary>
+<p><strong>Brief:</strong> Menarik pola makro dari era awal JWST mengenai keragaman awan, metalisitas, dan non-ekuilibrium kimia terhadap massa planet.</p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memetakan tren empiris hubungan massa-metalisitas dan implikasinya terhadap teori akresi atmosfer.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Komparasi lintas target JWST (WASP-39b, WASP-96b, WASP-107b, GJ 1214b, K2-18b) menegaskan bahwa metalisitas atmosfer cenderung meningkat tajam saat massa planet menurun</li>
+<li>Hampir semua atmosfer dingin hingga sedang memperlihatkan tanda kimia non-ekuilibrium (quenching CO/CH4 atau fotokimia SO2)</li>
+<li>Aerosol (awan silikat, KCl/ZnS, atau kabut hidrokarbon) adalah kenormalan, bukan pengecualian</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Relasi empiris Z_atm / Z_☉ ∝ (M_p / M_J)^−α (tren Tata Surya α ≈ 1,0–1,1).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Plot nilai estimasi metalisitas hasil JWST terhadap massa planet pada skala log-log.</li>
+<li>Bandingkan tren tersebut terhadap garis pengayaan karbon Jupiter, Saturnus, Uranus, dan Neptunus.</li>
+<li>Evaluasi penyimpangan akibat proses migrasi atau erosi inti.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dari Jupiter (~3× solar) dan Saturnus (~10× solar) di Tata Surya, JWST menempatkan Saturnus panas WASP-39b di sekitar ~7–10× solar dan sub-Neptunus dingin K2-18b/GJ 1214b di rezim 50–1.000× solar. Latihan 1: Mengapa planet bermassa lebih kecil cenderung mengakresi rasio es padat/gas lebih tinggi? Latihan 2: Mengapa peningkatan metalisitas dapat memperkecil tinggi skala H sehingga justru menyulitkan deteksi spektrum?</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada sintesis observasional JWST siklus awal; teori pembentukan cakram detail dibahas pada Buku 22.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup sintesis era JWST Bab 15 sebelum memasuki pencarian biosignature pada Bab 16.</p>
+<p><strong>Sumber:</strong> Welbanks et al. (2019), Mass–Metallicity Trends in Transiting Exoplanets from Atmospheric Abundances, ApJL 887:L20.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Biosignature Spektroskopik dan False Positive</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pencarian sinyal disekuilibrium kimia dari sudut pandang spektroskopi murni—bukan astrobiologi seluler—beserta jalur false positive abiotik, kontaminasi telurik/bintang, dan protokol konfirmasi lintas instrumen.</p>
+<summary><h2>Bab 16: Biosignature Atmosfer dan Skenario False Positive</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan kerangka kerja ilmiah ketat untuk mengevaluasi gas tanda kehidupan (biosignature) dari sudut pandang termodinamika, spektroskopi, dan mekanisme false positive abiotik tanpa masuk ke biokimia seluler.</p>
 <details>
-<summary><h3>A. Pasangan Disekuilibrium Spektroskopik (O2/O3 dan CH4)</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan konsep kimia fisik mengapa keberadaan serentak gas pengoksidasi dan pereduksi dalam spektrum menuntut fluks produksi berkelanjutan.</p>
+<summary><h3>A. Kriteria Biosignature Gas dan Ketidakseimbangan Termodinamika</h3></summary>
+<p><strong>Brief:</strong> Memahami konsep pasangan gas ketidakseimbangan redoks sebagai penanda aktivitas metabolik berskala planet.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengidentifikasi lokasi pita utama O2, O3, dan CH4 serta memahami mengapa deteksi simultan menjadi kandidat biosignature kuat.</p>
+<p>Pembaca mampu menjelaskan mengapa keberadaan serentak O2/O3 + CH4 jauh lebih meyakinkan daripada satu gas tunggal.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Di atmosfer terestrial, CH4 bereaksi cepat dengan radikal OH/O2 sehingga tidak bertahan lama tanpa suplai terus-menerus</li>
-<li>Pita diagnostik: O2 A-band (0,76 μm), pita O3 Hartley/Chappuis (0,25 & 0,6 μm) dan mid-IR (9,6 μm), serta CH4 (1,66; 2,3; 3,3; 7,7 μm)</li>
-<li>Sensitivitas tinggi pita O3 9,6 μm bahkan ketika konsentrasi O2 rendah</li>
+<li>Gas biosignature ideal harus diproduksi dalam jumlah besar oleh biosfer, memiliki waktu hidup memadai untuk terakumulasi, memiliki fitur spektral kuat, dan jarang dihasilkan oleh proses abiotik</li>
+<li>Pada Bumi modern, koeksistensi O2 (21%) dan CH4 (~1,9 ppm) mewakili ketidakseimbangan termodinamika ekstrem karena keduanya cepat bereaksi membentuk CO2 + H2O</li>
+<li>Tanpa fluks pengisian ulang biologis konstan, metana di atmosfer oksigenik Bumi akan lenyap dalam waktu sekitar ~10 tahun</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Skala waktu hidup fotokimia τ_CH4 ~ 10–12 tahun di atmosfer kaya O2 Bumi; rasio ketidakseimbangan termodinamika.</p>
+<p>Energi bebas Gibbs tersedia ΔG [kJ/mol]; waktu hidup atmosfer τ_life = M_gas / F_sink [tahun].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Gunakan model retrieval untuk memastikan pasangan gas terdeteksi simultan pada tekanan yang sama (di atas lapisan awan).</li>
-<li>Periksa apakah fluks sumber yang dibutuhkan untuk menjaga disekuilibrium dapat dijelaskan oleh mekanisme geologis abiotik.</li>
+<li>Identifikasi pasangan gas redoks yang saling menghancurkan (O2 + CH4, atau N2O + O2).</li>
+<li>Periksa apakah model fotokimia abiotik mampu mempertahankan keduanya pada kelimpahan teramati.</li>
+<li>Evaluasi konteks bintang induk (fluks UV dekat vs jauh) yang mengatur laju fotolisis.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada pengamatan spektrum transmisi Bumi sebagai eksoplanet, pita O3 9,6 μm dan CO2 15 μm muncul jauh lebih kuat secara relatif dibanding O2 0,76 μm karena ketebalan kolom ozon yang efektif pada lintasan miring. Latihan: Mengapa mendeteksi CH4 sendirian di atmosfer planet kaya H2 bukanlah bukti disekuilibrium biologis?</p>
+<p>Contoh: Pada atmosfer Bumi modern, fluks biologis metana sekitar ~550 Tg/tahun menyeimbangkan laju oksidasi oleh radikal OH; tanpa biosfer, waktu hidup CH4 hanya ~9–12 tahun. Latihan 1: Mengapa deteksi CO2 + H2O saja tidak termasuk biosignature? Latihan 2: Mengapa O2 + N2O dianggap sangat selektif sebagai indikator biosfer?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas evolusi biologi maupun mekanisme fotosintesis (di luar 12 bidang fisika; milik bidang 06 Biologi dan konteks Buku 22).</p>
+<p>Tidak membahas fisiologi fotosintesis oksigenik atau genetika mikroba (domain Bidang 06 Biologi).</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi tolok ukur kimiawi yang diuji terhadap jalur sinyal palsu di subbab B dan C.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; Hu, R., Seager, S., & Bains, W. (2012), ApJ, 761, 166-195.</p>
+<p>Mendasari kajian fitur spektral O2/O3/CH4 (16B) dan false positive abiotik (16C).</p>
+<p><strong>Sumber:</strong> Schwieterman et al. (2018), Exoplanet Biosignatures: A Review of Remotely Detectable Signs of Life, Astrobiology 18:663–708 (doi:10.1089/ast.2017.1729).</p>
 </details>
 <details>
-<summary><h3>B. Jalur False Positive Abiotik Fotokimia dan Fotolisis</h3></summary>
-<p><strong>Brief:</strong> Menganalisis bagaimana radiasi UV ekstrem bintang dapat menghasilkan O2/O3 dan CO dalam jumlah besar tanpa adanya kehidupan.</p>
+<summary><h3>B. Fitur Spektral Kunci: O2-A Band, O3, CH4, dan N2O</h3></summary>
+<p><strong>Brief:</strong> Memetakan posisi panjang gelombang dan kemudahan deteksi gas biosignature utama pada transmisi vs cahaya pantul.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan dua mekanisme abiotik utama penghasil oksigen palsu pada planet katai-M.</p>
+<p>Pembaca mampu memilih pita biosignature yang paling mudah diamati berdasarkan resolusi dan instrumen (JWST, ELT, HWO).</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Fotolisis uap air (H2O + hν → H + OH) diikuti kaburnya hidrogen ringan ke luar angkasa sehingga menyisakan O2 berlimpah</li>
-<li>Fotolisis CO2 (CO2 + hν → CO + O) dengan rekombinasi kembali yang lambat menghasilkan penumpukan abiotik O2, O3, dan CO</li>
-<li>Cara membedakan O2 abiotik lewat pencarian indikator pendamping seperti CO (2,35 & 4,7 μm) atau pita dimer O2–O2</li>
+<li>O2 memiliki pita serapan sempit terkenal O2-A pada 0,76 μm (dan pita B di 0,69 μm) yang sangat menonjol di spektrum cahaya pantul tetapi sangat tipis untuk JWST</li>
+<li>Ozon (O3) bertindak sebagai proksi peka terhadap O2 berlimpah rendah dan memiliki pita kuat di UV (Hartley 0,25 μm), optik (Chappuis 0,55–0,65 μm), serta inframerah tengah (9,6 μm)</li>
+<li>N2O memiliki pita di 7,8 μm dan 17 μm yang sering tumpang tindih sebagian dengan CH4 dan CO2</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Rasio kelimpahan X_CO / X_O2 dan X_CO / X_CO2 sebagai penanda pembeda fotolisis CO2 abiotik vs fotosintesis.</p>
+<p>Panjang gelombang: O2-A 0,76 μm, O3 9,6 μm &amp; 0,25 μm, CH4 1,66/3,3/7,7 μm, N2O 7,8/17 μm; kedalaman transit Bumi-analoga ~10–30 ppm.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Sertakan model fotokimia spesifik sesuai spektrum UV bintang induk (terutama rasio FUV/NUV katai-M).</li>
-<li>Periksa keberadaan pita CO 4,7 μm yang kuat bersamaan dengan O2/O3 untuk menguji hipotesis false positive abiotik.</li>
+<li>Periksa apakah amplitudo sinyal biosignature pada transmisi melampaui batas derau instrumen (pada Bumi-Matahari hanya ~10–20 ppm!).</li>
+<li>Gunakan O3 9,6 μm atau pita UV sebagai pelacak sensitif bagi atmosfer mirip Bumi era Proterozoikum (O2 rendah).</li>
+<li>Evaluasi kebutuhan waktu integrasi teleskop untuk mencapai deteksi ≥ 5σ.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada planet terestrial di sekitar katai-M ber-FUV tinggi tetapi NUV rendah, fotolisis CO2 menghasilkan O3 dan CO sekaligus pada level yang dapat terdeteksi; ketiadaan CO kuat menjadi syarat penting sebelum menaikkan status O3. Latihan: Mengapa penemuan O2 yang disertai sinyal O2–O2 collision-induced absorption kuat justru menjadi tanda bahaya atmosfer teroksidasi abiotik?</p>
+<p>Contoh: Pada spektrum transmisi Bumi-analoga mengelilingi Matahari, tambahan kedalaman transit akibat lapisan ozon atau air hanya ~10–20 ppm—jauh di bawah batas presisi praktis HST/JWST untuk bintang tipe G, sehingga memerlukan bintang katai M atau pencitraan langsung HWO. Latihan 1: Mengapa O3 dapat tetap terdeteksi kuat pada 0,25 μm meskipun konsentrasi O2 hanya 0,1% atmosfer? Latihan 2: Mengapa pita O2-A 0,76 μm sangat menantang bagi spektroskopi darat resolusi rendah?</p>
 <h4>Batas Cakupan</h4>
-<p>Pendalaman iklim jangka panjang dan sejarah kehilangan samudra dibahas di Buku 22.</p>
+<p>Terbatas pada pengamatan spektral jarak jauh; kimia stratosfer bumi mendetail berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan fotokimia Bab 5D ke verifikasi kritis biosignature.</p>
-<p><strong>Sumber:</strong> Hu, R., Seager, S., & Bains, W. (2012), ApJ, 761, 166-195; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Meneruskan 16A ke evaluasi jebakan abiotik pada Subbab 16C.</p>
+<p><strong>Sumber:</strong> Meadows et al. (2018), Exoplanet Biosignatures: Understanding Oxygen as a Biosignature in the Context of Its Environment, Astrobiology 18:630–662.</p>
 </details>
 <details>
-<summary><h3>C. Kontaminasi Garis Telurik dan Bintang sebagai Sinyal Palsu</h3></summary>
-<p><strong>Brief:</strong> Mengintegrasikan risiko TLSE (Bab 7) dan residu atmosfer Bumi (Bab 12) dalam konteks klaim deteksi biosignature.</p>
+<summary><h3>C. Mekanisme False Positive Abiotik untuk Oksigen (O2)</h3></summary>
+<p><strong>Brief:</strong> Mengidentifikasi skenario fisika-kimia non-biologis yang mampu menumpuk O2 dalam jumlah besar pada planet di sekitar bintang katai M.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menyusun daftar periksa eliminasi sumber palsu non-planet sebelum menafsirkan fitur spektral tipis.</p>
+<p>Pembaca mampu mengenali indikator spektral (CO, O2–O2, ketiadaan N2) untuk menyingkirkan false positive O2 abiotik.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Bintik dingin katai-M mengandung uap air pekat yang menyerupai pita H2O planet via TLSE</li>
-<li>Atmosfer Bumi mengandung O2, H2O, CO2, dan CH4 yang secara konstan mencemari spektrum pengamatan berbasis darat</li>
-<li>Kesalahan pengurangan latar langit atau offset instrumental yang meniru pita sempit pada batas derau</li>
+<li>Pada fase pra-deret utama bintang katai M yang sangat terang, pemanasan berlebih memicu penguapan samudra, fotolisis H2O, dan pelarian hidrogen ke luar angkasa—meninggalkan hingga ratusan bar O2 abiotik</li>
+<li>Fotolisis CO2 oleh radiasi FUV kuat tanpa katalis rekombinasi efektif juga dapat menghasilkan penumpukan bersamaan O2 dan CO</li>
+<li>Atmosfer sangat miskin gas tak-terkondensasi (N2) dapat menghasilkan penumpukan O2 di troposfer atas karena perangkap dingin uap air lemah</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Rasio kekuatan fitur palsu bintang ΔD_TLSE / ΔD_planet; pergeseran Doppler sisa |v_p − v_tel|.</p>
+<p>Pita dimensi ganda tabrakan O2–O2 (CIA) pada 1,06 μm dan 1,27 μm; rasio CO/O2 sebagai penanda fotolisis CO2.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Untuk klaim darat, buktikan sinyal berpuncak tegas di (K_p, v_sys) planet dan hilang di kecepatan telurik (K_p = 0, v = 0).</li>
-<li>Untuk klaim ruang angkasa, buktikan model TLSE bintang murni gagal menjelaskan spektrum dengan Δ ln Z > 5.</li>
+<li>Cari pita CO di 2,35 μm atau 4,67 μm: keberadaan CO melimpah bersamaan dengan O2 mengindikasikan fotolisis CO2 abiotik.</li>
+<li>Periksa pita CIA O2–O2 di 1,06 μm dan 1,27 μm: jika sangat kuat, mengindikasikan atmosfer O2 padat (&gt; 10 bar) sisa pelarian hidrogen.</li>
+<li>Uji keberadaan N2 tidak langsung lewat pita CIA N2–N2 di 4,15 μm.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sinyal O2 0,76 μm dari observatorium darat hanya dapat dipercaya jika puncak korelasi silang bergeser mengikuti kecepatan orbital planet sebesar puluhan km s^-1 menjauhi garis O2 Bumi stasioner. Latihan: Mengapa kombinasi pengamatan luar angkasa JWST dan darat ELT saling menutupi kelemahan kontaminasi masing-masing?</p>
+<p>Contoh: Atmosfer sisa pelarian hidrogen dengan tekanan O2 &gt; 10 bar menghasilkan pita CIA O2–O2 yang sangat menonjol di 1,06 μm dan 1,27 μm (karena absorpsi ∝ P²), jauh lebih kuat daripada atmosfer O2 0,21 bar mirip Bumi. Latihan 1: Mengapa ketiadaan CO bersama adanya O2 justru mendukung asal biologis? Latihan 2: Mengapa planet di sekitar katai M lebih rentan mengalami false positive O2 dibandingkan planet di sekitar bintang tipe G?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas prosedur koreksi atmosfer bumi secara spesifik bahasa pemrograman.</p>
+<p>Fokus pada identifikasi false positive melalui tanda spektral; evolusi luminositas pra-deret utama dibahas pada Astrofisika Bintang.</p>
 <h4>Keterkaitan</h4>
-<p>Merangkum pengamanan teknis dari Bab 7 dan Bab 12 untuk pengamatan berisiko klaim tinggi.</p>
-<p><strong>Sumber:</strong> Rackham, B. V., Apai, D., & Giampapa, M. S. (2018), ApJ, 853, 122; Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508.</p>
+<p>Memberi kerangka pembuktian kehati-hatian terhadap deteksi masa depan.</p>
+<p><strong>Sumber:</strong> Luger &amp; Barnes (2015), Extreme Water Loss and Abiotic O2 Buildup on Planets Throughout the Habitable Zones of M Dwarfs, Astrobiology 15:119–143.</p>
 </details>
 <details>
-<summary><h3>D. Debat Molekul Jejak dan Kehati-hatian Interpretasi K2-18 b</h3></summary>
-<p><strong>Brief:</strong> Menjadikan studi kontemporer K2-18 b sebagai pelajaran nyata kehati-hatian metodologis terhadap klaim molekul jejak lemah.</p>
+<summary><h3>D. False Negative dan False Positive Gas Non-Oksigen (CH4, DMS)</h3></summary>
+<p><strong>Brief:</strong> Mengkaji kemungkinan salah tafsir gas organik maupun situasi ketika kehidupan nyata tidak meninggalkan tanda spektral terdeteksi (false negative).</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengevaluasi mengapa klaim keberadaan dimetil sulfida (DMS) atau gas organik langka pada batas SNR menuntut verifikasi independen.</p>
+<p>Pembaca mampu mengevaluasi sumber abiotik metana (serpentinisasi, dampak komet) dan batas konteks deteksi gas eksotis seperti DMS.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Perbedaan signifikan antara deteksi kokoh (CH4 dan CO2 pada K2-18 b) dengan inferensi tentatif spesies jejak di sekitar 3,4 μm</li>
-<li>Tumpang tindih kuat fitur C–H metana terhadap pita molekul organik belerang seperti DMS</li>
-<li>Pentingnya replikasi analisis independen oleh tim berbeda dan penambahan data panjang gelombang lain (misalnya MIRI)</li>
+<li>Metana dapat diproduksi secara abiotik melalui reaksi hidrotermal serpentinisasi, vulkanisme tereduksi, maupun outgassing mantel</li>
+<li>Gas yang di Bumi hampir eksklusif biologis seperti dimetil sulfida (DMS) tetap memerlukan kehati-hatian tinggi karena baru-baru ini juga ditemukan secara abiotik pada komet</li>
+<li>False negative terjadi ketika biosfer bawah permukaan atau laju produksi rendah tertutup oleh awan tinggi atau laju penghancuran fotokimia ekstrem</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Ambang kehati-hatian klaim luar biasa: reproduksibilitas lintas pipeline, sensitivitas prior, dan uji Δ ln Z > 5 terhadap alternatif abiotik (CH4/H2O/kabut).</p>
+<p>Rasio CH4/CO, signifikansi deteksi gas jejak (wajib ≥ 5σ + konfirmasi independen), daftar cek konteks planet.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Uji apakah penambahan satu spesies jejak benar-benar tidak dapat digantikan oleh variasi profil suhu, aerosol, atau ketidaktelitian daftar garis CH4.</li>
-<li>Laporkan ketidakpastian penuh termasuk variasi antar-pipeline reduksi.</li>
+<li>Pastikan sumber geologis abiotik (vulkanisme, serpentinisasi) telah dimodelkan dan gagal menjelaskan fluks gas terukur.</li>
+<li>Periksa apakah molekul eksotis (DMS/PH3) tidak mengalami tumpang tindih dengan fitur CH4 atau sistemik detektor.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sejumlah studi independen setelah Madhusudhan et al. (2023) menekankan bahwa bukti awal molekul organik jejak di K2-18 b sangat sensitif terhadap pilihan reduksi, daftar garis, serta model interior, sehingga konfirmasi tambahan berpresisi tinggi sangat mutlak sebelum menarik kesimpulan biologis. Latihan: Sebutkan dua uji spektral yang dapat memisahkan fitur C–H DMS dari CH4 murni.</p>
+<p>Contoh: Pada perdebatan K2-18b (Subbab 15D), deteksi ~1% CH4 dapat dihasilkan baik oleh biosfer Hycean maupun proses termokimia murni mini-Neptunus; demikian pula indikasi DMS ~1σ belum lolos uji keberadaan dan juga memiliki potensi jalur non-biologis. Latihan 1: Mengapa klaim biosignature dari fosfin (PH3) di Venus menjadi pelajaran penting mengenai verifikasi reduksi data independen? Latihan 2: Faktor apa yang menyebabkan Bumi era Arkean tetap memiliki biosignature yang berbeda dari Bumi modern?</p>
 <h4>Batas Cakupan</h4>
-<p>Tetap netral secara ilmiah berdasarkan bukti spektroskopi terverifikasi tanpa membuat klaim definitif biologis.</p>
+<p>Tidak membahas asal-usul kimia organik pada meteorit atau komet.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan studi kasus Bab 9D dengan protokol standar klaim pada subbab E.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. et al. (2023), ApJL, 956, L13; Pica-Ciamarra, L. et al. (2025), arXiv:2505.10539.</p>
+<p>Menghubungkan pelajaran K2-18b (Bab 15D) ke standar protokol verifikasi (Subbab 16E).</p>
+<p><strong>Sumber:</strong> Meadows et al. (2022), Community Report from the Biosignatures Standards of Evidence Workshop (arXiv:2210.14293).</p>
 </details>
 <details>
-<summary><h3>E. Protokol Konfirmasi Lintas Instrumen untuk Klaim Deteksi Spektral</h3></summary>
-<p><strong>Brief:</strong> Merumuskan daftar gerbang bukti berjenjang sebelum suatu fitur atmosfer dinyatakan sah secara komunitas.</p>
+<summary><h3>E. Standar Pembuktian Biosignature (CoLD Scale)</h3></summary>
+<p><strong>Brief:</strong> Mengenal skala bertingkat Confidence of Life Detection (CoLD) sebagai protokol komunikasi dan verifikasi ilmiah deteksi tanda kehidupan.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menerapkan kerangka validasi bertingkat mulai dari reduksi independen hingga uji hipotesis nol abiotik.</p>
+<p>Pembaca mampu menempatkan suatu klaim spektroskopi pada tingkat CoLD 1 hingga 7 secara objektif.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tingkat 1: Konsistensi fitur melintasi minimal 2 pipeline reduksi independen dalam batas 1–2σ</li>
-<li>Tingkat 2: Deteksi pada minimal dua pita panjang gelombang berbeda milik molekul yang sama atau konfirmasi lintas instrumen (misalnya NIRSpec + MIRI atau LRS + HRS)</li>
-<li>Tingkat 3: Lolos uji perbandingan Bayesian Δ ln Z > 5 melawan model nol, model TLSE, dan model abiotik</li>
-<li>Tingkat 4: Transparansi publikasi penuh (data tereduksi, daftar garis, prior, dan kode)</li>
+<li>Level 1–2 mencakup deteksi sinyal nyata bebas artefak instrumen/bintang dan identifikasi molekul yang benar</li>
+<li>Level 3–4 menguji apakah lingkungan planet cocok bagi kehidupan dan menyingkirkan seluruh mekanisme produksi abiotik yang diketahui</li>
+<li>Level 5–7 menuntut bukti independen multiparameter (misalnya pita kedua, teleskop lain, dan konfirmasi komunitas)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Skor kesiapan klaim berbasis konvergensi bukti: reproduksi data × konfirmasi pita ganda × penyingkiran alternatif.</p>
+<p>Skala ordinal CoLD (Level 1 sampai Level 7); standar pelaporan ketidakpastian dan keterbatasan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Evaluasi setiap klaim baru memakai empat gerbang di atas sebelum menaikkan status dari 'tentatif' ke 'terkonfirmasi'.</li>
-<li>Dokumentasikan dengan jelas jika salah satu gerbang (misalnya data laboratorium daftar garis) masih belum memadai.</li>
+<li>Petakan setiap klaim penemuan eksoplanet baru terhadap kriteria CoLD secara berurutan.</li>
+<li>Pastikan klaim tidak melompati Level 2 (verifikasi data independen) dan Level 4 (penyingkiran abiotik).</li>
+<li>Komunikasikan secara transparan hipotesis alternatif yang masih bertahan.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Deteksi CO2 dan SO2 pada WASP-39 b berhasil melewati seluruh empat gerbang karena direduksi multi-pipeline, tampak pada lebih dari satu mode instrumen JWST (NIRSpec PRISM, G395H, MIRI/LRS), memiliki Δ ln Z jauh di atas 5, serta seluruh datanya dirilis terbuka. Latihan: Nilai status bukti suatu sinyal jika baru lolos Tingkat 1 namun belum memiliki data pita kedua maupun model TLSE.</p>
+<p>Contoh: Deteksi CH4 dan CO2 pada K2-18b berada kuat pada Level 1–2 untuk identifikasi molekul karbon, sementara klaim biotik/Hycean belum melampaui Level 3–4 karena alternatif mini-Neptunus masih bertahan kuat. Latihan 1: Mengapa sebuah deteksi gas dengan SNR = 6σ tidak otomatis mencapai CoLD Level 4? Latihan 2: Bukti observasi apa yang dibutuhkan untuk mendorong suatu kandidat dari Level 4 ke Level 5?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak menggantikan proses telaah sejawat jurnal ilmiah.</p>
+<p>Hanya sebagai kerangka evaluasi astrofisika; bukan kebijakan manajemen misi antariksa.</p>
 <h4>Keterkaitan</h4>
-<p>Menyempurnakan standar etika pelaporan sebelum masuk ke perspektif masa depan Bab 17–18.</p>
-<p><strong>Sumber:</strong> JWST ERS Team (2023), Nature, 614, 649-652; arXiv:2407.07965 (2024).</p>
+<p>Menutup analisis biosignature Bab 16 sebelum beralih ke metode generasi berikutnya (cahaya pantul) di Bab 17.</p>
+<p><strong>Sumber:</strong> Green et al. (2021), Call for a framework for reporting evidence for life beyond Earth, Nature 598:575–579.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Spektroskopi Cahaya Pantul dan Direct Imaging</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperluas wawasan karakterisasi atmosfer melampaui geometri transit menuju cahaya bintang yang dipantulkan planet melalui teknik pencitraan langsung (direct imaging) dan kontras ekstrem.</p>
+<summary><h2>Bab 17: Spektroskopi Cahaya Pantul dan Pencitraan Langsung (HWO)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas masa depan karakterisasi Bumi-analoga di sekitar bintang tipe G/K melalui pemisahan foton spasial (direct imaging), kontras 10^-10, serta fitur permukaan seperti red edge dan kilau samudra.</p>
 <details>
-<summary><h3>A. Perbedaan Fisik Sinyal Transmisi, Emisi Termal, dan Cahaya Pantul</h3></summary>
-<p><strong>Brief:</strong> Membandingkan mekanisme radiasi ketiga moda karakterisasi atmosfer eksoplanet utama.</p>
+<summary><h3>A. Geometri Sudut Fase dan Fungsi Kontras Cahaya Pantul</h3></summary>
+<p><strong>Brief:</strong> Menurunkan rasio fluks bintang yang dipantulkan oleh planet terhadap sudut fase α sepanjang orbit.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan keunggulan cahaya pantul dalam mengamati planet non-transit berjarak jauh dari bintang.</p>
+<p>Pembaca mampu menghitung kontras pantulan C(λ, α) dan jarak sudut separasi proyeksi untuk target Bumi-analoga.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Transmisi terbatas pada planet transit (P_tr kecil untuk orbit 1 AU ~0,5%)</li>
-<li>Emisi termal dominan di inframerah menengah-jauh dan cocok bagi planet muda atau panas</li>
-<li>Cahaya pantul (reflected light) mendominasi rentang UV–optik–NIR (0,2–1,5 μm) untuk planet dingin mirip Bumi dan Jupiter</li>
+<li>Tidak seperti transit yang hanya menyampling sebagian kecil planet (&lt; 1%), pencitraan langsung dapat mengkarakterisasi seluruh planet dekat Matahari yang tidak transit</li>
+<li>Untuk planet seukuran Bumi di 1 AU mengelilingi bintang mirip Matahari, kontras cahaya pantul optik ekstrem rendah, sekitar ~10^-10</li>
+<li>Jarak sudut separasi θ = a / d (dalam detik busur jika a dalam AU dan d dalam parsec) harus melampaui sudut kerja dalam (IWA) korongraf</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Rasio kontras cahaya pantul F_p / F_* = A_g(λ) × Φ(α) × (R_p / a)^2, dengan A_g albedo geometris, Φ(α) fungsi fase, dan α sudut fase.</p>
+<p>Kontras C(λ, α) = A_g(λ) Φ(α) (R_p / a)²; fungsi fase Lambertian Φ(α) = [sin α + (π − α) cos α] / π; jarak sudut θ [arcsec atau mas].</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bandingkan nilai F_p/F_* cahaya pantul (bergantung (R_p/a)^2) terhadap emisi termal benda hitam (bergantung (R_p/R_*)^2).</li>
-<li>Evaluasi ketergantungan kuat terhadap jarak orbit a: planet lebih dekat memantulkan jauh lebih banyak cahaya.</li>
+<li>Hitung jarak sudut maksimum saat kuadratur (α = 90°): θ_max = a [AU] / d [pc].</li>
+<li>Evaluasi fungsi fase Lambertian pada kuadratur (Φ(90°) = 1/π ≈ 0,318).</li>
+<li>Substitusi A_g(λ) dan (R_p/a)² untuk memperoleh kontras spektral target.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Bumi (R_p = 6.371 km, a = 1 AU = 1,496 × 10^8 km, A_g ≈ 0,30) pada fase kuadratur (Φ ≈ 0,3) memiliki kontras cahaya pantul terhadap Matahari sebesar 0,30 × 0,3 × (6.371 / 1,496 × 10^8)^2 ≈ 1,6 × 10^-10. Latihan: Hitung kontras cahaya pantul Jupiter (R_p = 71.492 km, a = 5,2 AU, A_g ≈ 0,50, Φ = 0,5).</p>
+<p>Contoh: Untuk Bumi-analoga pada jarak d = 10 pc (a = 1 AU, R_p = 6.371 km, A_g = 0,30), jarak sudut maksimum θ = 0,10 arcsec = 100 mas, dan kontras kuadratur C = 0,30 × (1/π) × (6.371 / 1,496×10^8)² ≈ 1,73 × 10^-10. Latihan 1: Berapa jarak sudut θ untuk planet zona layak huni di sekitar bintang katai M berjarak 5 pc dengan a = 0,05 AU? Latihan 2: Mengapa planet pada kuadratur paling mudah diamati dibanding fase penuh (α = 0°)?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas konstruksi optik deteksi awal direct imaging (ranah Buku 20).</p>
+<p>Fokus pada fisika kontras pantulan planet; rekayasa optik cermin aktif dibahas pada Buku 13.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan batas populasi transit Bab 1C ke strategi masa depan non-transit.</p>
-<p><strong>Sumber:</strong> Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508; Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Melengkapi perbandingan tiga mode di Bab 1B dan membuka konteks misi HWO (Subbab 17D).</p>
+<p><strong>Sumber:</strong> Traub &amp; Oppenheimer (2010), Direct Imaging of Exoplanets, Exoplanets (University of Arizona Press), hlm. 111–156.</p>
 </details>
 <details>
-<summary><h3>B. Albedo Geometris, Fungsi Fase, dan Pita Penyerapan Optik</h3></summary>
-<p><strong>Brief:</strong> Menelaah bagaimana awan, permukaan, dan gas atmosfer mengukir spektrum cahaya pantul.</p>
+<summary><h3>B. Perbedaan Informasi: Pantulan vs Transmisi pada Planet Terestrial</h3></summary>
+<p><strong>Brief:</strong> Membandingkan keunggulan spektroskopi cahaya pantul dalam menembus troposfer bawah, permukaan, dan menghindari batas refraksi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menafsirkan penurunan albedo geometris A_g(λ) sebagai tanda pita penyerapan molekul atau sifat awan.</p>
+<p>Pembaca mampu menjelaskan mengapa cahaya pantul ideal untuk mendeteksi uap air permukaan, O2-A, dan tanda permukaan padat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Albedo geometris A_g(λ) tinggi pada atmosfer berawan tebal reflektif, rendah pada atmosfer bebas awan dengan penyerap alkali/CH4</li>
-<li>Pita serapan khas cahaya pantul: O2 A-band (0,76 μm), H2O (0,94; 1,13 μm), CH4 kuat pada raksasa gas dingin</li>
-<li>Efek kemiringan biru Rayleigh pada atmosfer jernih mirip Bumi (Pale Blue Dot)</li>
+<li>Pada transmisi, refraksi dan awan troposfer menghalangi pengamatan permukaan Bumi-analoga; sedangkan cahaya pantul menyampling langsung kolom vertikal hingga permukaan</li>
+<li>Cahaya pantul tidak terganggu secara berat oleh efek kontaminasi bintik bintang (TLSE) karena planet dipisahkan secara spasial</li>
+<li>Fitur reflektansi permukaan seperti penyerapan klorofil/vegetasi (red edge ~0,7 μm) dan kilau spekular laut (ocean glint) hanya dapat diamati lewat cahaya pantul</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Fungsi fase Lambertian Φ_L(α) = [sin α + (π − α) cos α] / π, bernilai 1 pada fase penuh (α = 0) dan 1/π ≈ 0,318 pada kuadratur (α = π/2).</p>
+<p>Spektrum albedo geometris A_g(λ), rasio polarisasi P_pol(λ), kedalaman fitur permukaan ΔA_g.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Pisahkan kontribusi spektrum bintang dengan membagi fluks planet terukur oleh spektrum bintang induk yang direkam langsung.</li>
-<li>Modelkan penurunan albedo pada pita 0,76 μm dan 0,94 μm untuk mengambil kelimpahan gas sekaligus tekanan permukaan efektif.</li>
+<li>Bandingkan kedalaman pita H2O (0,94 μm) dan O2-A (0,76 μm) pada spektrum pantul Bumi rata-rata.</li>
+<li>Periksa apakah awan tinggi menutupi permukaan (mempertinggi A_g di semua λ tetapi melemahkan fitur gas bawah).</li>
+<li>Evaluasi variasi kecerahan rotasional sepanjang hari untuk memetakan benua dan samudra.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada spektrum pantul raksasa gas dingin seperti Jupiter, serapan metana yang sangat dalam pada 0,73; 0,89; dan 1,0 μm menekan albedo jauh di bawah nilai awan amonia putih (~0,5) di pita kontinum. Latihan: Mengapa sudut fase α = 0 (fase penuh) tidak pernah dapat diamati pada direct imaging karena jarak sudut terproyeksi planet-bintang sama dengan nol?</p>
+<p>Contoh: Pada spektrum pantul terintegrasi Bumi ('Pale Blue Dot'), pita O2-A di 0,76 μm menyerap ~40–50% kontinum lokal, jauh lebih kontras secara relatif daripada sinyal transmisi ~10 ppm di depan seluruh cakram Matahari. Latihan 1: Bagaimana efek awan berbeda antara spektrum transmisi dan spektrum cahaya pantul? Latihan 2: Mengapa kilau laut (ocean glint) paling kuat diamati pada fase sabit (crescent phase, α &gt; 120°)?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada prinsip spektroskopi cahaya pantul; perhitungan polarimetri lanjutan di luar lingkup buku ini.</p>
+<p>Tidak membahas teknik pemetaan inversi rotasional 2D penuh.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi pembahasan pita Rayleigh Bab 6A dalam geometri pantulan.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617.</p>
+<p>Menjawab keterbatasan batas refraksi Bab 2D dan TLSE Bab 13.</p>
+<p><strong>Sumber:</strong> Robinson et al. (2011), Earth as an Extrasolar Planet: Earth Model Validation Using EPOXI Earth Observations, Astrobiology 11:393–408.</p>
 </details>
 <details>
-<summary><h3>C. Kontras Fluks 10^-10 dan Persyaratan Koronagraf/Starshade</h3></summary>
-<p><strong>Brief:</strong> Menilai tantangan teknis ekstrem untuk memisahkan cahaya planet terestrial dari silau bintang induknya.</p>
+<summary><h3>C. Fitur Permukaan dan Polarisasi: Red Edge serta Ocean Glint</h3></summary>
+<p><strong>Brief:</strong> Mengenal indikator permukaan non-atmosferik yang memperkuat penilaian kelayakhunian pada pengamatan pencitraan langsung.</p>
 <h4>Tujuan</h4>
-<p>Pembaca memahami kebutuhan penekanan cahaya bintang (starlight suppression) orde 10^10 dan sudut kerja dalam (IWA).</p>
+<p>Pembaca mampu menjelaskan mekanisme fisik lompatan reflektansi vegetasi (red edge) dan efek polarisasi hamburan Rayleigh serta glint.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Perbedaan skala kontras: Jupiter muda panas di IR (~10^-5) vs analog Bumi di optik (~10^-10)</li>
-<li>Konsep pemisahan sudut θ = a / d (dalam arcsecond bila a dalam AU dan d dalam parsec)</li>
-<li>Fungsi koronagraf internal (dengan cermin terdeformasi kontrol wavefront) dan starshade eksternal</li>
+<li>Pada Bumi, vegetasi fotosintetik menyerap kuat cahaya tampak (&lt; 0,7 μm) tetapi sangat reflektif di inframerah dekat (&gt; 0,75 μm), membentuk lonjakan spektral red edge</li>
+<li>Pantulan spekular cahaya bintang oleh permukaan cairan datar (samudra) menghasilkan kilau kuat dan polarisasi linear khas pada sudut fase besar</li>
+<li>Spektropolarimetri membantu memisahkan cahaya planet terpolarisasi dari cahaya bintang residu yang nyaris tidak terpolarisasi</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Batas difraksi teleskop ~ λ / D; sudut kerja dalam (Inner Working Angle, IWA) umumnya 2–4 λ/D.</p>
+<p>Panjang gelombang transisi red edge λ_re ≈ 0,70–0,75 μm; derajat polarisasi linear p = √(Q² + U²) / I.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung pemisahan sudut maksimum θ_max = a / d untuk target pada jarak d parsec.</li>
-<li>Pastikan θ_max ≥ IWA teleskop pada panjang gelombang terpanjang yang diinginkan (misalnya 0,76–1,0 μm untuk O2/H2O).</li>
+<li>Hitung rasio reflektansi A_g(0,80 μm) / A_g(0,67 μm) sebagai indeks permukaan.</li>
+<li>Periksa apakah sinyal kilau laut muncul pada fase sabit dan sesuai prediksi sudut Brewster (~53° untuk air).</li>
+<li>Evaluasi potensi false positive mineral (seperti beberapa batuan oksida besi atau sulfur) yang dapat meniru kemiringan merah.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Analog Bumi (a = 1 AU) pada jarak d = 10 pc memiliki pemisahan sudut θ = 0,10 detik busur (100 mas). Agar θ ≥ 3 λ/D pada λ = 1,0 μm, diameter cermin D harus melebihi ~6 meter di luar angkasa yang bebas turbulensi atmosfer Bumi. Latihan: Hitung pemisahan sudut analog Bumi pada bintang berjarak 5 pc.</p>
+<p>Contoh: Pada Bumi, kontras vegetasi murni di sekitar 0,72 μm melonjak dari albedo ~0,05 ke ~0,45; setelah dirata-ratakan atas cakram yang tertutup ~50% awan dan ~70% samudra, sinyal red edge global tersisa sekitar beberapa persen (2–5%). Latihan 1: Bagaimana sudut fase memengaruhi rasio polarisasi hamburan Rayleigh murni? Latihan 2: Mengapa planet tanpa awan lebih mudah memperlihatkan red edge daripada planet berawan penuh?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas detail desain mekanik starshade maupun algoritma wavefront control (ranah optika instrumen).</p>
+<p>Terbatas pada diagnostik optik reflektansi permukaan; tidak membahas evolusi tumbuhan darat.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi prasyarat fisis bagi penggabungan HRS+HCI pada subbab D.</p>
-<p><strong>Sumber:</strong> Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508.</p>
+<p>Melengkapi biosignature gas Bab 16 dengan bukti permukaan potensial.</p>
+<p><strong>Sumber:</strong> Seager et al. (2005), Vegetation's Red Edge: A Possible Spectroscopic Biosignature of Extraterrestrial Plants, Astrobiology 5:372–390.</p>
 </details>
 <details>
-<summary><h3>D. Kopel High-Contrast Imaging dengan Spektroskopi Resolusi Tinggi</h3></summary>
-<p><strong>Brief:</strong> Membahas teknik hibrida (HCI + HRS) yang menyaring sisa silau bintang (speckle noise) menggunakan pergeseran Doppler dan struktur garis molekul.</p>
+<summary><h3>D. Misi Masa Depan: Habitable Worlds Observatory (HWO) dan Korongraf</h3></summary>
+<p><strong>Brief:</strong> Memahami arsitektur sasaran misi flagship NASA Habitable Worlds Observatory (HWO) untuk mengkarakterisasi ~25 Bumi-analoga.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan bagaimana kombinasi koronagraf dan spektrograf resolusi tinggi meningkatkan batas kontras sebesar beberapa orde besaran.</p>
+<p>Pembaca mampu merinci spesifikasi sains kunci HWO (kontras 10^-10, IWA &lt; 100 mas, cakupan UV–NIR) dan tantangan teknis utamanya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pencitraan kontras tinggi (HCI) membuang sebagian besar cahaya bintang secara spasial (~10^-4 sampai 10^-5)</li>
-<li>Spektroskopi resolusi tinggi (HRS) membuang sisa speckle bintang secara spektral lewat korelasi silang templat planet</li>
-<li>Eksperimen perintis di darat (seperti SPHERE + ESPRESSO untuk Proxima b) sebagai jalan menuju teleskop 30–40 meter</li>
+<li>HWO direkomendasikan oleh Astro2020 Decadal Survey sebagai teleskop antariksa optik-UV-NIR berdiameter ~6 meter dengan kontrol muka gelombang aktif dan korongraf presisi tinggi</li>
+<li>Target utama adalah mencapai kontras 10^-10 pada jarak sudut &lt; 100 mas dengan spektroskopi resolusi rendah-menengah (R ~ 70–140 di optik-NIR)</li>
+<li>Berbagai konsep korongraf (seperti Vector Vortex, Apodized Pupil Lyot, Shaped Pupil) dikaji untuk menekan cahaya difraksi bintang sambil menjaga throughput foton planet</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Faktor penekanan kontras gabungan C_total ≈ C_HCI × C_HRS.</p>
+<p>Diameter apertur D ≈ 6 m; batas difraksi λ/D [mas]; Inner Working Angle (IWA) ~ 2–4 λ/D; kontras desain C_req ≤ 10^-10.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Suntikkan cahaya posisi planet terduga ke serat optik menuju spektrograf beresolusi tinggi (R ≥ 50.000).</li>
-<li>Terapkan algoritma korelasi silang CCF (Bab 12C) untuk memisahkan garis O2/H2O/CO planet dari sisa spektrum bintang dan telurik.</li>
+<li>Hitung batas difraksi θ_diff = 1,22 λ / D pada λ = 0,5 μm dan λ = 1,0 μm untuk D = 6 m.</li>
+<li>Periksa apakah IWA = 3 λ/D masih mampu membuka zona layak huni bintang tipe G pada jarak d = 10–15 pc.</li>
+<li>Evaluasi gangguan debu eksosodiak (exozodiacal dust) yang menambah derau latar sekitar planet.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada bintang terdekat seperti Proxima Centauri, pemisahan sudut planet layak huni yang hanya ~15–37 mas menuntut resolusi ekstrem teleskop kelas ELT (>3 λ/D) yang dikawinkan dengan spektrograf optik resolusi tinggi untuk mendeteksi pita O2. Latihan: Mengapa speckle bintang yang bersifat lambat berubah terhadap panjang gelombang mudah dihilangkan oleh pemrosesan HRS?</p>
+<p>Contoh: Untuk teleskop D = 6 m pada λ = 0,5 μm, λ/D = 0,5×10^-6 / 6 = 8,33 × 10^-8 rad ≈ 17,2 mas; maka IWA ≈ 3,5 λ/D ≈ 60 mas, cukup rapat untuk memisahkan Bumi-analoga (100 mas) pada bintang berjarak 10 pc! Latihan 1: Berapa besar IWA (dalam mas) pada λ = 1,0 μm untuk D = 6 m? Latihan 2: Mengapa debu eksosodiak yang 10× lebih padat daripada Tata Surya dapat menggandakan waktu integrasi HWO secara drastis?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada prinsip sinergi; implementasi serat optik instrumen spesifik milik Buku 13.</p>
+<p>Konsep detail rekayasa cermin segmen dan aktuator deformable mirror dibahas dalam ranah instrumentasi (Buku 13).</p>
 <h4>Keterkaitan</h4>
-<p>Memadukan metode direct imaging (Buku 20) dengan korelasi silang Bab 12.</p>
-<p><strong>Sumber:</strong> Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508 (doi:10.1007/978-3-319-55333-7_16).</p>
+<p>Menghubungkan teori kontras 17A–17C dengan peta jalan observasi 2030-an–2040-an.</p>
+<p><strong>Sumber:</strong> Feinberg et al. (2024), The Habitable Worlds Observatory engineering view: status, plans, and opportunities, Proc. SPIE 13092.</p>
 </details>
 <details>
-<summary><h3>E. Prospek Misi Masa Depan untuk Karakterisasi Planet Terestrial</h3></summary>
-<p><strong>Brief:</strong> Memetakan generasi baru observatorium darat dan antariksa yang dirancang untuk melampaui keterbatasan planet transit.</p>
+<summary><h3>E. Sinergi Darat-Antariksa: Extremely Large Telescope (ELT) dan ANDES</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan peran teleskop darat kelas 30–40 meter (ELT, TMT, GMT) dengan gabungan high-contrast imaging dan HRCCS (HDS+HCI).</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membandingkan target utama dan kekuatan spektral observatorium generasi berikutnya.</p>
+<p>Pembaca mampu membedakan target optimal bagi ELT (katai M dekat) dibanding HWO (bintang tipe G/K).</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Teleskop kelas raksasa darat (ELT) untuk spektroskopi resolusi tinggi HCI+HRS pada bintang katai-M terdekat</li>
-<li>Misi luar angkasa koronagraf (Roman Space Telescope) sebagai pembuktian teknologi penekanan kontras tinggi</li>
-<li>Konsep observatorium masa depan kelas 6 meter ke atas di optik-UV-NIR untuk survei puluhan analog Bumi non-transit</li>
+<li>ELT (diameter 39 meter) memiliki daya pengumpul foton raksasa dan resolusi sudut tajam, sangat cocok untuk instrumen spektrograf resolusi tinggi ANDES (R ≈ 100.000)</li>
+<li>Penggabungan pemisahan spasial (HCI) dan pemisahan kecepatan Doppler (HDS) mampu menekan cahaya bintang hingga faktor gabungan 10^-8 hingga 10^-9 pada jarak sudut sangat kecil</li>
+<li>Untuk planet zona layak huni di sekitar bintang katai M dekat (seperti Proxima Centauri b), ELT diharapkan dapat menguji keberadaan O2-A 0,76 μm dan H2O dalam waktu pengamatan realistis</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sinergi cakupan target: transit (JWST/Ariel) untuk statistik besar vs direct imaging (ELT/misi masa depan) untuk planet dingin dekat.</p>
+<p>Diameter D = 39 m (ELT); resolusi R = 100.000; waktu integrasi t_int ∝ D^−4 (pada rezim terbatas difraksi latar).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Kelompokkan jenis planet berdasarkan observatorium yang paling layak mengkarakterisasinya (panas/transit vs dingin/non-transit).</li>
-<li>Hubungkan kebutuhan data laboratorium (Bab 18D) dengan persyaratan misi generasi mendatang.</li>
+<li>Bandingkan batas difraksi ELT pada λ = 0,76 μm (λ/D ≈ 4 mas) terhadap jarak sudut Proxima b (~37 mas).</li>
+<li>Evaluasi bagaimana kecepatan radial orbital planet memisahkan pita O2 planet dari pita tellurik O2 Bumi.</li>
+<li>Rancang sinergi antara penemuan/massa planet (EPRV) dengan karakterisasi atmosfer ELT.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sementara JWST mendominasi karakterisasi raksasa gas, sub-Neptunus, dan planet berbatu panas di sekitar katai-M, teleskop masa depan berfokus langsung pada analog Bumi di sekitar bintang mirip Matahari yang sangat jarang mengalami transit. Latihan: Mengapa misi survei transit skala besar tetap penting meski direct imaging kelak tersedia?</p>
+<p>Contoh: Proxima Centauri b mengorbit pada a = 0,0485 AU di jarak d = 1,30 pc, memberi jarak sudut θ = 0,0485 / 1,30 ≈ 37,3 mas (~9 λ/D bagi ELT 39 m pada 0,76 μm!). Hal ini membuat Proxima b sangat mudah diselesaikan secara spasial oleh ELT meski tidak transit. Latihan 1: Mengapa HWO lebih unggul dari ELT untuk karakterisasi pita H2O planet berjarak jauh di luar atmosfer Bumi? Latihan 2: Faktor apa yang membatasi observasi bintang tipe G pada HDS+HCI dari permukaan Bumi?</p>
 <h4>Batas Cakupan</h4>
-<p>Menghindari spekulasi tanggal peluncuran pasti maupun anggaran politik misi antariksa.</p>
+<p>Tidak membahas konstruksi cermin primer bersegmen ELT secara mekanis.</p>
 <h4>Keterkaitan</h4>
-<p>Mengantar pembaca ke sintesis akhir alur kerja karakterisasi di Bab 18.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508.</p>
+<p>Menutup kelompok pencitraan langsung Bab 17 sebelum sintesis akhir seluruh buku di Bab 18.</p>
+<p><strong>Sumber:</strong> Snellen et al. (2015), Combining high-dispersion spectroscopy with high contrast imaging: Probing rocky planets around our nearest neighbors, A&amp;A 576:A59.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis Alur Kerja Karakterisasi dan Riset Terbuka</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini merangkai seluruh proses karakterisasi atmosfer eksoplanet dari pemilihan target hingga pelaporan ilmiah terbuka, mengaitkan kimia atmosfer dengan pembentukan planet, serta memetakan kesenjangan data laboratorium dan riset masa depan.</p>
+<summary><h2>Bab 18: Sintesis Metode dan Batas Cakupan Karakterisasi Atmosfer</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum alur kerja penuh spektroskopi atmosfer dari pemilihan target hingga pelaporan ilmiah, memetakan batas fisik-teknis saat ini, dan menghubungkan Buku 21 dengan buku tetangga dalam rumpun Eksoplanet.</p>
 <details>
-<summary><h3>A. Alur Kerja Ujung-ke-Ujung: Pemilihan Target hingga Retrieval Final</h3></summary>
-<p><strong>Brief:</strong> Menyajikan panduan terintegrasi sembilan langkah untuk menjalankan satu proyek karakterisasi atmosfer eksoplanet.</p>
+<summary><h3>A. Alur Kerja Terpadu Karakterisasi Atmosfer Eksoplanet</h3></summary>
+<p><strong>Brief:</strong> Menyatukan seluruh mata rantai ilmiah dari pengukuran massa RV hingga inferensi Bayesian dan standar pembuktian.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menyusun rencana riset lengkap mulai dari evaluasi TSM/ESM hingga validasi akhir hasil retrieval Bayesian.</p>
+<p>Pembaca mampu menyusun rencana riset karakterisasi atmosfer yang lengkap dan terverifikasi untuk satu kandidat planet.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tahap 1–3: Seleksi target (TSM/ESM), validasi massa/radius/orbit, dan pemilihan mode instrumen/panjang gelombang</li>
-<li>Tahap 4–6: Perolehan data time-series, reduksi multi-pipeline independen, dan pemeriksaan residu terhadap derau foton</li>
-<li>Tahap 7–9: Pemodelan TLSE/bintang, retrieval Bayesian multi-kode beserta uji leave-one-out, dan pelaporan transparan</li>
+<li>Tahap 1: Penapisan target menggunakan TSM/ESM serta verifikasi massa presisi (RV/TTV) agar degenerasi H–g teratasi</li>
+<li>Tahap 2: Pemilihan mode/instrumen (JWST NIRISS/NIRSpec/MIRI untuk transmisi/emisi, atau HRCCS darat) dan simulasi SNR pra-pengamatan</li>
+<li>Tahap 3: Reduksi TSO multi-pipeline independen, pemodelan limb darkening, koreksi sistematis/GP, dan uji red noise β</li>
+<li>Tahap 4: Atmospheric retrieval (free + equilibrium + TLSE) lintas kode dan verifikasi Bayes factor / CoLD</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Rantai ketergantungan produk: Target → Data Mentah → White-Light → Spektrum D(λ) → Model Bintang/TLSE → Posterior θ & ln Z.</p>
+<p>Metrik kesiapan: presisi σ_M/M ≤ 10%, faktor inflasi β ≈ 1,0, ambang signifikansi Δ ln Z ≥ 5.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Verifikasi bahwa setiap tahap memiliki uji lulus eksplisit (misalnya konsistensi multi-pipeline 1–2σ sebelum retrieval).</li>
-<li>Simpan nilai galat kovarians dan ketidakpastian parameter bintang di seluruh transisi tahap.</li>
+<li>Periksa setiap gerbang alur kerja secara berurutan sebelum melangkah ke tahap berikutnya.</li>
+<li>Dokumentasikan setiap asumsi model (basis data garis, prior, cutoff awan) agar dapat direproduksi.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebelum mengirim naskah karakterisasi sub-Neptunus berbasis JWST, analis memeriksa: (1) reduksi dari ≥2 pipeline konsisten, (2) model TLSE sudah diuji, (3) retrieval dijalankan dengan ≥2 kode, dan (4) klaim spesies didasari Δ ln Z > 5 beserta pelaporan batas atas 95% untuk spesies yang tidak terdeteksi. Latihan: Tentukan tahap mana yang gagal apabila sebuah makalah melompat langsung dari satu pipeline reduksi tunggal ke klaim biosignature.</p>
+<p>Contoh: Untuk kandidat sub-Neptunus baru dari TESS dengan TSM = 75, langkah pertama adalah mengamankan pengukuran massa RV dengan galat &lt; 10% (Buku 19) sebelum mengajukan proposal waktu JWST NIRSpec/G395H. Latihan 1: Urutkan prioritas mitigasi risiko untuk target bintang katai M sangat aktif. Latihan 2: Mengapa analisis satu pipeline tunggal tidak memadai untuk klaim molekul baru?</p>
 <h4>Batas Cakupan</h4>
-<p>Menyintesiskan isi Bab 1–17 tanpa memperkenalkan rumus baru yang belum dibahas.</p>
+<p>Hanya merangkum alur metodologi; tidak menggantikan rincian teknis Bab 1–17.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi penutup operasional untuk seluruh buku ini dan jembatan ke studi kasus lengkap Buku 24.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; arXiv:2407.07965 (2024).</p>
+<p>Menghubungkan seluruh isi Buku 21 menjadi satu prosedur kerja terpadu.</p>
+<p><strong>Sumber:</strong> Madhusudhan (2019), Exoplanetary Atmospheres: Key Insights, Challenges, and Prospects, ARA&amp;A 57:617–663.</p>
 </details>
 <details>
-<summary><h3>B. Audit Mutu Data, Reproduksibilitas, dan Standar Pelaporan Terbuka</h3></summary>
-<p><strong>Brief:</strong> Menetapkan daftar periksa transparansi agar hasil karakterisasi atmosfer dapat diaudit dan diuji ulang komunitas global.</p>
+<summary><h3>B. Matriks Pemilihan Metode terhadap Kelas Planet</h3></summary>
+<p><strong>Brief:</strong> Menyajikan panduan keputusan komparatif untuk memilih metode spektroskopi terbaik bagi Jupiter panas, sub-Neptunus, dan planet berbatu.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengevaluasi kelengkapan data pendamping pada sebuah publikasi spektroskopi eksoplanet.</p>
+<p>Pembaca mampu mencocokkan kelas planet dan tipe bintang dengan teknik observasi berdaya ungkit tertinggi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Ketersediaan tabel spektrum mesin-terbaca (λ, Δλ, D, σ_D, koefisien limb darkening, dan matriks kovarians bila relevan)</li>
-<li>Pelaporan penuh konfigurasi prior, daftar garis molekul (versi ExoMol/HITRAN), serta kode reduksi/retrieval</li>
-<li>Praktik ilmiah sehat: menerbitkan non-deteksi datar yang bersih sama pentingnya dengan deteksi molekul menonjol</li>
+<li>Jupiter panas/ultrapanas cocok untuk transmisi JWST, emisi sekunder, kurva fase 3D, dan HRCCS darat karena tinggi skala besar dan sinyal ratusan-ribuan ppm</li>
+<li>Sub-Neptunus dingin menuntut cakupan inframerah luas (1–12 μm) untuk menembus kabut fotokimia dan membedakan dunia Hycean dari mini-Neptunus</li>
+<li>Planet berbatu zona layak huni katai M paling cepat diuji lewat emisi sekunder 15 μm, sedangkan Bumi-analoga bintang tipe G menuntut cahaya pantul HWO</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Daftar atribut reproduksibilitas minimum: {data_mentah, versi_pipeline, model_bintang, line_list, tabel_prior, ln_Z}.</p>
+<p>Kelas radius R_p [R_Earth], skala sinyal tipikal [ppm], instrumen optimal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Lampirkan seluruh berkas posterior (corner plot dan sampel rantai) di repositori terbuka seperti Zenodo atau lampiran jurnal.</li>
-<li>Dokumentasikan setiap pemotongan kanal tepi atau pengabaian bingkai awal secara eksplisit.</li>
+<li>Klasifikasikan target berdasarkan R_p, T_eq, dan tipe spektral bintang induk.</li>
+<li>Pilih mode observasi utama dan mode pelengkap untuk memecah degenerasi awan/TLSE.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Keberhasilan komunitas JWST Early Release Science WASP-39 b salah satunya ditopang oleh publikasi terbuka spektrum dari empat tim reduksi berbeda sehingga peneliti lain langsung bisa menjalankan ulang model fotokimia mereka. Latihan: Mengapa ketiadaan informasi versi daftar garis (line list) dapat membuat dua tim retrieval mendapatkan kelimpahan CH4 yang berbeda?</p>
+<p>Contoh: Untuk planet seukuran Bumi (T_eq = 260 K) mengorbit bintang tipe G berjarak 10 pc, transmisi JWST tidak mampu mendeteksi H2O (~15 ppm per transit membutuhkan ratusan transit), sehingga strategi optimal adalah menunggu cahaya pantul HWO (kontras ~1,7×10^-10). Latihan 1: Pilih instrumen dan mode terbaik untuk Jupiter ultrapanas (T_eq = 2.600 K, V = 9,0). Latihan 2: Mengapa sub-Neptunus berawan paling diuntungkan oleh kombinasi transmisi + emisi sekunder?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada standar reproduksibilitas data spektroskopi eksoplanet.</p>
+<p>Terbatas pada keputusan strategis tingkat buku tanpa mengulas alokasi waktu komite observatorium.</p>
 <h4>Keterkaitan</h4>
-<p>Berhubungan langsung dengan keandalan data lintas studi di Bab 8E dan Bab 14D.</p>
-<p><strong>Sumber:</strong> JWST ERS Team (2023), Nature, 614, 649-652; Tennyson, J., & Yurchenko, S. N. (2022), Front. Astron. Space Sci., 8, 795040.</p>
+<p>Merangkum sinergi metode Bab 1, Bab 9, Bab 11, Bab 15, dan Bab 17.</p>
+<p><strong>Sumber:</strong> Kempton et al. (2018), PASP 130:114401.</p>
 </details>
 <details>
-<summary><h3>C. Sintesis Metalitas dan Rasio C/O terhadap Sejarah Pembentukan Planet</h3></summary>
-<p><strong>Brief:</strong> Menunjukkan bagaimana keluaran akhir spektroskopi (Z dan C/O) digunakan sebagai kendala empiris model pembentukan planet.</p>
+<summary><h3>C. Lima Batas Fisik dan Teknis Terbesar Saat Ini</h3></summary>
+<p><strong>Brief:</strong> Menginventarisasi masalah terbuka utama yang menjadi fokus riset frontier spektroskopi eksoplanet dekade mendatang.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan secara konseptual hubungan antara lokasi akresi di piringan protoplanet (snow lines) terhadap rasio C/O atmosfer.</p>
+<p>Pembaca mampu menjelaskan kendala fundamental dari sisi bintang, awan, laboratorium opasitas, model 3D, dan presisi detektor.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tren metalitas atmosfer terhadap massa planet (mencerminkan pengayaan planetesimal es/batuan dibanding gas)</li>
-<li>Garis salju (snow lines) H2O, CO2, dan CO membagi piringan protoplanet menjadi zona dengan rasio C/O gas/padatan berbeda</li>
-<li>Hambatan praktis: kimia 3D, pengaburan awan, dan disosiasi yang mengaburkan kaitan langsung C/O terukur ke lokasi lahir planet</li>
+<li>Kontaminasi bintang (TLSE) pada bintang katai M tetap menjadi penghambat terbesar bagi deteksi atmosfer planet berbatu melalui transmisi</li>
+<li>Mikrofisika awan dan kabut fotokimia masih sangat terparameterisasi sehingga menyumbang ketidakpastian terbesar dalam estimasi metalisitas</li>
+<li>Ketidaklengkapan daftar garis molekular dan koefisien pelebaran tekanan H2/He pada suhu ekstrem membatasi akurasi retrieval presisi tinggi</li>
+<li>Bias model 1D terhadap struktur 3D dan keterbatasan derau sistematis instrumen pada level &lt; 20 ppm menuntut inovasi komputasi serta kalibrasi</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Rasio C/O atmosfer = n_C / n_O dan pengayaan metalitas [M/H] dibandingkan bintang induknya sendiri (bukan semata Matahari).</p>
+<p>Lantai derau sistematis instrumen σ_sys [ppm], ketidakpastian daftar garis Δν̃ [cm^-1], galat TLSE.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Bandingkan nilai [M/H] dan C/O planet terhadap nilai bintang induknya (Δ[M/H], Δ(C/O)) agar perbedaan lokal piringan terisolasi.</li>
-<li>Gunakan data gabungan banyak spesies (H2O, CO, CO2, CH4, SO2) sebelum menarik kesimpulan asal migrasi.</li>
+<li>Evaluasi batas mana yang paling mendominasi ketidakpastian pada target spesifik Anda.</li>
+<li>Prioritaskan dukungan riset laboratorium/pemodelan bintang saat lantai derau instrumen telah tercapai.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada WASP-39 b, metalitas tinggi (~7–10× surya) dan rasio C/O sub-surya konsisten dengan akresi planetesimal padat kaya oksigen/es di piringan protoplanet sebelum mencapai orbit saat ini. Latihan: Mengapa membandingkan C/O planet terhadap nilai C/O bintang induk jauh lebih tepat daripada membandingkannya langsung dengan C/O Matahari?</p>
+<p>Contoh: Pada pengukuran transmisi TRAPPIST-1 dengan JWST, galat foton sudah sangat kecil (~30–50 ppm), tetapi ketidakpastian pemodelan spektrum bintik bintang (TLSE) mendominasi anggaran galat total hingga beberapa kali lipat lebih besar. Latihan 1: Bagaimana data laboratorium opasitas H2O/CH4 bertekanan tinggi meningkatkan akurasi retrieval JWST? Latihan 2: Mengapa simulasi 3D GCM masih terlalu mahal untuk dijalankan langsung di dalam loop nested sampling?</p>
 <h4>Batas Cakupan</h4>
-<p>Rincian teori migrasi dan akresi inti-disk secara mekanika dibahas penuh pada Buku 23.</p>
+<p>Tidak memprediksi jadwal peluncuran misi yang belum disetujui penuh.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan keluaran akhir Buku 21 dengan tujuan besar cabang Eksoplanet pada Buku 23.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; arXiv:2407.07965 (2024).</p>
+<p>Memetakan agenda riset lanjutan pasca-JWST setelah menyelesaikan buku ini.</p>
+<p><strong>Sumber:</strong> Fortney et al. (2019), The Need for Laboratory Work to Aid in the Understanding of Exoplanet Atmospheres, BAAS 51:146.</p>
 </details>
 <details>
-<summary><h3>D. Kesenjangan Data Laboratorium dan Kebutuhan Daftar Garis Suhu Tinggi</h3></summary>
-<p><strong>Brief:</strong> Mengidentifikasi kekurangan eksperimen laboratorium dan perhitungan kuantum yang membatasi akurasi retrieval modern.</p>
+<summary><h3>D. Keterkaitan dengan Buku Tetangga dalam Rumpun Eksoplanet</h3></summary>
+<p><strong>Brief:</strong> Memetakan posisi Buku 21 di antara Buku 17–20 (prasyarat deteksi &amp; dinamika) dan Buku 22–24 (pembentukan, kelayakhunian, &amp; Tata Surya).</p>
 <h4>Tujuan</h4>
-<p>Pembaca memahami mengapa presisi puluhan ppm JWST kini sering kali lebih dibatasi oleh ketidakpastian opasitas daripada derau foton.</p>
+<p>Pembaca mampu menavigasi lintas buku tanpa mengalami pengulangan materi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kesenjangan daftar garis molekul akurat untuk spesies suhu tinggi (TiO, VO, FeH, SO2, dan radikal) pada resolusi tinggi</li>
-<li>Ketidakpastian pelebaran tekanan (broadening coefficients) oleh gas latar H2/He (bukan N2/udara Bumi)</li>
-<li>Kebutuhan indeks bias optik eksperimental untuk aerosol eksoplanet (silikat, garam, dan tholin fotokimia)</li>
+<li>Buku 17–19 menyediakan landasan metode transit (R_p, b, i) dan kecepatan radial (M_p, e) yang dibutuhkan untuk menentukan gravitasi permukaan g dan tinggi skala H</li>
+<li>Buku 20 membahas demografi populasi planet (lembah radius, gurun Neptunus panas) yang dijelaskan secara fisik oleh kehilangan atmosfer dan kimia Buku 21</li>
+<li>Buku 22–24 melanjutkan hasil komposisi kimia Buku 21 (rasio C/O, metalisitas) menuju teori pembentukan cakram, kajian kelayakhunian mendalam, dan perbandingan terhadap Tata Surya</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Akurasi posisi garis Δν_line dibandingkan lebar piksel spektrograf Δν_res = ν / R.</p>
+<p>Keterkaitan parameter input (M_p, R_p, P, a, e) → output (Z, C/O, P_cloud, T_day).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Tandai spesies dengan ketidakpastian daftar garis tinggi saat menginterpretasikan hasil non-deteksi pada HRS.</li>
-<li>Lakukan uji sensitivitas dengan mengganti basis data opasitas (misalnya dua versi ExoMol berbeda) pada retrieval LRS/HRS.</li>
+<li>Gunakan parameter orbit dari Buku 18–19 sebagai prior terpercaya dalam pemodelan Buku 21.</li>
+<li>Serahkan hasil estimasi C/O dan metalisitas ke kajian evolusi pembentukan pada Buku 22.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pencarian resolusi tinggi terhadap TiO di Jupiter panas sempat terhambat selama bertahun-tahun karena ketidakakuratan posisi garis dalam basis data laboratorium lama menyebabkan puncak korelasi silang melebar atau bergeser. Latihan: Mengapa koefisien pelebaran tekanan udara (N2/O2) dari HITRAN tidak selalu akurat ketika diterapkan pada atmosfer raksasa gas kaya H2/He?</p>
+<p>Contoh: Ketelitian pengukuran rasio C/O dari spektrum transmisi Buku 21 akan kehilangan nilai interpretatif jika tidak dibandingkan dengan teori garis salju protoplanet pada Buku 17/22 maupun komposisi bintang induk (Buku 01–08). Latihan 1: Parameter apa dari Buku 19 (RV) yang paling kritis dalam mencegah bias massa molekul rata-rata μ pada Buku 21? Latihan 2: Mengapa studi atmosfer Venus dan Titan (Buku 24) berfungsi sebagai kalibrasi kunci bagi model awan/haze eksoplanet?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas metode pengukuran spektroskopi laboratorium laser atau perhitungan struktur elektronik kuantum.</p>
+<p>Mencegah duplikasi materi di seluruh rumpun Eksoplanet dan Sistem Planet.</p>
 <h4>Keterkaitan</h4>
-<p>Menjelaskan kembali sumber risiko dasar daftar garis yang pertama kali dikenalkan di Bab 3B.</p>
-<p><strong>Sumber:</strong> Tennyson, J., & Yurchenko, S. N. (2022), Front. Astron. Space Sci., 8, 795040 (doi:10.3389/fspas.2021.795040).</p>
+<p>Menjaga kohesi seri buku dalam cabang Astrofisika, Kosmologi, dan Relativitas.</p>
+<p><strong>Sumber:</strong> Perryman (2018), The Exoplanet Handbook (2e), Cambridge University Press.</p>
 </details>
 <details>
-<summary><h3>E. Pertanyaan Terbuka Karakterisasi Atmosfer Dekade Mendatang</h3></summary>
-<p><strong>Brief:</strong> Merangkum lima agenda riset besar yang belum terpecahkan dalam spektroskopi atmosfer eksoplanet.</p>
+<summary><h3>E. Checklist Verifikasi Klaim Deteksi Atmosfer Sebelum Publikasi</h3></summary>
+<p><strong>Brief:</strong> Menyediakan daftar periksa operasional untuk menilai ketangguhan setiap klaim deteksi molekul atau biosignature pada literatur ilmiah.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu merumuskan pertanyaan penelitian lanjutan berdasarkan batasan metode saat ini.</p>
+<p>Pembaca mampu mengaudit sebuah makalah spektroskopi eksoplanet menggunakan tujuh kriteria verifikasi teknis.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Apakah planet berbatu di sekitar bintang katai-M (misalnya TRAPPIST-1 b–h) mampu mempertahankan atmosfer sekunder padat melawan erosi XUV?</li>
-<li>Sejauh mana perbedaan terminator fajar-senja 3D dan kontaminasi bintik bintang mengaburkan statistik populasi ratusan eksoplanet?</li>
-<li>Apa komposisi kimia pasti aerosol pada sub-Neptunus berkabut tinggi seperti GJ 1214 b?</li>
-<li>Bagaimana mengidentifikasi secara tak terbantahkan batas antara gas fotokimia abiotik dan biosignature pada dunia sedang?</li>
+<li>Periksa apakah reduksi data telah direplikasi minimal oleh dua pipeline independen dengan perlakuan latar dan limb darkening transparan</li>
+<li>Verifikasi uji Allan variance untuk memastikan red noise β telah dimasukkan ke dalam galat spektrum</li>
+<li>Pastikan kontaminasi bintang (TLSE) dan efek offset antar-instrumen telah diuji secara eksplisit dalam model</li>
+<li>Konfirmasi signifikansi statistik berbasis Bayes factor (Δ ln Z ≥ 3–5), bukan hanya visualisasi puncak kurva atau nilai p tunggal</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kerangka integrasi masa depan: populasi besar transit + validasi silang emisi + pemetaan 3D + persiapan direct imaging.</p>
+<p>Daftar periksa 7 butir: Multi-pipeline, Red noise β, TLSE, Offset, Free+Eq retrieval, Cross-code, CoLD.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Pilih salah satu pertanyaan terbuka di atas lalu petakan instrumen (JWST, ELT, misi baru) dan kendala laboratorium yang diperlukan untuk menjawabnya.</li>
+<li>Baca bagian Methods dan Supplementary Information sebelum mempercayai kesimpulan abstrak.</li>
+<li>Beri tanda lulus/catatan pada ketujuh kriteria verifikasi.</li>
+<li>Tahan klaim bila dua atau lebih kriteria utama tidak diuji atau gagal.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Penyelidikan atmosfer planet terestrial TRAPPIST-1 d dengan 10 transit JWST NIRSpec diperkirakan mampu mengidentifikasi komponen utama bebas awan kaya CO2 atau N2 serta memberi indikasi awal O3 bila melimpah, tetapi membutuhkan pemisahan ketat efek kontaminasi bintik bintang induknya. Latihan: Susun satu hipotesis teruji mengenai hubungan antara massa, suhu, dan ketinggian awan pada populasi 50 sub-Neptunus.</p>
+<p>Contoh: Klaim awal deteksi H2O pada K2-18b tahun 2019 (berdasarkan satu jendela HST 1,1–1,7 μm) gagal pada uji degenerasi pita dengan CH4, yang baru terungkap setelah JWST membuka jendela 1–5 μm. Latihan 1: Audit satu makalah arXiv terbaru tentang transmisi JWST menggunakan daftar periksa tujuh butir di atas. Latihan 2: Kriteria mana yang paling sering menjadi kelemahan dalam klaim awal deteksi atmosfer planet kecil?</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak memuat spekulasi di luar lingkup fisika atmosfer dan spektroskopi astronomi.</p>
+<p>Tidak menggantikan proses telaah sejawat editorial jurnal akademik.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup seluruh rangkaian 18 Bab Blueprint Buku 21 secara utuh dan mengarah ke Buku 22 (Zona Layak Huni).</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. (2019), ARAA, 57, 617; Rackham, B. V., Apai, D., & Giampapa, M. S. (2018), ApJ, 853, 122.</p>
+<p>Menutup keseluruhan Buku 21 dengan keterampilan berpikir kritis berbasis bukti.</p>
+<p><strong>Sumber:</strong> Meadows et al. (2022), Community Report from the Biosignatures Standards of Evidence Workshop (arXiv:2210.14293).</p>
 </details>
 </details>
+
