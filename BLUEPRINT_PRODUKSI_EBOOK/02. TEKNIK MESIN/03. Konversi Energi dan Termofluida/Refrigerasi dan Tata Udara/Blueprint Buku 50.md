@@ -114,7 +114,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proses degradasi TFA (<em>trifluoroacetic acid</em>) secara kimia lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi fokus pembahasan sifat dan keselamatan di Bab 6–12. [Rujukan: ASHRAE (2021), Bab 29; ASHRAE 34 (2022)]</p>
+  <p>Menjadi fokus pembahasan sifat dan keselamatan di Bab 4–10. [Rujukan: ASHRAE (2021), Bab 29; ASHRAE 34 (2022)]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan seluruh fluida generasi keempat sama sekali tidak mudah terbakar (sebagian besar masuk kelas A2L atau A3).</p>
 </details>
@@ -196,7 +196,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan kimia stratosfer tiga dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar penghapusan CFC dan HCFC pada Bab 4. [Rujukan: UNEP (2022); ASHRAE (2021), Bab 29]</p>
+  <p>Menjadi dasar penghapusan CFC dan HCFC pada Bab 3. [Rujukan: UNEP (2022); ASHRAE (2021), Bab 29]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira zat ber-ODP rendah seperti R-22 (0,055) boleh terus diproduksi tanpa batas waktu.</p>
 </details>
@@ -274,7 +274,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak melakukan inventarisasi emisi manufaktur rinci standar IIR.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup metrik lingkungan sebelum masuk ke regulasi global Bab 4. [Rujukan: ASHRAE (2021), Bab 29]</p>
+  <p>Menutup metrik lingkungan sebelum masuk ke regulasi global Bab 3. [Rujukan: ASHRAE (2021), Bab 29]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira emisi energi pabrikasi refrigeran selalu nol.</p>
 </details>
@@ -300,7 +300,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya kerangka komparatif sifat fluida.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi rujukan dasar saat mempelajari tiap kelompok refrigeran Bab 6–8. [Rujukan: ASHRAE (2021), Bab 29]</p>
+  <p>Menjadi rujukan dasar saat mempelajari tiap kelompok refrigeran Bab 4–6. [Rujukan: ASHRAE (2021), Bab 29]</p>
   <h4>Kesalahan umum</h4>
   <p>Mencari 'refrigeran ajaib' tunggal untuk menggantikan semua aplikasi dari AC mobil hingga <em>freezer</em> vaksin $-80\text{ }^\circ\text{C}$.</p>
 </details>
@@ -330,7 +330,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas sanksi perdagangan hukum internasional per negara.</p>
   <h4>Keterkaitan</h4>
-  <p>Dilanjutkan langsung ke Amandemen Kigali pada Subbab 4.B. [Rujukan: UNEP (2022), Bagian 2]</p>
+  <p>Dilanjutkan langsung ke Amandemen Kigali pada Subbab 3.B. [Rujukan: UNEP (2022), Bagian 2]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira larangan konsumsi baru HCFC langsung mewajibkan seluruh AC lama di rumah warga segera dibuang hari itu juga.</p>
 </details>
@@ -408,7 +408,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan proyeksi harga komoditas kimia.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendasari pertimbangan bisnis konversi sistem pada Bab 11. [Rujukan: UNEP (2022)]</p>
+  <p>Mendasari pertimbangan bisnis konversi sistem pada Bab 8. [Rujukan: UNEP (2022)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menunda penggantian unit tua yang terus bocor hingga refrigeran aslinya tidak lagi tersedia secara legal.</p>
 </details>
@@ -434,7 +434,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup prosedur ujian sertifikasi lembaga tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung langsung dengan praktik <em>recovery</em> Bab 16. [Rujukan: UNEP (2022); ASHRAE (2021)]</p>
+  <p>Terhubung langsung dengan praktik <em>recovery</em> Bab 12. [Rujukan: UNEP (2022); ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Tidak mencatat berapa kg refrigeran yang ditambahkan tiap servis sehingga kebocoran kronis tidak pernah disadari.</p>
 </details>
@@ -490,7 +490,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sintesis kimia fluoroalkana.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan sifat komponen tunggal ke campuran Bab 8. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021), Bab 29]</p>
+  <p>Menghubungkan sifat komponen tunggal ke campuran Bab 7. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021), Bab 29]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengisi unit AC R-134a memakai R-32 tanpa perubahan desain tekanan pipa dan oli.</p>
 </details>
@@ -516,7 +516,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas sengketa paten industri produksi HFO.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengarahkan pembahasan campuran HFO/HFC pada Bab 8. [Rujukan: ASHRAE (2021), Bab 29; ASHRAE 34 (2022)]</p>
+  <p>Mengarahkan pembahasan campuran HFO/HFC pada Bab 7. [Rujukan: ASHRAE (2021), Bab 29; ASHRAE 34 (2022)]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan perbedaan ukuran <em>heat exchanger</em> atau kebutuhan alat servis ber-sertifikasi A2L saat menangani R-1234yf.</p>
 </details>
@@ -676,7 +676,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan pedoman medis tanggap darurat inhalasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Penting bagi keselamatan kerja Bab 12–13. [Rujukan: ASHRAE 34 (2022)]</p>
+  <p>Penting bagi keselamatan kerja Bab 9–10. [Rujukan: ASHRAE 34 (2022)]</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang sensor detektor gas $CO_2$ di langit-langit ruangan seperti detektor asap (padahal $CO_2$ mengumpul di bawah).</p>
 </details>
@@ -702,7 +702,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kurva optimasi tekanan buang <em>gas cooler</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi wawasan transisi supermarket pada Bab 17. [Rujukan: ASHRAE (2021)]</p>
+  <p>Melengkapi wawasan transisi supermarket pada Subbab 13.C. [Rujukan: ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang sistem $CO_2$ transkritikal standar iklim Eropa Utara di iklim tropis tanpa fitur pendingin <em>gas cooler</em> memadai.</p>
 </details>
@@ -732,7 +732,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas spesifikasi pengujian ledakan laboratorium IEC 60335-2-89.</p>
   <h4>Keterkaitan</h4>
-  <p>Dihubungkan langsung dengan perhitungan <em>charge limit</em> Bab 13. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021), Bab 29]</p>
+  <p>Dihubungkan langsung dengan perhitungan <em>charge limit</em> Bab 10. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021), Bab 29]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai gas LPG tabung masak rumah tangga sebagai pengganti R-290 murni (LPG mengandung kotoran, belerang, dan campuran butana yang merusak kompresor).</p>
 </details>
@@ -784,7 +784,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas klasifikasi zona bahaya ledakan ATEX/IECEx secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendasari standar keselamatan servis Bab 13 dan Bab 16. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021)]</p>
+  <p>Mendasari standar keselamatan servis Subbab 10.E dan Bab 12. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Melakukan pengelasan patri (<em>brazing</em>) pipa pada unit R-290 sebelum seluruh gas dievakuasi dan dibilas nitrogen kering.</p>
 </details>
@@ -810,7 +810,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proyeksi pangsa pasar pabrikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan sifat fluida Bab 4–6 dengan aplikasi Bab 17. [Rujukan: ASHRAE 34 (2022); UNEP (2022)]</p>
+  <p>Menghubungkan sifat fluida Bab 4–6 dengan aplikasi Bab 13. [Rujukan: ASHRAE 34 (2022); UNEP (2022)]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengisi <em>rack</em> supermarket bermuatan 100 kg memakai propana murni di ruang publik tanpa pemisahan <em>secondary loop</em>.</p>
 </details>
@@ -836,7 +836,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas tabel viskositas dan titik beku larutan glikol.</p>
   <h4>Keterkaitan</h4>
-  <p>Solusi keselamatan praktis untuk Bab 13. [Rujukan: ASHRAE (2021)]</p>
+  <p>Solusi keselamatan praktis untuk Bab 10. [Rujukan: ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai etilena glikol beracun di sirkuit pendingin langsung tangki susu atau minuman.</p>
 </details>
@@ -1078,7 +1078,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan tabel ketahanan kimia polimer menyeluruh.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan manajemen oli pada Bab 13. [Rujukan: ASHRAE (2021)]</p>
+  <p>Terhubung dengan manajemen oli pada Bab 11. [Rujukan: ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan gasket karet tua atau selang fleksibel lama terpasang tanpa diperiksa saat berpindah ke oli POE.</p>
 </details>
@@ -1104,7 +1104,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kode pidana keselamatan kerja per negara.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan langsung ke klasifikasi ASHRAE 34 pada Bab 10. [Rujukan: ASHRAE 34 (2022); UNEP (2022)]</p>
+  <p>Menghubungkan langsung ke klasifikasi ASHRAE 34 pada Bab 9. [Rujukan: ASHRAE 34 (2022); UNEP (2022)]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengisi kulkas tua R-134a atau AC tua R-22 memakai tabung R-290/LPG semata karena harganya murah.</p>
 </details>
@@ -1134,7 +1134,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur pengujian api tabung vertikal ASTM E681.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar perhitungan batas muatan pada Bab 11. [Rujukan: ASHRAE 34 (2022), Bagian 6]</p>
+  <p>Menjadi dasar perhitungan batas muatan pada Bab 10. [Rujukan: ASHRAE 34 (2022), Bagian 6]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan risiko kelas A2L (R-32) sama berbahayanya dengan propana kelas A3 (R-290).</p>
 </details>
@@ -1160,7 +1160,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung dinamika penyebaran awan gas turbulen.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi input langsung rumus <em>charge limit</em> Bab 11. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021)]</p>
+  <p>Menjadi input langsung rumus <em>charge limit</em> Bab 10. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira setiap gas berlabel 'mudah terbakar' memiliki batas nyala dan risiko ledakan yang sama besar.</p>
 </details>
@@ -1186,7 +1186,7 @@
   <h4>Batas Cakupan</h4>
   <p>Bukan panduan medis paparan inhalasi darurat.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pembanding langsung batas muatan ruang pada Bab 11. [Rujukan: ASHRAE 34 (2022), Bagian 7]</p>
+  <p>Menjadi pembanding langsung batas muatan ruang pada Bab 10. [Rujukan: ASHRAE 34 (2022), Bagian 7]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira refrigeran A1 aman dihirup dalam konsentrasi tinggi di ruang tertutup tanpa ventilasi.</p>
 </details>
@@ -1212,7 +1212,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas panduan klinis penanganan keracunan gas HF.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyambung prosedur keselamatan pengelasan Bab 13. [Rujukan: ASHRAE (2021), Bab 29]</p>
+  <p>Menyambung prosedur keselamatan pengelasan Subbab 11.E. [Rujukan: ASHRAE (2021), Bab 29]</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap gas A1 (tidak mudah terbakar) aman terpapar nyala api las patri secara langsung.</p>
 </details>
@@ -1238,7 +1238,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas aturan transportasi jalan raya barang berbahaya (ADR/DOT).</p>
   <h4>Keterkaitan</h4>
-  <p>Mendukung prosedur <em>recovery</em> dan penanganan silinder Bab 14. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021)]</p>
+  <p>Mendukung prosedur <em>recovery</em> dan penanganan silinder Bab 12. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengisi ulang tabung sekali pakai (<em>disposable cylinder</em>) yang dilarang keras karena berisiko meledak.</p>
 </details>
@@ -1294,7 +1294,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak merancang logika panel alarm detektor kebocoran gedung.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan prinsip keselamatan Bab 10. [Rujukan: ASHRAE (2021)]</p>
+  <p>Menerapkan prinsip keselamatan Bab 9. [Rujukan: ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang sensor kebocoran A2L/A3 di langit-langit padahal uap refrigeran lebih berat dari udara dan mengumpul di lantai.</p>
 </details>
@@ -1320,7 +1320,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya mencakup contoh hitung konservatif dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Subbab 11.A. [Rujukan: ASHRAE 34 (2022)]</p>
+  <p>Melengkapi Subbab 10.A. [Rujukan: ASHRAE 34 (2022)]</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang unit AC baru di gudang kecil tertutup bawah tangga tanpa memeriksa batas $A_{\text{min}}$.</p>
 </details>
@@ -1372,7 +1372,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup ulasan merek peralatan servis.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi penghubung ke prosedur <em>recovery</em> Bab 14. [Rujukan: ASHRAE (2021)]</p>
+  <p>Menjadi penghubung ke prosedur <em>recovery</em> Bab 12. [Rujukan: ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyalakan api las patri atau rokok saat selang pembuangan pompa vakum masih melepaskan sisa gas R-290 di dalam ruang servis.</p>
 </details>
@@ -1506,7 +1506,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup detail jenis batang las perak (<em>brazing alloy</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Mengarah ke prosedur <em>recovery</em> dan akhir umur Bab 13. [Rujukan: ASHRAE (2021)]</p>
+  <p>Mengarah ke prosedur <em>recovery</em> dan akhir umur Bab 12. [Rujukan: ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengelas pipa tembaga dalam keadaan terbuka ke udara lembap tanpa aliran nitrogen kering.</p>
 </details>
@@ -1562,7 +1562,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengujian hidrostatik berkala tabung.</p>
   <h4>Keterkaitan</h4>
-  <p>Sejalan dengan keselamatan silinder Bab 10.E. [Rujukan: ASHRAE (2021); UNEP (2022)]</p>
+  <p>Sejalan dengan keselamatan silinder Subbab 9.E. [Rujukan: ASHRAE (2021); UNEP (2022)]</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan pemakaian timbangan saat melakukan <em>recovery</em> sehingga tabung terisi penuh cairan.</p>
 </details>
@@ -1670,7 +1670,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mempromosikan merek AC tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 1, 4, dan 11 pada produk paling umum di masyarakat. [Rujukan: UNEP (2022); ASHRAE (2021)]</p>
+  <p>Mengaplikasikan Bab 1, 4, dan 10 pada produk paling umum di masyarakat. [Rujukan: UNEP (2022); ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap AC R-32 dapat diisi memakai sisa gas R-410A karena sama-sama bertekanan tinggi.</p>
 </details>
@@ -1882,7 +1882,7 @@
   <h4>Batas Cakupan</h4>
   <p>Bukan dokumen rencana anggaran pengadaan perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan manajemen siklus hidup Bab 13 dan Bab 14. [Rujukan: ASHRAE (2021); UNEP (2022)]</p>
+  <p>Menerapkan manajemen siklus hidup Bab 12 dan Bab 13. [Rujukan: ASHRAE (2021); UNEP (2022)]</p>
   <h4>Kesalahan umum</h4>
   <p>Membeli unit pendingin murah berbasis refrigeran lama hanya karena stok gudang distributor sedang didiskon besar.</p>
 </details>
@@ -1908,7 +1908,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membuat proyeksi kebijakan pemerintah pasca-2045.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 15 ke sintesis akhir Bab 18. [Rujukan: UNEP (2022)]</p>
+  <p>Menghubungkan Bab 14 ke sintesis akhir Bab 15 dan Bab 18. [Rujukan: UNEP (2022)]</p>
   <h4>Kesalahan umum</h4>
   <p>Melihat transisi refrigeran semata sebagai beban biaya kepatuhan tanpa memanfaatkan potensi efisiensi energi dan kualitas layanan.</p>
 </details>
@@ -1964,7 +1964,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan kalkulator standar resmi IEC/ASHRAE.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi referensi ringkas saat mengerjakan latihan akhir Subbab 16.E. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021)]</p>
+  <p>Menjadi referensi ringkas saat mengerjakan latihan akhir Subbab 15.E. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan angka persen LFL (misal 2,1%) ke rumus $m_{\text{maks}}$ alih-alih satuan kerapatan massa ($\text{kg/m}^3$).</p>
 </details>
@@ -2036,7 +2036,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Latihan akhir menyatukan metrik iklim (TEWI) dan metrik keselamatan ($m_{\text{maks}}$) sehingga pembaca menguasai kedua pilar utama Buku 50.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan rumus TEWI (Bab 2.C) dan rumus $m_{\text{maks}}$ (Bab 11.A).</p>
+  <p>Gunakan rumus TEWI (Bab 2.C) dan rumus $m_{\text{maks}}$ (Subbab 10.A).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Penyelesaian lengkap: (1) Emisi langsung R-404A $= 3922(6 \times 10 + 50 \times 0{,}20) = 3922 \times 70 = 274\,540\text{ kg CO}_2\text{e}$ ($274{,}5\text{ ton}$); emisi listrik $= 10 \times 120\,000 \times 0{,}75 = 900\,000\text{ kg CO}_2\text{e}$ ($900\text{ ton}$); total TEWI R-404A $= 1174{,}5\text{ ton CO}_2\text{e}$. (2) Emisi langsung R-448A $= 1387 \times 70 = 97\,090\text{ kg}$ ($97{,}1\text{ ton}$), menghemat <strong>$177{,}4\text{ ton CO}_2\text{e}$</strong> selama 10 tahun! (3) Batas muatan ($\sqrt{25} = 5$): R-32 $= 2{,}5(0{,}307)^{1{,}25}(1{,}8)(5) \approx 5{,}15\text{ kg}$; R-290 $= 2{,}5(0{,}038)^{1{,}25}(1{,}8)(5) \approx 0{,}38\text{ kg}$.</p>
   <h4>Batas Cakupan</h4>
@@ -2072,7 +2072,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas resep kimiawi pewarna UV.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi langkah pencegahan kebocoran Bab 13.C. [Rujukan: ASHRAE (2021), Bab 29]</p>
+  <p>Melengkapi langkah pencegahan kebocoran Subbab 12.C. [Rujukan: ASHRAE (2021), Bab 29]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyemprot pewarna UV berlebih hingga mengubah viskositas oli pelumas kompresor.</p>
 </details>
@@ -2098,7 +2098,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perbandingan merek alat uji komersial.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi alat kerja utama pada pemeliharaan Bab 13. [Rujukan: ASHRAE (2021)]</p>
+  <p>Menjadi alat kerja utama pada pemeliharaan Bab 12. [Rujukan: ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggerakkan ujung sensor terlalu cepat melewati pipa sehingga uap kebocoran kecil terlewat.</p>
 </details>
@@ -2124,7 +2124,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas diagram pengawatan 4–20 mA sensor industri.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan keselamatan Bab 10–11 ke sistem pemantauan otomatis. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021)]</p>
+  <p>Menghubungkan keselamatan Bab 9–10 ke sistem pemantauan otomatis. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang sensor gas R-290 di dekat plafon sehingga kebocoran bawah lantai tidak terdeteksi hingga terlambat.</p>
 </details>
@@ -2258,7 +2258,7 @@
   <h4>Batas Cakupan</h4>
   <p>Bukan nasihat hukum penyusunan kontrak komersial.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi aspek manajemen Bab 15.D. [Rujukan: ASHRAE (2021)]</p>
+  <p>Melengkapi aspek manajemen Subbab 14.D. [Rujukan: ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyetujui tagihan <em>top-up</em> refrigeran berulang kali pada unit yang sama tanpa meminta laporan perbaikan titik bocor.</p>
 </details>
