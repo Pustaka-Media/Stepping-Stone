@@ -557,7 +557,7 @@
   <h4>Poin bahasan</h4><p>Dislokasi selalu memilih bergerak di sepanjang bidang dan arah terpadat (close-packed)! (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>LD = jumlah atom berpusat di garis / panjang garis; PD = jumlah atom berpusat di bidang / luas bidang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor 1/2, 1/4, atau 1/6 untuk atom yang hanya terpotong sebagian oleh batas bidang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada FCC, arah terpadat [1 1 0] memiliki LD = 2/(2R akar 2) × 2R = 1,0 (100% terisi penuh atom bersentuhan!), sedangkan bidang (1 1 1) memiliki PD ≈ 0,907! Hitung LD arah [1 0 0] FCC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada FCC, arah terpadat [1 1 0] memiliki panjang diagonal muka a akar 2 = 4R sehingga LD = 2/(4R) = 1/(2R) (nm^-1) dan fraksi pengepakan linier LPF = [2/(4R)] × 2R = 1,0 (100% terisi penuh atom bersentuhan!), sedangkan bidang (1 1 1) memiliki PD ≈ 0,907! Hitung LD arah [1 0 0] FCC.</p>
   <h4>Batas Cakupan</h4><p>Hanya relevan untuk analisis atomistik dan slip kristal.</p>
   <h4>Keterkaitan</h4><p>Penghubung langsung ke dislokasi Buku 03.</p>
   <h4>Kesalahan umum</h4><p>Menghitung seluruh lingkaran atom sudut sebagai 1 penuh alih-alih fraksinya.</p>
