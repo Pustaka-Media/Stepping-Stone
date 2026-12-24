@@ -1054,7 +1054,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Kelebihan total: E = sum_(k: H(k)>C) (H(k) - C). Kenaikan merata per bin: delta = floor(E / L), sisa R = E mod L dibagikan satu per satu dengan jarak langkah merata sepanjang L bin.</p>
 <h4>Contoh & latihan</h4>
-<p>Misalnya sebuah ubin 4-bin (L = 4) memiliki histogram H = [10, 80, 5, 5] (total 100 piksel) dengan batas klip C = 40. Kelebihan E = 80 - 40 = 40 piksel. Kenaikan per bin adalah 40 / 4 = 10 sehingga histogram baru menjadi [20, 40, 15, 15] (setelah 1 iterasi, bin 1 tetap di 40 jika diulang atau berhenti di [20, 50, 15, 15] pada versi sekali jalan; redistribusi iteratif memastikan seluruh bin <= 40 dan total tetap 100). Latihan: lakukan clipping dan redistribusi 2 iterasi untuk H = [5, 70, 20, 5] dengan C = 35.</p>
+<p>Untuk histogram H = [10, 80, 5, 5] (total 100 piksel) dengan batas klip C = 40, kelebihan E = 40 dipangkas menjadi [10, 40, 5, 5]. Membagi rata E = 40 ke 4 bin (+10 per bin) menghasilkan [20, 50, 15, 15] (total tetap 100). Karena bin ke-2 kembali melampaui 40 sebesar 10 piksel, redistribusi iteratif membagikan sisa 10 ke 3 bin lainnya menjadi [23, 40, 19, 18] (jumlah tetap 100 piksel, seluruh bin <= 40). Latihan: Hitung hasil redistribusi iteratif jika H = [0, 90, 5, 5] dengan batas klip C = 35.</p>
 <h4>Batas Cakupan</h4>
 <p>Varian histogram adaptif fuzzy tidak dibahas pada bab ini.</p>
 <h4>Keterkaitan</h4>
@@ -1143,7 +1143,7 @@
 <h4>Rumus & prosedur</h4>
 <p>g(x, y) = 255 jika f(x, y) > T, selain itu 0. Pada iterasi isodata dasar, T baru = 0,5 x (mu_1 + mu_2) hingga perubahan T lebih kecil dari toleransi.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada dokumen cetak dengan puncak teks gelap di sekitar 45 dan kertas terang di sekitar 220, ambang T = 132 memisahkan teks secara bersih. Jika bayangan lokal menurunkan intensitas kertas menjadi 110, teks dan kertas menyatu menjadi hitam.</p>
+<p>Pada dokumen cetak dengan puncak teks gelap di sekitar 45 dan kertas terang di sekitar 220, ambang T = 132 memisahkan teks secara bersih. Jika bayangan lokal menurunkan intensitas kertas menjadi 110, teks dan kertas menyatu menjadi hitam. Latihan: Uji ulang perhitungan contoh di atas dengan menggeser nilai ambang atau parameter bobot sebesar 10% dan amati dampaknya terhadap jumlah piksel objek.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas segmentasi semantik berbasis pembelajaran mendalam atau pengelompokan warna kompleks (dibahas pada rumpun visi komputer).</p>
 <h4>Keterkaitan</h4>
@@ -1164,7 +1164,7 @@
 <h4>Rumus & prosedur</h4>
 <p>sigma_B^2(T) = omega_0(T) x omega_1(T) x (mu_0(T) - mu_1(T))^2, dengan omega_0(T) = jumlah p_i untuk i <= T dan mu_T = omega_0 mu_0 + omega_1 mu_1.</p>
 <h4>Contoh & latihan</h4>
-<p>Misalkan dua kelas memiliki bobot seimbang omega_0 = 0,4 dan omega_1 = 0,6 dengan rata-rata mu_0 = 50 dan mu_1 = 180. Nilai varians antar-kelas pada kandidat T tersebut adalah 0,4 x 0,6 x (130)^2 = 4.056,0.</p>
+<p>Misalkan dua kelas memiliki bobot seimbang omega_0 = 0,4 dan omega_1 = 0,6 dengan rata-rata mu_0 = 50 dan mu_1 = 180. Nilai varians antar-kelas pada kandidat T tersebut adalah 0,4 x 0,6 x (130)^2 = 4.056,0. Latihan: Uji ulang perhitungan contoh di atas dengan menggeser nilai ambang atau parameter bobot sebesar 10% dan amati dampaknya terhadap jumlah piksel objek.</p>
 <h4>Batas Cakupan</h4>
 <p>Otsu mengasumsikan histogram bimodal dan ukuran objek yang tidak terlalu timpang; untuk objek sangat kecil, metode perlu dikombinasikan dengan prapemrosesan lokal.</p>
 <h4>Keterkaitan</h4>
@@ -1185,7 +1185,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Adaptif rata-rata: T(x, y) = mu_W(x, y) - C. Sauvola: T(x, y) = mu_W(x, y) x (1 + k x (sigma_W(x, y) / R - 1)), dengan R = 128 untuk 8-bit dan k tipikal 0,2 hingga 0,5.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada area kertas polos berintensitas mu_W = 200 dan simpangan baku rendah sigma_W = 8 dengan k = 0,5 dan R = 128, Sauvola menghasilkan T = 200 x (1 + 0,5 x (8/128 - 1)) = 106,25 sehingga derau kertas tidak berubah menjadi bintik hitam.</p>
+<p>Pada area kertas polos berintensitas mu_W = 200 dan simpangan baku rendah sigma_W = 8 dengan k = 0,5 dan R = 128, Sauvola menghasilkan T = 200 x (1 + 0,5 x (8/128 - 1)) = 106,25 sehingga derau kertas tidak berubah menjadi bintik hitam. Latihan: Uji ulang perhitungan contoh di atas dengan menggeser nilai ambang atau parameter bobot sebesar 10% dan amati dampaknya terhadap jumlah piksel objek.</p>
 <h4>Batas Cakupan</h4>
 <p>Ukuran jendela yang terlalu kecil dapat mengosongkan bagian dalam huruf tebal dan hanya menyisakan garis tepinya.</p>
 <h4>Keterkaitan</h4>
@@ -1206,7 +1206,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Untuk 3 kelas: g = 0 jika f <= T_1, g = 127 jika T_1 < f <= T_2, dan g = 255 jika f > T_2. Rasio hysteresis umum pada deteksi tepi adalah T_tinggi : T_rendah = 2 : 1 hingga 3 : 1.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada inspeksi X-ray las, ambang ganda T_1 = 80 dan T_2 = 175 memisahkan rongga gelap, logam tipis, dan logam padat ke tiga pita abu-abu yang mudah diperiksa operator.</p>
+<p>Pada inspeksi X-ray las, ambang ganda T_1 = 80 dan T_2 = 175 memisahkan rongga gelap, logam tipis, dan logam padat ke tiga pita abu-abu yang mudah diperiksa operator. Latihan: Uji ulang perhitungan contoh di atas dengan menggeser nilai ambang atau parameter bobot sebesar 10% dan amati dampaknya terhadap jumlah piksel objek.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya menjelaskan konsep intensitas dan konektivitas dasar; penerapan penuh hysteresis untuk tepi gradien dibahas di Bab 17.</p>
 <h4>Keterkaitan</h4>
@@ -1227,7 +1227,7 @@
 <h4>Rumus & prosedur</h4>
 <p>IoU = TP / (TP + FP + FN) dan F1 = 2 x TP / (2 x TP + FP + FN).</p>
 <h4>Contoh & latihan</h4>
-<p>Jika masker cacat PCB memiliki TP = 900, FP = 100, dan FN = 150 piksel, maka IoU = 900 / 1.150 = 0,7826 dan F1 = 1.800 / 2.050 = 0,8780.</p>
+<p>Jika masker cacat PCB memiliki TP = 900, FP = 100, dan FN = 150 piksel, maka IoU = 900 / 1.150 = 0,7826 dan F1 = 1.800 / 2.050 = 0,8780. Latihan: Uji ulang perhitungan contoh di atas dengan menggeser nilai ambang atau parameter bobot sebesar 10% dan amati dampaknya terhadap jumlah piksel objek.</p>
 <h4>Batas Cakupan</h4>
 <p>Metrik piksel murni tidak menangkap dampak kegagalan topologis seperti terputusnya satu garis tipis meski nilai IoU tampak tinggi.</p>
 <h4>Keterkaitan</h4>
@@ -1253,7 +1253,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Korelasi: (w *corr f)(x, y) = jumlah_s jumlah_t w(s, t) f(x+s, y+t). Konvolusi: (w * f)(x, y) = jumlah_s jumlah_t w(s, t) f(x-s, y-t).</p>
 <h4>Contoh & latihan</h4>
-<p>Pada kernel simetris seperti rata-rata 3x3 atau Gaussian, hasil korelasi dan konvolusi identik. Pada kernel diferensial Sobel horizontal, hasil keduanya saling berlawanan tanda karena pembalikan sumbu.</p>
+<p>Misalkan citra 3x3 adalah baris [1, 2, 3], [4, 5, 6], [7, 8, 9] dan kernel asimetris 3x3 adalah baris [1, 0, 0], [0, 0, 0], [0, 0, -1]. Korelasi di piksel pusat menghasilkan (1 x 1) + (-1 x 9) = -8. Konvolusi memutar kernel 180 derajat menjadi baris [-1, 0, 0], [0, 0, 0], [0, 0, 1], sehingga hasilnya (-1 x 1) + (1 x 9) = +8. Latihan: Hitung keluaran korelasi dan konvolusi pada matriks citra yang sama untuk kernel baris [0, 1, 0], [0, 0, 0], [0, 0, -2].</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas arsitektur konvolusi terpelajari (CNN) yang masuk cakupan visi komputer dan pembelajaran mendalam.</p>
 <h4>Keterkaitan</h4>
@@ -1274,7 +1274,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Jika respons daerah konstan bernilai c, maka (w * c)(x, y) = c x jumlah_s jumlah_t w(s, t). Untuk filter penghalus, wajib jumlah bobot = 1; untuk filter deteksi tepi, wajib jumlah bobot = 0.</p>
 <h4>Contoh & latihan</h4>
-<p>Kernel kotak 3x3 berisi sembilan angka 1 harus dibagi 9 sehingga setiap elemen bernilai 1/9 (0,1111). Tanpa pembagian 9, daerah abu-abu 100 akan melonjak menjadi 900 dan terpotong jenuh ke 255 pada citra 8-bit.</p>
+<p>Kernel kotak 3x3 berisi sembilan angka 1 harus dibagi 9 sehingga setiap elemen bernilai 1/9 (0,1111). Tanpa pembagian 9, daerah abu-abu 100 akan melonjak menjadi 900 dan terpotong jenuh ke 255 pada citra 8-bit. Latihan: Verifikasi apakah total bobot kernel pada contoh tersebut tetap menjaga kecerahan rata-rata pada citra konstan bernilai 100.</p>
 <h4>Batas Cakupan</h4>
 <p>Kernel penajaman high-boost tertentu tetap memiliki jumlah bobot 1 tetapi elemen negatifnya tetap bisa menghasilkan keluaran di luar [0, 255] di sekitar tepi tajam.</p>
 <h4>Keterkaitan</h4>
@@ -1295,7 +1295,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Untuk citra M x N dan kernel K_h x K_w (ganjil), ukuran keluaran mode valid adalah (M - K_h + 1) x (N - K_w + 1), sedangkan mode same dengan padding p_h = (K_h - 1)/2 mempertahankan ukuran M x N.</p>
 <h4>Contoh & latihan</h4>
-<p>Zero padding dengan kernel rata-rata 5x5 menggelapkan dua baris dan kolom terluar citra karena menyertakan piksel nol. Mode replicate atau reflect mempertahankan kecerahan tepi tanpa bingkai hitam.</p>
+<p>Pada sudut kiri atas area konstan 3x3 berisi [100, 100, 100] (semua elemen 100) dengan kernel rata-rata 3x3, mode zero-padding hanya menerima 4 piksel bernilai 100 dan 5 piksel bernilai 0 sehingga keluarannya 400 / 9 = 44,44 (gelap). Mode replicate mengisi seluruh 5 piksel luar dengan 100 sehingga keluarannya 900 / 9 = 100,00 (tanpa bingkai hitam). Latihan: Hitung keluaran piksel pojok untuk kernel rata-rata 5x5 dengan mode zero-padding pada area konstan bernilai 200.</p>
 <h4>Batas Cakupan</h4>
 <p>Mode wrap/circular hanya cocok untuk citra periodik atau ketika mensimulasikan konvolusi melingkar dari DFT pada Bab 18.</p>
 <h4>Keterkaitan</h4>
@@ -1316,7 +1316,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Jumlah perkalian konvolusi langsung satu kanal adalah M x N x K_h x K_w.</p>
 <h4>Contoh & latihan</h4>
-<p>Citra 1.920 x 1.080 yang dikonvolusi dengan kernel 11x11 secara langsung memerlukan 2.073.600 x 121 = 250.905.600 perkalian per kanal (lebih dari 752 juta perkalian untuk citra RGB).</p>
+<p>Citra 1.920 x 1.080 yang dikonvolusi dengan kernel 11x11 secara langsung memerlukan 2.073.600 x 121 = 250.905.600 perkalian per kanal (lebih dari 752 juta perkalian untuk citra RGB). Latihan: Verifikasi apakah total bobot kernel pada contoh tersebut tetap menjaga kecerahan rata-rata pada citra konstan bernilai 100.</p>
 <h4>Batas Cakupan</h4>
 <p>Optimasi SIMD, GPU, dan integral image khusus hanya disinggung sebagai pembanding performa, bukan fokus desain perangkat keras.</p>
 <h4>Keterkaitan</h4>
@@ -1337,7 +1337,7 @@
 <h4>Rumus & prosedur</h4>
 <p>delta(x - x_0, y - y_0) = 1 jika (x, y) = (x_0, y_0), selain itu 0; sehingga (w * delta)(x, y) = w(x - x_0, y - y_0).</p>
 <h4>Contoh & latihan</h4>
-<p>Jika kernel asimetris 3x3 memiliki elemen 1 pada pojok kiri atas, konvolusi dengan impuls memunculkan angka 1 pada pojok kanan bawah respons karena pembalikan 180 derajat.</p>
+<p>Misalkan citra impuls 5x5 memiliki nilai 1 tepat di (2, 2) dan 0 di posisi lain, lalu dikonvolusi dengan kernel 3x3 berposisi (0, 0) = 5 dan (2, 2) = -2 (lainnya 0). Karena pembalikan 180 derajat, keluaran menampilkan -2 di koordinat (1, 1) dan 5 di koordinat (3, 3). Latihan: Tentukan koordinat keluaran bernilai 7 bila kernel memiliki bobot 7 pada posisi relatif (-1, 0) terhadap pusat.</p>
 <h4>Batas Cakupan</h4>
 <p>Uji impuls memvalidasi operator linear tetapi tidak cukup untuk menguji perilaku filter non-linear seperti median pada Bab 14.</p>
 <h4>Keterkaitan</h4>
@@ -1363,7 +1363,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Untuk derau aditif independen bervarians sigma^2, box filter berukuran K x K menurunkan varians derau menjadi sigma_baru^2 = sigma^2 / K^2, sehingga simpangan baku turun sebesar faktor K.</p>
 <h4>Contoh & latihan</h4>
-<p>Box filter 3x3 pada citra dengan derau sigma = 15 secara teoretis menurunkan simpangan baku derau di area datar menjadi 15 / 3 = 5, tetapi tepi kontras tajam ikut melebar selebar 2 piksel.</p>
+<p>Box filter 3x3 pada citra dengan derau sigma = 15 secara teoretis menurunkan simpangan baku derau di area datar menjadi 15 / 3 = 5, tetapi tepi kontras tajam ikut melebar selebar 2 piksel. Latihan: Bandingkan jumlah perkalian per piksel antara konvolusi 2D langsung dan dua lintasan 1D separabel untuk kernel berukuran 9x9.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak efektif untuk derau impuls (salt-and-pepper) yang ekstrem karena satu piksel pencilan menggeser rata-rata seluruh lingkungan.</p>
 <h4>Keterkaitan</h4>
@@ -1384,7 +1384,7 @@
 <h4>Rumus & prosedur</h4>
 <p>G(x, y) = (1 / (2 x pi x sigma^2)) x exp(-(x^2 + y^2) / (2 x sigma^2)). Ukuran kernel ganjil praktis minimal K = 2 x ceil(3 x sigma) + 1 agar mencakup sekitar 99,7% energi.</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk sigma = 1,0, lebar minimum adalah 2 x 3 + 1 = 7 (kernel 7x7). Kernel 3x3 dengan sigma = 1,0 memotong ekor Gaussian terlalu dini sehingga profilnya mendekati box filter.</p>
+<p>Untuk sigma = 1,0, lebar minimum adalah 2 x 3 + 1 = 7 (kernel 7x7). Kernel 3x3 dengan sigma = 1,0 memotong ekor Gaussian terlalu dini sehingga profilnya mendekati box filter. Latihan: Bandingkan jumlah perkalian per piksel antara konvolusi 2D langsung dan dua lintasan 1D separabel untuk kernel berukuran 9x9.</p>
 <h4>Batas Cakupan</h4>
 <p>Gaussian tetap mengaburkan tepi tajam objek karena tidak membedakan beda intensitas antar-piksel bertetangga.</p>
 <h4>Keterkaitan</h4>
@@ -1405,7 +1405,7 @@
 <h4>Rumus & prosedur</h4>
 <p>G(x, y) = g(x) x g(y). Operasi konvolusi langsung membutuhkan K^2 perkalian per piksel, sedangkan dua lintasan 1D hanya membutuhkan 2K perkalian per piksel (rasio penghematan K / 2).</p>
 <h4>Contoh & latihan</h4>
-<p>Pada kernel Gaussian 15x15, konvolusi langsung memerlukan 225 perkalian per piksel, sedangkan dua lintasan 1D hanya memerlukan 15 + 15 = 30 perkalian per piksel — penghematan sebesar 7,5 kali lipat.</p>
+<p>Pada kernel Gaussian 15x15, konvolusi langsung memerlukan 225 perkalian per piksel, sedangkan dua lintasan 1D hanya memerlukan 15 + 15 = 30 perkalian per piksel — penghematan sebesar 7,5 kali lipat. Latihan: Bandingkan jumlah perkalian per piksel antara konvolusi 2D langsung dan dua lintasan 1D separabel untuk kernel berukuran 9x9.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak semua kernel 2D bersifat separabel; kernel Gaussian miring (anisotropik berotasi) atau Laplacian 8-tetangga tidak dapat difaktorkan menjadi rank-1 tunggal.</p>
 <h4>Keterkaitan</h4>
@@ -1426,7 +1426,7 @@
 <h4>Rumus & prosedur</h4>
 <p>sigma_eff = sqrt(sigma_1^2 + sigma_2^2). Untuk n lintasan identik bersimpangan baku sigma, sigma_eff = sigma x sqrt(n).</p>
 <h4>Contoh & latihan</h4>
-<p>Menerapkan filter Gaussian dengan sigma = 1,5 sebanyak 4 kali berurutan menghasilkan tingkat penghalusan yang setara dengan satu kali Gaussian bersimpangan baku sigma_eff = 1,5 x sqrt(4) = 3,0.</p>
+<p>Menerapkan filter Gaussian dengan sigma = 1,5 sebanyak 4 kali berurutan menghasilkan tingkat penghalusan yang setara dengan satu kali Gaussian bersimpangan baku sigma_eff = 1,5 x sqrt(4) = 3,0. Latihan: Bandingkan jumlah perkalian per piksel antara konvolusi 2D langsung dan dua lintasan 1D separabel untuk kernel berukuran 9x9.</p>
 <h4>Batas Cakupan</h4>
 <p>Pada citra diskret berukuran kernel terlalu kecil, pengulangan terlalu banyak menimbulkan akumulasi galat pembulatan dan pergeseran batas padding.</p>
 <h4>Keterkaitan</h4>
@@ -1447,7 +1447,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Pengurangan derau (dB) pada wilayah datar dinyatakan sebagai 10 x log10(var_awal / var_akhir).</p>
 <h4>Contoh & latihan</h4>
-<p>Box filter 3x3 menurunkan varians derau putih sebesar faktor 9 (9,54 dB), tetapi respons frekuensinya masih menyisakan kebocoran sidelobe yang tidak dimiliki filter Gaussian dengan lebar transisi setara.</p>
+<p>Box filter 3x3 menurunkan varians derau putih sebesar faktor 9 (9,54 dB), tetapi respons frekuensinya masih menyisakan kebocoran sidelobe yang tidak dimiliki filter Gaussian dengan lebar transisi setara. Latihan: Bandingkan jumlah perkalian per piksel antara konvolusi 2D langsung dan dua lintasan 1D separabel untuk kernel berukuran 9x9.</p>
 <h4>Batas Cakupan</h4>
 <p>Filter linear tidak mampu mempertahankan tepi kontras tinggi tanpa mengorbankan penghalusan tepat di sisi tepi tersebut.</p>
 <h4>Keterkaitan</h4>
@@ -1473,7 +1473,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Untuk jendela berukuran n = K x K (ganjil), keluaran median adalah elemen ke-((n + 1) / 2) setelah diurutkan dari terkecil hingga terbesar. Median mampu menolak hingga kurang dari 50% piksel pencilan.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada jendela 3x3 berisi nilai [98, 100, 100, 101, 255, 99, 102, 100, 101] akibat satu bintik derau putih 255, rata-rata melompat ke 117,3 tetapi median tepat memilih 100.</p>
+<p>Pada jendela 3x3 berisi nilai [98, 100, 100, 101, 255, 99, 102, 100, 101] akibat satu bintik derau putih 255, rata-rata melompat ke 117,3 tetapi median tepat memilih 100. Latihan: Jelaskan perubahan hasil filter pada contoh di atas apabila jendela ketetanggaan diperbesar satu tingkat menjadi 5x5.</p>
 <h4>Batas Cakupan</h4>
 <p>Kurang optimal untuk derau Gaussian murni intensitas rendah karena sedikit mengikis sudut lancip dan menghasilkan blok intensitas datar.</p>
 <h4>Keterkaitan</h4>
@@ -1494,7 +1494,7 @@
 <h4>Rumus & prosedur</h4>
 <p>g(x, y) = (1 / (n - d)) x jumlah elemen terurut dari indeks d/2 + 1 hingga n - d/2. Jika d = 0 menjadi box filter; jika d = n - 1 menjadi median.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada citra terkontaminasi campuran derau Gaussian ringan dan bintik impuls jarang, jendela 3x3 (n = 9) dengan d = 2 membuang satu piksel tergelap dan satu terterang lalu merata-ratakan 7 piksel sisanya.</p>
+<p>Pada citra terkontaminasi campuran derau Gaussian ringan dan bintik impuls jarang, jendela 3x3 (n = 9) dengan d = 2 membuang satu piksel tergelap dan satu terterang lalu merata-ratakan 7 piksel sisanya. Latihan: Jelaskan perubahan hasil filter pada contoh di atas apabila jendela ketetanggaan diperbesar satu tingkat menjadi 5x5.</p>
 <h4>Batas Cakupan</h4>
 <p>Operasi min dan max menggeser ukuran fisik objek (mengerutkan objek terang atau membesarkannya), sehingga bukan filter penghalus netral.</p>
 <h4>Keterkaitan</h4>
@@ -1515,7 +1515,7 @@
 <h4>Rumus & prosedur</h4>
 <p>g(p) = (1 / W_p) x jumlah_q f(q) x G_s(||p - q||) x G_r(|f(p) - f(q)|), dengan W_p adalah jumlah seluruh bobot gabungan di lingkungan p.</p>
 <h4>Contoh & latihan</h4>
-<p>Di sekitar tepi antara wajah (160) dan latar gelap (30) dengan sigma_r = 25, selisih intensitas 130 menghasilkan bobot rentang exp(-130^2 / (2 x 625)) hampir 0, sehingga piksel latar tidak mengotori tepi wajah.</p>
+<p>Di sekitar tepi antara wajah (160) dan latar gelap (30) dengan sigma_r = 25, selisih intensitas 130 menghasilkan bobot rentang exp(-130^2 / (2 x 625)) hampir 0, sehingga piksel latar tidak mengotori tepi wajah. Latihan: Jelaskan perubahan hasil filter pada contoh di atas apabila jendela ketetanggaan diperbesar satu tingkat menjadi 5x5.</p>
 <h4>Batas Cakupan</h4>
 <p>Bilateral filter tidak separabel secara eksak, sehingga biaya komputasi langsung pada radius besar jauh lebih mahal daripada Gaussian biasa.</p>
 <h4>Keterkaitan</h4>
@@ -1536,7 +1536,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Selisih warna Euclidean ||c(p) - c(q)|| = sqrt((R_p - R_q)^2 + (G_p - G_q)^2 + (B_p - B_q)^2). Untuk ruang perseptual CIE Lab, perbedaan tersebut mendekati persepsi mata.</p>
 <h4>Contoh & latihan</h4>
-<p>Memfilter kanal R, G, dan B secara terpisah pada tepi merah-hijau bisa memunculkan batas tipis berwarna kuning atau sian yang tidak ada di citra asli; memakai jarak warna bersama menghilangkan artefak itu.</p>
+<p>Untuk dua piksel RGB c(p) = (200, 20, 20) (merah) dan c(q) = (20, 200, 20) (hijau), jarak warna vektorial Euclidean adalah sqrt((180)^2 + (-180)^2 + 0^2) = sqrt(64.800) = 254,56. Bobot gabungan bersama mencegah tepi pelangi yang muncul bila kanal R, G, dan B difilter terpisah. Latihan: Hitung jarak Euclidean antara (100, 100, 100) dan (130, 140, 100).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak efektif untuk menghapus bintik salt-and-pepper terisolasi karena bobot rentang piksel pencilan membuat piksel tersebut mempertahankan dirinya sendiri.</p>
 <h4>Keterkaitan</h4>
@@ -1557,7 +1557,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Biaya sortir naif median adalah O(M N K^2 log K^2), sedangkan median berbasis histogram 8-bit bisa mendekati O(M N) terhadap ukuran jendela.</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk derau salt-and-pepper 5% pada kamera industri, median 3x3 membersihkan bintik jauh lebih baik dari Gaussian; untuk derau termal sensor ringan pada potret, bilateral menjaga tekstur tepi mata dan alis.</p>
+<p>Pada citra 1.000 x 1.000 (1 juta piksel), filter bilateral langsung berjendela 9x9 mengevaluasi 81 bobot spasial-dan-rentang per piksel atau 81 juta evaluasi. Sebaliknya, median 3x3 hanya memproses 9 elemen per piksel (9 juta akses piksel) sehingga jauh lebih ringan untuk membersihkan derau impuls 5% pada kamera industri. Latihan: Hitung total evaluasi jendela untuk bilateral 7x7 pada citra 1.920 x 1.080.</p>
 <h4>Batas Cakupan</h4>
 <p>Panduan ini berfokus pada filter spasial klasik dan tidak mencakup denoiser berbasis jaringan saraf atau wavelet tingkat lanjut.</p>
 <h4>Keterkaitan</h4>
@@ -1583,7 +1583,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Laplacian f = d^2f/dx^2 + d^2f/dy^2. Aproksimasi 4-tetangga memakai pusat -4 dan empat tetangga ortogonal +1; versi 8-tetangga memakai pusat -8 dan delapan tetangga +1.</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk tepi vertikal dengan intensitas [50, 50, 50, 150, 150, 150], respons 4-tetangga menghasilkan [+100] tepat di sisi gelap dan [-100] tepat di sisi terang (zero-crossing di antara dua piksel tepi).</p>
+<p>Untuk tepi vertikal dengan intensitas [50, 50, 50, 150, 150, 150], respons 4-tetangga menghasilkan [+100] tepat di sisi gelap dan [-100] tepat di sisi terang (zero-crossing di antara dua piksel tepi). Latihan: Hitung keluaran piksel pada contoh di atas jika faktor penguatan penajaman dinaikkan 50% dan terapkan clipping ke rentang [0, 255].</p>
 <h4>Batas Cakupan</h4>
 <p>Sangat sensitif terhadap derau acak frekuensi tinggi sehingga tidak disarankan diterapkan langsung pada citra berderau tanpa penghalusan awal.</p>
 <h4>Keterkaitan</h4>
@@ -1604,7 +1604,7 @@
 <h4>Rumus & prosedur</h4>
 <p>g(x, y) = f(x, y) + c x Laplacian(f(x, y)), dengan c = -1 jika elemen tengah kernel Laplacian negatif dan c = +1 jika elemen tengah positif.</p>
 <h4>Contoh & latihan</h4>
-<p>Menggabungkan identitas 3x3 (pusat 1) dikurangi Laplacian 4-tetangga (pusat -4, tetangga +1) menghasilkan satu kernel penajaman dengan pusat 5 dan empat tetangga ortogonal -1; total bobotnya 5 - 4 = 1.</p>
+<p>Menggabungkan identitas 3x3 (pusat 1) dikurangi Laplacian 4-tetangga (pusat -4, tetangga +1) menghasilkan satu kernel penajaman dengan pusat 5 dan empat tetangga ortogonal -1; total bobotnya 5 - 4 = 1. Latihan: Hitung keluaran piksel pada contoh di atas jika faktor penguatan penajaman dinaikkan 50% dan terapkan clipping ke rentang [0, 255].</p>
 <h4>Batas Cakupan</h4>
 <p>Penguatan berlebih memunculkan garis halo terang-gelap yang mengganggu di sepanjang batas objek berkontras tinggi.</p>
 <h4>Keterkaitan</h4>
@@ -1625,7 +1625,7 @@
 <h4>Rumus & prosedur</h4>
 <p>g_mask(x, y) = f(x, y) - f_blur(x, y) dan g(x, y) = f(x, y) + k x g_mask(x, y). Bila ambang T diterapkan, g_mask hanya ditambahkan ketika |g_mask| >= T.</p>
 <h4>Contoh & latihan</h4>
-<p>Jika piksel tepi bernilai 160 dan hasil blur Gaussian radius 1,2 bernilai 135, masker adalah +25. Dengan Amount k = 0,8, keluaran menjadi 160 + 0,8 x 25 = 180 sehingga tepi tampak lebih tegas.</p>
+<p>Jika piksel tepi bernilai 160 dan hasil blur Gaussian radius 1,2 bernilai 135, masker adalah +25. Dengan Amount k = 0,8, keluaran menjadi 160 + 0,8 x 25 = 180 sehingga tepi tampak lebih tegas. Latihan: Hitung keluaran piksel pada contoh di atas jika faktor penguatan penajaman dinaikkan 50% dan terapkan clipping ke rentang [0, 255].</p>
 <h4>Batas Cakupan</h4>
 <p>Radius yang terlalu besar memunculkan kontras halo lebar yang tampak tidak alami pada objek manusia atau langit.</p>
 <h4>Keterkaitan</h4>
@@ -1646,7 +1646,7 @@
 <h4>Rumus & prosedur</h4>
 <p>g(x, y) = A x f(x, y) - f_blur(x, y) = (A - 1) x f(x, y) + (f(x, y) - f_blur(x, y)). Saat A = 1, diperoleh filter high-pass murni.</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk A = 1,5 dan aproksimasi blur 4-tetangga, hasil konvolusi sebanding dengan f + 0,5 x (f - f_blur). Pada area konstan intensitas 100, keluarannya tetap dikalibrasi menjadi 100 bila dinormalisasi.</p>
+<p>Untuk A = 1,5 dan aproksimasi blur 4-tetangga, hasil konvolusi sebanding dengan f + 0,5 x (f - f_blur). Pada area konstan intensitas 100, keluarannya tetap dikalibrasi menjadi 100 bila dinormalisasi. Latihan: Hitung keluaran piksel pada contoh di atas jika faktor penguatan penajaman dinaikkan 50% dan terapkan clipping ke rentang [0, 255].</p>
 <h4>Batas Cakupan</h4>
 <p>Penguatan A terlalu besar cepat memicu saturasi putih dan hitam pada area bayangan maupun sorotan terang.</p>
 <h4>Keterkaitan</h4>
@@ -1667,7 +1667,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Jika derau memiliki varians sigma^2 dan masker menambah bobot k, varians derau frekuensi tinggi meningkat sebanding dengan faktor (1 + k)^2 pada puncak respon.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada citra potret berderau rendah, menerapkan USM dengan k = 0,6 hanya pada kanal Y di ruang YCbCr menghindari munculnya bintik warna merah-hijau palsu di sekitar helai rambut.</p>
+<p>Jika kanal Y memiliki simpangan baku derau sigma = 5 (varians 25) dan diterapkan Unsharp Masking dengan Amount k = 0,6 hanya pada kanal Y, penguatan varians derau puncak mencapai (1 + 0,6)^2 = 2,56 kali (varians menjadi 64, simpangan baku 8), sementara kanal Cb dan Cr tidak mengalami kenaikan derau sama sekali. Latihan: Hitung faktor amplifikasi varians derau bila k dinaikkan menjadi 1,2.</p>
 <h4>Batas Cakupan</h4>
 <p>Penajaman tidak mampu memulihkan detail sejati yang sudah hilang akibat aliasing (Bab 2) atau blur gerak ekstrem.</p>
 <h4>Keterkaitan</h4>
@@ -1693,7 +1693,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Magnitudo eksak M = sqrt(g_x^2 + g_y^2), aproksimasi cepat M_1 = |g_x| + |g_y|. Arah gradien theta = atan2(g_y, g_x) dalam radian atau derajat.</p>
 <h4>Contoh & latihan</h4>
-<p>Jika pada sebuah piksel diperoleh g_x = 60 dan g_y = 80, magnitudo Euclidean adalah sqrt(3.600 + 6.400) = 100,0 dan sudut arahnya atan2(80, 60) sekitar 53,13 derajat terhadap sumbu x positif.</p>
+<p>Jika pada sebuah piksel diperoleh g_x = 60 dan g_y = 80, magnitudo Euclidean adalah sqrt(3.600 + 6.400) = 100,0 dan sudut arahnya atan2(80, 60) sekitar 53,13 derajat terhadap sumbu x positif. Latihan: Hitung ulang magnitudo dan sudut orientasi gradien apabila komponen g_x dan g_y saling ditukar nilainya.</p>
 <h4>Batas Cakupan</h4>
 <p>Pada titik yang memiliki derau frekuensi tinggi, turunan pertama tetap memperkuat fluktuasi acak sehingga perlu dipadukan dengan penghalusan.</p>
 <h4>Keterkaitan</h4>
@@ -1714,7 +1714,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Prewitt horizontal g_x memakai baris [-1, 0, 1] yang diulang tiga baris. Roberts memakai [1, 0; 0, -1] dan [0, 1; -1, 0].</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk tepi vertikal tajam dari intensitas 20 ke 120, kernel Prewitt 3x3 menghasilkan respons g_x = 3 x (120 - 20) = 300 dan g_y = 0 pada kolom transisi.</p>
+<p>Untuk tepi vertikal tajam dari intensitas 20 ke 120, kernel Prewitt 3x3 menghasilkan respons g_x = 3 x (120 - 20) = 300 dan g_y = 0 pada kolom transisi. Latihan: Hitung ulang magnitudo dan sudut orientasi gradien apabila komponen g_x dan g_y saling ditukar nilainya.</p>
 <h4>Batas Cakupan</h4>
 <p>Kernel 2x2 Roberts tidak simetris terhadap satu titik pusat sehingga lokasi tepinya bergeser setengah piksel dan sangat rentan derau.</p>
 <h4>Keterkaitan</h4>
@@ -1735,7 +1735,7 @@
 <h4>Rumus & prosedur</h4>
 <p>G_x = [1, 2, 1]^T x [-1, 0, 1] menghasilkan baris [-1, 0, 1], [-2, 0, 2], [-1, 0, 1]. G_y adalah transpos dari G_x.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada tepi vertikal ideal dari 20 ke 120, keluaran Sobel G_x = (1 + 2 + 1) x (120 - 20) = 400 (dengan faktor skala 8 jika dinormalisasi ke beda intensitas per piksel, yakni 400 / 8 = 50).</p>
+<p>Pada tepi vertikal ideal dari 20 ke 120, keluaran Sobel G_x = (1 + 2 + 1) x (120 - 20) = 400 (dengan faktor skala 8 jika dinormalisasi ke beda intensitas per piksel, yakni 400 / 8 = 50). Latihan: Hitung ulang magnitudo dan sudut orientasi gradien apabila komponen g_x dan g_y saling ditukar nilainya.</p>
 <h4>Batas Cakupan</h4>
 <p>Sobel 3x3 masih memiliki sedikit ketidakisotropian sudut pada tepi miring sekitar 22,5 hingga 45 derajat.</p>
 <h4>Keterkaitan</h4>
@@ -1756,7 +1756,7 @@
 <h4>Rumus & prosedur</h4>
 <p>G_x Scharr memiliki baris [-3, 0, 3], [-10, 0, 10], [-3, 0, 3] dengan total bobot positif 16 (faktor skala diferensial terpusat 32).</p>
 <h4>Contoh & latihan</h4>
-<p>Pada citra pola lingkaran konsentris, peta sudut gradien Scharr menunjukkan deviasi orientasi yang lebih seragam dibanding Sobel 3x3 ketika dibandingkan terhadap sudut radius sejati.</p>
+<p>Pada tepi vertikal ideal dari intensitas 20 ke 120, kernel Scharr G_x dengan kolom [-3, -10, -3] dan [3, 10, 3] menghasilkan (3 + 10 + 3) x (120 - 20) = 1.600. Setelah dibagi faktor normalisasi 32, diperoleh 50,0 — sama persis dengan hasil normalisasi Sobel (400 / 8 = 50,0) tetapi dengan akurasi orientasi sudut miring yang jauh lebih baik. Latihan: Hitung respons Scharr G_x sebelum dan sesudah normalisasi untuk transisi intensitas 40 ke 200.</p>
 <h4>Batas Cakupan</h4>
 <p>Karena skala angkanya 4 kali lipat Sobel (32 dibanding 8), nilai ambang magnitudo tepi wajib disesuaikan secara proporsional.</p>
 <h4>Keterkaitan</h4>
@@ -1777,7 +1777,7 @@
 <h4>Rumus & prosedur</h4>
 <p>E(x, y) = 255 jika M(x, y) >= T, selain itu 0.</p>
 <h4>Contoh & latihan</h4>
-<p>Jika T dinaikkan dari 60 menjadi 140 pada citra produk industri, bintik derau latar menghilang tetapi segmen tepi objek yang kurang tersorot ikut terputus menjadi garis putus-putus.</p>
+<p>Misalkan tiga piksel tepi berturut-turut memiliki magnitudo Sobel [85, 130, 72] dan sebuah bintik derau bernilai 70. Pada ambang T = 60, ketiganya membentuk pita tebal 3 piksel dan bintik derau lolos sebagai tepi palsu. Jika T dinaikkan ke 140, baik bintik derau maupun seluruh tepi objek tersebut terhapus. Latihan: Tentukan piksel mana yang bertahan pada rangkaian magnitudo [55, 118, 95, 40] untuk ambang T = 80.</p>
 <h4>Batas Cakupan</h4>
 <p>Pengambangan tunggal tidak mampu sekaligus menjamin tepi setipis satu piksel dan kelangsungan kontur lemah.</p>
 <h4>Keterkaitan</h4>
@@ -1803,7 +1803,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Rangkaian pipa: f_s = G_sigma * f -> (M, theta) = gradien(f_s) -> M_nms = NMS(M, theta) -> E = hysteresis(M_nms, T_rendah, T_tinggi).</p>
 <h4>Contoh & latihan</h4>
-<p>Pada citra kalibrasi papan catur yang diberi derau ringan, pipeline Canny menghasilkan batas petak selebar tepat 1 piksel tanpa pita tebal seperti Sobel maupun putusnya garis akibat ambang tunggal.</p>
+<p>Pada citra kalibrasi papan catur 512 x 512 dengan derau Gaussian ringan (sigma_derau = 6), prapenghalusan diikuti Sobel, NMS, dan hysteresis memangkas lebar respons tepi dari pita 3 piksel (sekitar 12.000 piksel tepi) menjadi garis tipis 1 piksel (sekitar 4.000 piksel tepi) tanpa memutus kontur petak. Latihan: Sebutkan tahap Canny mana yang bertanggung jawab langsung memenuhi kriteria single response per edge.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak mencakup pelacakan kontur tingkat objek atau pengenalan bentuk (masuk cakupan visi komputer Buku 24–29).</p>
 <h4>Keterkaitan</h4>
@@ -1824,7 +1824,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Semakin besar sigma, puncak turunan pertama tepi tetap akurat untuk garis lurus tetapi sudut tajam bergeser proporsional terhadap sigma.</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk inspeksi retak rambut halus pada permukaan logam, dipilih sigma kecil (0,8 hingga 1,0); untuk mendeteksi kontur makro kemasan produk di ban berjalan, sigma lebih besar (1,8 hingga 2,2) mencegah tekstur kertas memicu tepi palsu.</p>
+<p>Dengan aturan lebar kernel 3-sigma, penghalusan Gaussian sigma = 1,0 memerlukan kernel minimal K = 2 x ceil(3 x 1,0) + 1 = 7 (7x7) untuk retak rambut halus, sedangkan sigma = 2,0 memerlukan K = 2 x ceil(3 x 2,0) + 1 = 13 (13x13) untuk menekan tekstur kertas pada kemasan di ban berjalan. Latihan: Hitung ukuran kernel ganjil minimal untuk sigma = 1,4.</p>
 <h4>Batas Cakupan</h4>
 <p>Nilai sigma terlalu besar dapat menggabungkan dua tepi berdekatan menjadi satu respons tunggal atau menggeser posisinya.</p>
 <h4>Keterkaitan</h4>
@@ -1845,7 +1845,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Untuk sudut sekitar 0 derajat (tepi vertikal), M(x, y) dipertahankan jika M(x, y) >= M(x, y-1) dan M(x, y) >= M(x, y+1); selain itu diubah menjadi 0.</p>
 <h4>Contoh & latihan</h4>
-<p>Jika tiga piksel berurutan melintasi tepi vertikal memiliki magnitudo [45, 120, 62], hanya piksel tengah bernilai 120 yang dipertahankan sementara 45 dan 62 ditekan menjadi 0.</p>
+<p>Jika tiga piksel berurutan melintasi tepi vertikal memiliki magnitudo [45, 120, 62], hanya piksel tengah bernilai 120 yang dipertahankan sementara 45 dan 62 ditekan menjadi 0. Latihan: Evaluasi apakah piksel lemah pada contoh di atas tetap dipertahankan jika ambang tinggi T_H dinaikkan melampaui magnitudo tepi terkuat.</p>
 <h4>Batas Cakupan</h4>
 <p>Pada sudut tepi di dekat batas sektor kuantisasi, versi tanpa interpolasi bilinear kadang memunculkan pola tangga kecil (jaggedness).</p>
 <h4>Keterkaitan</h4>
@@ -1866,7 +1866,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Rekomendasi awal klasik adalah rasio T_H : T_L sekitar 2 : 1 hingga 3 : 1, misalnya T_L = 0,66 x median(f) dan T_H = 1,33 x median(f) untuk heuristik cepat.</p>
 <h4>Contoh & latihan</h4>
-<p>Dengan T_L = 50 dan T_H = 120, sebuah rantai piksel bermagnitudo 85 yang menempel pada ujung garis tepi 140 akan diselamatkan sebagai tepi utuh, sedangkan bintik derau 85 yang terisolasi di latar belakang dibuang.</p>
+<p>Dengan T_L = 50 dan T_H = 120, sebuah rantai piksel bermagnitudo 85 yang menempel pada ujung garis tepi 140 akan diselamatkan sebagai tepi utuh, sedangkan bintik derau 85 yang terisolasi di latar belakang dibuang. Latihan: Evaluasi apakah piksel lemah pada contoh di atas tetap dipertahankan jika ambang tinggi T_H dinaikkan melampaui magnitudo tepi terkuat.</p>
 <h4>Batas Cakupan</h4>
 <p>Jika nilai T_H ditetapkan terlalu tinggi sehingga tidak ada piksel kuat sama sekali pada kontur objek redup, seluruh tepi objek hilang.</p>
 <h4>Keterkaitan</h4>
@@ -1887,7 +1887,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Heuristik berbasis Otsu sering menggunakan T_H = T_Otsu dan T_L = 0,5 x T_Otsu pada peta citra yang telah dinormalisasi.</p>
 <h4>Contoh & latihan</h4>
-<p>Saat menguji foto inspeksi kemasan yang mengalami pergeseran eksposur 20%, ambang berbasis median mempertahankan kelengkapan kontur label lebih konsisten dibanding pasangan ambang kaku (80, 160).</p>
+<p>Jika median intensitas citra adalah 120, heuristik otomatis menghasilkan T_L = 0,66 x 120 = 79,2 dan T_H = 1,33 x 120 = 159,6 (rasio sekitar 2:1). Dengan pendekatan Otsu yang menghasilkan T_Otsu = 140, dipilih pasangan T_L = 70 dan T_H = 140 sehingga kontur tetap konsisten saat eksposur bergeser 20%. Latihan: Hitung pasangan T_L dan T_H menggunakan heuristik median jika median intensitas citra turun menjadi 90.</p>
 <h4>Batas Cakupan</h4>
 <p>Heuristik otomatis tetap memerlukan uji validasi pada sampel citra tergelap dan terterang dalam domain produksi.</p>
 <h4>Keterkaitan</h4>
@@ -1913,7 +1913,7 @@
 <h4>Rumus & prosedur</h4>
 <p>F(u, v) = jumlah_x jumlah_y f(x, y) x exp(-j x 2 x pi x (ux/M + vy/N)). Visualisasi spektrum memakai log(1 + |F(u, v)|).</p>
 <h4>Contoh & latihan</h4>
-<p>Pada citra dengan garis pagar vertikal rapat, spektrum magnitudo menampilkan dua titik terang kuat di sumbu horizontal kiri dan kanan pusat DC yang jaraknya berbanding terbalik dengan jarak antar-garis pagar.</p>
+<p>Pada citra 256 x 256 yang berisi pola garis vertikal berulang setiap periode d = 8 piksel (32 siklus melintasi lebar citra), spektrum DFT 2D setelah fftshift menampilkan dua puncak simetris terang pada koordinat u = +32 dan u = -32 dari pusat DC. Latihan: Tentukan jarak piksel puncak frekuensi dari pusat DC untuk pola garis horizontal dengan periode 16 piksel pada citra 512 x 512.</p>
 <h4>Batas Cakupan</h4>
 <p>Spektrum magnitudo saja tidak cukup merekonstruksi bentuk objek; informasi fase menyimpan lokasi struktural tepi dan garis.</p>
 <h4>Keterkaitan</h4>
@@ -1934,7 +1934,7 @@
 <h4>Rumus & prosedur</h4>
 <p>f * h setara dengan IDFT(DFT(f) x DFT(h)). Untuk menghindari konvolusi melingkar, kedua matriks dipadding minimal ke ukuran P >= M + K_h - 1 dan Q >= N + K_w - 1.</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk citra 1.024 x 1.024, konvolusi langsung non-separabel dengan kernel 31x31 membutuhkan 961 operasi per piksel, sedangkan jalur FFT hanya membutuhkan sekitar 2 x log2(1.024) x konstanta kecil per piksel sehingga jauh lebih cepat.</p>
+<p>Untuk citra 1.024 x 1.024, konvolusi langsung non-separabel dengan kernel 31x31 membutuhkan 961 operasi per piksel, sedangkan jalur FFT hanya membutuhkan sekitar 2 x log2(1.024) x konstanta kecil per piksel sehingga jauh lebih cepat. Latihan: Jelaskan bagaimana perubahan ukuran citra dua kali lipat memengaruhi letak relatif komponen frekuensi rendah dan tinggi pada spektrum DFT.</p>
 <h4>Batas Cakupan</h4>
 <p>Untuk kernel kecil (3x3 atau 5x5) dan kernel separabel, konvolusi spasial langsung tetap lebih cepat karena tanpa overhead transformasi bolak-balik.</p>
 <h4>Keterkaitan</h4>
@@ -1955,7 +1955,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Gaussian LPF: H(u, v) = exp(-D(u, v)^2 / (2 x D_0^2)). Butterworth LPF: H(u, v) = 1 / (1 + (D(u, v) / D_0)^(2n)).</p>
 <h4>Contoh & latihan</h4>
-<p>Menggunakan Ideal LPF dengan batas potong tajam pada D_0 = 40 menghasilkan gelombang riak (ringing) di sekeliling tepi kontras, sedangkan Gaussian LPF dengan D_0 = 40 menghaluskan tanpa osilasi riak.</p>
+<p>Pada frekuensi potong D_0 = 40 dan jarak D(u, v) = 40, Gaussian LPF menghasilkan H = exp(-40^2 / (2 x 40^2)) = exp(-0,5) = 0,6065 tanpa osilasi riak, sedangkan Butterworth LPF orde berapa pun tepat bernilai H = 1 / (1 + 1) = 0,5000. Ideal LPF melompat kasar dari 1 ke 0 sehingga memicu ringing Gibbs. Latihan: Hitung nilai H(u, v) Gaussian LPF saat D = 80 dan D_0 = 40.</p>
 <h4>Batas Cakupan</h4>
 <p>Filter low-pass global memperlakukan derau dan tepi sejati sama rata sehingga selalu mengurangi ketajaman kontur.</p>
 <h4>Keterkaitan</h4>
@@ -1976,7 +1976,7 @@
 <h4>Rumus & prosedur</h4>
 <p>H_hp(u, v) = 1 - H_lp(u, v). High-frequency emphasis: H_hfe(u, v) = k_1 + k_2 x H_hp(u, v), dengan k_1 >= 0 dan k_2 > k_1.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada citra X-ray berawan kontras rendah, H_hfe dengan k_1 = 0,5 dan k_2 = 2,0 menajamkan struktur tulang tipis tanpa membuat latar gelap menghilang seluruhnya.</p>
+<p>Untuk Gaussian HPF pada D = D_0 = 40, diperoleh H_hp = 1 - 0,6065 = 0,3935, Bila dipakai High-Frequency Emphasis dengan k_1 = 0,5 dan k_2 = 2,0, nilai transfer menjadi H_hfe = 0,5 + 2,0 x 0,3935 = 1,2869 sehingga detail tepi diperkuat sembari komponen DC tetap bertahan di angka 0,5. Latihan: Hitung nilai H_hfe saat D = 0 (komponen DC) untuk k_1 = 0,5 dan k_2 = 2,0.</p>
 <h4>Batas Cakupan</h4>
 <p>Bila komponen DC terlalu besar, dinamika hasil IDFT dapat melebar sehingga memerlukan normalisasi atau ekualisasi histogram lanjutan.</p>
 <h4>Keterkaitan</h4>
@@ -1997,7 +1997,7 @@
 <h4>Rumus & prosedur</h4>
 <p>H_NR(u, v) = hasil kali pasangan H_k(u, v) x H_-k(u, v) dengan fungsi transisi Butterworth atau Gaussian berpusat di titik puncak derau.</p>
 <h4>Contoh & latihan</h4>
-<p>Jika pola garis bergelombang memicu dua puncak energi terang pada offset (+18, -12) dan (-18, +12) dari pusat DC, memasang sepasang notch Gaussian beradius 5 melenyapkan garis tersebut sambil mempertahankan ketajaman teks di latar belakang.</p>
+<p>Jika garis interferensi sinusoidal menghasilkan sepasang puncak terang pada offset (+18, -12) dan (-18, +12) dari pusat DC, jarak keduanya dari pusat adalah sqrt(18^2 + 12^2) = 21,63 piksel. Memasang sepasang notch Gaussian beradius 5 tepat di kedua titik tersebut menekan interferensi periodik tanpa mengganggu detail teks lainnya. Latihan: Tentukan koordinat pasangan simetris dari puncak derau di offset (-24, +10).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak efektif untuk derau acak tersebar luas (seperti Gaussian putih) karena energinya merata di seluruh bidang frekuensi.</p>
 <h4>Keterkaitan</h4>
@@ -2023,7 +2023,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Derau aditif: g(x, y) = f(x, y) + n(x, y). Untuk derau Gaussian bermean nol, simpangan baku sigma dapat diestimasi dari sampel simpangan baku patch latar datar.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada langit seragam dengan histogram berbentuk lonceng simetris berlebar sigma = 8, derau tergolong Gaussian ringan; jika muncul lonjakan tajam tepat di nilai 0 dan 255, citra mengandung derau impuls salt-and-pepper.</p>
+<p>Misalkan satu patch datar 5 piksel memiliki intensitas [100, 102, 98, 101, 99] dengan rata-rata 100,0, Simpangan baku sampelnya adalah sqrt((0 + 4 + 4 + 1 + 1) / 4) = sqrt(2,5) = 1,581, menandakan derau Gaussian sangat ringan (sigma sekitar 1,6). Latihan: Hitung simpangan baku sampel untuk patch datar [120, 124, 116, 122, 118].</p>
 <h4>Batas Cakupan</h4>
 <p>Estimasi sigma pada patch bertekstur akan bias terlalu tinggi karena variasi tekstur asli ikut terhitung sebagai derau.</p>
 <h4>Keterkaitan</h4>
@@ -2044,7 +2044,7 @@
 <h4>Rumus & prosedur</h4>
 <p>MSE = (1 / (M x N)) x jumlah (I(x, y) - K(x, y))^2. PSNR = 10 x log10(MAX_I^2 / MSE), dengan MAX_I = 255 untuk citra 8-bit.</p>
 <h4>Contoh & latihan</h4>
-<p>Jika rata-rata kuadrat selisih MSE antara citra referensi 8-bit dan hasil filter adalah 16,0, maka PSNR = 10 x log10(65.025 / 16) = 10 x log10(4.064,06) = 36,09 dB.</p>
+<p>Jika rata-rata kuadrat selisih MSE antara citra referensi 8-bit dan hasil filter adalah 16,0, maka PSNR = 10 x log10(65.025 / 16) = 10 x log10(4.064,06) = 36,09 dB. Latihan: Hitung ulang metrik evaluasi pada contoh di atas apabila galat kuadrat piksel turun menjadi seperempat dari nilai semula.</p>
 <h4>Batas Cakupan</h4>
 <p>MSE dan PSNR hanya mengukur perbedaan piksel demi piksel sehingga dua citra yang tampak sangat berbeda secara visual (misalnya blur merata vs pergeseran tipis) dapat memiliki skor PSNR hampir sama.</p>
 <h4>Keterkaitan</h4>
@@ -2065,7 +2065,7 @@
 <h4>Rumus & prosedur</h4>
 <p>SSIM(x, y) = ((2 mu_x mu_y + C_1)(2 sigma_xy + C_2)) / ((mu_x^2 + mu_y^2 + C_1)(sigma_x^2 + sigma_y^2 + C_2)), dengan rentang umum [-1, 1] dan 1 berarti identik.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada citra 8-bit yang diuji dengan pergeseran kecerahan ringan namun struktur tepi tetap utuh, skor PSNR anjlok tajam tetapi skor SSIM tetap tinggi karena faktor struktur s(x, y) mendekati 1.</p>
+<p>Untuk citra 8-bit dengan C_1 = (0,01 x 255)^2 = 6,5025 dan C_2 = (0,03 x 255)^2 = 58,5225, misalkan mu_x = 100, mu_y = 110, sigma_x = 20, sigma_y = 20, dan sigma_xy = 380, Hasilnya SSIM = ((22,006,5025) x (818,5225)) / ((22,106,5025) x (858,5225)) = 0,9491 (struktur tetap sangat mirip meski kecerahan bergeser 10 level). Latihan: Hitung nilai SSIM bila kedua patch identik (mu_x = mu_y = 100, sigma_x = sigma_y = 20, sigma_xy = 400).</p>
 <h4>Batas Cakupan</h4>
 <p>SSIM klasik sensitif terhadap pergeseran geometris satu atau dua piksel meskipun tidak menurunkan kualitas visual secara nyata.</p>
 <h4>Keterkaitan</h4>
@@ -2086,7 +2086,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Varians Laplacian = Var(Laplacian(f)). Kontras RMS = simpangan baku intensitas grayscale. Entropi H = -jumlah p_i log2(p_i).</p>
 <h4>Contoh & latihan</h4>
-<p>Pada kamera inspeksi yang mengalami defokus, varians Laplacian turun dari 480 menjadi 42 sehingga sistem otomatis dapat memberi peringatan fokus buram sebelum citra masuk proses QC.</p>
+<p>Pada kamera inspeksi yang mengalami defokus, varians Laplacian turun dari 480 menjadi 42 sehingga sistem otomatis dapat memberi peringatan fokus buram sebelum citra masuk proses QC. Latihan: Hitung ulang metrik evaluasi pada contoh di atas apabila galat kuadrat piksel turun menjadi seperempat dari nilai semula.</p>
 <h4>Batas Cakupan</h4>
 <p>Derau acak intensitas tinggi dapat meningkatkan varians Laplacian dan entropi sehingga citra berderau bisa salah dinilai sangat tajam.</p>
 <h4>Keterkaitan</h4>
@@ -2107,7 +2107,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Kecepatan throughput dihitung sebagai (jumlah piksel / waktu proses dalam detik), dinyatakan dalam megapiksel per detik (MP/s).</p>
 <h4>Contoh & latihan</h4>
-<p>Jika filter median memproses citra 2 MP dalam 16 ms dan bilateral dalam 64 ms, throughput masing-masing adalah 125 MP/s dan 31,25 MP/s — informasi krusial untuk memilih metode pada lini produksi 30 fps.</p>
+<p>Jika filter median memproses citra 2 MP dalam 16 ms dan bilateral dalam 64 ms, throughput masing-masing adalah 125 MP/s dan 31,25 MP/s — informasi krusial untuk memilih metode pada lini produksi 30 fps. Latihan: Hitung ulang metrik evaluasi pada contoh di atas apabila galat kuadrat piksel turun menjadi seperempat dari nilai semula.</p>
 <h4>Batas Cakupan</h4>
 <p>Metrik tunggal jarang cukup untuk seluruh domain; selalu verifikasi dengan inspeksi visual pada artefak tepi dan teks kecil.</p>
 <h4>Keterkaitan</h4>
@@ -2133,7 +2133,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Alur fungsional: I_linear -> Koreksi Gain/WB -> Filter Derau (YCbCr) -> USM kanal Y -> Transformasi Gamma (sRGB) -> Kuantisasi 8-bit.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada pemotretan dalam ruang redup, menerapkan penghalusan ringan sebelum penajaman USM pada kanal Y menghindari pembesaran bintik derau ISO tinggi sambil tetap mempertahankan ketajaman kontur objek utama.</p>
+<p>Pada anggaran waktu ISP awal 10 ms per bingkai (1.280 x 720), alokasi praktis misalnya 2 ms koreksi gain/white balance, 4 ms filter derau kanal Y, 2 ms unsharp masking kanal Y, dan 2 ms transformasi gamma sRGB menuju 8-bit. Latihan: Tentukan persentase anggaran waktu yang dihabiskan oleh tahap reduksi derau tersebut.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas demosaicing lanjutan berbasis jaringan saraf, HDR multi-frame fusion, maupun pengenalan wajah kamera.</p>
 <h4>Keterkaitan</h4>
@@ -2152,9 +2152,9 @@
 <h4>Definisi & notasi</h4>
 <p>Pada pencitraan medis, peningkatan kontras bertujuan membantu dokter melihat perbedaan kepadatan jaringan tipis (seperti retak tulang halus atau nodul) tanpa mengorbankan integritas fisis intensitas asli (Zuiderveld, 1994).</p>
 <h4>Rumus & prosedur</h4>
-<p>Pemetaan jendela linear (windowing): g = clip(((f - (L - W/2)) / W) x 255, 0, 255), dengan L = window level (pusat) dan W = window width (lebar).</p>
+<p>Alur pipeline medis end-to-end: Citra 12/16-bit DICOM -> Windowing linear (rujuk rumus lengkap pada Bab 3.E) -> CLAHE clip limit rendah (rujuk Bab 10.D) -> Evaluasi visual berdampingan terhadap citra asli (Bab 19).</p>
 <h4>Contoh & latihan</h4>
-<p>Pada citra rontgen dada 12-bit (0 hingga 4.095), pemilihan W = 1.500 dan L = 1.800 memfokuskan seluruh 256 tingkat tampilan pada jaringan paru-paru dan tulang rusuk; CLAHE clip limit rendah (2,0) lalu mempertegas bayangan pembuluh darah.</p>
+<p>Pada citra rontgen dada 12-bit (0 hingga 4.095) dengan W = 1.500 dan L = 1.800 (rentang jendela 1.050 hingga 2.550), piksel jaringan bernilai f = 2.100 dipetakan memakai rumus windowing Bab 3.E menjadi ((2.100 - 1.050) / 1.500) x 255 = 178,5 (dibulatkan 179), lalu ditingkatkan memakai CLAHE clip limit rendah 2,0. Latihan: Hitung keluaran 8-bit untuk piksel f = 1.425 pada jendela W = 1.500 dan L = 1.800.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya menjelaskan pengolahan visualisasi awal; tidak menggantikan standar klinis DICOM maupun diagnosis medis resmi.</p>
 <h4>Keterkaitan</h4>
@@ -2175,7 +2175,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Tahap: Evaluasi fokus (Var Laplacian >= T_fokus) -> Filter Median/Gaussian -> Otsu (luas) atau Canny (kontur) -> Pengukuran rasio cacat terhadap toleransi.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada pemeriksaan tablet atau komponen PCB di ban berjalan, pemeriksaan varians Laplacian terlebih dahulu menolak foto buram; berikutnya Otsu memisahkan objek dari latar belakang seragam, lalu Canny mengekstraksi tepi luar untuk verifikasi lebar komponen.</p>
+<p>Pada inspeksi 100 komponen PCB, pemeriksaan awal varians Laplacian (ambang fokus 150) langsung menolak 4 foto buram (varians < 150). Dari 96 foto tajam, Otsu dan Canny menandai 3 komponen memiliki cacat retak tepi sehingga rasio cacat aktual adalah 3 / 96 = 3,13%. Latihan: Hitung rasio cacat jika 5 komponen gagal dari 125 foto tajam yang lolos uji fokus.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas klasifikasi jenis cacat kompleks menggunakan model deteksi objek atau deep learning (dibahas pada buku visi komputer lanjutan).</p>
 <h4>Keterkaitan</h4>
@@ -2196,7 +2196,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Kriteria kesiapan minimum: 0 bug luapan uint8, verifikasi uji impuls untuk kernel linear, dan evaluasi kombinasi PSNR/SSIM/throughput pada minimal himpunan sampel tergelap dan terterang.</p>
 <h4>Contoh & latihan</h4>
-<p>Sebelum menyerahkan pipeline prapemrosesan ke tim visi komputer (Buku 24), insinyur memverifikasi bahwa citra keluaran tidak mengalami bingkai hitam akibat zero padding dan waktu eksekusi memenuhi batas latensi 33 ms per bingkai (30 fps).</p>
+<p>Untuk target pemrosesan video waktu nyata 30 fps, anggaran maksimum per bingkai adalah 1.000 ms / 30 = 33,33 ms. Jika gabungan koreksi warna (5 ms), filter bilateral (18 ms), dan Canny (8 ms) memakan 31 ms, masih tersedia margin keamanan 2,33 ms sebelum diteruskan ke tim visi komputer (Buku 24). Latihan: Hitung batas anggaran waktu maksimum per bingkai untuk sistem inspeksi 60 fps.</p>
 <h4>Batas Cakupan</h4>
 <p>Batas akhir Buku 23 berada pada citra dan peta tepi berkualitas tinggi; ekstraksi fitur deskriptor, segmentasi lanjutan, dan pengenalan objek berada di buku berikutnya.</p>
 <h4>Keterkaitan</h4>
@@ -2217,7 +2217,7 @@
 <h4>Rumus & prosedur</h4>
 <p>1) Gonzalez, R. C., &amp; Woods, R. E. (2018). Digital Image Processing, 4th Ed. Pearson. ISBN 978-0-13-335672-4. 2) Burger, W., &amp; Burge, M. J. (2022). Digital Image Processing: An Algorithmic Introduction, 3rd Ed. Springer. ISBN 978-3-031-05743-4. 3) Szeliski, R. (2022). Computer Vision: Algorithms and Applications, 2nd Ed. Springer. ISBN 978-3-030-34371-2. 4) Otsu, N. (1979). A Threshold Selection Method from Gray-Level Histograms. IEEE TSMC, 9(1), 62-66. DOI 10.1109/TSMC.1979.4310076. 5) Canny, J. (1986). A Computational Approach to Edge Detection. IEEE TPAMI, PAMI-8(6), 679-698. DOI 10.1109/TPAMI.1986.4767851. 6) Zuiderveld, K. (1994). Contrast Limited Adaptive Histogram Equalization. Graphics Gems IV, Academic Press. DOI 10.1016/B978-0-12-336156-1.50061-6. 7) Tomasi, C., &amp; Manduchi, R. (1998). Bilateral Filtering for Gray and Color Images. ICCV 1998, IEEE. DOI 10.1109/ICCV.1998.710815. 8) Wang, Z., Bovik, A. C., Sheikh, H. R., &amp; Simoncelli, E. P. (2004). Image Quality Assessment: From Error Visibility to Structural Similarity. IEEE TIP, 13(4), 600-612.</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk penurunan penuh histogram specification dan DFT 2D, rujuk Gonzalez &amp; Woods (2018). Untuk detail implementasi algoritmik dan struktur data, rujuk Burger &amp; Burge (2022).</p>
+<p>Daftar pustaka ini menghimpun 8 rujukan primer (3 buku teks dan 5 makalah jurnal/konferensi) yang dirujuk merata di 101 subbab. Sebagai contoh, untuk penurunan matematis penuh histogram specification rujuk Bab 3 Gonzalez &amp; Woods (2018), sedangkan untuk detail implementasi NMS rujuk Canny (1986). Latihan: Kelompokkan ke-8 rujukan utama berdasarkan dua kategori: buku teks komprehensif dan makalah algoritma spesifik.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak memasukkan referensi blog informal atau sumber sekunder tanpa tinjauan sejawat; seluruh tahun terbit, edisi, ISBN, dan DOI mengikuti verifikasi bibliografi resmi.</p>
 <h4>Keterkaitan</h4>
