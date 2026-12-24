@@ -1,1395 +1,1509 @@
 <h1>Angin yang Berputar: Aerodinamika Bilah dan PLTB</h1>
 
-<p><strong>Identitas Buku:</strong> Bidang 02. TEKNIK MESIN | Cabang 03. Konversi Energi dan Termofluida | Rumpun Pembangkit Daya Termal dan Mesin Energi Terbarukan | Nomor Berkas: Blueprint Buku 29.md (No. 190 pada Tracker Bidang 02).</p>
-
-<p><strong>Ringkasan &amp; Posisi Kurikulum:</strong> Blueprint ini menyajikan cetak biru buku teknik mesin tingkat sarjana dan praktisi mengenai pembangkit listrik tenaga bayu (PLTB): sumber energi angin dan statistik Weibull/Rayleigh, geseran angin dan pengukuran sumber daya, teori momentum satu dimensi dan Hukum Betz, rotasi aliran ekor (<em>wake rotation</em>), aerodinamika dua dimensi <em>airfoil</em>, metode <em>Blade Element Momentum</em> (BEM) klasik beserta koreksi Prandtl dan Glauert, perancangan geometri bilah (<em>chord</em> dan puntir), efek tiga dimensi dan aliran tak tunak, klasifikasi HAWT/VAWT, struktur dan material komposit bilah, komponen <em>drivetrain</em>/<em>gearbox</em>/<em>nacelle</em>/<em>yaw</em>/<em>pitch</em>, sistem kendali daya, menara dan fondasi menurut IEC 61400-1:2019, pengujian kinerja daya menurut IEC 61400-12-1:2022, efek <em>wake</em> dan <em>micrositing</em>, perhitungan AEP dan LCOE, studi kasus PLTB Sidrap dan PLTB Tolo 1 Jeneponto, serta dampak lingkungan, emisi kebisingan (IEC 61400-11), keselamatan kerja, dan dekomisioning.</p>
-
-<p><strong>Batas Cakupan:</strong> Fokus utama berada pada prinsip konversi energi mekanis-aerodinamis dan perancangan mesin PLTB skala utilitas darat (<em>onshore</em>). Buku ini <strong>TIDAK</strong> membahas aerodinamika sayap pesawat penuh, <strong>TIDAK</strong> membahas perancangan detail turbin angin kecil/mikro (IEC 61400-2), <strong>TIDAK</strong> membahas perancangan kelistrikan generator, elektronika daya konverter, sistem transmisi, dan proteksi jaringan (cakupan Bidang 04 KELISTRIKAN), serta tidak mengulang pembahasan pembangkit termal dan energi terbarukan lain dalam rumpun yang sama (Buku 25: PLTU, Buku 26: GTCC, Buku 27: Nuklir/PLTN, Buku 28: Geothermal, Buku 30: Surya/PV, Buku 31: Biomassa/Biogas, Buku 32: PLTA, Buku 33: Energi Laut, Buku 34: Penyimpanan Energi Utilitas, Buku 35: Transisi Energi dan Bauran di Indonesia).</p>
-
-<p><strong>Konvensi Satuan &amp; Notasi:</strong> Seluruh besaran memakai satuan SI (m, m/s, kg/m<sup>3</sup>, Pa, N, N&middot;m, W, kW, MW, J, Hz, rad/s, K) kecuali satuan industri lazim seperti rpm, dB(A), dan kWh/MWh untuk keekonomian energi. Koma desimal ditulis mengikuti kaidah Bahasa Indonesia baku.</p>
-
 <h2>Daftar Bab Buku 29</h2>
 
+<p><strong>Batas Cakupan:</strong> Pembangkit listrik tenaga bayu (PLTB): sumber energi angin — sirkulasi atmosfer, gaya Coriolis, kerapatan udara, dan topografi; profil vertikal angin dan intensitas turbulensi; hukum Betz dan teori momentum satu dimensi; klasifikasi turbin (HAWT vs VAWT) dan skala turbin modern; aerodinamika bilah (geometri airfoil, sudut serang, lift-to-drag, stall, dan segitiga kecepatan); metode Blade Element Momentum (BEM) beserta koreksi Prandtl dan Glauert; kurva daya, $C_P(\lambda, \beta)$, dan regulasi operasi; perancangan geometri chord/twist serta struktur komposit bilah; kendali pitch, yaw, torsi, dan keselamatan; beban menara, fondasi, serta standar desain IEC 61400-1:2019; efek wake dan tata letak ladang angin; dampak lingkungan dan akustik ringkas; pengujian kinerja IEC 61400-12-1:2022 dan integrasi jaringan; distribusi Weibull, faktor kapasitas, dan LCOE (NREL 2024); studi kasus PLTB Sidrap (75 MW) dan PLTB Tolo Jeneponto (72 MW); serta tren lepas pantai dan terapung. TIDAK membahas sifat fluida dasar udara penuh (milik Buku 01 Mekanika Fluida), tidak membahas analisis lapisan batas turbulen CFD penuh (milik Buku 09–10 Mekanika Fluida), tidak membahas siklus pembangkit panas bumi/surya/hidro (milik Buku 28, 30, dan 32), tidak membahas penyimpanan energi baterai skala utilitas secara detail (milik Buku 34), dan tidak membahas kebijakan tarif serta bauran energi nasional (milik Buku 35).</p>
+
+<p><strong>Profil buku:</strong> Bidang 02. TEKNIK MESIN | Cabang 03. Konversi Energi dan Termofluida | Rumpun Pembangkit Daya Termal dan Mesin Energi Terbarukan | 20 bab, 107 subbab | Standar satuan SI, IEC 61400-1:2019, dan IEC 61400-12-1:2022.</p>
+
 <details>
-<summary><h2>Bab 1: Sumber Energi Angin dan Karakteristik Atmosfer</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan asal-usul sirkulasi angin global dan lokal, konsep energi kinetik aliran udara, pengaruh rapat udara terhadap potensi daya, serta sifat turbulensi dan kekhasan sumber daya angin sebagai input utama bagi PLTB.</p>
+<summary><h2>Bab 1: Sumber Energi Angin dan Sirkulasi Atmosfer</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka ini memetakan asal-usul fisik angin dari pemanasan surya tak merata, gaya Coriolis, dan sifat aliran udara di dekat permukaan bumi sebagai bahan baku PLTB.</p>
   <details>
-  <summary><h3>A. Sirkulasi Atmosfer Global dan Sistem Angin Lokal</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mekanisme terbentuknya angin dari gradien pemanasan surya dan rotasi Bumi.</p>
+  <summary><h3>A. Pemanasan surya diferensial dan gradien tekanan atmosfer</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana radiasi matahari membangkitkan beda tekanan horizontal yang mendorong massa udara bergerak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan bagaimana gradien tekanan, gaya Coriolis, dan efek topografi membentuk angin skala sinoptik serta angin lokal seperti angin darat-laut dan angin lembah-gunung.</p>
-  <h4>Poin bahasan</h4><p>Radiasi surya diferensial ekuator-kutub; sel Hadley, Ferrel, dan polar; angin geostropik dan efek gaya Coriolis; pengaruh angin monsun Indonesia pada variabilitas musiman PLTB.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan angin geostropik $v_g$ (m/s), gradien tekanan $\partial p / \partial n$ (Pa/m), rapat udara $\rho$ (kg/m$^3$), parameter Coriolis $f = 2\Omega_B \sin\phi$ (s$^{-1}$), dengan kecepatan sudut Bumi $\Omega_B = 7{,}292\times 10^{-5}$ rad/s dan lintang $\phi$ (derajat).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Keseimbangan geostropik: $v_g = \frac{1}{\rho f}\left|\frac{\partial p}{\partial n}\right|$. Prosedur kualifikasi lokasi: (1) identifikasi rezim angin makro (monsun barat/timur di Nusantara); (2) petakan penghalang orografis; (3) periksa efek percepatan saluran (*speed-up*) di celah bukit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada lintang $-4^\circ$ (Sulawesi Selatan), $f = 2(7{,}292\times 10^{-5})\sin(4^\circ) = 1{,}02\times 10^{-5}$ s$^{-1}$; gaya Coriolis lemah sehingga efek gesekan permukaan dan topografi mendominasi. Latihan: bandingkan besar $f$ di lintang $-4^\circ$ dengan lintang $55^\circ$ (Denmark).</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan Navier-Stokes atmosfer penuh atau model cuaca numerik WRF; rincian meteorologi lanjut dirujuk ke literatur atmosfer.</p>
-  <h4>Keterkaitan</h4><p>Menjadi prasyarat bagi Bab 2 (statistik angin) dan Bab 18 (PLTB Sidrap & Jeneponto); merujuk Manwell et al. (2024) Bab 2 dan Burton et al. (2021) Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap angin ekuator bersifat geostropik murni seperti di lintang menengah padahal gaya Coriolis mendekati nol di sekitar khatulistiwa.</p>
+  <h4>Tujuan</h4><p>Mampu menghubungkan ketimpangan kalor lintang dan laut–darat dengan kecepatan angin skala lokal maupun regional.</p>
+  <h4>Poin bahasan</h4><p>Konveksi skala planet (sel Hadley, Ferrel, Polar), gradien tekanan horizontal, serta siklus angin laut–darat harian di pesisir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya gradien tekanan per satuan massa: $a_p = -\frac{1}{\rho}\nabla p$, dengan $\rho$ rapat massa udara ($\text{kg/m}^3$) dan $p$ tekanan (Pa).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi gradien suhu permukaan, periksa apakah pola angin didominasi sirkulasi sinoptik atau termal lokal, lalu petakan arah dominannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: beda tekanan $400\ \text{Pa}$ pada jarak $100\ \text{km}$ di udara $\rho = 1{,}225\ \text{kg/m}^3$ memberi percepatan gradien $3{,}27 \times 10^{-3}\ \text{m/s}^2$. Latihan: jelaskan mengapa angin laut paling kuat siang menjelang sore di pesisir Sulawesi Selatan. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan klimatologi atmosfer global ataupun simulasi cuaca numerik WRF.</p>
+  <h4>Keterkaitan</h4><p>Menjadi fondasi sebelum membahas profil vertikal angin pada Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira angin selalu bertiup tegak lurus dari suhu panas ke dingin tanpa memperhitungkan rotasi bumi.</p>
   </details>
   <details>
-  <summary><h3>B. Fluks Energi Kinetik dan Rapat Daya Angin</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan hubungan kubik antara kecepatan angin dan daya yang tersedia per satuan luas sapuan.</p>
+  <summary><h3>B. Gaya Coriolis dan angin geostrofik di atmosfer bebas</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan peran rotasi bumi dalam membelokkan aliran udara skala besar di atas lapisan batas atmosfer.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung daya kinetik dan rapat daya angin serta memahami sensitivitas tinggi produksi daya terhadap perubahan kecil kecepatan angin.</p>
-  <h4>Poin bahasan</h4><p>Energi kinetik aliran massa udara; laju aliran massa $\dot{m} = \rho A v$; rapat daya angin (*wind power density*, WPD); alasan pemilihan lokasi dengan kecepatan rata-rata sedikit lebih tinggi menghasilkan lonjakan daya besar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya angin bebas $P_0$ (W), luas penampang $A$ (m$^2$), kecepatan angin tak terganggu $v$ (m/s), rapat udara $\rho$ (kg/m$^3$), rapat daya angin $WPD = P_0 / A$ (W/m$^2$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$P_0 = \frac{1}{2}\dot{m}v^2 = \frac{1}{2}\rho A v^3$, sehingga $WPD = \frac{1}{2}\rho v^3$. Karena ketergantungan kubik, rasio daya $P_2/P_1 = (v_2/v_1)^3$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\rho = 1{,}225$ kg/m$^3$, $v = 8{,}0$ m/s menghasilkan $WPD = 313{,}6$ W/m$^2$, sedangkan $v = 10{,}0$ m/s menghasilkan $612{,}5$ W/m$^2$ (kenaikan 25% kecepatan menaikkan daya 95,3%). Latihan: hitung rasio $WPD$ bila kecepatan naik dari 6,0 m/s menjadi 7,2 m/s.</p>
-  <h4>Batas Cakupan</h4><p>Daya $P_0$ adalah daya aliran bebas, bukan daya mekanis atau listrik yang dapat diekstraksi (batas Betz dibahas pada Bab 4).</p>
-  <h4>Keterkaitan</h4><p>Prasyarat langsung bagi Bab 4 (Hukum Betz) dan Bab 17 (AEP); merujuk Manwell et al. (2024) Bab 2 dan IEC 61400-1:2019.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung rapat daya rata-rata dari kubik kecepatan rata-rata $\bar{v}^3$ alih-alih rata-rata dari kubik kecepatan $\overline{v^3}$.</p>
+  <h4>Tujuan</h4><p>Mampu menghitung parameter Coriolis pada lintang geografis tertentu dan membedakan arah belokan belahan bumi utara–selatan.</p>
+  <h4>Poin bahasan</h4><p>Parameter Coriolis $f = 2\Omega\sin\phi$, keseimbangan geostrofik, serta peredaman efek Coriolis dekat khatulistiwa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan sudut bumi $\Omega = 7{,}292 \times 10^{-5}\ \text{rad/s}$; lintang $\phi$ (derajat); angin geostrofik $U_g = \frac{1}{\rho f}\frac{\partial p}{\partial n}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $f$ sesuai lintang lokasi tapak, bandingkan besar gaya Coriolis terhadap gesekan permukaan, lalu tentukan tinggi lapisan gesek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada lintang $4^\circ\ \text{LS}$ (sekitar Sulawesi Selatan), $|f| = 1{,}02 \times 10^{-5}\ \text{s}^{-1}$, hampir sepersepuluh nilai di Eropa ($\phi = 50^\circ$, $f = 1{,}12 \times 10^{-4}\ \text{s}^{-1}$). Latihan: hitung $f$ untuk lintang $10^\circ\ \text{LU}$. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Gelombang Rossby dan sistem siklon tropis ekstrem tidak dimodelkan secara dinamis di buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan mengapa karakteristik angin tropis berbeda dari lintang menengah saat analisis tapak Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan tanda dan besar kecil $\sin\phi$ di wilayah khatulistiwa sehingga rumus geostrofik memberikan kecepatan tak realistis.</p>
   </details>
   <details>
-  <summary><h3>C. Pengaruh Ketinggian, Tekanan, dan Temperatur terhadap Rapat Udara</h3></summary>
-  <p><strong>Catatan:</strong> Mengkoreksi rapat udara standar permukaan laut terhadap kondisi iklim tropis dan elevasi lokasi.</p>
+  <summary><h3>C. Kepadatan udara dan koreksi ketinggian serta suhu tapak</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung pengaruh elevasi lokasi dan suhu lingkungan terhadap energi kinetik aliran angin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan rapat udara aktual berdasarkan tekanan barometrik dan temperatur ambien serta mengevaluasi koreksi daya turbin.</p>
-  <h4>Poin bahasan</h4><p>Kondisi standar ISA ($15\ ^\circ\text{C}$, $101{,}325$ kPa, $\rho_0 = 1{,}225$ kg/m$^3$); penurunan rapat udara di iklim tropis lembap dan dataran tinggi; normalisasi daya terhadap rapat udara.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tekanan absolut $p$ (Pa), temperatur absolut $T$ (K), konstanta gas spesifik udara kering $R_s = 287{,}058$ J/(kg$\cdot$K), kelembapan relatif $RH$ (persen).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Persamaan gas ideal udara kering: $\rho = \frac{p}{R_s T}$. Normalisasi kecepatan angin ekuivalen untuk perbandingan kurva daya: $v_n = v \left(\frac{\rho}{\rho_0}\right)^{1/3}$ sesuai IEC 61400-12-1:2022.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: di lokasi tropis pesisir dengan $p = 101\,325$ Pa dan $T = 30\ ^\circ\text{C} = 303{,}15$ K, $\rho = 1{,}164$ kg/m$^3$, turun sekitar 5,0% dibanding kondisi standar ISA. Latihan: hitung $\rho$ pada elevasi 1.000 m dpl dengan $p = 89{,}88$ kPa dan $T = 22\ ^\circ\text{C}$.</p>
-  <h4>Batas Cakupan</h4><p>Koreksi tekanan uap air jenuh Antoine lengkap dibahas singkat sebagai catatan lanjutan; fokus utama adalah udara kering untuk desain awal mekanikal.</p>
-  <h4>Keterkaitan</h4><p>Digunakan kembali pada Bab 15 (IEC 61400-12-1:2022) dan Bab 18 (PLTB Sulawesi Selatan); merujuk Manwell et al. (2024) Bab 2 dan IEC 61400-12-1:2022.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan $\rho = 1{,}225$ kg/m$^3$ secara membabi buta pada studi kelayakan lokasi tropis bersuhu $30\text{–}35\ ^\circ\text{C}$ atau perbukitan tinggi.</p>
+  <h4>Tujuan</h4><p>Mampu mengoreksi nilai rapat massa udara dari kondisi standar permukaan laut menuju elevasi dan suhu tapak aktual.</p>
+  <h4>Poin bahasan</h4><p>Hukum gas ideal udara kering, koreksi kelembapan udara tropis, serta dampak langsung penurunan $\rho$ terhadap daya keluaran turbin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rapat massa udara kering $\rho = \frac{p}{R_d T}$ dengan $R_d = 287{,}05\ \text{J/(kg}\cdot\text{K)}$, standar permukaan laut $\rho_0 = 1{,}225\ \text{kg/m}^3$ pada $15^\circ\text{C}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur tekanan absolut $p$ (atau estimasi barometrik terhadap elevasi) dan suhu $T$ dalam Kelvin, lalu evaluasi $\rho$ untuk perhitungan kerapatan daya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tapak perbukitan pada $p = 94\ \text{kPa}$ dan $T = 30^\circ\text{C}$ ($303{,}15\ \text{K}$) memiliki $\rho = 1{,}080\ \text{kg/m}^3$, turun $11{,}8\%$ dari $\rho_0$. Latihan: hitung $\rho$ pada $T = 25^\circ\text{C}$ dan $p = 101{,}3\ \text{kPa}$. (Sumber: [S-5] IEC 61400-12-1:2022).</p>
+  <h4>Batas Cakupan</h4><p>Sifat viskositas dan termofisika udara lengkap telah dibahas di Buku 01 (Mekanika Fluida).</p>
+  <h4>Keterkaitan</h4><p>Input langsung bagi rumus daya angin Bab 3A dan normalisasi kurva daya IEC 61400-12-1 pada Bab 16C.</p>
+  <h4>Kesalahan umum</h4><p>Memakai angka konstan $1{,}225\ \text{kg/m}^3$ di lokasi dataran tinggi panas sehingga prediksi produksi listrik terlalu optimistis sekitar $10\text{–}15\%$.</p>
   </details>
   <details>
-  <summary><h3>D. Variabilitas Temporal dan Intensitas Turbulensi</h3></summary>
-  <p><strong>Catatan:</strong> Mengkarakterisasi fluktuasi angin jangka pendek (detik hingga jam) serta dampaknya pada beban kelelahan.</p>
+  <summary><h3>D. Lapisan batas atmosfer, gesekan permukaan, dan topografi lokal</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bagaimana kekasaran tanah, pepohonan, dan bukit memperlambat angin dekat tanah serta meningkatkan turbulensi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung intensitas turbulensi dari data anemometer 10 menit dan menafsirkan implikasinya terhadap klasifikasi kelas turbin IEC.</p>
-  <h4>Poin bahasan</h4><p>Spektrum van der Hoven (mikro, sinoptik, musiman); fluktuasi turbulensi longitudinal, lateral, dan vertikal; definisi intensitas turbulensi $TI$ dan hubungannya dengan beban *fatigue* bilah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan angin sesaat $v(t)$ (m/s), rata-rata 10 menit $\bar{v}$ (m/s), simpangan baku $\sigma_v$ (m/s), intensitas turbulensi $TI = \sigma_v / \bar{v}$ (tak berdimensi atau %).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dekomposisi Reynolds: $v(t) = \bar{v} + v'(t)$, $\sigma_v = \sqrt{\frac{1}{N-1}\sum_{i=1}^N (v_i - \bar{v})^2}$, dan $TI = \frac{\sigma_v}{\bar{v}}$. Pada IEC 61400-1:2019 kelas referensi A, B, C memiliki $I_{\text{ref}}$ berturut-turut 0,16; 0,14; dan 0,12.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: data 10 menit menunjukkan $\bar{v} = 10{,}0$ m/s dan $\sigma_v = 1{,}4$ m/s sehingga $TI = 0{,}14$ (14%). Latihan: klasifikasikan apakah $TI = 0{,}19$ pada $\bar{v} = 15$ m/s masih berada di bawah batas kelas A menurut NTM IEC 61400-1:2019.</p>
-  <h4>Batas Cakupan</h4><p>Analisis deret waktu Fourier/PSD Kaimal dan Mann lengkap tidak diturunkan di sini; penerapannya diringkas pada Bab 14 (IEC 61400-1:2019).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 1 ke Bab 3 (pengukuran menara met mast) dan Bab 14 (kelas turbin IEC); merujuk Burton et al. (2021) Bab 2 dan IEC 61400-1:2019.</p>
-  <h4>Kesalahan umum</h4><p>Menggabungkan rata-rata jam-an untuk menghitung $\sigma_v$ padahal standar IEC menetapkan jendela statistik 10 menit.</p>
+  <h4>Tujuan</h4><p>Mampu mengaitkan panjang kekasaran $z_0$ dengan jenis tutupan lahan di sekitar rencana lokasi turbin.</p>
+  <h4>Poin bahasan</h4><p>Definisi kelas kekasaran (laut tenang, padang rumput, semak, hutan, perkotaan), efek percepatan puncak bukit (*speed-up*), dan zona teduh (*wake* penghalang).</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang kekasaran aerodinamik $z_0$ (m): air terbuka $\approx 0{,}0002\ \text{m}$, rumput pendek $\approx 0{,}03\ \text{m}$, hutan/permukiman $\approx 0{,}5\text{–}1{,}0\ \text{m}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Survei radius $1\text{–}3\ \text{km}$ di sekeliling tapak menurut sektor arah angin, klasifikasikan $z_0$ tiap sektor, lalu catat penghalang lokal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: perbukitan halus tanpa pepohonan di jalur angin dominan dapat mempercepat kecepatan puncak bukit hingga $10\text{–}20\%$ dibanding dataran depan, tetapi lereng curam $> 15^\circ$ memicu separasi aliran. Latihan: taksir $z_0$ untuk area sawah datar di pesisir. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan CFD lanskap kompleks (seperti WAsP/OpenFOAM) hanya disinggung sebagai alat lanjut di Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat bagi hukum profil vertikal logaritmik dan pangkat di Bab 2A.</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan turbin di balik bukit curam atau barisan pohon tinggi tanpa memeriksa zona resirkulasi dan lonjakan turbulensi.</p>
   </details>
   <details>
-  <summary><h3>E. Kekhasan Sumber Daya Angin untuk Integrasi Sistem Pembangkit</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum karakter intermitensi, ketidakpastian prakiraan, dan implikasi terhadap keekonomian PLTB.</p>
+  <summary><h3>E. Peta klasifikasi kekhasan energi angin untuk pembangkitan listrik</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kelebihan dan tantangan variabilitas angin terhadap sumber pembangkit termal konvensional.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan karakteristik sumber daya angin dengan pembangkit termal dan energi terbarukan lain dalam rumpun yang sama.</p>
-  <h4>Poin bahasan</h4><p>Sifat tak dapat di-dispatch (*variable renewable energy*); variabilitas diurnal dan musiman; perlunya faktor kapasitas realistis dan cadangan putar sistem; batas perbandingan dengan surya dan PLTA.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor kapasitas $CF$ (%), daya terpasang $P_r$ (MW), energi tahunan $E_{\text{tahun}}$ (MWh/tahun).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi awal potensi: (1) uji kecukupan kecepatan angin rata-rata (>6 m/s untuk proyek komersial modern); (2) nilai stabilitas musiman; (3) periksa aksesibilitas logistik bilah dan kedekatan gardu induk.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kecepatan rata-rata tahunan rendah (4,0 m/s), $WPD$ kurang dari seperempat lokasi berkecepatan 6,5 m/s sehingga turbin skala utilitas tidak layak secara tekno-ekonomi. Latihan: jelaskan tiga perbedaan operasional utama antara PLTB dan PLTU bagi operator sistem.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas manajemen jaringan listrik, inverter *grid-forming*, atau penyimpanan BESS secara mendalam (dirujuk ke Buku 34 dan Bidang 04 KELISTRIKAN).</p>
-  <h4>Keterkaitan</h4><p>Memberi kerangka awal bagi Bab 17 (LCOE & CF) dan Bab 18 (studi kasus Indonesia); merujuk Manwell et al. (2024) Bab 1–2.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap PLTB dapat menggantikan beban dasar secara tunggal tanpa analisis variabilitas dan cadangan sistem.</p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan hubungan sifat kubik daya angin dengan kebutuhan tinggi menara dan strategi operasi jaringan.</p>
+  <h4>Poin bahasan</h4><p>Intermitensi skala detik hingga musiman, kerapatan daya volumetrik rendah dibanding air/uap, dan pentingnya pemilihan lokasi berangin konsisten.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kerapatan daya angin $\frac{P}{A} = \frac{1}{2}\rho U^3$ ($\text{W/m}^2$); fluktuasi kecepatan $\Delta U$ teramplifikasi tiga kali lipat pada daya ($\Delta P/P \approx 3\Delta U/U$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi potensi angin rata-rata tahunan sekaligus simpangan bakunya sebelum memutuskan kelayakan desain mekanis maupun ekonomi PLTB.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kenaikan kecepatan angin rata-rata dari $6\ \text{m/s}$ ke $7\ \text{m/s}$ ($+16{,}7\%$) menaikkan kerapatan daya dari $132{,}3$ ke $210{,}1\ \text{W/m}^2$ ($+58{,}8\%$). Latihan: hitung rasio daya angin antara $8\ \text{m/s}$ dan $5\ \text{m/s}$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan bauran energi nasional dan kebijakan tarif EBT berada di Buku 35.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan konteks sumber energi dengan arsitektur turbin angin pada Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menilai kelayakan tapak hanya dari kecepatan angin sesaat saat survei siang hari tanpa data pengukuran satu tahun penuh.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Statistik Kecepatan Angin: Distribusi Weibull dan Rayleigh</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pengolahan histogram kecepatan angin lapangan menjadi model probabilistik kontinu untuk menaksir energi tahunan secara analitik dan akurat.</p>
+<summary><h2>Bab 2: Profil Vertikal Angin, Geseran, dan Turbulensi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara mengekstrapolasi kecepatan angin dari tiang ukur ke tinggi hub serta mengukur intensitas turbulensi sebagai beban fatik bilah.</p>
   <details>
-  <summary><h3>A. Metode Bin dan Histogram Kecepatan Angin 10 Menit</h3></summary>
-  <p><strong>Catatan:</strong> Mengelompokkan data mentah anemometer ke dalam kelas kecepatan diskrit sesuai praktik industri.</p>
+  <summary><h3>A. Hukum pangkat (Hellmann) untuk ekstrapolasi tinggi hub</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi data kecepatan angin tiang anemometer ke elevasi poros rotor turbin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun tabel distribusi frekuensi kecepatan angin dengan lebar bin standar dan menghitung energi diskrit awal.</p>
-  <h4>Poin bahasan</h4><p>Data deret waktu 10 menit minimal 1 tahun; pembersihan data (*filtering* anomali dan es/sensor macet); lebar bin standar 0,5 m/s atau 1,0 m/s; probabilitas empiris setiap bin.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jumlah data dalam bin ke-$j$ adalah $n_j$, total data valid $N$, lebar bin $\Delta v$ (m/s), kecepatan pusat bin $v_j$ (m/s), frekuensi relatif $f_j = n_j / N$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$\sum_j f_j = 1$, kecepatan rata-rata $\bar{v} = \sum_j f_j v_j$, dan rapat daya empiris $\overline{WPD} = \frac{1}{2}\rho \sum_j f_j v_j^3$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika 20% waktu berada di $v_j = 6$ m/s, 50% di 8 m/s, dan 30% di 10 m/s ($\rho = 1{,}225$ kg/m$^3$), maka $\bar{v} = 8{,}2$ m/s dan $\overline{WPD} = 0{,}6125(0{,}2\cdot 216 + 0{,}5\cdot 512 + 0{,}3\cdot 1000) = 367{,}0$ W/m$^2$. Latihan: hitung $\overline{WPD}$ dari data histogram 5 bin yang diberikan dosen.</p>
-  <h4>Batas Cakupan</h4><p>Koreksi ketidakpastian instrumentasi di luar penyaringan data dasar dibahas pada Bab 15 (IEC 61400-12-1:2022).</p>
-  <h4>Keterkaitan</h4><p>Prasyarat bagi Bab 2B (Weibull) dan Bab 17 (AEP); merujuk Manwell et al. (2024) Bab 2 dan IEC 61400-12-1:2022.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan data hilang (*NaN* atau nilai -999 dari logger) sebagai angka nol sehingga menurunkan kecepatan rata-rata semu.</p>
+  <h4>Tujuan</h4><p>Mampu menghitung kecepatan angin di tinggi hub $z_h$ memakai eksponen geseran $\alpha$.</p>
+  <h4>Poin bahasan</h4><p>Persamaan empiris hukum pangkat, nilai lazim $\alpha$ menurut kestabilan atmosfer dan kekasaran, serta batas keakuratannya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus hukum pangkat: $U(z) = U(z_{\text{ref}})\left(\frac{z}{z_{\text{ref}}}\right)^\alpha$, dengan $\alpha \approx 0{,}14$ (1/7) untuk dataran terbuka netral.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan data $U(z_{\text{ref}})$ berasal dari kondisi rata-rata 10 menit; estimasi $\alpha$ lokal dari dua ketinggian sensor bila tersedia.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $U(50\ \text{m}) = 7{,}25\ \text{m/s}$ dan $\alpha = 0{,}14$ (acuan NREL darat), maka pada $z_h = 80\ \text{m}$ diperoleh $U = 7{,}25(80/50)^{0,14} = 7{,}74\ \text{m/s}$. Latihan: hitung $U(100\ \text{m})$ bila $\alpha = 0{,}20$. (Sumber: [S-6] NREL, 2024).</p>
+  <h4>Batas Cakupan</h4><p>Tidak berlaku di dalam zona resirkulasi tepat di balik tebing atau bangunan tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menjadi input langsung saat menentukan distribusi Weibull di tinggi hub pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan nilai baku $\alpha = 0{,}14$ di hutan lebat atau kondisi malam stabil yang sebenarnya bisa memiliki $\alpha > 0{,}30$.</p>
   </details>
   <details>
-  <summary><h3>B. Distribusi Weibull Dua Parameter ($k$ dan $c$)</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan fungsi kepadatan peluang dan peluang kumulatif Weibull untuk memodelkan rezim angin darat dan lepas pantai.</p>
+  <summary><h3>B. Profil logaritmik dan panjang kekasaran permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan profil angin atmosfer netral dari teori lapisan permukaan Prandtl.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung peluang angin berada dalam rentang kecepatan operasi turbin menggunakan distribusi Weibull.</p>
-  <h4>Poin bahasan</h4><p>Parameter bentuk $k$ (tak berdimensi, tipikal 1,5–3,0) dan parameter skala $c$ (m/s); fungsi kepadatan peluang (PDF) dan kumulatif (CDF); interpretasi fisis nilai $k$ kecil vs besar.</p>
-  <h4>Definisi &amp; notasi</h4><p>PDF Weibull $f(v)$ (s/m), CDF Weibull $F(v)$ (tak berdimensi), fungsi gamma $\Gamma(\cdot)$, parameter bentuk $k$, parameter skala $c$ (m/s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$f(v) = \frac{k}{c}\left(\frac{v}{c}\right)^{k-1}\exp\left[-\left(\frac{v}{c}\right)^k\right]$, $F(v) = 1 - \exp\left[-\left(\frac{v}{c}\right)^k\right]$, dan $\bar{v} = c\,\Gamma\left(1 + \frac{1}{k}\right)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $k = 2{,}0$ dan $c = 8{,}0$ m/s, $\bar{v} = 8{,}0\,\Gamma(1{,}5) = 7{,}09$ m/s, serta peluang angin melebihi 10,0 m/s adalah $1 - F(10) = \exp[-(10/8)^2] = 0{,}2096$ (20,96%). Latihan: hitung peluang angin berada di antara $v_{\text{in}} = 3$ m/s dan $v_{\text{out}} = 25$ m/s untuk $k=2{,}2$ dan $c=7{,}5$ m/s.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup distribusi campuran bimoda untuk lokasi dengan dua rezim monsun sangat kontras.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat bagi Bab 2C (estimasi parameter) dan Bab 17 (AEP Weibull); merujuk Manwell et al. (2024) Bab 2 dan Burton et al. (2021) Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Menukar arti parameter $k$ dan $c$ atau memakai $c$ langsung sebagai kecepatan angin rata-rata tahunan.</p>
+  <h4>Tujuan</h4><p>Mampu membandingkan hasil profil logaritmik terhadap hukum pangkat pada variasi kekasaran.</p>
+  <h4>Poin bahasan</h4><p>Konstanta von Kármán $\kappa = 0{,}4$, kecepatan gesek $u_*$, profil logaritmik netral, dan pergeseran bidang nol (*zero-plane displacement*).</p>
+  <h4>Definisi &amp; notasi</h4><p>Profil logaritmik: $U(z) = \frac{u_*}{\kappa}\ln\left(\frac{z}{z_0}\right)$, sehingga $\frac{U(z_2)}{U(z_1)} = \frac{\ln(z_2/z_0)}{\ln(z_1/z_0)}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan $z_0$ dari peta tutupan lahan atau regresi dua tinggi pengukuran, lalu cek apakah kestabilan termal mendekati netral.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $z_0 = 0{,}03\ \text{m}$ dan $U(50\ \text{m}) = 7{,}0\ \text{m/s}$, kecepatan pada $z = 80\ \text{m}$ adalah $7{,}0 \times \ln(80/0{,}03)/\ln(50/0{,}03) = 7{,}44\ \text{m/s}$. Latihan: ulangi bila $z_0 = 0{,}5\ \text{m}$. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi stabilitas Monin–Obukhov lanjutan tidak diturunkan lengkap di buku dasar ini.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman mengapa menara tinggi menaikkan produksi energi lebih besar di darat dibanding di lepas pantai.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan rumus logaritmik ketika $z \le z_0$ atau di atas permukaan kanopi hutan tanpa menggeser titik acuan ketinggian.</p>
   </details>
   <details>
-  <summary><h3>C. Distribusi Rayleigh dan Faktor Pola Energi (*Energy Pattern Factor*)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan kasus khusus Weibull ($k=2$) sebagai pendekatan cepat pada tahap pra-kelayakan.</p>
+  <summary><h3>C. Intensitas turbulensi (TI) dan kelas turbulensi IEC 61400-1</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur tingkat kekasaran fluktuasi kecepatan angin dalam jendela waktu 10 menit.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan distribusi Rayleigh dan faktor pola energi $k_e$ untuk menilai deviasi potensi daya dari kubik kecepatan rata-rata.</p>
-  <h4>Poin bahasan</h4><p>Sederhananya model Rayleigh 1 parameter; hubungan antara $\overline{v^3}$ dan $\bar{v}^3$; tabel koreksi *Energy Pattern Factor* $k_e$ untuk berbagai nilai $k$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor pola energi $k_e = \frac{\overline{v^3}}{\bar{v}^3}$ (tak berdimensi); untuk Rayleigh ($k=2$), $k_e = \frac{6}{\pi} \approx 1{,}91$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>PDF Rayleigh: $f_R(v) = \frac{\pi}{2}\frac{v}{\bar{v}^2}\exp\left[-\frac{\pi}{4}\left(\frac{v}{\bar{v}}\right)^2\right]$. Rapat daya rata-rata Rayleigh: $\overline{WPD}_R = \frac{1}{2}\rho k_e \bar{v}^3 = \frac{3}{\pi}\rho \bar{v}^3$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\bar{v} = 7{,}0$ m/s dan $\rho = 1{,}225$ kg/m$^3$, $\overline{WPD}_R = (3/\pi)(1{,}225)(343) = 401{,}2$ W/m$^2$, hampir dua kali lipat dari $\frac{1}{2}\rho \bar{v}^3 = 210{,}1$ W/m$^2$. Latihan: hitung $k_e$ untuk Weibull dengan $k = 1{,}5$ dan $k = 3{,}0$.</p>
-  <h4>Batas Cakupan</h4><p>Pendekatan Rayleigh kurang akurat untuk situs pegunungan atau pesisir dengan angin sangat konstan ($k > 2{,}5$).</p>
-  <h4>Keterkaitan</h4><p>Memperkuat pemahaman Bab 2B sebelum masuk ke metode estimasi parameter Bab 2D; merujuk Manwell et al. (2024) Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan faktor $k_e$ pada estimasi awal sehingga potensi energi lokasi terhitung kurang dari setengah nilai sebenarnya.</p>
+  <h4>Tujuan</h4><p>Mampu menghitung TI dan memetakan kelas turbulensi IEC (A+, A, B, C) untuk pemilihan turbin.</p>
+  <h4>Poin bahasan</h4><p>Rata-rata $\bar{U}$, simpangan baku $\sigma_U$, referensi $I_{\text{ref}}$ pada $15\ \text{m/s}$, serta dampak turbulensi terhadap beban fatik bilah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Intensitas turbulensi: $TI = \frac{\sigma_U}{\bar{U}}$; kelas IEC 61400-1:2019 menetapkan $I_{\text{ref}}$ sebesar $0{,}18$ (A+), $0{,}16$ (A), $0{,}14$ (B), dan $0{,}12$ (C).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kelompokkan data 10 menit ke dalam *bin* kecepatan angin selebar $1\ \text{m/s}$, hitung persentil ke-90 dari $TI$ pada $15\ \text{m/s}$, lalu bandingkan dengan $I_{\text{ref}}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kecepatan rata-rata $\bar{U} = 10\ \text{m/s}$ dan simpangan baku $\sigma_U = 1{,}4\ \text{m/s}$, nilai $TI = 14\%$. Di lokasi perbukitan kompleks, $TI$ dapat naik di atas $16\%$ dan menuntut kelas turbin A. Latihan: hitung $TI$ bila $\sigma_U = 1{,}8\ \text{m/s}$ pada $15\ \text{m/s}$. (Sumber: [S-4] IEC 61400-1:2019).</p>
+  <h4>Batas Cakupan</h4><p>Desain ketahanan fatik detail balok komposit bilah dibahas pada rumpun Kekuatan Struktur dan Material.</p>
+  <h4>Keterkaitan</h4><p>Menentukan kelas desain turbin IEC pada Bab 13 dan pemilihan lokasi Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung $TI$ dari rata-rata harian atau bulanan alih-alih jendela baku 10 menit menurut IEC.</p>
   </details>
   <details>
-  <summary><h3>D. Estimasi Parameter Weibull dari Data Lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan empat metode standar untuk mencocokkan $k$ dan $c$ terhadap data pengukuran.</p>
+  <summary><h3>D. Geseran arah angin (wind veer) dan kecepatan angin ekuivalen rotor</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan variasi kecepatan dan arah angin di sepanjang sapuan vertikal diameter rotor modern yang lebar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan parameter $(k, c)$ menggunakan metode empiris Justus, metode momen, dan *Maximum Likelihood Estimation* (MLE).</p>
-  <h4>Poin bahasan</h4><p>Kelebihan dan kelemahan metode grafis, empiris Justus, momen, dan MLE; uji kecocokan (*goodness-of-fit*) menggunakan $R^2$ atau galat RMS terhadap rapat daya aktual.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rata-rata sampel $\bar{v}$, simpangan baku sampel $\sigma_v$, fungsi gamma $\Gamma(\cdot)$, koefisien determinasi $R^2$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pendekatan empiris Justus (1978): $k = \left(\frac{\sigma_v}{\bar{v}}\right)^{-1{,}086}$ (valid $1 \le k \le 10$) dan $c = \frac{\bar{v}}{\Gamma(1 + 1/k)}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika data 1 tahun menghasilkan $\bar{v} = 7{,}2$ m/s dan $\sigma_v = 3{,}6$ m/s, maka $k = (0{,}5)^{-1{,}086} = 2{,}12$ dan $c = 7{,}2 / \Gamma(1{,}471) \approx 8{,}13$ m/s. Latihan: bandingkan hasil Justus dengan iterasi numerik MLE pada dataset 200 sampel.</p>
-  <h4>Batas Cakupan</h4><p>Metode MLE pada data berkecepatan nol memerlukan penyaringan/penanganan khusus ($v_i > 0$).</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan parameter $(k, c)$ bagi Bab 17 (AEP dan CF) dan Bab 18 (Sidrap/Jeneponto); merujuk Manwell et al. (2024) Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Menilai kecocokan Weibull hanya dari kecocokan puncak histogram tanpa mengecek akurasi ekor kecepatan tinggi yang membawa energi terbesar.</p>
+  <h4>Tujuan</h4><p>Mampu memahami mengapa pengukuran kecepatan satu titik di hub saja makin kurang akurat pada rotor $> 120\ \text{m}$.</p>
+  <h4>Poin bahasan</h4><p>Geseran kecepatan vertikal (*wind shear*) pada tinggi 20–160 m, perubahan arah terhadap tinggi (*veer*), dan konsep REWS (*Rotor Equivalent Wind Speed*).</p>
+  <h4>Definisi &amp; notasi</h4><p>REWS (IEC 61400-12-1:2022): $U_{\text{eq}} = \left(\sum_i \frac{A_i}{A} U_i^3\right)^{1/3}$ dengan $A_i$ irisan luas segmen horizontal cakram rotor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi cakram rotor menjadi beberapa segmen ketinggian, bobotkan kubus kecepatan tiap segmen menurut fraksi luasnya, lalu tarik akar pangkat tiga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk tiga segmen dengan fraksi luas $0{,}25$, $0{,}50$, dan $0{,}25$ serta kecepatan $7{,}0$, $8{,}0$, dan $8{,}8\ \text{m/s}$, diperoleh $U_{\text{eq}} = 8{,}00\ \text{m/s}$ (dibanding rata-rata linear $7{,}95\ \text{m/s}$). Latihan: hitung $U_{\text{eq}}$ bila segmen atas naik ke $9{,}5\ \text{m/s}$. (Sumber: [S-5] IEC 61400-12-1:2022).</p>
+  <h4>Batas Cakupan</h4><p>Kalibrasi detail sensor LiDAR terapung di lepas pantai (IEC TS 61400-50-4) berada di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan profil vertikal Bab 2A ke standar pengujian kurva daya modern Bab 16C.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan kecepatan antara puncak dan dasar sapuan bilah saat menaksir beban tekuk menara dan poros utama.</p>
   </details>
   <details>
-  <summary><h3>E. Distribusi Kecepatan Ekstrem dan Periode Ulang 50 Tahun</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung kecepatan angin ekstrem yang menjadi acuan beban batas ultimit menara dan bilah.</p>
+  <summary><h3>E. Spektrum turbulensi Kaimal dan von Kármán serta derau angin</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan distribusi energi fluktuasi angin menurut frekuensi sebagai masukan simulasi beban aeroelastik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan kecepatan hembusan (*gust*) 50 tahunan ($V_{e50}$) dan kecepatan referensi ($V_{\text{ref}}$) sesuai IEC 61400-1:2019.</p>
-  <h4>Poin bahasan</h4><p>Distribusi Gumbel nilai ekstrem; perbedaan kecepatan rata-rata 10 menit ekstrem ($V_{50}$) dan hembusan 3 detik ($V_{e50}$); kelas angin tropis/siklon (*class T*) pada IEC 61400-1:2019.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan referensi $V_{\text{ref}}$ (m/s), kecepatan ekstrem periode ulang 50 tahun $V_{e50}$ (m/s), faktor rasio gust $1{,}4$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hubungan standar IEC 61400-1:2019: $V_{e50}(z) = 1{,}4\,V_{\text{ref}}\,(z/z_{\text{hub}})^{0{,}11}$. Kelas I: $V_{\text{ref}}=50$ m/s; Kelas II: $42{,}5$ m/s; Kelas III: $37{,}5$ m/s; Kelas T: $57$ m/s.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk turbin Kelas II ($V_{\text{ref}} = 42{,}5$ m/s) pada ketinggian hub, $V_{e50} = 1{,}4 \times 42{,}5 = 59{,}5$ m/s. Latihan: hitung $V_{e50}$ untuk Kelas I dan Kelas T (siklon tropis).</p>
-  <h4>Batas Cakupan</h4><p>Model angin siklon Monte Carlo khusus tidak dijabarkan; hanya pengenalan kelas T pada edisi ke-4 IEC 61400-1:2019.</p>
-  <h4>Keterkaitan</h4><p>Langsung dipakai pada Bab 14 (persyaratan desain IEC 61400-1:2019); merujuk IEC 61400-1:2019 dan Burton et al. (2021) Bab 2 &amp; 5.</p>
-  <h4>Kesalahan umum</h4><p>Memakai kecepatan angin rata-rata 10 menit sebagai pengganti hembusan 3 detik pada evaluasi keselamatan struktur.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 3: Geseran Angin, Lapisan Batas Atmosfer, dan Pengukuran Sumber Daya</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas variasi kecepatan angin terhadap ketinggian (*wind shear*), pengaruh kekasapan medan, serta metodologi kampanye pengukuran menara met mast dan remote sensing (LiDAR/SoDAR).</p>
-  <details>
-  <summary><h3>A. Hukum Pangkat (*Power Law*) dan Profil Kecepatan Vertikal</h3></summary>
-  <p><strong>Catatan:</strong> Memodelkan kenaikan kecepatan angin dari tinggi anemometer menuju tinggi hub turbin modern.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengekstrapolasi kecepatan angin dari ketinggian pengukuran referensi ke ketinggian hub menggunakan eksponen geseran angin $\alpha$.</p>
-  <h4>Poin bahasan</h4><p>Definisi eksponen geseran $\alpha$; pengaruh stabilitas termal atmosfer siang vs malam; nilai tipikal $\alpha$ untuk laut tenang ($0{,}10$), padang rumput ($0{,}14$), hingga hutan/perkotaan ($0{,}25\text{–}0{,}40$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan pada tinggi $z$ adalah $v(z)$ (m/s), tinggi referensi $z_{\text{ref}}$ (m), eksponen geseran angin $\alpha$ (tak berdimensi).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$v(z) = v(z_{\text{ref}})\left(\frac{z}{z_{\text{ref}}}\right)^\alpha$. Jika tersedia dua tinggi ukur $z_1, z_2$: $\alpha = \frac{\ln[v(z_2)/v(z_1)]}{\ln(z_2/z_1)}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $v(50\text{ m}) = 6{,}5$ m/s dan $\alpha = 0{,}14$, maka $v(80\text{ m}) = 6{,}5(80/50)^{0{,}14} = 6{,}942$ m/s (meningkatkan rapat daya sebesar 21,8%). Latihan: hitung $\alpha$ jika $v(40\text{ m}) = 5{,}8$ m/s dan $v(80\text{ m}) = 6{,}6$ m/s.</p>
-  <h4>Batas Cakupan</h4><p>Hukum pangkat bersifat empiris; pada ketinggian di atas 100 m dengan stratifikasi stabil kuat, model Monin-Obukhov lebih akurat.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat bagi Bab 15 (kecepatan angin ekuivalen rotor) dan Bab 18 (tinggi hub 80 m Sidrap); merujuk Manwell et al. (2024) Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan nilai baku $\alpha = 1/7$ tanpa mengukur minimal dua ketinggian di lokasi berbukit atau berhutan.</p>
-  </details>
-  <details>
-  <summary><h3>B. Profil Logaritmik dan Panjang Kekasapan Permukaan ($z_0$)</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan profil kecepatan atmosfer netral dengan parameter fisik kekasapan permukaan bumi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung rasio kecepatan angin antar ketinggian menggunakan hukum logaritmik dan tabel kelas kekasapan permukaan.</p>
-  <h4>Poin bahasan</h4><p>Teori lapisan permukaan Prandtl-von Kármán; konstanta von Kármán $\kappa = 0{,}4$; nilai $z_0$ untuk laut ($0{,}0002$ m), rumput pendek ($0{,}03$ m), tanaman tinggi/semak ($0{,}1\text{–}0{,}3$ m), dan hutan ($0{,}5\text{–}1{,}0$ m).</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang kekasapan $z_0$ (m), kecepatan gesek $v_*$ (m/s), konstanta von Kármán $\kappa \approx 0{,}4$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$v(z) = \frac{v_*}{\kappa}\ln\left(\frac{z}{z_0}\right)$, sehingga $\frac{v(z_2)}{v(z_1)} = \frac{\ln(z_2/z_0)}{\ln(z_1/z_0)}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk medan padang rumput terbuka ($z_0 = 0{,}03$ m), rasio $v(80)/v(40) = \ln(80/0{,}03)/\ln(40/0{,}03) = 7{,}889 / 7{,}195 = 1{,}096$. Latihan: hitung rasio yang sama untuk kawasan berhutan ($z_0 = 0{,}5$ m) dan jelaskan implikasi pemilihan tinggi menara.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada atmosfer stabilitas netral dan medan homogen datar; perbukitan curam memerlukan koreksi CFD atau model WAsP.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan dasar fisis di balik Bab 3A; merujuk Burton et al. (2021) Bab 2 dan Manwell et al. (2024) Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan hukum logaritmik tanpa tinggi perpindahan bidang nol (*zero-plane displacement*) di atas kanopi hutan rapat.</p>
-  </details>
-  <details>
-  <summary><h3>C. Mawar Angin (*Wind Rose*) dan Arah Dominan</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan distribusi kecepatan sekaligus arah angin untuk menentukan orientasi barisan turbin.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca dan menyusun mawar angin 12 atau 16 sektor guna meminimalkan kehilangan *wake* antar turbin.</p>
-  <h4>Poin bahasan</h4><p>Pembagian sektor arah ($30^\circ$ untuk 12 sektor, $22{,}5^\circ$ untuk 16 sektor); distribusi frekuensi energi per sektor vs frekuensi durasi; efek penyempitan arah di lembah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Frekuensi arah sektor $i$ adalah $f_i$ (%), kecepatan rata-rata sektor $\bar{v}_i$ (m/s), pangsa energi sektor $E_i$ (%).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) kelompokkan data 10 menit ke sektor arah; (2) hitung $f_i$ dan $\overline{WPD}_i$ per sektor; (3) urutkan arah dominan energi untuk menetapkan sumbu tegak lurus deret turbin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: suatu sektor hanya memiliki frekuensi waktu 25% tetapi kecepatan rata-rata 9 m/s sehingga dapat menyumbang lebih dari 45% energi total. Latihan: gambar sketsa mawar angin dari data 12 sektor dan tentukan arah jarak antar-turbin terjauh.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menggantikan analisis simulasi medan kompleks CFD pada tahap desain detail.</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung pada Bab 16 (*micrositing* dan tata letak ladang angin); merujuk Manwell et al. (2024) Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan jarak lebar antar-turbin berdasarkan arah dengan frekuensi durasi tertinggi alih-alih arah dengan kandungan energi tertinggi.</p>
-  </details>
-  <details>
-  <summary><h3>D. Instrumentasi Menara Meteorologi (*Met Mast*) dan Kalibrasi</h3></summary>
-  <p><strong>Catatan:</strong> Membahas pemasangan anemometer cangkir, anemometer ultrasonik, *wind vane*, sensor suhu, dan tekanan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang konfigurasi menara ukur yang meminimalkan efek bayangan menara (*tower shadow*) sesuai standar IEC.</p>
-  <h4>Poin bahasan</h4><p>Anemometer cangkir terkalibrasi (kelas 1 menurut IEC 61400-12-1:2022); panjang *boom* dan jarak dari struktur kisi; sensor suhu dan tekanan barometrik; perekam data 1 Hz dirata-rata 10 menit.</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang *boom* minimal, rasio pemisahan menara terhadap lebar sisi menara, ketidakpastian kalibrasi $u_c$ (m/s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur sesuai IEC 61400-12-1:2022: (1) tempatkan anemometer utama pada puncak menara atau *boom* tegak lurus arah angin dominan; (2) hindari sektor terhalang menara; (3) pasang minimal dua anemometer pada ketinggian atas untuk redundansi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada menara kisi segitiga selebar 0,5 m, *boom* samping ditempatkan pada jarak minimal beberapa kali lebar sisi menara agar defisit kecepatan akibat bayangan menara kecil. Latihan: susun daftar sensor wajib untuk kampanye ukur 12 bulan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas rangkaian elektronika pengkondisi sinyal logger secara mendalam.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat bagi Bab 15 (pengukuran kurva daya IEC 61400-12-1:2022); merujuk IEC 61400-12-1:2022.</p>
-  <h4>Kesalahan umum</h4><p>Memasang anemometer terlalu dekat ke tiang menara tepat di belakang arah angin dominan.</p>
-  </details>
-  <details>
-  <summary><h3>E. Penginderaan Jauh (LiDAR/SoDAR) dan Korelasi MCP</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan teknologi pengukuran profil angin non-menara dan teknik korelasi jangka panjang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan konsep *Measure-Correlate-Predict* (MCP) untuk mengestimasi iklim angin 20 tahunan dari data lokal 1 tahun.</p>
-  <h4>Poin bahasan</h4><p>Prinsip Doppler LiDAR darat/pancang dan SoDAR; keterbatasan pada medan kompleks berangin miring; konsep MCP (regresi linier, *variance ratio*, atau *matrix method*) terhadap stasiun referensi ERA5/MERRA-2.</p>
-  <h4>Definisi &amp; notasi</h4><p>Koefisien korelasi $R^2$, periode tumpang tindih minimal 12 bulan, kecepatan prediksi jangka panjang $v_{\text{LT}}$ (m/s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Model MCP linier sederhana: $v_{\text{site}} = a\,v_{\text{ref}} + b$. Validasi dilakukan dengan *cross-validation* dan pengecekan bias musiman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika rata-rata angin referensi 10 tahun adalah $v_{\text{ref}} = 6{,}8$ m/s dan korelasi linear MCP memberikan $a = 1{,}08$ serta $b = 0{,}45$ m/s, maka kecepatan angin situs jangka panjang adalah $v_{\text{site}} = 1{,}08(6{,}8) + 0{,}45 = 7{,}79$ m/s sehingga rapat daya meningkat sekitar $(7{,}79/6{,}8)^3 \approx 1{,}51$ kali lipat dibanding stasiun referensi. Latihan: hitung $v_{\text{site}}$ untuk $v_{\text{ref}} = 6{,}2$ m/s, $a = 1{,}05$, dan $b = 0{,}20$ m/s, lalu periksa perubahan rapat daya relatifnya.</p>
-  <h4>Batas Cakupan</h4><p>Detail algoritma inversi radar/lidar dan pengolahan satelit ERA5 tidak dijabarkan.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan dari pengukuran lapangan ke bankability AEP Bab 17; merujuk Manwell et al. (2024) Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan data pengukuran 1 tahun tanpa koreksi MCP jangka panjang sebagai dasar proyeksi keuangan 20 tahun.</p>
+  <h4>Tujuan</h4><p>Mampu membedakan skala waktu pusaran atmosfer besar dari frekuensi putaran rotor ($1P$, $3P$).</p>
+  <h4>Poin bahasan</h4><p>Frekuensi putar $1P$, frekuensi lintasan bilah $3P$, puncak energi spektrum Kaimal, dan model normal turbulence (NTM).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada turbin 3 bilah berkecepatan $15\ \text{rpm}$, $1P = 0{,}25\ \text{Hz}$ dan $3P = 0{,}75\ \text{Hz}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kerapatan spektral angin dengan frekuensi alami menara agar terhindar dari resonansi struktur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila turbin beroperasi $12\ \text{rpm}$ ($1P = 0{,}20\ \text{Hz}$, $3P = 0{,}60\ \text{Hz}$), frekuensi alami menara *soft-stiff* umumnya ditempatkan di antara $0{,}25\text{–}0{,}50\ \text{Hz}$. Latihan: hitung $1P$ dan $3P$ untuk turbin kecil $60\ \text{rpm}$. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Pembangkitan deret waktu angin turbulen 3D (TurbSim) hanya dicatat sebagai praktik lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pemahaman beban siklik menara dan bilah di Bab 12 dan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Mendesain kekakuan menara yang frekuensi alaminya berimpit dengan pita $1P$ atau $3P$ turbin.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Teori Momentum Satu Dimensi dan Hukum Betz</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menurunkan batas teoretis maksimum ekstraksi energi dari aliran udara terbuka menggunakan model cakram aktuator ideal (Actuator Disk Theory).</p>
+<summary><h2>Bab 3: Teori Momentum Satu Dimensi dan Hukum Betz</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan batas efisiensi aerodinamik fundamental turbin angin ideal dari prinsip konservasi massa, momentum, dan energi.</p>
   <details>
-  <summary><h3>A. Asumsi Model Cakram Aktuator Ideal</h3></summary>
-  <p><strong>Catatan:</strong> Menyatakan asumsi fluida dan aliran yang mendasari penurunan Hukum Betz.</p>
+  <summary><h3>A. Daya kinetik aliran udara bebas melalui luas sapuan rotor</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan persamaan dasar daya yang tersedia di aliran udara sebelum diekstraksi rotor.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan kondisi ideal dan keterbatasan model cakram aktuator 1D pada rotor turbin angin nyata.</p>
-  <h4>Poin bahasan</h4><p>Fluida inkompresibel, inviskid, homogen, aliran tunak (*steady*) satu dimensi; tidak ada gesekan dan tidak ada rotasi *wake*; cakram berpori permeabel dengan penurunan tekanan diskontinu.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan hulu $v_1$ (m/s), kecepatan pada cakram $v_2$ (m/s), kecepatan hilir jauh $v_4$ (m/s), tekanan atmosfer $p_1 = p_4 = p_\infty$ (Pa), lompatan tekanan di cakram $p_2 - p_3$ (Pa).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Persamaan kontinuitas tabung arus: $\rho A_1 v_1 = \rho A_2 v_2 = \rho A_4 v_4 = \dot{m}$. Persamaan Bernoulli berlaku terpisah di hulu ($1\to 2$) dan di hilir ($3\to 4$), tetapi tidak melintasi cakram.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: penurunan energi terjadi karena ekstraksi kerja poros pada cakram, sehingga tekanan turun dari $p_2 > p_\infty$ tepat di depan rotor menjadi $p_3 < p_\infty$ tepat di belakang rotor, lalu pulih ke $p_\infty$ di hilir jauh. Latihan: jelaskan mengapa Bernoulli tidak boleh diterapkan langsung dari titik 1 ke titik 4.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup aliran kompresibel, viskositas bilah, maupun jumlah bilah berhingga.</p>
-  <h4>Keterkaitan</h4><p>Landasan utama Bab 4B–4F serta Bab 5 dan Bab 7; merujuk Hansen (2015) Bab 4 dan Burton et al. (2021) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan persamaan Bernoulli secara langsung melintasi cakram rotor sehingga menghasilkan kerja ekstraksi nol.</p>
+  <h4>Tujuan</h4><p>Mampu menghitung daya angin tersedia untuk berbagai diameter rotor dan kecepatan angin.</p>
+  <h4>Poin bahasan</h4><p>Laju aliran massa $\dot{m} = \rho A U_\infty$, energi kinetik per satuan massa $\frac{1}{2}U_\infty^2$, serta sensitivitas terhadap $D^2$ dan $U^3$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya angin tersedia: $P_{\text{avail}} = \frac{1}{2}\rho A U_\infty^3 = \frac{\pi}{8}\rho D^2 U_\infty^3$ (W).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan $D$ dalam meter, $U_\infty$ dalam m/s, dan $\rho$ sesuai elevasi tapak dalam $\text{kg/m}^3$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rotor diameter $D = 114\ \text{m}$ ($A = 10.207\ \text{m}^2$, setara turbin PLTB Sidrap) pada $\rho = 1{,}225\ \text{kg/m}^3$ dan $U_\infty = 10\ \text{m/s}$ menghadapi daya angin $6{,}25\ \text{MW}$. Latihan: hitung $P_{\text{avail}}$ bila kecepatan turun ke $8\ \text{m/s}$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Daya tersedia tidak sama dengan daya listrik keluaran generator karena dibatasi hukum Betz dan rugi efisiensi.</p>
+  <h4>Keterkaitan</h4><p>Menjadi tolok ukur penyebut untuk koefisien daya $C_P$ di Subbab 3C.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan jari-jari rotor $R$ di dalam rumus $\frac{\pi}{8}\rho D^2 U^3$ sehingga luas sapuan meleset empat kali lebih kecil.</p>
   </details>
   <details>
-  <summary><h3>B. Penurunan Faktor Induksi Aksial ($a$) dan Batas Betz ($C_{p,\max} = 16/27$)</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan koefisien daya $C_p(a)$ dan membuktikan batas maksimum teoretis Betz sebesar 59,26%.</p>
+  <summary><h3>B. Model cakram aktuator dan faktor induksi aksial</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan rotor ideal sebagai cakram tipis berpori yang menciptakan lonjakan penurunan tekanan seragam.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menurunkan $v_2 = v_1(1-a)$, $v_4 = v_1(1-2a)$, serta fungsi $C_p(a) = 4a(1-a)^2$ dan membuktikan nilai maksimumnya pada $a = 1/3$.</p>
-  <h4>Poin bahasan</h4><p>Definisi faktor induksi aksial $a$; gaya dorong aksial $T$ dari momentum vs beda tekanan; penurunan $C_p(a)$; sifat kurva $C_p$ terhadap $a$ dan batas fisik $a < 0{,}5$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor induksi aksial $a = (v_1 - v_2)/v_1$ (tak berdimensi), koefisien daya $C_p = P / (\frac{1}{2}\rho A v_1^3)$, koefisien gaya dorong $C_T = T / (\frac{1}{2}\rho A v_1^2)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$v_2 = v_1(1-a)$, $v_4 = v_1(1-2a)$, $C_T = 4a(1-a)$, dan $C_p = 4a(1-a)^2$. Turunan $\frac{dC_p}{da} = 4(1-a)(1-3a) = 0 \implies a = \frac{1}{3}$, memberi $C_{p,\max} = \frac{16}{27} \approx 0{,}5926$ dan $C_T = \frac{8}{9} \approx 0{,}8889$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk rotor Gamesa G114-2,5 MW ($D = 114$ m, $A = 10207{,}0$ m$^2$) pada $v_1 = 8{,}0$ m/s dan $\rho = 1{,}225$ kg/m$^3$, daya batas Betz adalah $P_{\text{Betz}} = \frac{16}{27} \times 0{,}5 \times 1{,}225 \times 10207{,}0 \times 8^3 = 1{,}897$ MW. Latihan: hitung $C_p$ dan $C_T$ saat $a = 0{,}25$ dan saat $a = 0{,}45$.</p>
-  <h4>Batas Cakupan</h4><p>Batas $16/27$ berlaku bagi rotor terbuka tunggal dengan aliran inkompresibel aksial; turbin berselubung (*diffuser augmented*) memiliki formulasi berbeda.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jantung buku ini dan dirujuk oleh Bab 5, 7, 10, dan 13; merujuk Hansen (2015) Bab 4 dan Manwell et al. (2024) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Menyangka turbin modern yang berkinerja tinggi mampu menembus angka 60%–70% $C_p$ tanpa selubung pengarah.</p>
+  <h4>Tujuan</h4><p>Mampu menyatakan kecepatan aliran di cakram rotor dan di *far wake* sebagai fungsi faktor induksi aksial $a$.</p>
+  <h4>Poin bahasan</h4><p>Asumsi aliran tak mampat, tunak, tak berotasi, dan tanpa gesekan; pembuktian $U_d = \frac{1}{2}(U_\infty + U_w)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor induksi aksial: $a = \frac{U_\infty - U_d}{U_\infty}$, sehingga $U_d = U_\infty(1 - a)$ dan $U_w = U_\infty(1 - 2a)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan konservasi momentum pada tabung arus terluar dan persamaan Bernoulli di hulu serta hilir cakram secara terpisah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $a = 1/3$ dan $U_\infty = 12\ \text{m/s}$, kecepatan di bidang rotor adalah $U_d = 8\ \text{m/s}$ dan kecepatan jauh di hilir $U_w = 4\ \text{m/s}$. Latihan: jelaskan arti fisis bila $a = 0{,}5$. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Tidak boleh menerapkan Bernoulli menembus cakram rotor karena terdapat ekstraksi energi kerja poros.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan langsung penurunan gaya dorong $T$ dan batas Betz di Subbab 3C.</p>
+  <h4>Kesalahan umum</h4><p>Menulis satu persamaan Bernoulli dari hulu ke hilir melewati turbin sehingga membatalkan beda tekanan $\Delta p$ menjadi nol.</p>
   </details>
   <details>
-  <summary><h3>C. Ekspansi Tabung Arus (*Streamtube*) dan Gaya Dorong Aksial ($T$)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung pelebaran penampang aliran udara melintasi rotor dan gaya dorong yang harus ditahan menara.</p>
+  <summary><h3>C. Penurunan batas Betz dan koefisien daya maksimum</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan mengapa tidak ada turbin angin terbuka yang dapat mengekstraksi lebih dari 59,26% energi kinetik angin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan jari-jari tabung arus hulu/hilir serta gaya dorong aksial $T$ pada kondisi Betz optimal.</p>
-  <h4>Poin bahasan</h4><p>Konservasi massa mengakibatkan $A_1 < A_2 < A_4$; beban lentur dasar menara akibat gaya dorong $T$; hubungan *trade-off* antara produksi daya maksimum dan beban struktur.</p>
-  <h4>Definisi &amp; notasi</h4><p>Luas hulu $A_1$, luas rotor $A_2 = \pi R^2$, luas hilir jauh $A_4$ (m$^2$), gaya dorong aksial $T$ (N).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$A_1 = A_2(1-a)$ dan $A_4 = A_2\frac{1-a}{1-2a}$. Pada $a = 1/3$: $A_1 = \frac{2}{3}A_2$ dan $A_4 = 2A_2$. Gaya dorong: $T = \frac{1}{2}\rho A_2 v_1^2\,4a(1-a)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $a = 1/3$ dan $v_1 = 10$ m/s untuk rotor $D = 114$ m, gaya dorong ideal $T = 0{,}5(1{,}225)(10.207)(100)(8/9) = 555{,}7$ kN. Latihan: hitung rasio diameter $D_4/D_2$ pada $a = 0{,}25$ dan $a = 1/3$.</p>
-  <h4>Batas Cakupan</h4><p>Distribusi tekanan tidak seragam di seluruh cakram akibat kecepatan putar bilah dibahas pada Bab 7 (BEM).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teori momentum ke analisis beban menara Bab 14; merujuk Hansen (2015) Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Mengira kecepatan aliran melambat hanya di belakang rotor padahal perlambatan sudah dimulai sejak di hulu rotor.</p>
+  <h4>Tujuan</h4><p>Mampu menurunkan $C_{P,\max} = 16/27$ melalui turunan pertama terhadap faktor induksi aksial $a$.</p>
+  <h4>Poin bahasan</h4><p>Rumus $C_P(a) = 4a(1 - a)^2$, diferensiasi $dC_P/da = 0$, nilai optimum $a = 1/3$, dan makna fisis sisa energi di *wake*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koefisien daya: $C_P = \frac{P}{\frac{1}{2}\rho A U_\infty^3} = 4a(1 - a)^2$; maksimum di $a = \frac{1}{3}$ memberi $C_{P,\max} = \frac{16}{27} \approx 0{,}5926$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan $a = 1/3$ untuk mendapatkan batas atas teoretis, lalu bandingkan dengan nilai $C_P$ turbin komersial ($0{,}42\text{–}0{,}50$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada rotor $D = 114\ \text{m}$, $\rho = 1{,}225$, dan $U_\infty = 10\ \text{m/s}$ ($P_{\text{avail}} = 6{,}25\ \text{MW}$), batas Betz mutlaknya adalah $3{,}70\ \text{MW}$. Jika $C_P = 0{,}45$, daya porosnya $2{,}81\ \text{MW}$. Latihan: hitung $C_P$ bila $a = 0{,}25$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Batas Betz berlaku untuk rotor terbuka tanpa selubung (*diffuser-augmented* memerlukan volume kendali khusus).</p>
+  <h4>Keterkaitan</h4><p>Menjadi rujukan batas kinerja utama yang berulang kali dipakai dalam Bab 7, Bab 8, dan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengira batas Betz $59{,}3\%$ disebabkan oleh gesekan mekanis bantalan atau efisiensi generator, bukan batas konservasi momentum aliran.</p>
   </details>
   <details>
-  <summary><h3>D. Keadaan *Turbulent Wake* dan Koreksi Empiris Glauert</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa teori momentum 1D gagal untuk $a > 0{,}5$ dan bagaimana koreksi empiris memperbaikinya.</p>
+  <summary><h3>D. Gaya dorong aksial (thrust) dan koefisien dorong C_T</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung beban dorong angin ke belakang yang wajib ditahan oleh poros utama, menara, dan fondasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan koreksi Glauert/Buhl untuk menghitung $C_T$ yang valid pada rezim induksi aksial tinggi ($a > 0{,}4$).</p>
-  <h4>Poin bahasan</h4><p>Kegagalan fisik $v_4 = v_1(1-2a) < 0$ untuk $a > 0{,}5$; pembentukan aliran balik dan pencampuran turbulen; kurva eksperimen Glauert.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor induksi aksial ambang $a_c$ (sekitar 0,2–0,4 tergantung formulasi Glauert/Buhl), $C_T$ terkoreksi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Koreksi linear Spera/Glauert untuk $a > a_c$ ($a_c = 0{,}2$): $C_T = 4\left[a_c^2 + (1-2a_c)a\right]$. Pada $a = 0{,}5$, teori momentum memberi $C_T = 1{,}0$ sedangkan eksperimen mendekati $C_T \approx 1{,}36$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan $a_c = 0{,}2$ dan $a = 0{,}5$, rumus Spera memberi $C_T = 4[0{,}04 + 0{,}6(0{,}5)] = 1{,}36$. Latihan: plot perbandingan $C_T(a)$ momentum klasik dan koreksi Spera untuk $a \in [0, 0{,}8]$.</p>
-  <h4>Batas Cakupan</h4><p>Batas transisi yang lebih rinci (Buhl, 2005) diterapkan pada modul BEM Bab 7 dan Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Menjadi syarat konvergensi numerik algoritma BEM pada Bab 7; merujuk Hansen (2015) Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan iterasi BEM memakai rumus momentum murni $C_T = 4a(1-a)$ saat kecepatan angin rendah/TSR tinggi.</p>
+  <h4>Tujuan</h4><p>Mampu mengevaluasi $C_T$ sebagai fungsi $a$ serta menginterpretasikan kondisi *brake state* saat $a > 0{,}5$.</p>
+  <h4>Poin bahasan</h4><p>Persamaan gaya dorong $T = 2\rho A U_\infty^2 a(1-a)$, koefisien $C_T = 4a(1-a)$, dan koreksi empiris Glauert untuk $a > 0{,}4$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koefisien dorong: $C_T = \frac{T}{\frac{1}{2}\rho A U_\infty^2} = 4a(1-a)$; pada titik Betz ($a = 1/3$), $C_T = 8/9 \approx 0{,}889$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi $a$; bila $a \le 0{,}4$ pakai rumus momentum klasik, sedangkan bila $a > 0{,}4$ gunakan koreksi *turbulent wake state* Glauert.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: turbin $D = 114\ \text{m}$ pada $U_\infty = 10\ \text{m/s}$ ($\rho = 1{,}225$) dan $a = 1/3$ mengalami gaya dorong $T = \frac{8}{9} \times 625{,}2\ \text{kN} = 555{,}7\ \text{kN}$ ($\approx 56{,}6\ \text{ton-gaya}$). Latihan: hitung $C_T$ pada $a = 0{,}20$. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Persamaan $C_T = 4a(1-a)$ gagal secara fisis saat $a > 0{,}5$ karena memprediksi arus balik negatif tak berbatas.</p>
+  <h4>Keterkaitan</h4><p>Menjadi beban batas utama pada perhitungan momen guling fondasi dan menara di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memilih $a$ yang mendekati $0{,}5$ dengan asumsi menghasilkan daya terbesar, padahal $C_T$ memuncak di $1{,}0$ sementara $C_P$ justru jatuh ke nol.</p>
   </details>
   <details>
-  <summary><h3>E. Perbandingan Efisiensi Teoretis vs Turbin Angin Modern</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan batas Betz dengan kehilangan aerodinamis, mekanis, dan elektrik pada PLTB nyata.</p>
+  <summary><h3>E. Rotasi wake dan pengaruh faktor induksi tangensial a'</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas teori cakram aktuator untuk memperhitungkan pusaran udara yang berputar berlawanan arah rotor.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguraikan rantai efisiensi dari daya angin bebas hingga keluaran listrik di terminal generator.</p>
-  <h4>Poin bahasan</h4><p>Rugi aerodinamis ujung bilah dan *wake rotation* ($C_{p,\text{aero}} \approx 0{,}45\text{–}0{,}50$ pada turbin 3 bilah modern); rugi *gearbox* dan bantalan ($\eta_m$); rugi generator dan konverter ($\eta_e$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Efisiensi total sistem $\eta_{\text{tot}} = C_p\,\eta_m\,\eta_e$, koefisien daya mekanis rotor $C_p$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$P_{\text{listrik}} = \frac{1}{2}\rho A v^3 C_p \eta_m \eta_e$. Batas realistis $C_{p,\text{elektrik}}$ turbin modern berada di kisaran $0{,}40\text{–}0{,}48$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $C_p = 0{,}48$, $\eta_m = 0{,}96$, dan $\eta_e = 0{,}95$, efisiensi total konversi dari energi angin bebas adalah $0{,}438$ (43,8%). Latihan: tentukan $C_p$ efektif Gamesa G114-2,5 MW pada kecepatan terukur $v = 10$ m/s.</p>
-  <h4>Batas Cakupan</h4><p>Tidak merinci desain kelistrikan generator/konverter (milik Bidang 04 KELISTRIKAN).</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan dasar evaluasi kurva daya Bab 13 dan Bab 15; merujuk Burton et al. (2021) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Menyetarakan efisiensi listrik PLTB langsung dengan angka Betz 59,3% tanpa memperhitungkan rugi mekanis dan elektrik.</p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan mengapa turbin dengan rasio kecepatan ujung (*TSR*) rendah mengalami rugi efisiensi rotasi *wake* yang besar.</p>
+  <h4>Poin bahasan</h4><p>Konservasi momentum sudut, kecepatan tangensial di wake $2\Omega r a'$, faktor induksi tangensial $a'$, dan batas Glauert terhadap TSR $\lambda$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hubungan rotor optimum Glauert (tanpa drag): $a' = \frac{1 - 3a}{4a - 1}$ serta $C_P$ meningkat asimtotik menuju $16/27$ saat $\lambda \to \infty$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi pengaruh $\lambda = \Omega R / U_\infty$; pada $\lambda \approx 1$ rugi rotasi wake sangat besar, sedangkan pada $\lambda \approx 7\text{–}9$ mendekati batas ideal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: turbin multi-bilah pemompa air ($\lambda \approx 1$) secara teoretis sulit melampaui $C_P \approx 0{,}35$, sedangkan turbin 3 bilah modern ($\lambda \approx 8$) mendekati $C_P$ ideal $\approx 0{,}57$ (sebelum rugi profil & ujung). Latihan: hitung $a'$ bila $a = 0{,}30$. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung gesekan profil airfoil ($C_d$) dan rugi ujung bilah (dibahas lengkap pada Bab 7).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani teori momentum 1D menuju teori Blade Element Momentum (BEM) di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menambah kecepatan putar rotor tanpa batas akan selalu menaikkan daya meskipun gesekan drag sebanding dengan $W^2$.</p>
   </details>
   <details>
-  <summary><h3>F. Turbin Berselubung (*Shrouded / Diffuser-Augmented Rotors*)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan konsep peningkatan aliran massa melalui *diffuser* di sekeliling rotor secara ringkas.</p>
+  <summary><h3>F. Keterbatasan model ideal dan jembatan ke analisis rotor nyata</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum empat faktor utama yang menurunkan efisiensi rotor riil dari 59,3% menuju sekitar 45%.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi keuntungan aerodinamis dan trade-off biaya/beban struktur turbin berselubung dibanding HAWT konvensional.</p>
-  <h4>Poin bahasan</h4><p>Penurunan tekanan keluar *diffuser* menaikkan kecepatan melalui rotor; perbandingan referensi luas rotor vs luas keluar *diffuser*; mengapa turbin utilitas skala MW tetap memakai rotor terbuka.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio penguatan daya terhadap luas rotor vs luas keluar *diffuser* $A_{\text{exit}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika daya dirujuk ke luas keluar total $A_{\text{exit}}$ (bukan luas rotor $A_2$), batas teoretis tetap dibatasi prinsip konservasi momentum global (Hansen, 2015 Bab 5).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: selubung yang menggandakan luas keluar mampu menaikkan daya per satuan luas rotor, tetapi menggandakan beban angin badai dan biaya material struktur. Latihan: diskusikan mengapa konsep ini lebih relevan pada skala mikro daripada utilitas 3–15 MW.</p>
-  <h4>Batas Cakupan</h4><p>Hanya tinjauan konseptual ringkas sesuai Hansen (2015) Bab 5; perancangan detail *diffuser* berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menutup analisis momentum 1D sebelum beralih ke efek putaran *wake* pada Bab 5; merujuk Hansen (2015) Bab 5.</p>
-  <h4>Kesalahan umum</h4><p>Mengklaim turbin berselubung 'melanggar hukum Betz' hanya dengan membagi daya terhadap luas rotor alih-alih luas proyeksi total.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 5: Rotasi Aliran Ekor (Wake Rotation) dan Efisiensi Rotor Ideal</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperluas teori cakram aktuator 1D dengan memasukkan momentum sudut akibat reaksi torsi pada rotor berputar.</p>
-  <details>
-  <summary><h3>A. Kekekalan Momentum Sudut dan Torsi Aerodinamis</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan torsi poros rotor dengan putaran berlawanan arah pada aliran udara di belakang rotor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menurunkan persamaan torsi elemen anulus menggunakan faktor induksi tangensial $a'$.</p>
-  <h4>Poin bahasan</h4><p>Prinsip aksi-reaksi torsi rotor; aliran udara di hilir berputar berlawanan arah putaran rotor; peningkatan energi kinetik rotasional mengurangi energi yang dapat diekstraksi menjadi kerja poros.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan sudut rotor $\Omega$ (rad/s), kecepatan sudut *wake* $\omega$ (rad/s), faktor induksi tangensial $a' = \omega / (2\Omega)$ (tak berdimensi), torsi elemen anulus $dQ$ (N$\cdot$m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$dQ = \dot{m}\,\omega r^2 = (\rho\,2\pi r\,dr\,v_1(1-a))(2a'\Omega r^2) = 4\pi\rho v_1 \Omega (1-a)a' r^3\,dr$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $r = 30$ m, $\Omega = 1{,}5$ rad/s, $v_1 = 8$ m/s, $\rho = 1{,}225$ kg/m$^3$, $a = 1/3$, $a' = 0{,}01$, torsi per meter panjang radial adalah $dQ/dr = 4\pi(1{,}225)(8)(1{,}5)(2/3)(0{,}01)(27.000) = 33{,}25$ kN$\cdot$m/m. Latihan: hitung daya $dP = \Omega\,dQ$ dari elemen tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan aliran seragam melintasi anulus (jumlah bilah tak hingga sebelum koreksi Prandtl).</p>
-  <h4>Keterkaitan</h4><p>Prasyarat langsung bagi Bab 5B dan metode BEM Bab 7; merujuk Manwell et al. (2024) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap $a'$ selalu konstan sepanjang jari-jari bilah padahal $a'$ membesar tajam mendekati akar (*hub*).</p>
-  </details>
-  <details>
-  <summary><h3>B. Rasio Kecepatan Ujung (*Tip Speed Ratio*, $\lambda$) dan $C_{p,\max}(\lambda)$</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan bagaimana batas efisiensi ideal berubah sebagai fungsi rasio kecepatan ujung bilah $\lambda$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung hubungan antara $a$, $a'$, dan rasio kecepatan lokal $\lambda_r$ untuk rotor ideal dengan rotasi *wake*.</p>
-  <h4>Poin bahasan</h4><p>Definisi $\lambda$ global dan $\lambda_r$ lokal; syarat optimal Glauert $a' = \frac{1-3a}{4a-1}$; mengapa turbin modern beroperasi pada $\lambda = 7\text{–}9$ (mendekati batas Betz) dibanding kincir angin multi-bilah kuno ($\lambda \approx 1$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio kecepatan ujung $\lambda = \frac{\Omega R}{v_1}$, rasio kecepatan lokal $\lambda_r = \frac{\Omega r}{v_1} = \lambda\frac{r}{R}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hubungan optimal: $\lambda_r^2 = \frac{(1-a)(4a-1)^2}{1-3a}$ dengan $a' = \frac{1-3a}{4a-1}$. Saat $\lambda \to \infty$, $a \to 1/3$, $a' \to 0$, dan $C_p \to 16/27$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $a = 0{,}30$, $a' = (1-0{,}9)/(1{,}2-1) = 0{,}50$ dan $\lambda_r = \sqrt{0{,}70(0{,}04)/0{,}10} = 0{,}529$ (dekat akar). Pada $a = 0{,}332$, $\lambda_r \approx 4{,}24$, sedangkan pada $a = 0{,}33304$ barulah diperoleh $\lambda_r \approx 9{,}1$ (dekat ujung bilah). Latihan: hitung $a'$ pada $a = 0{,}32$.</p>
-  <h4>Batas Cakupan</h4><p>Belum menyertakan rugi geser *airfoil* ($C_d$) dan rugi ujung bilah ($F$).</p>
-  <h4>Keterkaitan</h4><p>Dasar optimasi bentuk bilah Bab 8; merujuk Manwell et al. (2024) Bab 3 dan Hansen (2015) Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Memilih $\lambda$ rendah untuk PLTB pembangkit listrik sehingga torsi terlalu tinggi dan *wake rotation* membuang banyak energi.</p>
-  </details>
-  <details>
-  <summary><h3>C. Daya Mekanis dan Torsi pada Kecepatan Putar Tinggi vs Rendah</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan kebutuhan torsi antara turbin penggerak pompa air dan turbin pembangkit listrik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan hubungan antara soliditas rotor $\sigma$, jumlah bilah $B$, dan pemilihan desain $\lambda$.</p>
-  <h4>Poin bahasan</h4><p>Soliditas rotor $\sigma = \frac{B c}{\pi R}$ atau soliditas lokal $\sigma'(r) = \frac{B c(r)}{2\pi r}$; kincir multi-bilah ($\lambda \approx 1$, torsi awal besar) vs HAWT 3 bilah ($\lambda \approx 7\text{–}9$, torsi kecil tetapi daya tinggi dan massa ringan).</p>
-  <h4>Definisi &amp; notasi</h4><p>Soliditas lokal $\sigma'(r)$, jumlah bilah $B$, panjang *chord* $c(r)$ (m), jari-jari $r$ (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$P = Q\,\Omega \implies C_p = \lambda\,C_Q$, dengan koefisien torsi $C_Q = \frac{Q}{\frac{1}{2}\rho A R v_1^2}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $C_p = 0{,}48$ dan $\lambda = 8$, koefisien torsi $C_Q = 0{,}06$; pada $\lambda = 1$ dengan $C_p = 0{,}30$, $C_Q = 0{,}30$ (lima kali lebih besar). Latihan: jelaskan mengapa peningkatan jumlah bilah dari 3 menjadi 4 hanya memberi kenaikan kecil $C_p$ tetapi meningkatkan biaya material.</p>
-  <h4>Batas Cakupan</h4><p>Analisis akustik akibat kecepatan ujung (*tip speed*) dibahas terpisah pada Bab 19.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teori rotor ke klasifikasi HAWT/VAWT Bab 10; merujuk Burton et al. (2021) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan semakin banyak bilah berarti semakin besar daya keluaran PLTB.</p>
-  </details>
-  <details>
-  <summary><h3>D. Batas Desain Kecepatan Ujung Bilah (*Tip Speed*)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa turbin modern membatasi kecepatan ujung bilah sekitar 75–90 m/s.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung kecepatan ujung maksimum dari data rpm dan diameter rotor serta menilai batas kebisingan dan erosi.</p>
-  <h4>Poin bahasan</h4><p>Kenaikan kebisingan aerodinamis sebanding pangkat 5 kecepatan ujung ($L_p \propto v_{\text{tip}}^5$); erosi tepi depan (*leading edge erosion*) akibat hujan/debu; batas komersial 80–90 m/s di darat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan ujung bilah $v_{\text{tip}} = \Omega R = \frac{2\pi N R}{60}$ (m/s), putaran rotor $N$ (rpm).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$v_{\text{tip}} = \frac{\pi D N}{60}$. Untuk menghindari kenaikan kebisingan berlebih di darat, tipikal $v_{\text{tip}} \le 85\text{–}90$ m/s.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Gamesa G114-2,5 MW ($D = 114$ m, $N_{\max} = 14{,}6$ rpm) memiliki $v_{\text{tip}} = \frac{\pi(114)(14{,}6)}{60} = 87{,}15$ m/s dan pada $v = 10$ m/s memiliki $\lambda = 8{,}71$. Latihan: hitung $v_{\text{tip}}$ untuk Siemens SWT-3.6-130 ($D = 130$ m, $N_{\max} = 12{,}8$ rpm).</p>
-  <h4>Batas Cakupan</h4><p>Turbin lepas pantai yang jauh dari permukiman dapat mengizinkan $v_{\text{tip}}$ sedikit lebih tinggi.</p>
-  <h4>Keterkaitan</h4><p>Menjadi batas kendali pada Bab 13 dan evaluasi akustik Bab 19; merujuk Burton et al. (2021) Bab 3 &amp; 10.</p>
-  <h4>Kesalahan umum</h4><p>Meningkatkan kecepatan putar rotor tanpa batas demi mengecilkan *gearbox* tanpa mengevaluasi kebisingan dan erosi.</p>
-  </details>
-  <details>
-  <summary><h3>E. Ringkasan Batas Ideal dan Transisi ke Teori Elemen Bilah</h3></summary>
-  <p><strong>Catatan:</strong> Menyintesiskan hasil momentum 1D + rotasi *wake* sebagai jembatan menuju aerodinamika *airfoil*.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memetakan besaran keluaran teori momentum ($a, a', C_p, C_T$) yang selanjutnya disetarakan dengan gaya pada elemen bilah.</p>
-  <h4>Poin bahasan</h4><p>Perbedaan analisis makroskopik tabung arus vs mikroskopik potongan bilah; parameter yang belum diketahui ($C_l, C_d, \alpha, \theta$); persiapan penurunan BEM.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut aliran relatif $\phi$ (derajat), sudut serang $\alpha$ (derajat), sudut *pitch+twist* $\theta$ (derajat).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur transisi: teori momentum memberi $(T, Q)$ dari $(a, a')$; Bab 6 memberi $(L, D)$ dari *airfoil*; Bab 7 menggabungkannya secara iteratif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan $\lambda_r$ diketahui dari geometri dan kecepatan angin, kita dapat menentukan sudut datang $\phi$ setelah *airfoil* dipilih. Latihan: susun diagram alir singkat penyetaraan gaya momentum dan elemen bilah.</p>
-  <h4>Batas Cakupan</h4><p>Tidak melakukan iterasi BEM di bab ini; iterasi lengkap berada pada Bab 7.</p>
-  <h4>Keterkaitan</h4><p>Jembatan langsung menuju Bab 6 dan Bab 7; merujuk Hansen (2015) Bab 4 &amp; 6.</p>
-  <h4>Kesalahan umum</h4><p>Langsung merancang bentuk *chord* bilah menggunakan momentum ideal tanpa memverifikasi koefisien angkat-seret *airfoil*.</p>
+  <h4>Tujuan</h4><p>Mampu menguraikan selisih antara batas Betz dan kurva daya pabrikan pada katalog turbin komersial.</p>
+  <h4>Poin bahasan</h4><p>Rugi rotasi wake, rugi jumlah bilah berhingga (Prandtl), rugi drag aerodinamik ($C_d/C_l$), serta efisiensi transmisi mekanis dan generator.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya listrik bersih: $P_{\text{elec}} = \eta_{\text{mech}} \eta_{\text{gen}} \eta_{\text{conv}} C_P \left(\frac{1}{2}\rho A U_\infty^3\right)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan dekomposisi efisiensi berurutan dari energi angin bebas menuju terminal tegangan menengah gardu PLTB.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $C_{P,\text{aero}} = 0{,}48$, $\eta_{\text{gear}} = 0{,}97$, $\eta_{\text{gen}} = 0{,}96$, dan $\eta_{\text{conv}} = 0{,}97$, efisiensi total sistem angin-ke-listrik adalah $0{,}433$ ($43{,}3\%$). Latihan: sebutkan dampak jika turbin memakai *direct-drive* tanpa gearbox. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Rugi jaringan transmisi dan transformator step-up di luar batas terminal turbin.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 3 sekaligus menyiapkan peta efisiensi lengkap saat membaca kurva daya Bab 8 dan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan $C_P$ aerodinamik rotor dengan efisiensi total angin-ke-listrik ($P_{\text{elec}}/P_{\text{avail}}$) tanpa memisahkan rugi drivetrain.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Aerodinamika Dua Dimensi Bilah: Airfoil, Gaya Angkat, dan Gaya Seret</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan nomenklatur *airfoil* khusus turbin angin, asal gaya angkat dan seret, pengaruh bilangan Reynolds, serta pemilihan profil untuk akar hingga ujung bilah.</p>
+<summary><h2>Bab 4: Arsitektur dan Klasifikasi Turbin Angin</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan konfigurasi sumbu horizontal (HAWT) terhadap sumbu vertikal (VAWT) serta menjelaskan evolusi ukuran turbin modern.</p>
   <details>
-  <summary><h3>A. Geometri *Airfoil* dan Nomenklatur Bilah Turbin Angin</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan parameter geometrik penampang bilah serta keluarga *airfoil* populer untuk PLTB.</p>
+  <summary><h3>A. Turbin sumbu horizontal (HAWT): upwind vs downwind</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kelebihan dan kelemahan penempatan rotor di depan versus di belakang menara.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi *chord*, *camber*, ketebalan relatif, tepi depan/belakang, dan sudut serang pada penampang *airfoil*.</p>
-  <h4>Poin bahasan</h4><p>Tepi depan (*leading edge*), tepi belakang (*trailing edge*), garis *chord* $c$, *mean camber line*, ketebalan maksimum $t/c$; keluarga NACA, NREL S-series, DU (TU Delft), dan FFA-W.</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang *chord* $c$ (m), ketebalan relatif $t/c$ (%), sudut serang $\alpha$ (derajat), rasio kelengkungan (*camber*).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembacaan NACA 4-digit (misal NACA 4418): digit 1 = camber maksimum (4% $c$), digit 2 = lokasi camber (40% $c$), digit 3–4 = ketebalan maksimum (18% $c$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: profil akar bilah modern sering memakai $t/c = 30\%\text{–}40\%$ (seperti DU 97-W-300 atau *flatback*) demi kekakuan lentur, sedangkan ujung bilah memakai $t/c = 15\%\text{–}21\%$ demi $C_l/C_d$ tinggi. Latihan: identifikasi geometri NACA 63-418 dari kodenya.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas desain sayap pesawat transonik atau profil supersonik.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat bagi Bab 6B–6E dan Bab 8; merujuk Manwell et al. (2024) Bab 3 dan Hansen (2015) Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Memakai *airfoil* pesawat terbang tipis ($t/c < 12\%$) di daerah akar bilah turbin angin yang menanggung momen lentur sangat besar.</p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan alasan industri pembangkit modern hampir sepenuhnya memilih konfigurasi HAWT *upwind* 3 bilah.</p>
+  <h4>Poin bahasan</h4><p>Efek bayangan menara (*tower shadow*) pada downwind, kebutuhan kendali *yaw* aktif pada upwind, jarak aman bilah–menara (*clearance*).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konfigurasi dominan komersial: HAWT *upwind*, 3 bilah, *pitch-regulated*, *variable-speed*.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi risiko tumbukan bilah terhadap menara akibat defleksi elastis versus kebisingan impulsif akibat bayangan menara.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: turbin *upwind* modern biasanya memiringkan poros utama (*tilt*) $4^\circ\text{–}6^\circ$ dan memiringkan bilah ke depan (*pre-cone*) $2^\circ\text{–}4^\circ$ guna menjauhkan ujung bilah dari menara. Latihan: sebutkan dua keuntungan mekanis rotor *downwind*. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Detail kinematika penggerak *yaw* elektrik dan hidrolik dibahas pada Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Menentukan geometri acuan untuk seluruh analisis aerodinamika HAWT pada Bab 5–8.</p>
+  <h4>Kesalahan umum</h4><p>Mengira rotor *downwind* bebas dari getaran kejut hanya karena dapat menyesuaikan arah angin sendiri tanpa motor *yaw*.</p>
   </details>
   <details>
-  <summary><h3>B. Gaya Angkat ($L$), Gaya Seret ($D$), dan Rasio *Lift-to-Drag*</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan definisi koefisien aerodinamis 2D dan peran sentral rasio $C_l/C_d$ dalam efisiensi rotor.</p>
+  <summary><h3>B. Turbin sumbu vertikal (VAWT): Darrieus, Savonius, dan H-rotor</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan prinsip kerja rotor sumbu vertikal yang menerima angin dari segala arah tanpa sistem *yaw*.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung gaya angkat, gaya seret, dan momen *pitching* per satuan bentang bilah pada kondisi kecepatan relatif tertentu.</p>
-  <h4>Poin bahasan</h4><p>Orientasi $L$ tegak lurus $v_{\text{rel}}$ dan $D$ sejajar $v_{\text{rel}}$; pengaruh rasio luncur $L/D$ terhadap penurunan efisiensi dari batas Betz; peran torsi positif dari proyeksi tangensial $L$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Koefisien angkat $C_l$, koefisien seret $C_d$, koefisien momen $C_m$ (tak berdimensi), kecepatan relatif $v_{\text{rel}}$ (m/s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$L' = \frac{1}{2}\rho v_{\text{rel}}^2 c\,C_l$, $D' = \frac{1}{2}\rho v_{\text{rel}}^2 c\,C_d$, dan $M' = \frac{1}{2}\rho v_{\text{rel}}^2 c^2\,C_m$. Rasio $L/D = C_l / C_d$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\rho = 1{,}225$ kg/m$^3$, $v_{\text{rel}} = 45$ m/s, $c = 1{,}2$ m, $C_l = 1{,}08$, $C_d = 0{,}015$, diperoleh $L' = 1607{,}4$ N/m, $D' = 22{,}33$ N/m, dan $L/D = 72{,}0$. Latihan: hitung $L'$ dan $D'$ saat $C_d$ naik menjadi 0,045 akibat kekasaran/kotoran serangga pada tepi depan.</p>
-  <h4>Batas Cakupan</h4><p>Data $C_l(\alpha), C_d(\alpha)$ diambil dari uji terowongan angin tervalidasi (atau XFOIL pada rezim belum *stall*).</p>
-  <h4>Keterkaitan</h4><p>Dipakai langsung dalam perhitungan elemen bilah Bab 7; merujuk Hansen (2015) Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Mengira gaya angkat bekerja searah angin masuk $v_1$ padahal tegak lurus terhadap kecepatan relatif $v_{\text{rel}}$.</p>
+  <h4>Tujuan</h4><p>Mampu membedakan VAWT berbasis gaya drag (Savonius) dari berbasis gaya lift (Darrieus dan H-rotor).</p>
+  <h4>Poin bahasan</h4><p>Profil lengkung *troposkien* Darrieus, kelemahan *self-starting* rendah, variasi sudut serang siklik $360^\circ$, dan posisi gearbox di dasar tanah.</p>
+  <h4>Definisi &amp; notasi</h4><p>TSR tipikal: Savonius ($\lambda \approx 0{,}8\text{–}1{,}0$, $C_P \approx 0{,}15\text{–}0{,}25$); Darrieus/H-rotor ($\lambda \approx 3\text{–}5$, $C_P \approx 0{,}30\text{–}0{,}40$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan apakah aplikasi mengutamakan torsi awal tinggi atau efisiensi puncak, lalu cocokkan dengan rentang TSR dan akses perawatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Savonius kecil cocok sebagai anemometer atau turbin urban berangin sangat turbulen, sedangkan Darrieus skala MW mengalami beban fatik tinggi karena sudut serang berbalik arah tiap setengah putaran. Latihan: bandingkan keunggulan perawatan generator di permukaan tanah. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Analisis aerodinamika *double-multiple streamtube* (DMST) VAWT hanya disinggung sekilas di Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Memberikan pembanding lengkap sebelum fokus pada HAWT skala utilitas di bab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Memilih VAWT untuk ladang angin skala besar tanpa menyadari keterbatasan efisiensi puncak dan beban siklik bantalan utama.</p>
   </details>
   <details>
-  <summary><h3>C. Bilangan Reynolds dan Pengaruh Kekasaran Permukaan</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan ketergantungan polar $C_l$–$C_d$ terhadap skala ukuran bilah dan kontaminasi permukaan.</p>
+  <summary><h3>C. Pemilihan jumlah bilah: perbandingan 1, 2, 3, dan multi-bilah</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis kompromi antara efisiensi aerodinamik, torsi awal, biaya material, dan kestabilan giroskopik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung bilangan Reynolds lokal pada penampang bilah dan menilai kepekaan *airfoil* terhadap kekotoran.</p>
-  <h4>Poin bahasan</h4><p>Definisi $Re$ sepanjang bilah (tipikal $Re = 10^6\text{–}10^7$ pada turbin MW); transisi laminar-turbulen; bahaya *early transition* akibat serangga, garam laut, atau erosi hujan yang menurunkan $C_{l,\max}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bilangan Reynolds $Re = \frac{\rho v_{\text{rel}} c}{\mu} = \frac{v_{\text{rel}} c}{\nu}$, viskositas kinematik udara $\nu \approx 1{,}5\times 10^{-5}$ m$^2$/s (pada $20\ ^\circ\text{C}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $v_{\text{rel}} = \sqrt{[v_1(1-a)]^2 + [\Omega r(1+a')]^2}$ lalu evaluasi $Re = v_{\text{rel}} c / \nu$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $v_{\text{rel}} = 60$ m/s dan $c = 2{,}0$ m dengan $\nu = 1{,}5\times 10^{-5}$ m$^2$/s, $Re = 8{,}0\times 10^6$. Latihan: bandingkan $Re$ bilah turbin model uji laboratorium ($c = 0{,}1$ m, $v_{\text{rel}} = 10$ m/s) dengan turbin skala penuh.</p>
-  <h4>Batas Cakupan</h4><p>Efek aliran kompresibel diabaikan karena bilangan Mach ujung bilah $M = v_{\text{tip}}/a_s < 0{,}3$.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan mengapa uji model skala kecil perlu koreksi $Re$ sebelum dibandingkan ke turbin utilitas; merujuk Burton et al. (2021) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan polar *airfoil* uji $Re = 3\times 10^5$ secara langsung untuk simulasi rotor utilitas 3 MW ($Re > 5\times 10^6$).</p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan alasan rotor 3 bilah menjadi standar keseimbangan industri ketenagalistrikan.</p>
+  <h4>Poin bahasan</h4><p>Soliditas rotor $\sigma = B c / (2\pi r)$, efek momen inersia saat *yawing* pada 2 bilah, serta dampak visual dan akustik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Soliditas tipikal: turbin modern 3 bilah ($\sigma \approx 0{,}03\text{–}0{,}05$); kincir pemompa air multi-bilah ($\sigma \approx 0{,}5\text{–}0{,}8$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hubungkan jumlah bilah $B$ terhadap kebutuhan lebar chord $c$ dan kecepatan putar desain agar soliditas tetap optimum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengurangi jumlah bilah dari 3 menjadi 2 (pada TSR dan daya sama) memang menurunkan biaya satu bilah, tetapi menaikkan kecepatan ujung yang membuat derau aerodinamik meningkat serta menuntut *teetering hub*. Latihan: hitung soliditas rata-rata jika $B=3$, $c=2{,}0\ \text{m}$, $r=30\ \text{m}$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas estetika lanskap dan survei persepsi publik lokal secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung ke faktor rugi ujung Prandtl untuk jumlah bilah $B$ pada Bab 7C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menambah jumlah bilah dari 3 menjadi 6 akan menggandakan daya listrik yang dipanen.</p>
   </details>
   <details>
-  <summary><h3>D. Fenomena *Stall* Statis dan Ekstrapolasi Polar Viterna-Corrigan</h3></summary>
-  <p><strong>Catatan:</strong> Membahas pemisahan aliran pada sudut serang tinggi dan cara memperluas data *airfoil* ke rentang $\pm 180^\circ$.</p>
+  <summary><h3>D. Skala turbin modern: hukum kubik–kuadrat dan tren daya tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan alasan ekonomis mengapa diameter rotor turbin darat dan lepas pantai terus membesar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali mekanisme *stall* serta menerapkan metode Viterna-Corrigan untuk kebutuhan kode BEM pada angin tinggi.</p>
-  <h4>Poin bahasan</h4><p>Separasi lapisan batas dari tepi belakang ke depan; *trailing-edge stall* bertahap vs *leading-edge stall* tajam; mengapa data terowongan angin biasanya terbatas $-10^\circ$ s.d. $+20^\circ$ sedangkan BEM memerlukan $-180^\circ$ s.d. $+180^\circ$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut *stall* $\alpha_{\text{stall}}$ (derajat), rasio aspek efektif $AR$, koefisien seret pelat datar $C_{d,\max} \approx 1{,}11 + 0{,}018\,AR$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ekstrapolasi Viterna (untuk $\alpha > \alpha_{\text{stall}}$): $C_l = A_1 \sin(2\alpha) + A_2 \frac{\cos^2\alpha}{\sin\alpha}$ dan $C_d = B_1 \sin^2\alpha + B_2 \cos\alpha$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\alpha = 90^\circ$, rumus Viterna memberi $C_l = 0$ dan $C_d = B_1 = C_{d,\max}$ sesuai sifat pelat datar tegak lurus aliran. Latihan: tentukan nilai $C_{d,\max}$ bila rasio aspek bilah efektif $AR = 15$.</p>
-  <h4>Batas Cakupan</h4><p>Koreksi rotasional 3D *stall delay* (Snel/Du-Selig) dibahas pada Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan tabel polar lengkap bagi simulasi BEM Bab 7 dan kondisi *parked* Bab 14; merujuk Hansen (2015) Bab 2 &amp; 6.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan ekstrapolasi linear tak terbatas untuk $C_l$ melewati sudut *stall*.</p>
+  <h4>Tujuan</h4><p>Mampu mengevaluasi trade-off antara lonjakan daya ($D^2$) dan pertumbuhan massa bilah/menara ($D^3$).</p>
+  <h4>Poin bahasan</h4><p>Hukum penskalaan geometris ($A \propto D^2$, $m \propto D^3$), peran inovasi serat karbon untuk menekan eksponen massa menuju $2{,}2\text{–}2{,}4$, dan rating spesifik ($P_r/A$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kerapatan daya spesifik (*specific power*): $p_s = \frac{P_{\text{rated}}}{\frac{\pi}{4}D^2}$ ($\text{W/m}^2$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $p_s$ untuk membandingkan turbin tapak angin rendah ($p_s \approx 200\text{–}250\ \text{W/m}^2$) dengan angin kencang ($p_s \approx 350\text{–}450\ \text{W/m}^2$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: turbin acuan darat NREL 2024 ($3{,}3\ \text{MW}$, $D = 148\ \text{m}$) memiliki $p_s = 192\ \text{W/m}^2$, jauh lebih rendah daripada turbin generasi lama ($> 350\ \text{W/m}^2$) agar mencapai faktor kapasitas tinggi di angin sedang. Latihan: hitung $p_s$ untuk turbin PLTB Sidrap ($2{,}5\ \text{MW}$, $D = 114\ \text{m}$). (Sumber: [S-6] NREL, 2024).</p>
+  <h4>Batas Cakupan</h4><p>Turbin lepas pantai mengapung skala 15+ MW dibahas singkat sebagai tren teknologi pada Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Mendukung analisis faktor kapasitas dan LCOE pada Bab 17 dan studi kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap rotor yang lebih besar selalu otomatis lebih murah per kWh tanpa memperhitungkan batas logistik pengangkutan bilah darat.</p>
   </details>
   <details>
-  <summary><h3>E. Kriteria Pemilihan *Airfoil* Sepanjang Bentang Bilah</h3></summary>
-  <p><strong>Catatan:</strong> Memadukan tuntutan aerodinamis di ujung bilah dengan tuntutan struktural di akar bilah.</p>
+  <summary><h3>E. Anatomi komponen utama nacelle, rotor, drivetrain, dan menara</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan sub-sistem mekanis dan elektris di dalam satu unit pembangkit tenaga bayu modern.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih transisi seri *airfoil* (tebal ke tipis) yang sesuai dari $r/R = 0{,}15$ hingga ujung bilah.</p>
-  <h4>Poin bahasan</h4><p>Zona akar (silinder $\to$ *airfoil* tebal 30–40%, fokus kekuatan &amp; ketidakpekaan kekasaran); zona tengah (21–25%, kompromi $L/D$ &amp; momen); zona ujung (15–18%, fokus $L/D$ tinggi dan kebisingan rendah).</p>
-  <h4>Definisi &amp; notasi</h4><p>Koordinat ternormalisasi $r/R$, ketebalan relatif $t/c$, sudut punah kebisingan tepi belakang.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) tetapkan zona fungsional akar/tengah/ujung; (2) periksa sensitivitas kekotoran ($\Delta C_{l,\max}$); (3) pastikan transisi kelengkungan mulus agar tidak menimbulkan konsentrasi tegangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bilah modern 55–65 m memadukan penampang silinder pada flange akar, profil 30–35% di $r/R = 0{,}25\text{–}0{,}35$, profil 21–25% di $r/R = 0{,}50\text{–}0{,}70$, dan profil 18% menuju ujung bilah. Latihan: bandingkan dua kandidat profil ujung bilah berdasarkan rasio $L/D$ dan sensitivitas kekasaran.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup optimasi bentuk *airfoil* inversi berbasis CFD *adjoint*.</p>
-  <h4>Keterkaitan</h4><p>Mengarah langsung ke desain bilah Bab 8 dan struktur komposit Bab 11; merujuk Burton et al. (2021) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan profil tipis ber-*L/D* maksimum di dekat akar sehingga bilah melengkung berlebih atau patah akibat beban fatik.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 7: Metode Blade Element Momentum (BEM) Klasik dan Koreksi Prandtl</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menggabungkan teori momentum anulus dengan gaya *airfoil* 2D secara iteratif beserta koreksi kehilangan ujung/akar bilah Prandtl untuk menghitung daya dan gaya dorong rotor nyata.</p>
-  <details>
-  <summary><h3>A. Segitiga Kecepatan dan Proyeksi Gaya pada Elemen Bilah</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan hubungan vektor antara angin masuk, putaran bilah, dan sudut aliran relatif.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menurunkan sudut aliran $\phi$, sudut serang $\alpha$, serta koefisien gaya normal $C_n$ dan tangensial $C_t$.</p>
-  <h4>Poin bahasan</h4><p>Penjumlahan vektor kecepatan aksial $v_1(1-a)$ dan tangensial $\Omega r(1+a')$; pemisahan gaya menjadi komponen aksial (mendorong menara) dan tangensial (menghasilkan torsi).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut *pitch* total lokal $\theta = \theta_p + \beta$ (derajat), sudut aliran $\phi$, sudut serang $\alpha = \phi - \theta$, koefisien gaya normal $C_n$ dan tangensial $C_t$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$\tan\phi = \frac{v_1(1-a)}{\Omega r(1+a')} = \frac{1-a}{\lambda_r(1+a')}$; $\alpha = \phi - \theta$; $C_n = C_l\cos\phi + C_d\sin\phi$; $C_t = C_l\sin\phi - C_d\cos\phi$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $\phi = 12^\circ$, $\theta = 5^\circ$, $C_l = 1{,}00$, $C_d = 0{,}015$, maka $\alpha = 7^\circ$, $C_n = 1{,}00\cos 12^\circ + 0{,}015\sin 12^\circ = 0{,}981$, dan $C_t = 1{,}00\sin 12^\circ - 0{,}015\cos 12^\circ = 0{,}193$. Latihan: hitung $C_n$ dan $C_t$ saat $C_d = 0{,}08$ dan amati penurunan $C_t$.</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan bilah lurus tegak lurus sumbu rotasi (*no cone angle* dan *no tilt*).</p>
-  <h4>Keterkaitan</h4><p>Landasan utama Bab 7B–7F; merujuk Hansen (2015) Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Menukar tanda plus dan minus pada $C_t$ atau menggunakan sudut $\theta$ dalam satuan radian saat mengurangkan derajat.</p>
-  </details>
-  <details>
-  <summary><h3>B. Penyetaraan Elemen Bilah dan Momentum Anulus</h3></summary>
-  <p><strong>Catatan:</strong> Menghasilkan persamaan iteratif tertutup untuk memperbarui faktor induksi $a$ dan $a'$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menurunkan rumus pembaruan $a$ dan $a'$ pada setiap stasiun radial $r$ dari soliditas lokal $\sigma'$ dan $(C_n, C_t)$.</p>
-  <h4>Poin bahasan</h4><p>Independensi antar-anulus; penyetaraan $dT$ elemen vs momentum; penyetaraan $dQ$ elemen vs momentum; makna fisis soliditas $\sigma'$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Soliditas lokal $\sigma'(r) = \frac{B c(r)}{2\pi r}$ (tak berdimensi), jumlah bilah $B$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tanpa koreksi ujung: $a = \left[\frac{4\sin^2\phi}{\sigma' C_n} + 1\right]^{-1}$ dan $a' = \left[\frac{4\sin\phi\cos\phi}{\sigma' C_t} - 1\right]^{-1}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $\sigma' = 0{,}05$, $\phi = 12^\circ$, $C_n = 0{,}981$, $C_t = 0{,}193$, didapat $a = [4(0{,}0432)/(0{,}0491) + 1]^{-1} = 0{,}221$ dan $a' = [4(0{,}2034)/(0{,}00965) - 1]^{-1} = 0{,}0120$. Latihan: ulangi perhitungan jika $B$ berkurang dari 3 menjadi 2 bilah.</p>
-  <h4>Batas Cakupan</h4><p>Persamaan dasar belum menyertakan koreksi kehilangan ujung bilah Prandtl $F$ dan koreksi *turbulent wake*.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat langsung bagi Bab 7C dan 7D; merujuk Hansen (2015) Bab 6 dan Manwell et al. (2024) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan nilai $C_l, C_d$ tetap tanpa menghitung ulang $\alpha = \phi - \theta$ pada setiap iterasi.</p>
-  </details>
-  <details>
-  <summary><h3>C. Koreksi Kehilangan Ujung dan Akar Bilah Prandtl ($F$)</h3></summary>
-  <p><strong>Catatan:</strong> Memperbaiki asumsi jumlah bilah tak hingga akibat pusaran ujung bilah (*tip vortex*) dan pangkal bilah (*hub vortex*).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung faktor kehilangan Prandtl $F = F_{\text{tip}} F_{\text{hub}}$ dan memasukkannya ke persamaan induksi.</p>
-  <h4>Poin bahasan</h4><p>Penyamaan tekanan sisi hisap dan sisi tekan di ujung bilah mengurangi gaya angkat menuju nol di $r = R$; efek serupa pada pangkal bilah $r = R_{\text{hub}}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor kehilangan ujung $F_{\text{tip}}$, akar $F_{\text{hub}}$, faktor gabungan $F \in (0, 1]$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$F_{\text{tip}} = \frac{2}{\pi}\arccos\left[\exp\left(-\frac{B(R-r)}{2r\sin\phi}\right)\right]$ dan $F_{\text{hub}} = \frac{2}{\pi}\arccos\left[\exp\left(-\frac{B(r-R_{\text{hub}})}{2r\sin\phi}\right)\right]$; $F = F_{\text{tip}} F_{\text{hub}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $B=3$, $R=57$ m, $r=54$ m, $\phi = 8^\circ$, eksponen $f = \frac{3(3)}{2(54)\sin 8^\circ} = 0{,}5988$, sehingga $F_{\text{tip}} = \frac{2}{\pi}\arccos(e^{-0{,}5988}) = 0{,}630$. Latihan: hitung $F_{\text{tip}}$ pada $r = 30$ m dan jelaskan mengapa nilainya mendekati 1.</p>
-  <h4>Batas Cakupan</h4><p>Menghindari pembagian nol saat $r \to R$ dengan menetapkan batas atas numerik $r \le 0{,}995R$ atau $F_{\min} = 10^{-3}$.</p>
-  <h4>Keterkaitan</h4><p>Wajib disertakan dalam algoritma iterasi Bab 7D; merujuk Hansen (2015) Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan fungsi $\arccos$ dalam satuan radian tetapi mengalikan dengan $2/180$ alih-alih $2/\pi$.</p>
-  </details>
-  <details>
-  <summary><h3>D. Algoritma Iterasi Numerik BEM dan Konvergensi</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun urutan komputasi langkah demi langkah untuk menyelesaikan $a$ dan $a'$ pada seluruh segmen bilah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengimplementasikan prosedur iterasi BEM lengkap dengan *under-relaxation* dan koreksi Glauert-Buhl.</p>
-  <h4>Poin bahasan</h4><p>Inisialisasi $a=0, a'=0$; perhitungan $\phi, \alpha, C_l, C_d, C_n, C_t, F$; pembaruan $a$ dengan cabang Glauert ($a > a_c$); kriteria konvergensi $|a^{(k+1)} - a^{(k)}| < 10^{-5}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor relaksasi $\omega_r \in [0{,}2; 0{,}5]$, ambang konvergensi $\varepsilon = 10^{-5}$, lebar elemen $\Delta r$ (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) tebak $a, a'$; (2) hitung $\phi$; (3) cari $C_l, C_d$ dari polar; (4) hitung $C_n, C_t, F$; (5) hitung $a_{\text{baru}}$ (gunakan cabang Glauert jika $a > 0{,}2$ atau $a > 1/3$ Buhl); (6) relaksasi $a \leftarrow (1-\omega_r)a + \omega_r a_{\text{baru}}$; (7) ulangi hingga konvergen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pembagian bilah menjadi 20–30 elemen, algoritma biasanya konvergen dalam 15–40 iterasi per elemen dengan waktu komputasi milidetik di Python. Latihan: tuliskan pseudokode BEM 1-skrip untuk satu kecepatan angin $v_1 = 8$ m/s.</p>
-  <h4>Batas Cakupan</h4><p>Model BEM tunak belum menangani dinamika *inflow* atau *yaw* miring (dibahas ringkas pada Bab 9).</p>
-  <h4>Keterkaitan</h4><p>Digunakan untuk membangun kurva daya Bab 13 dan validasi Bab 15; merujuk Hansen (2015) Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Tidak memakai *under-relaxation* sehingga iterasi berosilasi liar di sekitar sudut *stall*.</p>
-  </details>
-  <details>
-  <summary><h3>E. Integrasi Gaya Dorong, Torsi, dan Koefisien Daya Rotor</h3></summary>
-  <p><strong>Catatan:</strong> Menjumlahkan kontribusi seluruh elemen radial untuk memperoleh performa global turbin.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung $T, Q, P, C_p$, dan $C_T$ total menggunakan aturan trapesium atau Simpson sepanjang bentang bilah.</p>
-  <h4>Poin bahasan</h4><p>Integrasi dari $R_{\text{hub}}$ hingga $R$; perbedaan gaya normal terhadap momen lentur akar bilah (*flapwise root bending moment*, $M_{\text{root}}$); verifikasi konvergensi jumlah elemen.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya mekanis rotor $P = \Omega Q$ (W), momen lentur akar $M_{\text{flap}} = \int_{R_{\text{hub}}}^{R} (r - R_{\text{hub}})\,dF_n$ (N$\cdot$m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$T = B\int_{R_{\text{hub}}}^{R} p_n(r)\,dr$ dan $Q = B\int_{R_{\text{hub}}}^{R} r\,p_t(r)\,dr$, dengan $p_n = \frac{1}{2}\rho v_{\text{rel}}^2 c C_n$ dan $p_t = \frac{1}{2}\rho v_{\text{rel}}^2 c C_t$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika jumlah bilah $B=3$ dan integrasi satu bilah menghasilkan torsi 550 kN$\cdot$m pada $\Omega = 1{,}4$ rad/s, maka daya rotor $P = 3(550)(1{,}4) = 2.310$ kW. Latihan: hitung momen lentur akar jika beban normal rata-rata $p_n = 4$ kN/m sepanjang bilah 50 m dari $r=2$ m ke $52$ m.</p>
-  <h4>Batas Cakupan</h4><p>Belum memperhitungkan rugi mekanis *drivetrain* dan efisiensi generator.</p>
-  <h4>Keterkaitan</h4><p>Keluaran integrasi menjadi input utama analisis beban struktur Bab 11 dan 14; merujuk Hansen (2015) Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengalikan hasil integrasi satu bilah dengan jumlah bilah $B$.</p>
-  </details>
-  <details>
-  <summary><h3>F. Validasi Kode BEM dan Perbandingan dengan CFD</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan akurasi, biaya komputasi, dan batas penggunaan metode BEM terhadap CFD RANS/LES.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menilai kapan BEM memadai untuk desain awal dan kapan simulasi CFD 3D diperlukan.</p>
-  <h4>Poin bahasan</h4><p>Waktu komputasi BEM (milidetik) vs CFD (jam hingga hari); ketidakpastian BEM di dekat akar dan ujung (*tip vortex roll-up*); peran uji terowongan angin dan data SCADA.</p>
-  <h4>Definisi &amp; notasi</h4><p>Galat relatif prediksi $C_p$ (%), biaya komputasi (CPU-jam).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi bertahap: (1) uji pada kasus Betz/Glauert ideal; (2) cocokkan dengan kurva daya referensi (misal NREL 5 MW); (3) periksa distribusi beban normal radial.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada operasi desain di bawah kecepatan terukur dengan aliran aksial lurus, BEM yang dilengkapi koreksi Prandtl dan Glauert umumnya memprediksi $C_p$ dan gaya dorong dalam beberapa persen dari simulasi CFD jauh lebih mahal. Latihan: jelaskan dua kondisi aliran di mana BEM wajib diverifikasi dengan CFD.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengajarkan pembuatan *mesh* atau seting solver CFD Navier-Stokes secara rinci.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 7 sebelum perancangan geometri bilah Bab 8; merujuk Burton et al. (2021) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai hasil BEM di luar kondisi validitasnya (misalnya *stall* dalam atau aliran *yaw* sangat besar) tanpa koreksi tambahan.</p>
+  <h4>Tujuan</h4><p>Mampu mengidentifikasi jalur aliran energi mekanis dari bilah hingga transformator di dasar menara.</p>
+  <h4>Poin bahasan</h4><p>Hub, *pitch bearing*, poros utama, *gearbox* (atau *direct-drive*), rem cakram, generator, *yaw drive*, anemometer nacelle, dan menara tubular baja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rantai konversi: energi angin $\to$ rotor (torsi besar, rpm rendah) $\to$ gearbox (rasio $\approx 1:100$ bila ada) $\to$ generator $\to$ konverter penuh/DFIG.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Telusuri fungsi tiap komponen utama beserta titik pemantauan getaran dan suhunya dalam skema pemeliharaan prediktif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: turbin 3 MW berputar pada $12\ \text{rpm}$ menghasilkan torsi poros utama $2{,}39\ \text{MN}\cdot\text{m}$; dengan gearbox rasio $1:100$, generator berputar $1.200\ \text{rpm}$ pada torsi jauh lebih kecil ($23{,}9\ \text{kN}\cdot\text{m}$). Latihan: hitung torsi poros utama untuk turbin $2{,}5\ \text{MW}$ pada $13\ \text{rpm}$. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Rancangan detail roda gigi planet dan lilitan stator generator berada di rumpun Elemen Mesin dan Teknik Kelistrikan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi peta sistem untuk pembahasan kendali *pitch* dan *torque* di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Meremehkan ukuran torsi statis poros utama saat hanya melihat daya MW tanpa membagi kecepatan sudut rendah $\omega$.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Perancangan Geometri Bilah: Distribusi Chord dan Sudut Puntir (Twist)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas prosedur perancangan bentuk luar aerodinamis bilah dari nol berdasarkan teori optimal Glauert dan penyesuaian manufaktur.</p>
+<summary><h2>Bab 5: Geometri Airfoil dan Mekanisme Gaya Lift–Drag</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara penampang sayap (airfoil) menghasilkan gaya angkat jauh lebih besar dari gaya hambat sebagai penggerak torsi turbin modern.</p>
   <details>
-  <summary><h3>A. Penentuan Parameter Desain Utama ($D, B, \lambda_d, C_{l,d}$)</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan spesifikasi awal sebelum menghitung distribusi *chord* dan sudut puntir.</p>
+  <summary><h3>A. Nomenklatur geometri airfoil: chord, camber, dan ketebalan</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan parameter bentuk penampang 2D yang menentukan sifat aerodinamik bilah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih rasio kecepatan ujung desain $\lambda_d$ dan titik operasi $C_{l,d}$ pada rasio $L/D$ maksimum.</p>
-  <h4>Poin bahasan</h4><p>Penentuan daya target dan rapat daya rotor ($P_r / A$); alasan pemilihan $B = 3$ untuk stabilitas momen inersia *yaw* dan estetika; pemilihan $\alpha_d$ sedikit di bawah sudut *stall* sebagai margin keamanan hembusan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya spesifik $p_s = P_r / A$ (W/m$^2$), $\lambda_d$, koefisien angkat desain $C_{l,d}$, margin *stall* $\Delta\alpha$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hubungan awal diameter rotor: $D = \sqrt{\frac{4 P_r}{\pi p_s}}$. Untuk angin darat kelas sedang-rendah, turbin modern umumnya memiliki $p_s \approx 220\text{–}300$ W/m$^2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk daya $2.500$ kW dan $p_s = 245$ W/m$^2$, diperoleh $D = \sqrt{4(2.500.000)/(\pi\cdot 245)} = 114{,}0$ m (identik dengan skala Gamesa G114-2,5 MW). Latihan: hitung $D$ yang dibutuhkan untuk turbin 3,6 MW dengan $p_s = 271$ W/m$^2$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup optimasi rinci biaya bilah terhadap tinggi menara pada level proyek.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat bagi Bab 8B–8E; merujuk Manwell et al. (2024) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Memilih $\alpha_d$ tepat di puncak $C_{l,\max}$ sehingga hembusan angin kecil langsung memicu *stall* dan kehilangan daya.</p>
+  <h4>Tujuan</h4><p>Mampu membaca kode seri airfoil klasik (NACA 4-digit) dan keluarga khusus turbin angin (NREL S-series, DU, RISØ).</p>
+  <h4>Poin bahasan</h4><p>Tepi depan (*leading edge*), tepi belakang (*trailing edge*), garis chord $c$, garis camber rata-rata, ketebalan relatif $t/c$, serta alasan pangkal bilah tebal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio ketebalan relatif $t/c$: pangkal bilah $30\text{–}45\%$ (atau silinder $100\%$), tengah $21\text{–}25\%$, ujung bilah $15\text{–}18\%$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi tuntutan dominan setiap stasiun radial: kekuatan lentur di akar bilah vs rasio *lift-to-drag* tinggi di ujung bilah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: airfoil NACA 4418 memiliki camber maksimum $4\%$ di posisi $40\%$ chord dan ketebalan maksimum $18\%$ chord. Untuk chord $c = 2{,}5\ \text{m}$, tebal maksimumnya $0{,}45\ \text{m}$. Latihan: tafsirkan arti kode NACA 63-418 secara garis besar. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Pembuatan geometri spline airfoil lewat optimasi invers (XFOIL) berada di luar cakupan buku pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat bagi pemilihan airfoil per stasiun radial pada Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Memakai airfoil sangat tipis ($t/c = 9\%$) di pangkal bilah dekat hub yang sebenarnya membutuhkan inersia penampang besar terhadap lentur.</p>
   </details>
   <details>
-  <summary><h3>B. Distribusi *Chord* Optimal Betz dan Schmitz</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus distribusi panjang *chord* sepanjang bentang bilah untuk ekstraksi daya maksimum.</p>
+  <summary><h3>B. Distribusi tekanan, teori Bernoulli, dan asal gaya angkat</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme fisik perbedaan tekanan antara sisi isap (atas) dan sisi tekan (bawah) airfoil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung panjang *chord* lokal $c(r)$ menggunakan formulasi Betz (tanpa rotasi *wake*) dan Schmitz (dengan rotasi *wake*).</p>
-  <h4>Poin bahasan</h4><p>Perbandingan bentuk *chord* Betz vs Schmitz di dekat akar; mengapa *chord* membesar tajam ke arah akar sehingga harus dipotong (*linearized*) demi manufaktur dan transportasi jalan raya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang *chord* optimal $c_{\text{opt}}(r)$ (m), sudut aliran lokal $\phi(r)$ (rad atau derajat), $C_{l,d}$, jumlah bilah $B$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rumus Schmitz: $c_{\text{opt}}(r) = \frac{16\pi r}{B\,C_{l,d}}\sin^2\left(\frac{1}{3}\arctan\frac{R}{\lambda_d r}\right)$. Rumus Betz: $c_{\text{opt}}(r) = \frac{8\pi r}{B\,C_{l,d}}(1 - \cos\phi)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $r = 30$ m, $B = 3$, $C_{l,d} = 1{,}0$, dan $\phi = 8^\circ$, rumus Betz memberi $c_{\text{opt}} = \frac{8\pi(30)}{3(1{,}0)}(1 - \cos 8^\circ) = 2{,}446$ m. Latihan: hitung $c_{\text{opt}}$ pada $r = 10, 20, 40, 55$ m untuk $R = 57$ m.</p>
-  <h4>Batas Cakupan</h4><p>Di atas batas transportasi jalan (umumnya *chord* maksimum 4,0–4,5 m), profil harus dimodifikasi secara struktural.</p>
-  <h4>Keterkaitan</h4><p>Dipakai langsung dalam linearisasi Bab 8D; merujuk Hansen (2015) Bab 8 dan Manwell et al. (2024) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan *chord* mendekati nol persis di $r=R$ atau selebar 8 m di dekat akar tanpa mempertimbangkan batas angkut.</p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan hubungan percepatan aliran, sirkulasi (Kutta–Joukowski), dan gaya resultan aerodinamik.</p>
+  <h4>Poin bahasan</h4><p>Koefisien tekanan $C_p = (p - p_\infty)/q$, titik stagnasi di tepi depan, puncak isapan sisi atas, dan gaya gesek kulit pada lapisan batas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan dinamik $q = \frac{1}{2}\rho W^2$; gaya angkat $L = q c C_l$ dan gaya hambat $D = q c C_d$ per satuan bentang bilah (N/m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Integrasikan distribusi tekanan normal dan tegangan geser tangensial sepanjang permukaan, lalu proyeksikan tegak lurus dan sejajar arah aliran relatif $W$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada segmen bilah chord $c = 1{,}5\ \text{m}$, kecepatan relatif $W = 60\ \text{m/s}$, $\rho = 1{,}225$, dan $C_l = 1{,}0$, gaya angkat per meter bentang mencapai $L' = 3.307{,}5\ \text{N/m}$. Latihan: hitung gaya hambat $D'$ bila $C_d = 0{,}012$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan Navier–Stokes lapisan batas turbulen penuh (dibahas di Buku 09–10 Mekanika Fluida).</p>
+  <h4>Keterkaitan</h4><p>Mendasari dekomposisi gaya aksial dan tangensial pada teori BEM di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Memakai penjelasan keliru 'waktu tempuh sama' (*equal transit time*) untuk menerangkan mengapa udara di atas airfoil mengalir lebih cepat.</p>
   </details>
   <details>
-  <summary><h3>C. Distribusi Sudut Puntir (*Twist*, $\beta(r)$) Optimal</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung sudut puntir geometrik agar setiap stasiun radial bekerja mendekati sudut serang desain $\alpha_d$.</p>
+  <summary><h3>C. Sudut serang (angle of attack) dan kurva polars C_l, C_d, C_m</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan ketergantungan koefisien gaya angkat, hambat, dan momen angguk terhadap orientasi airfoil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan profil sudut $\theta(r)$ dan puntir $\beta(r) = \theta(r) - \theta_{\text{tip}}$ dari akar hingga ujung bilah.</p>
-  <h4>Poin bahasan</h4><p>Kenaikan sudut datang $\phi$ ke arah akar akibat kecepatan tangensial $\Omega r$ yang lebih kecil; efek *twist* besar di pangkal (10°–20°) dan mengecil mendekati ujung (0°–2°).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut aliran optimal $\phi_{\text{opt}}(r) = \frac{2}{3}\arctan\left(\frac{1}{\lambda_r}\right)$, sudut puntir lokal $\beta(r)$ (derajat).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$\theta(r) = \phi_{\text{opt}}(r) - \alpha_d$ dan $\beta(r) = \theta(r) - \theta(R)$. Pada $a=1/3, a'\approx 0$: $\phi_{\text{opt}} \approx \arctan\left(\frac{2}{3\lambda_r}\right)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $\lambda_d = 8$ dan $\alpha_d = 6^\circ$, pada $r/R = 0{,}2$ ($\lambda_r = 1{,}6$) diperoleh $\phi_{\text{opt}} = \frac{2}{3}\arctan(1/1{,}6) = 21{,}34^\circ$, sehingga $\theta = 15{,}34^\circ$. Pada $r/R = 0{,}9$ ($\lambda_r = 7{,}2$), $\phi_{\text{opt}} = 5{,}27^\circ$ sehingga $\theta = -0{,}73^\circ$. Latihan: hitung selisih puntir total antara $r/R = 0{,}2$ dan $0{,}9$.</p>
-  <h4>Batas Cakupan</h4><p>Sudut *pitch* absolut diatur dinamis saat operasi di atas kecepatan angin terukur (Bab 13).</p>
-  <h4>Keterkaitan</h4><p>Menentukan bentuk cetakan (*mold*) bilah pada Bab 11; merujuk Manwell et al. (2024) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Membuat bilah tanpa puntir (*untwisted*) untuk turbin skala MW yang mengakibatkan akar selalu *stall* atau ujung bekerja tidak efisien.</p>
+  <h4>Tujuan</h4><p>Mampu membaca kurva $C_l(\alpha)$, $C_d(\alpha)$, dan menemukan sudut serang efisiensi maksimum.</p>
+  <h4>Poin bahasan</h4><p>Daerah linear (kemiringan $\approx 2\pi\ \text{rad}^{-1}$), sudut serang tanpa lift $\alpha_0$, *pitching moment* $C_m$ terhadap *quarter-chord*, dan batas linearitas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kemiringan teoretis airfoil tipis tak kental: $\frac{dC_l}{d\alpha} \approx 2\pi\ \text{rad}^{-1} \approx 0{,}11\ \text{derajat}^{-1}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Plot $C_l$ dan $C_d$ terhadap $\alpha$ pada bilangan Reynolds desain, lalu tandai daerah operasi aman jauh di bawah titik *stall*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: airfoil ber-camber dengan $\alpha_0 = -3^\circ$ pada $\alpha = 5^\circ$ memberikan $C_l$ ideal sekitar $0{,}11 \times 8 = 0{,}88$ (nilai uji angin aktual biasanya sedikit lebih rendah karena ketebalan lapisan batas). Latihan: sebutkan arti nilai $C_m$ negatif di sekitar $0{,}25c$. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Pengukuran terowongan angin dengan koreksi dinding terowongan hanya disinggung ringkas.</p>
+  <h4>Keterkaitan</h4><p>Menjadi tabel input wajib pada perhitungan iteratif BEM Bab 7B.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil kurva polar airfoil dari uji model kecil ($\text{Re} = 10^5$) lalu memakainya mentah-mentah pada bilah 57 m ($\text{Re} = 5\times 10^6$).</p>
   </details>
   <details>
-  <summary><h3>D. Linearisasi *Chord*, Batas Transportasi, dan Penyesuaian Akar Bilah</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah kurva *chord* ideal menjadi geometri praktis yang ekonomis untuk dicetak dan diangkut.</p>
+  <summary><h3>D. Rasio lift-to-drag (L/D) dan dampaknya terhadap torsi rotor</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan mengapa memaksimalkan rasio $C_l/C_d$ jauh lebih penting daripada mengejar $C_l$ puncak saja.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan linearisasi *chord* antara $r/R = 0{,}25$ dan $0{,}95$ serta mengevaluasi penurunan kecil $C_p$ yang dihasilkan.</p>
-  <h4>Poin bahasan</h4><p>Pemangkasan *chord* maksimum ($c_{\max} \le 4{,}2\text{–}4{,}5$ m) untuk melewati jalan raya dan jembatan; transisi akar ke lingkaran *root flange*; penipisan ujung (*tip taper*) atau *winglet* untuk menekan pusaran ujung.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kemiringan *chord* linear $dc/dr$, faktor *taper*, diameter baut pangkal bilah.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) kunci $c$ di $r/R = 0{,}7$ dan $0{,}9$; (2) tarik garis lurus ke $r/R = 0{,}25$; (3) potong $c_{\max}$ bila melebihi batas logistik; (4) uji ulang performa dengan kode BEM Bab 7.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: linearisasi *chord* pada turbin 3 bilah modern umumnya hanya menurunkan $C_p$ puncak sebesar 1%–2% tetapi memangkas biaya cetakan dan mempermudah pengangkutan darat secara signifikan. Latihan: bandingkan $C_p$ bilah ideal vs bilah terlinearisasi pada skrip BEM sederhana.</p>
-  <h4>Batas Cakupan</h4><p>Optimasi bentuk *tip* aeroakustik (*serrated trailing edge*) diuraikan singkat pada Bab 19.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan desain aerodinamis dengan kendala manufaktur dan struktur Bab 11; merujuk Burton et al. (2021) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Memaksakan bentuk hiperbolik eksak pada akar bilah tanpa mengecek ruang tanam baut (*root studs*) dan lebar truk pengangkut.</p>
+  <h4>Tujuan</h4><p>Mampu memilih sudut serang desain yang memaksimalkan koefisien daya $C_P$ turbin.</p>
+  <h4>Poin bahasan</h4><p>Kurva $C_l/C_d$ vs $\alpha$, nilai puncak lazim airfoil turbin ($L/D \approx 80\text{–}140$ di $\text{Re}$ tinggi), dan pengaruh kekotoran serangga/debu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio luncur (*glide ratio*): $G = \frac{L}{D} = \frac{C_l}{C_d}$; penurunan $L/D$ dari $100$ ke $25$ dapat memangkas $C_P$ beberapa persen penuh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cari titik singgung garis dari titik asal pada kurva $C_l$–$C_d$ (polar drag) untuk mengidentifikasi $\alpha_{\text{opt}}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika pada $\alpha = 6^\circ$ diperoleh $C_l = 1{,}05$ dan $C_d = 0{,}009$, maka $L/D = 116{,}7$. Jika kekasaran tepi depan menaikkan $C_d$ menjadi $0{,}021$, maka $L/D$ anjlok ke $50$. Latihan: jelaskan efek langsung penurunan $L/D$ terhadap torsi saat angin sedang. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Perawatan pencucian bilah dan pelapisan hidrofobik dibahas secara kualitatif pada Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Dipakai langsung dalam rumus sudut serang desain Bab 9A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sudut serang tepat pada $C_{l,\max}$ adalah titik kerja terbaik, padahal $C_d$ di sana melonjak tajam dan menurunkan $L/D$.</p>
   </details>
   <details>
-  <summary><h3>E. Evaluasi Kurva $C_p(\lambda, \theta_p)$ dari Desain Bilah</h3></summary>
-  <p><strong>Catatan:</strong> Menghasilkan peta permukaan kinerja rotor sebagai dasar kendali torsi dan *pitch*.</p>
+  <summary><h3>E. Pengaruh bilangan Reynolds dan kekasaran permukaan bilah</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan sensitivitas kinerja airfoil terhadap skala ukuran bilah dan kondisi kebersihan tepi depan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca kontur $C_p(\lambda, \theta_p)$ untuk menemukan pasangan $(\lambda_{\text{opt}}, \theta_{p,\text{opt}})$ serta sensitivitas daya terhadap sudut *pitch*.</p>
-  <h4>Poin bahasan</h4><p>Puncak tunggal $C_{p,\max}$ pada rezim operasi parsial; kemiringan kurva $\partial C_p / \partial \theta_p$ untuk pengendalian daya di atas $v_{\text{rated}}$; kurva $C_T(\lambda, \theta_p)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Peta koefisien daya $C_p(\lambda, \theta_p)$, sudut *pitch* kolektif $\theta_p$ (derajat).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: jalankan BEM untuk kisi $\lambda \in [3, 12]$ dan $\theta_p \in [-4^\circ, 25^\circ]$ lalu cari nilai maksimum global $C_p$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: peta $C_p(\lambda, \theta_p)$ menunjukkan bahwa menaikkan $\theta_p$ ke arah *feathering* ($+$) menurunkan $C_p$ dan gaya dorong $C_T$ secara drastis pada angin kencang. Latihan: jelaskan arti fisik nilai $\theta_p = 90^\circ$ pada kondisi parkir darurat.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pengendali MPC atau *individual pitch control* penuh.</p>
-  <h4>Keterkaitan</h4><p>Input langsung bagi Bab 13 (sistem kendali turbin); merujuk Hansen (2015) Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpan hanya satu kurva $C_p(\lambda)$ tanpa sudut *pitch* sehingga tidak dapat memodelkan pembatasan daya di atas $v_{\text{rated}}$.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 9: Aerodinamika Tiga Dimensi, Stall Dinamis, dan Keadaan Turbulent Wake</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas fenomena aerodinamis lanjutan yang melampaui asumsi aliran 2D tunak, terutama efek rotasi di akar bilah, sudut miring *yaw*, dan respons transien hembusan angin.</p>
-  <details>
-  <summary><h3>A. Efek Rotasi 3D (*Stall Delay* / Pompa Sentrifugal)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa bilah berputar mampu menghasilkan $C_l$ jauh lebih tinggi dari data terowongan angin 2D di dekat akar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan koreksi Snel atau Du-Selig untuk memodifikasi koefisien angkat 2D di daerah akar bilah ($r/R < 0{,}4$).</p>
-  <h4>Poin bahasan</h4><p>Gaya sentrifugal memompa lapisan batas yang terpisah ke arah ujung bilah; gaya Coriolis menekan ketebalan separasi sehingga menunda *stall*; pengaruh besar rasio $c/r$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor koreksi 3D $f_L$, koefisien angkat potensial $C_{l,\text{pot}} = 2\pi(\alpha - \alpha_0)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rumus koreksi Snel: $C_{l,3D} = C_{l,2D} + 3\left(\frac{c}{r}\right)^2 (C_{l,\text{pot}} - C_{l,2D})$ (dibatasi pada bagian akar bilah dengan $\alpha > \alpha_{\text{stall}}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: di $r/R = 0{,}25$ dengan $c/r = 0{,}25$, faktor $3(c/r)^2 = 0{,}1875$, menaikkan $C_l$ sebesar hampir 19% dari selisih terhadap garis potensial. Latihan: hitung pengaruhnya bila $c/r = 0{,}05$ (ujung bilah) dan simpulkan mengapa efek 3D kecil di ujung.</p>
-  <h4>Batas Cakupan</h4><p>Model analitik ini merupakan pendekatan semi-empiris; akurasi tertinggi diperoleh melalui CFD 3D.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan model BEM Bab 7; merujuk Hansen (2015) Bab 3 dan Burton et al. (2021) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan koreksi Snel di seluruh bentang bilah termasuk bagian luar di mana aliran sudah dominan 2D.</p>
-  </details>
-  <details>
-  <summary><h3>B. Model Aliran Miring (*Yawed Inflow*) dan Ketidaksimetrian Beban</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis efek ketidakselarasan antara arah angin dan sumbu rotor terhadap daya dan beban siklik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung penurunan daya akibat sudut *yaw* $\gamma$ dan memahami munculnya beban bolak-balik frekuensi 1P.</p>
-  <h4>Poin bahasan</h4><p>Hukum kosinus ideal $P(\gamma) \approx P_0 \cos^3\gamma$ vs data empiris $\cos^p\gamma$ ($p \approx 1{,}8\text{–}2{,}0$); variasi sudut azimutal kecepatan relatif; model *skewed wake* Glauert.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut *yaw* $\gamma$ (derajat), sudut azimut $\psi$ (derajat), eksponen rugi *yaw* $p$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pendekatan empiris daya pada aliran miring: $P(\gamma) = P_0 \cos^p\gamma$ (dengan $p \approx 2$ untuk turbin utilitas modern). Koreksi induksi *skewed wake*: $a(\psi) = a_0\left[1 + K(\chi)\frac{r}{R}\sin\psi\right]$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan $p = 2$, kesalahan *yaw* sebesar $\gamma = 15^\circ$ menurunkan daya sebesar $1 - \cos^2 15^\circ = 6{,}7\%$ (bukan hanya 3,4%). Latihan: bandingkan rugi daya pada $\gamma = 10^\circ$ dan $\gamma = 20^\circ$ untuk $p=2$ vs $p=3$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup pemodelan *wake steering* penuh antar-barisan turbin (disinggung di Bab 16).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan aerodinamika ke sistem *yaw* Bab 12 dan optimasi *wake* Bab 16; merujuk Hansen (2015) Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap kesalahan *yaw* $10^\circ\text{–}15^\circ$ dapat diabaikan karena $\cos 15^\circ \approx 0{,}97$.</p>
-  </details>
-  <details>
-  <summary><h3>C. *Dynamic Stall* dan Model Beddoes-Leishman Ringkas</h3></summary>
-  <p><strong>Catatan:</strong> Membahas lonjakan gaya angkat sesaat (*overshoot*) saat sudut serang berubah cepat akibat hembusan atau *tower shadow*.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mekanisme histeresis kurva $C_l(\alpha)$ pada aliran tak tunak dan dampaknya pada beban *fatigue*.</p>
-  <h4>Poin bahasan</h4><p>Pembentukan dan pelepasan pusaran tepi depan (*leading-edge vortex*); beda antara *dynamic stall* terlampaui vs *static stall*; dampak pada getaran *edgewise* dan *flapwise* bilah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Frekuensi tereduksi $k_r = \frac{\omega c}{2 v_{\text{rel}}}$ (tak berdimensi), konstanta waktu peluruhan separasi $\tau_f = 4 c / v_{\text{rel}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika $k_r > 0{,}05$, aliran harus dianggap tak tunak (*unsteady*). Model Øye relaksasi derajat satu: $\tau_f \frac{df_s}{dt} + f_s = f_s^{\text{stat}}$, dengan $C_l = f_s C_{l,\text{att}} + (1-f_s) C_{l,\text{sep}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $c = 2{,}0$ m, $v_{\text{rel}} = 40$ m/s, dan frekuensi gangguan 1P sebesar $\omega = 1{,}5$ rad/s, $k_r = 1{,}5(2)/(80) = 0{,}0375$; namun pada gangguan 3P ($4{,}5$ rad/s), $k_r = 0{,}1125 > 0{,}05$ sehingga efek tak tunak signifikan. Latihan: hitung konstanta waktu $\tau_f$ pada contoh tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Implementasi matriks penuh Beddoes-Leishman 12-state tidak diturunkan; disajikan konsep dan parameter kunci.</p>
-  <h4>Keterkaitan</h4><p>Menjadi input bagi simulasi beban aeroelastik Bab 11 dan 14; merujuk Hansen (2015) Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Memakai polar *airfoil* statis murni untuk menghitung beban puncak akibat hembusan angin cepat (*gust*).</p>
-  </details>
-  <details>
-  <summary><h3>D. *Dynamic Inflow* dan Respons Transien Perubahan *Pitch*</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan keterlambatan respons kecepatan induksi *wake* saat sudut *pitch* bilah digerakkan cepat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami munculnya lonjakan daya/gaya dorong sesaat (*overshoot*) saat pengendali melakukan *pitching*.</p>
-  <h4>Poin bahasan</h4><p>Inersia massa udara di dalam tabung arus; perbandingan waktu respons aktuator *pitch* (~detik) terhadap waktu transit *wake* ($D/v_1$); pemodelan Øye *dynamic inflow* dua persamaan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Konstanta waktu lambat $\tau_1 = \frac{1{,}1}{1-1{,}3a}\frac{R}{v_1}$ (s) dan konstanta waktu cepat $\tau_2$ (s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur kualitatif: bila laju perubahan *pitch* cepat dibanding $\tau_1$, gaya aerodinamis bereaksi dengan kecepatan induksi lama terlebih dahulu sehingga terjadi lonjakan torsi/gaya dorong sebelum turun ke nilai tunak baru.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $R = 57$ m, $v_1 = 10$ m/s, dan $a = 0{,}3$, $\tau_1 = \frac{1{,}1}{0{,}61}(5{,}7) = 10{,}28$ detik — jauh lebih lama dibanding perubahan *pitch* $5^\circ$/detik. Latihan: hitung $\tau_1$ untuk rotor 15 MW ($R = 120$ m) pada $v_1 = 10$ m/s.</p>
-  <h4>Batas Cakupan</h4><p>Hanya dibahas pada level konsep dan estimasi orde besar konstanta waktu.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan dinamika *loop* kendali pada Bab 13; merujuk Hansen (2015) Bab 9 dan Burton et al. (2021) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Merancang pengendali *pitch* terlalu agresif dengan asumsi *inflow* berubah seketika (*quasi-steady*).</p>
-  </details>
-  <details>
-  <summary><h3>E. Bayangan Menara (*Tower Shadow*) dan Ketidakseragaman *Wind Shear*</h3></summary>
-  <p><strong>Catatan:</strong> Mengukur eksitasi beban periodik 1P dan 3P akibat bilah melintasi menara dan perbedaan tinggi atas-bawah rotor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung variasi kecepatan angin antara puncak dan dasar sapuan rotor serta implikasi kelelahan struktur.</p>
-  <h4>Poin bahasan</h4><p>Beda kecepatan atas vs bawah rotor pada turbin berdiameter besar; model potensial defisit kecepatan di depan menara silinder (*upwind*) vs *wake* tajam di belakang menara (*downwind*).</p>
-  <h4>Definisi &amp; notasi</h4><p>Diameter menara $D_t$ (m), jarak bebas rotor ke menara $x$ (m), defisit kecepatan relatif $\Delta v / v$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Model aliran potensial di depan menara berjarak $x$ (di bidang $y$): $v(x, y) = v_0\left[1 - \frac{(D_t/2)^2(x^2-y^2)}{(x^2+y^2)^2}\right]$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $D_t = 4{,}0$ m dan jarak depan $x = 6{,}0$ m tepat di depan sumbu menara ($y=0$), defisit kecepatan adalah $(2/6)^2 = 11{,}1\%$, menghasilkan pulsa beban 3P setiap kali salah satu bilah lewat. Latihan: hitung defisit serupa jika jarak aman diperbesar menjadi $x = 8{,}0$ m.</p>
-  <h4>Batas Cakupan</h4><p>Interaksi aeroelastik struktur menara dibahas terpadu pada Bab 14.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan sumber beban siklik bagi analisis *fatigue* Bab 11; merujuk Burton et al. (2021) Bab 3 &amp; 5.</p>
-  <h4>Kesalahan umum</h4><p>Merancang *rotor overhang* terlalu pendek sehingga selain risiko benturan ujung bilah, defisit *tower shadow* juga mempercepat *fatigue*.</p>
+  <h4>Tujuan</h4><p>Mampu memprediksi pergeseran kinerja antara turbin skala mikro dan turbin komersial multi-MW.</p>
+  <h4>Poin bahasan</h4><p>Definisi $\text{Re} = W c / \nu$, transisi laminar–turbulen pada permukaan bilah, serta desain airfoil *roughness-insensitive*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Orde bilangan Reynolds: turbin kecil $\text{Re} \approx 10^5\text{–}3\times 10^5$; turbin utilitas 2–5 MW $\text{Re} \approx 3\times 10^6\text{–}8\times 10^6$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $\text{Re}$ di tiap stasiun radial memakai kecepatan relatif $W$ dan panjang chord $c$, lalu pilih kurva polar yang bersesuaian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $r = 40\ \text{m}$, $W = 55\ \text{m/s}$, $c = 1{,}8\ \text{m}$, dan udara $\nu = 1{,}51 \times 10^{-5}\ \text{m}^2/\text{s}$, diperoleh $\text{Re} = 6{,}56 \times 10^6$. Latihan: hitung $\text{Re}$ untuk turbin mikro $W = 12\ \text{m/s}$, $c = 0{,}15\ \text{m}$. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memodelkan pembentukan es atmosfer (*icing*) tropis rendah.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan langsung sifat viskositas kinematik udara dari Buku 01 (Mekanika Fluida) ke aerodinamika bilah.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan bilah yang baru selesai dipoles di pabrik tetap menghasilkan daya sama setelah bertahun-tahun tererosi hujan dan debu.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Klasifikasi Turbin Angin: HAWT, VAWT, dan Evolusi Turbin Modern</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membandingkan arsitektur sumbu horizontal (HAWT) dan vertikal (VAWT) beserta tren peningkatan ukuran rotor modern untuk darat dan lepas pantai.</p>
+<summary><h2>Bab 6: Stall Aerodinamik, Dinamika Tak Tunak, dan Segitiga Kecepatan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas separasi aliran saat sudut serang terlalu besar serta menyusun vektor segitiga kecepatan yang memutar rotor turbin.</p>
   <details>
-  <summary><h3>A. Turbin Sumbu Horizontal (HAWT): *Upwind* vs *Downwind*</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa konfigurasi 3 bilah *upwind* mendominasi pasar PLTB utilitas global.</p>
+  <summary><h3>A. Mekanisme separasi aliran dan stall statis</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan mengapa gaya angkat anjlok mendadak dan gaya hambat melonjak saat sudut serang melampaui titik kritis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan keunggulan dan kelemahan konfigurasi *upwind* vs *downwind* serta jumlah bilah 2 vs 3.</p>
-  <h4>Poin bahasan</h4><p>Keunggulan *upwind* (tanpa *tower wake* tajam, kebisingan impulsif rendah); kebutuhan motor *yaw* aktif; keunggulan *downwind* (orientasi pasif, tetapi bising dan beban fatik tinggi); perbandingan estetika dan dinamika inersia 2 vs 3 bilah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut *cone* $\theta_c$ (derajat), sudut *tilt* $\theta_t$ (derajat), jarak bebas *tip-to-tower* (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi jarak aman bilah: gunakan kombinasi *tilt* ($4^\circ\text{–}6^\circ$), *cone* ($2^\circ\text{–}4^\circ$), *overhang*, dan defleksi bilah maksimum akibat hembusan ekstrem agar jarak bersih tetap positif sesuai IEC 61400-1:2019.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: hampir seluruh PLTB komersial skala MW (termasuk Sidrap dan Jeneponto) memakai HAWT 3 bilah *upwind* dengan kendali *pitch* aktif. Latihan: sebutkan 2 alasan mengapa turbin 2 bilah masih diteliti untuk lepas pantai.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup detail turbin angin mikro atau atap bangunan (`IEC 61400-2`).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teori aerodinamika Bab 4–9 ke arsitektur mesin nyata Bab 11–14; merujuk Manwell et al. (2024) Bab 1 &amp; 3.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan HAWT *downwind* selalu lebih murah karena tidak butuh *yaw* tanpa menghitung biaya fatik akibat *tower wake*.</p>
+  <h4>Tujuan</h4><p>Mampu mengenali gejala *trailing-edge stall* versus *leading-edge stall* pada kurva polar airfoil.</p>
+  <h4>Poin bahasan</h4><p>Gradien tekanan berlawanan (*adverse pressure gradient*), titik separasi lapisan batas, daerah pusaran mati (*wake*), serta kejatuhan $C_l$ pada $\alpha > 12^\circ\text{–}16^\circ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada kondisi pasca-*stall* dalam, gaya hambat mendominasi ($C_d$ dapat melampaui $1{,}0$ saat $\alpha \to 90^\circ$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kurva $C_l(\alpha)$ dan ekstrapolasi Viterna–Corrigan bila simulasi BEM membutuhkan data sudut serang besar hingga $90^\circ$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: saat angin kencang mendadak tanpa perubahan *pitch*, turbin *stall-regulated* memanfaatkan turunnya $C_l$ dan naiknya $C_d$ untuk menahan kenaikan daya poros di atas rating generator. Latihan: sebutkan perbedaan *gentle stall* vs *abrupt stall*. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan detail *large-eddy simulation* (LES) aliran separasi tidak termasuk cakupan buku.</p>
+  <h4>Keterkaitan</h4><p>Mendukung pembahasan regulasi *stall* vs *pitch* pada Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan korelasi linear $C_l = 2\pi\alpha$ ketika $\alpha$ sudah melewati $15^\circ$ sehingga gaya angkat diprediksi sangat berlebihan.</p>
   </details>
   <details>
-  <summary><h3>B. Turbin Sumbu Vertikal (VAWT): Darrieus dan Savonius</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan prinsip kerja gaya seret (Savonius) dan gaya angkat (Darrieus/H-rotor) pada VAWT.</p>
+  <summary><h3>B. Segitiga kecepatan lokal pada penampang bilah berputar</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan kecepatan angin bebas aksial dan kecepatan tangensial akibat putaran bilah menjadi angin relatif $W$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menilai karakteristik torsi, efisiensi $C_p$, dan alasan keterbatasan skala komersial VAWT dibanding HAWT.</p>
-  <h4>Poin bahasan</h4><p>Keunggulan VAWT (omnidirectional tanpa *yaw*, generator dekat tanah); kelemahan utama (variasi sudut serang siklik $360^\circ$, *dynamic stall* terus-menerus, beban fatik tinggi, $C_p$ lebih rendah pada skala utilitas).</p>
-  <h4>Definisi &amp; notasi</h4><p>Koefisien daya tipikal: Savonius $C_p \approx 0{,}15\text{–}0{,}25$; Darrieus/H-rotor $C_p \approx 0{,}30\text{–}0{,}40$; HAWT modern $C_p \approx 0{,}45\text{–}0{,}50$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prinsip *Single/Multiple Streamtube* membagi lintasan melingkar bilah menjadi zona hulu dan hilir untuk mengestimasi sudut serang sesaat sebagai fungsi azimut $\psi$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kecepatan angin sama, bilah Darrieus mengalami perubahan sudut serang dari positif ke negatif setiap satu putaran sehingga memicu beban bolak-balik tinggi pada sambungan *strut*. Latihan: bandingkan keunggulan Savonius vs HAWT untuk stasiun sensor angin terpencil.</p>
-  <h4>Batas Cakupan</h4><p>Model DMST (*Double Multiple Streamtube*) penuh hanya disinggung secara konseptual.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi klasifikasi sebelum masuk ke detail komponen HAWT Bab 11–12; merujuk Hansen (2015) Bab 16 dan Manwell et al. (2024) Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Mengklaim VAWT selalu lebih efisien daripada HAWT di ruang terbuka skala MW tanpa bukti data $C_p$ lapangan.</p>
+  <h4>Tujuan</h4><p>Mampu menggambar dan menghitung besar kecepatan relatif $W$ serta sudut aliran masuk $\phi$.</p>
+  <h4>Poin bahasan</h4><p>Komponen aksial $U_\infty(1-a)$, komponen tangensial $\Omega r(1+a')$, sudut aliran $\phi$, sudut *pitch*+puntir $\theta_p$, dan sudut serang $\alpha = \phi - \theta_p$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus segitiga kecepatan: $W = \sqrt{[U_\infty(1-a)]^2 + [\Omega r(1+a')]^2}$ dan $\tan\phi = \frac{U_\infty(1-a)}{\Omega r(1+a')}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu $a, a'$ (awal nol untuk iterasi), hitung $\phi$, kurangkan sudut pasang lokal $\theta_p = \beta + \theta_{\text{pitch}}$ untuk memperoleh $\alpha$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $r = 30\ \text{m}$, $\Omega = 1{,}4\ \text{rad/s}$ ($\Omega r = 42\ \text{m/s}$), $U_\infty = 10\ \text{m/s}$, $a = 0{,}30$, $a' = 0{,}01$, didapat $\tan\phi = 7/42{,}42 = 0{,}165 \Rightarrow \phi = 9{,}37^\circ$ dan $W = 43{,}0\ \text{m/s}$. Jika $\theta_p = 4^\circ$, maka $\alpha = 5{,}37^\circ$. Latihan: ulangi pada $r = 10\ \text{m}$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memperhitungkan kemiringan poros (*tilt*) atau kesalahan arah *yaw* pada formulasi 2D dasar ini.</p>
+  <h4>Keterkaitan</h4><p>Persamaan paling sentral yang menjadi inti iterasi BEM pada Bab 7B.</p>
+  <h4>Kesalahan umum</h4><p>Menukar tanda rumus menjadi $\alpha = \theta_p - \phi$ sehingga sudut serang bernilai negatif di seluruh bilah.</p>
   </details>
   <details>
-  <summary><h3>C. Hukum Penskalaan (*Square-Cube Law*) dan Tren Ukuran Turbin</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan dampak pembesaran diameter rotor terhadap daya, massa, dan momen lentur.</p>
+  <summary><h3>C. Rasio kecepatan ujung (tip-speed ratio, TSR) dan batas kebisingan</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan kecepatan ujung bilah $\Omega R$ terhadap kecepatan angin bebas $U_\infty$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan hukum penskalaan geometrik untuk menganalisis mengapa teknologi material komposit dan kendali aktif menjadi kunci turbin raksasa.</p>
-  <h4>Poin bahasan</h4><p>Daya sebanding $D^2$ sedangkan massa/volume geometrik sebanding $D^3$ (jika tanpa inovasi material); peran serat karbon, desain bilah lebih ramping, dan *load alleviation* dalam mematahkan tren kubik murni.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diameter rotor $D$ (m), daya $P \propto D^2$, torsi $Q \propto D^3$, massa ideal $m \propto D^3$ (eksponen aktual modern $\approx 2{,}3\text{–}2{,}6$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bila kecepatan angin dan $v_{\text{tip}}$ dijaga konstan: $P_2/P_1 = (D_2/D_1)^2$, $\Omega_2/\Omega_1 = (D_1/D_2)$, dan $Q_2/Q_1 = (D_2/D_1)^3$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menggandakan diameter rotor dari 80 m ke 160 m menaikkan daya 4 kali lipat tetapi menaikkan torsi poros utama 8 kali lipat (alasan turbin besar beralih ke generator *direct-drive* atau *medium-speed gearbox*). Latihan: hitung rasio daya dan torsi dari rotor 114 m ke 130 m.</p>
-  <h4>Batas Cakupan</h4><p>Batas logistik jalan raya membatasi ukuran turbin darat di banyak negara.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan tren *drivetrain* Bab 12 dan keekonomian LCOE Bab 17; merujuk Burton et al. (2021) Bab 1 &amp; 4.</p>
-  <h4>Kesalahan umum</h4><p>Mengira penggandaan panjang bilah hanya menggandakan berat dan biaya poros utama.</p>
+  <h4>Tujuan</h4><p>Mampu menghitung TSR operasi maupun TSR lokal $\lambda_r$ serta mengevaluasi batas akustik ujung bilah.</p>
+  <h4>Poin bahasan</h4><p>Definisi $\lambda = \Omega R/U_\infty$, hubungan $\lambda_r = \lambda (r/R)$, serta batas kecepatan ujung $V_{\text{tip}} \approx 70\text{–}90\ \text{m/s}$ untuk menekan bising.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio kecepatan ujung: $\lambda = \frac{\Omega R}{U_\infty}$; lokal: $\lambda_r = \frac{\Omega r}{U_\infty} = \lambda\frac{r}{R}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $\Omega$ maksimum yang diperbolehkan dari batas kecepatan ujung $V_{\text{tip,max}}$, lalu periksa rentang $\lambda$ optimum di daerah II kurva daya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk bilah $R = 57\ \text{m}$ dengan batas kecepatan ujung $80\ \text{m/s}$, putaran maksimumnya $13{,}4\ \text{rpm}$. Pada $U_\infty = 8\ \text{m/s}$, TSR desain $8$ dicapai pada $10{,}7\ \text{rpm}$. Latihan: hitung TSR saat angin $12\ \text{m/s}$ dan putaran tertahan di $13{,}4\ \text{rpm}$. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Pengukuran spektrum derau terperinci mengikuti IEC 61400-11 (dibahas ringkas di Bab 15).</p>
+  <h4>Keterkaitan</h4><p>Menjadi parameter kontrol kecepatan variabel di Bab 11B.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan kecepatan ujung turbin darat melewati $100\ \text{m/s}$ tanpa mempertimbangkan lonjakan kebisingan aerodinamik ($\propto V_{\text{tip}}^5$) dan erosi tepi depan.</p>
   </details>
   <details>
-  <summary><h3>D. Evolusi Turbin Darat (*Onshore*) vs Lepas Pantai (*Offshore*)</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan kendala desain, kapasitas terpasang, dan faktor kapasitas antara PLTB darat dan laut.</p>
+  <summary><h3>D. Stall tertunda akibat rotasi (efek Himmelskamp 3D)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa pangkal bilah berputar mampu menghasilkan $C_l$ jauh lebih tinggi dari data terowongan angin 2D.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan perbedaan spesifikasi teknis utama turbin *onshore* (2–6 MW) dan *offshore* (8–15+ MW).</p>
-  <h4>Poin bahasan</h4><p>Angin laut lebih kencang dan lebih rendah turbulensi; tidak ada batas logistik jembatan darat; tantangan beban gelombang/arus, korosi garam, dan biaya instalasi serta pemeliharaan tinggi (TIC USD 2.852/kW vs USD 1.041/kW menurut IRENA 2025).</p>
-  <h4>Definisi &amp; notasi</h4><p>Biaya investasi total (*Total Installed Cost*, TIC) USD/kW, jarak lepas pantai (km), kedalaman air (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perbandingan IRENA (2025) untuk proyek global 2024: TIC *onshore* rata-rata USD 1.041/kW dengan LCOE USD 0,034/kWh; TIC *offshore* rata-rata USD 2.852/kW.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: karena tidak terhalang logistik truk darat, rotor turbin lepas pantai dapat melampaui 220 m dan kapasitas mencapai belasan MW untuk menekan biaya fondasi dan kabel per MW. Latihan: sebutkan 3 alasan mengapa PLTB tahap awal di Indonesia masih berfokus pada *onshore*.</p>
-  <h4>Batas Cakupan</h4><p>Hidrodinamika fondasi lepas pantai terapung (*floating wind*) sesuai IEC 61400-3-2 hanya disinggung ringkas.</p>
-  <h4>Keterkaitan</h4><p>Memberi konteks ekonomi bagi Bab 17 (LCOE) dan Bab 18 (studi kasus Indonesia); merujuk IRENA (2025) dan Manwell et al. (2024) Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan biaya modal per MW *offshore* dan *onshore* secara langsung tanpa memasukkan perbedaan faktor kapasitas dan biaya transmisi.</p>
+  <h4>Tujuan</h4><p>Mampu menguraikan peran gaya sentrifugal dan gaya Coriolis di dalam lapisan batas dekat hub.</p>
+  <h4>Poin bahasan</h4><p>Pompa sentrifugal fluida terpisah ke arah ujung bilah, penipisan lapisan batas di akar bilah, serta koreksi polar 3D (Snel/Du–Selig).</p>
+  <h4>Definisi &amp; notasi</h4><p>Efek 3D kuat saat $r/R < 0{,}3\text{–}0{,}4$ dan sudut serang mendekati atau melewati *stall*.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan model koreksi *rotational augmentation* hanya pada segmen dalam bilah tempat rasio $c/r$ besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: airfoil pangkal yang di terowongan angin 2D *stall* pada $C_l = 1{,}1$ dapat mempertahankan $C_l > 1{,}6$ di posisi $r/R = 0{,}20$ saat berputar. Latihan: sebutkan mengapa efek ini melemah di ujung bilah ($r/R > 0{,}8$). (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyertakan koreksi Navier–Stokes 3D penuh.</p>
+  <h4>Keterkaitan</h4><p>Memperbaiki akurasi prediksi torsi pada kecepatan angin tinggi di metode BEM Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan koreksi Himmelskamp pada seluruh bentang bilah sampai ke ujung sehingga daya di angin kencang terhitung terlalu tinggi.</p>
   </details>
   <details>
-  <summary><h3>E. Kriteria Pemilihan Kelas Turbin untuk Lokasi Spesifik</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum matriks kecocokan antara parameter angin situs dan pilihan platform turbin komersial.</p>
+  <summary><h3>E. Stall dinamis dan histeresis gaya aerodinamik</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan fenomena keterlambatan separasi aliran saat sudut serang berubah cepat akibat hembusan angin atau *yaw*.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun prosedur seleksi awal turbin yang seimbang antara produksi energi dan keandalan struktural. Sumber: IEC 61400-1 (2019); Manwell dkk. (2024).</p>
-  <h4>Poin bahasan</h4><p>Pencocokan kecepatan rata-rata ($v_{\text{ave}}$), ekstrem ($V_{\text{ref}}$), dan turbulensi ($I_{\text{ref}}$); kelas IEC I/II/III/S/T; ukuran rotor spesifik (*low wind* vs *high wind* platform).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kelas angin IEC 61400-1:2019 (I, II, III, T), kategori turbulensi (A+, A, B, C).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) cocokkan $V_{e50}$ situs terhadap $V_{\text{ref}}$ turbin; (2) cocokkan $TI$ pada 15 m/s terhadap kelas A/B/C; (3) pilih diameter rotor terbesar yang masih memenuhi batas beban kelelahan dan izin kebisingan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Gamesa G114-2,5 MW berkelas IEC IIa ($V_{\text{ref}} = 42{,}5$ m/s, $I_{\text{ref}} = 0{,}16$) dirancang untuk angin menengah-kuat dengan turbulensi tinggi, sesuai untuk perbukitan Sidrap. Latihan: tentukan apakah situs dengan $v_{\text{ave}} = 6{,}5$ m/s dan $TI = 0{,}18$ lebih tepat memakai rotor besar berkelas IIIa atau IIa.</p>
-  <h4>Batas Cakupan</h4><p>Verifikasi sertifikasi beban akhir situs dilakukan oleh produsen dengan simulasi *aeroelastic* penuh.</p>
-  <h4>Keterkaitan</h4><p>Mengarah ke detail komponen mekanis Bab 11–14; merujuk IEC 61400-1:2019.</p>
-  <h4>Kesalahan umum</h4><p>Memilih turbin berkapasitas besar (*high specific power*) di situs angin sedang sehingga rotor jarang mencapai daya terukur.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 11: Struktur dan Material Bilah Komposit serta Beban Mekanis Rotor</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas arsitektur struktural bilah modern, sifat material komposit serat kaca/karbon, mode beban utama, dan umur kelelahan 20 tahun.</p>
-  <details>
-  <summary><h3>A. Arsitektur Penampang Bilah: *Spar Cap*, *Shear Web*, dan Kulit</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan peran masing-masing elemen penampang dalam menahan lentur, geser, dan torsi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan distribusi tegangan lentur *flapwise* dan *edgewise* serta fungsi balok utama (*spar*) pada bilah komposit.</p>
-  <h4>Poin bahasan</h4><p>Kulit luar aerodinamis (*shell*); sabuk utama (*spar cap*) penahan lentur *flapwise*; badan geser (*shear web*) penahan gaya geser dan tekuk (*buckling*); sambungan akar silinder berulir (*root bushing*).</p>
-  <h4>Definisi &amp; notasi</h4><p>Momen inersia area $I_{xx}, I_{yy}$ (m$^4$), tegangan lentur $\sigma = M y / I$ (MPa), modulus elastisitas efektif $E$ (GPa).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada penampang kotak (*box spar*), *spar cap* memikul sebagian besar momen lentur *flapwise*, sedangkan *shear web* memikul gaya geser vertikal dan mencegah deformasi ovalisasi kulit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pemisahan *flapwise* (tegak lurus bidang rotor, akibat dorong angin) dan *edgewise* (di bidang rotor, akibat gravitasi dan torsi) menentukan ketebalan laminat di titik maksimum *chord*. Latihan: jelaskan mengapa *spar cap* ditempatkan pada ketebalan maksimum *airfoil*.</p>
-  <h4>Batas Cakupan</h4><p>Analisis elemen hingga (*FEA*) laminat 3D penuh berada di luar cakupan cetak biru ini.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi desain aerodinamis Bab 8; merujuk Burton et al. (2021) Bab 7 dan IEC 61400-5:2020.</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan penguat utama hanya pada kulit luar yang tipis sehingga rentan mengalami *local buckling*.</p>
+  <h4>Tujuan</h4><p>Mampu membedakan lengkungan *loop* histeresis $C_l(\alpha)$ saat sudut serang naik versus turun.</p>
+  <h4>Poin bahasan</h4><p>Percepatan hembusan (*gust*), kesalahan *yaw*, pelepasan vorteks tepi depan, serta model teknik Beddoes–Leishman (atau Øye).</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala waktu transien lapisan batas: $\tau \approx c / (2W)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan periode perubahan sudut serang $T_{\text{gust}}$ dengan $\tau$; bila sebanding, perilaku *unsteady* tidak boleh diabaikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada chord $c = 2\ \text{m}$ dan $W = 40\ \text{m/s}$, konstanta waktu aliran $\tau \approx 0{,}025\ \text{s}$. Perubahan sudut serang mendadak $4^\circ$ akibat hembusan dapat memicu lonjakan beban angkat sesaat melebihi nilai statis. Latihan: jelaskan risiko fatik dari *loop* histeresis negatif. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Persamaan diferensial penuh Beddoes–Leishman dirujuk ke literatur aeroelastik khusus.</p>
+  <h4>Keterkaitan</h4><p>Relevan bagi analisis beban dinamis akibat turbulensi di Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan gaya aerodinamik selalu berubah seketika tanpa jeda waktu terhadap hembusan angin cepat.</p>
   </details>
   <details>
-  <summary><h3>B. Material Komposit: GFRP, CFRP, Inti *Sandwich*, dan Perekat</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan sifat mekanis dan ekonomi serat kaca (*glass fiber*) dan serat karbon (*carbon fiber*).</p>
+  <summary><h3>F. Dekomposisi gaya lift dan drag menjadi gaya normal dan tangensial</h3></summary>
+  <p><strong>Catatan:</strong> Memproyeksikan gaya aerodinamik dari sumbu aliran relatif ke sumbu poros rotor (dorong dan torsi).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih kombinasi material serat, resin epoksi/poliester, dan inti *balsa*/busa PVC untuk bilah skala utilitas.</p>
-  <h4>Poin bahasan</h4><p>Rasio kekuatan-terhadap-berat (*specific strength*) dan kekakuan-terhadap-berat; keunggulan GFRP (murah, tahan impak) vs CFRP (sangat kaku dan ringan untuk bilah panjang $>60$ m); inti *sandwich* pencegah tekuk; proses *vacuum infusion*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Modulus Young $E$ (GPa), rapat massa $\rho_m$ (kg/m$^3$), kekuatan tarik $\sigma_u$ (MPa).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria desain kekakuan spesifik: bandingkan $E/\rho_m$. CFRP searah (*unidirectional*) memiliki kekakuan spesifik jauh lebih tinggi daripada GFRP, namun menuntut kontrol ketiadaan kerutan serat (*fiber waviness*) ketat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bilah Gamesa G114-2,5 MW menggunakan poliester diperkuat serat kaca (GFRP), sedangkan turbin lepas pantai raksasa sering menggabungkan *spar cap* CFRP guna memangkas massa rotor. Latihan: sebutkan 2 risiko manufaktur pada sambungan lem *trailing edge*.</p>
-  <h4>Batas Cakupan</h4><p>Tidak merinci kimia polimerisasi resin (ranah Bidang 07 KIMIA).</p>
-  <h4>Keterkaitan</h4><p>Prasyarat bagi pemahaman umur lelah Bab 11C dan daur ulang Bab 19E; merujuk Burton et al. (2021) Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Memakai CFRP untuk seluruh kulit bilah sehingga harga melonjak dan rentan kerusakan petir tanpa proteksi konduktif.</p>
-  </details>
-  <details>
-  <summary><h3>C. Beban Kelelahan (*Fatigue*) dan Aturan Kerusakan Palmgren-Miner</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung akumulasi kerusakan siklik selama umur operasi rencana 20 tahun ($>10^8$ siklus).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan aturan Palmgren-Miner pada spektrum tegangan hasil perhitungan *rainflow counting*.</p>
-  <h4>Poin bahasan</h4><p>Sumber beban siklik (gravitasi 1P untuk *edgewise*, geseran angin &amp; *tower shadow* untuk *flapwise*, turbulensi acak); kurva S–N (*Wöhler*); faktor keamanan parsial material.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jumlah siklus aktual $n_i$, batas siklus gagal $N_i$ pada tingkat tegangan $S_i$, indeks kerusakan kumulatif $D$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan Miner: $D = \sum_{i=1}^{k} \frac{n_i}{N_i} \le D_{\text{izin}}$ (umumnya $\le 1{,}0$ setelah dikalikan faktor keamanan parsial beban dan material sesuai IEC 61400-1:2019 / IEC 61400-5:2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika spektrum memberi tiga kelas beban $(n_i, N_i) = (10^6, 10^7), (2\times 10^5, 5\times 10^5), (10^4, 5\times 10^4)$, maka $D = 0{,}70$ (masih di bawah 1,0 namun perlu margin keamanan). Latihan: hitung sisa umur desain bila frekuensi siklus beban menengah naik 50%.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan spektrum *rainflow* dilakukan melalui perangkat lunak aeroelastik (misal OpenFAST).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan beban siklik Bab 9E ke desain standar IEC Bab 14; merujuk Hansen (2015) Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Mengira kegagalan bilah hanya terjadi pada angin badai ekstrem padahal kelelahan siklik mendominasi umur struktur.</p>
-  </details>
-  <details>
-  <summary><h3>D. Dinamika Struktur dan Frekuensi Pribadi Bilah (Diagram Campbell)</h3></summary>
-  <p><strong>Catatan:</strong> Menghindari resonansi antara frekuensi alami bilah/menara dan eksitasi putaran 1P serta 3P.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca diagram Campbell untuk memastikan tidak ada perpotongan frekuensi kritis pada rentang kecepatan operasi.</p>
-  <h4>Poin bahasan</h4><p>Mode getar *flapwise* dan *edgewise*; efek pengakuan sentrifugal (*centrifugal stiffening*); penempatan frekuensi alami menara *soft-stiff* di antara frekuensi 1P dan 3P.</p>
-  <h4>Definisi &amp; notasi</h4><p>Frekuensi eksitasi $f_{1P} = N/60$ (Hz), $f_{3P} = 3N/60$ (Hz), frekuensi alami struktur $f_n$ (Hz).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung rentang $f_{1P}$ dan $f_{3P}$ dari $N_{\min}$ ke $N_{\max}$; (2) sisipkan margin minimal $\pm 10\%$ antara $f_n$ menara/bilah dan garis eksitasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kecepatan nominal 14,6 rpm, $f_{1P} = 0{,}243$ Hz dan $f_{3P} = 0{,}730$ Hz; menara *soft-stiff* dirancang memiliki frekuensi alami lentur sekitar 0,32–0,45 Hz. Latihan: hitung rentang 1P dan 3P untuk rotor yang beroperasi 7,8–14,8 rpm.</p>
-  <h4>Batas Cakupan</h4><p>Formulasi elemen *beam* kontinu dan matriks massa-kekakuan diringkas dari Hansen (2015) Bab 11–12.</p>
-  <h4>Keterkaitan</h4><p>Relevan bagi desain menara Bab 14A; merujuk Hansen (2015) Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan frekuensi alami menara terlalu dekat dengan 3P pada putaran nominal sehingga memicu getaran hebat.</p>
-  </details>
-  <details>
-  <summary><h3>E. Proteksi Petir dan Pengujian Statis/Fatik Bilah Penuh</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan perlindungan terhadap sambaran petir di puncak bilah dan uji sertifikasi sebelum produksi massal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan sistem reseptor petir, *down conductor*, serta jenis uji skala penuh menurut IEC 61400-23.</p>
-  <h4>Poin bahasan</h4><p>Reseptor logam di ujung bilah; kabel penyalur ke hub dan pembumian menara; bahaya ledakan uap air/delaminasi akibat petir; uji lentur statis dan uji *fatigue* jutaan siklus di fasilitas uji.</p>
-  <h4>Definisi &amp; notasi</h4><p>Zona proteksi petir, rasio beban uji ultimit terhadap beban desain karakteristik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengujian: (1) uji frekuensi alami dan massa; (2) uji beban statis ekstrem ke arah *flapwise/edgewise*; (3) uji *fatigue* dipercepat; (4) inspeksi ultrasonik/termografi pasca-uji.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bilah modern 55–65 m diuji dengan aktuator resiprokal selama berbulan-bulan untuk memvalidasi prediksi umur 20 tahun sebelum memperoleh sertifikasi tipe. Latihan: jelaskan risiko jika sambungan reseptor ujung bilah teroksidasi.</p>
-  <h4>Batas Cakupan</h4><p>Rincian desain kelistrikan arrester dan pembumian gardu induk masuk Bidang 04 KELISTRIKAN.</p>
-  <h4>Keterkaitan</h4><p>Menutup bahasan bilah sebelum masuk ke komponen dalam *nacelle* Bab 12; merujuk Burton et al. (2021) Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap resin komposit bersifat isolator murni sehingga aman dari sambaran petir tanpa konduktor penyalur.</p>
+  <h4>Tujuan</h4><p>Mampu menghitung koefisien gaya aksial $C_n$ dan tangensial $C_t$ per satuan panjang bilah.</p>
+  <h4>Poin bahasan</h4><p>Hubungan trigonometri sudut aliran $\phi$: $C_n = C_l\cos\phi + C_d\sin\phi$ dan $C_t = C_l\sin\phi - C_d\cos\phi$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya normal $p_N = \frac{1}{2}\rho W^2 c C_n$ (N/m); gaya tangensial pemutar $p_T = \frac{1}{2}\rho W^2 c C_t$ (N/m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan tanda positif $p_T$ searah putaran bilah; perhatikan bahwa bila $\phi$ kecil dan $C_d$ besar, $C_t$ bisa menjadi negatif (pengereman).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan $\phi = 9{,}37^\circ$, $C_l = 0{,}95$, $C_d = 0{,}012$, diperoleh $C_n = 0{,}939$ dan $C_t = 0{,}143$. Gaya normal hampir $6{,}6$ kali lebih besar daripada gaya pemutar torsi! Latihan: hitung $C_n$ dan $C_t$ saat $\phi = 20^\circ$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyertakan momen angguk aerodinamik $C_m$ terhadap sumbu puntir bilah (dibahas di aeroelastisitas).</p>
+  <h4>Keterkaitan</h4><p>Masukan langsung ke persamaan gaya elemen bilah pada Bab 7B.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan gaya angkat $L$ langsung sebagai gaya pemutar torsi tanpa mengalikan $\sin\phi$ dan mengurangkan $D\cos\phi$.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Drivetrain, Gearbox, Bantalan, Nacelle, dan Yaw/Pitch</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan komponen mekanis utama di dalam *nacelle* yang menyalurkan torsi rotor menuju generator serta mengarahkan posisi rotor dan sudut bilah.</p>
+<summary><h2>Bab 7: Metode Blade Element Momentum (BEM) Klasik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyatukan teori momentum cakram (Bab 3) dan teori elemen bilah (Bab 6) menjadi alat hitung standar industri untuk merancang dan memverifikasi kinerja rotor.</p>
   <details>
-  <summary><h3>A. Konfigurasi *Drivetrain*: *Geared* vs *Direct-Drive* vs *Medium-Speed*</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan tiga arsitektur utama transmisi daya mekanis pada turbin modern.</p>
+  <summary><h3>A. Prinsip annulus independen dan teori elemen bilah</h3></summary>
+  <p><strong>Catatan:</strong> Membagi rotor menjadi cincin-cincin radial tipis dan mengasumsikan setiap cincin bebas berinteraksi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi *trade-off* antara ukuran, berat, biaya pemeliharaan, dan efisiensi ketiga konfigurasi *drivetrain*.</p>
-  <h4>Poin bahasan</h4><p>*High-speed geared* (3 tingkat, rasio ~1:100–1:130, misal Gamesa G114-2,5 MW); *direct-drive* tanpa *gearbox* (generator sinkron magnet permanen besar, misal Siemens SWT-3.6-130); *medium-speed* hibrida (1–2 tingkat *planetary*).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio gigi $i = N_{\text{gen}} / N_{\text{rotor}}$, efisiensi transmisi mekanis $\eta_m$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hubungan torsi ideal: $Q_{\text{HSS}} = Q_{\text{LSS}} / i$ dan dengan efisiensi: $Q_{\text{HSS}} = \eta_m Q_{\text{LSS}} / i$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Gamesa G114-2,5 MW ($N = 14{,}6$ rpm, rasio $1{:}130$) berputar pada $N_{\text{gen}} = 1.898$ rpm; Siemens SWT-3.6-130 bersifat *direct-drive* sehingga generator berputar lambat di $12{,}8$ rpm. Latihan: bandingkan keunggulan *direct-drive* untuk PLTB lepas pantai dan daerah terpencil.</p>
-  <h4>Batas Cakupan</h4><p>Rincian belitan stator, magnet permanen, dan elektronika daya generator berada pada Bidang 04 KELISTRIKAN.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan torsi rotor Bab 7 dengan struktur *nacelle* Bab 12B–12E; merujuk Burton et al. (2021) Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Mengira penghapusan *gearbox* pada *direct-drive* selalu menghilangkan kebutuhan perawatan mekanis seluruhnya.</p>
+  <h4>Tujuan</h4><p>Mampu menuliskan persamaan diferensial gaya dorong $dT$ dan torsi $dQ$ untuk jumlah bilah $B$.</p>
+  <h4>Poin bahasan</h4><p>Diskretisasi radius $r_1 \dots r_N$, lebar segmen $dr$, faktor soliditas lokal $\sigma(r) = \frac{Bc}{2\pi r}$, dan ekspresi $dT, dQ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Elemen gaya: $dT = B p_N dr$ dan $dQ = B r p_T dr$, dengan daya elemen $dP = \Omega dQ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi bentang bilah dari akar ke ujung menjadi minimal 15–20 elemen radial untuk mendapatkan integrasi torsi yang halus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika segmen di $r = 30\ \text{m}$ lebar $dr = 2\ \text{m}$ memiliki $p_T = 240\ \text{N/m}$ pada rotor $B = 3$, maka $dQ = 3(30)(240)(2) = 43{,}2\ \text{kN}\cdot\text{m}$. Latihan: hitung kontribusi dayanya pada $\Omega = 1{,}4\ \text{rad/s}$. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Asumsi annulus independen tidak menangkap aliran radial lintas-cincin pada rotor dengan defleksi besar.</p>
+  <h4>Keterkaitan</h4><p>Digabungkan langsung dengan persamaan momentum annulus pada Subbab 7B.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengalikan jumlah bilah $B$ saat menghitung torsi dan dorong total cincin radial.</p>
   </details>
   <details>
-  <summary><h3>B. *Gearbox* Turbin Angin: Tingkat *Planetary* dan *Helical* (IEC 61400-4)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan transmisi torsi sangat besar pada putaran rendah dan tantangan pelumasan.</p>
+  <summary><h3>B. Algoritma iterasi kopling momentum–elemen bilah</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun prosedur numerik langkah demi langkah untuk menyelesaikan $(a, a')$ di setiap stasiun radial.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung torsi poros kecepatan rendah (*LSS*) dan kecepatan tinggi (*HSS*) serta mengidentifikasi mode kegagalan umum *gearbox*.</p>
-  <h4>Poin bahasan</h4><p>Tahap *planetary* untuk menampung torsi tinggi dengan dimensi kompak; tahap *helical* untuk kecepatan tinggi; mode kerusakan *micropitting*, *white etching cracks* (WEC), dan kegagalan bantalan; sistem pendingin oli.</p>
-  <h4>Definisi &amp; notasi</h4><p>Torsi poros lambat $Q_{\text{LSS}}$ (N$\cdot$m), torsi poros cepat $Q_{\text{HSS}}$ (N$\cdot$m), kecepatan sudut $\Omega$ (rad/s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$Q_{\text{LSS}} = \frac{P}{\Omega_{\text{rotor}}}$ dan $Q_{\text{HSS}} = \frac{\eta_g\,Q_{\text{LSS}}}{i}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $P = 2{,}5$ MW dan $N = 14{,}6$ rpm ($\Omega = 1{,}5289$ rad/s). $Q_{\text{LSS}} = 1.635{,}2$ kN$\cdot$m; dengan rasio $1{:}130$ ideal didapat $Q_{\text{HSS}} = 12{,}58$ kN$\cdot$m. Latihan: hitung $Q_{\text{LSS}}$ pada SWT-3.6-130 pada daya 3,6 MW dan 12,8 rpm.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan tegangan kontak AGMA/ISO 6336 per gigi tidak dijabarkan penuh di sini.</p>
-  <h4>Keterkaitan</h4><p>Merujuk langsung IEC 61400-4 dan Burton et al. (2021) Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan pelumas oli industri standar tanpa spesifikasi filtrasi partikel halus dan ketahanan WEC untuk beban dinamis angin.</p>
+  <h4>Tujuan</h4><p>Mampu menjalankan satu siklus iterasi BEM secara manual maupun dalam skrip spreadsheet/Python.</p>
+  <h4>Poin bahasan</h4><p>Inisialisasi $a=a'=0$, hitung $\phi, \alpha$, baca polar $(C_l, C_d)$, hitung $(C_n, C_t)$, perbarui $a$ dan $a'$, cek konvergensi $|a_{\text{new}}-a| < 10^{-5}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus pembaruan klasik: $a = \left(\frac{4F\sin^2\phi}{\sigma C_n} + 1\right)^{-1}$ dan $a' = \left(\frac{4F\sin\phi\cos\phi}{\sigma C_t} - 1\right)^{-1}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan *under-relaxation* ($a \leftarrow 0{,}7a + 0{,}3a_{\text{new}}$) agar iterasi stabil di dekat batas transisi turbulen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $\sigma = 0{,}04$, $F = 0{,}98$, $\phi = 10^\circ$, $C_n = 0{,}95$, didapat $4F\sin^2\phi/(\sigma C_n) = 3{,}11$, sehingga $a_{\text{new}} = 1/4{,}11 = 0{,}243$. Latihan: ulangi perhitungan dengan $C_n = 1{,}20$. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memodelkan *vortex filament* bebas (FVM) ataupun simulasi CFD RANS penuh.</p>
+  <h4>Keterkaitan</h4><p>Menghasilkan distribusi gaya $p_N(r), p_T(r)$ sebagai input kurva daya Bab 8 dan analisis tegangan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memakai radian yang tertukar dengan derajat di dalam fungsi trigonometri dan pembacaan tabel polar.</p>
   </details>
   <details>
-  <summary><h3>C. Bantalan Utama, Hub, dan Kopling Poros</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan elemen penumpu rotor agar beban lentur tak diinginkan tidak merusak *gearbox*.</p>
+  <summary><h3>C. Faktor rugi ujung dan akar bilah Prandtl</h3></summary>
+  <p><strong>Catatan:</strong> Mengoreksi asumsi jumlah bilah tak terhingga dengan memodelkan aliran kebocoran tekanan di sekitar ujung dan pangkal bilah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan konfigurasi *three-point* vs *four-point suspension* pada poros utama turbin.</p>
-  <h4>Poin bahasan</h4><p>Bantalan *spherical roller* atau *tapered roller*; *main frame* (*bedplate*) besi cor nodular; kopling fleksibel dan *torque limiter* di poros cepat; desain *hub* tempat tiga bilah terpasang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Beban aksial $F_a$ (N), beban radial $F_r$ (N), umur dasar $L_{10}$ (jam).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: periksa beban lentur akibat berat rotor dan gaya dorong aksial agar diteruskan melalui *bedplate* langsung ke menara, bukan ke poros dalam *gearbox*.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada konfigurasi *three-point*, satu bantalan depan menahan beban radial/aksial utama sementara dua *torque arm* elastomer menumpu *gearbox* untuk meredam getaran. Latihan: jelaskan konsekuensi misalignment poros antara *gearbox* dan generator.</p>
-  <h4>Batas Cakupan</h4><p>Detail metalurgi besi cor *bedplate* berada pada cabang Material dan Metalurgi.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan sistem mekanis berputar ke kerangka *nacelle* Bab 12D; merujuk Burton et al. (2021) Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan fleksibilitas *bedplate* saat memasang kopling sehingga memicu getaran 1P/2P dan keausan dini.</p>
+  <h4>Tujuan</h4><p>Mampu menghitung faktor Prandtl $F = F_{\text{tip}} F_{\text{hub}}$ untuk setiap posisi radial.</p>
+  <h4>Poin bahasan</h4><p>Kebocoran fluida dari sisi tekan ke sisi isap di ujung bilah, vorteks ujung, serta rumus aproksimasi Prandtl.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor ujung: $F_{\text{tip}} = \frac{2}{\pi}\arccos(e^{-f_{\text{tip}}})$ dengan $f_{\text{tip}} = \frac{B}{2}\frac{R - r}{r\sin\phi}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi $F_{\text{tip}}$ dan $F_{\text{hub}}$ pada setiap iterasi saat sudut $\phi$ berubah; pastikan nilai $F$ dibatasi $0 < F \le 1$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $B = 3$, $r/R = 0{,}95$, dan $\phi = 8^\circ$, didapat $f_{\text{tip}} = 0{,}567$ sehingga $F_{\text{tip}} = 0{,}60$ (beban efektif berkurang $40\%$ dekat ujung!). Latihan: hitung $F_{\text{tip}}$ di $r/R = 0{,}70$ pada $\phi = 12^\circ$. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memodelkan geometri *winglet* lengkung khusus pada ujung bilah.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan secara fisik mengapa bilah selalu menyempit meruncing di dekat ujung.</p>
+  <h4>Kesalahan umum</h4><p>Menetapkan $F = 1$ hingga tepat di ujung bilah sehingga gaya dorong dan torsi di zona ujung meleset terlalu besar.</p>
   </details>
   <details>
-  <summary><h3>D. Sistem *Pitch* dan Sistem *Yaw*</h3></summary>
-  <p><strong>Catatan:</strong> Membahas mekanisme pengatur sudut bilah (*pitch*) dan pengarah azimuth *nacelle* (*yaw*).</p>
+  <summary><h3>D. Koreksi Glauert (Buhl) untuk kondisi beban tinggi (a > 0,4)</h3></summary>
+  <p><strong>Catatan:</strong> Memperbaiki kegagalan teori momentum sederhana saat kecepatan angin rendah–sedang membuat faktor induksi besar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan aktuator *pitch* elektrik vs hidrolik serta mekanisme *slewing bearing* dan rem *yaw*.</p>
-  <h4>Poin bahasan</h4><p>Aktuator *pitch* independen tiap bilah untuk redundansi pengereman aerodinamis; catu daya cadangan (baterai/kapasitor) saat jaringan padam; *yaw drive* bermotor dengan *friction brake* untuk meredam goyangan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Laju *pitch* maksimum tipikal $5^\circ\text{–}10^\circ$/s; laju *yaw* lambat sekitar $0{,}3^\circ\text{–}0{,}6^\circ$/s untuk menghindari momen giroskopik ekstrem.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Momen giroskopik saat *yaw*: $M_{\text{gyro}} \approx I_r\,\Omega\,\omega_{\text{yaw}}$ (N$\cdot$m), dengan $I_r$ adalah momen inersia rotor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk rotor turbin kelas 2,5 MW dengan inersia $I_r = 2{,}5 \times 10^7$ kg$\cdot$m$^2$, putaran $\Omega = 14{,}6$ rpm ($1{,}529$ rad/s), dan laju *yaw* $\omega_{\text{yaw}} = 0{,}4^\circ$/s ($0{,}00698$ rad/s), momen giroskopik transiennya adalah $M_{\text{gyro}} \approx (2{,}5 \times 10^7)(1{,}529)(0{,}00698) = 266{,}8$ kN$\cdot$m ($0{,}267$ MN$\cdot$m). Latihan: hitung $M_{\text{gyro}}$ jika laju *yaw* dinaikkan menjadi $0{,}6^\circ$/s pada putaran rotor yang sama.</p>
-  <h4>Batas Cakupan</h4><p>Rincian PLC dan algoritma *supervisory* *yaw* dirujuk ke Bab 13 dan rumpun PLC/SCADA.</p>
-  <h4>Keterkaitan</h4><p>Mendukung strategi keselamatan dan kendali daya Bab 13; merujuk Burton et al. (2021) Bab 7 &amp; 8.</p>
-  <h4>Kesalahan umum</h4><p>Menyetel ambang koreksi *yaw* terlalu sempit sehingga motor *yaw* bekerja terus-menerus dan mempercepat keausan *slewing ring*.</p>
+  <h4>Tujuan</h4><p>Mampu beralih ke koreksi *turbulent wake state* secara mulus tanpa lompatan kurva gaya.</p>
+  <h4>Poin bahasan</h4><p>Ambang $a_c \approx 0{,}2$ (Buhl/Spera) atau $0{,}33\text{–}0{,}4$, ekspresi polinomial $C_T(a)$ saat rotor bekerja sangat membebani aliran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koreksi linear Spera: untuk $a > a_c = 0{,}2$, $C_T = 4[a_c^2 + (1 - 2a_c)a]F$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa nilai $a$ di tiap langkah iterasi; bila melebihi $a_c$, hitung ulang $a$ memakai persamaan koreksi Glauert/Spera.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila $a = 0{,}45$ dan $F = 1$, teori klasik memberi $C_T = 0{,}99$, sedangkan koreksi Spera ($a_c = 0{,}2$) memberi $C_T = 1{,}24$ (sesuai data uji rotor nyata). Latihan: uji kontinuitas kedua rumus tepat di $a = 0{,}20$. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kondisi *propeller brake* saat kecepatan aliran berbalik arah.</p>
+  <h4>Keterkaitan</h4><p>Mencegah osilasi divergen saat menyusun kurva daya kecepatan angin rendah di Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan koreksi $a > 0{,}4$ sehingga prediksi gaya dorong dan daya pada TSR tinggi meleset dari eksperimen.</p>
   </details>
   <details>
-  <summary><h3>E. Rem Mekanis, Tata Letak *Nacelle*, dan Pemantauan Kondisi (CMS)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan sistem pengereman ganda, sirkulasi pendingin *nacelle*, dan sensor getaran prediktif.</p>
+  <summary><h3>E. Pengantar model BEM untuk VAWT (single dan double-multiple streamtube)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara adaptasi prinsip momentum–elemen bilah bagi turbin sumbu vertikal secara ringkas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang peran rem aerodinamis (*pitch*) sebagai rem utama dan rem cakram mekanis sebagai rem parkir.</p>
-  <h4>Poin bahasan</h4><p>Mengapa rem mekanis *HSS* hanya digunakan pada kecepatan rendah/parkir (menghindari panas berlebih dan lonjakan torsi); ventilasi/pendinginan udara tertutup *nacelle*; akselerometer CMS pada bantalan utama, *gearbox*, dan generator.</p>
-  <h4>Definisi &amp; notasi</h4><p>Energi kinetik rotor $E_k = \frac{1}{2}I_r\Omega^2$ (J), suhu oli maksimum izin ($\approx 70\text{–}80\ ^\circ\text{C}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penghentian darurat: (1) *feathering* ketiga bilah ($\dot{\theta}_p$ maksimum) untuk membuang torsi aerodinamis; (2) setelah putaran turun di bawah ambang aman, aktifkan rem cakram mekanis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika rotor berdiameter 114 m dihentikan mendadak hanya oleh rem cakram di poros cepat, energi panas yang timbul mampu merusak cakram dan memicu kebakaran *nacelle*. Latihan: sebutkan 3 lokasi penempatan sensor getaran CMS wajib pada *drivetrain* *geared*.</p>
-  <h4>Batas Cakupan</h4><p>Tidak merinci desain kelistrikan sistem pemadam kebakaran otomatis.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat bagi sistem keselamatan operasi Bab 13 dan 19; merujuk IEC 61400-1:2019 dan Burton et al. (2021) Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Mengandalkan rem cakram mekanis sebagai satu-satunya metode pengereman dari kondisi kecepatan penuh.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 13: Sistem Kendali Daya, Kurva Daya, dan Strategi Pitch–Torsi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan pembagian empat daerah operasi turbin angin, regulasi *stall* vs *pitch*, dan strategi kendali torsi-kecepatan modern.</p>
-  <details>
-  <summary><h3>A. Empat Daerah Operasi dan Kurva Daya Ideal</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan respons daya listrik turbin terhadap kecepatan angin dari $v_{\text{in}}$ hingga $v_{\text{out}}$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan tujuan kendali pada Region 1 (diam), Region 2 (optimasi $C_p$), Region 3 (pembatasan daya terukur), dan Region 4 (*cut-out*/parkir).</p>
-  <h4>Poin bahasan</h4><p>Kecepatan *cut-in* ($2\text{–}4$ m/s), *rated* ($10\text{–}13$ m/s), *cut-out* ($25$ m/s); bentuk kurva S dari daerah kubik hingga dataran datar daya terukur; kurva gaya dorong $C_T$ yang memuncak di sekitar $v_{\text{rated}}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan $v_{\text{in}}, v_{\text{rated}}, v_{\text{out}}$ (m/s), daya nominal $P_{\text{rated}}$ (MW).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Region 1 ($v < v_{\text{in}}$): $P=0$; Region 2 ($v_{\text{in}} \le v < v_{\text{rated}}$): kendali torsi agar $\lambda = \lambda_{\text{opt}}$; Region 3 ($v_{\text{rated}} \le v \le v_{\text{out}}$): kendali *pitch* agar $P = P_{\text{rated}}$; Region 4 ($v > v_{\text{out}}$): *feathering* dan *shutdown*.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Gamesa G114-2,5 MW memiliki $v_{\text{in}} = 2{,}0$ m/s, $v_{\text{rated}} = 10{,}0$ m/s, dan $v_{\text{out}} = 25{,}0$ m/s; sedangkan SWT-3.6-130 memiliki $v_{\text{in}} = 4{,}0$ m/s, $v_{\text{rated}} = 12{,}2$ m/s, dan $v_{\text{out}} = 25{,}0$ m/s. Latihan: gambarkan kurva daya dan gaya dorong kualitatif untuk kedua turbin tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Algoritma kendali daya aktif/reaktif sisi jaringan (*grid code*) masuk Bidang 04 KELISTRIKAN.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat bagi Bab 13B–13E dan Bab 15; merujuk Burton et al. (2021) Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Mengira daya turbin meningkat terus secara kubik hingga kecepatan $v_{\text{out}} = 25$ m/s.</p>
-  </details>
-  <details>
-  <summary><h3>B. Regulasi Daya: *Passive Stall*, *Active Stall*, dan *Pitch Control*</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan tiga mekanisme pembatasan daya saat angin melampaui $v_{\text{rated}}$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa seluruh turbin skala MW modern beralih ke *variable-speed pitch-to-feather*.</p>
-  <h4>Poin bahasan</h4><p>*Passive stall* (bilah tetap, murah namun beban tinggi dan kurang presisi); *active stall* (bilah diputar ke arah sudut serang lebih besar untuk memicu *stall*); *pitch-to-feather* (bilah diputar menurunkan sudut serang, gaya dorong turun tajam di Region 3).</p>
-  <h4>Definisi &amp; notasi</h4><p>Arah putar *feathering* ($+\theta_p$, mengurangi $\alpha$) vs arah *stall* ($-\theta_p$, menambah $\alpha$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada *pitch-to-feather*, daya dibatasi konstan sambil menurunkan gaya dorong aksial $T$ seiring kenaikan $v$, sehingga melindungi menara dan fondasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kecepatan angin 20 m/s, turbin *pitch-to-feather* memiliki gaya dorong aksial jauh lebih rendah dibanding turbin *passive stall* berdaya nominal sama. Latihan: sebutkan 3 keunggulan *pitch-to-feather* dibandingkan *passive stall*.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup implementasi perangkat keras servo PLC secara detail.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri *airfoil* Bab 6 dengan sistem kendali Bab 13C; merujuk Hansen (2015) Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menukar arah gerak *feathering* dengan *stall* saat mendeskripsikan pemutusan daya darurat.</p>
-  </details>
-  <details>
-  <summary><h3>C. Kendali Torsi Generator di Region 2 (Pelacakan MPPT $K\Omega^2$)</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan hukum kendali torsi optimal untuk mempertahankan $C_{p,\max}$ tanpa memerlukan anemometer akurat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung konstanta penguatan torsi $K_{\text{opt}}$ agar rotor otomatis mengikuti $\lambda_{\text{opt}}$ pada perubahan angin.</p>
-  <h4>Poin bahasan</h4><p>Kesetimbangan dinamika poros $J\dot{\Omega} = Q_{\text{aero}} - Q_{\text{gen}}$; hukum torsi kuadrat $Q_{\text{gen}} = K_{\text{opt}}\Omega^2$; transisi halus (*ramp*) antara Region 2 dan Region 3.</p>
-  <h4>Definisi &amp; notasi</h4><p>Konstanta torsi $K_{\text{opt}}$ (N$\cdot$m$\cdot$s$^2$/rad$^2$), efisiensi *drivetrain* $\eta_m$, $C_{p,\max}$, $\lambda_{\text{opt}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$K_{\text{opt}} = \frac{1}{2}\rho\pi R^5 \frac{C_{p,\max}}{\lambda_{\text{opt}}^3}$ (dirujuk ke poros rotor).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $R = 57$ m, $\rho = 1{,}225$ kg/m$^3$, $C_{p,\max} = 0{,}48$, dan $\lambda_{\text{opt}} = 8{,}0$, diperoleh $K_{\text{opt}} = 0{,}5(1{,}225)\pi(57^5)(0{,}48/512) = 1{,}085\times 10^6$ N$\cdot$m$\cdot$s$^2$/rad$^2$. Latihan: hitung torsi generator target pada $\Omega = 1{,}0$ rad/s.</p>
-  <h4>Batas Cakupan</h4><p>Kontroler *lookup table* konverter daya berada di luar cakupan (Bidang 04 KELISTRIKAN).</p>
-  <h4>Keterkaitan</h4><p>Langsung memakai peta $C_p(\lambda, \theta_p)$ Bab 8E; merujuk Burton et al. (2021) Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Mengatur torsi generator hanya dari kecepatan angin *nacelle* yang terdistorsi oleh bayangan rotor.</p>
-  </details>
-  <details>
-  <summary><h3>D. Kendali *Pitch* PI dengan *Gain Scheduling* di Region 3</h3></summary>
-  <p><strong>Catatan:</strong> Mengatasi nonlinieritas sensitivitas torsi terhadap sudut *pitch* pada kecepatan angin tinggi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa pengendali PI *pitch* memerlukan penjadwalan penguatan (*gain scheduling*) sepanjang Region 3.</p>
-  <h4>Poin bahasan</h4><p>Perubahan tajam turunan $\partial P / \partial \theta_p$ dari dekat nol pada $v_{\text{rated}}$ menjadi sangat negatif pada $20\text{–}25$ m/s; fungsi faktor koreksi penguatan $G_k(\theta_p)$; batas laju *pitch*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sensitivitas daya $\frac{\partial P}{\partial \theta_p}$ (W/derajat), faktor skala penguatan $G_k(\theta_p) = \frac{1}{1 + \theta_p / \theta_K}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Penguatan efektif: $K_p(\theta_p) = K_{p,0}\,G_k(\theta_p)$ dan $K_i(\theta_p) = K_{i,0}\,G_k(\theta_p)$ untuk menjaga redaman putaran rotor seragam di seluruh Region 3.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $\theta_K = 6^\circ$, pada sudut *pitch* $\theta_p = 18^\circ$, penguatan PI diturunkan menjadi $1/(1 + 18/6) = 0{,}25$ kali nilai awalnya agar tidak memicu osilasi. Latihan: jelaskan apa yang terjadi bila penguatan konstan dipakai di angin 24 m/s.</p>
-  <h4>Batas Cakupan</h4><p>Analisis ruang keadaan *Individual Pitch Control* (IPC) lanjut hanya disinggung sebagai pengembangan modern.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan dinamika *inflow* Bab 9D; merujuk Hansen (2015) Bab 7 dan Burton et al. (2021) Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Menyetel PID/PI tanpa *anti-windup* saat aktuator *pitch* membentur batas laju gerak atau posisi minimum $0^\circ$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Strategi *Cut-Out*, Histeresis *Restart*, dan *Storm Control*</h3></summary>
-  <p><strong>Catatan:</strong> Melindungi turbin saat terjadi badai atau hembusan angin melampaui batas operasi aman.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang logika histeresis antara kecepatan *cut-out* dan *re-cut-in* untuk mencegah siklus hidup-mati berulang.</p>
-  <h4>Poin bahasan</h4><p>Pemicu *cut-out* berbasis rata-rata 10 menit (misal 25 m/s) dan hembusan singkat (misal 30 m/s); *hysteresis band* (~3–5 m/s sebelum *restart*); konsep *storm control* (penurunan daya bertahap pada 25–30 m/s alih-alih mati mendadak).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ambang mati $v_{\text{cut-out}}$ (m/s), ambang nyala kembali $v_{\text{re-cut-in}}$ (m/s), durasi tunda *timer* (menit).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: jika $\bar{v}_{10\text{min}} > 25$ m/s, lakukan *controlled shutdown*; nyalakan ulang hanya setelah $\bar{v}_{10\text{min}} < 20\text{–}22$ m/s selama minimal 10 menit berturut-turut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: histeresis mencegah turbin bolak-balik mati-hidup ketika kecepatan angin berfluktuasi di antara 24,5 dan 25,5 m/s, yang dapat memicu lonjakan kelelahan mekanis dan instabilitas tegangan jaringan. Latihan: jelaskan keunggulan *storm control* terhadap stabilitas jaringan dibanding pemutusan mendadak.</p>
-  <h4>Batas Cakupan</h4><p>Konfigurasi proteksi relai listrik *LVRT/FRT* merupakan cakupan Bidang 04 KELISTRIKAN.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan sistem kendali dengan keselamatan struktur Bab 14; merujuk IEC 61400-1:2019 dan Burton et al. (2021) Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Menetapkan kecepatan *re-cut-in* sama persis dengan $v_{\text{cut-out}}$ tanpa jendela histeresis.</p>
+  <h4>Tujuan</h4><p>Mampu memahami perbedaan pemodelan satu cakram versus dua cakram berurutan (depan–belakang) pada VAWT.</p>
+  <h4>Poin bahasan</h4><p>Variasi siklik kecepatan relatif terhadap sudut azimut $\theta$, efek *wake* yang melewati sisi belakang rotor, dan batas konvergensi DMST.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada DMST, sisi hulu (*upwind*) mengekstraksi sebagian energi sehingga kecepatan masuk sisi hilir (*downwind*) menjadi $U_\infty(1 - 2a_u)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi lintasan putar menjadi tabung arus sejajar untuk menghitung torsi sesaat pada tiap sudut azimut lalu rata-ratakan dalam satu putaran penuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada H-rotor 2 bilah, torsi sesaat berosilasi dua kali per putaran (*2P*), sehingga memerlukan poros yang kuat menghadapi fluktuasi lelah. Latihan: sebutkan mengapa DMST lebih akurat dibanding *single streamtube*. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Kode simulasi DMST penuh tidak diuraikan karena fokus utama buku adalah HAWT skala utilitas.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan arsitektur VAWT dari Bab 4B.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan persamaan HAWT yang simetris sumbu langsung pada VAWT yang sudut serangnya berubah tiap detik.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Menara, Fondasi, dan Standar Desain IEC 61400-1:2019</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas struktur penopang menara dan fondasi serta persyaratan beban desain internasional IEC 61400-1:2019 edisi ke-4.</p>
+<summary><h2>Bab 8: Kurva Daya, C_P–TSR, dan Regulasi Operasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengubah hasil perhitungan BEM menjadi kurva karakteristik daya turbin lengkap dari angin diam hingga badai.</p>
   <details>
-  <summary><h3>A. Jenis Menara Turbin Angin: Baja Tabung, Kisi, dan Hibrida Beton-Baja</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan opsi struktur menara dari sisi kekakuan, tinggi hub, logistik, dan biaya.</p>
+  <summary><h3>A. Tiga kecepatan angin kunci: cut-in, rated, dan cut-out</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan jendela kecepatan angin operasional turbin pembangkit listrik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih tipe menara yang sesuai untuk berbagai ketinggian hub dan kondisi akses medan.</p>
-  <h4>Poin bahasan</h4><p>Menara baja tabung kerucut (*conical tubular steel*) yang mendominasi 80–120 m; menara kisi (*lattice*) ringan tetapi pemeliharaan baut banyak; menara hibrida beton-baja untuk ketinggian $>120$ m; perlindungan korosi multi-lapis.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diameter dasar menara $D_{\text{base}}$ (m), ketebalan pelat $t$ (mm), momen lentur dasar menara $M_{\text{base}} \approx T \cdot H_{\text{hub}}$ (N$\cdot$m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: periksa (1) frekuensi alami lentur *soft-stiff* antara 1P dan 3P; (2) tegangan lentur dan *buckling* pelat silinder; (3) batas diameter transportasi darat ($\le 4{,}3\text{–}4{,}5$ m).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada menara baja tabung setinggi $H_{\text{hub}} = 80$ m dengan gaya dorong aksial rotor $T = 500$ kN, momen lentur statis pada dasar menara adalah $M_{\text{base}} = T \cdot H_{\text{hub}} = 500 \times 80 = 40.000$ kN$\cdot$m $= 40{,}0$ MN$\cdot$m (belum termasuk kontribusi beban angin langsung pada tubuh menara dan faktor dinamis). Latihan: hitung kenaikan $M_{\text{base}}$ bila tinggi menara ditingkatkan menjadi $H_{\text{hub}} = 100$ m dengan gaya dorong $T = 550$ kN.</p>
-  <h4>Batas Cakupan</h4><p>Analisis detail sambungan baut prategang mengacu ke IEC 61400-6:2020 dan Bidang 10 TEKNIK SIPIL.</p>
-  <h4>Keterkaitan</h4><p>Meneruskan beban dari *nacelle* Bab 12 ke fondasi Bab 14B; merujuk IEC 61400-6:2020 dan Burton et al. (2021) Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan gaya seret angin pada tubuh menara sendiri ketika menaksir momen lentur di angin ekstrem.</p>
+  <h4>Tujuan</h4><p>Mampu membaca dan menafsirkan parameter utama pada lembar spesifikasi turbin komersial.</p>
+  <h4>Poin bahasan</h4><p>Ambang *cut-in* ($3\text{–}4\ \text{m/s}$), *rated* ($10{,}5\text{–}13\ \text{m/s}$), *cut-out* ($20\text{–}25\ \text{m/s}$), dan histeresis *re-cut-in*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jendela produksi lazim: $U_{\text{cut-in}} \le U_\infty \le U_{\text{cut-out}}$; pada $U_\infty > U_{\text{cut-out}}$, rotor dihentikan (*parked/feathered*) demi keselamatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kurva daya pabrikan terhadap kurva distribusi angin tapak untuk memastikan kecocokan *rated speed*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: turbin 3 MW dengan $U_{\text{cut-in}} = 3\ \text{m/s}$, $U_{\text{rated}} = 11\ \text{m/s}$, dan $U_{\text{cut-out}} = 25\ \text{m/s}$ tidak memproduksi listrik di bawah $3\ \text{m/s}$ maupun di atas $25\ \text{m/s}$. Latihan: jelaskan guna margin histeresis *re-cut-in* (misal $22\ \text{m/s}$). (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Sistem *high-wind ride-through* khusus turbin lepas pantai baru hanya disinggung sebagai pengembangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pemetaan daerah operasi I–IV pada Subbab 8C dan perhitungan AEP di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menaikkan kecepatan *cut-out* dari $25$ ke $30\ \text{m/s}$ selalu menaikkan produksi tahunan secara besar di tapak tropis.</p>
   </details>
   <details>
-  <summary><h3>B. Konsep Fondasi Darat dan Beban Guling</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan prinsip dasar penahan momen guling masif dari menara turbin angin.</p>
+  <summary><h3>B. Kurva C_P(λ, β) sebagai peta kinerja rotor universal</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan koefisien daya tak berdimensi sebagai fungsi rasio kecepatan ujung $\lambda$ dan sudut *pitch* $\beta$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi tipe fondasi darat utama (gravitasi dangkal vs tiang pancang) dan syarat stabilitas guling. Sumber: IEC 61400-1 (2019); Burton dkk. (2021).</p>
-  <h4>Poin bahasan</h4><p>Fondasi *spread footing* beton bertulang masif (*gravity base*); fondasi *pile* untuk tanah lunak; *rock anchor* pada batuan keras; cincin angkur baja (*anchor cage*) untuk sambungan *flange* bawah menara.</p>
-  <h4>Definisi &amp; notasi</h4><p>Momen guling desain $M_{\text{ov}}$ (kN$\cdot$m), momen penahan berat sendiri $M_{\text{res}}$ (kN$\cdot$m), faktor keamanan guling.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Syarat dasar: kekakuan rotasional fondasi tanah harus cukup tinggi agar tidak menggeser frekuensi alami sistem menara-fondasi turun ke dekat 1P.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: fondasi gravitasi untuk turbin 2,5–3,6 MW tipikal menggunakan beton ratusan meter kubik berdiameter 15–20 m untuk menahan momen guling ekstrem di atas 50.000 kN$\cdot$m. Latihan: sebutkan 2 dampak bila tanah bawah fondasi lebih lunak dari asumsi desain.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan daya dukung tanah geoteknik dan penulangan beton lengkap merupakan cakupan Bidang 10 TEKNIK SIPIL.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi sistem penopang sebelum standar beban IEC 61400-1:2019; merujuk IEC 61400-6:2020.</p>
-  <h4>Kesalahan umum</h4><p>Memakai satu desain fondasi standar pada seluruh tapak turbin tanpa survei tanah (*soil investigation*) per titik.</p>
+  <h4>Tujuan</h4><p>Mampu menemukan puncak kinerja rotor ($C_{P,\max}, \lambda_{\text{opt}}$) serta efek pergeseran sudut *pitch*.</p>
+  <h4>Poin bahasan</h4><p>Kumpulan kurva untuk berbagai nilai $\beta$, ketajaman puncak kurva pada 2 bilah vs 3 bilah, serta pendekatan analitik untuk kontrol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik optimum tipikal turbin modern 3 bilah: $\beta \approx 0^\circ$, $\lambda_{\text{opt}} \approx 7{,}5\text{–}8{,}5$, $C_{P,\max} \approx 0{,}45\text{–}0{,}50$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $C_P$ dari serangkaian simulasi BEM pada kombinasi $(\lambda, \beta)$, lalu susun tabel 2D untuk pengendali turbin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila puncak $C_P = 0{,}48$ terjadi di $\lambda = 8{,}0$ dan $\beta = 0^\circ$, menaikkan sudut *pitch* menjadi $\beta = 5^\circ$ menurunkan puncak $C_P$ menjadi sekitar $0{,}40$ untuk membuang daya berlebih. Latihan: jelaskan arti kurva $C_P(\lambda)$ yang sempit bagi sensitivitas angin berembus. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Peta $C_P$ berlaku bagi kondisi aliran seragam tanpa *yaw error* besar.</p>
+  <h4>Keterkaitan</h4><p>Dipakai langsung dalam perancangan hukum kendali torsi $K\omega^2$ pada Bab 11B.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan dua turbin berdasarkan nilai $C_{P,\max}$ saja tanpa memperhatikan lebar kurva dan rating daya generatornya.</p>
   </details>
   <details>
-  <summary><h3>C. Kelas Turbin Angin pada IEC 61400-1:2019 (Edisi 4.0)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan parameter angin desain resmi termasuk pembaruan kelas siklon tropis (Kelas T).</p>
+  <summary><h3>C. Daerah operasi I–IV pada kurva daya turbin modern</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan strategi pengendalian turbin pada setiap rentang kecepatan angin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan Tabel 1 IEC 61400-1:2019 untuk memverifikasi kesesuaian kelas turbin terhadap kondisi situs.</p>
-  <h4>Poin bahasan</h4><p>Pembaruan edisi ke-4 (Februari 2019, termasuk *Corrigendum 1* 2019-09 dan *ISH1* 2025-02): Kelas I ($V_{\text{ref}}=50$ m/s), II ($42{,}5$ m/s), III ($37{,}5$ m/s), dan Kelas T ($57$ m/s untuk siklon tropis); kategori turbulensi A+, A, B, C; rentang temperatur normal $-10\ ^\circ\text{C}$ s.d. $+40\ ^\circ\text{C}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$V_{\text{ref}}$ (m/s), $V_{\text{ave}} = 0{,}2\,V_{\text{ref}}$, $I_{\text{ref}} \in \{0{,}18;\,0{,}16;\,0{,}14;\,0{,}12\}$ untuk A+, A, B, C.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kecepatan rata-rata referensi Weibull kelas standar: $V_{\text{ave}} = 0{,}2\,V_{\text{ref}}$, sehingga Kelas I = 10,0 m/s, Kelas II = 8,5 m/s, dan Kelas III = 7,5 m/s.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: berdasarkan IEC 61400-1:2019 *ISH1* (2025-02), persyaratan operasi hingga $+40\ ^\circ\text{C}$ mewajibkan turbin tetap mampu beroperasi menghasilkan daya, meskipun tidak wajib mencapai daya nominal penuh pada $+40\ ^\circ\text{C}$ akibat *derating* termal. Latihan: cek kelas angin mana yang tepat untuk lokasi tropis dengan $V_{\text{ave}} = 8{,}0$ m/s dan ancaman topan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup ketentuan tambahan lepas pantai pada IEC 61400-3-1.</p>
-  <h4>Keterkaitan</h4><p>Rujukan normatif utama seluruh buku ini; merujuk IEC 61400-1:2019 (ISBN `978-2-8322-6571-0`).</p>
-  <h4>Kesalahan umum</h4><p>Masih merujuk edisi lama IEC 61400-1:2005 tanpa memperhitungkan kelas A+ dan Kelas T.</p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan perubahan tujuan kendali di Daerah II (optimasi daya) dan Daerah III (pembatasan daya).</p>
+  <h4>Poin bahasan</h4><p>Daerah I (standby), Daerah II (MPPT pada $C_{P,\max}$), Daerah II½ (transisi batas rpm/suara), Daerah III (daya konstan melalui *pitch*), dan Daerah IV (*shutdown*).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada Daerah II, daya tumbuh proporsional kubik: $P \propto U_\infty^3$; pada Daerah III, daya dijaga konstan $P = P_{\text{rated}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan kecepatan angin transisi antar-daerah dari kurva torsi–putaran dan batas daya generator.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada Daerah II dengan $P = 0{,}5\rho A C_{P,\max} U^3$, daya pada $8\ \text{m/s}$ adalah $2{,}37$ kali lipat daya pada $6\ \text{m/s}$. Begitu masuk Daerah III ($U \ge 11\ \text{m/s}$), *pitch* dibuka agar daya tetap $3{,}0\ \text{MW}$. Latihan: sebutkan besaran yang membatasi ujung atas Daerah II. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Dinamika respons elektris konverter dalam skala milidetik dibahas pada ranah Teknik Elektro.</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan pembagian bab kendali Bab 11 dan integrasi jaringan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan daya listrik turbin tetap mengikuti hukum $U^3$ melewati *rated wind speed*.</p>
   </details>
   <details>
-  <summary><h3>D. Kasus Beban Desain (*Design Load Cases*, DLC) dan Faktor Keamanan Parsial</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan skenario operasi, gangguan, parkir, dan pemeliharaan yang wajib disimulasikan.</p>
+  <summary><h3>D. Perbandingan kurva daya pitch-regulated vs stall-regulated</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan bentuk puncak kurva daya dan beban dorong antara kontrol pasif dan aktif.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengelompokkan kelompok DLC 1.x hingga 8.x serta memahami penerapan faktor keamanan parsial $\gamma_f$ dan $\gamma_m$. Sumber: IEC 61400-1 (2019).</p>
-  <h4>Poin bahasan</h4><p>DLC 1.x (produksi daya normal); DLC 2.x (produksi daya + gangguan kontrol/jaringan); DLC 3.x–4.x (*start-up/shutdown*); DLC 5.x (berhenti darurat); DLC 6.x (parkir badai 50 tahun); DLC 7.x (parkir + gangguan); DLC 8.x (transportasi/perawatan).</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor keamanan parsial beban $\gamma_f$, faktor keamanan material $\gamma_m$, beban desain $F_d = \gamma_f F_k$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria ultimit (*ULS*): $F_d \le R_k / \gamma_m$. Pada IEC 61400-1:2019, nilai tipikal $\gamma_f$ untuk beban normal/ekstrem berkisar $1{,}1\text{–}1{,}35$ tergantung jenis DLC.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: DLC 2.1 dan 2.2 (kegagalan sistem *pitch* atau lepasnya jaringan saat produksi daya penuh) sering menghasilkan beban puncak kritis pada poros utama dan menara. Latihan: jelaskan mengapa DLC 6.1 (parkir badai 50 tahun) dan DLC 6.2 (parkir badai + kehilangan daya *yaw*) wajib diuji terpisah.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menjalankan simulasi aeroelastik penuh untuk setiap DLC.</p>
-  <h4>Keterkaitan</h4><p>Dasar sertifikasi keamanan mekanikal dan struktural Bab 11–12; merujuk IEC 61400-1:2019.</p>
-  <h4>Kesalahan umum</h4><p>Hanya menguji kekuatan turbin pada kecepatan nominal tanpa memverifikasi skenario lepas jaringan atau badai 50 tahun.</p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan mengapa kendali *pitch* aktif menggeser *passive stall* di pasar turbin utilitas.</p>
+  <h4>Poin bahasan</h4><p>Stall pasif (puncak agak melandai lalu turun), *active stall*, serta *pitch-to-feather* (daya datar dan gaya dorong menurun di Daerah III).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada *pitch-to-feather*, saat angin naik melewati $U_{\text{rated}}$, gaya dorong aksial $T$ justru turun tajam karena sudut serang dikecilkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kurva $T(U)$ selain $P(U)$ untuk melihat penghematan beban menara dan fondasi pada kecepatan angin tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada angin $20\ \text{m/s}$, turbin *pitch-to-feather* mampu menurunkan gaya dorong hingga di bawah $50\%$ nilai puncaknya di $U_{\text{rated}}$, sedangkan turbin *stall* pasif terus menerima dorong meningkat. Latihan: sebutkan satu keunggulan mekanis desain *stall* pasif pada turbin mikro. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Skema kontrol *individual pitch control* (IPC) lanjutan dibahas singkat di Bab 11D.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan keputusan aerodinamika Bab 6A dengan biaya struktur menara Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memilih skema *stall* pasif untuk rotor $> 50\ \text{m}$ tanpa menghitung besar lonjakan beban dorong saat badai.</p>
   </details>
   <details>
-  <summary><h3>E. Sertifikasi Tipe, Kesesuaian Situs, dan Ekstensi Umur Operasi</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan siklus verifikasi independen dari pabrik hingga akhir umur rencana 20 tahun.</p>
+  <summary><h3>E. Evaluasi efek kerapatan udara terhadap pergeseran kurva daya</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana kurva daya standar $\rho_0 = 1{,}225\ \text{kg/m}^3$ bergeser saat dipasang di udara panas atau tinggi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan sertifikasi tipe (*type certificate*) dan penilaian kesesuaian situs (*site suitability assessment*). Sumber: IEC 61400-1 (2019); Burton dkk. (2021).</p>
-  <h4>Poin bahasan</h4><p>Peran lembaga sertifikasi independen (DNV, TÜV); *site-specific load assessment* menggunakan data menara met mast dan *wake* tetangga; pengelolaan umur pakai dan opsi ekstensi umur (*life extension*, IEC TS 61400-28).</p>
-  <h4>Definisi &amp; notasi</h4><p>Umur desain standar 20 tahun, faktor cadangan kelelahan tersisa.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) pastikan turbin memiliki sertifikat tipe sesuai IEC 61400-1; (2) jalankan evaluasi beban situs termasuk *wake* turbin sekitar; (3) pantau histori CMS dan inspeksi untuk menilai peluang ekstensi umur di tahun ke-18 s.d. ke-20.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah turbin bersertifikat Kelas IIa tetap dapat ditolak secara teknis untuk situs berkelas angin II jika kepadatan *wake* terlalu rapat menaikkan turbulensi efektif melampaui kurva NTM kelas A. Latihan: sebutkan 3 data situs wajib yang harus diserahkan untuk verifikasi kesesuaian situs.</p>
-  <h4>Batas Cakupan</h4><p>Aspek kontrak asuransi dan pendanaan bank diuraikan sangat ringkas.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan desain IEC ke kinerja lapangan Bab 15 dan 18; merujuk IEC 61400-1:2019 dan IEC 61400-15-1.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap sertifikat tipe pabrikan otomatis menjamin keamanan struktur di setiap situs tanpa verifikasi kondisi lokal.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 15: Pengukuran Kinerja Daya Menurut IEC 61400-12-1:2022</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas prosedur standar internasional untuk menguji kurva daya aktual turbin listrik di lapangan secara adil dan terkalibrasi.</p>
-  <details>
-  <summary><h3>A. Lingkup dan Persyaratan Lokasi Uji (IEC 61400-12-1:2022)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan syarat jarak menara met mast dan sektor pengukuran bersih tanpa halangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menetapkan jarak penempatan met mast terhadap turbin uji ($2D\text{–}4D$) dan identifikasi sektor terhalang.</p>
-  <h4>Poin bahasan</h4><p>Pembaruan Edition 3.0 (September 2022, termasuk *Corrigendum 1* 2025-05); persyaratan jarak $2D\text{–}4D$ (rekomendasi $2{,}5D$); evaluasi penghalang pohon, bangunan, dan turbin lain; *site calibration* pada medan kompleks.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diameter rotor $D$ (m), jarak met mast $L_m \in [2D, 4D]$, sektor pengukuran valid.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) identifikasi semua penghalang dan turbin tetangga; (2) hitung sektor terhalang sesuai lampiran IEC; (3) lakukan kalibrasi situs (*site calibration*) bila kemiringan medan melampaui batas datar IEC.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk turbin $D = 114$ m, met mast kalibrasi daya harus berdiri di antara $228$ m hingga $456$ m (rekomendasi $285$ m) pada arah angin hulu yang bebas halangan. Latihan: hitung rentang jarak met mast untuk turbin berdiameter 130 m.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup pengukuran performa daya turbin angin kecil (`IEC 61400-12-2` berbasis anemo *nacelle* dibahas singkat sebagai catatan).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi instrumen met mast Bab 3D; merujuk IEC 61400-12-1:2022.</p>
-  <h4>Kesalahan umum</h4><p>Menguji kurva daya memakai anemometer di atas *nacelle* tanpa koreksi *nacelle transfer function* (NTF).</p>
-  </details>
-  <details>
-  <summary><h3>B. Kecepatan Angin Ekuivalen Rotor (*Rotor Equivalent Wind Speed*, REWS)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan penyempurnaan pengukuran pada rotor berdiameter besar yang mengalami geseran angin tinggi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung *Rotor Equivalent Wind Speed* ($v_{\text{eq}}$) dari beberapa ketinggian ukur sepanjang bidang rotor. Sumber: IEC 61400-12-1 (2022).</p>
-  <h4>Poin bahasan</h4><p>Mengapa kecepatan tunggal di tinggi hub kurang akurat untuk rotor $D > 100$ m; pembobotan luas segmen horizontal cakram rotor; penggunaan LiDAR atau met mast tinggi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Luas segmen horizontal ke-$i$ adalah $A_i$ (m$^2$), luas total $A = \sum A_i$, kecepatan pada segmen $v_i$ (m/s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$v_{\text{eq}} = \left(\sum_{i=1}^{n_h} v_i^3\,\frac{A_i}{A}\right)^{1/3}$ sesuai IEC 61400-12-1:2022 (dan koreksi *veer* bila data arah tersedia).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika cakram dibagi 3 segmen sama luas ($1/3$) dengan kecepatan $v = 7;\,8;\,9$ m/s, maka $v_{\text{eq}} = [(343 + 512 + 729)/3]^{1/3} = 8{,}08$ m/s (lebih besar dari rata-rata aritmetik 8,00 m/s). Latihan: hitung $v_{\text{eq}}$ jika ketiga kecepatan adalah $6;\,8;\,10$ m/s.</p>
-  <h4>Batas Cakupan</h4><p>Penggunaan *veer* arah angin lintas rotor memerlukan sensor arah presisi atau LiDAR pemindai.</p>
-  <h4>Keterkaitan</h4><p>Meningkatkan akurasi kurva daya pada rotor besar Bab 15C; merujuk IEC 61400-12-1:2022.</p>
-  <h4>Kesalahan umum</h4><p>Mengambil rata-rata aritmetik sederhana kecepatan dari atas ke bawah rotor alih-alih rata-rata kubik terbobot luas.</p>
-  </details>
-  <details>
-  <summary><h3>C. Normalisasi Rapat Udara dan Metode *Bins* Kurva Daya</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun kurva daya terstandar pada rapat udara referensi ISA $\rho_0 = 1{,}225$ kg/m$^3$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menormalisasi data 10 menit dan mengelompokkannya dalam bin lebar 0,5 m/s sesuai IEC 61400-12-1:2022. Sumber: IEC 61400-12-1 (2022).</p>
-  <h4>Poin bahasan</h4><p>Pemisahan normalisasi untuk turbin *stall* (normalisasi daya) vs turbin *pitch* (normalisasi kecepatan angin); lebar bin 0,5 m/s; batas minimal 30 menit (3 sampel 10 menit) per bin dan minimal 180 jam data valid.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya terukur 10 menit $P_{10}$ (kW), rapat udara aktual $\rho_{10}$ (kg/m$^3$), kecepatan ternormalisasi $v_n$ (m/s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk turbin *pitch* modern: $v_n = v_{10}\left(\frac{\rho_{10}}{1{,}225}\right)^{1/3}$. Rata-rata tiap bin: $V_i = \frac{1}{N_i}\sum v_{n,ij}$ dan $P_i = \frac{1}{N_i}\sum P_{ij}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $v_{10} = 9{,}0$ m/s di iklim tropis ($\rho = 1{,}164$ kg/m$^3$), kecepatan ternormalisasinya adalah $v_n = 9{,}0(1{,}164/1{,}225)^{1/3} = 8{,}85$ m/s sebelum dimasukkan ke bin 9,0 m/s. Latihan: hitung $v_n$ jika lokasi berada di dataran tinggi dengan $\rho = 1{,}05$ kg/m$^3$ dan $v_{10} = 10{,}0$ m/s.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup pemrosesan data *high-frequency* di bawah 10 menit.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar penghitungan AEP terukur Bab 15D dan Bab 17; merujuk IEC 61400-12-1:2022.</p>
-  <h4>Kesalahan umum</h4><p>Menormalisasi daya turbin *pitch* secara linear terhadap $\rho$ pada daerah datar daya terukur (*rated plateau*).</p>
-  </details>
-  <details>
-  <summary><h3>D. Perhitungan *Annual Energy Production* (AEP) Terukur</h3></summary>
-  <p><strong>Catatan:</strong> Mengintegrasikan kurva daya terukur dengan beberapa distribusi Rayleigh standar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung AEP terukur untuk kecepatan rata-rata tahunan $V_{\text{ave}} = 4;\,5;\,\dots;\,11$ m/s sesuai format IEC. Sumber: IEC 61400-12-1 (2022).</p>
-  <h4>Poin bahasan</h4><p>Penggunaan fungsi Rayleigh kumulatif antara batas bin $V_{i-1}$ dan $V_i$; pelaporan AEP terukur vs AEP ekstrapolasi (bila bin kecepatan tinggi belum terisi lengkap).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jumlah jam dalam setahun $N_h = 8.760$ jam, CDF Rayleigh $F_R(V)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$AEP = N_h \sum_{i=1}^{N} \left[F_R(V_i) - F_R(V_{i-1})\right]\left(\frac{P_{i-1} + P_i}{2}\right)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: laporan uji daya pabrikan selalu memuat tabel AEP Rayleigh untuk berbagai $V_{\text{ave}}$ agar pembeli dapat membandingkan kinerja dua turbin secara adil tanpa tergantung satu lokasi tertentu. Latihan: jelaskan perbedaan antara AEP terukur (*measured*) dan AEP terekstrapolasi (*extrapolated*).</p>
-  <h4>Batas Cakupan</h4><p>AEP proyek komersial sebenarnya tetap memakai distribusi Weibull lokal serta faktor kehilangan (*wake*, *availability*, elektrik).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan pengujian standar dengan evaluasi finansial Bab 17; merujuk IEC 61400-12-1:2022.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap angka AEP tabel Rayleigh pabrikan sama dengan produksi energi bersih (*net AEP*) yang dijual ke PLN.</p>
-  </details>
-  <details>
-  <summary><h3>E. Evaluasi Ketidakpastian Pengukuran (ISO/IEC Guide 98-3 / GUM)</h3></summary>
-  <p><strong>Catatan:</strong> Mengkuantifikasi ketidakpastian Kategori A (statistik) dan Kategori B (instrumen &amp; medan).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun anggaran ketidakpastian kurva daya dan memahami implikasinya terhadap garansi kinerja kontrak. Sumber: IEC 61400-12-1 (2022).</p>
-  <h4>Poin bahasan</h4><p>Kategori A ($s_i / \sqrt{N_i}$); Kategori B (anemometer, kalibrasi, *mounting*, medan, rapat udara, daya listrik); gabungan *root-sum-square* ($u_c$) dan ketidakpastian gabungan AEP.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ketidakpastian standar Kategori A $s_i$, Kategori B $u_{B,i}$, koefisien sensitivitas $c_i$, ketidakpastian gabungan $u_c$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$u_c^2 = \sum c_i^2 u_{A,i}^2 + \sum c_j^2 u_{B,j}^2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ketidakpastian kecepatan angin sebesar 1%–2% akibat efek medan dan kalibrasi sensor biasanya menyumbang 2%–5% ketidakpastian terhadap AEP di daerah kecepatan kubik. Latihan: identifikasi tiga sumber terbesar ketidakpastian Kategori B pada pengujian lapangan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan seluruh matriks kovariansi lampiran E IEC 61400-12-1:2022.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 15 sebelum analisis *wake* ladang angin Bab 16; merujuk IEC 61400-12-1:2022 dan GUM.</p>
-  <h4>Kesalahan umum</h4><p>Melaporkan selisih kurva daya 1,5% sebagai kegagalan garansi tanpa membandingkannya dengan lebar pita ketidakpastian pengukuran.</p>
+  <h4>Tujuan</h4><p>Mampu mengoreksi kecepatan angin dan daya keluaran kurva terhadap rapat massa udara aktual.</p>
+  <h4>Poin bahasan</h4><p>Penskalaan $U_{\text{norm}} = U_{\text{ukur}}(\rho/\rho_0)^{1/3}$ menurut IEC 61400-12-1 untuk turbin kendali *pitch*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Normalisasi daya Daerah II: $P_{\text{koreksi}} = P_0 \frac{\rho}{\rho_0}$ pada kecepatan angin tetap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan normalisasi sumbu kecepatan angin agar batas *rated power* tidak melebihi kapasitas generator pada udara dingin rapat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: di lokasi tropis bersuhu tinggi dengan $\rho = 1{,}10\ \text{kg/m}^3$ ($10{,}2\%$ lebih ringan), turbin mencapai *rated power* pada kecepatan angin $11{,}0 \times (1{,}225/1{,}10)^{1/3} = 11{,}40\ \text{m/s}$ alih-alih $11{,}0\ \text{m/s}$. Latihan: hitung pergeseran pada $\rho = 1{,}30\ \text{kg/m}^3$. (Sumber: [S-5] IEC 61400-12-1:2022).</p>
+  <h4>Batas Cakupan</h4><p>Aturan koreksi *binning* data 10 menit lengkap diuji pada Bab 16C.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kembali koreksi $\rho$ Bab 1C ke prediksi produksi energi tahunan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan seluruh kurva daya (termasuk Daerah III) dengan faktor $\rho/\rho_0$ sehingga memprediksi generator menghasilkan daya $110\%$ di udara dingin.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Efek Wake dan Tata Letak Ladang Angin (Micrositing)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas perlambatan angin dan kenaikan turbulensi di belakang turbin serta strategi penataan barisan turbin untuk meminimalkan rugi produksi.</p>
+<summary><h2>Bab 9: Perancangan Geometri Bilah: Chord, Twist, dan Airfoil</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengubah teori BEM menjadi rancangan bentuk fisik bilah dari pangkal silinder hingga ujung aerodinamis.</p>
   <details>
-  <summary><h3>A. Fisika *Near Wake* vs *Far Wake* dan Peningkatan Turbulensi</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan wilayah pusaran terstruktur dekat rotor dengan wilayah pencampuran turbulen jauh di hilir.</p>
+  <summary><h3>A. Penentuan distribusi sudut puntir (twist) optimum</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung sudut puntir bilah sepanjang radius agar setiap stasiun bekerja pada sudut serang efisiensi terbaik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mekanisme pemulihan kecepatan angin di belakang turbin dan kenaikan intensitas turbulensi efektif.</p>
-  <h4>Poin bahasan</h4><p>*Near wake* ($1\text{–}3D$, profil dua puncak, pusaran ujung/akar); *far wake* ($>4D$, profil mirip Gaussian, pemulihan oleh pencampuran atmosfer); bahaya turbulensi *wake* bagi umur *fatigue* turbin di belakangnya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak hilir ternormalisasi $x/D$, defisit kecepatan $\Delta v / v_0$, intensitas turbulensi efektif $TI_{\text{eff}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: periksa jarak aman hilir serta kenaikan $TI_{\text{eff}}$ agar tidak melampaui batas kelas turbulensi IEC turbin hilir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kecepatan angin bawah nominal di mana $C_T$ tinggi ($\approx 0{,}8$), defisit kecepatan *wake* masih terasa signifikan bahkan pada jarak $7D$–$10D$ di hilir pada atmosfer stabil. Latihan: jelaskan mengapa *wake* pulih lebih cepat di lokasi dengan turbulensi ambien tinggi.</p>
-  <h4>Batas Cakupan</h4><p>Simulasi *Large Eddy Simulation* (LES) *wake* tidak dikerjakan dalam cetak biru ini.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat bagi model Jensen dan tata letak Bab 16B–16E; merujuk Burton et al. (2021) Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan turbin dalam barisan rapat $3D$ searah angin dominan sehingga turbin belakang hanya menerima angin sisa.</p>
+  <h4>Tujuan</h4><p>Mampu merancang profil $\theta_p(r)$ agar mendekati $\alpha_{\text{opt}}$ pada TSR desain.</p>
+  <h4>Poin bahasan</h4><p>Kenaikan sudut aliran $\phi$ dari ujung ($5^\circ\text{–}8^\circ$) ke pangkal ($20^\circ\text{–}35^\circ$), rumus $\theta_p(r) = \phi(r) - \alpha_{\text{opt}}$, serta linearisasi manufaktur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk rotor optimum ideal: $\phi(r) = \arctan\left(\frac{2}{3\lambda_r}\right)$; sudut puntir desain $\theta_p(r) = \phi(r) - \alpha_{\text{opt}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi $\phi(r)$ pada $r/R = 0{,}2$ hingga $1{,}0$, kurangkan $\alpha_{\text{opt}}$ airfoil setempat, lalu haluskan kurvanya untuk cetakan bilah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $\lambda = 8$ dan $\alpha_{\text{opt}} = 6^\circ$, pada $r/R = 0{,}25$ ($\lambda_r = 2$) didapat $\phi = 18{,}4^\circ \Rightarrow \theta_p = 12{,}4^\circ$; sedangkan di $r/R = 0{,}95$ ($\lambda_r = 7{,}6$) didapat $\phi = 5{,}0^\circ \Rightarrow \theta_p = -1{,}0^\circ$. Latihan: hitung $\theta_p$ di $r/R = 0{,}50$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Bilah tanpa puntir (*untwisted*) hanya masuk akal untuk turbin sangat kecil berbiaya amat murah.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori segitiga kecepatan Bab 6B dengan pembuatan cetakan komposit Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Membuat sudut puntir yang terlalu kecil di dekat pangkal sehingga akar bilah mengalami *stall* permanen saat angin sedang.</p>
   </details>
   <details>
-  <summary><h3>B. Model *Wake* Jensen (Park) dan Ekspansi Linier</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan model analitik klasik yang paling banyak dipakai untuk estimasi cepat rugi *wake*.</p>
+  <summary><h3>B. Distribusi chord optimum Betz dan Schmitz serta pembatasan pangkal</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan lebar chord teoritis ideal lalu memodifikasinya agar memenuhi syarat kekuatan dan transportasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung defisit kecepatan angin pada jarak $x$ di belakang turbin menggunakan model Jensen-Katić.</p>
-  <h4>Poin bahasan</h4><p>Konservasi momentum linier *top-hat*; koefisien peluruhan *wake* $k_w$ (tipikal $0{,}075$ darat, $0{,}04\text{–}0{,}05$ lepas pantai); penggabungan *multi-wake* secara *root-sum-square*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jari-jari *wake* $r_w(x) = R + k_w x$, koefisien gaya dorong $C_T$, rasio kecepatan hilir $v(x)/v_0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$\frac{v(x)}{v_0} = 1 - \frac{1 - \sqrt{1 - C_T}}{(1 + k_w x / R)^2}$. Untuk *multi-wake*: $\left(1 - \frac{v}{v_0}\right)^2 = \sum_i \left(1 - \frac{v_i}{v_0}\right)^2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $R = 57$ m ($D=114$ m), $C_T = 0{,}80$, $k_w = 0{,}075$, dan jarak $x = 5D = 570$ m, diperoleh $1 + k_w x/R = 1{,}75$ sehingga $v(x)/v_0 = 1 - (1 - 0{,}4472)/3{,}0625 = 0{,}8195$ (defisit kecepatan 18,05%). Latihan: hitung defisit yang sama pada jarak $x = 8D$.</p>
-  <h4>Batas Cakupan</h4><p>Model *top-hat* Jensen tidak menggambarkan puncak defisit tengah sehalus model Gaussian Bastankhah–Porté-Agel.</p>
-  <h4>Keterkaitan</h4><p>Digunakan untuk optimasi jarak antar-turbin Bab 16C; merujuk Burton et al. (2021) Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Memakai koefisien peluruhan laut $k_w = 0{,}04$ untuk perbukitan darat berhutan sehingga rugi *wake* terlalu dibesar-besarkan.</p>
+  <h4>Tujuan</h4><p>Mampu menghitung profil chord Schmitz dan menetapkan *chord maksimum* praktis.</p>
+  <h4>Poin bahasan</h4><p>Rumus chord Betz tanpa wake rotation vs Schmitz dengan wake rotation, batas transportasi jalan raya ($c_{\max} \approx 4{,}5\text{–}5{,}0\ \text{m}$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Aproksimasi Betz: $c(r) = \frac{16\pi r}{B C_l}\frac{1}{9\lambda_r^2}$; bentuk Schmitz: $c(r) = \frac{16\pi r}{B C_l}\sin^2\left(\frac{1}{3}\arctan\frac{1}{\lambda_r}\right)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung chord ideal pada tiap stasiun, pangkas lonjakan berlebihan dekat hub agar lebar maksimum sesuai batas cetakan/logistik, lalu haluskan transisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $B = 3$, $R = 57\ \text{m}$, $\lambda = 8$, dan $C_l = 1{,}0$, di $r/R = 0{,}50$ ($r = 28{,}5\ \text{m}$, $\lambda_r = 4$) rumus Schmitz memberi $c \approx 2{,}89\ \text{m}$. Latihan: hitung chord di $r/R = 0{,}80$ dengan rumus yang sama. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Optimasi aero-struktural gabungan (*multi-disciplinary design optimization*) berada di luar cakupan buku dasar.</p>
+  <h4>Keterkaitan</h4><p>Berpasangan erat dengan pemilihan distribusi ketebalan $t/c$ di Subbab 9C.</p>
+  <h4>Kesalahan umum</h4><p>Mengikuti rumus teoretis chord hingga mendekati $r = 0$ yang menghasilkan lebar chord raksasa tak mungkin diangkut truk.</p>
   </details>
   <details>
-  <summary><h3>C. Aturan Jarak Antar-Turbin (*Spacing*) dan Rugi *Wake* Ladang Angin</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan kaidah praktis jarak antar-baris dan dalam satu baris berdasarkan mawar angin.</p>
+  <summary><h3>C. Strategi penempatan keluarga airfoil sepanjang bentang</h3></summary>
+  <p><strong>Catatan:</strong> Memadukan profil silinder struktural di akar, airfoil tebal di tengah, dan airfoil ramping di ujung bilah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan tata letak kisi turbin untuk menekan rugi *wake* tahunan di bawah 5%–10%.</p>
-  <h4>Poin bahasan</h4><p>Jarak standar tegak lurus angin dominan ($3D\text{–}5D$); jarak searah angin dominan ($6D\text{–}10D$); kompromi kepadatan kapasitas MW/km$^2$ terhadap biaya lahan dan kabel internal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rugi *wake* relatif $\eta_{\text{wake}} = E_{\text{dengan wake}} / E_{\text{tanpa wake}}$, kerapatan daya lahan (MW/km$^2$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) tempatkan barisan melintang tegak lurus sektor energi utama; (2) geser posisi (*stagger*) baris kedua setengah jarak; (3) uji iteratif rugi *wake* menggunakan seluruh 12/16 sektor mawar angin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tata letak *staggered* pada jarak $4D \times 7D$ mampu memberi ruang pemulihan efektif hingga mendekati $10D$ saat angin bertiup tepat sejajar sumbu barisan. Latihan: hitung luas lahan minimum kisi $5 \times 4$ turbin untuk $D = 114$ m dengan jarak $4D \times 7D$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak memperhitungkan batas kepemilikan lahan atau kendala kemiringan jalan akses aktual.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 3C (mawar angin) dengan estimasi AEP bersih Bab 17; merujuk Manwell et al. (2024) Bab 2 &amp; 9.</p>
-  <h4>Kesalahan umum</h4><p>Memakai jarak seragam $4D \times 4D$ pada lahan luas tanpa melihat dominansi arah angin.</p>
+  <h4>Tujuan</h4><p>Mampu merancang peta transisi penampang sepanjang $r/R$ dari $0$ hingga $1$.</p>
+  <h4>Poin bahasan</h4><p>Zona root ($r/R < 0{,}2$: silinder/transisi $t/c = 40\text{–}100\%$), zona mid ($0{,}2\text{–}0{,}6$: $t/c = 24\text{–}30\%$), zona tip ($> 0{,}6$: $t/c = 15\text{–}21\%$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kompromi dasar: kekuatan lentur root ($I \propto c t^3$) vs rasio $L/D$ puncak di ujung yang menyumbang mayoritas torsi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan interpolasi bentuk koordinat airfoil secara mulus di antara dua stasiun agar tidak terjadi patahan aliran 3D.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bilah 57 m umumnya menggunakan akar silinder ($D \approx 2{,}4\ \text{m}$), bertransisi ke DU-97-W-300 ($t/c = 30\%$) di $r/R = 0{,}30$, DU-91-W2-250 ($25\%$) di $0{,}50$, dan NACA 64-618 ($18\%$) di ujung. Latihan: sebutkan mengapa 30% bentang terluar menyumbang lebih dari separuh torsi. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Koordinat numerik milimeter demi milimeter airfoil berhak cipta tidak dilampirkan utuh.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar tata letak *spar cap* struktural di Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menciptakan lonjakan perubahan $t/c$ yang terlalu curam di satu segmen sehingga aliran mudah lepas secara lokal.</p>
   </details>
   <details>
-  <summary><h3>D. *Micrositing* pada Medan Kompleks dan Kendala Non-Teknis</h3></summary>
-  <p><strong>Catatan:</strong> Mengintegrasikan aliran udara perbukitan, jarak aman jalan/permukiman, dan akses konstruksi.</p>
+  <summary><h3>D. Rancangan ujung bilah, winglet, dan tepi belakang bergerigi</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan fitur geometri modern untuk menekan vorteks ujung dan kebisingan aerodinamik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun daftar periksa *micrositing* yang menggabungkan faktor aerodinamis, lingkungan, dan keselamatan.</p>
-  <h4>Poin bahasan</h4><p>Percepatan puncak bukit (*ridge speed-up*) namun risiko turbulensi dan *flow separation* di balik tebing; jarak mundur (*setback*) kebisingan dan *shadow flicker*; lebar jalan angkut dan *crane pad*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kemiringan medan (derajat), *inflow angle* (batas tipikal IEC $\le \pm 8^\circ$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) jalankan model aliran medan; (2) eliminasi titik ber-$TI$ tinggi atau sudut aliran $> 8^\circ$; (3) terapkan *buffer* lingkungan dan *setback*; (4) optimalkan energi tahunan bersih.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: perbukitan sempit memanjang seperti di Sidrap memungkinkan penempatan satu deret turbin sejajar punggung bukit untuk memaksimalkan angin tanpa saling menghalangi. Latihan: sebutkan 4 faktor pembatas *micrositing* selain kecepatan angin.</p>
-  <h4>Batas Cakupan</h4><p>Tidak merinci desain perkerasan jalan konstruksi atau drainase sipil (Bidang 10).</p>
-  <h4>Keterkaitan</h4><p>Relevan langsung dengan tata letak PLTB Sidrap dan Jeneponto Bab 18; merujuk Burton et al. (2021) Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan turbin tepat di lereng curam belakang bukit sehingga mengalami *inflow angle* tinggi dan turbulensi pemisahan aliran.</p>
+  <h4>Tujuan</h4><p>Mampu membedakan fungsi *winglet* penambah daya dari *serrated trailing edge* peredam bising.</p>
+  <h4>Poin bahasan</h4><p>Pengurangan kebisingan *trailing-edge noise* hingga $2\text{–}3\ \text{dB}$ memakai gerigi (*serrations*), *vortex generator* (VG) pangkal, dan *swept tip*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tambahan VG di $r/R \approx 0{,}2\text{–}0{,}4$ membantu menunda separasi aliran di pangkal yang tebal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pasang fitur tepi belakang hanya pada sepertiga bentang terluar tempat kecepatan relatif $W$ paling tinggi dan bising dominan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: karena sumber bising aerodinamik sebanding dengan $W^5$, penempatan gerigi sepanjang $15\text{–}20\ \text{m}$ terakhir pada bilah $57\ \text{m}$ mampu memangkas bising dengar signifikan tanpa mengorbankan daya. Latihan: jelaskan efek *swept tip* terhadap beban hembusan angin. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan aeroakustik Brooks–Pope–Marcolini penuh dirujuk ke literatur akustik lanjut.</p>
+  <h4>Keterkaitan</h4><p>Menunjang strategi pengendalian kebisingan lingkungan di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Memasang gerigi pada seluruh panjang bilah dari akar ke ujung yang justru menambah hambat dan biaya tanpa manfaat bising berarti.</p>
   </details>
   <details>
-  <summary><h3>E. Kendali Ladang Angin (*Wind Farm Control* / *Wake Steering*)</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan konsep modern mengoptimalkan daya gabungan seluruh ladang, bukan masing-masing turbin secara egois.</p>
+  <summary><h3>E. Pengujian ulang kinerja rancangan bilah di luar titik desain</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi bagaimana bilah yang dioptimalkan pada $\lambda = 8$ berperilaku saat angin lemah atau kencang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan prinsip pembelokan *wake* melalui *intentional yaw offset* dan penurunan induksi aksial.</p>
-  <h4>Poin bahasan</h4><p>*Yaw-based wake steering* (turbin depan sedikit dimiringkan untuk menggeser jejak *wake* ke samping turbin belakang); kompensasi penurunan daya turbin depan oleh lonjakan besar daya turbin belakang; kendala beban *yaw*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kenaikan daya total ladang angin $\Delta P_{\text{farm}}$ (%), sudut *yaw offset* terarah ($\pm 15^\circ\text{–}25^\circ$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Keseimbangan: $\Delta P_{\text{farm}} = \Delta P_{\text{belakang}} - |\Delta P_{\text{depan}}| > 0$, disertai verifikasi beban kelelahan tidak melampaui margin sertifikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada konfigurasi dua turbin berbaris rapat, pembelokan *wake* terukur mampu mengangkat total produksi energi gabungan beberapa persen sekaligus menurunkan beban turbulensi turbin belakang. Latihan: jelaskan risiko bila *wake steering* diterapkan pada arah yang salah.</p>
-  <h4>Batas Cakupan</h4><p>Rincian algoritma optimasi *closed-loop* SCADA tingkat ladang dirujuk ke rumpun PLC/SCADA.</p>
-  <h4>Keterkaitan</h4><p>Pengembangan lanjut dari Bab 9B dan Bab 13; merujuk Burton et al. (2021) Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Mengira memaksimalkan daya setiap turbin secara terpisah selalu menghasilkan energi total ladang yang paling tinggi.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 17: Energi Tahunan (AEP), Faktor Kapasitas, dan Keekonomian LCOE</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengintegrasikan perhitungan energi kotor hingga energi bersih (*net AEP*), faktor kapasitas, struktur biaya CAPEX/OPEX, dan biaya pokok pembangkitan (LCOE).</p>
-  <details>
-  <summary><h3>A. Energi Kotor (*Gross AEP*), Rugi Sistem, dan Faktor Kapasitas</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung produksi energi bersih tahunan dengan memasukkan seluruh faktor kehilangan teknis nyata.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan *net AEP* dan *capacity factor* (CF) dari perkalian berurutan faktor kehilangan ladang angin.</p>
-  <h4>Poin bahasan</h4><p>Pengurangan dari *Gross AEP*: rugi *wake* (5%–10%), *availability* turbin/jaringan (2%–4%), rugi listrik kabel internal (1%–3%), performa/kotoran bilah (1%–3%), dan *curtailment* lingkungan/jaringan.</p>
-  <h4>Definisi &amp; notasi</h4><p>$AEP_{\text{gross}}$ (MWh/tahun), $AEP_{\text{net}}$ (MWh/tahun), faktor kapasitas $CF = \frac{AEP_{\text{net}}}{P_{\text{inst}} \times 8.760}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$AEP_{\text{net}} = AEP_{\text{gross}} \prod_k (1 - L_k)$. Nilai CF angin darat global umumnya berada di kisaran 25%–45% tergantung kelas angin dan rasio diameter rotor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk PLTB 75 MW (skala Sidrap) dengan asumsi ilustratif $CF = 35\%$. $AEP_{\text{net}} = 75 \times 8.760 \times 0{,}35 = 229.950$ MWh/tahun. Latihan: hitung *net AEP* bila *gross AEP* = 270 GWh dan rugi berturut-turut adalah *wake* 7%, *availability* 3%, rugi listrik 2%, dan kekotoran bilah 2%.</p>
-  <h4>Batas Cakupan</h4><p>Angka CF aktual tiap proyek bergantung pada data SCADA rahasia operator dan *curtailment* jaringan tahunan.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2 &amp; 15 ke Bab 17C dan Bab 18; merujuk Manwell et al. (2024) Bab 2 &amp; 10.</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan seluruh persentase kerugian secara aditif alih-alih mengalikan $(1-L_k)$, atau lupa memasukkan jam tahun kabisat bila membandingkan data tahunan.</p>
+  <h4>Tujuan</h4><p>Mampu mengevaluasi lebar efisiensi puncak dan perilaku *off-design* memakai kurva $C_P(\lambda)$.</p>
+  <h4>Poin bahasan</h4><p>Sensitivitas torsi awal pada angin rendah ($3\text{–}5\ \text{m/s}$), margin anti-*stall* saat hembusan, dan penyesuaian *chord* untuk meningkatkan produksi tahunan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tujuan optimasi modern bukan $C_{P,\max}$ tertinggi semata, melainkan AEP (*Annual Energy Production*) maksimum pada distribusi angin tapak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan simulasi BEM pada seluruh rentang kecepatan angin $3\text{–}25\ \text{m/s}$, integrasikan terhadap kurva Weibull tapak, lalu iterasi *chord/twist*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sedikit menaikkan lebar chord di $r/R = 0{,}25\text{–}0{,}40$ mungkin hanya menambah $C_{P,\max}$ sebesar $0{,}002$, namun mempercepat *cut-in* dan memperbaiki ketahanan beban lentur akar. Latihan: sebutkan dampak memundurkan sudut *pitch* desain sebesar $+1^\circ$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Analisis ekonomi penuh NPV/IRR proyek tidak dihitung di bab desain geometri ini.</p>
+  <h4>Keterkaitan</h4><p>Menutup perancangan aerodinamika bilah dan membuka transisi menuju produksi struktur bilah Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengoptimalkan bilah hanya pada satu kecepatan angin tunggal $10\ \text{m/s}$ tanpa menguji responsnya di seluruh spektrum Weibull.</p>
   </details>
   <details>
-  <summary><h3>B. Estimasi Probabilistik P50, P75, dan P90 (*Bankability*)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan konsep nilai energi dengan tingkat keyakinan berbeda yang diminta oleh pemberi pinjaman proyek.</p>
+  <summary><h3>F. Keseimbangan aerodinamik vs batas pengangkutan darat (bilah terpisah)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan kendala dimensi bilah $> 60\ \text{m}$ terhadap radius tikungan jalan dan solusi *modular/split blade*.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung nilai AEP P90 dari estimasi P50 dan ketidakpastian gabungan proyek $\sigma_{\text{tot}}$.</p>
-  <h4>Poin bahasan</h4><p>Arti P50 (peluang terlampaui 50%) dan P90 (peluang terlampaui 90% dalam analisis bankabilitas); sumber ketidakpastian (sumber daya angin jangka panjang, kurva daya, *wake*, *shear*, ketersediaan).</p>
-  <h4>Definisi &amp; notasi</h4><p>Nilai $z = 1{,}282$ untuk P90, $z = 0{,}674$ untuk P75, ketidakpastian gabungan relatif $\sigma_{\text{tot}}$ (%).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$P_{90} = P_{50}\left(1 - 1{,}282\,\sigma_{\text{tot}}\right)$ dengan $\sigma_{\text{tot}} = \sqrt{\sum \sigma_i^2}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $P_{50} = 230$ GWh/tahun dan ketidakpastian gabungan $\sigma_{\text{tot}} = 8\%$, maka $P_{90} = 230(1 - 1{,}282\times 0{,}08) = 206{,}4$ GWh/tahun. Latihan: hitung $P_{90}$ bila ketidakpastian berhasil ditekan menjadi 5% melalui kampanye ukur lebih panjang.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan P90 1-tahun vs 10-tahun memiliki perbedaan perlakuan variasi antar-tahunan (*inter-annual variability*).</p>
-  <h4>Keterkaitan</h4><p>Menentukan arus kas dasar pada pemodelan LCOE Bab 17C; merujuk Manwell et al. (2024) Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan nilai P50 yang optimis tanpa margin ketidakpastian untuk menutup rasio cakupan utang (*DSCR*).</p>
-  </details>
-  <details>
-  <summary><h3>C. Struktur Biaya CAPEX, OPEX, dan Rumus LCOE</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung biaya pokok pembangkitan listrik sepanjang umur ekonomi proyek menggunakan data global terbaru.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung *Capital Recovery Factor* (CRF) dan *Levelized Cost of Electricity* (LCOE) PLTB darat.</p>
-  <h4>Poin bahasan</h4><p>Komponen CAPEX (turbin ~65%–75%, menara/fondasi/sipil, kelistrikan internal &amp; gardu, logistik, pengembangan); komponen OPEX (pemeliharaan terencana/tak terencana, asuransi, sewa lahan, SCADA); tolok ukur IRENA (2025) untuk tahun 2024.</p>
-  <h4>Definisi &amp; notasi</h4><p>Biaya investasi awal $I_0$ (USD/kW), biaya O&amp;M tahunan $O_m$ (USD/kW/tahun), suku bunga diskonto $r$, umur proyek $n$ (tahun), $CRF$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$CRF = \frac{r(1+r)^n}{(1+r)^n - 1}$ dan $LCOE = \frac{I_0 \cdot CRF + O_m}{AEP_{\text{net}}/P_{\text{inst}}}$ (USD/kWh).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menggunakan rata-rata biaya terpasang global *onshore* 2024 dari IRENA (2025) $I_0 = 1{,}041$ USD/kW, asumsi ilustratif $O_m = 30$ USD/kW/tahun, $r = 8\%$, $n = 20$ tahun ($CRF = 0{,}10185$), dan $CF = 34\%$ ($2978{,}4$ kWh/kW/tahun), didapat $LCOE = \mathbf{0{,}0457}$ USD/kWh (dibanding rata-rata global tertimbang IRENA 2024 sebesar USD 0,034/kWh pada biaya modal/CF lokal pasar besar seperti Tiongkok dan Brasil). Latihan: hitung ulang LCOE jika $CF$ turun menjadi 25%.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup analisis pajak korporasi, insentif fiskal, atau skema PPA PLN terperinci (dirujuk ke Buku 35).</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar perbandingan ekonomi pada Bab 18; merujuk IRENA (2025) *Renewable Power Generation Costs in 2024*.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan LCOE proyek baru secara langsung tanpa menyamakan asumsi tingkat diskonto ($r$) dan umur ekonomi ($n$).</p>
-  </details>
-  <details>
-  <summary><h3>D. Analisis Sensitivitas Keekonomian PLTB</h3></summary>
-  <p><strong>Catatan:</strong> Mengukur variabel mana yang paling kuat menggeser LCOE proyek pembangkit angin.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun diagram tornado sensitivitas LCOE terhadap perubahan kecepatan angin, CAPEX, suku bunga, dan OPEX.</p>
-  <h4>Poin bahasan</h4><p>Dominasi sensitivitas kecepatan angin (efek kubik pada $CF$); peran suku bunga pinjaman pada proyek padat modal (*capital-intensive*); biaya logistik dan *crane* untuk situs perbukitan terpencil.</p>
-  <h4>Definisi &amp; notasi</h4><p>Elastisitas relatif $\frac{\Delta LCOE / LCOE}{\Delta x / x}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: variasikan setiap parameter sebesar $\pm 10\%$ dan $\pm 20\%$ sambil menahan variabel lain tetap, lalu urutkan dari rentang dampak terbesar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: penurunan kecepatan angin rata-rata 10% dapat memangkas *net AEP* lebih dari 15%–20% sehingga menaikkan LCOE jauh lebih tajam daripada kenaikan harga OPEX sebesar 10%. Latihan: hitung perubahan LCOE Bab 17C saat suku bunga naik dari 8% menjadi 11%.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membangun simulasi finansial Monte Carlo lengkap.</p>
-  <h4>Keterkaitan</h4><p>Memperjelas risiko proyek sebelum studi kasus Indonesia Bab 18; merujuk Manwell et al. (2024) Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap penekanan biaya O&amp;M kecil mampu menutupi kesalahan pemilihan lokasi angin yang buruk.</p>
-  </details>
-  <details>
-  <summary><h3>E. Peran Lokasi dan Koneksi Jaringan terhadap Kelayakan Komersial</h3></summary>
-  <p><strong>Catatan:</strong> Menilai trade-off antara kualitas angin di puncak terpencil vs biaya jalan dan transmisi menuju gardu induk.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi biaya total sampai titik koneksi (*point of common coupling*, PCC) bukan hanya biaya di kaki menara.</p>
-  <h4>Poin bahasan</h4><p>Jarak saluran transmisi; kemampuan daya serap jaringan sistem lokal (seperti Sulawesi Selatan); biaya sewa *crane* kapasitas besar dan perbaikan jalan jembatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Biaya sambungan jaringan (USD/kW), rugi saluran transmisi (%).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: tambahkan CAPEX jalan akses, jembatan, dan jalur transmisi ke $I_0$ sebelum memilih antara situs dekat jaringan vs situs berangin lebih kencang jauh di pedalaman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: lokasi dengan kecepatan angin 0,3 m/s lebih tinggi namun berjarak 40 km di pegunungan tanpa jalan berat belum tentu mengalahkan lokasi pesisir dekat gardu induk setelah seluruh biaya sipil dimasukkan. Latihan: sebutkan 3 risiko logistik utama pembangunan PLTB di kepulauan Indonesia.</p>
-  <h4>Batas Cakupan</h4><p>Regulasi tarif dan izin lingkungan PLN/ESDM terkini dibahas lebih luas pada Buku 35.</p>
-  <h4>Keterkaitan</h4><p>Mengantar langsung ke studi kasus nyata di Indonesia Bab 18; merujuk IRENA (2025).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan batas kapasitas *evacuation* jaringan atau biaya *reinforcement* gardu induk pada tahap studi kelayakan.</p>
+  <h4>Tujuan</h4><p>Mampu mengenali kompromi geometri akar bilah akibat keterbatasan logistik jalur pegunungan.</p>
+  <h4>Poin bahasan</h4><p>Radius belok truk *blade lifter*, lebar chord maksimum, serta konsep sambungan baut baja pada *segmented blade*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang bilah tunggal darat umumnya praktis hingga $70\text{–}80\ \text{m}$ pada jalur darat memadai, namun di perbukitan terjal bisa jauh lebih pendek.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan jalur pelabuhan ke tapak sebelum menetapkan panjang bilah akhir pada tahap studi kelayakan mekanis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pemilihan turbin kelas 2,5 MW berbilah 57 m di PLTB Sidrap harus menimbang akses jalan berbukit Sulawesi Selatan untuk pengangkutan dari pelabuhan ke lokasi. Latihan: sebutkan dua tantangan mekanis sambungan baut pada bilah dua-segmen. (Sumber: [S-7] Kementerian ESDM RI, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Perencanaan rekayasa jalan sipil dan jembatan di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4><p>Relevan dengan konteks implementasi PLTB Sidrap dan Jeneponto di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Merancang bilah monolitik 85 m tanpa memverifikasi jalur transportasi dari pelabuhan bongkar muat menuju lokasi perbukitan.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Studi Kasus Nyata di Indonesia: PLTB Sidrap dan PLTB Tolo 1 Jeneponto</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengaplikasikan seluruh prinsip aerodinamika, pemilihan kelas turbin, dan perhitungan daya pada dua pembangkit tenaga bayu skala utilitas terbesar di Indonesia.</p>
+<summary><h2>Bab 10: Material dan Struktur Komposit Bilah Turbin</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas konstruksi ringan-kuat bilah turbin memakai komposit serat kaca/karbon, balok penahan lentur (*spar*), dan proses manufaktur vakum.</p>
   <details>
-  <summary><h3>A. Profil Teknis dan Analisis Aerodinamis PLTB Sidrap (75 MW)</h3></summary>
-  <p><strong>Catatan:</strong> Membedah spesifikasi turbin Gamesa G114-2,5 MW di Kabupaten Sidenreng Rappang, Sulawesi Selatan.</p>
+  <summary><h3>A. Anatomi penampang struktural bilah: kulit, spar cap, dan shear web</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan komponen penampang yang menahan momen lentur utama dari komponen penahan gaya geser dan bentuk airfoil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan rumus luas sapuan, rapat daya spesifik, dan kecepatan ujung bilah pada data aktual PLTB Sidrap. Sumber: Barito Renewables (PLTB Sidrap 75 MW); spesifikasi Gamesa G114-2.5MW (wind-turbine-models.com, diakses 2026).</p>
-  <h4>Poin bahasan</h4><p>Kapasitas total 75 MW (30 unit × 2,5 MW), lokasi bukit Watang Pulu (`-3°59'14,3" LS, 119°42'41,3" BT`); menara baja tabung 80 m; diameter rotor 114 m (panjang bilah ~56–57 m); kelas angin IEC IIa; *cut-in* 2,0 m/s, *rated* 10,0 m/s, *cut-out* 25,0 m/s.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya terpasang 75 MW, luas sapuan per unit $A = 10.207$ m$^2$, total luas sapuan 30 unit $A_{\text{tot}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$p_s = P_r / A$, $A_{\text{tot}} = 30 \times A$, dan perbandingan terhadap batas Betz pada kecepatan angin nominal 10,0 m/s.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: luas sapuan gabungan 30 turbin Sidrap adalah $306.211$ m$^2$ dengan rapat daya spesifik $244{,}9$ W/m$^2$ ($4{,}1$ m$^2$/kW). Pada $v = 10$ m/s dan $\rho = 1{,}225$ kg/m$^3$, daya Betz per unit adalah 3,704 MW, sehingga pada output nominal 2,5 MW koefisien daya elektrik efektifnya adalah $C_{p,\text{el}} = 0{,}400$. Latihan: hitung ulang $C_{p,\text{el}}$ dengan rapat udara tropis $\rho = 1{,}164$ kg/m$^3$.</p>
-  <h4>Batas Cakupan</h4><p>Data produksi tahunan SCADA riil dan nilai kontrak PPA merupakan informasi komersial operator.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 4, 5, 10, dan 13 pada instalasi nyata Indonesia; merujuk PT Barito Renewables dan spesifikasi Gamesa G114-2,5 MW.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan nilai diameter rotor salah atau mencampurkan spesifikasi G114-2,0 MW dengan G114-2,5 MW.</p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan fungsi *spar cap* atas–bawah, *shear web*, inti busa (*core*), dan sambungan lem (*adhesive bond*).</p>
+  <h4>Poin bahasan</h4><p>Momen lentur *flapwise* (luar-bidang) dan *edgewise* (dalam-bidang), *box spar* vs *I-beam*, serta risiko tekuk kulit tipis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada penampang airfoil, *spar cap* di sisi tekan dan isap memikul $> 80\%$ momen lentur *flapwise*, sedangkan *shear web* menahan gaya geser.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa rasio kekakuan lentur terhadap massa dan identifikasi zona rawan *delamination* serta retak lem di tepi belakang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk menahan beban lentur besar di posisi $r/R = 0{,}3$, ketebalan *spar cap* komposit dapat mencapai $40\text{–}80\ \text{mm}$ lalu menipis bertahap mendekati ujung bilah. Latihan: jelaskan fungsi inti busa PVC atau kayu balsa di panel kulit. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Analisis elemen hingga (FEA) non-linear 3D bilah utuh berada di luar cakupan buku dasar.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan gaya aerodinamik terdistribusi $p_N(r)$ Bab 7 ke ketahanan fisik bilah di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira seluruh kulit luar bilah terbuat dari resin serat tebal homogen tanpa inti ringan (*sandwich core*).</p>
   </details>
   <details>
-  <summary><h3>B. Profil Teknis dan Analisis Aerodinamis PLTB Tolo 1 Jeneponto (72 MW)</h3></summary>
-  <p><strong>Catatan:</strong> Membedah spesifikasi turbin *direct-drive* Siemens SWT-3.6-130 di Kabupaten Jeneponto, Sulawesi Selatan.</p>
+  <summary><h3>B. Serat kaca (GFRP) vs serat karbon (CFRP) dan matriks resin</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kekakuan, kekuatan tarik, massa jenis, dan biaya material komposit pembentuk bilah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan analisis daya spesifik dan perbandingan arsitektur *direct-drive* vs *geared* terhadap PLTB Sidrap. Sumber: The Wind Power (Tolo 1); spesifikasi Siemens SWT-3.6-130 (wind-turbine-models.com, diakses 2026).</p>
-  <h4>Poin bahasan</h4><p>Kapasitas total 72 MW (20 unit × 3,6 MW); diameter rotor 130,0 m (luas sapuan $13.300$ m$^2$); bilah B63 GFRP; kecepatan putar maksimum 12,8 rpm; *direct-drive* generator sinkron magnet permanen; *cut-in* 4,0 m/s, *rated* 12,2 m/s, *cut-out* 25,0 m/s.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya terpasang 72 MW, luas sapuan per unit $A = 13.300$ m$^2$, total luas sapuan 20 unit $A_{\text{tot}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perhitungan $p_s = P_r / A$, kecepatan ujung $v_{\text{tip}} = \pi D N_{\max} / 60$, dan torsi poros nominal $Q = P_r / \Omega_{\max}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: luas sapuan gabungan 20 turbin Tolo 1 adalah $266.000$ m$^2$ dengan rapat daya spesifik $270{,}7$ W/m$^2$ ($3{,}7$ m$^2$/kW). Pada putaran maksimum 12,8 rpm, $v_{\text{tip}} = 87{,}1$ m/s dan torsi poros *direct-drive* mencapai $2.686$ kN$\cdot$m. Latihan: bandingkan jumlah turbin, total luas sapuan, dan kerapatan daya per rotor antara PLTB Sidrap dan PLTB Tolo 1.</p>
-  <h4>Batas Cakupan</h4><p>Ketinggian hub spesifik tapak per unit tidak dipublikasikan seragam di sumber terbuka (opsi pabrikan 85/115/135/165 m).</p>
-  <h4>Keterkaitan</h4><p>Pembanding langsung untuk Bab 18A dan Bab 12A (*drivetrain*); merujuk The Wind Power (Tolo 1) dan spesifikasi SWT-3.6-130.</p>
-  <h4>Kesalahan umum</h4><p>Mengira seluruh PLTB di Sulawesi Selatan memakai jenis *gearbox* dan kecepatan angin nominal yang sama.</p>
+  <h4>Tujuan</h4><p>Mampu menentukan kapan *spar cap* hibrida serat karbon menjadi ekonomis dibanding kaca murni.</p>
+  <h4>Poin bahasan</h4><p>E-glass vs karbon, matriks epoksi vs poliester/vinilester, modulus elastisitas spesifik, dan ketahanan fatik jutaan siklus.</p>
+  <h4>Definisi &amp; notasi</h4><p>E-glass searah (UD): $E \approx 40\ \text{GPa}$, $\rho \approx 1.900\ \text{kg/m}^3$; serat karbon UD: $E \approx 130\ \text{GPa}$, $\rho \approx 1.550\ \text{kg/m}^3$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi penghematan massa ujung bilah menggunakan CFRP terhadap biaya per kg yang beberapa kali lipat lebih tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengganti *spar cap* GFRP menjadi hibrida CFRP pada bilah $> 60\ \text{m}$ dapat memangkas massa bilah $15\text{–}25\%$ sehingga mengurangi beban gravitasi akar dan biaya menara. Latihan: hitung perbandingan modulus spesifik $E/\rho$ CFRP vs GFRP. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Kimia polimerisasi dan uji laboratorium laminat komposit dibahas lebih rinci pada rumpun Ilmu Material.</p>
+  <h4>Keterkaitan</h4><p>Mendukung analisis tren ukuran bilah raksasa pada Bab 4D.</p>
+  <h4>Kesalahan umum</h4><p>Memakai serat karbon di seluruh bagian bilah termasuk kulit non-struktural sehingga biaya produksi melonjak tak ekonomis.</p>
   </details>
   <details>
-  <summary><h3>C. Perbandingan Desain Sidrap (G114-2,5) vs Jeneponto (SWT-3.6-130)</h3></summary>
-  <p><strong>Catatan:</strong> Menyintesiskan perbedaan strategi pemilihan platform turbin pada dua situs yang berada di satu provinsi.</p>
+  <summary><h3>C. Proses manufaktur infusi vakum (VARTM) dan pengendalian mutu</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan tahapan pencetakan dua cangkang bilah, perekatan *shear web*, serta *curing* termal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi keuntungan penggunaan lebih sedikit unit berkapasitas besar (*direct-drive*) dibanding lebih banyak unit menengah (*geared*). Sumber: Manwell dkk. (2024); spesifikasi Gamesa G114-2.5MW & Siemens SWT-3.6-130.</p>
-  <h4>Poin bahasan</h4><p>Jumlah unit (30 vs 20); luas sapuan per MW ($4{,}08$ vs $3{,}69$ m$^2$/kW); kecepatan terukur ($10{,}0$ vs $12{,}2$ m/s); arsitektur *gearbox* DFIG vs *direct-drive* PMSG; implikasi terhadap logistik fondasi dan perawatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Luas sapuan per unit daya ($\text{m}^2/\text{kW}$), jumlah unit, daya per unit.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perbandingan rasio: setiap penambahan ukuran unit dari 2,5 MW menjadi 3,6 MW memangkas jumlah fondasi, menara, dan titik perawatan sebanyak 33% untuk kapasitas pembangkit serupa (75 MW vs 72 MW).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: G114-2,5 MW di Sidrap dioptimalkan untuk angin sedang dengan *cut-in* rendah ($2{,}0$ m/s) dan *rated* lebih rendah ($10{,}0$ m/s), sedangkan SWT-3.6-130 memfokuskan kepadatan energi per titik tapak lebih tinggi. Latihan: susun tabel perbandingan teknis 6 parameter antara kedua platform turbin.</p>
-  <h4>Batas Cakupan</h4><p>Evaluasi ekonomi detail hanya bersifat konseptual karena nilai kontrak EPC dan PPA bersifat privat.</p>
-  <h4>Keterkaitan</h4><p>Merangkum Bab 10, 12, dan 13 pada kasus Indonesia; merujuk spesifikasi teknis masing-masing platform.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan salah satu turbin pasti 'lebih unggul' tanpa memperhitungkan profil angin spesifik masing-masing lokasi.</p>
+  <h4>Tujuan</h4><p>Mampu mengidentifikasi cacat manufaktur utama seperti porositas udara, kerutan serat (*fiber waviness*), dan ikatan lem kurang.</p>
+  <h4>Poin bahasan</h4><p>Cetakan betina dua sisi, peletakan serat kering, infusi resin berbantuan vakum, *post-curing*, dan uji ultrasonik tanpa merusak (NDT).</p>
+  <h4>Definisi &amp; notasi</h4><p>Target kandungan void (rongga udara) laminat struktural umumnya $\lt 1\text{–}2\%$ volume agar kekuatan fatik tidak anjlok.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan inspeksi UT pada sepanjang *spar cap* dan garis lem *trailing edge* setelah pelepasan cetakan sebelum pengecatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kerutan serat hanya $5^\circ$ di *spar cap* sisi tekan dapat menurunkan kekuatan tekan komposit hingga $20\text{–}30\%$ dan memicu tekuk dini. Latihan: sebutkan dua bahaya jika tekanan vakum bocor saat proses infusi. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Rancangan sistem otomasi robotik peletakan serat berada di rumpun Manufaktur.</p>
+  <h4>Keterkaitan</h4><p>Relevan dengan standar sertifikasi kekuatan bilah di Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap hasil uji kekuatan sampel kupon laboratorium kecil otomatis sama dengan mutu bilah 57 m tanpa inspeksi cacat lokal.</p>
   </details>
   <details>
-  <summary><h3>D. Konteks Topografi dan Rezim Angin Sulawesi Selatan</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa wilayah Sidrap dan Jeneponto menjadi pusat pengembangan PLTB pertama Indonesia.</p>
+  <summary><h3>D. Sambungan akar bilah ke hub: bushing baja dan T-bolt</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara memindahkan gaya tarik/lentur luar biasa dari komposit serat menuju bantalan *pitch* baja.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghubungkan konsep angin monsun dan *speed-up* topografi Bab 1 dengan geografi Sulawesi Selatan.</p>
-  <h4>Poin bahasan</h4><p>Pengaruh angin monsun timur (kering, kencang) vs monsun barat; koridor selat/bukit yang mempercepat angin; perbedaan musiman produksi listrik dan peran integrasinya dalam sistem kelistrikan Sulawesi bagian selatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Variabilitas musiman, rezim arah angin ganda (bi-modal monsun).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: analisis data arah dan kecepatan per bulan untuk melihat selisih puncak musim angin dan musim tenang terhadap pola beban puncak daerah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada musim angin tenang, kapasitas pembangkitan PLTB menurun sehingga sistem memanfaatkan cadangan pembangkit termal dan PLTA yang sudah ada di jaringan Sulawesi. Latihan: jelaskan mengapa arah angin bi-modal memengaruhi desain jarak *micrositing* Bab 16.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup analisis aliran daya transmisi 150 kV PLN Sulawesi (Bidang 04 KELISTRIKAN).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 1A dan Bab 3C dengan praktik nasional; merujuk Manwell et al. (2024) Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan produksi bulanan PLTB di iklim monsun Indonesia selalu rata sepanjang 12 bulan.</p>
+  <h4>Tujuan</h4><p>Mampu membedakan desain sambungan *T-bolt* klasik dari *embedded steel bushing* modern.</p>
+  <h4>Poin bahasan</h4><p>Lubang baut melintang, konsentrasi tegangan di ujung serat komposit, *preload* baut agar tidak mengalami fatik lentur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Turbin multi-MW biasanya memiliki lingkaran baut akar berdiameter $2{,}0\text{–}3{,}2\ \text{m}$ dengan $60\text{–}100+$ baut mutu tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan gaya *preload* baut cukup tinggi sehingga sambungan tidak pernah membuka (*gapping*) pada beban ekstrem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: momen akar *flapwise* sebesar $8\ \text{MN}\cdot\text{m}$ pada diameter lingkaran baut $2{,}4\ \text{m}$ menimbulkan tarikan puncak tinggi pada baut sisi hulu. Latihan: jelaskan mengapa *embedded bushing* mengurangi risiko delaminasi lokal. (Sumber: [S-4] IEC 61400-1:2019).</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan detail umur fatik ulir baut mengikuti standar VDI 2230 (di luar lingkup buku).</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan keandalan *pitch bearing* pada Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengencangkan baut akar bilah tanpa pengontrolan *torque-tension* seragam sehingga beban terkonsentrasi di segelintir baut.</p>
   </details>
   <details>
-  <summary><h3>E. Tantangan Konstruksi, Logistik, dan Integrasi Awal di Indonesia</h3></summary>
-  <p><strong>Catatan:</strong> Mengulas pelajaran teknis pengangkutan bilah panjang di jalan perbukitan dan pengoperasian awal.</p>
+  <summary><h3>E. Perlindungan petir, erosi tepi depan, dan daur ulang bilah</h3></summary>
+  <p><strong>Catatan:</strong> Menangani tiga isu daya tahan dan akhir masa pakai utama pada bilah komposit modern.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi risiko logistik utama pembangunan PLTB baru di luar Jawa dan luar Sulawesi Selatan. Sumber: Barito Renewables (PLTB Sidrap); IRENA (2025).</p>
-  <h4>Poin bahasan</h4><p>Pengangkutan komponen panjang (bilah 56–63 m) melalui pelabuhan dan jalan berbelok tajam; pengadaan *crane* kapasitas besar; pemeliharaan prediktif berbasis CMS dan ketersediaan suku cadang impor.</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang bilah $L_b$ (m), radius putar minimum truk pengangkut (*blade lifter*).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perencanaan logistik: (1) survei rute pelabuhan-ke-tapak (*route survey*); (2) penguatan jembatan dan pelebaran tikungan; (3) penjadwalan pengangkatan (*erection*) di jendela angin tenang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bilah sepanjang 56–63 m membutuhkan *trailer* khusus dan waktu kerja malam hari serta jendela angin permukaan rendah saat pengangkatan menuju *hub* setinggi 80 m ke atas. Latihan: buat daftar 5 risiko keterlambatan konstruksi PLTB di pulau terpencil.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan kebijakan perizinan TKDN dan regulasi EBT nasional dibahas lebih luas di Buku 35.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 17E dengan konteks lapangan nyata Indonesia; merujuk spesifikasi konstruksi PLTB.</p>
-  <h4>Kesalahan umum</h4><p>Memfokuskan studi kelayakan hanya pada potensi angin tanpa melakukan survei rute logistik sejak awal.</p>
-  </details>
-  <details>
-  <summary><h3>F. Pelajaran Desain untuk Pengembangan PLTB Berikutnya di Nusantara</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan kriteria teknis bagi lokasi kandidat PLTB lain seperti Sukabumi, Tanah Laut, atau Nusa Tenggara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyintesiskan temuan Sidrap dan Jeneponto menjadi daftar periksa seleksi proyek PLTB masa depan. Sumber: IRENA (2025); IEC 61400-1 (2019).</p>
-  <h4>Poin bahasan</h4><p>Kombinasi pengukuran menara tinggi + LiDAR; pemilihan turbin *low-wind* modern dengan diameter lebih besar; pentingnya hibridisasi PLTB–PLTS–BESS untuk meratakan pasokan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio daya spesifik rendah ($p_s < 250$ W/m$^2$), *hybrid curtailment*.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) identifikasi koridor angin $>6$ m/s; (2) jalankan kampanye ukur minimal 12 bulan dengan MCP; (3) evaluasi kecocokan kelas IEC termasuk suhu tropis dan potensi siklon (Kelas T untuk wilayah selatan dekat Samudra Hindia).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: wilayah selatan seperti NTT dan pantai selatan Jawa memiliki potensi angin baik tetapi perlu mengevaluasi risiko siklon tropis sehingga pertimbangan Kelas T IEC 61400-1:2019 menjadi krusial. Latihan: rancang outline studi pra-kelayakan teknis untuk 1 lokasi kandidat PLTB baru.</p>
-  <h4>Batas Cakupan</h4><p>Kajian kebijakan energi nasional dan skema tarif dirujuk ke Buku 35.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani studi kasus ke penutup lingkungan dan keselamatan Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Menyalin spesifikasi turbin dari satu provinsi ke provinsi lain tanpa evaluasi kelas siklon dan logistik lokal.</p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan jalur konduktor petir internal bilah serta opsi mitigasi erosi hujan kecepatan tinggi.</p>
+  <h4>Poin bahasan</h4><p>Reseptor petir ujung bilah, kabel tembaga *down-conductor*, *leading-edge protection* (LEP poliuretan), serta isu daur ulang resin termoset.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan ujung $80\text{–}90\ \text{m/s}$ menghadapi benturan tetes hujan berulang yang mengikis cat tepi depan dalam beberapa tahun.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jadwalkan inspeksi drone tepi depan secara berkala dan pastikan resistansi jalur proteksi petir terjaga sesuai IEC 61400-24.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: erosi tepi depan parah dapat menaikkan kekasaran lokal dan menurunkan AEP turbin sebesar $2\text{–}5\%$. Latihan: sebutkan dua alternatif akhir masa pakai bilah selain penimbunan tanah. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Skema kimia pirolisis daur ulang komposit dan manajemen limbah B3 dibahas di bidang Ilmu Lingkungan/Kimia.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan pemeliharaan keandalan di Bab 14 dan dampak lingkungan di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan retakan kecil LEP melebar sampai mengekspos serat kaca ke kelembapan dan erosi lanjutan.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 19: Dampak Lingkungan, Emisi Kebisingan (IEC 61400-11), Keselamatan, dan Dekomisioning</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menutup buku dengan tinjauan dampak lingkungan hidup, dasar akustik dan standar pengukuran IEC 61400-11, keselamatan kerja, serta akhir masa pakai turbin.</p>
+<summary><h2>Bab 11: Sistem Kendali Turbin: Pitch, Yaw, dan Torsi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara pengendali otomatis memaksimalkan tangkapan energi di angin sedang dan melindungi turbin di angin kencang.</p>
   <details>
-  <summary><h3>A. Sumber Kebisingan Turbin Angin: Mekanis dan Aerodinamis</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan asal bising tonal dari mesin dan bising pita lebar dari aliran udara di bilah.</p>
+  <summary><h3>A. Hukum kendali torsi optimal (K·omega^2) di Daerah II</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan persamaan kendali kecepatan variabel agar rotor selalu melacak rasio kecepatan ujung terbaik $\lambda_{\text{opt}}$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi sumber bising utama PLTB serta mitigasi desain bilah modern.</p>
-  <h4>Poin bahasan</h4><p>Bising mekanis (*gearbox*, generator, kipas pendingin — kini ditekan lewat isolasi akustik); bising aerodinamis (*trailing-edge noise*, *tip vortex noise*, *inflow turbulence noise*); manfaat *serrated trailing edge* (gigi gergaji).</p>
-  <h4>Definisi &amp; notasi</h4><p>Tingkat daya suara sumber $L_{wA}$ (dB(A)), tingkat tekanan suara reseptor $L_{pA}$ (dB(A)).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Karena kebisingan aerodinamis berskala kuat dengan kecepatan ujung bilah ($\propto v_{\text{tip}}^5$), pengurangan kecil rpm atau pemakaian gerigi tepi belakang dapat memangkas $L_{wA}$ secara nyata (2–3 dB(A)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: turbin modern skala 2,5–3,6 MW umumnya memiliki tingkat daya suara terukur sekitar $103\text{–}106$ dB(A) di sekitar *hub* pada kecepatan nominal. Latihan: jelaskan mengapa turbin *direct-drive* memiliki komponen bising tonal *gearbox* lebih rendah dibanding *geared*.</p>
-  <h4>Batas Cakupan</h4><p>Pemodelan akustik ruang dalam bangunan dan infrasonik detail tidak dibahas di sini.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat bagi Bab 19B; merujuk Burton et al. (2021) Bab 10 dan IEC 61400-11:2012+AMD1:2018.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap seluruh bunyi 'whoosh' turbin angin berasal dari gesekan mekanis *gearbox*.</p>
+  <h4>Tujuan</h4><p>Mampu menghitung konstanta penguatan torsi $K_{\text{opt}}$ dari dimensi rotor dan kurva $C_P(\lambda)$.</p>
+  <h4>Poin bahasan</h4><p>Keseimbangan torsi aerodinamik dan torsi generator $Q_{\text{gen}} = K_{\text{opt}}\omega_r^2$, pelacakan MPPT tanpa sensor angin nacelle.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konstanta torsi optimal: $K_{\text{opt}} = \frac{\pi \rho R^5 C_{P,\max}}{2\lambda_{\text{opt}}^3}$ ($\text{N}\cdot\text{m}/(\text{rad/s})^2$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Masukkan $\rho, R, C_{P,\max}, \lambda_{\text{opt}}$ dalam SI dasar, lalu uji respons torsi saat angin naik bertahap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk rotor $R = 57\ \text{m}$, $\rho = 1{,}225$, $C_{P,\max} = 0{,}47$, dan $\lambda_{\text{opt}} = 8{,}0$, diperoleh $K_{\text{opt}} = 1{,}064 \times 10^6\ \text{N}\cdot\text{m}/(\text{rad/s})^2$. Pada $\omega_r = 1{,}2\ \text{rad/s}$, torsi perintah adalah $1{,}53\ \text{MN}\cdot\text{m}$. Latihan: hitung $K_{\text{opt}}$ jika $\rho$ turun menjadi $1{,}10\ \text{kg/m}^3$. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Hukum kendali ini merujuk torsi sisi rotor; bila ada gearbox rasio $N$, torsi generator dibagi $N$.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan peta $C_P(\lambda, \beta)$ Bab 8B langsung ke operasi otomatis konverter daya.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kendali Daerah II mengatur putaran memakai *pitch* aktif, padahal sudut *pitch* dijaga tetap di nilai optimum ($\approx 0^\circ$).</p>
   </details>
   <details>
-  <summary><h3>B. Standar Pengukuran Akustik (IEC 61400-11) dan Perambatan Suara</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung penurunan tingkat tekanan suara dari sumber di *nacelle* menuju permukiman terdekat.</p>
+  <summary><h3>B. Kendali kolektif pitch (CPC) di Daerah III untuk daya konstan</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan kendali PID untuk memutar sudut bilah (*pitch-to-feather*) saat kecepatan angin melampaui *rated*.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan model atenuasi hemispherical sederhana untuk menaksir jarak aman *setback* permukiman.</p>
-  <h4>Poin bahasan</h4><p>Prosedur posisi mikrofon pelat pantul tanah menurut IEC 61400-11:2012+AMD1:2018 (serta pengukuran posisi reseptor IEC TS 61400-11-2:2024); koreksi latar belakang suara angin; propagasi geometris dan serapan udara.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak miring sumber-ke-reseptor $d = \sqrt{x^2 + H_{\text{hub}}^2}$ (m), koefisien serapan udara $\alpha_a$ (dB/m, tipikal $0{,}005$ dB/m pada frekuensi dominan).</p>
-  <h4>Rumus &amp; prosedur</h4><p>$L_p = L_w - 20\log_{10}(d) - 11 - \alpha_a d$ (dB(A)) untuk perambatan hemispherical di atas permukaan pantul.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $L_w = 105{,}0$ dB(A) pada jarak miring $d = 500$ m dengan $\alpha_a = 0{,}005$ dB/m, diperoleh $L_p = 105{,}0 - 20\log_{10}(500) - 11 - 2{,}5 = 37{,}52$ dB(A). Latihan: hitung $L_p$ untuk jarak 300 m dan 1.000 m dari satu turbin.</p>
-  <h4>Batas Cakupan</h4><p>Pengaruh angin searah/berlawanan dan inversi suhu malam hari memerlukan pemodelan ISO 9613-2 lengkap pada AMDAL resmi.</p>
-  <h4>Keterkaitan</h4><p>Mendukung penentuan jarak *setback* pada *micrositing* Bab 16D; merujuk IEC 61400-11:2012+AMD1:2018.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung jarak suara hanya memakai jarak horizontal $x$ dan melupakan tinggi menara $H_{\text{hub}}$ saat berada dekat turbin.</p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan alasan dibutuhkannya *gain scheduling* akibat sensitivitas torsi terhadap sudut *pitch*.</p>
+  <h4>Poin bahasan</h4><p>Kesalahan kecepatan putar $e = \omega_{\text{ref}} - \omega$, aktuator hidrolik vs elektrik, serta perubahan tajam $dQ/d\beta$ pada angin kencang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju putar *pitch* tipikal: operasi normal $2\text{–}5^\circ/\text{s}$; *emergency feathering* hingga $8\text{–}10^\circ/\text{s}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Atur penguatan kontroler PID berkurang seiring bertambahnya sudut *pitch* $\beta$ (*gain scheduling*) agar tidak terjadi osilasi daya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika angin naik dari $12$ ke $18\ \text{m/s}$, perubahan $\beta$ hanya $1^\circ$ pada $18\ \text{m/s}$ menurunkan daya jauh lebih drastis dibanding $1^\circ$ pada $12\ \text{m/s}$. Latihan: sebutkan bahaya jika laju *pitch* terlalu lambat saat hembusan badai. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Rancangan filter takik (*notch filter*) peredam resonansi poros dibahas pada literatur kontrol lanjut.</p>
+  <h4>Keterkaitan</h4><p>Mendukung keamanan operasi pada batas *cut-out* di Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Memakai satu pasang parameter PID tetap untuk seluruh angin $11\text{–}25\ \text{m/s}$ yang memicu ketidakstabilan di angin kencang.</p>
   </details>
   <details>
-  <summary><h3>C. Dampak Ekologis, *Shadow Flicker*, dan Tata Ruang Visual</h3></summary>
-  <p><strong>Catatan:</strong> Meninjau dampak non-akustik terhadap burung, kelelawar, dan kenyamanan warga sekitar.</p>
+  <summary><h3>C. Sistem kendali arah (yaw) dan rugi daya akibat kesalahan yaw</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur orientasi *nacelle* menghadap datangnya angin serta menghitung penalti daya jika rotor miring.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan prinsip mitigasi *curtailment* kelelawar, jalur migrasi burung, dan batas *shadow flicker*.</p>
-  <h4>Poin bahasan</h4><p>Pemetaan koridor migrasi burung dan radar/penghentian selektif saat angin rendah untuk kelelawar; *shadow flicker* (kedipan bayangan bilah berputar saat matahari rendah); estetika lanskap dan jarak pandang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Batas durasi *shadow flicker* referensi umum (maksimal 30 menit/hari atau 30 jam/tahun pada beberapa pedoman Eropa).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur mitigasi: (1) survei keanekaragaman hayati sebelum konstruksi; (2) penyesuaian *cut-in* malam hari jika populasi kelelawar tinggi; (3) penjadwalan *pause* singkat bila *shadow flicker* melewati ambang izin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: penghentian singkat turbin pada jam matahari rendah tertentu saat bayangan tepat mengenai jendela rumah hanya memangkas energi tahunan sangat kecil (<1%) namun menghindari konflik sosial. Latihan: sebutkan 3 langkah mitigasi dampak terhadap burung migran.</p>
-  <h4>Batas Cakupan</h4><p>Studi AMDAL dan hukum lingkungan hidup nasional spesifik diacu ke regulasi Indonesia yang berlaku.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi kriteria *micrositing* Bab 16D; merujuk Burton et al. (2021) Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menangani dampak lingkungan secara reaktif setelah turbin berdiri alih-alih pada tahap tata letak awal.</p>
+  <h4>Tujuan</h4><p>Mampu menaksir penurunan daya akibat *yaw misalignment* $\gamma$ dengan hukum kosinus.</p>
+  <h4>Poin bahasan</h4><p>Pengukuran arah angin *wind vane*, motor/rem *yaw*, penundaan waktu untuk mencegah keausan (*yaw hysteresis*), dan kabel puntir menara.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aproksimasi rugi daya akibat sudut salah arah $\gamma$: $P(\gamma) \approx P_0 \cos^p\gamma$, dengan $p \approx 2$ hingga $3$ pada turbin modern.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan jendela rata-rata beberapa menit sebelum memicu motor *yaw* dan catat apakah kabel daya turun perlu *unwinding* setelah beberapa putaran penuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kesalahan *yaw* statis sebesar $\gamma = 10^\circ$ menurunkan daya sekitar $1 - \cos^2(10^\circ) = 3{,}0\%$ (atau hingga $4{,}5\%$ bila $p = 3$), sementara beban asimetris bilah meningkat tajam. Latihan: hitung kehilangan daya jika $\gamma = 15^\circ$ ($p=2$). (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Strategi *wake steering* sengaja memiringkan *yaw* turbin baris depan dibahas singkat di Bab 14B.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan data anemometer nacelle Bab 2 dengan pemeliharaan keandalan di Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menyetel *yaw* terlalu agresif mengikuti setiap kedipan arah angin detik demi detik sehingga bantalan dan gir *yaw* cepat aus.</p>
   </details>
   <details>
-  <summary><h3>D. Keselamatan Kerja, *Lockout/Tagout* (LOTO), dan Risiko Kegagalan</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan bahaya kerja di ketinggian, bagian berputar, serta prosedur aman inspeksi dan perawatan.</p>
+  <summary><h3>D. Pengantar kendali pitch individual (IPC) dan peredaman beban</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana mengubah sudut *pitch* tiap bilah secara terpisah dapat memotong beban siklik $1P$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan prinsip keselamatan mekanis (*rotor lock*, *blade pitch lock*, *LOTO*) pada pemeliharaan di *nacelle*. Sumber: IEC 61400-1 (2019); Manwell dkk. (2024).</p>
-  <h4>Poin bahasan</h4><p>Risiko jatuh di ketinggian ($>80$ m); *arc flash* dan tegangan tinggi; kegagalan bilah/*ice throw* (di iklim dingin); standar GWO (*Global Wind Organisation*) untuk kerja di ketinggian dan penyelamatan *nacelle*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Prosedur penguncian mekanis (*rotor lock pin*), jarak aman evakuasi darurat (zona eksklusi saat badai atau anomali getaran).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur LOTO sebelum masuk *hub*: (1) hentikan turbin dan *feather* bilah; (2) aktifkan *pitch lock* dan *rotor lock pin*; (3) isolasi dan kunci sumber energi listrik/hidrolik (*zero energy state*); (4) verifikasi komunikasi radio dua arah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: teknisi dilarang berada di dekat turbin yang mengalami alarm *overspeed* atau anomali getaran ekstrem hingga kondisi aman terverifikasi dari jarak jauh. Latihan: urutkan 4 langkah kunci keselamatan sebelum teknisi memasuki bagian dalam *hub*.</p>
-  <h4>Batas Cakupan</h4><p>Prosedur isolasi listrik tegangan menengah/tinggi dirujuk ke Bidang 04 KELISTRIKAN.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan sistem mekanis Bab 12E dengan operasi aman sepanjang umur proyek; merujuk IEC 61400-1:2019 dan IEC TS 61400-30.</p>
-  <h4>Kesalahan umum</h4><p>Melakukan inspeksi di dalam *hub* hanya mengandalkan rem cakram tanpa memasang pin pengunci rotor mekanis.</p>
+  <h4>Tujuan</h4><p>Mampu membedakan tujuan *collective pitch* (menjaga daya) dari *individual pitch* (mengurangi beban fatik asimetris).</p>
+  <h4>Poin bahasan</h4><p>Transformasi Coleman ($1P$ ke kerangka tetap), pengukuran momen lentur akar bilah berbasis regangan serat optik, dan beban *wind shear*.</p>
+  <h4>Definisi &amp; notasi</h4><p>IPC menambahkan sinyal koreksi kecil $\Delta\beta_i(\psi)$ di atas sudut kolektif $\beta_0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan aktuator *pitch* dirancang tahan siklus tinggi bila IPC diaktifkan terus-menerus pada angin di atas *rated*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan menerapkan IPC pada angin kencang ber-geseran vertikal besar, beban fatik lentur akar bilah dan poros utama dapat ditekan hingga $15\text{–}25\%$. Latihan: sebutkan kerugian utama jika bantalan *pitch* terus bergerak tiap putaran. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Sintesis matriks kontroler MIMO LQR/H-infinity berada di luar lingkup buku pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geseran angin vertikal Bab 2D ke perpanjangan umur lelah struktur Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira IPC meningkatkan produksi energi puncak di Daerah II secara drastis, padahal fungsi utamanya adalah reduksi beban fatik.</p>
   </details>
   <details>
-  <summary><h3>E. Akhir Masa Pakai, Dekomisioning, dan Daur Ulang Bilah Komposit</h3></summary>
-  <p><strong>Catatan:</strong> Meninjau opsi *repowering*, pembongkaran menara/fondasi, dan tantangan limbah bilah termoset.</p>
+  <summary><h3>E. Sistem keselamatan independen, pengereman darurat, dan proteksi overspeed</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan prinsip pertahanan berlapis saat terjadi kehilangan jaringan listrik atau kegagalan sensor kecepatan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan opsi ekstensi umur, *repowering*, dan jalur daur ulang material di akhir masa desain 20 tahun. Sumber: Manwell dkk. (2024); IRENA (2025).</p>
-  <h4>Poin bahasan</h4><p>Daur ulang logam baja/tembaga/aluminium (>85%–90% massa turbin); tantangan daur ulang bilah komposit termoset (GFRP/epoksi); metode *co-processing* semen, pirolisis, dan pengembangan resin dapat didaur ulang (*thermoplastic*).</p>
-  <h4>Definisi &amp; notasi</h4><p>Persentase massa dapat didaur ulang (%), standar IEC TS 61400-28-2 (dekomisioning dan persiapan daur ulang).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur dekomisioning: (1) pemutusan koneksi dan pembongkaran *nacelle*, bilah, menara secara terbalik urutan konstruksi; (2) pemulihan lahan fondasi; (3) pemilahan baja/tembaga untuk *recycling* dan pengelolaan komposit bilah secara teregulasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: meskipun baja menara dan komponen *drivetrain* memiliki nilai daur ulang tinggi, bilah komposit merupakan tantangan utama ekonomi sirkular PLTB yang kini diatasi lewat desain resin termoplastik dan pemanfaatan semen (*co-processing*). Latihan: jelaskan perbedaan *life extension* dan *repowering* beserta dampaknya terhadap faktor kapasitas situs.</p>
-  <h4>Batas Cakupan</h4><p>Teknologi kimia depolimerisasi resin skala laboratorium dibahas ringkas sebagai tren masa depan.</p>
-  <h4>Keterkaitan</h4><p>Menutup siklus hidup penuh PLTB dari angin atmosfer (Bab 1) hingga akhir masa pakai (Bab 19); merujuk IEC TS 61400-28-2 dan IRENA.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap seluruh komponen PLTB otomatis dapat didaur ulang 100% seperti baja tanpa merencanakan penanganan bilah komposit sejak awal.</p>
+  <h4>Tujuan</h4><p>Mampu membedakan rem aerodinamik primer (*blade feathering*) dari rem mekanis parkir sekunder.</p>
+  <h4>Poin bahasan</h4><p>Syarat *fail-safe* baterai cadangan/akumulator hidrolik tiap hub, pemutus kecepatan lebih (*overspeed*), dan urutan shutdown normal vs darurat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rem aerodinamik (*pitch* ketiga bilah ke $90^\circ$) mampu menyerap $> 90\%$ energi putar rotor secara lembut tanpa memanaskan cakram.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan uji periodik kapasitas baterai *pitch* dan sensor getaran *nacelle* sebagai syarat sertifikasi keselamatan IEC 61400-1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: saat listrik PLN padam mendadak (*loss of grid*), torsi generator lenyap seketika; bila tidak segera *feathering*, putaran rotor dapat melonjak melebihi batas aman dalam hitungan detik. Latihan: sebutkan mengapa rem cakram mekanis tidak dipakai untuk menghentikan rotor dari putaran penuh angin badai. (Sumber: [S-4] IEC 61400-1:2019).</p>
+  <h4>Batas Cakupan</h4><p>Detail proteksi rele listrik arus lebih/tegangan lebih masuk wilayah Teknik Kelistrikan.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan kasus beban desain DLC 2.x dan DLC 6.x di Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan hanya satu rem cakram mekanis sebagai penghenti utama pada turbin skala MW.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Daftar Pustaka Utama (Terverifikasi)</h2></summary>
-<p><strong>Catatan:</strong> Seluruh rujukan di bawah ini telah diverifikasi terhadap penerbit, katalog resmi standar IEC, laporan IRENA, dan dokumentasi spesifikasi turbin/proyek aktual.</p>
-<ol>
-  <li><strong>Manwell, J. F., Branlard, E., McGowan, J. G., &amp; Ram, B. (2024).</strong> <em>Wind Energy Explained: On Land and Offshore</em> (ed. ke-3). John Wiley &amp; Sons. ISBN 978-1-119-36745-1 (eBook) / 978-1-119-36747-5 (cetak). URL: https://www.wiley.com/en-us/shop/general-energy/wind-energy-explained-on-land-and-offshore-3rd-edition-p-9781119367475</li>
-  <li><strong>Burton, T. L., Jenkins, N., Bossanyi, E., Sharpe, D., &amp; Graham, M. (2021).</strong> <em>Wind Energy Handbook</em> (ed. ke-3). John Wiley &amp; Sons. ISBN 978-1-119-45109-9 (cetak) / 978-1-119-45116-7 (eBook). URL: https://www.wiley.com/en-us/shop/general-energy/wind-energy-handbook-3rd-edition-p-9781119451099</li>
-  <li><strong>Hansen, M. O. L. (2015).</strong> <em>Aerodynamics of Wind Turbines</em> (ed. ke-3). Routledge / Earthscan. ISBN 978-1-138-77507-7 (cetak) / 978-1-315-76998-1 (eBook). URL: https://www.routledge.com/Aerodynamics-of-Wind-Turbines/Hansen/p/book/9781138775077</li>
-  <li><strong>IEC 61400-1:2019 (Edition 4.0, termasuk Corrigendum 1 2019-09 dan Interpretation Sheet 1 2025-02).</strong> <em>Wind energy generation systems &mdash; Part 1: Design requirements</em>. International Electrotechnical Commission. ISBN 978-2-8322-6571-0. URL: https://webstore.iec.ch/en/publication/26423</li>
-  <li><strong>IEC 61400-12-1:2022 (Edition 3.0, termasuk Corrigendum 1 2025-05).</strong> <em>Wind energy generation systems &mdash; Part 12-1: Power performance measurements of electricity producing wind turbines</em>. International Electrotechnical Commission. URL: https://webstore.iec.ch/en/publication/68499</li>
-  <li><strong>IEC 61400-11:2012+AMD1:2018 CSV (dan IEC TS 61400-11-2:2024).</strong> <em>Wind turbines &mdash; Part 11: Acoustic noise measurement techniques</em>. International Electrotechnical Commission. URL: https://webstore.iec.ch/en/publication/63367</li>
-  <li><strong>IRENA (2025).</strong> <em>Renewable Power Generation Costs in 2024</em> (Juli 2025). International Renewable Energy Agency. (LCOE angin darat global 2024: USD 0,034/kWh; TIC angin darat: USD 1.041/kW; TIC lepas pantai: USD 2.852/kW). URL: https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_Summary_2025.pdf</li>
-  <li><strong>PT Barito Renewables Energi Tbk &amp; Spesifikasi Proyek PLTB Sulawesi Selatan.</strong> PLTB Sidrap (75 MW; 30 &times; Gamesa G114-2,5 MW; tinggi menara 80 m; <em>cut-in</em> 2,0 m/s, <em>rated</em> 10,0 m/s, <em>cut-out</em> 25,0 m/s; luas sapuan 10.207 m<sup>2</sup>; URL: https://www.baritorenewables.co.id/id/our-business/501 dan https://en.wind-turbine-models.com/turbines/765-gamesa-g114-2-5mw) serta PLTB Tolo 1 Jeneponto (72 MW; 20 &times; Siemens SWT-3.6-130; diameter 130,0 m; luas sapuan 13.300 m<sup>2</sup>; <em>cut-in</em> 4,0 m/s, <em>rated</em> 12,2 m/s, <em>cut-out</em> 25,0 m/s; URL: https://www.thewindpower.net/windfarm_en_27314_tolo-1.php dan https://en.wind-turbine-models.com/turbines/1468-siemens-swt-3-6-130).</li>
-</ol>
+<summary><h2>Bab 12: Beban Struktur, Dinamika Menara, dan Fondasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan gaya aerodinamik rotor menjadi momen lentur pada bilah, menara tubular baja, serta beban guling fondasi.</p>
+  <details>
+  <summary><h3>A. Beban flapwise, edgewise, dan torsi gravitasi pada bilah</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan tiga jenis beban utama yang bekerja pada penampang akar bilah selama satu putaran penuh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu membedakan sumber aerodinamik (*flapwise*) dari sumber gravitasi siklik (*edgewise*).</p>
+  <h4>Poin bahasan</h4><p>Momen akar *flapwise* $M_x = \int_0^R r p_N(r)dr$, momen siklik *edgewise* akibat berat bilah $\pm m g r_{\text{cg}}\sin\psi$, serta gaya sentrifugal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada bilah berputar, beban *edgewise* bolak-balik sekali per putaran ($1P$) dan semakin mendominasi seiring bertambahnya massa bilah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi beban puncak ekstrem (ULS) untuk *flapwise* dan jumlah siklus lelah jutaan kali (FLS) untuk *edgewise*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bilah seberat $10\ \text{ton}$ dengan titik berat di $r_{\text{cg}} = 20\ \text{m}$ menghasilkan momen gravitasi bolak-balik $\pm 1{,}96\ \text{MN}\cdot\text{m}$ di akar tiap satu putaran! Latihan: hitung rentang beban penuh (*peak-to-peak*) dalam satu putaran. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan matriks kekakuan balok komposit terkopel lentur-puntir berada di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4><p>Mengubah output gaya BEM Bab 7 menjadi syarat kekuatan komposit Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan beban gravitasi siklik *edgewise* ketika merancang sambungan lem tepi belakang bilah panjang.</p>
+  </details>
+  <details>
+  <summary><h3>B. Momen guling menara dan tegangan lentur penampang baja</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung momen guling terbesar di dasar menara akibat gaya dorong rotor pada tinggi hub $H$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menghitung tegangan lentur dasar menara silinder baja berdinding tipis.</p>
+  <h4>Poin bahasan</h4><p>Momen dasar $M_b = T \cdot H + M_{\text{drag,menara}}$, modulus penampang pipa tipis $S = \frac{\pi}{4}D_b^2 t$, dan batas luluh baja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tegangan lentur dasar menara: $\sigma = \frac{M_b}{S} + \frac{W_{\text{tot}}}{A_{\text{baja}}}$ dengan $A_{\text{baja}} \approx \pi D_b t$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa baik tegangan luluh (*yield*), tekuk dinding lokal (*shell buckling*), maupun ketahanan fatik sambungan las melingkar (*flange*).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gaya dorong $T = 600\ \text{kN}$ di puncak menara $H = 80\ \text{m}$ menghasilkan momen $M_b = 48\ \text{MN}\cdot\text{m}$. Untuk diameter dasar $D_b = 4{,}0\ \text{m}$ dan tebal $t = 30\ \text{mm}$ ($S = 0{,}377\ \text{m}^3$), tegangan lenturnya $127\ \text{MPa}$. Latihan: hitung perubahan $\sigma$ jika $D_b$ diperbesar menjadi $4{,}5\ \text{m}$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Perancangan baut *ring flange* dan perlindungan korosi galvanis berada di rumpun Struktur Baja.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung gaya dorong $C_T$ Bab 3D dengan ukuran menara PLTB Sidrap (80 m) di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan momen hambat angin pada batang menara itu sendiri saat kondisi badai ekstrem (turbin parkir).</p>
+  </details>
+  <details>
+  <summary><h3>C. Menara baja tubular, menara beton hibrida, dan menara kisi</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan tiga konstruksi menara utama untuk menopang turbin darat ber-hub tinggi ($80\text{–}160\ \text{m}$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu memilih jenis menara yang sesuai dengan batasan diameter transportasi dan tinggi hub.</p>
+  <h4>Poin bahasan</h4><p>Tabung baja konis (*tubular steel*), beton prategang + baja (*hybrid*), dan kisi baja (*lattice*) beserta keunggulan perawatan dalamnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas diameter segmen tabung baja di jalan raya lazimnya $4{,}3\text{–}4{,}5\ \text{m}$ (terbatas kolong jembatan dan kabel).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan biaya baja, logistik angkut, kebutuhan tinggi hub terhadap profil angin, serta kemudahan akses tangga/lift internal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada menara di atas $120\ \text{m}$, diameter dasar baja ideal $> 5\ \text{m}$ sulit diangkut utuh sehingga menara beton hibrida (*cast-in-place/precast*) menjadi alternatif ekonomis. Latihan: sebutkan dua kekurangan menara kisi bagi teknisi pemeliharaan. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Analisis gempa detail menara beton di zona seismik tinggi dibahas di bidang Teknik Sipil.</p>
+  <h4>Keterkaitan</h4><p>Berpasangan dengan kendala logistik transportasi bilah Bab 9F.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan tebal dinding menara berlebihan untuk menghindari resonansi tanpa memanfaatkan desain penampang berdiameter lebih besar.</p>
+  </details>
+  <details>
+  <summary><h3>D. Penghindaran resonansi menara: soft-soft, soft-stiff, dan stiff-stiff</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga agar frekuensi alami pertama menara $f_n$ tidak berimpit dengan eksitasi putaran $1P$ dan $3P$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menentukan pita frekuensi aman *soft-stiff* pada diagram Campbell sederhana.</p>
+  <h4>Poin bahasan</h4><p>Rentang frekuensi $1P$ dan $3P$ turbin *variable-speed*, margin aman $\pm 10\%$, serta alasan industri memilih *soft-stiff*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pita aman *soft-stiff*: $1{,}1 f_{1P,\max} < f_n < 0{,}9 f_{3P,\min}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambarkan pita $1P$ dan $3P$ pada rentang rpm operasi, lalu verifikasi bahwa $f_n$ menara (termasuk kekakuan tanah fondasi!) tidak memotong kedua pita.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: turbin 3 bilah bekerja $8\text{–}13\ \text{rpm}$ memberi $1P = 0{,}13\text{–}0{,}22\ \text{Hz}$ dan $3P = 0{,}40\text{–}0{,}65\ \text{Hz}$. Pita aman *soft-stiff* terletak di antara $0{,}24\text{–}0{,}36\ \text{Hz}$. Latihan: sebutkan akibat jika kekakuan tanah ternyata jauh lebih lunak dari asumsi. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan interaksi tanah–struktur (*p-y curves*) dibahas dalam bidang Geoteknik.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan spektrum turbulensi dan frekuensi rotor Bab 2E ke desain fisik menara.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung $f_n$ menara dengan asumsi tumpuan jepit kaku (*rigid base*) padahal tanah lunak menurunkan $f_n$ masuk ke pita $1P$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Fondasi gravitasi darat dan pengantar struktur lepas pantai</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan penyaluran momen guling masif dari kaki menara ke tanah atau dasar laut.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menyebutkan prinsip kerja fondasi *spread footing* darat serta membedakan *monopile*, *jacket*, dan *floating*.</p>
+  <h4>Poin bahasan</h4><p>Berat pemberat beton *gravity base* darat, tiang pancang (*pile foundation*), *monopile* perairan dangkal ($< 40\ \text{m}$), *jacket*, dan terapung ($> 60\ \text{m}$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kestabilan guling fondasi gravitasi menuntut momen penahan berat beton + tanah melampaui faktor aman terhadap momen guling angin ekstrem.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih tipe fondasi sesuai kedalaman perairan (bila lepas pantai) atau daya dukung tanah CBR/SPT (bila darat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: fondasi beton gravitasi untuk turbin darat 3 MW berdiameter alas $16\text{–}20\ \text{m}$ biasanya menggunakan $400\text{–}600\ \text{m}^3$ beton bertulang guna menahan momen guling badai. Latihan: sebutkan rentang kedalaman laut yang cocok untuk *floating wind*. (Sumber: [S-6] NREL, 2024).</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan tulangan beton SNI dan desain mooring kabel laut berada di bidang Teknik Sipil dan Kelautan.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan konteks tren turbin lepas pantai di Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menentukan ukuran fondasi hanya berdasarkan berat vertikal menara dan nacelle tanpa mengecek momen guling angin ekstrem.</p>
+  </details>
+  <details>
+  <summary><h3>F. Fatik kumulatif dan kaidah kerusakan Palmgren–Miner</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung pengurangan umur pakai struktur akibat jutaan siklus beban beramplitudo berubah-ubah selama 20–25 tahun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menerapkan penjumlahan kerusakan Miner dari histogram beban (*rainflow counting*) dan kurva S–N.</p>
+  <h4>Poin bahasan</h4><p>Kurva S–N ($N = C S^{-m}$), kemiringan logaritmik $m$ baja vs komposit ($m \approx 3\text{–}5$ baja, $m \approx 10$ GFRP), dan syarat $D \le 1$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Indeks kerusakan Miner: $D = \sum_i \frac{n_i}{N_i(S_i)} \le 1$ (atau batas terfaktor desain).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kelompokkan riwayat tegangan menjadi *bin* amplitudo, baca siklus izin $N_i$ dari kurva S–N material, lalu jumlahkan fraksi kerusakannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam 20 tahun, turbin berputar $12\ \text{rpm}$ mengalami sekitar $1{,}26 \times 10^8$ putaran penuh! Jika dua pita beban masing-masing menghabiskan $n_1/N_1 = 0{,}35$ dan $n_2/N_2 = 0{,}40$, maka $D = 0{,}75 \lt 1$ (aman). Latihan: hitung total putaran selama 25 tahun pada $10\ \text{rpm}$. (Sumber: [S-4] IEC 61400-1:2019).</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan *rainflow counting* otomatis dilakukan perangkat lunak aeroelastik khusus.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar evaluasi beban lelah DLC 1.2 dalam standar IEC 61400-1 Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menilai ketahanan komponen turbin 25 tahun hanya dari beban statis maksimum tanpa menguji kelelahan siklus tinggi.</p>
+  </details>
 </details>
+
+<details>
+<summary><h2>Bab 13: Standar Desain dan Sertifikasi IEC 61400-1</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum kelas desain turbin angin berdasarkan kecepatan referensi ekstrem dan turbulensi serta daftar kasus beban desain (DLC) wajib.</p>
+  <details>
+  <summary><h3>A. Klasifikasi kelas angin IEC (I, II, III, dan S)</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan kecocokan turbin terhadap kekuatan angin ekstrem dan rata-rata di suatu lokasi proyek.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu membaca kode kelas desain seperti `IEC IIA` atau `IEC IIIB` serta batas $V_{\text{ref}}$ dan $V_{\text{ave}}$.</p>
+  <h4>Poin bahasan</h4><p>Tabel kelas I ($V_{\text{ref}} = 50\ \text{m/s}$), II ($42{,}5\ \text{m/s}$), III ($37{,}5\ \text{m/s}$), T (siklon tropis $57\ \text{m/s}$), dan S (khusus).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan rata-rata tahunan desain: $V_{\text{ave}} = 0{,}2 V_{\text{ref}}$ (I: $10\ \text{m/s}$; II: $8{,}5\ \text{m/s}$; III: $7{,}5\ \text{m/s}$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan hembusan angin 50-tahunan ($V_{e50} = 1{,}4 V_{\text{ref}}$) dan $I_{\text{ref}}$ lokasi terhadap tabel kelas IEC 61400-1:2019.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk tapak tropis berangin sedang namun berbukit turbulen ($V_{\text{ave}} \approx 7\ \text{m/s}$, $TI_{15} = 15\%$), turbin kelas `IEC IIIA` atau `IIA` umumnya cocok. Latihan: hitung $V_{e50}$ untuk turbin kelas `IEC I`. (Sumber: [S-4] IEC 61400-1:2019).</p>
+  <h4>Batas Cakupan</h4><p>Bila kondisi angin melampaui kelas standar, wajib dilakukan penilaian *site-specific* kelas S.</p>
+  <h4>Keterkaitan</h4><p>Mengikat data turbulensi Bab 2C dengan seleksi unit turbin pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Memasang turbin kelas angin rendah (`IEC III`) di puncak punggung bukit berangin ekstrem atau jalur siklon tropis tanpa verifikasi kelas T.</p>
+  </details>
+  <details>
+  <summary><h3>B. Kondisi angin normal dan ekstrem dalam IEC 61400-1</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal model matematis hembusan angin ekstrem 50-tahunan, perubahan arah tajam, dan geseran ekstrem.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu membedakan model NTM/NWP dari EWM, EOG, ECD, dan EWS.</p>
+  <h4>Poin bahasan</h4><p>NTM (turbulensi normal), EWM (model angin ekstrem 1 dan 50 tahun), EOG (*extreme operating gust*), dan ECD (*extreme coherent gust with direction change*).</p>
+  <h4>Definisi &amp; notasi</h4><p>Hembusan ekstrem 50-tahunan EWM: $V_{e50}(z) = 1{,}4 V_{\text{ref}}(z/z_{\text{hub}})^{0,11}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi semua model ekstrem pada kondisi produksi normal maupun saat turbin parkir agar tidak ada skenario puncak terlewat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk turbin kelas II ($V_{\text{ref}} = 42{,}5\ \text{m/s}$), kecepatan hembusan ekstrem 50-tahunan di tinggi hub mencapai $V_{e50} = 59{,}5\ \text{m/s}$ ($214\ \text{km/jam}$!). Latihan: hitung $V_{e50}$ untuk kelas III. (Sumber: [S-4] IEC 61400-1:2019).</p>
+  <h4>Batas Cakupan</h4><p>Persamaan korelasi spasial penuh angin badai 3D dirujuk langsung ke teks IEC 61400-1:2019.</p>
+  <h4>Keterkaitan</h4><p>Menjadi input langsung pada daftar *Design Load Cases* Subbab 13C.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan angin ekstrem maksimum yang dialami turbin sama dengan kecepatan *cut-out* $25\ \text{m/s}$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Matriks Design Load Cases (DLC 1.1 hingga DLC 8.2)</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan skenario beban kombinasi operasi, gangguan jaringan, parkir badai, hingga transportasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu mengidentifikasi kelompok DLC yang biasanya menentukan beban fatik versus beban ekstrem.</p>
+  <h4>Poin bahasan</h4><p>DLC 1.x (produksi daya; DLC 1.2 fatik utama), DLC 2.x (gangguan/hilang jaringan), DLC 3–5 (start/stop), DLC 6.x (parkir badai 50 tahun), DLC 8.x (perakitan).</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor keamanan parsial beban $\gamma_f$ dan material $\gamma_m$ berbeda antara kondisi normal ($\gamma_f = 1{,}35$) dan abnormal ($\gamma_f = 1{,}1$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kelompokkan ribuan simulasi deret waktu 10 menit sesuai matriks DLC untuk menyaring beban maksimum (*envelope*) tiap komponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: momen guling dasar menara biasanya dikendalikan oleh DLC 1.3 (turbulensi ekstrem saat operasi) atau DLC 6.1 (angin badai 50-tahunan saat parkir), sedangkan umur las dikendalikan DLC 1.2. Latihan: sebutkan perbedaan DLC 6.1 dan DLC 6.2. (Sumber: [S-4] IEC 61400-1:2019).</p>
+  <h4>Batas Cakupan</h4><p>Tidak melakukan simulasi aeroelastik terperinci di perangkat lunak OpenFAST/Bladed.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sistem keselamatan Bab 11E dengan keamanan desain struktur Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan kasus kehilangan listrik jaringan saat badai (DLC 6.2) ketika motor *yaw* tidak dapat mengarahkan *nacelle* menghadap angin.</p>
+  </details>
+  <details>
+  <summary><h3>D. Batas suhu lingkungan tropis dan koreksi kondisi site-specific</h3></summary>
+  <p><strong>Catatan:</strong> Menyoroti klausul suhu lingkungan normal IEC 61400-1 ($-10^\circ\text{C}$ hingga $+40^\circ\text{C}$) serta interpretasi ISH1:2025.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu memahami kewajiban desain agar turbin tetap aman beroperasi hingga $+40^\circ\text{C}$ meski tidak harus pada daya penuh.</p>
+  <h4>Poin bahasan</h4><p>Rentang suhu normal vs ekstrem, penurunan kerapatan udara panas, pendinginan gearbox/konverter, dan batas kelembapan pesisir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi suhu standar IEC 61400-1:2019: operasi normal $-10^\circ\text{C}$ s.d. $+40^\circ\text{C}$; bertahan (*survival*) $-20^\circ\text{C}$ s.d. $+50^\circ\text{C}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi sistem pendingin oli gearbox dan lemari elektronika daya untuk kondisi udara ambien panas dan korosif garam pantai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sesuai lembar interpretasi IEC 61400-1:2019/ISH1:2025, turbin wajib mampu beroperasi menghasilkan listrik hingga $+40^\circ\text{C}$, meski daya maksimum bisa sedikit berkurang (*derating*). Latihan: sebutkan dua komponen yang paling rentan panas di dalam *nacelle*. (Sumber: [S-4] IEC 61400-1:2019).</p>
+  <h4>Batas Cakupan</h4><p>Perlindungan korosi kelas C4/C5-M pesisir mengacu ke standar ISO 12944.</p>
+  <h4>Keterkaitan</h4><p>Relevan untuk pengoperasian PLTB di iklim tropis panas Indonesia (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Mengira turbin yang bersertifikat beroperasi di $+40^\circ\text{C}$ dijamin selalu mencapai 100% *rated power* di suhu tersebut tanpa pendinginan tambahan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Proses sertifikasi tipe dan penilaian kesesuaian tapak</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan peran lembaga sertifikasi independen dalam menjamin kelayakan teknis dan bankabilitas proyek PLTB.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu membedakan *Type Certificate* (desain unit) dari *Site Suitability Assessment* (kelayakan lokasi).</p>
+  <h4>Poin bahasan</h4><p>Tinjauan desain, pengujian prototipe beban mekanis (IEC 61400-13), uji kurva daya (IEC 61400-12-1), dan uji akustik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Umur desain standar turbin kelas utilitas umumnya $20$ hingga $25$ tahun berdasarkan sertifikat tipe.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan proyek komersial memeriksa *Type Certificate* dan laporan kesesuaian tapak sebelum pencairan pendanaan (*financial close*).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila sebuah turbin memiliki umur desain 20 tahun pada kelas IIB, memasangnya di tapak ber-turbulensi lebih rendah dari B dapat membuka peluang perpanjangan umur pakai (*life extension*). Latihan: sebutkan dokumen uji utama untuk verifikasi garansi produksi pabrikan. (Sumber: [S-4] IEC 61400-1:2019).</p>
+  <h4>Batas Cakupan</h4><p>Prosedur hukum perizinan lingkungan dan AMDAL Indonesia tidak dibahas di bab standar mesin ini.</p>
+  <h4>Keterkaitan</h4><p>Menutup aspek keandalan desain dan membuka jembatan ke analisis tata letak ladang angin Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Membeli turbin bersertifikat tipe lalu memasangnya di tapak berangin lebih ekstrem tanpa studi *site suitability* ulang.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Efek Wake dan Tata Letak Ladang Angin</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penurunan kecepatan angin dan peningkatan turbulensi di belakang turbin depan serta aturan jarak antar-turbin di dalam PLTB.</p>
+  <details>
+  <summary><h3>A. Fisika wake: defisit kecepatan dan ekspansi kerucut hilir</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan terbentuknya jejak angin melambat dan bergolak di belakang setiap rotor yang mengekstraksi daya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menghitung kecepatan angin di belakang satu turbin memakai model analitik Jensen (PARK).</p>
+  <h4>Poin bahasan</h4><p>Defisit kecepatan awal terkait $a$ atau $C_T$, koefisien peluruhan wake $k_w$ (darat $\approx 0{,}075$, laut $\approx 0{,}04\text{–}0{,}05$), dan radius *wake*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model Jensen: $U_x = U_\infty\left[1 - \frac{1 - \sqrt{1 - C_T}}{(1 + 2 k_w x / D)^2}\right]$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi rasio jarak $x/D$ dan koefisien $k_w$ sesuai kekasaran medan untuk menaksir kecepatan yang diterima turbin baris kedua.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $C_T = 0{,}80$, $k_w = 0{,}075$ (darat), dan jarak $x = 5D$, penyebut $(1 + 0{,}75)^2 = 3{,}0625$, sehingga kecepatan turun ke $82\%$ ($U_x = 0{,}82 U_\infty$) dan daya jatuh menjadi $55\%$ ($0{,}82^3$)! Latihan: hitung $U_x/U_\infty$ pada $x = 8D$. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Model Gaussian Bastankhah dan simulasi CFD *wake* 3D lanjut hanya disinggung sebagai pembanding.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan langsung alasan kerugian *array loss* $5\text{–}15\%$ pada perhitungan AEP di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Merapatkan jarak turbin menjadi $2D\text{–}3D$ di arah angin dominan untuk menghemat lahan tanpa menghitung anjloknya produksi baris belakang.</p>
+  </details>
+  <details>
+  <summary><h3>B. Superposisi multi-wake dan teknik wake steering</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan cara menggabungkan bayangan *wake* beberapa turbin serta peluang pengendalian arah *yaw* terkoordinasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menghitung defisit gabungan dua *wake* dengan metode akar jumlah kuadrat (RSS).</p>
+  <h4>Poin bahasan</h4><p>Metode RSS (*sum of squares of velocity deficits*), pergeseran pusat *wake* melalui *yaw* sengaja, dan kendali *wind farm*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Superposisi RSS: $(1 - U_{\text{tot}}/U_\infty)^2 = \sum_i (1 - U_i/U_\infty)^2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi seluruh turbin hulu yang memengaruhi satu turbin hilir pada arah angin tertentu, lalu gabungkan defisitnya dengan RSS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika dua turbin depan masing-masing menimbulkan defisit kecepatan $15\%$ dan $10\%$, defisit gabungannya menurut RSS adalah $\sqrt{0{,}15^2 + 0{,}10^2} = 18{,}0\%$ (bukan $25\%$). Latihan: jelaskan prinsip *wake steering* untuk menaikkan total daya ladang angin. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Optimasi kontrol *wake steering* *real-time* membutuhkan telemetri SCADA tingkat lanjut.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan pengendalian *yaw* turbin tunggal Bab 11C dengan produksi total ladang angin.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan defisit kecepatan secara linear langsung sehingga melebih-lebihkan rugi *wake* pada barisan panjang.</p>
+  </details>
+  <details>
+  <summary><h3>C. Aturan jarak antar-turbin (array spacing) dan pemanfaatan lahan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan panduan jarak minimum searah angin dan melintang angin guna menekan kerugian energi dan beban fatik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu merancang susunan *grid* atau *staggered* awal bagi lahan ladang angin seluas tertentu.</p>
+  <h4>Poin bahasan</h4><p>Jarak searah angin lazim $7D\text{–}10D$, melintang angin $3D\text{–}5D$, pola zig-zag (*staggered*), serta kerapatan daya lahan ($\text{MW/km}^2$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kerapatan daya lahan darat tipikal berkisar $3\text{–}8\ \text{MW/km}^2$ bergantung arah angin dominan dan topografi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan mawar angin (*wind rose*), sejajarkan sumbu jarak lebar mengikuti arah angin paling berenergi, lalu geser baris belakang secara zig-zag.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan turbin $D = 114\ \text{m}$, jarak $3D$ melintang ($342\ \text{m}$) dan $7D$ searah angin ($798\ \text{m}$) membutuhkan area kira-kira $0{,}27\ \text{km}^2$ per unit turbin (namun footprint fisik menara dan jalan jauh di bawah $2\%$ luas total). Latihan: hitung area untuk jarak $4D \times 8D$. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pembebasan lahan dan tata ruang agraria secara hukum.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan pada tata letak proyek perbukitan PLTB Sidrap dan Jeneponto di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengira seluruh $0{,}27\ \text{km}^2$ lahan per turbin tertutup beton sehingga tidak dapat dipakai untuk pertanian atau peternakan.</p>
+  </details>
+  <details>
+  <summary><h3>D. Peningkatan turbulensi di dalam wake dan dampak umur lelah</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa turbin di belakang tidak hanya menerima angin lebih pelan, tetapi juga jauh lebih bergolak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu memahami konsep *effective turbulence intensity* menurut model Frandsen IEC 61400-1.</p>
+  <h4>Poin bahasan</h4><p>Penambahan turbulensi pusaran ujung bilah, jarak aman minimum $3D$ untuk mencegah fatik berlebih, serta pemantauan SCADA.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model Frandsen menambahkan komponen turbulensi akibat *wake* secara kuadratik ke turbulensi ambien: $TI_{\text{eff}} = \sqrt{TI_{\text{amb}}^2 + TI_{\text{wake}}^2}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila jarak antar-turbin kurang dari $5D$, periksa kembali apakah $TI_{\text{eff}}$ melampaui batas kelas turbulensi IEC turbin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $TI_{\text{amb}} = 10\%$ dan tambahan turbulensi dari turbin hulu $TI_{\text{wake}} = 12\%$, maka turbin hilir menghadapi $TI_{\text{eff}} = 15{,}6\%$ (mendekati kelas A!). Latihan: sebutkan strategi operasi saat arah angin membuat turbin saling berbaris rapat. (Sumber: [S-4] IEC 61400-1:2019).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung langsung matriks kerusakan fatik *wake* 20 tahun penuh.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemeriksaan kelas turbulensi Bab 2C dan IEC 61400-1 Bab 13A.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung jarak antar-turbin hanya dari kerugian energi tahunan tanpa memeriksa lonjakan beban fatik turbulensi pada turbin baris belakang.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pemeliharaan, inspeksi bilah, dan ketersediaan (availability) ladang angin</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan faktor keandalan mekanis dan jadwal inspeksi agar produksi tahunan tidak tergerus *downtime*.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu membedakan ketersediaan teknis berbasis waktu (*time-based*) dari berbasis energi (*energy-based*).</p>
+  <h4>Poin bahasan</h4><p>Ketersediaan target komersial ($95\text{–}98\%$), inspeksi drone bilah, pemantauan kondisi *gearbox* (CMS), serta penjadwalan servis saat angin tenang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketersediaan berbasis energi: $A_E = \frac{E_{\text{aktual}}}{E_{\text{aktual}} + E_{\text{hilang,gangguan}}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan inspeksi optik/termografi berkala dan utamakan pemeliharaan terencana pada bulan-bulan berkecepatan angin rendah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: satu minggu *downtime* turbin pada puncak musim angin kencang dapat menyebabkan kehilangan energi setara tiga minggu *downtime* di musim tenang. Latihan: sebutkan tiga parameter utama pada sistem *Condition Monitoring* *gearbox*. (Sumber: [S-6] NREL, 2024).</p>
+  <h4>Batas Cakupan</h4><p>Manajemen logistik suku cadang gudang dan kontrak LTVSA tidak dibahas mendalam.</p>
+  <h4>Keterkaitan</h4><p>Menjadi parameter pengurang rugi dalam perhitungan AEP bersih Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menjadwalkan pemadaman servis tahunan tepat di puncak musim angin demi kemudahan kalender kerja tim.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Dampak Lingkungan, Akustik, dan Mitigasi PLTB</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan tinjauan ringkas dampak lingkungan utama pembangkit tenaga bayu: kebisingan aerodinamik, *shadow flicker*, ekologi burung/kelelawar, dan emisi daur hidup.</p>
+  <details>
+  <summary><h3>A. Sumber kebisingan aerodinamik dan mekanis pada turbin angin</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan bising geseran mekanis *nacelle* dari bising aerodinamik aliran udara pada permukaan dan ujung bilah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan alasan *trailing-edge noise* menjadi sumber bising dominan pada turbin modern.</p>
+  <h4>Poin bahasan</h4><p>Bising mekanis (*gearbox*, generator, kipas pendingin), bising aerodinamik (*trailing edge*, *inflow turbulence*, *tip vortex*), dan hukum $V_{\text{tip}}^5$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tingkat daya bunyi sumber (*sound power level*, $L_W$) turbin multi-MW tipikal berkisar $100\text{–}106\ \text{dB(A)}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Redam getaran *gearbox* secara struktural di *nacelle* dan kendalikan batas kecepatan ujung bilah pada malam hari bila dekat permukiman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menurunkan kecepatan ujung bilah dari $80\ \text{m/s}$ menjadi $72\ \text{m/s}$ ($-10\%$) memangkas daya bising aerodinamik sekitar $2{,}3\ \text{dB}$ (karena $50\log_{10}(0{,}9) = -2{,}29\ \text{dB}$). Latihan: sebutkan efek gerigi tepi belakang terhadap bising ini. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Standar prosedur pengujian akustik lapangan penuh dirujuk ke IEC 61400-11.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan batas akustik kecepatan ujung Bab 6C dan fitur gerigi Bab 9D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira suara mendengung rendah di sekitar turbin modern terutama berasal dari roda gigi yang berisik seperti turbin generasi 1980-an.</p>
+  </details>
+  <details>
+  <summary><h3>B. Perambatan bunyi terhadap jarak dan batas tingkat tekanan bunyi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung peluruhan tingkat tekanan bunyi (*sound pressure level*, $L_p$) dari sumber menara ke rumah penduduk.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menaksir jarak aman (*setback*) awal menggunakan model radiasi setengah bola sederhana.</p>
+  <h4>Poin bahasan</h4><p>Pelemahan geometris ($1/r^2$ atau $-6\ \text{dB}$ per penggandaan jarak), penyerapan udara, efek angin turun (*downwind*), dan kebisingan latar belakang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pendekatan sederhana: $L_p(r) \approx L_W - 10\log_{10}(2\pi r^2) - \alpha_{\text{atm}} r$, dengan $r$ jarak miring dari hub ke penerima.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan *setback* awal minimal $400\text{–}500\ \text{m}$ atau ikuti batas baku mutu dB(A) setempat pada kondisi angin terburuk malam hari.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sumber $L_W = 104\ \text{dB(A)}$ pada jarak miring $r = 500\ \text{m}$ (tanpa serapan udara tambahan) menghasilkan $L_p = 104 - 10\log_{10}(2\pi \times 500^2) = 42{,}0\ \text{dB(A)}$. Latihan: hitung $L_p$ bila jarak diperlebar menjadi $1.000\ \text{m}$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan propagasi ISO 9613-2 lengkap dengan kontur bukit dilakukan oleh konsultan akustik.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi analisis kelayakan sosial saat pemilihan tapak di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur hanya jarak horizontal tanah dan mengabaikan tinggi menara atau efek pantulan suara di lembah.</p>
+  </details>
+  <details>
+  <summary><h3>C. Fenomena bayangan berkedip (shadow flicker) dan mitigasinya</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan efek bayangan bilah berputar yang melintasi jendela rumah saat matahari berada rendah di ufuk.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu mengenali faktor lintang geografis, jarak, dan batas jam paparan tahunan lazim.</p>
+  <h4>Poin bahasan</h4><p>Geometri sudut matahari rendah (pagi/sore), batas referensi industri ($\le 30\ \text{jam/tahun}$ dan $\le 30\ \text{menit/hari}$), serta fitur *auto-shutdown*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Efek bayangan berkedip signifikan umumnya terbatas pada radius $\approx 10D$ dari menara turbin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simulasikan bayangan sepanjang tahun memakai peta lokasi rumah terdekat; pasang sensor cahaya otomatis untuk menghentikan sementara turbin saat jam kritis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada turbin $D = 114\ \text{m}$, zona pengawasan *shadow flicker* berada di radius sekitar $1{,}1\ \text{km}$, terutama di sisi barat dan timur turbin. Latihan: jelaskan mengapa dekat khatulistiwa pola musiman bayangan berbeda dari Eropa. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis tata ruang permukiman secara hukum.</p>
+  <h4>Keterkaitan</h4><p>Menjadi salah satu variabel penyesuaian mikro-tata letak (*micro-siting*) dari Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan bayangan berkedip karena mengira turbin yang jauhnya 500 m tidak mungkin menimbulkan gangguan visual.</p>
+  </details>
+  <details>
+  <summary><h3>D. Dampak terhadap burung, kelelawar, dan strategi pengurangan risiko</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan penyebab tabrakan satwa terbang dan langkah praktis pemantauan serta penghentian selektif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menyebutkan tiga strategi mitigasi utama untuk melindungi keanekaragaman hayati di koridor PLTB.</p>
+  <h4>Poin bahasan</h4><p>Koridor migrasi burung, kepekaan kelelawar pada angin rendah ($< 5\ \text{m/s}$), penyesuaian *cut-in* malam (*curtailment*), dan cat bilah kontras.</p>
+  <h4>Definisi &amp; notasi</h4><p>Peningkatan *cut-in speed* ke $5\text{–}6\ \text{m/s}$ pada malam berangin lemah dilaporkan memangkas mortalitas kelelawar drastis dengan kehilangan energi tahunan kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan survei ekologi minimal satu tahun penuh sebelum konstruksi dan hindari jalur migrasi utama serta rawa basah habitat burung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kerugian energi akibat menaikkan *cut-in* malam hari saat musim aktif kelelawar umumnya $\lt 1\text{–}2\%$ AEP karena daya angin di bawah $5\ \text{m/s}$ sangat kecil ($P \propto U^3$). Latihan: sebutkan manfaat sistem deteksi radar atau kamera otomatis pada turbin modern. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Kajian biologi konservasi spesies endemik dibahas lebih dalam di bidang Biologi dan Ilmu Lingkungan.</p>
+  <h4>Keterkaitan</h4><p>Menunjang kepatuhan AMDAL untuk proyek skala utilitas Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Membangun ladang angin tepat melintang di punggung bukit jalur migrasi burung pemangsa tanpa studi ekologi pra-konstruksi.</p>
+  </details>
+  <details>
+  <summary><h3>E. Jejak karbon daur hidup (LCA) dan penggunaan lahan ganda</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan emisi gas rumah kaca per kWh PLTB sepanjang umur pakai terhadap pembangkit fosil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menafsirkan waktu pengembalian energi (*energy payback time*) turbin angin modern.</p>
+  <h4>Poin bahasan</h4><p>Emisi pabrikasi baja/beton/komposit, transportasi, operasional mendekati nol emisi, pembongkaran, serta pemanfaatan lahan campuran (agro/ternak).</p>
+  <h4>Definisi &amp; notasi</h4><p>Intensitas emisi daur hidup PLTB darat tipikal berkisar $7\text{–}15\ \text{g CO}_2\text{e/kWh}$ (jauh di bawah batubara $\approx 800\text{–}1.000\ \text{g CO}_2\text{e/kWh}$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung total energi pembangunan dibanding produksi listrik tahunan untuk memverifikasi *energy payback time* (lazimnya $< 1$ tahun).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah turbin 3 MW yang memproduksi $10\ \text{GWh/tahun}$ dapat menggantikan sekitar $7.000\text{–}8.000\ \text{ton CO}_2$ per tahun jika menggantikan pembangkit fosil setempat. Latihan: sebutkan dua keuntungan ko-eksistensi lahan PLTB dengan pertanian. (Sumber: [S-6] NREL, 2024).</p>
+  <h4>Batas Cakupan</h4><p>Analisis ekonomi karbon dan pajak emisi dibahas di Buku 35.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan lingkungan terhadap PLTU/GTCC (Buku 25–26).</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan PLTB menghasilkan nol emisi karbon total tanpa menghitung jejak baja menara, beton fondasi, dan proses manufaktur.</p>
+  </details>
+  <details>
+  <summary><h3>F. Gangguan elektromagnetik, komunikasi, dan keselamatan area publik</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan isu interferensi sinyal radar/TV dan prosedur keselamatan zona jatuh es atau serpihan bilah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu mengidentifikasi batas jarak aman jalur transmisi, jalan raya umum, dan fasilitas radar penerbangan.</p>
+  <h4>Poin bahasan</h4><p>Pantulan gelombang radar oleh bilah berputar, koridor frekuensi radio *line-of-sight*, dan radius aman (*fall zone* minimal $1{,}1 \times$ tinggi total ujung bilah).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tinggi total puncak ujung bilah: $H_{\text{tip}} = z_{\text{hub}} + R$ (m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Koordinasikan tata letak awal dengan otoritas penerbangan sipil/militer serta jaga jarak dari jalan raya utama dan permukiman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk turbin PLTB Sidrap ($z_{\text{hub}} = 80\ \text{m}$, $R = 57\ \text{m}$), tinggi puncak ujung bilahnya mencapai $137\ \text{m}$, sehingga zona aman mekanis minimal terhadap jalan umum sekitar $150\ \text{m}$. Latihan: hitung $H_{\text{tip}}$ untuk turbin modern $z_{\text{hub}} = 100\ \text{m}$, $D = 148\ \text{m}$. (Sumber: [S-4] IEC 61400-1:2019).</p>
+  <h4>Batas Cakupan</h4><p>Rekayasa *clutter filter* radar militer berada di luar lingkup teknik mesin.</p>
+  <h4>Keterkaitan</h4><p>Menutup aspek lingkungan dan keselamatan sebelum masuk ke pengujian kinerja dan integrasi jaringan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menggunakan tinggi hub $z_{\text{hub}}$ saat mengecek batas ketinggian bangunan di dekat koridor bandara.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Pengujian Kinerja Daya dan Integrasi Sistem Tenaga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara memverifikasi kurva daya di lapangan sesuai IEC 61400-12-1 serta peran PLTB di dalam jaringan listrik.</p>
+  <details>
+  <summary><h3>A. Prosedur pengukuran kurva daya IEC 61400-12-1</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tata cara pemasangan tiang ukur (*met mast*), pemilahan sektor bebas *wake*, dan pengumpulan data 10 menit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menentukan jarak tiang ukur acuan yang sah menurut standar IEC.</p>
+  <h4>Poin bahasan</h4><p>Jarak tiang ukur $2D\text{–}4D$ (ideal $2{,}5D$), kalibrasi anemometer cawan kelas 1/LiDAR, rata-rata 10 menit, dan syarat jumlah data minimum per *bin*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rentang jarak *met mast* standar IEC 61400-12-1:2022 adalah $2D \le d \le 4D$ di sektor arah angin tidak terhalang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kumpulkan minimal 180 jam data valid (minimal 3 data 10-menit di setiap *bin* kecepatan angin selebar $0{,}5\ \text{m/s}$), lalu kelompokkan dan rata-ratakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk turbin berdiameter $D = 114\ \text{m}$, tiang ukur verifikasi ditempatkan pada jarak $228\text{–}456\ \text{m}$ (ideal $\approx 285\ \text{m}$) dari menara turbin. Latihan: sebutkan alasan tiang ukur tidak boleh dipasang lebih dekat dari $2D$. (Sumber: [S-5] IEC 61400-12-1:2022).</p>
+  <h4>Batas Cakupan</h4><p>Detail sertifikat kalibrasi terowongan angin anemometer MEASNET berada di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4><p>Menjadi standar pembuktian garansi kurva daya pabrikan pada proyek PLTB Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur kecepatan angin memakai anemometer di atas *nacelle* tepat di belakang rotor tanpa mengoreksi efek perlambatan *wake* bilah.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pengolahan data: binning, ketidakpastian, dan uji situs kompleks</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan galat acak dari bias sistematik dalam penentuan ketidakpastian kurva daya dan AEP terukur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menerapkan prinsip dasar propagasi ketidakpastian ISO GUM (Kategori A dan B) dalam uji daya.</p>
+  <h4>Poin bahasan</h4><p>Kategori A (sebaran statistik dalam *bin*) vs Kategori B (kalibrasi sensor, tekanan, suhu, medan), dan keharusan kalibrasi tapak berbukit (*site calibration*).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gabungan ketidakpastian kuadratik: $u_c = \sqrt{\sum u_{A,i}^2 + \sum u_{B,i}^2}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk tapak berlereng kompleks, lakukan pengukuran simultan dua tiang sebelum turbin dibangun (IEC 61400-12-3) guna mengoreksi beda angin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ketidakpastian kecepatan angin hanya sebesar $\pm 2\%$ dapat menghasilkan ketidakpastian daya Daerah II sekitar $\pm 6\%$ karena hubungan kubik ($P \propto U^3$). Latihan: sebutkan satu contoh ketidakpastian Kategori B pada sensor suhu. (Sumber: [S-5] IEC 61400-12-1:2022).</p>
+  <h4>Batas Cakupan</h4><p>Penyusunan dokumen penuh *uncertainty budget* mengikuti IEC 61400-12-1 Lampiran E.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman normalisasi kurva daya Bab 8E.</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan kurva daya uji memenuhi garansi tanpa melaporkan pita ketidakpastian pengukurannya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Normalisasi kepadatan udara lapangan (prosedur IEC)</h3></summary>
+  <p><strong>Catatan:</strong> Mempraktikkan langkah koreksi data uji 10 menit ke kepadatan udara referensi untuk membandingkan kinerja antar-musim.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu melakukan normalisasi baik untuk turbin *pitch-controlled* maupun *stall-controlled*.</p>
+  <h4>Poin bahasan</h4><p>Pengukuran suhu/tekanan/kelembapan, rumus $\rho$ udara lembap, penskalaan $U_{\text{norm}} = U_{10}(\rho_{10}/\rho_0)^{1/3}$ untuk kendali *pitch*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Normalisasi daya untuk *stall-regulated*: $P_{\text{norm}} = P_{10}(\rho_0/\rho_{10})$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversi tiap titik 10 menit terlebih dahulu ke $\rho_{10}$ dan $U_{\text{norm}}$ (atau $P_{\text{norm}}$) **sebelum** melakukan *binning* ke interval $0{,}5\ \text{m/s}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada data 10 menit terukur $U_{10} = 9{,}0\ \text{m/s}$ dan $\rho_{10} = 1{,}12\ \text{kg/m}^3$, diperoleh $U_{\text{norm}} = 9{,}0(1{,}12/1{,}225)^{1/3} = 8{,}73\ \text{m/s}$. Latihan: sebutkan mengapa normalisasi wajib dilakukan per titik 10 menit. (Sumber: [S-5] IEC 61400-12-1:2022).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi *shear* vertikal memakai REWS (Bab 2D) diterapkan bila profil angin sangat curam.</p>
+  <h4>Keterkaitan</h4><p>Menutup siklus verifikasi sifat udara sejak Bab 1C dan Bab 8E.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung rata-rata *bin* sepanjang musim panas dan dingin dulu baru mengalikannya dengan rata-rata kepadatan tahunan.</p>
+  </details>
+  <details>
+  <summary><h3>D. Tantangan integrasi jaringan listrik dan grid code modern</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan syarat interkoneksi PLTB ke jaringan transmisi agar kestabilan tegangan dan frekuensi terjaga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan konsep *low-voltage ride-through* (LVRT), *ramp rate*, dan dukungan daya reaktif.</p>
+  <h4>Poin bahasan</h4><p>Variabilitas output, kemampuan LVRT saat gangguan hubung singkat jaringan, kendali frekuensi primer, serta *synthetic inertia*.</p>
+  <h4>Definisi &amp; notasi</h4><p>PLTB utilitas modern umumnya wajib menjaga faktor daya antara $0{,}95$ *leading* hingga $0{,}95$ *lagging* di titik sambung (*PCC*).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa persyaratan *Grid Code* sistem setempat (seperti sistem Sulawesi Selatan) terhadap laju perubahan daya maksimum per menit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika tegangan jaringan turun sementara akibat sambaran petir di saluran transmisi, turbin berkemampuan LVRT wajib tetap terhubung dan memasok arus reaktif penyokong tegangan alih-alih langsung *trip*. Latihan: sebutkan fungsi sistem penyimpanan baterai (BESS) bila dipasangkan dengan PLTB. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Analisis aliran daya transien jaringan listrik penuh dibahas di bidang Kelistrikan dan penyimpanan energi di Buku 34.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan pengoperasian PLTB Sidrap dan Jeneponto di jaringan PLN.</p>
+  <h4>Kesalahan umum</h4><p>Memperlakukan PLTB sebagai beban negatif pasif yang langsung lepas dari jaringan saat frekuensi menyimpang sedikit.</p>
+  </details>
+  <details>
+  <summary><h3>E. Peramalan produksi angin (wind forecasting) untuk dispatch</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan peran prediksi angin jangka pendek ($1\text{–}72$ jam) dalam mengurangi biaya cadangan putar jaringan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu membedakan kegunaan *nowcasting*, prediksi *day-ahead*, dan *seasonal outlook*.</p>
+  <h4>Poin bahasan</h4><p>Model fisika cuaca (NWP), model statistik/pembelajaran mesin dari SCADA, serta metrik galat nRMSE/MAE.</p>
+  <h4>Definisi &amp; notasi</h4><p>Galat prediksi kecepatan angin cenderung naik dari $< 10\%$ pada horizon 1 jam menjadi sekitar $15\text{–}25\%$ pada 24–48 jam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Umpankan data pengamatan *real-time* tiang ukur dan turbin ke model koreksi statistik untuk mempertajam perkiraan *day-ahead*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: di sistem kelistrikan pulau berukuran sedang, akurasi prediksi angin yang baik memungkinkan operator menurunkan cadangan putar pembangkit diesel/gas tanpa mengorbankan keandalan pasokan. Latihan: sebutkan mengapa galat prediksi $1\ \text{m/s}$ paling berdampak di Daerah II. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma *deep learning* peramalan deret waktu berada di bidang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman intermitensi sumber angin dari Bab 1E.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rata-rata angin bulanan historis sebagai pengganti peramalan produksi harian untuk penjadwalan sistem.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Distribusi Statistik Angin, Faktor Kapasitas, dan LCOE</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengubah data distribusi kecepatan angin tapak menjadi estimasi produksi energi tahunan (AEP), faktor kapasitas, dan biaya listrik rata-rata (LCOE).</p>
+  <details>
+  <summary><h3>A. Distribusi Weibull dan Rayleigh untuk kecepatan angin tahunan</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan histogram frekuensi kecepatan angin tapak memakai dua parameter ringkas ($k$ dan $c$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menghitung probabilitas angin berada pada suatu rentang kecepatan menggunakan fungsi Weibull.</p>
+  <h4>Poin bahasan</h4><p>Parameter bentuk $k$ (kestabilan angin; $k=2$ disebut Rayleigh) dan parameter skala $c$ ($c \approx 1{,}128 \bar{U}$ saat $k=2$).</p>
+  <h4>Definisi &amp; notasi</h4><p>PDF Weibull: $f(U) = \frac{k}{c}\left(\frac{U}{c}\right)^{k-1}\exp\left[-\left(\frac{U}{c}\right)^k\right]$; CDF: $F(U) = 1 - \exp[-(U/c)^k]$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan data rata-rata 10 menit satu tahun penuh ke parameter $(k, c)$ menggunakan metode maksimum *likelihood* atau momen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada distribusi Rayleigh ($k = 2$, $c = 8{,}0\ \text{m/s}$, $\bar{U} = 7{,}09\ \text{m/s}$), peluang angin di atas $10\ \text{m/s}$ adalah $\exp[-(10/8)^2] = 0{,}210$ ($21{,}0\%$ jam dalam setahun). Latihan: hitung peluang angin di bawah *cut-in* $3\ \text{m/s}$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Situs dengan dua rezim angin musim berbeda mungkin lebih baik dimodelkan dengan distribusi bimodal.</p>
+  <h4>Keterkaitan</h4><p>Input utama bagi integrasi AEP di Subbab 17B dan parameter tapak acuan NREL.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung daya rata-rata dengan memasukkan kecepatan rata-rata $\bar{U}$ ke rumus $P(\bar{U})$ alih-alih mengintegrasikan $\int P(U)f(U)dU$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Perhitungan AEP bruto, rugi-rugi sistem, dan AEP neto (P50/P90)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung total energi listrik tahunan yang dihasilkan ladang angin beserta tingkat keyakinan statistiknya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu membedakan produksi bruto dari produksi neto (P50 dan P90) setelah seluruh faktor rugi.</p>
+  <h4>Poin bahasan</h4><p>Integrasi $\text{AEP}_{\text{gross}} = 8760 \int P(U)f(U)dU$, daftar rugi (*wake*, listrik, ketersediaan, lingkungan, *curtailment*), dan P90.</p>
+  <h4>Definisi &amp; notasi</h4><p>AEP neto: $\text{AEP}_{\text{net}} = \text{AEP}_{\text{gross}}\prod_i (1 - L_i)$; untuk ketidakpastian gabungan $\sigma$, $\text{P90} = \text{P50}(1 - 1{,}282\sigma)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan P50 sebagai ekspektasi tengah teknis, sedangkan perbankan proyek biasanya menguji kemampuan bayar utang pada skenario konservatif P90.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: turbin 3,3 MW acuan NREL 2024 menghasilkan bruto $5.055\ \text{MWh/MW/tahun}$ (faktor kapasitas bruto $57{,}7\%$). Jika total rugi sistem $15\%$ dan ketidakpastian $\sigma = 8\%$, maka P50 neto $4.297\ \text{MWh/MW/tahun}$ dan P90 neto $3.856\ \text{MWh/MW/tahun}$. Latihan: hitung total MWh/tahun untuk 20 unit turbin. (Sumber: [S-6] NREL, 2024).</p>
+  <h4>Batas Cakupan</h4><p>Analisis ketidakpastian klimatologi jangka panjang (*Measure-Correlate-Predict* / MCP) hanya dicatat ringkas.</p>
+  <h4>Keterkaitan</h4><p>Mengikat kurva daya Bab 8, rugi *wake* Bab 14, dan ketersediaan Bab 14E.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan rugi *wake*, listrik, dan *downtime* saat mempresentasikan angka produksi listrik proyek kepada investor.</p>
+  </details>
+  <details>
+  <summary><h3>C. Faktor kapasitas (capacity factor) dan cara meningkatkannya</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur seberapa intensif kapasitas terpasang turbin dimanfaatkan sepanjang 8.760 jam setahun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menghitung faktor kapasitas bersih ($CF$) dan mengevaluasi pengaruh rasio diameter rotor terhadap rating daya.</p>
+  <h4>Poin bahasan</h4><p>Definisi $CF = \text{AEP}_{\text{net}}/(P_{\text{rated}} \times 8760)$, rentang darat lazim $25\text{–}45\%$, lepas pantai $40\text{–}55\%$, dan efek menara tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor kapasitas: $CF = \frac{\text{AEP}_{\text{net}}\ (\text{MWh})}{P_{\text{rated}}\ (\text{MW}) \times 8760\ (\text{jam})}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kombinasi $D$ dan $z_{\text{hub}}$ untuk melihat apakah biaya rotor lebih besar terbayar oleh kenaikan $CF$ di tapak berangin sedang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ladang angin 75 MW yang memproduksi $220\ \text{GWh}$ listrik bersih per tahun memiliki $CF = 220.000 / (75 \times 8760) = 33{,}5\%$. Latihan: hitung AEP tahunan bila $CF = 40\%$ pada PLTB 72 MW. (Sumber: [S-6] NREL, 2024).</p>
+  <h4>Batas Cakupan</h4><p>Nilai $CF$ tinggi tidak otomatis berarti LCOE terendah bila biaya modal menara dan bilah melonjak terlalu tajam.</p>
+  <h4>Keterkaitan</h4><p>Dipakai langsung sebagai penyebut dalam rumus LCOE Subbab 17D.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan faktor kapasitas PLTB secara mentah dengan PLTU batubara tanpa memahami perbedaan biaya bahan bakar nol.</p>
+  </details>
+  <details>
+  <summary><h3>D. Perhitungan Levelized Cost of Energy (LCOE) PLTB</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung biaya rata-rata pembangkitan per MWh atau kWh sepanjang umur ekonomis proyek PLTB.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menghitung LCOE sederhana dari CAPEX, OPEX tetap, *Fixed Charge Rate* (FCR), dan produksi tahunan.</p>
+  <h4>Poin bahasan</h4><p>Komponen CAPEX (turbin, fondasi, listrik, jalan, konstruksi), OPEX (perawatan, sewa lahan, asuransi), FCR, dan data acuan NREL 2024.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus NREL ATB 2024: $\text{LCOE} = \frac{\text{FCR} \times \text{CAPEX} + \text{FOM}}{CF \times 8760} + \text{VOM}$ (USD/MWh).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh komponen biaya dalam satuan dolar per kW (atau MW) yang konsisten dengan basis energi pada penyebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laporan acuan NREL *Cost of Wind Energy Review 2024* mencatat estimasi LCOE darat proyek acuan sebesar $\$42/\text{MWh}$ (rentang sensitivitas $\$30\text{–}\$61/\text{MWh}$), sedangkan lepas pantai *fixed-bottom* sebesar $\$117/\text{MWh}$. Latihan: hitung LCOE bila CAPEX $= \$1.500/\text{kW}$, FCR $= 0{,}07$, FOM $= \$40/\text{kW-thn}$, VOM $= 0$, dan $CF = 0{,}35$. (Sumber: [S-6] NREL, 2024).</p>
+  <h4>Batas Cakupan</h4><p>Analisis struktur pembiayaan pajak, *hedging* valuta asing, dan tarif PPA Indonesia dibahas di Buku 35.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan seluruh keputusan teknis (aerodinamika, ukuran, tata letak, keandalan) ke satu metrik biaya listrik.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung LCOE dengan hanya membagi CAPEX terhadap total energi 20 tahun tanpa memperhitungkan biaya modal/bunga (*discount rate*) dan OPEX.</p>
+  </details>
+  <details>
+  <summary><h3>E. Analisis sensitivitas LCOE terhadap kecepatan angin, CAPEX, dan suku bunga</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan parameter mana yang paling menentukan kelayakan finansial sebuah ladang angin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu memetakan diagram tornado sensitivitas sederhana untuk mengevaluasi risiko proyek.</p>
+  <h4>Poin bahasan</h4><p>Sensitivitas tinggi terhadap kecepatan angin rata-rata (karena efek $CF$), suku bunga/FCR (karena PLTB padat modal di awal), dan umur pakai proyek.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penurunan kecepatan angin $10\%$ biasanya menaikkan LCOE lebih besar daripada kenaikan OPEX $10\%$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah satu parameter sebesar $\pm 10\%$ sementara yang lain tetap, hitung perubahan LCOE, lalu urutkan dari dampak terbesar ke terkecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: karena tidak ada biaya bahan bakar, $> 70\%$ biaya sepanjang hayat PLTB berasal dari investasi awal (CAPEX × FCR). Jadi menurunkan suku bunga pinjaman $1\%$ memiliki dampak penghematan tarif listrik jauh lebih kuat daripada menghemat biaya perawatan ringan. Latihan: urutkan sensitivitas antara $CF$, CAPEX, dan FOM. (Sumber: [S-6] NREL, 2024).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan Monte Carlo risiko finansial multi-variabel berada di luar cakupan buku teknik ini.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dasar evaluasi proyek nyata PLTB Sulawesi Selatan pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Fokus berlebihan menekan harga kontrak pemeliharaan tahunan sehingga ketersediaan turbin jatuh dan LCOE justru membengkak.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Studi Kasus Indonesia: PLTB Sidrap dan PLTB Tolo Jeneponto</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah dua proyek pembangkit listrik tenaga bayu skala utilitas pionir di Sulawesi Selatan untuk menghubungkan teori dengan kenyataan lapangan.</p>
+  <details>
+  <summary><h3>A. Profil teknis dan tata tapak PLTB Sidrap (75 MW)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan spesifikasi utama ladang angin utilitas pertama dan terbesar generasi awal di Indonesia.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu memverifikasi konsistensi luas sapuan, rating daya, dan spesifikasi turbin PLTB Sidrap.</p>
+  <h4>Poin bahasan</h4><p>Lokasi Kabupaten Sidenreng Rappang (Sulawesi Selatan), 30 unit turbin × 2,5 MW = 75 MW, menara baja 80 m, panjang bilah 57 m ($D = 114\ \text{m}$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Total luas sapuan 30 rotor PLTB Sidrap: $30 \times \frac{\pi}{4}(114)^2 = 306.212\ \text{m}^2$ ($\approx 30{,}6\ \text{hektar}$ sapuan udara).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kerapatan daya spesifik $p_s = P_r/A$ turbin Sidrap terhadap tren modern NREL 2024 ($192\ \text{W/m}^2$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: setiap turbin PLTB Sidrap ($2{,}5\ \text{MW}$, $D = 114\ \text{m}$, $A = 10.207\ \text{m}^2$) memiliki kerapatan daya spesifik $p_s = 244{,}9\ \text{W/m}^2$, sangat sesuai untuk profil angin kelas sedang perbukitan. Latihan: hitung kecepatan ujung bilah maksimum bila rotor berputar $13{,}5\ \text{rpm}$. (Sumber: [S-7] Kementerian ESDM RI, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Data operasional rahasia harian (SCADA) pengembang tidak dipublikasikan terbuka.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori geometri Bab 4D, aerodinamika Bab 6C, dan desain menara Bab 12B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira angka panjang bilah $57\ \text{m}$ sama dengan diameter rotor $D$, padahal itu adalah jari-jari rotor $R$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Profil teknis PLTB Tolo Jeneponto (72 MW) dan perbandingan arsitektur</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan strategi pemilihan unit berdaya lebih besar dengan jumlah turbin lebih sedikit pada proyek kedua di Sulawesi Selatan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu mengevaluasi implikasi memilih 20 turbin × 3,6 MW dibanding 30 turbin × 2,5 MW.</p>
+  <h4>Poin bahasan</h4><p>Lokasi Kabupaten Jeneponto (Sulawesi Selatan), 20 unit turbin × 3,6 MW = 72 MW, area proyek $\approx 60\ \text{hektar}$, efisiensi fondasi dan pengkabelan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kapasitas total PLTB Tolo Jeneponto: $20 \times 3{,}6\ \text{MW} = 72\ \text{MW}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jumlah titik fondasi, panjang jalan akses, serta biaya penarikan kabel pengumpul antara opsi banyak turbin kecil vs sedikit turbin besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan kapasitas total yang hampir sama (72 MW vs 75 MW), penggunaan turbin 3,6 MW memangkas jumlah fondasi dan menara hingga sepertiga (20 unit vs 30 unit), yang menekan biaya keseimbangan pembangkit (*Balance of Plant* / BoP). Latihan: sebutkan risiko peningkatan beban angkut komponen berat per unit. (Sumber: [S-7] Kementerian ESDM RI, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Detail klausul kontrak jual beli listrik (PPA) dan pembiayaan tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4><p>Menjadi contoh nyata dari hukum skala turbin modern Bab 4D.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan dua PLTB hanya berdasarkan kapasitas terpasang MW tanpa menimbang perbedaan luas sapuan rotor dan jumlah unit.</p>
+  </details>
+  <details>
+  <summary><h3>C. Karakteristik angin monsun Sulawesi Selatan dan pengaruh topografi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan dinamika angin musiman timur–barat yang membuat Sulawesi Selatan menjadi pionir PLTB nasional.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan hubungan profil angin musiman tropis dengan faktor kapasitas bulanan.</p>
+  <h4>Poin bahasan</h4><p>Pengaruh angin monsun tenggara (kering/kencang) vs barat laut, kanal angin selat/perbukitan, serta kepadatan udara tropis rendah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kenaikan suhu udara tropis ($28\text{–}32^\circ\text{C}$) menekan $\rho$ udara sekitar $5\text{–}10\%$ dibanding kondisi standar IEC $15^\circ\text{C}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rencanakan jadwal pemeliharaan tahunan pada periode transisi monsun saat kecepatan angin rata-rata sedang berada di titik terendah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: koreksi kepadatan udara tropis $\rho = 1{,}12\ \text{kg/m}^3$ terhadap $1{,}225\ \text{kg/m}^3$ menyebabkan turbin di Daerah II memproduksi sekitar $8{,}6\%$ daya lebih kecil pada kecepatan angin yang sama dibanding di suhu dingin Eropa. Latihan: sebutkan mengapa pengukuran angin pra-proyek wajib minimal satu tahun penuh. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan potensi angin seluruh provinsi Indonesia dirujuk ke peta angin ESDM dan Buku 35.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan koreksi kepadatan udara Bab 1C dan Bab 16C pada konteks iklim Indonesia.</p>
+  <h4>Kesalahan umum</h4><p>Memakai tabel kurva daya brosur pabrikan pada suhu $15^\circ\text{C}$ untuk memperkirakan produksi di perbukitan tropis panas.</p>
+  </details>
+  <details>
+  <summary><h3>D. Tantangan logistik pengangkutan komponen di medan berbukit Indonesia</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan realitas pengiriman bilah puluhan meter, bagian menara baja, dan crane berkapasitas besar di jalur darat non-tol.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu mengidentifikasi batas teknis pengangkutan yang membatasi ukuran turbin darat di suatu daerah.</p>
+  <h4>Poin bahasan</h4><p>Penguatan jembatan, pelebaran tikungan jalan desa, mobilisasi crane ratusan ton (*crawler crane*), dan penjadwalan konvoi malam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu bilah 57 m dengan truk pengangkut panjang memerlukan radius belok bebas dan ruang vertikal bebas kabel listrik udara.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan survei rute (*route survey*) dari pelabuhan bongkar muat terdekat sampai tapak sebelum menandatangani kontrak pembelian turbin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: perbedaan $10\ \text{m}$ panjang bilah (misal dari 57 m ke 67 m) bisa melipatgandakan kebutuhan modifikasi tikungan dan biaya logistik di daerah perbukitan. Latihan: sebutkan dua alternatif solusi bila jalan terlalu sempit bagi bilah monolitik. (Sumber: [S-7] Kementerian ESDM RI, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Teknik sipil perkerasan jalan raya bukan fokus buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan batas panjang bilah Bab 9F dan jenis menara Bab 12C.</p>
+  <h4>Kesalahan umum</h4><p>Merencanakan pembangunan PLTB menggunakan spesifikasi turbin lepas pantai terbesar tanpa memeriksa ketersediaan pelabuhan dan crane lokal.</p>
+  </details>
+  <details>
+  <summary><h3>E. Evaluasi produksi, integrasi grid Sulawesi, dan pelajaran teknis</h3></summary>
+  <p><strong>Catatan:</strong> Meninjau tantangan penyerapan listrik angin yang fluktuatif pada jaringan regional Sulawesi Selatan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan kebutuhan fleksibilitas pembangkit pendamping dan peramalan daya angin.</p>
+  <h4>Poin bahasan</h4><p>Keseimbangan beban siang–malam, peran PLTA dan pembangkit gas sebagai *load follower*, serta kemungkinan *curtailment* saat beban jaringan rendah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variabilitas angin dikelola pada tingkat jaringan melalui kombinasi cadangan cepat (*spinning reserve*) dan peramalan produksi harian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan rasio penetrasi energi angin terhadap beban puncak jaringan didukung studi stabilitas tegangan dan frekuensi PLN.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gabungan PLTB Sidrap (75 MW) dan PLTB Tolo (72 MW) menyumbang 147 MW kapasitas angin ke sistem interkoneksi Sulawesi Selatan; sinkronisasi dengan PLTA membantu meredam fluktuasi daya saat hembusan angin turun cepat. Latihan: jelaskan guna aturan *ramp-rate limit* di titik sambung. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas arsitektur pasar listrik atau regulasi tarif pemerintah secara hukum.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan konsep *grid code* dan peramalan daya Bab 16D–E dengan kasus nyata.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan seluruh produksi angin otomatis terserap 100% setiap jam tanpa menimbang kemampuan fleksibilitas sistem jaringan lokal.</p>
+  </details>
+  <details>
+  <summary><h3>F. Checklist kelayakan mekanis untuk pengembangan PLTB baru di Indonesia</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum daftar periksa rekayasa dari studi angin hingga uji komisioning bagi proyek PLTB baru.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menyusun urutan verifikasi teknis minimum sebelum keputusan investasi akhir (*FID*).</p>
+  <h4>Poin bahasan</h4><p>Validasi data *met mast* $\ge 1$ tahun, kelas IEC + suhu tropis, koreksi $\rho$, jarak *wake* $7D\times 3D$, akses logistik, uji IEC 61400-12-1, dan kajian AMDAL.</p>
+  <h4>Definisi &amp; notasi</h4><p>Urutan gerbang teknis: potensi angin $\to$ pemilihan kelas turbin $\to$ mikro-tata letak $\to$ P50/P90 $\to$ verifikasi logistik $\to$ komisioning.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan audit silang antara konsultan angin independen dan garansi kinerja pabrikan agar asumsi kepadatan udara dan *wake* selaras.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menetapkan target deviasi prediksi AEP P50 terhadap realisasi tahun pertama sebagai indikator akurasi studi angin dan kualitas pemasangan. Latihan: urutkan lima langkah teknis paling kritis bila sebuah kabupaten berpotensi angin $6{,}5\ \text{m/s}$ ingin mengkaji PLTB. (Sumber: [S-7] Kementerian ESDM RI, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Pengelolaan proyek konstruksi sipil dan pengadaan kontrak EPC berada di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4><p>Menjadi rangkuman praktis yang mengikat seluruh Bab 1 sampai Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Langsung membeli unit turbin berdasarkan klaim kecepatan angin peta satelit resolusi kasar tanpa memasang tiang ukur di lokasi.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 19: Turbin Lepas Pantai, Terapung, dan Inovasi Masa Depan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan perkembangan mutakhir teknologi turbin raksasa lepas pantai, platform terapung, dan desain aerodinamik generasi mendatang.</p>
+  <details>
+  <summary><h3>A. Keunggulan angin lepas pantai dan pergeseran ke rotor 15+ MW</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kualitas angin laut yang lebih kencang dan rendah turbulensi terhadap kendala biaya konstruksi kelautan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan alasan rotor lepas pantai telah melampaui diameter $220\text{–}250\ \text{m}$.</p>
+  <h4>Poin bahasan</h4><p>Kekasaran permukaan laut rendah ($z_0 \approx 0{,}0002\ \text{m}$), tidak adanya batas logistik truk jalan raya, dan lonjakan biaya fondasi/kapal instalasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada lepas pantai, *specific power* dijaga tinggi agar setiap tiang fondasi laut mahal mampu menampung kapasitas MW semaksimal mungkin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi penghematan jumlah tiang fondasi terhadap tuntutan kapal *jack-up* berkapasitas angkat ekstrem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laporan acuan NREL 2024 membandingkan LCOE proyek lepas pantai *fixed-bottom* ($\$117/\text{MWh}$) dan terapung ($\$181/\text{MWh}$) terhadap darat ($\$42/\text{MWh}$) — menunjukkan tantangan penurunan biaya instalasi laut. Latihan: sebutkan dua keuntungan kapal instalasi lebih sedikit berkat turbin 15 MW. (Sumber: [S-6] NREL, 2024).</p>
+  <h4>Batas Cakupan</h4><p>Desain struktural kapal instalasi dan sistem kabel bawah laut HVDC berada di bidang Teknik Perkapalan dan Kelistrikan.</p>
+  <h4>Keterkaitan</h4><p>Memperluas diskusi tren ukuran turbin Bab 4D dan fondasi Bab 12E.</p>
+  <h4>Kesalahan umum</h4><p>Mengira LCOE lepas pantai lebih murah dari darat semata-mata karena faktor kapasitas angin lautnya lebih tinggi.</p>
+  </details>
+  <details>
+  <summary><h3>B. Arsitektur turbin angin terapung (floating offshore wind)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan tiga konsep utama platform terapung untuk perairan dalam di atas 60 meter.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu membedakan kestabilan apung *spar-buoy*, *semi-submersible*, dan *tension-leg platform* (TLP).</p>
+  <h4>Poin bahasan</h4><p>Mekanisme penyeimbang: pemberat bawah (*ballast* — spar), bidang air lebar (*waterplane* — semi-sub), dan tarikan tali tambat (*mooring* — TLP).</p>
+  <h4>Definisi &amp; notasi</h4><p>Potensi angin laut dalam global sangat besar; Indonesia memiliki beberapa zona laut dalam di perairan timur namun biaya terapung masih tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sesuaikan pemilihan platform terhadap kedalaman laut, tinggi gelombang, serta kemampuan perakitan di pelabuhan lokal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: platform *semi-submersible* dapat dirakit lengkap bersama turbinnya di dermaga pelabuhan lalu ditarik kapal tunda ke tengah laut tanpa kapal crane raksasa mahal. Latihan: jelaskan efek gerakan *pitch* platform terapung terhadap aerodinamika rotor. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Persamaan hidrodinamika gelombang potensial (Morison/BEM kelautan) di luar lingkup buku ini.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman batas kedalaman fondasi Bab 12E.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan pengendali *pitch* darat biasa pada turbin terapung tanpa meredam ketidakstabilan osilasi *negative damping* gerak maju–mundur platform.</p>
+  </details>
+  <details>
+  <summary><h3>C. Aeroelastisitas bilah sangat panjang dan desain bend-twist coupling</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana bilah fleksibel masa depan dapat sengaja dirancang memuntir otomatis saat terkena hembusan angin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan prinsip *passive load alleviation* melalui kopling lentur–puntir (*bend-twist coupling*).</p>
+  <h4>Poin bahasan</h4><p>Susunan serat komposit miring (*off-axis fiber*), *swept blade*, pencegahan getaran *flutter*, dan pengurangan beban puncak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketika hembusan angin menekuk bilah ke belakang (*flapwise*), bilah otomatis memuntir ke arah *feather* sehingga sudut serang turun sendiri.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan margin kecepatan kritis *flutter* jauh di atas kecepatan putar *overspeed* turbin saat merancang bilah sangat ramping dan ringan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: *bend-twist coupling* pasif mampu menurunkan beban lentur ekstrem akar bilah $5\text{–}10\%$ tanpa menunggu respons aktuator listrik *pitch*. Latihan: sebutkan risiko aeroelastik bila pusat massa penampang berada terlalu jauh di belakang pusat geser. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Analisis kestabilan matriks nilai eigen *flutter* klasik berada di literatur aeroelastisitas lanjut.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan desain geometri Bab 9 dan struktur komposit Bab 10 ke inovasi mutakhir.</p>
+  <h4>Kesalahan umum</h4><p>Merancang bilah ekstra panjang hanya dengan mengecilkan berat tanpa memeriksa defleksi ujung ke menara dan risiko *flutter*.</p>
+  </details>
+  <details>
+  <summary><h3>D. Konsep alternatif: shrouded diffuser, airborne wind, dan multi-rotor</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi secara kritis berbagai inovasi non-konvensional dibanding dominasi HAWT 3 bilah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu membedakan klaim efisiensi pemasaran terhadap batas konservasi momentum dan biaya material nyata.</p>
+  <h4>Poin bahasan</h4><p>Rotor berselubung (*diffuser-augmented* / DAWT), sistem energi angin terbang (*airborne wind* layang-layang/drone), dan menara *multi-rotor*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Evaluasi jujur DAWT wajib membagi daya terhadap **luas keluar selubung terbesar**, bukan luas rotor kecil di dalamnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan setiap konsep alternatif berdasarkan total massa material per MW, keandalan 25 tahun, dan kemudahan perawatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: turbin berselubung mungkin menghasilkan daya $> 1{,}5$ kali lipat dari rotor telanjang seukuran, namun struktur selubung masif tersebut menanggung beban badai jauh lebih besar sehingga sering kalah ekonomis di skala utilitas. Latihan: sebutkan keunggulan potensial *airborne wind* dalam menghemat baja menara. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas prototipe komersial awal yang belum teruji standar IEC 61400-1.</p>
+  <h4>Keterkaitan</h4><p>Mengingatkan kembali batas fundamental hukum Betz Bab 3C.</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim sebuah turbin telah 'mematahkan hukum Betz' ketika sebenarnya hanya memperbesar tangkapan udara lewat selubung atau sayap bantu.</p>
+  </details>
+  <details>
+  <summary><h3>E. Arah masa depan: digital twin, LiDAR nacelle, dan kontrol cerdas</h3></summary>
+  <p><strong>Catatan:</strong> Menyoroti peran sensor angin depan dan kembaran digital dalam menurunkan biaya operasi serta memperpanjang umur turbin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menjelaskan bagaimana *feed-forward pitch control* berbasis LiDAR mengurangi beban kejut sebelum hembusan menyentuh rotor.</p>
+  <h4>Poin bahasan</h4><p>LiDAR pemindai angin $50\text{–}200\ \text{m}$ di depan rotor, model *digital twin* estimasi sisa umur lelah (*RUL*), serta perawatan prediktif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada angin $10\ \text{m/s}$, deteksi hembusan di jarak $100\ \text{m}$ memberi waktu reaksi pendahuluan (*lead time*) $10\ \text{detik}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Padukan data getaran bantalan dan estimasi sisa umur fatik aktual untuk menentukan keputusan *life extension* melampaui usia desain 20 tahun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kontrol *feed-forward* berbantuan LiDAR mampu memangkas variasi kecepatan putar dan beban fatik menara saat melewati hembusan angin mendadak tanpa mengorbankan tangkapan energi. Latihan: sebutkan dua manfaat utama *digital twin* bagi operator PLTB. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Pengembangan algoritma kecerdasan buatan pemroses data SCADA dibahas di bidang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Menutup aspek kendali Bab 11 dan keandalan Bab 14 dengan visi operasional modern.</p>
+  <h4>Kesalahan umum</h4><p>Mengira perpanjangan umur pakai turbin dari 20 ke 25 tahun cukup dilakukan dengan mengganti cat tanpa audit sisa umur lelah struktural.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 20: Sintesis Desain, Audit Perhitungan, dan Batas Model</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum daftar periksa verifikasi aerodinamika–energi–beban serta menegaskan batas cakupan Buku 29 terhadap buku lain di rumpunnya.</p>
+  <details>
+  <summary><h3>A. Daftar periksa audit satuan, dimensi, dan konsistensi SI</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah galat klasik dalam perhitungan angin seperti tertukar jari-jari vs diameter atau rpm vs rad/s.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menjalankan audit cepat sebelum melaporkan daya, torsi, dorong, maupun produksi energi tahunan.</p>
+  <h4>Poin bahasan</h4><p>Pengecekan $D$ vs $R$, $\omega$ (rad/s) vs $n$ (rpm), radian vs derajat di BEM, $\rho$ udara aktual vs standar, dan satuan MW vs kW.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor konversi wajib: $\omega = \frac{2\pi n}{60}$; $1\ \text{MW} = 10^3\ \text{kW} = 10^6\ \text{W}$; $1\ \text{GWh} = 10^3\ \text{MWh}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa orde kewajaran fisik tiap hasil akhir: apakah $C_P < 0{,}593$? Apakah $p_s$ di rentang $180\text{–}450\ \text{W/m}^2$? Apakah $CF$ di rentang $20\text{–}55\%$?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila perhitungan BEM menghasilkan $C_P = 0{,}72$, dipastikan ada kesalahan masukan sudut, faktor induksi, atau luas sapuan karena melanggar batas Betz ($0{,}5926$). Latihan: audit ekspresi daya $P = 0{,}5 \times 1{,}225 \times \pi \times 114^2 \times 10^3$ untuk turbin $D = 114\ \text{m}$. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan proses tinjauan desain independen untuk sertifikasi IEC.</p>
+  <h4>Keterkaitan</h4><p>Mengikat disiplin hitungan sejak Bab 1 hingga Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menerima keluaran angka spreadsheet atau skrip kode tanpa melakukan uji kewajaran batas fisika.</p>
+  </details>
+  <details>
+  <summary><h3>B. Matriks batas validitas seluruh model aerodinamika dan statistik</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum syarat gugur utama dari setiap persamaan dasar yang digunakan di seluruh buku ini.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menyebutkan minimal satu kondisi kegagalan dan model pengganti bagi setiap metode inti.</p>
+  <h4>Poin bahasan</h4><p>Batas hukum Betz (tak mampat, tanpa selubung), BEM klasik ($a \le 0{,}4$, *steady*), Weibull (satu rezim angin), Jensen (medan sederhana), dan $\cos^2\gamma$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pelanggaran asumsi inti menuntut peralihan ke koreksi teknik (Glauert, Prandtl, Himmelskamp) atau simulasi lanjut (CFD/aeroelastik).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis daftar asumsi di samping setiap rumus yang dipakai dalam laporan kelayakan teknis PLTB.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: saat faktor induksi aksial mencapai $a = 0{,}48$ di kecepatan angin rendah, persamaan momentum klasik gagal dan wajib beralih ke koreksi Spera/Glauert (Bab 7D). Latihan: sebutkan batas validitas hukum pangkat profil angin Bab 2A. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Batas Cakupan</h4><p>Kode simulasi penuh OpenFAST/HAWC2 hanya disebut sebagai rujukan lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan batasan yang tersebar dari Bab 2, 3, 6, 7, 14, dan 17.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan model *wake* Jensen sederhana pada perbukitan sangat curam lalu mengandalkan hasilnya tanpa kalibrasi CFD/pengukuran.</p>
+  </details>
+  <details>
+  <summary><h3>C. Ringkasan alur desain terpadu turbin angin dari tapak ke LCOE</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan peta jalan sembilan langkah yang menghubungkan data angin mentah hingga kelayakan biaya listrik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu merangkai seluruh bab buku menjadi satu alur kerja rekayasa yang utuh dan berurutan.</p>
+  <h4>Poin bahasan</h4><p>Alur: data angin & $\rho$ $\to$ profil $z_{\text{hub}}$ & $TI$ $\to$ kelas IEC $\to$ rotor $D, \lambda, P_r$ $\to$ BEM & airfoil $\to$ kurva daya $\to$ tata letak *wake* $\to$ AEP P50/P90 $\to$ LCOE.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap langkah hilir sangat peka terhadap galat kecil di langkah hulu (terutama data kecepatan angin rata-rata).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan peta alur ini sebagai kerangka laporan studi kelayakan pendahuluan maupun proyek akhir mahasiswa teknik mesin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: galat pengukuran angin $3\%$ di langkah 1 dapat menyebar menjadi galat energi $7\text{–}9\%$ di langkah 8 dan menggeser nilai keekonomian LCOE di langkah 9. Latihan: petakan nomor bab yang menangani tiap langkah dari alur tersebut. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyertakan manajemen konstruksi fisik di lapangan atau kontrak hukum EPC.</p>
+  <h4>Keterkaitan</h4><p>Berfungsi sebagai sintesis menyeluruh seluruh struktur Buku 29.</p>
+  <h4>Kesalahan umum</h4><p>Memilih spesifikasi turbin sebelum menyelesaikan analisis profil angin dan kepadatan udara lokasi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Posisi Buku 29 terhadap buku lain di rumpun dan bidang lain</h3></summary>
+  <p><strong>Catatan:</strong> Memperjelas batas cakupan agar tidak terjadi pengulangan materi dengan buku tetangga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu memetakan ke buku mana pembaca harus merujuk untuk topik termal, surya, hidro, penyimpanan, atau transisi energi.</p>
+  <h4>Poin bahasan</h4><p>Buku 01 (sifat fluida udara), Buku 09–10 (lapisan batas lanjut), Buku 28 (geothermal), Buku 30 (PLTS/surya), Buku 34 (penyimpanan energi), Buku 35 (bauran EBT & kebijakan).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemisahan tegas ini menjaga fokus Buku 29 tetap tajam pada aerodinamika bilah dan rekayasa pembangkit tenaga bayu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rujuk langsung definisi lintas buku alih-alih menulis ulang penurunan teori fluida dasar atau siklus termodinamika.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika pembaca ingin menghitung kapasitas baterai BESS untuk meredam intermitensi PLTB, rujuk Buku 34 (*Simpan untuk Nanti: Penyimpanan Energi Utilitas*). Latihan: sebutkan buku rujukan untuk analisis bauran tarif EBT nasional. (Sumber: [S-7] Kementerian ESDM RI, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perbandingan politis atau insentif pajak lintas negara.</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan `Batas Cakupan` tingkat buku pada halaman depan.</p>
+  <h4>Kesalahan umum</h4><p>Menyisipkan bab panjang teori perpindahan kalor atau siklus Rankine di dalam buku khusus turbin angin.</p>
+  </details>
+  <details>
+  <summary><h3>E. Format baku dokumentasi teknis dan lembar spesifikasi turbin</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan templat entri data turbin dan tapak yang dapat diaudit dan direproduksi pembaca lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menyusun tabel spesifikasi ringkas yang bebas dari ambiguitas satuan dan kondisi acuan.</p>
+  <h4>Poin bahasan</h4><p>Kolom wajib: kapasitas rating, diameter $D$, tinggi hub, kelas IEC, $U_{\text{cut-in/rated/cut-out}}$, basis kepadatan $\rho$, dan sumber/tanggal dokumen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap angka performa wajib menyatakan apakah berbasis daya bruto poros atau daya listrik neto terminal dan pada $\rho$ berapa.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa konsistensi antara angka pada teks laporan, tabel spesifikasi, serta tautan standar resmi yang dikutip.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: entri valid menulis 'Turbin 2,5 MW, $D = 114\ \text{m}$, $z_{\text{hub}} = 80\ \text{m}$, $\rho_0 = 1{,}225\ \text{kg/m}^3$, *specific power* $244{,}9\ \text{W/m}^2$ (referensi proyek: Kementerian ESDM RI, 2018)'. Latihan: susun entri serupa untuk turbin acuan darat NREL 2024. (Sumber: [S-5] IEC 61400-12-1:2022).</p>
+  <h4>Batas Cakupan</h4><p>Desain grafis brosur pemasaran dan tata letak cetak akhir di luar cakupan blueprint.</p>
+  <h4>Keterkaitan</h4><p>Mengacu kembali pada tujuh sumber primer terverifikasi pada Daftar Sumber Primer.</p>
+  <h4>Kesalahan umum</h4><p>Mengutip angka daya dan faktor kapasitas sebuah turbin tanpa mencantumkan basis kecepatan angin dan kepadatan udaranya.</p>
+  </details>
+  <details>
+  <summary><h3>F. Penutup: pertanyaan terbuka riset angin tropis dan agenda belajar lanjut</h3></summary>
+  <p><strong>Catatan:</strong> Menutup buku dengan merumuskan tantangan rekayasa terbuka bagi pengembangan PLTB di negara kepulauan tropis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mampu menyebutkan tiga topik riset lanjutan bernilai tinggi terkait angin tropis dan pulau terpencil.</p>
+  <h4>Poin bahasan</h4><p>Pemodelan lapisan batas khatulistiwa ber-Coriolis kecil, erosi tepi depan hujan tropis intens, integrasi mikro-grid pulau kecil, dan daur ulang bilah lokal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Potensi pengembangan PLTB tropis menuntut adaptasi kurva desain terhadap turbulensi perbukitan dan kelembapan/korosi pesisir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertanyaan terbuka ini sebagai inspirasi topik tugas akhir, tesis, maupun kajian riset terapan teknik mesin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kombinasi hujan monsun lebat dengan kecepatan ujung $80\ \text{m/s}$ mempercepat keausan LEP; kajian lapisan pelindung tahan UV dan hujan tropis menjadi topik eksperimen yang relevan di Indonesia. Latihan: rancang satu hipotesis riset skala laboratorium untuk uji *winglet* atau gerigi bilah kecil. (Sumber: [S-1] Manwell dkk., 2024).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyajikan hasil penelitian baru yang belum terpublikasi.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kembali konteks geografis Bab 1B ke prospek pengembangan energi terbarukan di Indonesia.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap seluruh kurva empiris dan standar pemeliharaan angin subtropis langsung berlaku sempurna di iklim kepulauan tropis.</p>
+  </details>
+</details>
+
+<h2>Daftar Sumber Primer &amp; Rujukan Utama</h2>
+<ul>
+  <li><strong>[S-1]</strong> Manwell, J. F., Branlard, E., McGowan, J. G., &amp; Ram, B. (2024). <em>Wind Energy Explained: On Land and Offshore</em> (3rd ed.). John Wiley &amp; Sons. ISBN-13: 978-1-119-36745-1. https://www.wiley.com/en-us/shop/general-energy/wind-energy-explained-on-land-and-offshore-3rd-edition-p-9781119367451</li>
+  <li><strong>[S-2]</strong> Burton, T. L., Jenkins, N., Bossanyi, E., Sharpe, D., &amp; Graham, M. (2021). <em>Wind Energy Handbook</em> (3rd ed.). John Wiley &amp; Sons. ISBN-13: 978-1-119-45109-9. https://www.wiley.com/en-us/shop/general-energy/wind-energy-handbook-3rd-edition-p-9781119451099</li>
+  <li><strong>[S-3]</strong> Hansen, M. O. L. (2015). <em>Aerodynamics of Wind Turbines</em> (3rd ed.). Routledge. ISBN-13: 978-1-138-77507-7. https://www.routledge.com/Aerodynamics-of-Wind-Turbines/Hansen/p/book/9781138775077</li>
+  <li><strong>[S-4]</strong> International Electrotechnical Commission (IEC). (2019). <em>IEC 61400-1:2019 — Wind energy generation systems — Part 1: Design requirements</em> (Edition 4.0). ISBN: 978-2-8322-6571-0. https://assets.vde-verlag.de/iec-normen/preview-pdf/info_iec61400-1%7Bed4.0.RLV%7Den.pdf</li>
+  <li><strong>[S-5]</strong> International Electrotechnical Commission (IEC). (2022). <em>IEC 61400-12-1:2022 — Wind energy generation systems — Part 12-1: Power performance measurements of electricity producing wind turbines</em> (Edition 3.0). https://webstore.iec.ch/en/publication/68499</li>
+  <li><strong>[S-6]</strong> National Renewable Energy Laboratory (NREL). (2024). <em>Cost of Wind Energy Review: 2024 Edition</em>. U.S. Department of Energy. https://docs.nlr.gov/docs/fy25osti/91775.pdf</li>
+  <li><strong>[S-7]</strong> Kementerian ESDM RI &amp; DJKN Kemenkeu RI. (2018–2021). Informasi Teknis PLTB Sidrap (30 × 2,5 MW = 75 MW, menara 80 m) dan PLTB Tolo Jeneponto (20 × 3,6 MW = 72 MW). https://www.esdm.go.id/id/media-center/arsip-berita/siap-beroperasi-pltb-sidrap-i-uji-coba-interkoneksi-ke-jaringan-pln</li>
+</ul>
