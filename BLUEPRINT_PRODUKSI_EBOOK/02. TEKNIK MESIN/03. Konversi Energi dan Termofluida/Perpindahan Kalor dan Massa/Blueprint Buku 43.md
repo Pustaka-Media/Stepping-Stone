@@ -7,3806 +7,3337 @@
 <details>
 <summary><h2>Bab 1: Fondasi Kehilangan Panas dan Peran Insulasi Industri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini memetakan posisi rekayasa insulasi dalam sistem utilitas termal industri, mekanisme kerugian energi pada pipa tanpa pelindung, serta prinsip penghematan energi, keselamatan personel, dan pengendalian suhu proses berdasarkan [S4] dan [S1].</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan tujuan insulasi, jalur perpindahan kalor, besaran dasar, dan cara membaca contoh kehilangan panas pada pipa telanjang. Bab ini juga menetapkan peran standar acuan serta batas pembahasan agar perhitungan awal tidak disalahartikan sebagai desain lengkap.</p>
 
-  <details>
-  <summary><h3>A. Tujuan utama insulasi termal pada pipa dan tangki industri</h3></summary>
+<details>
+<summary><h3>A. Tujuan utama insulasi termal pada pipa dan tangki industri</h3></summary>
 
-  <p><strong>Brief:</strong> Membedakan empat sasaran insulasi proses: efisiensi energi, keselamatan sentuh personel, stabilitas suhu fluida, dan pencegahan kondensasi. [S4]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 1.A mengenai tujuan utama insulasi termal pada pipa dan tangki industri, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks fondasi kehilangan panas dan peran insulasi industri [S4].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini membedakan empat sasaran insulasi proses yang dapat berlaku bersamaan, tetapi tidak selalu memiliki prioritas atau kriteria penerimaan yang sama. Pemilihan sistem perlu berangkat dari fungsi proses dan kondisi operasi, bukan sekadar dari keinginan menambahkan lapisan bahan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada tujuan utama insulasi termal pada pipa dan tangki industri [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Efisiensi energi: menekan pelepasan kalor dari peralatan panas dan kebutuhan energi untuk mempertahankan kondisi proses.</li>
+<li>Keselamatan sentuh personel: membatasi suhu permukaan yang dapat tersentuh hingga sasaran 60 °C.</li>
+<li>Stabilitas suhu: mengurangi perubahan suhu fluida selama perpindahan atau penahanan di pipa dan tangki.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Insulasi proses ialah susunan material dan lapisan pelindung yang memberikan hambatan terhadap perpindahan kalor pada peralatan proses. Keempat sasaran utamanya adalah efisiensi energi, keselamatan sentuh dengan sasaran 60 °C, stabilitas suhu fluida, dan pencegahan kondensasi. Sasaran anti-kondensasi berarti menjaga kondisi permukaan agar tidak memicu pengembunan dalam lingkungan yang relevan; sasaran ini bukan pengganti pemeriksaan kelembapan atau penghalang uap.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 1.A disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk tujuan utama insulasi termal pada pipa dan tangki industri.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tentukan lebih dahulu sasaran dominan, suhu operasi, suhu lingkungan, geometri, dan kondisi paparan. Untuk sasaran sentuh, bandingkan suhu permukaan hasil evaluasi dengan batas 60 °C. Untuk efisiensi dan stabilitas, kaji laju kehilangan kalor serta perubahan suhu yang diizinkan. Untuk anti-kondensasi, nilai keadaan udara dan suhu permukaan secara terpisah. Incropera 8e [S4] menjadi rujukan konsep perpindahan kalor, bukan spesifikasi material.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Membedakan empat sasaran insulasi proses: efisiensi energi, keselamatan sentuh personel, stabilitas suhu fluida, dan pencegahan kondensasi. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Bayangkan pipa air panas di koridor perawatan. Jika pekerja dapat menyentuh permukaannya, sasaran 60 °C perlu diperiksa selain pengurangan konsumsi energi. Latihan: sebutkan dua data lapangan yang diperlukan untuk menilai risiko kondensasi pada tangki dingin; jangan menyimpulkan hasil hanya dari suhu fluida.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 1.A berfokus khusus pada tujuan utama insulasi termal pada pipa dan tangki industri dan tidak mengulang rincian subbab berikutnya (&quot;Tiga mekanisme perpindahan kalor pada jaringan perpipaan panas&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Bahasan ini menetapkan tujuan, bukan ketebalan akhir, pemilihan produk, rancangan penyangga, atau prosedur keselamatan kerja. Persyaratan proyek dan evaluasi risiko tetap diperlukan sebelum penerapan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 1.A bertumpu pada Batas Cakupan di awal berkas dan menjadi landasan langsung bagi subbab berikutnya (&quot;Tiga mekanisme perpindahan kalor pada jaringan perpipaan panas&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Empat sasaran tersebut menjadi dasar untuk menafsirkan mekanisme kalor pada Subbab B dan besaran kehilangan panas pada Subbab C. Kebutuhan keselamatan juga dapat menuntut pemeriksaan permukaan tersendiri.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok tujuan utama insulasi termal pada pipa dan tangki industri meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap efisiensi energi sebagai satu-satunya alasan memasang insulasi mengabaikan keselamatan sentuh, kestabilan proses, dan kondensasi. Kesalahan lain ialah memperlakukan 60 °C sebagai suhu operasi fluida, padahal angka itu merupakan sasaran suhu sentuh permukaan dalam konteks ini.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Tiga mekanisme perpindahan kalor pada jaringan perpipaan panas</h3></summary>
+<details>
+<summary><h3>B. Tiga mekanisme perpindahan kalor pada jaringan perpipaan panas</h3></summary>
 
-  <p><strong>Brief:</strong> Menguraikan interaksi konduksi dinding pipa, konveksi permukaan ke udara ambien, dan radiasi termal menuju lingkungan. [S4]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 1.B mengenai tiga mekanisme perpindahan kalor pada jaringan perpipaan panas, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks fondasi kehilangan panas dan peran insulasi industri [S4].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menjelaskan bagaimana kalor dari fluida panas dapat melewati dinding pipa dan kemudian meninggalkan permukaan luar menuju lingkungan. Pemisahan jalur membantu pembaca memahami mengapa satu angka kehilangan panas dapat bergantung pada lebih dari satu proses fisik.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada tiga mekanisme perpindahan kalor pada jaringan perpipaan panas [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Konduksi memindahkan kalor melalui bahan dinding pipa dan lapisan yang menyentuhnya.</li>
+<li>Konveksi menukar kalor antara permukaan luar pipa dan udara ambien yang bergerak atau relatif diam.</li>
+<li>Radiasi memindahkan energi termal dari permukaan menuju lingkungan melalui pertukaran pancaran.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Konduksi adalah perpindahan kalor di dalam medium akibat perbedaan suhu. Konveksi merupakan pertukaran kalor antara permukaan dan fluida di sekitarnya, sedangkan radiasi termal berlangsung melalui pancaran elektromagnetik. Untuk permukaan luar, suhu permukaan dapat dinyatakan T<sub>s</sub> dan suhu ambien T<sub>a</sub>; koefisien konveksi h<sub>c</sub> dan emisivitas ε memengaruhi pertukaran ke lingkungan. Ketiganya adalah mekanisme berbeda, bukan nama untuk lapisan insulasi.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 1.B disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk tiga mekanisme perpindahan kalor pada jaringan perpipaan panas.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Telusuri jalur dari fluida ke dinding, lalu dari permukaan luar ke udara dan lingkungan radiasi. Pada permukaan luar, konveksi dapat ditulis q″<sub>c</sub> = h<sub>c</sub>(T<sub>s</sub> − T<sub>a</sub>). Radiasi bergantung pada emisivitas dan suhu absolut permukaan serta lingkungan; bentuk tepatnya harus menggunakan kelvin. Jangan menyamakan proses konveksi dengan radiasi hanya karena keduanya terjadi di luar pipa. Kerangka mekanisme ini sejalan dengan Incropera 8e [S4].</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menguraikan interaksi konduksi dinding pipa, konveksi permukaan ke udara ambien, dan radiasi termal menuju lingkungan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada pipa uap di ruang terbuka, kalor merambat melalui baja, lalu permukaan luarnya bertukar kalor dengan udara dan benda-benda di sekelilingnya. Latihan: susun urutan tiga mekanisme yang relevan dari fluida panas hingga lingkungan, kemudian jelaskan mekanisme mana yang bekerja di dalam dinding.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 1.B berfokus khusus pada tiga mekanisme perpindahan kalor pada jaringan perpipaan panas dan tidak mengulang rincian subbab berikutnya (&quot;Besaran dasar: fluks kalor, laju rugi kalor per meter, dan hambatan termal&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Uraian ini mengenalkan jalur fisik secara kualitatif dan tidak menentukan koefisien konveksi untuk semua kecepatan angin atau konfigurasi. Efek kontak, jembatan termal, serta kondisi radiasi kompleks memerlukan pemodelan yang sesuai.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 1.B bertumpu pada subbab sebelumnya (&quot;Tujuan utama insulasi termal pada pipa dan tangki industri&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Besaran dasar: fluks kalor, laju rugi kalor per meter, dan hambatan termal&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Pembedaan mekanisme ini diperlukan saat membaca contoh pipa telanjang pada Subbab D: nilai konveksi dan radiasi dihitung sebagai kontribusi terpisah. Besaran per satuan luas dan per satuan panjang yang digunakan akan diperkenalkan pada Subbab C.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok tiga mekanisme perpindahan kalor pada jaringan perpipaan panas meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Menjumlahkan koefisien atau laju kalor tanpa memastikan dasar luas dan batas sistem dapat menghasilkan angka yang tidak konsisten. Kekeliruan lain ialah menganggap kalor hanya berpindah melalui konveksi, padahal radiasi tetap dapat berkontribusi pada permukaan panas.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Besaran dasar: fluks kalor, laju rugi kalor per meter, dan hambatan termal</h3></summary>
+<details>
+<summary><h3>C. Besaran dasar: fluks kalor, laju rugi kalor per meter, dan hambatan termal</h3></summary>
 
-  <p><strong>Brief:</strong> Mendefinisikan q′ (W/m), q″ (W/m²), dan R′_th (m·K/W) untuk geometri silinder sepanjang 1 m. [S4]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 1.C mengenai besaran dasar: fluks kalor, laju rugi kalor per meter, dan hambatan termal, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks fondasi kehilangan panas dan peran insulasi industri [S4].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini membedakan tiga besaran yang sering muncul dalam analisis insulasi: laju kalor sepanjang pipa, fluks pada permukaan, dan hambatan termal untuk panjang acuan satu meter. Pemahaman satuan mencegah perbandingan angka yang sebenarnya memiliki basis berbeda.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada besaran dasar: fluks kalor, laju rugi kalor per meter, dan hambatan termal [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>q′ menyatakan laju rugi kalor per satuan panjang pipa, dengan satuan W/m.</li>
+<li>q″ menyatakan laju kalor per satuan luas permukaan, dengan satuan W/m².</li>
+<li>R′<sub>th</sub> menyatakan hambatan termal untuk geometri silinder sepanjang 1 m, dengan satuan m·K/W.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Notasi q′ digunakan untuk laju kalor per meter panjang pipa, sedangkan q″ merupakan fluks kalor pada bidang atau permukaan yang dinyatakan. Keduanya berhubungan melalui luas yang dipakai; untuk silinder, luas permukaan samping per panjang bergantung pada keliling dan diameter yang relevan. R′<sub>th</sub> adalah hambatan termal berbasis panjang satu meter, bukan hambatan tanpa basis geometri. Incropera 8e [S4] membahas fondasi konsep tersebut.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 1.C disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk besaran dasar: fluks kalor, laju rugi kalor per meter, dan hambatan termal.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk permukaan silinder berdiameter D sepanjang L, luas sampingnya A = πDL. Jika q′ diketahui, fluks yang terkait dengan permukaan tersebut dapat diperoleh dari q″ = q′L/A; untuk L = 1 m, A = πD. Dalam bentuk hambatan berbasis panjang, R′<sub>th</sub> = ΔT/q′, sehingga satuannya menjadi K/(W/m) atau m·K/W. Pastikan ΔT dan q′ mengacu pada batas sistem yang sama sebelum memakai hubungan ini.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Mendefinisikan q′ (W/m), q″ (W/m²), dan R′_th (m·K/W) untuk geometri silinder sepanjang 1 m. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Misalkan hasil hitung suatu pipa adalah q′ = 200 W/m dan diameter permukaan yang dipakai 0,10 m. Untuk satu meter panjang, luas sampingnya π × 0,10 m². Latihan: tentukan q″ dengan membagi q′ satu meter oleh luas tersebut, lalu periksa bahwa satuan akhirnya W/m².</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 1.C berfokus khusus pada besaran dasar: fluks kalor, laju rugi kalor per meter, dan hambatan termal dan tidak mengulang rincian subbab berikutnya (&quot;Profil kehilangan panas pada pipa baja telanjang DN100&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Definisi ini tidak menetapkan hambatan kontak, kondisi ujung pipa, atau perubahan sifat material terhadap suhu. Pada perhitungan rinci, lapisan silinder berturut-turut dan batas konveksi luar perlu diperlakukan dengan geometri serta kondisi masing-masing.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 1.C bertumpu pada subbab sebelumnya (&quot;Tiga mekanisme perpindahan kalor pada jaringan perpipaan panas&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Profil kehilangan panas pada pipa baja telanjang DN100&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>q′ memungkinkan perbandingan kehilangan panas antarpipa dengan panjang berbeda, sementara q″ membantu menilai pertukaran pada permukaan. R′<sub>th</sub> menghubungkan beda suhu dengan laju per panjang dan menjadi jembatan menuju analisis lapisan insulasi.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok besaran dasar: fluks kalor, laju rugi kalor per meter, dan hambatan termal meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Menyebut q′ sebagai fluks menghilangkan informasi bahwa nilainya berbasis panjang. Sebaliknya, memakai diameter dalam untuk luas permukaan luar akan mengubah q″ secara keliru. Periksa pula bahwa hambatan yang dilaporkan tidak tertukar dengan satuan K/W untuk objek sepanjang tertentu.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Profil kehilangan panas pada pipa baja telanjang DN100</h3></summary>
+<details>
+<summary><h3>D. Profil kehilangan panas pada pipa baja telanjang DN100</h3></summary>
 
-  <p><strong>Brief:</strong> Menghitung rugi konveksi murni 538,63 W/m dan rugi radiasi 549,28 W/m (ε = 0,80) pada pipa baja DN100 pada T_i = 180 °C dan T_a = 30 °C. [S4]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 1.D mengenai profil kehilangan panas pada pipa baja telanjang dn100, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks fondasi kehilangan panas dan peran insulasi industri [S4].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini memperlihatkan besarnya kehilangan kalor eksternal pada pipa baja tanpa insulasi melalui contoh dengan kondisi batas yang dinyatakan. Perhitungan memisahkan kontribusi konveksi dan radiasi agar peran masing-masing dapat dibaca sebelum keduanya dijumlahkan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada profil kehilangan panas pada pipa baja telanjang dn100 [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kasus menggunakan pipa baja DN100 dengan diameter luar OD = 114,3 mm.</li>
+<li>Suhu pipa T<sub>i</sub> = 180 °C dan suhu ambien T<sub>a</sub> = 30 °C.</li>
+<li>Dengan h<sub>c</sub> = 10 W/(m²·K) dan ε = 0,80, total rugi kalor adalah 1.087,91 W/m.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Dalam contoh ini, DN100 adalah ukuran nominal, sedangkan luas pelepasan eksternal dihitung memakai OD = 114,3 mm. T<sub>i</sub> menandai suhu pipa yang digunakan pada perhitungan, T<sub>a</sub> suhu ambien, h<sub>c</sub> koefisien konveksi, dan ε emisivitas permukaan. Angka yang dilaporkan merupakan laju kalor per meter, bukan fluks.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 1.D disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk profil kehilangan panas pada pipa baja telanjang dn100.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk konveksi, kalikan h<sub>c</sub> dengan luas luar per meter dan beda suhu: 10 × π × 0,1143 × (180 − 30) = 538,63 W/m. Untuk radiasi dengan ε = 0,80, hasil perhitungan adalah h<sub>rad</sub> = 10,20 W/(m²·K) dan q′<sub>rad</sub> = 549,28 W/m. Jumlah kedua kontribusi memberi q′<sub>total</sub> = 538,63 + 549,28 = 1.087,91 W/m. Contoh dasar ini mengikuti pendekatan kehilangan panas yang dipaparkan Incropera 8e [S4].</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menghitung rugi konveksi murni 538,63 W/m dan rugi radiasi 549,28 W/m (ε = 0,80) pada pipa baja DN100 pada T_i = 180 °C dan T_a = 30 °C. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk segmen sepanjang 12 m dengan kondisi seragam yang sama, estimasi langsung dari nilai per meter ialah 1.087,91 × 12 W. Latihan: hitung energi yang hilang selama satu jam dengan asumsi kondisi tetap, lalu tuliskan asumsi yang membuat perkalian waktu tersebut layak digunakan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 1.D berfokus khusus pada profil kehilangan panas pada pipa baja telanjang dn100 dan tidak mengulang rincian subbab berikutnya (&quot;Standar acuan industri dan batasan desain buku ini&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh ini tidak memasukkan konduksi internal dari fluida ke dinding, variasi suhu sepanjang pipa, penyangga, fitting, perubahan cuaca, maupun ketidakpastian koefisien. Karena itu, nilainya tidak boleh diperlakukan sebagai jaminan kinerja instalasi nyata.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 1.D bertumpu pada subbab sebelumnya (&quot;Besaran dasar: fluks kalor, laju rugi kalor per meter, dan hambatan termal&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Standar acuan industri dan batasan desain buku ini&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Angka q′ dari kasus telanjang memberi titik pembanding untuk mengevaluasi dampak insulasi. Pembaca dapat menggunakan definisi q′ dan q″ pada Subbab C serta membedakan kontribusi permukaan berdasarkan mekanisme di Subbab B.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok profil kehilangan panas pada pipa baja telanjang dn100 meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Memasukkan diameter nominal 100 mm sebagai diameter luar mengubah luas silinder dan merusak hasil. Kesalahan lain ialah mengabaikan kontribusi radiasi atau menjumlahkan hasil per luas dengan hasil per panjang tanpa konversi luas yang tepat.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Standar acuan industri dan batasan desain buku ini</h3></summary>
+<details>
+<summary><h3>E. Standar acuan industri dan batasan desain buku ini</h3></summary>
 
-  <p><strong>Brief:</strong> Memetakan fungsi ASTM C680-23 untuk estimasi laju kehilangan panas serta memisahkan bahasan dari insulasi bangunan dan perpipaan detail. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 1.E mengenai standar acuan industri dan batasan desain buku ini, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks fondasi kehilangan panas dan peran insulasi industri [S1].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menerangkan fungsi standar acuan dalam estimasi kehilangan panas dan menetapkan ruang lingkup buku. Acuan membantu menata metode, tetapi tidak dengan sendirinya menggantikan data proyek, keputusan rekayasa, atau pemeriksaan kesesuaian produk.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada standar acuan industri dan batasan desain buku ini [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>ASTM C680-23 [S1] berperan sebagai acuan untuk estimasi laju kehilangan panas dari sistem insulasi.</li>
+<li>ASTM C547-17 [S2] dan ASTM C533 [S3] disebut sebagai acuan terkait spesifikasi produk insulasi tertentu.</li>
+<li>Buku ini berfokus pada kehilangan panas dan insulasi industri, bukan insulasi bangunan atau desain detail perpipaan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Standar acuan adalah dokumen yang memberi kerangka metode atau persyaratan dalam batas ruang lingkupnya; penyebutan standar tidak berarti semua instalasi otomatis memenuhi seluruh ketentuannya. ASTM C680-23 [S1] digunakan di sini untuk memetakan fungsi estimasi laju kehilangan panas, sementara ASTM C547-17 [S2] dan ASTM C533 [S3] merupakan rujukan spesifikasi material. Rujukan konsep perpindahan kalor tetap memakai Incropera 8e [S4].</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 1.E disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk standar acuan industri dan batasan desain buku ini.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Sebelum mengestimasi kehilangan panas, tetapkan geometri, suhu operasi, suhu sekitar, kondisi permukaan, dan asumsi perpindahan kalor. Pilih metode yang ruang lingkupnya sesuai, dokumentasikan masukan, lalu nyatakan hasil beserta satuan dan batas penerapannya. Gunakan ASTM C680-23 [S1] sebagai acuan estimasi, bukan sebagai pengganti verifikasi edisi, klausul, atau persyaratan kontrak yang berlaku pada proyek.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Memetakan fungsi ASTM C680-23 untuk estimasi laju kehilangan panas serta memisahkan bahasan dari insulasi bangunan dan perpipaan detail. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk studi awal pipa panas di fasilitas proses, tim dapat menyusun data diameter luar, suhu, lingkungan, dan keadaan permukaan sebagai masukan estimasi. Latihan: tandai mana yang merupakan data lapangan dan mana yang merupakan asumsi, lalu jelaskan mengapa keduanya perlu dibedakan dalam laporan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 1.E berfokus khusus pada standar acuan industri dan batasan desain buku ini dan tidak mengulang rincian pembuka Bab 2. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Buku ini tidak membahas rancangan insulasi bangunan, detail fabrikasi dan routing perpipaan, perhitungan seluruh beban struktur, atau jaminan kepatuhan kode proyek. Penerapan standar perlu diperiksa terhadap teks resmi dan kebutuhan yurisdiksi maupun kontrak.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 1.E bertumpu pada subbab sebelumnya (&quot;Profil kehilangan panas pada pipa baja telanjang DN100&quot;) dan menjadi landasan langsung bagi pembuka Bab 2 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Pemisahan fungsi standar dan batas buku menjaga agar contoh bab sebelumnya dibaca sebagai fondasi perhitungan, bukan paket desain siap bangun. Bab lanjutan dapat mengembangkan estimasi tersebut dengan data material dan geometri yang lebih lengkap.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok standar acuan industri dan batasan desain buku ini meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Mengutip nomor standar tanpa menyatakan tujuan penggunaannya dapat membuat pembaca mengira dokumen itu mengatur seluruh aspek desain. Jangan pula menyamakan standar estimasi kehilangan panas dengan spesifikasi produk atau menganggap pendekatan buku ini mencakup desain detail perpipaan.</p>
 
-  </details>
+</details>
 
 </details>
 
 <details>
 <summary><h2>Bab 2: Konduksi Radial dan Jaringan Hambatan Termal Silinder</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menurunkan persamaan konduksi tunak satu dimensi pada dinding silinder berlapis untuk menghitung distribusi suhu dan laju rugi kalor per meter sesuai [S4] dan [S1].</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan perpindahan kalor radial pada pipa dan cara menyusun hambatan termal berlapis. Hasilnya digunakan untuk memperkirakan laju kehilangan kalor serta suhu permukaan insulasi.</p>
 
   <details>
   <summary><h3>A. Hukum Fourier dalam koordinat silinder satu dimensi tunak</h3></summary>
 
-  <p><strong>Brief:</strong> Menuliskan q_r = −k(2πrL) dT/dr dan syarat tunak tanpa pembangkitan kalor internal. [S4]</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 2.A mengenai hukum fourier dalam koordinat silinder satu dimensi tunak, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks konduksi radial dan jaringan hambatan termal silinder [S4].</p>
+  <p>Memahami bentuk hukum Fourier untuk perpindahan kalor radial melalui dinding silinder dan mengenali syarat yang diperlukan untuk menerapkannya pada pipa berinsulasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti konsep dan parameter kunci pada hukum fourier dalam koordinat silinder satu dimensi tunak [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
+    <li>Perpindahan kalor mengalir menembus luas permukaan silinder yang berubah terhadap jari-jari.</li>
+    <li>Kondisi tunak berarti suhu pada setiap lokasi tidak berubah terhadap waktu.</li>
+    <li>Model satu dimensi mengabaikan variasi suhu sepanjang pipa dan kelilingnya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+  <p>L adalah panjang segmen pipa, r jari-jari lokal, k konduktivitas termal, T suhu, dan q<sub>r</sub> laju kalor radial dalam watt. Luas perpindahan kalor pada jari-jari r ialah 2πrL. Untuk perhitungan per satuan panjang digunakan q′ = q<sub>r</sub>/L, dengan satuan W/m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 2.A disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk hukum fourier dalam koordinat silinder satu dimensi tunak.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+  <p>Hukum Fourier silinder 1D tunak dinyatakan sebagai q<sub>r</sub> = −k(2πrL) dT/dr. Tanda negatif menunjukkan bahwa kalor mengalir menuju suhu yang lebih rendah. Dalam keadaan tunak tanpa pembangkitan kalor internal, laju kalor yang melintasi setiap permukaan silinder koaksial tetap sama. Jika k konstan, persamaan dapat diintegralkan antara dua jari-jari untuk memperoleh beda suhu dan hambatan konduksi. Rumusan ini mengikuti pembahasan konduksi dalam koordinat silinder pada Incropera 8e [S4].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menuliskan q_r = −k(2πrL) dT/dr dan syarat tunak tanpa pembangkitan kalor internal. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+  <p>Pada pipa berinsulasi, tentukan arah aliran kalor jika suhu permukaan pipa lebih tinggi daripada suhu permukaan luar insulasi. Kemudian jelaskan mengapa luas aliran kalor membesar ke arah luar. Dalam analisis ideal, q′ tetap sepanjang lapisan, meskipun luas total pada radius yang berbeda tidak sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab 2.A berfokus khusus pada hukum fourier dalam koordinat silinder satu dimensi tunak dan tidak mengulang rincian subbab berikutnya (&quot;Hambatan konduksi lapisan tunggal dan multi-lapisan insulasi&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+  <p>Model ini tidak mencakup perubahan suhu aksial, jembatan termal penyangga, atau pembangkitan kalor di dalam bahan. Kondisi tunak juga tidak menggambarkan respons awal setelah pipa dinyalakan atau dimatikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 2.A bertumpu pada penutup Bab 1 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Hambatan konduksi lapisan tunggal dan multi-lapisan insulasi&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+  <p>Persamaan Fourier menjadi landasan penurunan hambatan lapisan pada Subbab B. Setelah hambatan tiap lapisan diketahui, jaringan pada Subbab D dapat digunakan untuk menghitung q′.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok hukum fourier dalam koordinat silinder satu dimensi tunak meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+  <p>Jangan mengganti luas silinder 2πrL dengan luas bidang datar yang tetap. Kesalahan lain ialah menghilangkan tanda negatif tanpa menyatakan konvensi arah, atau menerapkan model tunak saat suhu masih berubah terhadap waktu.</p>
 
   </details>
 
   <details>
   <summary><h3>B. Hambatan konduksi lapisan tunggal dan multi-lapisan insulasi</h3></summary>
 
-  <p><strong>Brief:</strong> Menurunkan R′_ins = ln(r₂/r₁)/(2πk) dan mengaplikasikannya pada DN100 (OD = 114,3 mm) dengan t = 50 mm dan k = 0,045 W/(m·K) sehingga R′_ins = 2,223 m·K/W. [S4]</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 2.B mengenai hambatan konduksi lapisan tunggal dan multi-lapisan insulasi, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks konduksi radial dan jaringan hambatan termal silinder [S4].</p>
+  <p>Menurunkan hambatan konduksi radial per satuan panjang dan menggunakannya untuk menilai insulasi mineral wool pada pipa DN100.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti konsep dan parameter kunci pada hambatan konduksi lapisan tunggal dan multi-lapisan insulasi [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
+    <li>Hambatan silinder bergantung pada rasio jari-jari, bukan hanya ketebalan lapisan.</li>
+    <li>Ketebalan insulasi menentukan radius luar melalui penjumlahan radius awal dan tebal lapisan.</li>
+    <li>Lapisan konsentris dengan konduktivitas berbeda dapat dianalisis sebagai hambatan seri.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+  <p>R′<sub>ins</sub> adalah hambatan insulasi per satuan panjang, dalam m·K/W; r₁ dan r₂ masing-masing jari-jari dalam dan luar lapisan; k adalah konduktivitas termal. DN100 pada contoh ini memiliki diameter luar pipa (OD) 114,3 mm, sehingga r₁ = 57,15 mm.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 2.B disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk hambatan konduksi lapisan tunggal dan multi-lapisan insulasi.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+  <p>Dengan mengintegralkan hukum Fourier dari r₁ ke r₂, diperoleh R′<sub>ins</sub> = ln(r₂/r₁)/(2πk). Untuk lapisan berurutan, hitung hambatan setiap lapisan memakai radius batasnya, lalu jumlahkan hambatan tersebut. Pada mineral wool dengan k = 0,045 W/(m·K) dan tebal t = 50 mm, r₂ = 57,15 + 50 = 107,15 mm. Substitusi memberikan R′<sub>ins</sub> = ln(107,15/57,15)/(2π × 0,045) = 2,223 m·K/W. Langkah ini sejalan dengan penanganan konduksi silinder dalam Incropera 8e [S4].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menurunkan R′_ins = ln(r₂/r₁)/(2πk) dan mengaplikasikannya pada DN100 (OD = 114,3 mm) dengan t = 50 mm dan k = 0,045 W/(m·K) sehingga R′_ins = 2,223 m·K/W. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+  <p>Untuk pekerjaan estimasi, catat OD pipa sebelum menentukan tebal insulasi; memakai diameter nominal sebagai diameter luar akan mengubah r₁ dan hasil logaritma. Latihan: susun ekspresi hambatan untuk dua lapisan konsentris, dengan batas antarlapisan r₂, tanpa menganggap kedua bahan memiliki k yang sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab 2.B berfokus khusus pada hambatan konduksi lapisan tunggal dan multi-lapisan insulasi dan tidak mengulang rincian subbab berikutnya (&quot;Pengaruh resistansi kontak termal dan dinding pipa baja&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+  <p>Nilai 2,223 m·K/W berlaku bagi geometri dan konduktivitas yang dinyatakan, serta menganggap k seragam dan tetap. Perubahan akibat kelembapan, pemadatan, atau variasi suhu bahan tidak dihitung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 2.B bertumpu pada subbab sebelumnya (&quot;Hukum Fourier dalam koordinat silinder satu dimensi tunak&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pengaruh resistansi kontak termal dan dinding pipa baja&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+  <p>Hambatan ini merupakan komponen dominan yang dibandingkan dengan hambatan dinding pipa pada Subbab C, kemudian dimasukkan ke rangkaian total pada Subbab D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok hambatan konduksi lapisan tunggal dan multi-lapisan insulasi meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+  <p>Hindari memasukkan diameter langsung ke rumus yang mensyaratkan jari-jari. Jangan pula menggunakan t sebagai r₂; radius luar adalah r₁ + t. Memakai rumus dinding datar tanpa memperhitungkan rasio radius juga menghasilkan model yang berbeda.</p>
 
   </details>
 
   <details>
   <summary><h3>C. Pengaruh resistansi kontak termal dan dinding pipa baja</h3></summary>
 
-  <p><strong>Brief:</strong> Membandingkan kecilnya hambatan konduksi pipa baja karbon terhadap hambatan lapisan insulasi mineral wool. [S4]</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 2.C mengenai pengaruh resistansi kontak termal dan dinding pipa baja, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks konduksi radial dan jaringan hambatan termal silinder [S4].</p>
+  <p>Menilai kontribusi dinding baja karbon dan kontak antarmuka terhadap hambatan keseluruhan, serta menghindari penyederhanaan yang mengabaikan sambungan bahan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti konsep dan parameter kunci pada pengaruh resistansi kontak termal dan dinding pipa baja [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
+    <li>Dinding pipa baja karbon memiliki hambatan konduksi radial yang perlu dibedakan dari hambatan insulasi.</li>
+    <li>Kontak nyata antarbahan dapat menambah penurunan suhu pada antarmuka.</li>
+    <li>Perbandingan orde hambatan membantu menentukan komponen yang paling berpengaruh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+  <p>R′<sub>pipe</sub> menyatakan hambatan dinding pipa per satuan panjang, sedangkan R′<sub>contact</sub> menyatakan hambatan termal antarmuka per satuan panjang dalam model jaringan. Kontak termal berkaitan dengan kondisi permukaan dan tekanan sambungan; ia bukan sifat konduktivitas bulk baja atau mineral wool.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 2.C disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pengaruh resistansi kontak termal dan dinding pipa baja.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+  <p>Untuk pipa baja karbon dari radius dalam r<sub>i</sub> ke radius luar r<sub>o</sub>, bentuk hambatan silindernya adalah ln(r<sub>o</sub>/r<sub>i</sub>)/(2πk<sub>pipe</sub>). Hambatan kontak, bila data tersedia, dimasukkan sebagai komponen terpisah pada antarmuka terkait. Dalam kasus DN100 dengan insulasi mineral wool 50 mm, hambatan dinding baja karbon jauh lebih kecil daripada R′<sub>ins</sub> = 2,223 m·K/W. Karena itu, kontribusi baja biasanya kecil terhadap jumlah total, tetapi tidak otomatis boleh dihapus tanpa memeriksa asumsi desain. Prinsip pemodelan lapisan ini mengacu pada Incropera 8e [S4].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Membandingkan kecilnya hambatan konduksi pipa baja karbon terhadap hambatan lapisan insulasi mineral wool. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+  <p>Ketika insulasi dipasang pada pipa baja, permukaan yang kotor, celah udara, atau sambungan longgar dapat menyebabkan kondisi kontak berbeda dari asumsi ideal. Pada latihan evaluasi, bandingkan besaran hambatan pipa dan insulasi yang diberikan, lalu nyatakan apakah pengabaian hambatan pipa memadai untuk ketelitian yang dibutuhkan. Jangan mengarang nilai hambatan kontak jika data tidak disediakan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab 2.C berfokus khusus pada pengaruh resistansi kontak termal dan dinding pipa baja dan tidak mengulang rincian subbab berikutnya (&quot;Penggabungan seri konduksi dan konveksi-radiasi permukaan luar&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+  <p>Tanpa dimensi dinding, konduktivitas baja, dan karakterisasi antarmuka, nilai numerik R′<sub>pipe</sub> maupun R′<sub>contact</sub> tidak dapat ditetapkan. Pembahasan ini bersifat perbandingan dan pemodelan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 2.C bertumpu pada subbab sebelumnya (&quot;Hambatan konduksi lapisan tunggal dan multi-lapisan insulasi&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Penggabungan seri konduksi dan konveksi-radiasi permukaan luar&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+  <p>Komponen pipa dan kontak melengkapi hambatan insulasi pada jaringan seri Subbab D. Pengaruhnya pada suhu antarmuka dapat dipahami bersama profil radial pada Subbab E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pengaruh resistansi kontak termal dan dinding pipa baja meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+  <p>Jangan menyamakan hambatan kontak dengan hambatan lapisan tipis berkonduktivitas tertentu tanpa dasar. Mengabaikan antarmuka yang tidak sempurna juga dapat membuat prediksi terlalu optimistis, terutama bila pemasangan lapangan buruk.</p>
 
   </details>
 
   <details>
   <summary><h3>D. Penggabungan seri konduksi dan konveksi-radiasi permukaan luar</h3></summary>
 
-  <p><strong>Brief:</strong> Menyusun rangkaian hambatan total R′_tot = R′_in + R′_pipe + R′_ins + R′_out serta menghitung kasus DN100 t = 50 mm (q′ = 63,25 W/m). [S4]</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 2.D mengenai penggabungan seri konduksi dan konveksi-radiasi permukaan luar, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks konduksi radial dan jaringan hambatan termal silinder [S4].</p>
+  <p>Menggabungkan hambatan dari fluida di dalam pipa hingga lingkungan luar agar laju kehilangan kalor per satuan panjang dapat dihitung secara konsisten.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti konsep dan parameter kunci pada penggabungan seri konduksi dan konveksi-radiasi permukaan luar [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
+    <li>Konduksi melalui fluida film, dinding, dan insulasi tersusun berurutan dalam jaringan termal.</li>
+    <li>Perpindahan pada permukaan luar dapat dimodelkan melalui hambatan konveksi-radiasi gabungan.</li>
+    <li>Selisih suhu penggerak dibagi hambatan total menghasilkan q′.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+  <p>R′<sub>in</sub> adalah hambatan sisi dalam, R′<sub>pipe</sub> hambatan dinding, R′<sub>ins</sub> hambatan insulasi, dan R′<sub>out</sub> hambatan permukaan luar per satuan panjang. R′<sub>conv</sub> pada kasus yang diberikan merujuk pada hambatan luar konveksi-radiasi gabungan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 2.D disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk penggabungan seri konduksi dan konveksi-radiasi permukaan luar.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+  <p>Untuk jalur seri, R′<sub>tot</sub> = R′<sub>in</sub> + R′<sub>pipe</sub> + R′<sub>ins</sub> + R′<sub>out</sub>. Kemudian q′ diperoleh dari beda suhu batas dibagi R′<sub>tot</sub>. Pada kasus DN100 dengan tebal insulasi 50 mm, data rangkaian memberikan R′<sub>conv</sub> = 0,149 dan q′ = 63,25 W/m [S1][S4]. Nilai hambatan konveksi-radiasi ini tidak boleh disamakan dengan R′<sub>ins</sub> sebesar 2,223 m·K/W; keduanya mewakili mekanisme dan lokasi berbeda. Rangkaian ini mengikuti pendekatan hambatan termal pada Incropera 8e [S4], dengan hasil kasus yang dirujuk dalam ASTM C680-23 [S1].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menyusun rangkaian hambatan total R′_tot = R′_in + R′_pipe + R′_ins + R′_out serta menghitung kasus DN100 t = 50 mm (q′ = 63,25 W/m). Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+  <p>Untuk laporan kehilangan panas segmen pipa, kalikan q′ dengan panjang segmen hanya setelah q′ dihitung. Pada contoh yang ditetapkan, pipa DN100 berinsulasi 50 mm menghasilkan 63,25 W per meter; segmen sepanjang 10 m dengan kondisi seragam akan mewakili 632,5 W. Nilai ini bukan laju per luas permukaan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab 2.D berfokus khusus pada penggabungan seri konduksi dan konveksi-radiasi permukaan luar dan tidak mengulang rincian subbab berikutnya (&quot;Profil suhu radial dan estimasi suhu permukaan luar jaket&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+  <p>Perhitungan tersebut mengandaikan kondisi tunak dan parameter batas yang konsisten. Nilai hambatan luar dapat berubah bila kecepatan udara, emisivitas jaket, atau kondisi lingkungan berubah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 2.D bertumpu pada subbab sebelumnya (&quot;Pengaruh resistansi kontak termal dan dinding pipa baja&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Profil suhu radial dan estimasi suhu permukaan luar jaket&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+  <p>Hasil q′ menjadi masukan untuk menentukan penurunan suhu pada tiap lapisan dan suhu permukaan jaket, sebagaimana dibahas pada Subbab E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok penggabungan seri konduksi dan konveksi-radiasi permukaan luar meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+  <p>Jangan menjumlahkan koefisien perpindahan panas seperti hambatan; yang dijumlahkan dalam rangkaian seri adalah R′. Pastikan juga satuan konsisten dan jangan mencampur nilai per meter dengan nilai untuk panjang pipa tertentu.</p>
 
   </details>
 
   <details>
   <summary><h3>E. Profil suhu radial dan estimasi suhu permukaan luar jaket</h3></summary>
 
-  <p><strong>Brief:</strong> Menghitung suhu permukaan luar T_s = T_a + q′·R′_conv sehingga diperoleh T_s = 39,4 °C pada tebal 50 mm. [S1]</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 2.E mengenai profil suhu radial dan estimasi suhu permukaan luar jaket, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks konduksi radial dan jaringan hambatan termal silinder [S1].</p>
+  <p>Menghubungkan laju kalor dengan perubahan suhu dari sisi dalam menuju permukaan jaket dan mengestimasi suhu permukaan luar insulasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti konsep dan parameter kunci pada profil suhu radial dan estimasi suhu permukaan luar jaket [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
+    <li>Profil suhu radial pada setiap lapisan mengikuti hambatan lokal bahan.</li>
+    <li>Suhu berubah melintasi lapisan dan dapat mengalami lompatan pada antarmuka berkontak terbatas.</li>
+    <li>Suhu permukaan luar ditentukan oleh kondisi udara sekitar dan hambatan luar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+  <p>T<sub>s</sub> adalah suhu permukaan luar jaket, T<sub>a</sub> suhu udara sekitar, q′ laju kehilangan kalor per satuan panjang, dan R′<sub>conv</sub> hambatan luar yang dipakai dalam hubungan permukaan-ke-udara. Nilai permukaan yang dihitung merupakan hasil model, bukan pengukuran langsung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 2.E disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk profil suhu radial dan estimasi suhu permukaan luar jaket.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+  <p>Untuk permukaan luar, gunakan T<sub>s</sub> = T<sub>a</sub> + q′·R′<sub>conv</sub> ketika q′ didefinisikan positif dari pipa menuju lingkungan. Dengan kasus DN100 berinsulasi 50 mm, q′ = 63,25 W/m dan R′<sub>conv</sub> = 0,149 m·K/W, perhitungan yang dirujuk menghasilkan T<sub>s</sub> = 39,4 °C [S1][S4]. Tanda tambah sesuai dengan kenaikan suhu permukaan di atas suhu udara dalam arah aliran kalor tersebut. Profil pada lapisan lain dapat diperoleh dengan mengurangkan q′ dikalikan hambatan kumulatif dari suhu sisi yang diketahui. Metode estimasi permukaan ini terkait dengan ASTM C680-23 [S1]; dasar konduksi radialnya dijelaskan dalam Incropera 8e [S4].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menghitung suhu permukaan luar T_s = T_a + q′·R′_conv sehingga diperoleh T_s = 39,4 °C pada tebal 50 mm. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+  <p>Untuk inspeksi jaket pipa di lapangan, bandingkan suhu yang dihitung dengan pembacaan termometer permukaan setelah kondisi operasi stabil. Catat suhu udara dan kondisi aliran udara; tanpa informasi tersebut, hasil ukur tidak dapat dibandingkan langsung dengan estimasi model. Latihan: tandai suhu pada batas pipa, baja, insulasi, dan jaket secara berurutan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab 2.E berfokus khusus pada profil suhu radial dan estimasi suhu permukaan luar jaket dan tidak mengulang rincian pembuka Bab 3. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+  <p>Estimasi 39,4 °C hanya berlaku untuk kondisi kasus yang dirujuk. Model tidak otomatis mewakili paparan matahari, hujan, angin berubah-ubah, atau ketidakseragaman ketebalan insulasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 2.E bertumpu pada subbab sebelumnya (&quot;Penggabungan seri konduksi dan konveksi-radiasi permukaan luar&quot;) dan menjadi landasan langsung bagi pembuka Bab 3 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+  <p>Subbab ini menerjemahkan hasil jaringan hambatan Subbab D menjadi suhu yang dapat digunakan dalam penilaian keselamatan kontak atau pemeriksaan performa insulasi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok profil suhu radial dan estimasi suhu permukaan luar jaket meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+  <p>Kesalahan yang sering terjadi ialah menggunakan suhu udara sebagai suhu permukaan, atau memberi tanda negatif pada suku q′R′<sub>conv</sub> tanpa menyesuaikan konvensi arah. Jangan pula menyamakan suhu jaket dengan suhu permukaan baja di bawah insulasi.</p>
 
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 3: Konveksi Permukaan, Radiasi, dan Pengaruh Angin</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menganalisis koefisien perpindahan kalor permukaan luar (h_o) akibat konveksi alami, konveksi paksa angin luar ruang, dan radiasi permukaan sebagaimana dirumuskan dalam [S4] dan [S1].</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan pertukaran panas antara permukaan pipa dan lingkungan melalui konveksi serta radiasi. Pemahaman atas koefisien permukaan membantu memperkirakan kehilangan panas dan suhu permukaan dalam berbagai kondisi pemasangan.</p>
 
-  <details>
-  <summary><h3>A. Konveksi alami di sekitar silinder horizontal dalam ruang</h3></summary>
+<details>
+<summary><h3>A. Konveksi alami di sekitar silinder horizontal dalam ruang</h3></summary>
 
-  <p><strong>Brief:</strong> Menentukan rezim aliran laminar dan turbulen di sekitar selubung pipa menggunakan bilangan Grashof dan Rayleigh. [S4]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 3.A mengenai konveksi alami di sekitar silinder horizontal dalam ruang, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks konveksi permukaan, radiasi, dan pengaruh angin [S4].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini membahas cara menilai rezim aliran alami di sekitar selubung pipa horizontal dalam ruang. Bilangan Grashof dan Rayleigh digunakan untuk menghubungkan gaya apung, sifat udara, dan karakter perpindahan panas.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada konveksi alami di sekitar silinder horizontal dalam ruang [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Perbedaan gaya apung dan gaya viskos di lapisan batas udara.</li>
+<li>Penggunaan Gr dan Ra untuk mengenali perilaku aliran.</li>
+<li>Peran Nu dalam menentukan koefisien konveksi alami.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Grashof, Gr = gβ|T_s−T_∞|D³/ν², menyatakan perbandingan pengaruh gaya apung terhadap efek viskos. Rayleigh, Ra = GrPr, memasukkan bilangan Prandtl, Pr = ν/α. Di sini g adalah percepatan gravitasi, β koefisien muai volumetrik udara, D diameter luar, ν difusivitas momentum, α difusivitas termal, T_s suhu permukaan, dan T_∞ suhu udara jauh dari pipa. Bilangan Nusselt, Nu = h_cD/k, menghubungkan konveksi dengan konduksi pada udara.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 3.A disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk konveksi alami di sekitar silinder horizontal dalam ruang.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tentukan sifat udara pada suhu film, hitung Gr dan Ra, lalu pilih korelasi Nu yang sesuai untuk silinder horizontal dan rentang Ra-nya. Aliran laminar atau turbulen tidak ditetapkan hanya dari nama geometri; rezim perlu dinilai menggunakan rentang keberlakuan korelasi dan kondisi permukaan. Setelah memperoleh Nu, hitung h_c = Nuk/D. Pendekatan korelasi untuk silinder horizontal dibahas dalam Incropera 8e [S4].</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menentukan rezim aliran laminar dan turbulen di sekitar selubung pipa menggunakan bilangan Grashof dan Rayleigh. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk pipa dalam ruang yang diam, catat D, T_s, dan T_∞, kemudian tentukan sifat udara pada suhu film. Latihan: hitung Ra dan Nu untuk dua diameter berbeda, lalu jelaskan mengapa perubahan diameter mengubah skala konveksi.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 3.A berfokus khusus pada konveksi alami di sekitar silinder horizontal dalam ruang dan tidak mengulang rincian subbab berikutnya (&quot;Konveksi paksa akibat kecepatan angin luar ruang&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Analisis ini mengandaikan udara sekitar relatif tenang serta pipa terpisah cukup jauh dari dinding agar gangguan geometri tidak mendominasi.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 3.A bertumpu pada penutup Bab 2 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Konveksi paksa akibat kecepatan angin luar ruang&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Nilai h_c dari subbab ini menjadi masukan konveksi pada pembentukan koefisien permukaan efektif di subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok konveksi alami di sekitar silinder horizontal dalam ruang meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah memakai sifat udara pada suhu lingkungan saja, bukan suhu film, atau menggunakan korelasi pelat datar untuk silinder tanpa memeriksa geometri dan rentang berlakunya.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Konveksi paksa akibat kecepatan angin luar ruang</h3></summary>
+<details>
+<summary><h3>B. Konveksi paksa akibat kecepatan angin luar ruang</h3></summary>
 
-  <p><strong>Brief:</strong> Menilai kenaikan h_o saat instalasi pipa berada di rak pipa terbuka dan dampaknya terhadap suhu permukaan. [S4]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 3.B mengenai konveksi paksa akibat kecepatan angin luar ruang, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks konveksi permukaan, radiasi, dan pengaruh angin [S4].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menilai bagaimana gerak udara luar ruang memengaruhi konveksi dari pipa, khususnya pada rak pipa terbuka. Fokusnya ialah perubahan koefisien konveksi dan konsekuensi termalnya, bukan penentuan kondisi cuaca secara rinci.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada konveksi paksa akibat kecepatan angin luar ruang [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pengaruh kecepatan angin terhadap lapisan batas di permukaan pipa.</li>
+<li>Pemilihan korelasi konveksi paksa berdasarkan geometri dan aliran.</li>
+<li>Dampak kenaikan h_c terhadap suhu permukaan pada kondisi operasi.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Bilangan Reynolds udara, Re_D = ρVD/μ, membandingkan efek inersia dengan viskositas untuk aliran melintasi silinder. V adalah kecepatan udara relatif terhadap pipa, ρ massa jenis udara, dan μ viskositas dinamis. Bilangan Nusselt, Nu_D = h_cD/k, mengubah hasil korelasi menjadi koefisien konveksi paksa h_c. Kecepatan angin yang relevan ialah komponen aliran relatif di lokasi pipa, bukan otomatis angka dari stasiun cuaca yang jauh.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 3.B disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk konveksi paksa akibat kecepatan angin luar ruang.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Catat diameter luar, suhu udara, dan kecepatan angin setempat; tentukan sifat udara pada suhu film; lalu hitung Re_D. Gunakan korelasi silinder dalam aliran silang yang sesuai dengan rentang Reynolds dan kondisi permukaan untuk memperoleh Nu_D dan h_c. Ketika angin menguat, h_c umumnya meningkat. Untuk pipa bersuhu lebih tinggi daripada udara, peningkatan konveksi memperbesar pelepasan panas dan cenderung menurunkan suhu permukaan pada beban panas yang tetap. Metode evaluasi konveksi luar ruang dirujuk pada Incropera 8e [S4].</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menilai kenaikan h_o saat instalasi pipa berada di rak pipa terbuka dan dampaknya terhadap suhu permukaan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada rak pipa terbuka, bandingkan kondisi udara relatif tenang dengan kondisi berangin menggunakan dua nilai V yang terukur di sekitar pipa. Latihan: hitung Re_D dan h_c untuk setiap kondisi, kemudian uraikan arah perubahan suhu permukaan tanpa menganggap semua pipa menerima angin seragam.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 3.B berfokus khusus pada konveksi paksa akibat kecepatan angin luar ruang dan tidak mengulang rincian subbab berikutnya (&quot;Radiasi termal dari permukaan pipa telanjang dan berjaket&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh ini tidak menghitung turbulensi lokal akibat bangunan, efek bayangan antarpipa, atau perubahan arah angin terhadap waktu.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 3.B bertumpu pada subbab sebelumnya (&quot;Konveksi alami di sekitar silinder horizontal dalam ruang&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Radiasi termal dari permukaan pipa telanjang dan berjaket&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Koefisien konveksi yang diperoleh di sini dapat dipadukan dengan kontribusi radiasi pada subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok konveksi paksa akibat kecepatan angin luar ruang meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Hindari menyamakan kecepatan angin meteorologis dengan kecepatan aliran tepat di permukaan pipa, terutama jika rak, struktur baja, atau pipa lain menghalangi aliran.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Radiasi termal dari permukaan pipa telanjang dan berjaket</h3></summary>
+<details>
+<summary><h3>C. Radiasi termal dari permukaan pipa telanjang dan berjaket</h3></summary>
 
-  <p><strong>Brief:</strong> Menghitung koefisien radiasi linear h_rad untuk baja teroksidasi (ε = 0,80; h_rad = 10,20 W/(m²·K)) dibandingkan aluminium mengkilap (ε = 0,10; h_rad = 0,66 W/(m²·K)). [S4]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 3.C mengenai radiasi termal dari permukaan pipa telanjang dan berjaket, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks konveksi permukaan, radiasi, dan pengaruh angin [S4].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menjelaskan peran emisivitas permukaan dalam pertukaran radiasi termal dan memperlihatkan perbedaan koefisien radiasi linear untuk dua kondisi permukaan. Nilai yang dibandingkan menggambarkan bahwa tampilan logam saja tidak cukup untuk memperkirakan kontribusi radiasi.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada radiasi termal dari permukaan pipa telanjang dan berjaket [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Perbedaan emisivitas permukaan teroksidasi dan aluminium mengkilap.</li>
+<li>Arti koefisien radiasi linear h_rad dalam neraca panas permukaan.</li>
+<li>Pengaruh kondisi permukaan terhadap gabungan konveksi dan radiasi.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Emisivitas ε menyatakan kemampuan permukaan memancarkan radiasi dibandingkan benda hitam pada suhu yang sama. Untuk pendekatan linear, h_rad dapat ditulis sebagai εσ(T_s+T_sur)(T_s²+T_sur²), dengan suhu dalam kelvin, σ konstanta Stefan–Boltzmann, dan T_sur suhu lingkungan radiasi. T_s dan T_sur harus dinyatakan pada skala suhu absolut dalam rumus ini.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 3.C disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk radiasi termal dari permukaan pipa telanjang dan berjaket.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tentukan emisivitas sesuai keadaan nyata permukaan, suhu permukaan, dan suhu lingkungan radiasi. Hitung h_rad menggunakan suhu absolut, lalu gunakan dalam neraca panas bersama konveksi. Untuk baja teroksidasi dengan ε=0,80, h_rad=10,20 W/(m²·K); untuk aluminium baru dengan ε=0,10 dan T_s=39,4 °C, h_rad=0,66 W/(m²·K). Perbandingan ini menunjukkan pengaruh kuat emisivitas pada pertukaran radiasi; rujukan perpindahan panasnya ialah Incropera 8e [S4].</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menghitung koefisien radiasi linear h_rad untuk baja teroksidasi (ε = 0,80; h_rad = 10,20 W/(m²·K)) dibandingkan aluminium mengkilap (ε = 0,10; h_rad = 0,66 W/(m²·K)). Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam inspeksi lapangan, pipa baja teroksidasi dan permukaan aluminium baru dapat dibandingkan dengan memperhatikan lapisan oksida, kebersihan, serta suhu. Latihan: gunakan kedua nilai h_rad tersebut untuk menjelaskan permukaan mana yang memiliki kontribusi radiasi lebih besar, tanpa mengubah nilai rujukan yang diberikan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 3.C berfokus khusus pada radiasi termal dari permukaan pipa telanjang dan berjaket dan tidak mengulang rincian subbab berikutnya (&quot;Penggabungan koefisien permukaan efektif dalam praktik&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Perbandingan tidak menganggap semua permukaan berjaket memiliki emisivitas aluminium baru; bahan jaket dan kondisi permukaannya perlu diperiksa.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 3.C bertumpu pada subbab sebelumnya (&quot;Konveksi paksa akibat kecepatan angin luar ruang&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Penggabungan koefisien permukaan efektif dalam praktik&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Nilai h_rad menjadi bagian dari koefisien permukaan efektif yang dibahas pada subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok radiasi termal dari permukaan pipa telanjang dan berjaket meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan memasukkan suhu dalam derajat Celsius ke persamaan radiasi linear yang memakai suhu absolut, atau menganggap emisivitas tetap sama setelah permukaan teroksidasi, kotor, maupun berubah lapisan.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Penggabungan koefisien permukaan efektif dalam praktik</h3></summary>
+<details>
+<summary><h3>D. Penggabungan koefisien permukaan efektif dalam praktik</h3></summary>
 
-  <p><strong>Brief:</strong> Menerapkan h_o = h_c + h_rad pada iterasi perhitungan ASTM C680-23 hingga suhu permukaan konvergen. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 3.D mengenai penggabungan koefisien permukaan efektif dalam praktik, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks konveksi permukaan, radiasi, dan pengaruh angin [S1].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menerapkan penggabungan perpindahan panas konveksi dan radiasi pada sisi luar pipa. Perhitungan iteratif diperlukan karena suhu permukaan, sifat udara, serta koefisien radiasi dapat saling bergantung.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada penggabungan koefisien permukaan efektif dalam praktik [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Makna koefisien permukaan efektif untuk neraca panas.</li>
+<li>Urutan pembaruan suhu dan koefisien dalam iterasi.</li>
+<li>Kriteria praktis untuk menyatakan suhu permukaan telah konvergen.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Koefisien permukaan efektif ditulis h_o=h_c+h_rad, dengan h_c mewakili konveksi dan h_rad mewakili radiasi yang telah dilinearkan. Suhu permukaan hasil iterasi dinyatakan T_s; perubahan suhu antarlangkah dapat ditulis ΔT_s. Besaran h_o merangkum dua jalur pertukaran panas yang bekerja dari permukaan menuju lingkungan, bukan koefisien konduksi bahan pipa atau insulasi.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 3.D disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk penggabungan koefisien permukaan efektif dalam praktik.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Mulai dengan perkiraan T_s, lalu evaluasi sifat fluida pada suhu yang sesuai dan hitung h_c menurut kondisi aliran. Hitung h_rad dari emisivitas serta suhu permukaan dan lingkungan radiasi. Jumlahkan keduanya sebagai h_o=h_c+h_rad, kemudian selesaikan neraca panas untuk memperoleh T_s baru. Ulangi pembaruan sampai perubahan suhu antarlangkah memenuhi toleransi perhitungan yang ditetapkan. Alur iterasi perhitungan kehilangan panas dan suhu permukaan mengikuti ASTM C680-23 [S1].</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menerapkan h_o = h_c + h_rad pada iterasi perhitungan ASTM C680-23 hingga suhu permukaan konvergen. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk pipa berinsulasi yang beroperasi pada suhu tetap, buat tabel kolom T_s perkiraan, h_c, h_rad, h_o, dan T_s hasil. Latihan: lakukan iterasi berikutnya memakai suhu hasil sebelumnya dan tandai titik ketika nilai suhu tidak lagi berubah secara berarti.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 3.D berfokus khusus pada penggabungan koefisien permukaan efektif dalam praktik dan tidak mengulang rincian subbab berikutnya (&quot;Sensitivitas laju kehilangan panas terhadap nilai h_o&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Prosedur ringkas ini tidak menggantikan pemilihan kondisi desain, toleransi, atau ketentuan rinci yang terdapat dalam standar.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 3.D bertumpu pada subbab sebelumnya (&quot;Radiasi termal dari permukaan pipa telanjang dan berjaket&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Sensitivitas laju kehilangan panas terhadap nilai h_o&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Nilai h_o yang konvergen menjadi masukan untuk menilai laju kehilangan panas dan sensitivitasnya.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok penggabungan koefisien permukaan efektif dalam praktik meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan penting ialah menghitung h_rad sekali dengan suhu awal, kemudian membiarkannya tetap meskipun suhu permukaan hasil neraca panas telah berubah.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Sensitivitas laju kehilangan panas terhadap nilai h_o</h3></summary>
+<details>
+<summary><h3>E. Sensitivitas laju kehilangan panas terhadap nilai h_o</h3></summary>
 
-  <p><strong>Brief:</strong> Menunjukkan mengapa pipa berinsulasi tebal kurang sensitif terhadap angin dibandingkan pipa telanjang atau insulasi tipis. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 3.E mengenai sensitivitas laju kehilangan panas terhadap nilai h_o, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks konveksi permukaan, radiasi, dan pengaruh angin [S1].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menunjukkan mengapa perubahan kondisi angin tidak selalu memberi perubahan yang sama pada laju kehilangan panas untuk setiap pipa. Ketebalan insulasi menentukan seberapa besar hambatan luar berpengaruh dibandingkan hambatan keseluruhan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada sensitivitas laju kehilangan panas terhadap nilai h_o [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Peran h_o sebagai hambatan perpindahan panas pada batas luar.</li>
+<li>Perbedaan respons pipa telanjang, insulasi tipis, dan insulasi tebal.</li>
+<li>Penggunaan perbandingan kasus untuk menilai dampak perubahan angin.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>q' adalah laju kehilangan panas per satuan panjang pipa. Untuk skema hambatan termal, R_total' menyatakan hambatan total per satuan panjang dan ΔT_drive beda suhu pendorong. Secara konseptual, q'=ΔT_drive/R_total'. Hambatan konveksi luar silinder per satuan panjang sebanding dengan 1/(h_o·2πr_o), dengan r_o jari-jari luar yang berhadapan dengan lingkungan. Besaran lain, seperti hambatan insulasi dan kondisi batas, turut menentukan R_total'.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 3.E disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk sensitivitas laju kehilangan panas terhadap nilai h_o.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung q' untuk nilai h_o acuan, lalu ulangi perhitungan dengan h_o yang mewakili kondisi angin berbeda sambil mempertahankan kondisi lain. Bandingkan perubahan relatif q' antar kasus. Pada pipa telanjang atau insulasi tipis, hambatan luar dapat menjadi bagian lebih besar dari hambatan total sehingga q' lebih peka terhadap perubahan h_o. Insulasi tebal menambah hambatan konduksi dan mengurangi bagian relatif hambatan luar; karena itu, dampak perubahan angin pada q' cenderung lebih kecil. Kerangka sensitivitas ini dirujuk pada ASTM C680-23 [S1].</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menunjukkan mengapa pipa berinsulasi tebal kurang sensitif terhadap angin dibandingkan pipa telanjang atau insulasi tipis. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Bandingkan dua jalur pipa dengan suhu operasi dan lingkungan serupa: satu telanjang dan satu berinsulasi tebal. Hitung q' pada h_o rendah dan tinggi untuk masing-masing. Latihan: jelaskan mengapa selisih relatifnya dapat berbeda, tanpa menyimpulkan bahwa angin tidak berpengaruh pada pipa berinsulasi.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 3.E berfokus khusus pada sensitivitas laju kehilangan panas terhadap nilai h_o dan tidak mengulang rincian pembuka Bab 4. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Uraian ini membahas sensitivitas kualitatif; besarnya perubahan aktual memerlukan geometri, sifat bahan, dan kondisi operasi yang terdefinisi.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 3.E bertumpu pada subbab sebelumnya (&quot;Penggabungan koefisien permukaan efektif dalam praktik&quot;) dan menjadi landasan langsung bagi pembuka Bab 4 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Analisis ini menggunakan h_o hasil penggabungan pada subbab D dan kondisi konveksi luar dari subbab B.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok sensitivitas laju kehilangan panas terhadap nilai h_o meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan bahwa kenaikan h_o selalu menaikkan q' dalam besaran yang sama untuk seluruh konstruksi; kontribusi hambatan insulasi dapat mengubah respons secara nyata.</p>
 
-  </details>
+</details>
 
 </details>
 
 <details>
 <summary><h2>Bab 4: Radius Kritis Insulasi pada Pipa Berdiameter Kecil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas fenomena fisik radius kritis insulasi (r_crit = k/h_o) yang dapat meningkatkan rugi kalor pada tabung kecil bila pemilihan material dan ketebalan kurang tepat menurut [S4].</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan mengapa penambahan insulasi pada silinder kecil dapat mula-mula menaikkan rugi kalor, sebelum akhirnya menurunkannya. Pemahaman radius kritis membantu perancang memilih material dan ketebalan sesuai tujuan termal sistem.</p>
 
-  <details>
-  <summary><h3>A. Penurunan matematis radius kritis silinder</h3></summary>
+<details>
+<summary><h3>A. Penurunan matematis radius kritis silinder</h3></summary>
 
-  <p><strong>Brief:</strong> Mendiferensiasikan hambatan total terhadap r₂ untuk memperoleh r_crit = k/h_o. [S4]</p>
+<p><strong>Brief:</strong> Hambatan konduksi insulasi dan konveksi luar berubah berlawanan ketika jari-jari luarnya bertambah. Persaingan kedua perubahan tersebut menentukan radius kritis.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 4.A mengenai penurunan matematis radius kritis silinder, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks radius kritis insulasi pada pipa berdiameter kecil [S4].</p>
+<h4>Tujuan</h4>
+<p>Menurunkan kondisi ekstrem hambatan termal total per satuan panjang silinder dan menunjukkan bahwa jari-jari kritis insulasi ialah r<sub>crit</sub> = k/h<sub>o</sub>. Hasil ini berlaku dalam model silinder dengan konduktivitas insulasi dan koefisien konveksi luar dianggap tetap.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada penurunan matematis radius kritis silinder [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Hambatan konduksi radial bertambah secara logaritmik terhadap jari-jari luar.</li>
+<li>Hambatan konveksi pada permukaan luar berkurang ketika luas permukaan silinder meningkat.</li>
+<li>Turunan hambatan total menentukan minimum hambatan, yang sepadan dengan maksimum laju kalor pada beda suhu tetap.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Gunakan r<sub>1</sub> untuk jari-jari permukaan pipa sebelum diberi insulasi, r<sub>2</sub> untuk jari-jari luar insulasi, k untuk konduktivitas termal insulasi, h<sub>o</sub> untuk koefisien konveksi luar, dan L untuk panjang silinder. Semua jari-jari harus dinyatakan dalam satuan panjang yang sama; k/h<sub>o</sub> berdimensi panjang.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 4.A disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk penurunan matematis radius kritis silinder.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk silinder panjang, hambatan per panjang dapat ditulis R′ = ln(r<sub>2</sub>/r<sub>1</sub>)/(2πk) + 1/(2πr<sub>2</sub>h<sub>o</sub>). Diferensiasikan terhadap r<sub>2</sub>: dR′/dr<sub>2</sub> = 1/(2πkr<sub>2</sub>) − 1/(2πh<sub>o</sub>r<sub>2</sub><sup>2</sup>). Menyamakan turunan dengan nol menghasilkan r<sub>crit</sub> = k/h<sub>o</sub> [S4] (Incropera 8e). Periksa pula bahwa titik tersebut adalah minimum R′.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Mendiferensiasikan hambatan total terhadap r₂ untuk memperoleh r_crit = k/h_o. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Jika k = 0,035 W/(m·K) dan h<sub>o</sub> = 3,0 W/(m²·K), hitung k/h<sub>o</sub> dan pastikan satuannya meter. Latihan: jelaskan secara kualitatif perubahan masing-masing suku R′ saat r<sub>2</sub> meningkat.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 4.A berfokus khusus pada penurunan matematis radius kritis silinder dan tidak mengulang rincian subbab berikutnya (&quot;Perbandingan pipa besar DN100 terhadap tabung kecil OD 15 mm&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Penurunan ini mengabaikan hambatan kontak, radiasi, perubahan sifat material, serta variasi h<sub>o</sub> terhadap kondisi aliran. Karena itu, nilai radius kritis merupakan hasil model, bukan jaminan bahwa seluruh sistem nyata mencapai tepat nilai tersebut.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 4.A bertumpu pada penutup Bab 3 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Perbandingan pipa besar DN100 terhadap tabung kecil OD 15 mm&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Persamaan ini menjadi dasar perbandingan DN100 dengan tabung kecil pada subbab B dan perhitungan rugi kalor pada subbab C. Interpretasi desainnya, termasuk pilihan k dan tebal, dibahas pada subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok penurunan matematis radius kritis silinder meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyamakan radius kritis dengan ketebalan insulasi. r<sub>crit</sub> adalah radius luar total; ketebalan yang bersesuaian ialah r<sub>crit</sub> − r<sub>1</sub> hanya jika r<sub>crit</sub> lebih besar daripada r<sub>1</sub>.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Perbandingan pipa besar DN100 terhadap tabung kecil OD 15 mm</h3></summary>
+<details>
+<summary><h3>B. Perbandingan pipa besar DN100 terhadap tabung kecil OD 15 mm</h3></summary>
 
-  <p><strong>Brief:</strong> Membuktikan bahwa pada DN100 (r₁ = 57,15 mm) dan mineral wool (r_crit = 4,50 mm), insulasi selalu menurunkan rugi kalor. [S4]</p>
+<p><strong>Brief:</strong> Perbandingan ukuran menunjukkan bahwa radius kritis tidak otomatis berarti insulasi menaikkan rugi kalor. Hubungan r<sub>1</sub> terhadap r<sub>crit</sub> menentukan apakah penambahan insulasi mula-mula berada pada sisi kenaikan atau penurunan rugi.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 4.B mengenai perbandingan pipa besar dn100 terhadap tabung kecil od 15 mm, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks radius kritis insulasi pada pipa berdiameter kecil [S4].</p>
+<h4>Tujuan</h4>
+<p>Menerapkan kriteria radius kritis pada dua ukuran silinder yang berbeda, dengan perhatian khusus pada pipa DN100 berinsulasi mineral wool. Perbandingan ini memperlihatkan mengapa kesimpulan untuk pipa besar tidak boleh langsung diterapkan pada tabung kecil.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada perbandingan pipa besar dn100 terhadap tabung kecil od 15 mm [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Diameter nominal DN100 pada contoh memiliki jari-jari permukaan r<sub>1</sub> = 57,15 mm.</li>
+<li>Untuk mineral wool, r<sub>crit</sub> = 4,50 mm, sehingga r<sub>crit</sub> jauh lebih kecil daripada r<sub>1</sub>.</li>
+<li>Pada tabung OD 15 mm, r<sub>1</sub> = 7,50 mm; radius kritis dapat lebih besar daripada radius awal, bergantung pada k dan h<sub>o</sub>.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>OD menandakan diameter luar, sedangkan DN ialah ukuran nominal pipa dan bukan angka diameter luar yang harus digunakan tanpa verifikasi. Dalam perbandingan ini r<sub>1</sub> adalah jari-jari aktual permukaan yang akan diinsulasi. Simbol r<sub>crit</sub> menyatakan radius luar kritis, bukan diameter.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 4.B disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk perbandingan pipa besar dn100 terhadap tabung kecil od 15 mm.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Bandingkan r<sub>crit</sub> dengan r<sub>1</sub> menggunakan satuan yang seragam. Untuk DN100 mineral wool, fakta acuan ialah r<sub>crit</sub> = 4,50 mm &lt;&lt; r<sub>1</sub> = 57,15 mm; karenanya setiap penambahan ketebalan insulasi dari kondisi tanpa insulasi berada di luar radius kritis dan selalu menurunkan rugi kalor [S4] (Incropera 8e). Sebaliknya, pada tabung kecil OD 15 mm, r<sub>1</sub> = 7,50 mm, sehingga bandingkan lagi nilai r<sub>crit</sub> material dan kondisi konveksi yang benar-benar berlaku.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Membuktikan bahwa pada DN100 (r₁ = 57,15 mm) dan mineral wool (r_crit = 4,50 mm), insulasi selalu menurunkan rugi kalor. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk DN100, nyatakan hasil perbandingan sebagai 4,50 mm &lt;&lt; 57,15 mm, lalu jelaskan implikasinya tanpa menganggap DN sebagai diameter luar. Latihan: identifikasi informasi tambahan yang diperlukan untuk menguji tabung OD 15 mm.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 4.B berfokus khusus pada perbandingan pipa besar dn100 terhadap tabung kecil od 15 mm dan tidak mengulang rincian subbab berikutnya (&quot;Studi kasus kenaikan rugi kalor pada tabung kecil&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Kesimpulan DN100 berlaku bagi nilai radius kritis mineral wool dan kondisi model yang dirujuk; jenis material lain atau koefisien konveksi berbeda dapat menghasilkan r<sub>crit</sub> lain. Perhitungan ini tidak menetapkan ketebalan ekonomis maupun standar pemasangan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 4.B bertumpu pada subbab sebelumnya (&quot;Penurunan matematis radius kritis silinder&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Studi kasus kenaikan rugi kalor pada tabung kecil&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Subbab A menyediakan kriteria matematis yang dipakai di sini. Subbab C melanjutkan kasus tabung kecil dengan perhitungan laju kalor, sedangkan subbab D membahas langkah desain ketika r<sub>crit</sub> melampaui r<sub>1</sub>.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok perbandingan pipa besar dn100 terhadap tabung kecil od 15 mm meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan bahwa semua insulasi pada semua pipa selalu menurunkan rugi kalor sejak lapisan pertama. Kesimpulan untuk DN100 muncul dari perbandingan ukuran tertentu; tabung OD 15 mm memiliki skala geometris berbeda dan perlu dievaluasi tersendiri.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Studi kasus kenaikan rugi kalor pada tabung kecil</h3></summary>
+<details>
+<summary><h3>C. Studi kasus kenaikan rugi kalor pada tabung kecil</h3></summary>
 
-  <p><strong>Brief:</strong> Menghitung contoh tabung OD 15 mm (r₁ = 7,50 mm), k = 0,035 W/(m·K), dan h_o = 3,0 W/(m²·K) sehingga r_crit = 11,67 mm menaikkan rugi dari 21,21 W/m ke 22,88 W/m (+7,9%). [S4]</p>
+<p><strong>Brief:</strong> Contoh tabung OD 15 mm memperlihatkan bahwa insulasi tertentu dapat menaikkan rugi kalor ketika radius awal berada di bawah radius kritis. Besaran perubahan yang diberikan menjadi pemeriksaan kuantitatif terhadap konsep, bukan aturan universal bagi setiap instalasi.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 4.C mengenai studi kasus kenaikan rugi kalor pada tabung kecil, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks radius kritis insulasi pada pipa berdiameter kecil [S4].</p>
+<h4>Tujuan</h4>
+<p>Menggunakan data tabung kecil untuk menghitung radius kritis dan membandingkan rugi kalor sebelum serta sesudah penambahan lapisan sampai radius kritis. Pembaca juga berlatih menyampaikan perubahan relatif secara tepat.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada studi kasus kenaikan rugi kalor pada tabung kecil [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Diameter luar 15 mm setara dengan r<sub>1</sub> = 7,50 mm.</li>
+<li>Dengan k = 0,035 W/(m·K) dan h<sub>o</sub> = 3,0 W/(m²·K), diperoleh r<sub>crit</sub> = 11,67 mm.</li>
+<li>Contoh menunjukkan rugi kalor meningkat dari 21,21 W/m ke 22,88 W/m, atau +7,9%.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>W/m menyatakan laju kalor per satuan panjang pipa, bukan daya total seluruh pipa. k adalah konduktivitas lapisan, h<sub>o</sub> koefisien perpindahan panas konveksi luar, dan r<sub>crit</sub> radius luar pada kondisi kritis. Nilai r<sub>1</sub> merujuk pada permukaan tabung sebelum penambahan insulasi.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 4.C disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk studi kasus kenaikan rugi kalor pada tabung kecil.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan r<sub>crit</sub> = k/h<sub>o</sub>. Dengan data contoh, 0,035/3,0 m menghasilkan r<sub>crit</sub> = 0,01167 m = 11,67 mm. Karena 7,50 mm &lt; 11,67 mm, penambahan lapisan menuju radius kritis dapat menaikkan laju kalor. Untuk data kasus yang dirujuk, perubahan 21,21 menjadi 22,88 W/m setara dengan (22,88 − 21,21)/21,21 × 100% = +7,9% [S4] (Incropera 8e).</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menghitung contoh tabung OD 15 mm (r₁ = 7,50 mm), k = 0,035 W/(m·K), dan h_o = 3,0 W/(m²·K) sehingga r_crit = 11,67 mm menaikkan rugi dari 21,21 W/m ke 22,88 W/m (+7,9%). Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Periksa tanda perubahan dengan mengurangkan nilai awal dari nilai akhir: hasilnya positif, sehingga kasus ini merupakan kenaikan, bukan penghematan. Latihan: hitung selisih absolut dalam W/m dan jelaskan mengapa angka tersebut tidak langsung menjadi kenaikan daya total tanpa mengetahui panjang pipa.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 4.C berfokus khusus pada studi kasus kenaikan rugi kalor pada tabung kecil dan tidak mengulang rincian subbab berikutnya (&quot;Implikasi praktis pada pemilihan material dan konduktivitas&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Data laju kalor merupakan hasil contoh dengan kondisi batas yang dirujuk, bukan nilai yang dapat dipindahkan ke pipa lain tanpa suhu, panjang, dan kondisi perpindahan panas yang sesuai. Hasilnya juga tidak menyatakan bahwa lapisan lebih tebal selamanya meningkatkan rugi.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 4.C bertumpu pada subbab sebelumnya (&quot;Perbandingan pipa besar DN100 terhadap tabung kecil OD 15 mm&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Implikasi praktis pada pemilihan material dan konduktivitas&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Kasus ini menerapkan turunan pada subbab A dan kriteria ukuran pada subbab B. Pesan desainnya berhubungan langsung dengan pemilihan k dan ketebalan pada subbab D, serta penggunaan berbeda untuk kabel pada subbab E.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok studi kasus kenaikan rugi kalor pada tabung kecil meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyebut 22,88 W/m sebagai rugi kalor seluruh tabung apabila panjangnya belum diberikan. Kekeliruan lain ialah membandingkan angka tanpa satuan atau menyatakan kenaikan 7,9% sebagai penurunan karena menganggap insulasi selalu menahan panas.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Implikasi praktis pada pemilihan material dan konduktivitas</h3></summary>
+<details>
+<summary><h3>D. Implikasi praktis pada pemilihan material dan konduktivitas</h3></summary>
 
-  <p><strong>Brief:</strong> Menjelaskan kapan perancang wajib memakai material berkonduktivitas lebih rendah atau menambah tebal melampaui radius kritis. [S4]</p>
+<p><strong>Brief:</strong> Radius kritis dipengaruhi oleh konduktivitas material dan kondisi konveksi permukaan. Karena itu, pemilihan bahan serta ketebalan perlu didasarkan pada tujuan termal dan geometri, bukan hanya pada label “insulasi”.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 4.D mengenai implikasi praktis pada pemilihan material dan konduktivitas, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks radius kritis insulasi pada pipa berdiameter kecil [S4].</p>
+<h4>Tujuan</h4>
+<p>Merumuskan pertimbangan desain ketika r<sub>crit</sub> lebih besar daripada r<sub>1</sub>. Dalam keadaan tersebut, perancang yang ingin menekan kehilangan panas perlu mengevaluasi material dengan k lebih rendah dan memastikan lapisan akhir melampaui radius kritis.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada implikasi praktis pada pemilihan material dan konduktivitas [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Untuk h<sub>o</sub> tetap, penurunan k menurunkan r<sub>crit</sub> menurut hubungan r<sub>crit</sub> = k/h<sub>o</sub>.</li>
+<li>Apabila r<sub>1</sub> berada di bawah r<sub>crit</sub>, lapisan awal dapat menaikkan rugi sebelum radius luarnya melewati nilai kritis.</li>
+<li>Pertimbangan material juga harus memperhatikan persyaratan suhu, ketahanan, pemasangan, dan keselamatan yang relevan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Konduktivitas termal k menyatakan kemampuan bahan menghantarkan panas, sedangkan h<sub>o</sub> menggambarkan perpindahan panas konveksi dari permukaan luar ke lingkungan. Ketebalan insulasi t memenuhi r<sub>2</sub> = r<sub>1</sub> + t. Untuk melewati radius kritis, syarat geometrisnya r<sub>2</sub> &gt; r<sub>crit</sub>.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 4.D disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk implikasi praktis pada pemilihan material dan konduktivitas.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung k/h<sub>o</sub> untuk kandidat kondisi desain, lalu bandingkan hasilnya dengan jari-jari aktual pipa. Jika r<sub>crit</sub> &gt; r<sub>1</sub> dan targetnya mengurangi rugi kalor, pertimbangkan material berkonduktivitas lebih rendah atau ketebalan yang membawa r<sub>2</sub> melampaui r<sub>crit</sub>. Verifikasi kembali laju kalor pada geometri akhir; perubahan kondisi permukaan dapat mengubah hasil perbandingan [S4] (Incropera 8e).</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menjelaskan kapan perancang wajib memakai material berkonduktivitas lebih rendah atau menambah tebal melampaui radius kritis. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada kasus OD 15 mm, r<sub>1</sub> = 7,50 mm, sedangkan r<sub>crit</sub> = 11,67 mm untuk k = 0,035 W/(m·K) dan h<sub>o</sub> = 3,0 W/(m²·K). Agar r<sub>2</sub> melebihi 11,67 mm, tebal geometris harus melampaui 4,17 mm; ini belum memasukkan toleransi atau pertimbangan praktis.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 4.D berfokus khusus pada implikasi praktis pada pemilihan material dan konduktivitas dan tidak mengulang rincian subbab berikutnya (&quot;Penerapan konsep radius kritis pada kawat dan instrumen kecil&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Hubungan tersebut bukan panduan pemilihan produk tersertifikasi dan tidak menggantikan evaluasi mekanis, keselamatan, biaya, atau kepatuhan standar. Sifat k aktual dapat bergantung pada suhu dan kondisi material; gunakan data desain yang sesuai.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 4.D bertumpu pada subbab sebelumnya (&quot;Studi kasus kenaikan rugi kalor pada tabung kecil&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Penerapan konsep radius kritis pada kawat dan instrumen kecil&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Nilai r<sub>crit</sub> berasal dari penurunan subbab A, sementara kebutuhan melewati nilai itu terlihat pada studi tabung kecil di subbab C. Subbab E membedakan keputusan penahanan panas dari pengelolaan pelepasan panas pada kabel.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok implikasi praktis pada pemilihan material dan konduktivitas meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menganggap memilih k rendah menghapus kebutuhan memeriksa ketebalan. Material dengan r<sub>crit</sub> lebih kecil tetap harus dipadukan dengan perhitungan radius luar, kondisi lingkungan, dan sasaran rugi kalor agar keputusan desain tidak hanya bertumpu pada satu parameter.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Penerapan konsep radius kritis pada kawat dan instrumen kecil</h3></summary>
+<details>
+<summary><h3>E. Penerapan konsep radius kritis pada kawat dan instrumen kecil</h3></summary>
 
-  <p><strong>Brief:</strong> Membedakan tujuan pelepasan panas pada kabel listrik dari tujuan penahanan panas pada pipa proses berdiameter kecil. [S4]</p>
+<p><strong>Brief:</strong> Pada kawat listrik, lapisan tertentu dapat membantu melepaskan panas, sedangkan pada pipa proses insulasi umumnya ditujukan untuk membatasi perpindahan panas. Radius kritis memberi kerangka untuk membedakan kedua sasaran tersebut tanpa menganggap semua aplikasi membutuhkan hasil yang sama.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 4.E mengenai penerapan konsep radius kritis pada kawat dan instrumen kecil, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks radius kritis insulasi pada pipa berdiameter kecil [S4].</p>
+<h4>Tujuan</h4>
+<p>Membedakan penerapan konsep silinder pada kabel listrik dan pipa proses kecil. Penilaian harus dimulai dari fungsi lapisan dan arah perpindahan panas yang diinginkan, kemudian dilanjutkan dengan perbandingan r<sub>1</sub> dan r<sub>crit</sub>.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada penerapan konsep radius kritis pada kawat dan instrumen kecil [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pada kabel, lapisan luar dapat dirancang agar panas dari penghantar lebih mudah dilepas, sesuai kebutuhan termal dan batas keselamatan.</li>
+<li>Pada pipa proses, insulasi lazimnya dipilih untuk mengurangi kehilangan atau perolehan panas dari fluida.</li>
+<li>Instrumen kecil dan tabung berdiameter rendah memerlukan pemeriksaan radius kritis karena r<sub>1</sub> mungkin berada di bawah r<sub>crit</sub>.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Dalam pembahasan ini, penghantar atau tabung menjadi inti silinder dengan jari-jari awal r<sub>1</sub>; lapisan luar memiliki jari-jari r<sub>2</sub>. Tujuan pelepasan panas berarti mengelola aliran panas ke lingkungan, sedangkan tujuan penahanan panas berarti membatasi laju aliran tersebut. Radius kritis tetap ditentukan oleh k/h<sub>o</sub> dalam model yang digunakan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 4.E disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk penerapan konsep radius kritis pada kawat dan instrumen kecil.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Identifikasi dahulu apakah desain memerlukan pelepasan atau penahanan panas. Tentukan geometri awal, nilai k lapisan, serta h<sub>o</sub> lingkungan; hitung r<sub>crit</sub> = k/h<sub>o</sub>; lalu bandingkan dengan r<sub>1</sub>. Untuk pipa proses, bila r<sub>1</sub> &lt; r<sub>crit</sub>, evaluasi risiko kenaikan rugi pada lapisan awal dan pilihan material. Untuk kabel, jangan menyimpulkan lapisan tertentu tepat tanpa memeriksa kebutuhan elektrik dan termal [S4] (Incropera 8e).</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Membedakan tujuan pelepasan panas pada kabel listrik dari tujuan penahanan panas pada pipa proses berdiameter kecil. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Bandingkan secara konseptual tabung OD 15 mm dengan r<sub>1</sub> = 7,50 mm terhadap r<sub>crit</sub> = 11,67 mm pada data contoh. Pada pipa proses, kondisi ini menjelaskan kenaikan rugi yang dilaporkan; untuk kabel, tanyakan apakah pelepasan panas atau pembatasan aliran panas menjadi sasaran sebelum memilih lapisan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 4.E berfokus khusus pada penerapan konsep radius kritis pada kawat dan instrumen kecil dan tidak mengulang rincian pembuka Bab 5. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Uraian ini tidak menentukan desain listrik, kapasitas arus, suhu kerja, atau spesifikasi instrumen. Keputusan kabel harus memenuhi persyaratan keselamatan dan standar yang berlaku; radius kritis hanyalah bagian dari analisis perpindahan panas.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 4.E bertumpu pada subbab sebelumnya (&quot;Implikasi praktis pada pemilihan material dan konduktivitas&quot;) dan menjadi landasan langsung bagi pembuka Bab 5 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Subbab A menjelaskan asal persamaan radius kritis, B dan C menunjukkan pengaruh skala pada pipa, sementara D menerapkannya pada pemilihan material. Perbedaan tujuan aplikasi di sini membantu menafsirkan hasil hitungan secara fungsional.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok penerapan konsep radius kritis pada kawat dan instrumen kecil meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyamakan insulasi kabel dengan insulasi pipa proses hanya karena keduanya berbentuk lapisan silinder. Tujuan termal dapat berbeda; menyebut setiap lapisan sebagai sarana penahan panas berisiko menghasilkan interpretasi keliru atas perubahan laju kalor.</p>
 
-  </details>
-
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Kehilangan Panas pada Dinding Datar dan Tangki Penyimpanan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini memperluas pemodelan ke dinding datar, atap tangki silinder vertikal, dan kehilangan panas pada permukaan tangki berkapasitas besar berdasarkan [S4] dan [S1].</p>
+<p><strong>Catatan:</strong> Bab ini membahas perhitungan kehilangan panas melalui dinding datar berlapis dan penerapannya pada tangki penyimpanan. Pembahasan juga meninjau pengaruh paparan permukaan, kondisi fluida, dan jembatan termal terhadap rancangan insulasi.</p>
 
-  <details>
-  <summary><h3>A. Persamaan konduksi satu dimensi dinding datar berlapis</h3></summary>
+<details>
+<summary><h3>A. Persamaan konduksi satu dimensi dinding datar berlapis</h3></summary>
 
-  <p><strong>Brief:</strong> Menghitung q″ = ΔT / (Σ(t_i/k_i) + 1/h_o) untuk dinding baja dan panel mineral wool. [S4]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 5.A mengenai persamaan konduksi satu dimensi dinding datar berlapis, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks kehilangan panas pada dinding datar dan tangki penyimpanan [S4].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menjelaskan cara memperkirakan fluks panas yang menembus dinding datar berlapis dengan pendekatan satu dimensi. Perhitungan membantu membandingkan tahanan termal baja dan panel mineral wool sebelum ketebalan insulasi ditetapkan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada persamaan konduksi satu dimensi dinding datar berlapis [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Konduksi pada tiap lapisan dinilai melalui ketebalan dan konduktivitas termalnya.</li>
+<li>Tahanan konveksi sisi luar dimasukkan sebagai komponen terpisah dalam penyebut.</li>
+<li>Asumsi aliran panas tegak lurus dinding perlu sesuai dengan geometri dan kondisi operasi.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Fluks panas, q″, adalah laju perpindahan panas per satuan luas, dalam W/m². ΔT menyatakan beda suhu antara fluida panas dan udara sekitar; t_i adalah ketebalan lapisan ke-i dalam meter, k_i konduktivitas termalnya dalam W/(m·K), dan h_o koefisien perpindahan panas sisi luar dalam W/(m²·K). Suku t_i/k_i menyatakan tahanan konduksi per satuan luas, sedangkan 1/h_o merupakan tahanan konveksi luar. Untuk dinding baja berlapis panel mineral wool, setiap lapisan dimasukkan satu kali ke dalam jumlah tahanan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 5.A disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk persamaan konduksi satu dimensi dinding datar berlapis.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan persamaan konduksi 1D dinding datar berlapis: q''=ΔT/(Σt/k + 1/h_o). Tetapkan suhu batas, susun nilai t_i/k_i bagi semua lapisan, tambahkan 1/h_o, lalu bagi ΔT dengan tahanan total. Model ini menganggap keadaan tunak dan luas seragam, sebagaimana pendekatan analisis dalam Incropera 8e [S4].</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menghitung q″ = ΔT / (Σ(t_i/k_i) + 1/h_o) untuk dinding baja dan panel mineral wool. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk panel baja dengan lapisan mineral wool, susun tabel berisi ketebalan dan konduktivitas masing-masing bahan sebelum menghitung fluks. Latihan: hitung kembali q″ jika ketebalan panel insulasi ditambah, sementara suhu batas dan h_o tetap. Nyatakan hasil dalam W/m² dan jelaskan perubahan relatifnya tanpa mengubah satuan di tengah perhitungan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 5.A berfokus khusus pada persamaan konduksi satu dimensi dinding datar berlapis dan tidak mengulang rincian subbab berikutnya (&quot;Studi kasus isolasi dinding tangki panas 50 m²&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Persamaan tidak menggambarkan perubahan suhu theo ketebalan secara transien, aliran panas dua dimensi di tepi, maupun perubahan sifat bahan terhadap suhu. Nilai h_o harus mewakili kondisi sisi luar yang dianalisis.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 5.A bertumpu pada penutup Bab 4 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Studi kasus isolasi dinding tangki panas 50 m²&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Hasil q″ menjadi dasar estimasi daya hilang pada dinding tangki dengan mengalikannya terhadap luas permukaan. Penerapan numerik untuk luas tertentu dibahas pada subbab B.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok persamaan konduksi satu dimensi dinding datar berlapis meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang kerap terjadi ialah memasukkan ketebalan dalam milimeter tanpa mengubahnya menjadi meter, atau menjumlahkan konduktivitas alih-alih tahanan t_i/k_i. Jangan pula menghilangkan tahanan konveksi luar hanya karena lapisan padat telah dihitung.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Studi kasus isolasi dinding tangki panas 50 m²</h3></summary>
+<details>
+<summary><h3>B. Studi kasus isolasi dinding tangki panas 50 m²</h3></summary>
 
-  <p><strong>Brief:</strong> Membandingkan rugi dinding telanjang 520,00 W/m² terhadap dinding berinsulasi mineral wool 75 mm (34,02 W/m², hemat 93,5%; rugi total 1.700,9 W pada 50 m²). [S4]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 5.B mengenai studi kasus isolasi dinding tangki panas 50 m², pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks kehilangan panas pada dinding datar dan tangki penyimpanan [S4].</p>
+<h4>Tujuan</h4>
+<p>Kasus ini memperlihatkan dampak insulasi pada kehilangan panas dinding tangki berdasarkan kondisi suhu dan bahan yang ditentukan. Perbandingan fluks sebelum dan sesudah pemasangan memberi ukuran kinerja termal yang mudah diterapkan pada luas dinding nyata.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada studi kasus isolasi dinding tangki panas 50 m² [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kondisi acuan menggunakan suhu isi tangki 90 °C dan suhu sekitar 25 °C.</li>
+<li>Lapisan yang dibandingkan adalah mineral wool setebal 75 mm dengan k=0,042 W/(m·K), serta h_o=8 W/(m²·K).</li>
+<li>Penghematan dinyatakan sebagai penurunan fluks dan daya total untuk luas 50 m².</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Ti menyatakan suhu isi tangki, Ta suhu ambien, dan A luas dinding yang dihitung. Fluks dinding telanjang dibandingkan dengan fluks setelah insulasi, sementara rugi total diperoleh dari hasil kali fluks berinsulasi dan A. Persentase penghematan menunjukkan bagian fluks awal yang berhasil dikurangi, bukan efisiensi keseluruhan sistem pemanas. Satuan k untuk mineral wool adalah W/(m·K), sedangkan h_o memakai W/(m²·K).</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 5.B disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk studi kasus isolasi dinding tangki panas 50 m².</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Dengan kondisi kasus tersebut, hasil acuan adalah bare 520,00 W/m² dan dinding berinsulasi 34,02 W/m²; penghematan 93,5%. Untuk A=50 m², rugi total dinding berinsulasi adalah 1.700,9 W. Nilai kasus yang dirujuk dari Incropera 8e [S4] dipakai sebagaimana dinyatakan; jangan menafsirkan perbedaan kecil akibat pembulatan sebagai perubahan kondisi rancangan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Membandingkan rugi dinding telanjang 520,00 W/m² terhadap dinding berinsulasi mineral wool 75 mm (34,02 W/m², hemat 93,5%; rugi total 1.700,9 W pada 50 m²). Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Periksa konsistensi dengan mengalikan 34,02 W/m² dengan 50 m² dan membandingkan hasilnya dengan rugi total yang dilaporkan, dengan memperhatikan pembulatan angka. Latihan: tentukan rugi total untuk luas dinding 35 m² pada fluks berinsulasi yang sama, lalu bandingkan dengan kondisi telanjang untuk luas tersebut.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 5.B berfokus khusus pada studi kasus isolasi dinding tangki panas 50 m² dan tidak mengulang rincian subbab berikutnya (&quot;Perbedaan laju kehilangan panas pada dinding, atap, dan lantai tangki&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Angka kasus berlaku bagi kondisi dan parameter yang disebutkan. Perubahan suhu, kecepatan angin, mutu pemasangan, atau luas efektif memerlukan evaluasi tersendiri.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 5.B bertumpu pada subbab sebelumnya (&quot;Persamaan konduksi satu dimensi dinding datar berlapis&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Perbedaan laju kehilangan panas pada dinding, atap, dan lantai tangki&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Kasus ini menerapkan tahanan berlapis dari subbab A. Sesudah dinding dihitung, rancangan tangki perlu menilai permukaan lain yang memiliki paparan dan batas termal berbeda.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok studi kasus isolasi dinding tangki panas 50 m² meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyebut 1.700,9 W sebagai fluks; angka itu adalah daya total untuk 50 m². Kekeliruan lain adalah membandingkan daya total berinsulasi dengan fluks telanjang tanpa menyamakan luas dan satuan.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Perbedaan laju kehilangan panas pada dinding, atap, dan lantai tangki</h3></summary>
+<details>
+<summary><h3>C. Perbedaan laju kehilangan panas pada dinding, atap, dan lantai tangki</h3></summary>
 
-  <p><strong>Brief:</strong> Mengidentifikasi kontribusi atap tangki yang terpapar radiasi matahari serta kerugian konduksi ke fondasi tanah. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 5.C mengenai perbedaan laju kehilangan panas pada dinding, atap, dan lantai tangki, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks kehilangan panas pada dinding datar dan tangki penyimpanan [S1].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini mengarahkan pemeriksaan kehilangan panas menurut lokasi permukaan tangki, bukan dengan menganggap semua bagian berperilaku seragam. Penilaian terpisah membantu mengidentifikasi apakah dinding, atap, atau lantai memerlukan perhatian insulasi lebih besar.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada perbedaan laju kehilangan panas pada dinding, atap, dan lantai tangki [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dinding umumnya bertukar panas dengan udara sekitar melalui konduksi lapisan dan konveksi permukaan.</li>
+<li>Atap dapat menerima radiasi matahari, sehingga beban radiasi perlu dibedakan dari kehilangan panas ke udara.</li>
+<li>Lantai dapat menyalurkan panas secara konduksi ke fondasi dan tanah di bawah tangki.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk evaluasi lokasi, A_d, A_a, dan A_l masing-masing menyatakan luas dinding, atap, dan lantai. Q_d, Q_a, dan Q_l adalah laju panas tiap bagian dalam watt. Paparan radiasi surya pada atap merupakan masukan energi yang dapat mengubah neraca bersih, bukan tahanan konduksi tambahan. Kontak lantai dengan fondasi mengubah kondisi batas dibandingkan permukaan yang langsung bersinggungan dengan udara. ASTM C680-23 [S1] dapat menjadi rujukan untuk memperkirakan kehilangan panas permukaan berinsulasi.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 5.C disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk perbedaan laju kehilangan panas pada dinding, atap, dan lantai tangki.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung setiap permukaan dengan luas, susunan bahan, dan kondisi batasnya sendiri, kemudian jumlahkan kontribusi untuk mendapatkan neraca total. Pada atap, catat paparan matahari dan orientasi; pada lantai, identifikasi jalur kontak menuju fondasi serta tanah. Hindari memakai satu nilai h_o untuk semua lokasi tanpa dasar kondisi yang sebanding.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Mengidentifikasi kontribusi atap tangki yang terpapar radiasi matahari serta kerugian konduksi ke fondasi tanah. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam pemeriksaan lapangan tangki luar ruang, bandingkan dinding yang teduh dengan atap yang menerima matahari langsung, lalu tinjau lantai pada area tumpuan. Buat tabel tiga baris dengan luas, kondisi paparan, dan mekanisme dominan. Latihan: jelaskan mengapa pengukuran suhu atap siang hari saja tidak cukup untuk menyimpulkan kehilangan panas bersih sepanjang hari.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 5.C berfokus khusus pada perbedaan laju kehilangan panas pada dinding, atap, dan lantai tangki dan tidak mengulang rincian subbab berikutnya (&quot;Efek stratifikasi termal fluida di dalam tangki&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Uraian ini tidak memberikan nilai numerik radiasi surya atau tahanan tanah yang berlaku umum. Data lokasi, cuaca, konstruksi fondasi, dan jadwal operasi perlu dihimpun sebelum perhitungan kuantitatif.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 5.C bertumpu pada subbab sebelumnya (&quot;Studi kasus isolasi dinding tangki panas 50 m²&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Efek stratifikasi termal fluida di dalam tangki&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Pemetaan permukaan menetapkan batas analisis yang tepat bagi perhitungan dinding pada subbab B. Variasi suhu internal yang dibahas pada subbab D juga dapat mengubah beban lokal pada bagian tangki.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok perbedaan laju kehilangan panas pada dinding, atap, dan lantai tangki meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menganggap atap selalu kehilangan panas ketika menerima radiasi surya, sebab radiasi dapat menjadi masukan energi. Pada lantai, mengabaikan kontak dengan fondasi dapat menghasilkan kondisi batas yang tidak mewakili jalur konduksi aktual.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Efek stratifikasi termal fluida di dalam tangki</h3></summary>
+<details>
+<summary><h3>D. Efek stratifikasi termal fluida di dalam tangki</h3></summary>
 
-  <p><strong>Brief:</strong> Menilai koreksi suhu fluida dinding basah dibandingkan ruang uap (ullage space) di bagian atas tangki. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 5.D mengenai efek stratifikasi termal fluida di dalam tangki, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks kehilangan panas pada dinding datar dan tangki penyimpanan [S1].</p>
+<h4>Tujuan</h4>
+<p>Bagian ini membahas bagaimana distribusi suhu fluida yang tidak seragam memengaruhi suhu batas di sisi dalam dinding tangki. Pemisahan zona cair dan ruang uap mencegah penggunaan satu suhu representatif yang tidak sesuai untuk seluruh ketinggian dinding.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada efek stratifikasi termal fluida di dalam tangki [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Stratifikasi termal dapat menghasilkan suhu fluida berbeda pada elevasi yang berlainan.</li>
+<li>Dinding basah bersentuhan dengan cairan, sedangkan bagian atas dapat berhadapan dengan ruang uap atau ullage space.</li>
+<li>Perhitungan sebaiknya membagi luas dinding menurut zona kontak dan suhu yang mewakilinya.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Dinding basah adalah bagian permukaan dalam yang berkontak dengan cairan. Ullage space merupakan ruang di atas permukaan cairan yang berisi uap dan gas, bukan bagian tangki yang terisi cairan. Ti,w dapat dipakai sebagai suhu fluida di zona cair, sedangkan Ti,u menunjukkan suhu representatif ruang uap; keduanya tidak harus sama. Pembagian ini merupakan pertimbangan kondisi batas dalam evaluasi tangki, selaras dengan panduan perhitungan permukaan ASTM C680-23 [S1].</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 5.D disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk efek stratifikasi termal fluida di dalam tangki.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Ukur atau tetapkan profil suhu menurut ketinggian, tentukan batas permukaan cairan, lalu kelompokkan luas dinding basah dan area yang berhadapan dengan ullage. Hitung kontribusi tiap zona dengan beda suhu dan kondisi film yang sesuai, kemudian jumlahkan daya panasnya. Jangan menggabungkan kedua zona sebelum memastikan bahwa pendekatan suhu rata-rata tidak menyembunyikan perbedaan penting.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menilai koreksi suhu fluida dinding basah dibandingkan ruang uap (ullage space) di bagian atas tangki. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada tangki berisi cairan panas yang hanya mengisi sebagian tinggi, catat suhu cairan dan suhu ruang uap secara terpisah. Buat dua estimasi kehilangan panas dinding dengan luas zona masing-masing. Latihan: uraikan perubahan yang mungkin terjadi pada pembagian luas basah apabila tingkat isi turun, tanpa mengasumsikan bahwa suhu ullage mengikuti suhu cairan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 5.D berfokus khusus pada efek stratifikasi termal fluida di dalam tangki dan tidak mengulang rincian subbab berikutnya (&quot;Pengaruh jembatan termal pada nosel, manhole, dan penyangga tangki&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Stratifikasi aktual dipengaruhi sifat fluida, pengadukan, pemasukan dan pengeluaran, serta kehilangan panas. Subbab ini tidak menetapkan profil suhu atau korelasi pencampuran tertentu.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 5.D bertumpu pada subbab sebelumnya (&quot;Perbedaan laju kehilangan panas pada dinding, atap, dan lantai tangki&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pengaruh jembatan termal pada nosel, manhole, dan penyangga tangki&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Zona suhu yang telah dikenali dapat dimasukkan ke evaluasi dinding dan permukaan lain. Setelah kondisi fluida dipetakan, pemeriksaan perlu mencakup jalur lokal melalui penetrasi dan penyangga tangki.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok efek stratifikasi termal fluida di dalam tangki meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menggunakan suhu isi nominal sebagai suhu seluruh permukaan dapat melebihkan atau meremehkan beda suhu pada zona ullage. Kesalahan lain ialah menyamakan batas cairan dengan batas atas dinding tangki.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Pengaruh jembatan termal pada nosel, manhole, dan penyangga tangki</h3></summary>
+<details>
+<summary><h3>E. Pengaruh jembatan termal pada nosel, manhole, dan penyangga tangki</h3></summary>
 
-  <p><strong>Brief:</strong> Menjelaskan metode penambahan luas ekivalen dan perlindungan sambungan logam agar tidak memicu titik panas. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 5.E mengenai pengaruh jembatan termal pada nosel, manhole, dan penyangga tangki, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks kehilangan panas pada dinding datar dan tangki penyimpanan [S1].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menyoroti jalur perpindahan panas lokal yang dapat melewati lapisan insulasi utama. Perhatian terhadap detail logam membantu mengurangi kehilangan panas setempat dan mencegah permukaan yang tidak seragam menjadi titik panas.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada pengaruh jembatan termal pada nosel, manhole, dan penyangga tangki [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Nosel dan manhole dapat membentuk jalur konduksi melalui sambungan logam yang menembus insulasi.</li>
+<li>Penyangga tangki perlu diperiksa karena kontak struktural dapat menghubungkan bagian panas dengan lingkungan.</li>
+<li>Metode luas ekivalen dan perlindungan sambungan membantu memasukkan kontribusi lokal ke estimasi keseluruhan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Jembatan termal adalah jalur dengan tahanan termal lebih rendah dibandingkan susunan insulasi di sekitarnya. Luas ekivalen merupakan luas tambahan pendekatan yang dipakai untuk mewakili kehilangan panas lokal ketika detail geometri kompleks tidak dihitung terpisah. Istilah ini tidak berarti luas permukaan fisik komponen berubah; nilainya bergantung pada metode evaluasi dan detail sambungan. Panduan ASTM C680-23 [S1] dapat mendukung estimasi kehilangan panas, tetapi inspeksi geometri tetap diperlukan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 5.E disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pengaruh jembatan termal pada nosel, manhole, dan penyangga tangki.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Inventarisasi setiap nosel, manhole, dan penyangga; catat bahan, ukuran, sambungan, serta kontinuitas lapisan insulasi. Bila digunakan, tambahkan luas ekivalen pada luas dasar secara transparan dan hindari menghitung komponen yang sama dua kali. Lindungi sambungan logam dengan rancangan penutup dan insulasi yang sesuai, lalu periksa kontinuitasnya setelah pemasangan agar jalur konduksi terbuka tidak menimbulkan titik panas.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menjelaskan metode penambahan luas ekivalen dan perlindungan sambungan logam agar tidak memicu titik panas. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam inspeksi tangki panas, bandingkan suhu permukaan di sekitar sambungan nosel berinsulasi dengan bidang dinding di sebelahnya. Tandai manhole dan kaki penyangga pada sketsa, kemudian catat celah atau logam terbuka. Latihan: susun daftar pemeriksaan pemasangan yang mencakup penutupan sambungan, kecocokan penutup, dan verifikasi suhu permukaan saat operasi.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 5.E berfokus khusus pada pengaruh jembatan termal pada nosel, manhole, dan penyangga tangki dan tidak mengulang rincian pembuka Bab 6. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Tanpa dimensi dan susunan rinci, luas ekivalen tidak dapat ditentukan sebagai nilai universal. Evaluasi struktural penyangga dan batas suhu material berada di luar perhitungan termal sederhana.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 5.E bertumpu pada subbab sebelumnya (&quot;Efek stratifikasi termal fluida di dalam tangki&quot;) dan menjadi landasan langsung bagi pembuka Bab 6 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Kontribusi jembatan termal melengkapi perkiraan kehilangan melalui bidang dinding pada subbab B. Lokasinya juga perlu dipetakan terhadap zona cair dan ullage yang diuraikan pada subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pengaruh jembatan termal pada nosel, manhole, dan penyangga tangki meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap selimut insulasi pada bidang datar otomatis menutup seluruh jalur logam merupakan kekeliruan. Menambah luas ekivalen tanpa mencatat asumsi, atau mengabaikan pemeriksaan titik panas setelah pemasangan, juga dapat menghasilkan penilaian yang menyesatkan.</p>
 
-  </details>
+</details>
 
 </details>
 
 <details>
 <summary><h2>Bab 6: Perbandingan Material Insulasi: Fiberglass dan Mineral Wool</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini mengulas karakteristik fisik, batas suhu, ketahanan api, dan spesifikasi standar fiberglass serta mineral wool sebagai material utama pipa panas mengacu pada [S2] dan [S1].</p>
+<p><strong>Catatan:</strong> Bab ini membandingkan mekanisme termal, karakteristik, dan pertimbangan pemasangan fiberglass serta mineral wool. Uraian membantu pembaca menilai data material dan kondisi layanan sebelum menentukan insulasi yang sesuai.</p>
 
-  <details>
-  <summary><h3>A. Struktur serat dan mekanisme penahanan panas fiberglass</h3></summary>
+<details>
+<summary><h3>A. Struktur serat dan mekanisme penahanan panas fiberglass</h3></summary>
 
-  <p><strong>Brief:</strong> Menjelaskan bagaimana udara diam yang terperangkap di antara serat kaca menekan konduksi dan konveksi mikro. [S2]</p>
+<p><strong>Brief:</strong> Struktur serat kaca dan udara diam di antara serat merupakan dasar kerja insulasi fiberglass.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 6.A mengenai struktur serat dan mekanisme penahanan panas fiberglass, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks perbandingan material insulasi: fiberglass dan mineral wool [S2].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menjelaskan bagaimana susunan serat kaca menahan perpindahan panas pada insulasi fiberglass. Pemahaman mekanismenya membantu membedakan fungsi bahan padat dari fungsi udara yang terperangkap dalam struktur berpori.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada struktur serat dan mekanisme penahanan panas fiberglass [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Serat kaca membentuk jaringan berpori yang membatasi ruang udara menjadi bagian-bagian kecil.</li>
+<li>Udara diam yang terperangkap di antara serat kaca menekan konduksi dan konveksi mikro.</li>
+<li>Kinerja aktual juga dipengaruhi ketebalan, kondisi pemasangan, suhu, dan kelembapan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Fiberglass adalah material insulasi yang tersusun atas serat kaca dan rongga berisi udara. Udara diam berarti udara dalam rongga yang gerak massalnya sangat terbatas, bukan udara yang secara harfiah tidak bergerak sama sekali. Konduktivitas termal dinyatakan dengan <i>k</i>, biasanya dalam W/(m·K); nilai yang lebih kecil menunjukkan kemampuan hantar panas yang lebih rendah pada kondisi pengujian terkait. [S2] ASTM C547-17 menjadi rujukan untuk spesifikasi mineral fiber pipe insulation, tetapi fiberglass tidak boleh otomatis dianggap memenuhi setiap klasifikasi standar tersebut tanpa verifikasi produk.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 6.A disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk struktur serat dan mekanisme penahanan panas fiberglass.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk pemahaman awal pada lapisan datar, laju panas dapat diperkirakan dengan <i>Q̇ = kAΔT/L</i>, dengan <i>A</i> luas, <i>ΔT</i> beda suhu, dan <i>L</i> tebal insulasi. Prosedur evaluasi dimulai dengan memeriksa datasheet fiberglass, memilih nilai <i>k</i> pada suhu yang sesuai, lalu menetapkan tebal dan kondisi batas. Untuk pipa atau geometri kompleks, gunakan metode yang sesuai, bukan menerapkan persamaan datar tanpa koreksi.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Menjelaskan bagaimana udara diam yang terperangkap di antara serat kaca menekan konduksi dan konveksi mikro. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Kasus lapangan: pada pipa air panas berdiameter kecil, insulasi fiberglass yang terpotong rapat membatasi ruang terbuka di sambungan. Latihan: jelaskan mengapa rongga besar yang terbentuk akibat pemasangan longgar dapat memperburuk kinerja meskipun jenis seratnya sama. Jawaban harus membedakan aliran udara dalam rongga dari konduksi melalui material.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 6.A berfokus khusus pada struktur serat dan mekanisme penahanan panas fiberglass dan tidak mengulang rincian subbab berikutnya (&quot;Spesifikasi standar mineral wool ASTM C547-17&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Uraian ini tidak menetapkan nilai <i>k</i> universal untuk fiberglass atau menjamin kinerja tanpa data produk. Ketahanan terhadap air, suhu maksimum, dan perlindungan mekanis perlu ditentukan dari spesifikasi masing-masing produk serta kondisi layanan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 6.A bertumpu pada penutup Bab 5 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Spesifikasi standar mineral wool ASTM C547-17&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Mekanisme udara terperangkap menjadi dasar untuk memahami pengaruh densitas pada subbab E. Untuk kebutuhan perhitungan kehilangan panas, pembaca juga perlu melihat kurva suhu pada subbab C dan metode ASTM C680-23 [S1].</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok struktur serat dan mekanisme penahanan panas fiberglass meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang kerap terjadi ialah menyebut udara sebagai penghalang panas sempurna. Udara tetap dapat menghantarkan panas, dan rongga yang terlalu besar dapat memungkinkan sirkulasi lokal. Mengandalkan nama material saja tanpa memeriksa ketebalan, kondisi sambungan, dan nilai <i>k</i> juga menghasilkan penilaian yang tidak lengkap.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Spesifikasi standar mineral wool ASTM C547-17</h3></summary>
+<details>
+<summary><h3>B. Spesifikasi standar mineral wool ASTM C547-17</h3></summary>
 
-  <p><strong>Brief:</strong> Menguraikan klasifikasi densitas, tipe pipa cetak (molded), dan batas suhu layanan hingga 760 °C pada ASTM C547-17. [S2]</p>
+<p><strong>Brief:</strong> Standar dan lembar data produk membantu memastikan jenis insulasi pipa mineral fiber cocok dengan kondisi layanan yang dituju.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 6.B mengenai spesifikasi standar mineral wool astm c547-17, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks perbandingan material insulasi: fiberglass dan mineral wool [S2].</p>
+<h4>Tujuan</h4>
+<p>Bagian ini membahas cara membaca spesifikasi mineral wool untuk pipa dan membedakan klasifikasi produk dari anggapan umum mengenai material. Pembaca diarahkan untuk memeriksa bentuk produk, densitas, serta batas suhu sebelum membuat keputusan teknis.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada spesifikasi standar mineral wool astm c547-17 [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>ASTM C547-17 mencakup mineral fiber pipe insulation dengan klasifikasi yang perlu dicocokkan pada dokumen produk.</li>
+<li>Produk pipa cetak (molded) dibentuk agar mengikuti geometri pipa dan tersedia dalam ukuran tertentu.</li>
+<li>Batas suhu layanan hingga 760 °C harus dibaca bersama jenis, kelas, dan ketentuan produk yang berlaku.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Mineral wool adalah istilah umum bagi material serat mineral; rock wool merupakan salah satu jenisnya. Mineral fiber pipe insulation merujuk pada insulasi serat mineral yang dirancang untuk aplikasi pipa. ASTM C547-17 [S2] menetapkan spesifikasi untuk insulasi pipa serat mineral. Klasifikasi densitas membedakan kelompok produk berdasarkan persyaratan standar, bukan sekadar label “ringan” atau “padat”. Densitas, <i>ρ</i>, adalah massa per satuan volume, umumnya kg/m³. Nilai hingga 760 °C merupakan batas yang dicantumkan untuk cakupan tertentu dalam konteks standar; bukan jaminan bahwa setiap produk atau sistem lengkap aman pada suhu tersebut.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 6.B disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk spesifikasi standar mineral wool astm c547-17.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Mulailah dengan mencatat suhu operasi dan diameter luar pipa, kemudian cocokkan tipe molded, kelas, rentang ukuran, serta densitas produk dengan lembar data dan edisi standar yang dirujuk. Periksa pula batas suhu kontinu, suhu permukaan, sambungan, perekat, dan pelapis. Jangan menyimpulkan kepatuhan hanya dari nama “mineral wool”; minta identifikasi produk dan bukti kesesuaian. Untuk hitungan kehilangan panas, gunakan data konduktivitas produk pada suhu yang relevan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Menguraikan klasifikasi densitas, tipe pipa cetak (molded), dan batas suhu layanan hingga 760 °C pada ASTM C547-17. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Kasus: pipa proses beroperasi pada 500 °C dan memerlukan insulasi molded. Sebelum menetapkan produk, teknisi menelusuri tabel klasifikasi ASTM C547-17 dan memastikan lembar data menyatakan rentang penggunaan yang sesuai. Latihan: susun daftar pemeriksaan yang mencakup tipe produk, dimensi, suhu layanan, dan pelapis; tandai informasi yang belum tersedia, bukan mengisinya dengan perkiraan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 6.B berfokus khusus pada spesifikasi standar mineral wool astm c547-17 dan tidak mengulang rincian subbab berikutnya (&quot;Ketergantungan konduktivitas termal terhadap suhu rata-rata&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Penjelasan ini tidak menggantikan teks lengkap standar atau sertifikasi produk. Angka 760 °C tidak boleh diterapkan sebagai suhu kerja bagi semua produk serat mineral tanpa konfirmasi produsen dan pemeriksaan seluruh komponen sistem.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 6.B bertumpu pada subbab sebelumnya (&quot;Struktur serat dan mekanisme penahanan panas fiberglass&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Ketergantungan konduktivitas termal terhadap suhu rata-rata&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Pemilihan kelas dan densitas berhubungan dengan ketahanan mekanis yang dibahas pada subbab E. Setelah produk terpilih, kurva <i>k(T_mean)</i> pada subbab C diperlukan untuk memperkirakan perpindahan panas sesuai kondisi operasi.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok spesifikasi standar mineral wool astm c547-17 meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyamakan batas suhu standar dengan rekomendasi operasi untuk setiap instalasi. Kekeliruan lain ialah menyebut densitas sebagai satu-satunya penentu kekuatan atau kinerja termal. Tipe produk, detail sambungan, perlindungan luar, dan persyaratan khusus pada datasheet tetap harus diperiksa.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Ketergantungan konduktivitas termal terhadap suhu rata-rata</h3></summary>
+<details>
+<summary><h3>C. Ketergantungan konduktivitas termal terhadap suhu rata-rata</h3></summary>
 
-  <p><strong>Brief:</strong> Menunjukkan cara membaca kurva k(T_mean) pada datasheet material sebelum dimasukkan ke persamaan ASTM C680-23. [S2]</p>
+<p><strong>Brief:</strong> Nilai konduktivitas termal perlu dipilih pada suhu rata-rata material yang mewakili kondisi perhitungan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 6.C mengenai ketergantungan konduktivitas termal terhadap suhu rata-rata, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks perbandingan material insulasi: fiberglass dan mineral wool [S2].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini melatih pembaca membaca kurva <i>k(T_mean)</i> dan memanfaatkan data tersebut secara konsisten. Nilai konduktivitas yang diambil pada suhu yang tidak sesuai dapat menghasilkan estimasi kehilangan panas yang menyimpang.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada ketergantungan konduktivitas termal terhadap suhu rata-rata [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kurva <i>k(T_mean)</i> menggambarkan perubahan konduktivitas termal terhadap suhu rata-rata pengujian.</li>
+<li>Nilai pada datasheet harus dicocokkan dengan jenis produk, densitas, dan satuan yang dinyatakan.</li>
+<li>Nilai <i>k</i> yang dipilih menjadi masukan untuk prosedur perhitungan, termasuk ASTM C680-23.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p><i>k</i> menyatakan konduktivitas termal, sedangkan <i>T_mean</i> menyatakan suhu rata-rata yang digunakan pada kurva atau metode perhitungan. Untuk pembacaan grafis sederhana, suhu rata-rata dapat diperkirakan sebagai rerata suhu kedua sisi lapisan pada kondisi yang ditetapkan. Dalam sistem silinder, distribusi suhu melintasi insulasi tidak seragam; karena itu definisi dan prosedur metode yang dipakai harus diikuti. ASTM C680-23 [S1] menyediakan prosedur perhitungan kehilangan panas dan suhu permukaan, sedangkan data material dapat dirujuk dari datasheet [S2].</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 6.C disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk ketergantungan konduktivitas termal terhadap suhu rata-rata.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Temukan suhu rata-rata yang relevan pada sumbu horizontal kurva, lalu baca <i>k</i> pada sumbu vertikal. Bila suhu berada di antara dua titik tabel, interpolasi hanya jika dibenarkan oleh data dan prosedur yang digunakan. Catat satuan dan sumber nilai. Masukkan <i>k</i> ke perhitungan ASTM C680-23 sesuai geometri, kondisi batas, dan iterasi yang diperlukan; jangan mencampur nilai imperial dengan SI tanpa konversi.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Menunjukkan cara membaca kurva k(T_mean) pada datasheet material sebelum dimasukkan ke persamaan ASTM C680-23. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh pembacaan: datasheet memberi <i>k</i> sebesar 0,050 W/(m·K) pada 100 °C dan 0,058 W/(m·K) pada 200 °C. Untuk <i>T_mean</i> 150 °C, interpolasi linier memberi 0,054 W/(m·K), jika pendekatan tersebut diizinkan. Latihan: jelaskan mengapa memakai nilai 100 °C untuk permukaan insulasi yang bekerja pada suhu rata-rata jauh lebih tinggi dapat menyesatkan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 6.C berfokus khusus pada ketergantungan konduktivitas termal terhadap suhu rata-rata dan tidak mengulang rincian subbab berikutnya (&quot;Perilaku penyerapan air dan risiko korosi di bawah insulasi&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh angka hanya menunjukkan pembacaan dan interpolasi, bukan data rekomendasi untuk produk tertentu. Nilai nyata harus berasal dari datasheet yang sesuai, termasuk kondisi pengujian dan rentang suhu yang dinyatakan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 6.C bertumpu pada subbab sebelumnya (&quot;Spesifikasi standar mineral wool ASTM C547-17&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Perilaku penyerapan air dan risiko korosi di bawah insulasi&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Data <i>k(T_mean)</i> menghubungkan karakteristik material pada subbab A dan B dengan perhitungan teknis. Hasilnya tetap perlu ditafsirkan bersama kondisi air, cuaca, serta rincian pemasangan yang dibahas pada subbab D dan E.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok ketergantungan konduktivitas termal terhadap suhu rata-rata meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah membaca <i>k</i> tanpa memeriksa satuan, memakai nilai dari produk dengan densitas berbeda, atau menganggap kurva berlaku di luar rentang yang ditampilkan. Membulatkan angka terlalu dini juga dapat mengubah hasil, terutama ketika data dipakai dalam perhitungan iteratif.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Perilaku penyerapan air dan risiko korosi di bawah insulasi</h3></summary>
+<details>
+<summary><h3>D. Perilaku penyerapan air dan risiko korosi di bawah insulasi</h3></summary>
 
-  <p><strong>Brief:</strong> Mengevaluasi kerentanan serat mineral terhadap kelembapan serta pentingnya lapisan tahan air (water-repellent). [S2]</p>
+<p><strong>Brief:</strong> Pengendalian kelembapan merupakan bagian penting dari pemilihan dan pemeliharaan insulasi pada pipa logam.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 6.D mengenai perilaku penyerapan air dan risiko korosi di bawah insulasi, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks perbandingan material insulasi: fiberglass dan mineral wool [S2].</p>
+<h4>Tujuan</h4>
+<p>Bagian ini menguraikan bagaimana air yang masuk atau tertahan pada sistem insulasi dapat memengaruhi pipa dan kinerja termal. Fokusnya ialah mengenali jalur kelembapan, fungsi lapisan water-repellent, dan hubungan dengan korosi di bawah insulasi (CUI).</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada perilaku penyerapan air dan risiko korosi di bawah insulasi [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Serat mineral tidak boleh diasumsikan kebal terhadap air; paparan dan kondisi produk memengaruhi perilaku kelembapan.</li>
+<li>Air dapat masuk melalui sambungan, kerusakan jaket pelindung, atau detail terminasi yang tidak rapat.</li>
+<li>Lapisan tahan air (water-repellent) membantu mengurangi pembasahan, tetapi bukan pengganti jaket dan inspeksi yang baik.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>CUI adalah korosi pada permukaan luar pipa yang berkembang di bawah insulasi ketika kelembapan dan kondisi pendukungnya hadir. Water-repellent merupakan perlakuan yang membantu menolak atau mengurangi penyerapan air pada produk; sifat ini tidak membuat seluruh sistem kedap air. Penyerapan air dapat dinyatakan dengan metode dan satuan yang berbeda, sehingga angka antarproduk tidak boleh dibandingkan tanpa melihat prosedur uji. ASTM C547-17 [S2] menjadi rujukan spesifikasi mineral fiber pipe insulation; karakteristik tahan air perlu diverifikasi pada dokumen produk terkait.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 6.D disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk perilaku penyerapan air dan risiko korosi di bawah insulasi.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Penilaian lapangan dimulai dengan memeriksa sambungan jaket, penutup ujung, penetrasi, dan titik tempat air dapat berkumpul. Catat lokasi basah, kondisi pelapis, serta perubahan insulasi; bila ada indikasi CUI, tindak lanjuti dengan prosedur inspeksi yang disetujui untuk fasilitas tersebut. Verifikasi klaim water-repellent pada datasheet, lalu pastikan kompatibilitas lapisan luar, suhu, dan metode pemasangan. Jangan menggunakan satu angka penyerapan sebagai pengganti pemeriksaan sistem.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Mengevaluasi kerentanan serat mineral terhadap kelembapan serta pentingnya lapisan tahan air (water-repellent). Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Kasus lapangan: pipa luar ruang mengalami kebocoran kecil pada sambungan jaket setelah hujan. Insulasi di sekitar sambungan tampak lembap, sementara area lain masih kering. Latihan: tentukan tiga pemeriksaan awal—jalur masuk air, keadaan jaket, dan kondisi insulasi—kemudian jelaskan mengapa lapisan water-repellent saja tidak membuktikan pipa bebas CUI.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 6.D berfokus khusus pada perilaku penyerapan air dan risiko korosi di bawah insulasi dan tidak mengulang rincian subbab berikutnya (&quot;Pemilihan densitas, kemudahan pemasangan, dan ketahanan mekanis&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini bukan prosedur diagnosis korosi atau panduan perbaikan. Tingkat risiko dipengaruhi bahan pipa, suhu, lingkungan, durasi basah, dan kondisi pelindung. Keputusan inspeksi atau perbaikan harus mengikuti persyaratan fasilitas dan tenaga yang berwenang.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 6.D bertumpu pada subbab sebelumnya (&quot;Ketergantungan konduktivitas termal terhadap suhu rata-rata&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pemilihan densitas, kemudahan pemasangan, dan ketahanan mekanis&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Kelembapan dapat mengubah kondisi pemakaian dan menuntut perhatian lebih pada pemasangan serta pemeliharaan. Karena itu, pertimbangan ini melengkapi pemilihan densitas dan ketahanan mekanis pada subbab E, tanpa menggantikan evaluasi termal pada subbab C.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok perilaku penyerapan air dan risiko korosi di bawah insulasi meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan bahwa produk water-repellent membuat seluruh instalasi kedap air. Mengabaikan kerusakan jaket karena insulasi tampak utuh juga berisiko. Sebaliknya, noda luar tidak selalu membuktikan korosi; pemeriksaan perlu mempertimbangkan bukti kondisi di bawah insulasi.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Pemilihan densitas, kemudahan pemasangan, dan ketahanan mekanis</h3></summary>
+<details>
+<summary><h3>E. Pemilihan densitas, kemudahan pemasangan, dan ketahanan mekanis</h3></summary>
 
-  <p><strong>Brief:</strong> Membandingkan fiberglass ringan terhadap rock wool padat untuk area dengan getaran pipa dan beban lalu lintas perawatan. [S2]</p>
+<p><strong>Brief:</strong> Densitas dan ketahanan mekanis perlu dipertimbangkan bersama beban, getaran, akses, serta keterampilan pemasangan di lokasi.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 6.E mengenai pemilihan densitas, kemudahan pemasangan, dan ketahanan mekanis, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks perbandingan material insulasi: fiberglass dan mineral wool [S2].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini membandingkan kecenderungan fiberglass yang ringan dengan rock wool yang lebih padat untuk membantu pemilihan material secara kontekstual. Tujuannya bukan menetapkan pemenang universal, melainkan mengaitkan karakter produk dengan getaran pipa dan beban lalu lintas perawatan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada pemilihan densitas, kemudahan pemasangan, dan ketahanan mekanis [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Fiberglass ringan dapat mempermudah penanganan, pemotongan, dan pemasangan pada sejumlah konfigurasi pipa.</li>
+<li>Rock wool yang lebih padat dapat menjadi pertimbangan pada area dengan tuntutan ketahanan mekanis lebih tinggi.</li>
+<li>Getaran pipa, akses pekerja, penyangga, jaket, dan mutu sambungan memengaruhi pilihan akhir.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Densitas, <i>ρ</i>, menyatakan massa per satuan volume; densitas tinggi tidak otomatis menjamin insulasi termal lebih baik atau bebas kerusakan. Ketahanan mekanis dalam konteks ini mencakup kemampuan sistem menghadapi penanganan dan gangguan layanan yang relevan, bukan satu sifat material tunggal. ASTM C547-17 [S2] memberikan kerangka spesifikasi mineral fiber pipe insulation, tetapi kemudahan kerja dan kebutuhan dukungan harus dievaluasi pada produk serta kondisi pemasangan sebenarnya. Data fiberglass perlu diperiksa tersendiri, bukan diasumsikan setara.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 6.E disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pemilihan densitas, kemudahan pemasangan, dan ketahanan mekanis.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Buat matriks pemilihan dengan kolom: densitas produk, berat per panjang, suhu kerja, getaran, risiko benturan, akses perawatan, dan metode penguncian atau pelapisan. Tinjau datasheet untuk massa serta batas penggunaan, lalu lakukan pemeriksaan kompatibilitas dengan penyangga dan diameter pipa. Di area bergetar, cek kemungkinan celah, pergeseran, atau kerusakan sambungan setelah pemasangan. Pertimbangkan kebutuhan pelindung permukaan bila ada lalu lintas pekerja.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Membandingkan fiberglass ringan terhadap rock wool padat untuk area dengan getaran pipa dan beban lalu lintas perawatan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Kasus: pipa utilitas melewati koridor yang sering dilalui petugas, dengan getaran ringan dari mesin terdekat. Fiberglass ringan dapat memudahkan pemasangan pada segmen lurus, sedangkan rock wool lebih padat patut dievaluasi pada bagian yang berisiko tertabrak. Latihan: bandingkan kedua pilihan memakai matriks di atas, lalu identifikasi data produk dan detail pelindung yang masih perlu diminta sebelum keputusan dibuat.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 6.E berfokus khusus pada pemilihan densitas, kemudahan pemasangan, dan ketahanan mekanis dan tidak mengulang rincian pembuka Bab 7. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Perbandingan tersebut bersifat kualitatif dan tidak menetapkan nilai densitas, kekuatan, atau batas beban bagi produk tertentu. Beban lalu lintas tidak boleh langsung diteruskan ke insulasi tanpa sistem pelindung dan dukungan yang dirancang sesuai kebutuhan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 6.E bertumpu pada subbab sebelumnya (&quot;Perilaku penyerapan air dan risiko korosi di bawah insulasi&quot;) dan menjadi landasan langsung bagi pembuka Bab 7 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Susunan serat dan udara pada subbab A menjelaskan mengapa densitas bukan satu-satunya ukuran kinerja termal. Spesifikasi standar pada subbab B, nilai <i>k</i> pada subbab C, serta pengendalian air pada subbab D melengkapi proses pemilihan.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pemilihan densitas, kemudahan pemasangan, dan ketahanan mekanis meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari ialah memilih material hanya berdasarkan densitas atau harga per satuan volume. Menganggap semua rock wool tahan terhadap getaran, atau menganggap fiberglass selalu terlalu rapuh, sama-sama menyederhanakan persoalan. Keputusan perlu mempertimbangkan konfigurasi sistem, pelindung, metode pemasangan, dan data produk.</p>
 
-  </details>
+</details>
 
 </details>
 
 <details>
 <summary><h2>Bab 7: Material Suhu Tinggi dan Sel Tertutup: Calcium Silicate serta Foam</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas calcium silicate untuk suhu ekstrem, material foam sel tertutup untuk suhu rendah/dingin, serta kriteria pemilihan komparatifnya berdasarkan [S3], [S2], dan [S1].</p>
+<p><strong>Catatan:</strong> Bab ini membandingkan material insulasi berdasarkan suhu layanan, beban mekanis, dan pengendalian kelembapan. Pembaca memperoleh dasar untuk menyusun pilihan awal yang kemudian diverifikasi terhadap kondisi operasi dan dokumen teknis.</p>
 
-  <details>
-  <summary><h3>A. Karakteristik dan ketahanan tekan calcium silicate</h3></summary>
+<details>
+<summary><h3>A. Karakteristik dan ketahanan tekan calcium silicate</h3></summary>
 
-  <p><strong>Brief:</strong> Menjelaskan keunggulan kekuatan mekanis calcium silicate pada jalur uap tekanan tinggi dan area rawan injakan. [S3]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 7.A mengenai karakteristik dan ketahanan tekan calcium silicate, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks material suhu tinggi dan sel tertutup: calcium silicate serta foam [S3].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menjelaskan mengapa calcium silicate dipertimbangkan ketika insulasi harus menghadapi suhu tinggi sekaligus risiko beban tekan. Kekuatan mekanisnya dapat menjadi keunggulan pada jalur uap tekanan tinggi dan area yang rawan terinjak, tetapi pemilihan tetap perlu mempertimbangkan konstruksi pelindung dan kondisi pemasangan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada karakteristik dan ketahanan tekan calcium silicate [S3].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kuat tekan tinggi mendukung penggunaan pada lokasi yang memerlukan ketahanan terhadap beban mekanis.</li>
+<li>Jalur uap memerlukan penilaian suhu operasi, sambungan, dan perlindungan permukaan secara terpadu.</li>
+<li>Kerusakan akibat benturan atau air tetap perlu dicegah melalui perincian pemasangan dan pemeliharaan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S3]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Calcium silicate adalah material insulasi kaku yang digunakan pada layanan bersuhu tinggi. Kuat tekan menyatakan kemampuan material menahan beban tekan; nilainya harus diperoleh dari lembar data produk yang dipilih. Notasi <em>p</em> dapat digunakan untuk tekanan operasi pipa, sedangkan <em>q</em> menandai beban tekan pada lapisan insulasi. Jangan menyamakan tekanan fluida di dalam pipa dengan beban mekanis yang diterima insulasi.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 7.A disusun bertahap berdasarkan [S3] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk karakteristik dan ketahanan tekan calcium silicate.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk penilaian awal beban merata, gunakan tegangan tekan rata-rata σ = F/A, dengan F sebagai gaya dan A sebagai luas bidang penerima beban. Bandingkan hasilnya dengan nilai izin produsen, bukan dengan angka yang diasumsikan. Prosedurnya ialah memetakan titik injakan atau tumpuan, menentukan luas kontak, lalu memeriksa apakah pelindung luar menyalurkan beban tanpa menghancurkan material.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S3]: Menjelaskan keunggulan kekuatan mekanis calcium silicate pada jalur uap tekanan tinggi dan area rawan injakan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada jalur uap di koridor servis, teknisi mengidentifikasi dua lokasi yang mungkin terinjak. Jika gaya perkiraan 600 N tersebar pada bidang 0,03 m², tegangan rata-ratanya 20 kPa. Latihan: tentukan data kuat tekan produk yang perlu diminta dan jelaskan bagaimana kisi pelindung dapat mengurangi beban langsung. Calcium silicate berkekuatan tekan tinggi dibahas sebagai pilihan untuk kondisi mekanis semacam ini [S3] ASTM C533.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 7.A berfokus khusus pada karakteristik dan ketahanan tekan calcium silicate dan tidak mengulang rincian subbab berikutnya (&quot;Rentang suhu layanan dan persyaratan ASTM C533&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S3].</p>
+<h4>Batas Cakupan</h4>
+<p>Perhitungan sederhana tersebut tidak menggantikan pemeriksaan beban terpusat, benturan, getaran, atau ketahanan sistem lengkap. Kecocokan akhir harus merujuk pada spesifikasi produk dan desain penyangga.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 7.A bertumpu pada penutup Bab 6 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Rentang suhu layanan dan persyaratan ASTM C533&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S3].</p>
+<h4>Keterkaitan</h4>
+<p>Ketahanan mekanis perlu dibaca bersama batas suhu pada subbab B serta matriks pemilihan pada subbab F.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok karakteristik dan ketahanan tekan calcium silicate meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S3].</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menganggap insulasi berkekuatan tekan tinggi otomatis tahan terhadap semua bentuk benturan. Beban berulang, sambungan yang tidak rapat, dan air yang masuk tetap dapat menurunkan kinerja sistem.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Rentang suhu layanan dan persyaratan ASTM C533</h3></summary>
+<details>
+<summary><h3>B. Rentang suhu layanan dan persyaratan ASTM C533</h3></summary>
 
-  <p><strong>Brief:</strong> Merinci cakupan suhu 27–927 °C serta pengujian stabilitas dimensi dan susut termal sesuai ASTM C533. [S3]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 7.B mengenai rentang suhu layanan dan persyaratan astm c533, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks material suhu tinggi dan sel tertutup: calcium silicate serta foam [S3].</p>
+<h4>Tujuan</h4>
+<p>Bagian ini membahas rentang suhu calcium silicate dan cara menggunakan informasi standar secara bertanggung jawab dalam seleksi material. Rentang suhu layanan bukan satu-satunya kriteria: stabilitas dimensi, susut termal, kondisi operasi, dan ketentuan produk juga perlu diperiksa sebelum sistem ditetapkan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada rentang suhu layanan dan persyaratan astm c533 [S3].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Calcium silicate ASTM C533 memiliki rentang 27–927 °C [S3].</li>
+<li>Stabilitas dimensi dan susut termal merupakan aspek yang perlu diperhatikan pada paparan suhu.</li>
+<li>Dokumen standar dan lembar data produk harus ditinjau untuk memastikan persyaratan yang benar-benar berlaku.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S3]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Rentang suhu layanan adalah interval suhu yang dinyatakan untuk penggunaan material dalam kondisi tertentu. Susut termal berarti perubahan dimensi akibat paparan panas; notasi ΔL dapat menyatakan perubahan panjang, sedangkan L₀ adalah panjang awal. Stabilitas dimensi merujuk pada kemampuan produk mempertahankan bentuk dan ukuran sesuai kriteria yang ditetapkan dalam metode atau spesifikasi terkait.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 7.B disusun bertahap berdasarkan [S3] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk rentang suhu layanan dan persyaratan astm c533.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Susut relatif dapat dihitung sebagai ε = (L₀ − L₁)/L₀ × 100%, dengan L₁ sebagai panjang setelah paparan yang ditentukan. Nilai ini hanya bermakna jika kondisi uji, arah pengukuran, dan kriteria penerimaan diketahui. Prosedur seleksi: cocokkan suhu desain dengan rentang yang dinyatakan, periksa persyaratan stabilitas dimensi pada ASTM C533, lalu konfirmasikan nilai dan batas penggunaan melalui dokumen produk serta edisi standar yang berlaku.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S3]: Merinci cakupan suhu 27–927 °C serta pengujian stabilitas dimensi dan susut termal sesuai ASTM C533. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pipa proses beroperasi pada 650 °C. Suhu tersebut berada dalam rentang 27–927 °C yang dinyatakan untuk calcium silicate ASTM C533, tetapi hal itu belum membuktikan bahwa semua produk cocok. Jika sampel berubah dari 500 mm menjadi 496 mm, susut relatifnya 0,8%. Latihan: catat data paparan dan tanyakan apakah hasil tersebut memenuhi kriteria produk yang dipilih [S3] ASTM C533.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 7.B berfokus khusus pada rentang suhu layanan dan persyaratan astm c533 dan tidak mengulang rincian subbab berikutnya (&quot;Polyurethane (PUR) dan polyisocyanurate (PIR) untuk layanan dingin&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S3].</p>
+<h4>Batas Cakupan</h4>
+<p>Bab ini tidak menetapkan prosedur laboratorium rinci atau nilai batas penerimaan susut. Gunakan naskah ASTM C533 dan spesifikasi pembelian resmi untuk persyaratan pengujian yang tepat.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 7.B bertumpu pada subbab sebelumnya (&quot;Karakteristik dan ketahanan tekan calcium silicate&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Polyurethane (PUR) dan polyisocyanurate (PIR) untuk layanan dingin&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S3].</p>
+<h4>Keterkaitan</h4>
+<p>Hasil penilaian suhu dan susut melengkapi pertimbangan beban mekanis pada subbab A serta pemilihan material lintas suhu pada subbab F.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok rentang suhu layanan dan persyaratan astm c533 meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S3].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan kesesuaian hanya karena suhu operasi berada di dalam rentang. Mengabaikan perubahan dimensi, sambungan, dan variasi kondisi siklus panas dapat menghasilkan spesifikasi yang tidak memadai.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Polyurethane (PUR) dan polyisocyanurate (PIR) untuk layanan dingin</h3></summary>
+<details>
+<summary><h3>C. Polyurethane (PUR) dan polyisocyanurate (PIR) untuk layanan dingin</h3></summary>
 
-  <p><strong>Brief:</strong> Menguraikan struktur sel tertutup, konduktivitas rendah (~0,025 W/(m·K)), dan ketahanan terhadap difusi uap air. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 7.C mengenai polyurethane (pur) dan polyisocyanurate (pir) untuk layanan dingin, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks material suhu tinggi dan sel tertutup: calcium silicate serta foam [S1].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menguraikan alasan PUR dan PIR digunakan untuk layanan dingin, terutama ketika diperlukan konduktivitas termal rendah dan pengendalian perpindahan uap air. Fokusnya ialah memahami fungsi struktur sel tertutup tanpa menganggap bahwa material itu sendiri selalu menggantikan semua lapisan penghalang uap atau perlindungan sambungan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada polyurethane (pur) dan polyisocyanurate (pir) untuk layanan dingin [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Struktur sel tertutup membantu membatasi perpindahan panas dan difusi uap air.</li>
+<li>Konduktivitas termal PUR/PIR adalah sekitar k≈0,025 W/(m·K) [S1].</li>
+<li>Kinerja terpasang dipengaruhi ketebalan, kesinambungan sambungan, dan kondisi layanan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>PUR adalah polyurethane, sedangkan PIR adalah polyisocyanurate; keduanya merupakan foam dengan struktur sel tertutup yang dipakai pada aplikasi insulasi tertentu. Konduktivitas termal, dilambangkan k, menunjukkan kemampuan material menghantarkan panas. Simbol R dapat digunakan untuk tahanan termal lapisan homogen, sementara μ dapat dipakai sebagai lambang faktor resistansi difusi uap apabila data produk menyediakannya.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 7.C disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk polyurethane (pur) dan polyisocyanurate (pir) untuk layanan dingin.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk perkiraan satu dimensi melalui lapisan datar, R = L/k, dengan L sebagai ketebalan dalam meter dan k dalam W/(m·K). Prosedur penilaian mencakup penetapan suhu dan kelembapan desain, pemilihan ketebalan awal, lalu pemeriksaan sambungan serta detail penghalang uap. Jangan menganggap nilai k saja cukup untuk memprediksi kondensasi; evaluasi temperatur permukaan dan kondisi kelembapan juga diperlukan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menguraikan struktur sel tertutup, konduktivitas rendah (~0,025 W/(m·K)), dan ketahanan terhadap difusi uap air. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah panel PUR/PIR setebal 50 mm menggunakan k≈0,025 W/(m·K). Perkiraan tahanan lapisannya ialah R = 0,05/0,025 = 2,0 m²·K/W. Pada ruang pendingin, sambungan panel yang terbuka dapat menjadi jalur masuk uap meskipun inti memiliki sel tertutup. Latihan: bandingkan hasil tersebut dengan lapisan lain dan identifikasi detail sambungan yang harus disegel [S1] ASTM C680-23.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 7.C berfokus khusus pada polyurethane (pur) dan polyisocyanurate (pir) untuk layanan dingin dan tidak mengulang rincian subbab berikutnya (&quot;Elastomeric foam untuk sistem chilled water dan pipa kompak&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Nilai konduktivitas yang disebutkan adalah nilai acuan, bukan jaminan untuk setiap produk, suhu, atau kondisi penuaan. Rancangan akhir memerlukan data produk spesifik dan verifikasi kondisi kelembapan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 7.C bertumpu pada subbab sebelumnya (&quot;Rentang suhu layanan dan persyaratan ASTM C533&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Elastomeric foam untuk sistem chilled water dan pipa kompak&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Pemilihan foam untuk layanan dingin berhubungan dengan elastomeric foam pada subbab D dan cellular glass pada subbab E.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok polyurethane (pur) dan polyisocyanurate (pir) untuk layanan dingin meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan khas ialah menganggap sel tertutup berarti sistem kebal terhadap air. Celah, penetrasi, dan sambungan yang tidak menerus dapat tetap memungkinkan uap masuk dan menimbulkan kondensasi tersembunyi.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Elastomeric foam untuk sistem chilled water dan pipa kompak</h3></summary>
+<details>
+<summary><h3>D. Elastomeric foam untuk sistem chilled water dan pipa kompak</h3></summary>
 
-  <p><strong>Brief:</strong> Menilai fleksibilitas pemasangan dan pencegahan kondensasi pada jalur pipa berdiameter kecil. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 7.D mengenai elastomeric foam untuk sistem chilled water dan pipa kompak, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks material suhu tinggi dan sel tertutup: calcium silicate serta foam [S1].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menilai pemakaian elastomeric foam pada jaringan chilled water dan pipa berdiameter kecil. Fleksibilitas material membantu pemasangan di ruang sempit dan mengikuti belokan, tetapi pencegahan kondensasi bergantung pada ketebalan yang sesuai serta kesinambungan lapisan pengendali uap.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada elastomeric foam untuk sistem chilled water dan pipa kompak [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Elastomeric foam digunakan untuk sistem chilled water [S1].</li>
+<li>Kelenturan dapat memudahkan pemasangan pada pipa kompak, siku, dan cabang.</li>
+<li>Sambungan memanjang dan potongan pada fitting perlu ditutup secara konsisten untuk membatasi kondensasi.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Elastomeric foam adalah insulasi berbasis busa lentur yang dapat mengikuti geometri pipa. Chilled water berarti air dingin yang bersirkulasi untuk keperluan pendinginan. Temperatur permukaan luar insulasi dilambangkan Tₛ, sedangkan titik embun udara sekitar dilambangkan Tdp. Risiko kondensasi muncul apabila permukaan berada di bawah titik embun dan kelembapan mencapai permukaan tersebut.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 7.D disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk elastomeric foam untuk sistem chilled water dan pipa kompak.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan pemeriksaan sederhana Tₛ &gt; Tdp sebagai sasaran awal pencegahan kondensasi pada permukaan luar. Perancang perlu memperoleh suhu air, suhu dan kelembapan ruang, serta data material; setelah itu, tentukan ketebalan berdasarkan metode perhitungan yang sesuai. Prosedur pemasangan mencakup pemotongan rapi, penutupan sambungan tanpa celah, dan pemeriksaan ulang pada katup serta penyangga yang dapat menjadi titik lemah.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menilai fleksibilitas pemasangan dan pencegahan kondensasi pada jalur pipa berdiameter kecil. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada pipa chilled water di atas plafon, suhu permukaan luar terukur 18 °C, sementara titik embun ruang diperkirakan 20 °C. Karena 18 °C lebih rendah daripada 20 °C, permukaan berisiko berkondensasi; sambungan yang terbuka perlu diperiksa dan ketebalan dievaluasi ulang. Latihan: buat daftar tiga lokasi inspeksi prioritas pada cabang pipa berdiameter kecil [S1] Incropera 8e.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 7.D berfokus khusus pada elastomeric foam untuk sistem chilled water dan pipa kompak dan tidak mengulang rincian subbab berikutnya (&quot;Cellular glass sebagai solusi tahan lembap dan tahan api&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh ini merupakan pemeriksaan lapangan awal, bukan desain ketebalan definitif. Kondisi ventilasi, perubahan kelembapan, dan akurasi alat ukur dapat mengubah hasil evaluasi.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 7.D bertumpu pada subbab sebelumnya (&quot;Polyurethane (PUR) dan polyisocyanurate (PIR) untuk layanan dingin&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Cellular glass sebagai solusi tahan lembap dan tahan api&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Pertimbangan pengendalian uap menghubungkan elastomeric foam dengan PUR/PIR pada subbab C dan cellular glass pada subbab E.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok elastomeric foam untuk sistem chilled water dan pipa kompak meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Pemasang kadang membiarkan celah kecil di sekitar penyangga karena dianggap tidak berarti. Pada sistem dingin, celah setempat dapat menjadi jalur kelembapan dan memicu tetesan yang merusak plafon atau komponen di bawahnya.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Cellular glass sebagai solusi tahan lembap dan tahan api</h3></summary>
+<details>
+<summary><h3>E. Cellular glass sebagai solusi tahan lembap dan tahan api</h3></summary>
 
-  <p><strong>Brief:</strong> Menganalisis permeabilitas uap mendekati nol untuk aplikasi suhu dingin dan kriogenik kritis. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 7.E mengenai cellular glass sebagai solusi tahan lembap dan tahan api, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks material suhu tinggi dan sel tertutup: calcium silicate serta foam [S1].</p>
+<h4>Tujuan</h4>
+<p>Bagian ini membahas cellular glass sebagai kandidat untuk layanan yang menuntut pengendalian kelembapan dan ketahanan terhadap api. Permeabilitas uapnya mendekati nol, sehingga material ini dapat dipertimbangkan pada aplikasi dingin dan kriogenik kritis, dengan tetap memperhatikan rancangan sambungan serta persyaratan sistem secara keseluruhan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada cellular glass sebagai solusi tahan lembap dan tahan api [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Cellular glass bersifat anti-lembap dan memiliki permeabilitas uap mendekati nol [S1].</li>
+<li>Karakter tersebut relevan untuk aplikasi suhu dingin dan kriogenik yang kritis.</li>
+<li>Ketahanan api dan kesesuaian sistem harus diverifikasi melalui data produk serta ketentuan proyek.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Cellular glass adalah insulasi berbahan kaca dengan struktur seluler. Permeabilitas uap menyatakan kecenderungan uap air melewati material; simbol δ dapat digunakan untuk menyatakannya apabila data tersedia. Istilah “mendekati nol” menggambarkan karakteristik umum yang relevan di sini, bukan nilai numerik mutlak. Kriogenik merujuk pada layanan bersuhu sangat rendah yang membutuhkan pengendalian panas dan kelembapan secara cermat.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 7.E disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk cellular glass sebagai solusi tahan lembap dan tahan api.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk aliran uap melalui lapisan homogen, laju perpindahan secara konseptual bergantung pada permeabilitas, luas, beda tekanan uap, dan ketebalan: laju ∝ δAΔp/L. Hubungan ini membantu menata faktor yang perlu diperiksa, tetapi tidak menggantikan metode desain. Prosedur seleksi meliputi pemeriksaan suhu minimum, detail penutupan sambungan, kompatibilitas pelapis, dan dokumen ketahanan api yang berlaku bagi produk serta rakitan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menganalisis permeabilitas uap mendekati nol untuk aplikasi suhu dingin dan kriogenik kritis. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada jalur kriogenik dalam area lembap, tim proyek membandingkan cellular glass dengan foam. Mereka mencatat bahwa permeabilitas uap cellular glass mendekati nol, lalu memeriksa titik sambungan dan penetrasi karena uap dapat masuk melalui detail yang tidak tertutup. Latihan: susun daftar bukti produk yang perlu diperiksa untuk klaim ketahanan api dan kesesuaian suhu rendah [S1] ASTM C680-23.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 7.E berfokus khusus pada cellular glass sebagai solusi tahan lembap dan tahan api dan tidak mengulang rincian subbab berikutnya (&quot;Matriks keputusan pemilihan material lintas rentang suhu&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Karakter material tidak dengan sendirinya membuktikan bahwa rakitan pipa memenuhi ketentuan kebakaran atau kinerja kriogenik proyek. Klasifikasi dan pemasangan harus diverifikasi secara terpisah.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 7.E bertumpu pada subbab sebelumnya (&quot;Elastomeric foam untuk sistem chilled water dan pipa kompak&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Matriks keputusan pemilihan material lintas rentang suhu&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Perbandingan dengan foam sel tertutup pada subbab C dan elastomeric foam pada subbab D membantu mengidentifikasi prioritas kelembapan tiap aplikasi.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok cellular glass sebagai solusi tahan lembap dan tahan api meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Anggapan bahwa permeabilitas material yang sangat rendah meniadakan kebutuhan penyegelan sambungan merupakan kekeliruan. Kinerja lapangan juga ditentukan oleh penutup, penetrasi, dan mutu pengerjaan.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>F. Matriks keputusan pemilihan material lintas rentang suhu</h3></summary>
+<details>
+<summary><h3>F. Matriks keputusan pemilihan material lintas rentang suhu</h3></summary>
 
-  <p><strong>Brief:</strong> Menyusun panduan seleksi praktis antara fiberglass, mineral wool, foam, dan calcium silicate berdasarkan suhu, beban mekanis, dan biaya. [S3]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 7.F mengenai matriks keputusan pemilihan material lintas rentang suhu, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks material suhu tinggi dan sel tertutup: calcium silicate serta foam [S3].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menyusun kerangka seleksi awal untuk membandingkan fiberglass, mineral wool, foam, dan calcium silicate. Matriks membantu menimbang suhu, beban mekanis, kelembapan, serta biaya tanpa mengubah perbandingan umum menjadi pengganti spesifikasi teknis atau verifikasi oleh perancang.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada matriks keputusan pemilihan material lintas rentang suhu [S3].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Fiberglass dan mineral wool dapat dipertimbangkan berdasarkan rentang suhu produk dan kebutuhan sistem.</li>
+<li>Foam relevan ketika layanan dingin dan pengendalian kelembapan menjadi pertimbangan utama.</li>
+<li>Calcium silicate dapat diprioritaskan saat suhu tinggi dan ketahanan tekan penting, dengan biaya dinilai pada tingkat sistem.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S3]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Matriks keputusan adalah tabel yang membandingkan opsi menurut kriteria yang telah ditetapkan. Notasi T merujuk pada suhu layanan, M pada kebutuhan beban mekanis, H pada tuntutan pengendalian kelembapan, dan C pada biaya terpasang. Skor ordinal, misalnya rendah, sedang, atau tinggi, hanya berguna untuk menyaring pilihan; skor tersebut bukan data sifat material dan harus didukung oleh lembar data.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 7.F disusun bertahap berdasarkan [S3] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk matriks keputusan pemilihan material lintas rentang suhu.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Jika tim memakai pembobotan, skor total dapat ditulis S = Σ(wᵢrᵢ), dengan wᵢ sebagai bobot kriteria dan rᵢ sebagai nilai opsi pada kriteria tersebut. Tetapkan dahulu batas wajib, seperti kesesuaian suhu, lalu bandingkan opsi yang lolos berdasarkan beban, kelembapan, dan biaya. Verifikasi angka setiap produk sebelum keputusan pembelian; jangan memberi skor seolah-olah semua produk satu kategori memiliki sifat identik.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S3]: Menyusun panduan seleksi praktis antara fiberglass, mineral wool, foam, dan calcium silicate berdasarkan suhu, beban mekanis, dan biaya. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk jalur panas dengan risiko injakan, tim memberi prioritas pada T dan M; calcium silicate masuk daftar evaluasi karena kuat tekan tinggi dan rentang ASTM C533 27–927 °C [S3]. Untuk chilled water, mereka menilai foam atau cellular glass menurut pengendalian uap serta rincian sambungan. Latihan: buat matriks tiga opsi dengan bobot suhu 4, mekanis 3, kelembapan 2, dan biaya 1; nyatakan data produk yang masih belum tersedia.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 7.F berfokus khusus pada matriks keputusan pemilihan material lintas rentang suhu dan tidak mengulang rincian pembuka Bab 8. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S3].</p>
+<h4>Batas Cakupan</h4>
+<p>Kerangka ini tidak memberi peringkat universal dan tidak menyebut harga pasar. Nilai biaya harus mencakup pemasangan, pelindung, pemeliharaan, serta konsekuensi kegagalan yang relevan bagi proyek.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 7.F bertumpu pada subbab sebelumnya (&quot;Cellular glass sebagai solusi tahan lembap dan tahan api&quot;) dan menjadi landasan langsung bagi pembuka Bab 8 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S3].</p>
+<h4>Keterkaitan</h4>
+<p>Matriks merangkum karakter calcium silicate pada A–B, foam pada C–D, dan cellular glass pada E untuk membantu seleksi awal yang konsisten.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok matriks keputusan pemilihan material lintas rentang suhu meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S3].</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari adalah memilih berdasarkan satu skor atau harga pembelian saja. Material dengan biaya awal rendah belum tentu paling sesuai bila beban mekanis, suhu, dan pengendalian kelembapan tidak terpenuhi.</p>
 
-  </details>
+</details>
 
 </details>
 
 <details>
 <summary><h2>Bab 8: Ketebalan Insulasi Optimal dan Analisis Trade-Off Biaya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menguraikan cara menentukan ketebalan insulasi ekonomis yang menyeimbangkan nilai energi terbuang terhadap biaya modal dan pemasangan mengikuti prinsip [S1] dan [S4].</p>
+<p><strong>Catatan:</strong> Bab ini menghubungkan kinerja termal insulasi dengan biaya sepanjang umur layanan dan persyaratan keselamatan. Contoh DN100 membantu menunjukkan bahwa pilihan ketebalan perlu mempertimbangkan manfaat penghematan yang makin kecil, bukan hanya penurunan rugi panas.</p>
 
-  <details>
-  <summary><h3>A. Hukum hasil yang semakin menurun pada penambahan tebal insulasi</h3></summary>
+<details>
+<summary><h3>A. Hukum hasil yang semakin menurun pada penambahan tebal insulasi</h3></summary>
 
-  <p><strong>Brief:</strong> Membandingkan penurunan rugi DN100 pada t = 25 mm (101,55 W/m; 81,1%), 50 mm (63,25 W/m; 88,3%), 75 mm (48,62 W/m; 91,0%), dan 100 mm (40,77 W/m; 92,4%). [S4]</p>
+<p><strong>Brief:</strong> Membaca perubahan rugi panas DN100 sebagai manfaat marginal yang berkurang saat ketebalan insulasi bertambah.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 8.A mengenai hukum hasil yang semakin menurun pada penambahan tebal insulasi, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks ketebalan insulasi optimal dan analisis trade-off biaya [S4].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menjelaskan mengapa penambahan insulasi tetap menurunkan rugi panas, tetapi tambahan penghematan untuk setiap kenaikan ketebalan cenderung mengecil. Perbandingan angka membantu membedakan penghematan kumulatif dari manfaat marginal.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada hukum hasil yang semakin menurun pada penambahan tebal insulasi [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kasus acuan menggunakan DN100 dengan OD=114,3 mm, Ti=180 °C, Ta=30 °C, mineral wool k=0,045, dan h_o=10.</li>
+<li>Rugi pipa tanpa insulasi adalah 538,63 W/m; ketebalan 25 mm memberi 101,55 W/m dan hemat 81,1%.</li>
+<li>Ketebalan 50, 75, dan 100 mm masing-masing menghasilkan 63,25, 48,62, dan 40,77 W/m, dengan penghematan 88,3%, 91,0%, dan 92,4% [S1][S4].</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Rugi panas linear, q′, dinyatakan dalam W/m. Penghematan persentase membandingkan penurunan q′ terhadap kondisi tanpa insulasi. Pada data contoh, Ts adalah suhu permukaan luar, sedangkan t menunjukkan tebal insulasi radial.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 8.A disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk hukum hasil yang semakin menurun pada penambahan tebal insulasi.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung penghematan sebagai 100 × (q′bare − q′t)/q′bare. Selanjutnya, bandingkan perubahan q′ antara ketebalan berurutan, bukan hanya persentase total. Dari 25 ke 50 mm, q′ turun 38,30 W/m; dari 75 ke 100 mm, penurunannya hanya 7,85 W/m. Nilai-nilai ini memperlihatkan hasil tambahan yang menyusut.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Membandingkan penurunan rugi DN100 pada t = 25 mm (101,55 W/m; 81,1%), 50 mm (63,25 W/m; 88,3%), 75 mm (48,62 W/m; 91,0%), dan 100 mm (40,77 W/m; 92,4%). Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk estimasi awal, bandingkan pilihan 50 dan 75 mm: tambahan 25 mm mengurangi rugi sebesar 14,63 W/m. Latihan: hitung penurunan dari 50 ke 75 mm sebagai persentase terhadap q′ pada 50 mm, lalu jelaskan mengapa hasil itu berbeda dari penghematan terhadap pipa telanjang.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 8.A berfokus khusus pada hukum hasil yang semakin menurun pada penambahan tebal insulasi dan tidak mengulang rincian subbab berikutnya (&quot;Komponen biaya modal, tenaga kerja, dan jaket pelindung&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Data berlaku untuk kondisi contoh yang disebutkan, bukan jaminan kinerja semua produk atau instalasi. Perubahan geometri, sifat material, kondisi permukaan, dan lingkungan dapat mengubah hasil.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 8.A bertumpu pada penutup Bab 7 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Komponen biaya modal, tenaga kerja, dan jaket pelindung&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Kurva hasil termal ini menjadi masukan bagi perbandingan biaya pada subbab C. Data contoh juga mencatat Ts=49,7 °C pada 25 mm, 39,4 °C pada 50 mm, 35,9 °C pada 75 mm, dan 34,1 °C pada 100 mm; suhu tersebut relevan bagi pembahasan keselamatan pada subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok hukum hasil yang semakin menurun pada penambahan tebal insulasi meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap penghematan 88,3% pada 50 mm berarti tambahan 25 mm akan memberi penghematan 88,3% lagi. Angka tersebut bersifat kumulatif terhadap kondisi tanpa insulasi, bukan besaran manfaat marginal.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Komponen biaya modal, tenaga kerja, dan jaket pelindung</h3></summary>
+<details>
+<summary><h3>B. Komponen biaya modal, tenaga kerja, dan jaket pelindung</h3></summary>
 
-  <p><strong>Brief:</strong> Memisahkan biaya material per meter, biaya pemasangan di ketinggian, serta kenaikan diameter jaket luar. [S1]</p>
+<p><strong>Brief:</strong> Menguraikan unsur biaya pemasangan agar pemilihan ketebalan tidak hanya bertumpu pada harga material insulasi.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 8.B mengenai komponen biaya modal, tenaga kerja, dan jaket pelindung, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks ketebalan insulasi optimal dan analisis trade-off biaya [S1].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini membantu menyusun perkiraan biaya awal yang mencerminkan kebutuhan proyek. Harga per meter insulasi hanyalah satu bagian; akses kerja, pemasangan, dan jaket pelindung dapat mengubah perbandingan antaropsi secara berarti.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada komponen biaya modal, tenaga kerja, dan jaket pelindung [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Catat biaya material per meter untuk ketebalan dan jenis produk yang dibandingkan.</li>
+<li>Pisahkan tenaga kerja umum dari tambahan biaya pemasangan di ketinggian atau pada akses terbatas.</li>
+<li>Perhitungkan kenaikan diameter jaket luar, kebutuhan sambungan, dan material pelindung sesuai rancangan [S1] ASTM C680-23.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>C<sub>m</sub> adalah biaya material insulasi per panjang pipa; C<sub>p</sub> mewakili biaya pemasangan; C<sub>j</sub> adalah biaya jaket dan perlengkapannya. C<sub>0</sub> menyatakan jumlah biaya awal per meter. Semua angka biaya harus memakai mata uang, tahun harga, dan satuan panjang yang konsisten.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 8.B disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk komponen biaya modal, tenaga kerja, dan jaket pelindung.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Susun C<sub>0</sub>(t)=C<sub>m</sub>(t)+C<sub>p</sub>(t)+C<sub>j</sub>(t), dengan komponen terpisah agar asumsi dapat diperiksa. Minta harga material untuk tiap ketebalan, ukur panjang dan kondisi akses, lalu tambahkan jam kerja serta kebutuhan penyangga atau pelindung yang relevan. Diameter jaket dapat diperkirakan dari diameter luar pipa ditambah dua kali tebal insulasi dan lapisan terkait; gunakan dimensi rancangan aktual untuk pengadaan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Memisahkan biaya material per meter, biaya pemasangan di ketinggian, serta kenaikan diameter jaket luar. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Misalkan jalur DN100 sepanjang 40 m berada di rak tinggi. Buat dua penawaran terpisah untuk 50 dan 75 mm: masukkan harga material per meter, jam kerja akses tinggi, serta harga jaket dengan diameter yang sesuai. Latihan: identifikasi komponen mana yang meningkat karena pilihan 75 mm dan mana yang tetap.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 8.B berfokus khusus pada komponen biaya modal, tenaga kerja, dan jaket pelindung dan tidak mengulang rincian subbab berikutnya (&quot;Konsep biaya total tahunan dan titik minimum kurva biaya&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Tanpa daftar harga dan kondisi proyek, angka biaya tidak dapat ditetapkan. Kebutuhan perlindungan cuaca, korosi, dan penyangga perlu mengikuti spesifikasi fasilitas, bukan asumsi generik.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 8.B bertumpu pada subbab sebelumnya (&quot;Hukum hasil yang semakin menurun pada penambahan tebal insulasi&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Konsep biaya total tahunan dan titik minimum kurva biaya&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Biaya awal yang telah dipisahkan menjadi masukan untuk annualisasi pada subbab C. Pemilihan produk dan penerapan pada pipa perlu diverifikasi terhadap ketentuan yang berlaku, termasuk rujukan ASTM C680-23 untuk penghitungan aliran panas.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok komponen biaya modal, tenaga kerja, dan jaket pelindung meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Membandingkan harga bahan saja dapat membuat opsi yang tampak murah menjadi mahal setelah akses, tenaga kerja, dan jaket dihitung. Kesalahan lain ialah menghitung diameter jaket seolah-olah tidak berubah saat ketebalan insulasi bertambah.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Konsep biaya total tahunan dan titik minimum kurva biaya</h3></summary>
+<details>
+<summary><h3>C. Konsep biaya total tahunan dan titik minimum kurva biaya</h3></summary>
 
-  <p><strong>Brief:</strong> Menentukan ketebalan optimal dari jumlah biaya energi tahunan ditambah biaya modal tahunan teramortisasi. [S1]</p>
+<p><strong>Brief:</strong> Menentukan cara membandingkan pengeluaran energi tahunan dengan biaya modal yang dialokasikan per tahun.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 8.C mengenai konsep biaya total tahunan dan titik minimum kurva biaya, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks ketebalan insulasi optimal dan analisis trade-off biaya [S1].</p>
+<h4>Tujuan</h4>
+<p>Tujuan subbab ini adalah menemukan ketebalan yang memberikan biaya tahunan gabungan terendah dalam batas asumsi ekonomi yang dinyatakan. Titik minimum bukan sifat tetap suatu material; hasilnya bergantung pada harga energi, lama operasi, dan biaya modal.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada konsep biaya total tahunan dan titik minimum kurva biaya [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Ubah rugi panas per meter menjadi energi tahunan menggunakan panjang pipa dan jam operasi.</li>
+<li>Konversikan biaya modal awal menjadi beban tahunan dengan faktor amortisasi yang dipilih.</li>
+<li>Jumlahkan biaya energi dan biaya modal tahunan untuk setiap ketebalan, lalu bandingkan totalnya [S1] ASTM C680-23.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>E<sub>t</sub> adalah energi tahunan yang hilang pada ketebalan t; p<sub>e</sub> ialah harga energi per satuan energi; A<sub>0</sub> adalah biaya modal awal; dan f<sub>a</sub> merupakan faktor annualisasi. Biaya total tahunan per meter dinyatakan C<sub>ta</sub>(t).</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 8.C disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk konsep biaya total tahunan dan titik minimum kurva biaya.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk rugi panas konstan, E<sub>t</sub>=q′<sub>t</sub> × L × H × 3600, dalam joule jika H dinyatakan dalam jam. Konversikan ke satuan energi yang digunakan dalam tarif. Hitung C<sub>ta</sub>(t)=p<sub>e</sub>E<sub>t</sub>+f<sub>a</sub>A<sub>0</sub>, dengan basis panjang yang sama. Evaluasi beberapa kandidat ketebalan; jangan menyimpulkan minimum hanya dari dua titik. Masukkan eskalasi harga atau variasi beban hanya bila tersedia dasar analisisnya.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menentukan ketebalan optimal dari jumlah biaya energi tahunan ditambah biaya modal tahunan teramortisasi. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Gunakan kasus DN100 subbab A untuk membandingkan 50 dan 75 mm. Kalikan masing-masing q′ dengan panjang jalur serta jam operasi tahunan, kemudian kalikan energi itu dengan tarif. Tambahkan biaya modal tahunan masing-masing pilihan. Latihan: tentukan berapa pengurangan biaya energi yang diperlukan agar kenaikan annualisasi modal untuk 75 mm terimbangi.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 8.C berfokus khusus pada konsep biaya total tahunan dan titik minimum kurva biaya dan tidak mengulang rincian subbab berikutnya (&quot;Kendala keselamatan sentuh dan batas suhu permukaan&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Perhitungan sederhana menganggap kondisi operasi representatif dan parameter ekonomi tetap. Analisis arus kas rinci dapat memerlukan pajak, pemeliharaan, penggantian, tingkat diskonto, serta perubahan pola produksi.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 8.C bertumpu pada subbab sebelumnya (&quot;Komponen biaya modal, tenaga kerja, dan jaket pelindung&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Kendala keselamatan sentuh dan batas suhu permukaan&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Rugi panas dari subbab A dan komponen biaya dari subbab B dipadukan di sini. Jika biaya total minimum menghasilkan suhu permukaan yang tidak memenuhi persyaratan personel, keputusan akhir harus mengikuti kendala keselamatan pada subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok konsep biaya total tahunan dan titik minimum kurva biaya meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Mencampur biaya modal sekali bayar dengan biaya energi tahunan tanpa mengubah keduanya ke basis waktu yang sebanding akan menggeser titik minimum secara keliru.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Kendala keselamatan sentuh dan batas suhu permukaan</h3></summary>
+<details>
+<summary><h3>D. Kendala keselamatan sentuh dan batas suhu permukaan</h3></summary>
 
-  <p><strong>Brief:</strong> Menjelaskan kondisi saat kriteria keselamatan personel memaksa ketebalan melebihi nilai optimum ekonomis murni. [S1]</p>
+<p><strong>Brief:</strong> Memperlakukan suhu permukaan sebagai batas desain yang dapat mengesampingkan pilihan paling murah secara ekonomi.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 8.D mengenai kendala keselamatan sentuh dan batas suhu permukaan, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks ketebalan insulasi optimal dan analisis trade-off biaya [S1].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menunjukkan bahwa optimasi biaya tidak berdiri sendiri ketika personel dapat menyentuh permukaan panas. Batas suhu yang berlaku harus ditentukan berdasarkan konteks paparan dan aturan proyek, kemudian menjadi syarat kelayakan kandidat ketebalan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada kendala keselamatan sentuh dan batas suhu permukaan [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Bedakan tujuan penghematan energi dari pencegahan cedera akibat kontak dengan permukaan.</li>
+<li>Gunakan suhu permukaan hasil perhitungan atau pengukuran pada kondisi operasi yang mewakili paparan.</li>
+<li>Apabila ambang keselamatan mensyaratkan suhu lebih rendah, pilih ketebalan yang memenuhi syarat meskipun biaya totalnya lebih tinggi [S1] ASTM C680-23.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>T<sub>s</sub> adalah suhu permukaan luar insulasi atau jaket pada lokasi yang dinilai. T<sub>lim</sub> merupakan batas suhu permukaan yang ditetapkan oleh ketentuan keselamatan atau kajian risiko proyek. Kandidat layak jika T<sub>s</sub> tidak melampaui T<sub>lim</sub> sesuai kriteria yang digunakan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 8.D disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk kendala keselamatan sentuh dan batas suhu permukaan.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tentukan T<sub>lim</sub> dari persyaratan fasilitas yang relevan; jangan menyalin angka batas dari proyek lain tanpa verifikasi. Hitung suhu permukaan untuk kandidat yang sama dengan kondisi operasi desain, lalu cocokkan hasilnya terhadap T<sub>lim</sub>. Jika nilai tidak memenuhi, naikkan ketebalan atau rancang penghalang akses dan lakukan evaluasi ulang. Periksa titik panas setempat, sambungan, dan bagian yang mungkin tidak tertutup sempurna.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menjelaskan kondisi saat kriteria keselamatan personel memaksa ketebalan melebihi nilai optimum ekonomis murni. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada contoh DN100, Ts=49,7 °C untuk 25 mm dan 39,4 °C untuk 50 mm; pada 75 dan 100 mm, Ts masing-masing 35,9 °C dan 34,1 °C. Jika persyaratan proyek menetapkan nilai di bawah 40 °C, 25 mm tidak memenuhi, sementara data nominal 50 mm berada di bawah ambang tersebut. Latihan: bahas perlunya margin terhadap ketidakpastian pengukuran.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 8.D berfokus khusus pada kendala keselamatan sentuh dan batas suhu permukaan dan tidak mengulang rincian subbab berikutnya (&quot;Penerapan lapisan ganda (double-layer) dengan sambungan selang-seling&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Angka contoh bukan batas keselamatan universal. Penilaian risiko harus memperhitungkan jenis kontak, durasi paparan, kondisi permukaan, serta ketentuan yurisdiksi dan tempat kerja.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 8.D bertumpu pada subbab sebelumnya (&quot;Konsep biaya total tahunan dan titik minimum kurva biaya&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Penerapan lapisan ganda (double-layer) dengan sambungan selang-seling&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Hasil ini menyaring opsi yang diperoleh dari analisis ekonomi subbab C. Pemasangan yang rapi, termasuk susunan lapisan pada subbab E, membantu menjaga kinerja termal yang diasumsikan.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok kendala keselamatan sentuh dan batas suhu permukaan meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap ketebalan dengan biaya tahunan terendah otomatis aman dapat mengabaikan paparan pekerja. Mengandalkan suhu rata-rata juga dapat luput dari titik lokal yang lebih panas.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Penerapan lapisan ganda (double-layer) dengan sambungan selang-seling</h3></summary>
+<details>
+<summary><h3>E. Penerapan lapisan ganda (double-layer) dengan sambungan selang-seling</h3></summary>
 
-  <p><strong>Brief:</strong> Menunjukkan alasan penggunaan dua lapis offset pada pipa panas suhu tinggi untuk memutus celah konveksi. [S2]</p>
+<p><strong>Brief:</strong> Menjelaskan fungsi susunan dua lapis offset dalam mengurangi jalur celah menerus pada insulasi pipa panas.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 8.E mengenai penerapan lapisan ganda (double-layer) dengan sambungan selang-seling, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks ketebalan insulasi optimal dan analisis trade-off biaya [S2].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini memperkenalkan prinsip pemasangan dua lapisan dengan sambungan yang tidak segaris. Susunan tersebut membantu menghindari celah menerus dari sisi dalam ke sisi luar, terutama ketika pipa beroperasi pada suhu tinggi dan detail sambungan berpengaruh pada kinerja sistem.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada penerapan lapisan ganda (double-layer) dengan sambungan selang-seling [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tempatkan sambungan lapisan luar bergeser dari sambungan lapisan dalam.</li>
+<li>Periksa rapatnya pertemuan material pada keliling pipa dan sepanjang jalur.</li>
+<li>Pastikan penyangga, pita pengikat, serta jaket tidak merusak susunan offset saat pemasangan [S2] ASTM C547-17.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Lapisan dalam adalah material yang menempel lebih dekat ke pipa; lapisan luar menutupinya. Sambungan selang-seling atau offset berarti garis pertemuan kedua lapisan tidak berada pada posisi yang sama. Celah menerus adalah jalur terbuka yang berpotensi memungkinkan pergerakan udara atau perpindahan panas lokal.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 8.E disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk penerapan lapisan ganda (double-layer) dengan sambungan selang-seling.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Rencanakan pembagian keliling dan panjang potongan sebelum pemasangan. Pasang lapisan pertama dengan sambungan rapat, kemudian geser sambungan lapisan kedua agar menutup garis sambungan sebelumnya. Amankan tiap lapis tanpa menekan material secara berlebihan; lanjutkan dengan jaket pelindung. Lakukan pemeriksaan visual pada sambungan memanjang, sambungan keliling, siku, katup, dan penetrasi. Gunakan detail serta panduan produk yang sesuai dengan layanan dan temperatur rancangan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Menunjukkan alasan penggunaan dua lapis offset pada pipa panas suhu tinggi untuk memutus celah konveksi. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada jalur panas DN100 dengan dua lapis, teknisi melihat bahwa sambungan memanjang lapisan luar tepat berada di atas sambungan lapisan dalam. Tandai lokasi tersebut sebagai pekerjaan ulang: geser potongan lapisan luar sehingga pertemuan material menutup jalur celah di lapisan pertama. Latihan: buat sketsa sambungan di siku pipa dan tandai lokasi inspeksi sebelum jaket dipasang.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 8.E berfokus khusus pada penerapan lapisan ganda (double-layer) dengan sambungan selang-seling dan tidak mengulang rincian pembuka Bab 9. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Offset sambungan tidak menggantikan pemilihan material yang sesuai, ketebalan desain, atau pelaksanaan detail sistem. Kebutuhan spesifik harus diperiksa terhadap spesifikasi proyek dan petunjuk produsen.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 8.E bertumpu pada subbab sebelumnya (&quot;Kendala keselamatan sentuh dan batas suhu permukaan&quot;) dan menjadi landasan langsung bagi pembuka Bab 9 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Lapisan ganda dapat mendukung konsistensi kinerja termal dan suhu permukaan yang dibahas pada subbab D. Karena itu, kualitas pekerjaan pemasangan perlu diperhitungkan bersama pilihan ketebalan dan biaya.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok penerapan lapisan ganda (double-layer) dengan sambungan selang-seling meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Menyusun kedua lapisan dengan sambungan segaris menciptakan jalur yang tidak diinginkan dan meniadakan manfaat offset. Menutup jaket sebelum memeriksa sambungan juga membuat cacat tersembunyi lebih sulit diperbaiki.</p>
 
-  </details>
-
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Perhitungan Penghematan Energi dan Periode Pengembalian Modal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menyajikan prosedur kuantitatif evaluasi kelayakan finansial proyek isolasi pipa menggunakan metrik penghematan tahunan dan simple payback berdasarkan [S4] dan [S1].</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara menerjemahkan pengurangan kehilangan kalor menjadi penghematan energi dan biaya yang dapat ditinjau untuk keputusan investasi. Hasil perhitungan merupakan estimasi yang perlu disesuaikan dengan kondisi operasi, tarif energi, dan batas sistem pabrik.</p>
 
-  <details>
-  <summary><h3>A. Perhitungan selisih laju rugi kalor dan jam operasi tahunan</h3></summary>
+<details>
+<summary><h3>A. Perhitungan selisih laju rugi kalor dan jam operasi tahunan</h3></summary>
 
-  <p><strong>Brief:</strong> Menghitung Δq′ = 475,38 W/m pada DN100 (t = 50 mm vs telanjang) untuk 8.000 jam operasi per tahun. [S4]</p>
+<p><strong>Brief:</strong> Subbab ini menetapkan dasar kuantitatif penghematan kalor dari isolasi pipa.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 9.A mengenai perhitungan selisih laju rugi kalor dan jam operasi tahunan, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks perhitungan penghematan energi dan periode pengembalian modal [S4].</p>
+<h4>Tujuan</h4>
+<p>Tujuannya menghitung pengurangan laju kehilangan kalor per meter dan mengubahnya menjadi energi termal tahunan untuk pipa DN100 sepanjang 100 m. Perbandingan dilakukan antara pipa telanjang dan pipa berisolasi setebal 50 mm pada asumsi operasi yang dinyatakan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada perhitungan selisih laju rugi kalor dan jam operasi tahunan [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Perbedaan laju rugi kalor sebelum dan sesudah pemasangan isolasi.</li>
+<li>Pengaruh panjang pipa dan jam operasi terhadap energi tahunan.</li>
+<li>Konsistensi satuan W, jam, Wh, dan kWh.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Δq′ adalah selisih laju kehilangan kalor per satuan panjang, dinyatakan dalam W/m. L menyatakan panjang pipa dalam meter, sedangkan H adalah jam operasi tahunan. Energi yang dihindari dihitung dalam kWh_th; indeks “th” menegaskan bahwa besaran tersebut merupakan energi termal, bukan otomatis energi listrik.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 9.A disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk perhitungan selisih laju rugi kalor dan jam operasi tahunan.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan Q_simpan = Δq′ × L × H ÷ 1.000 untuk memperoleh kWh_th/tahun. Dengan DN100, t = 50 mm, dan operasi 8.000 jam/tahun, Δq′ = 475,38 W/m; untuk L = 100 m, penghematan yang digunakan dalam studi ini adalah 380.302 kWh_th/tahun. Dasar perbandingan kehilangan kalor dibahas dengan mengacu pada [S4] ASTM C680-23; hasil lapangan tetap bergantung pada suhu, geometri, dan kondisi lingkungan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menghitung Δq′ = 475,38 W/m pada DN100 (t = 50 mm vs telanjang) untuk 8.000 jam operasi per tahun. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk memeriksa skala hasil, kalikan Δq′ dengan 100 m dan 8.000 jam, lalu konversikan Wh menjadi kWh. Latihan: bila jam operasi hanya 6.000 jam dengan kondisi lain tetap, hitung energi tahunan dengan mengalikan hasil acuan dengan 6.000/8.000. Nyatakan bahwa hasil tersebut adalah estimasi, bukan pengukuran meter.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 9.A berfokus khusus pada perhitungan selisih laju rugi kalor dan jam operasi tahunan dan tidak mengulang rincian subbab berikutnya (&quot;Konversi penghematan termal ke konsumsi bahan bakar atau listrik&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Perhitungan sederhana ini menganggap selisih laju rugi kalor tetap sepanjang jam operasi. Perubahan suhu fluida, cuaca, sambungan, katup, dan kerusakan isolasi tidak dimodelkan sebagai variasi waktu.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 9.A bertumpu pada penutup Bab 8 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Konversi penghematan termal ke konsumsi bahan bakar atau listrik&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Nilai energi termal yang diperoleh menjadi masukan bagi konversi bahan bakar atau listrik pada subbab B, kemudian mendasari evaluasi biaya dan periode pengembalian modal pada subbab C.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok perhitungan selisih laju rugi kalor dan jam operasi tahunan meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan mengalikan W/m dengan panjang saja lalu menyebut hasilnya energi tahunan; faktor waktu dan konversi satuan wajib diterapkan. Kesalahan lain ialah menyamakan kWh_th dengan kWh listrik tanpa menyatakan sistem konversinya.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Konversi penghematan termal ke konsumsi bahan bakar atau listrik</h3></summary>
+<details>
+<summary><h3>B. Konversi penghematan termal ke konsumsi bahan bakar atau listrik</h3></summary>
 
-  <p><strong>Brief:</strong> Mengubah penghematan 380.302 kWh_th/tahun pada pipa sepanjang 100 m dengan memperhitungkan efisiensi boiler. [S1]</p>
+<p><strong>Brief:</strong> Penghematan kalor pada pipa perlu diterjemahkan secara benar sebelum diberi nilai biaya energi.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 9.B mengenai konversi penghematan termal ke konsumsi bahan bakar atau listrik, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks perhitungan penghematan energi dan periode pengembalian modal [S1].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini membantu pembaca mengubah penghematan termal tahunan menjadi pengurangan masukan energi pada peralatan penyedia panas. Fokusnya ialah membedakan panas berguna dari bahan bakar yang harus dibeli, serta menjelaskan penggunaan efisiensi boiler tanpa mencampurkan basis perhitungan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada konversi penghematan termal ke konsumsi bahan bakar atau listrik [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemisahan energi termal berguna dari energi masukan boiler.</li>
+<li>Peran efisiensi boiler atau kinerja sistem listrik.</li>
+<li>Pemilihan tarif yang sesuai dengan satuan energi yang dihitung.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Q_th adalah panas yang tidak lagi hilang dari pipa, dalam kWh_th/tahun. η_b هي efisiensi boiler sebagai rasio tanpa satuan, ditulis dalam perhitungan sebagai η_b. Q_fuel adalah energi bahan bakar yang dapat dihindari. Apabila sistem memakai pemanas listrik langsung, efisiensi konversi dan dasar tarif listrik perlu dinyatakan secara terpisah.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 9.B disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk konversi penghematan termal ke konsumsi bahan bakar atau listrik.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk boiler, pendekatan dasarnya ialah Q_fuel = Q_th ÷ η_b, dengan efisiensi ditulis sebagai pecahan desimal. Dengan demikian, 380.302 kWh_th/tahun merupakan panas berguna yang dihemat; jumlah bahan bakar yang dihindari lebih besar daripada angka tersebut bila η_b kurang dari satu. Gunakan nilai efisiensi aktual atau asumsi yang dijelaskan. [S1] Incropera 8e memberi landasan analisis perpindahan kalor, tetapi efisiensi operasional harus berasal dari data peralatan atau catatan pabrik.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Mengubah penghematan 380.302 kWh_th/tahun pada pipa sepanjang 100 m dengan memperhitungkan efisiensi boiler. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Misalkan η_b = 0,80 sebagai asumsi latihan, bukan fakta proyek. Masukan bahan bakar yang terkait dengan penghematan 380.302 kWh_th/tahun menjadi 380.302 ÷ 0,80 kWh/tahun pada basis energi bahan bakar yang konsisten. Latihan lanjutan: bandingkan hasil itu dengan kasus boiler berη_b = 0,90 dan jelaskan mengapa panas bergunanya tetap sama.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 9.B berfokus khusus pada konversi penghematan termal ke konsumsi bahan bakar atau listrik dan tidak mengulang rincian subbab berikutnya (&quot;Studi kasus simple payback proyek isolasi pipa 100 m&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Rumus tidak menentukan nilai kalor bahan bakar, harga per satuan volume, atau efisiensi parsial saat beban berubah. Data tersebut diperlukan sebelum mengubah energi bahan bakar menjadi volume, massa, atau biaya pembelian.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 9.B bertumpu pada subbab sebelumnya (&quot;Perhitungan selisih laju rugi kalor dan jam operasi tahunan&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Studi kasus simple payback proyek isolasi pipa 100 m&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Hasil konversi ini menentukan basis yang tepat untuk menghitung penghematan uang. Studi ilustratif pada subbab C memakai tarif per kWh_th, sehingga tarif itu diterapkan pada panas termal yang dihemat dan bukan pada konsumsi bahan bakar tanpa konversi.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok konversi penghematan termal ke konsumsi bahan bakar atau listrik meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan membagi penghematan dengan efisiensi lalu tetap mengalikan hasilnya dengan tarif kWh_th tanpa menjelaskan basis tarif; hal itu dapat menghitung manfaat ganda. Hindari pula menyebut penghematan termal sebagai penghematan listrik jika sumber panasnya boiler berbahan bakar.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Studi kasus simple payback proyek isolasi pipa 100 m</h3></summary>
+<details>
+<summary><h3>C. Studi kasus simple payback proyek isolasi pipa 100 m</h3></summary>
 
-  <p><strong>Brief:</strong> Menghitung penghematan ilustratif Rp 380.301.601/tahun (Rp 1.000/kWh_th) terhadap biaya Rp 45.000.000 (Rp 450.000/m) sehingga payback = 0,12 tahun (1,4 bulan). [S1]</p>
+<p><strong>Brief:</strong> Contoh ini menunjukkan perbandingan biaya investasi awal dengan manfaat biaya tahunan secara sederhana.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 9.C mengenai studi kasus simple payback proyek isolasi pipa 100 m, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks perhitungan penghematan energi dan periode pengembalian modal [S1].</p>
+<h4>Tujuan</h4>
+<p>Tujuannya menyusun perhitungan simple payback yang mudah diaudit untuk proyek isolasi sepanjang 100 m. Nilai yang digunakan bersifat ilustratif dan ditujukan untuk memperlihatkan metode, bukan sebagai penawaran harga, jaminan penghematan, atau hasil audit energi suatu fasilitas tertentu.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada studi kasus simple payback proyek isolasi pipa 100 m [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Penetapan biaya awal dan penghematan tahunan.</li>
+<li>Perhitungan rasio biaya investasi terhadap manfaat tahunan.</li>
+<li>Penafsiran payback tanpa menganggapnya sebagai analisis siklus hidup lengkap.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Simple payback adalah waktu yang diperlukan agar akumulasi penghematan sederhana menyamai investasi awal, dengan asumsi manfaat tahunan tetap. I adalah biaya investasi dalam rupiah dan S adalah penghematan biaya tahunan dalam rupiah per tahun. Perhitungan ini tidak mendiskontokan arus kas.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 9.C disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk studi kasus simple payback proyek isolasi pipa 100 m.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan T_pb = I ÷ S. Dengan biaya ilustratif Rp 450.000/m untuk L = 100 m, I = Rp 45.000.000. Pada penghematan 380.302 kWh_th/tahun dan tarif ilustratif Rp 1.000/kWh_th, penghematan biaya adalah Rp 380.301.601/tahun; hasil yang ditetapkan untuk studi ini ialah simple payback 0,12 tahun (1,4 bulan). [S1] Incropera 8e mendukung konteks dasar perpindahan kalor, sedangkan tarif dan biaya di sini merupakan asumsi ekonomi.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menghitung penghematan ilustratif Rp 380.301.601/tahun (Rp 1.000/kWh_th) terhadap biaya Rp 45.000.000 (Rp 450.000/m) sehingga payback = 0,12 tahun (1,4 bulan). Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Periksa hasil dengan membagi Rp 45.000.000 oleh Rp 380.301.601/tahun, lalu ubah tahun menjadi bulan menggunakan 12 bulan per tahun. Untuk latihan, hitung payback jika biaya aktual penawaran berbeda; jangan mengubah angka studi ilustratif menjadi harga pasar tanpa bukti pendukung.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 9.C berfokus khusus pada studi kasus simple payback proyek isolasi pipa 100 m dan tidak mengulang rincian subbab berikutnya (&quot;Analisis sensitivitas terhadap harga energi dan faktor pemanfaatan&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Simple payback mengabaikan nilai waktu uang, inflasi, biaya pemeliharaan, pajak, umur isolasi, degradasi kinerja, dan penghentian operasi. Angka ini berguna sebagai penyaringan awal, bukan satu-satunya dasar persetujuan investasi.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 9.C bertumpu pada subbab sebelumnya (&quot;Konversi penghematan termal ke konsumsi bahan bakar atau listrik&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Analisis sensitivitas terhadap harga energi dan faktor pemanfaatan&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Hasil kasus memberi titik acuan untuk uji sensitivitas pada subbab D. Ringkasan untuk pengambil keputusan pada subbab E sebaiknya menyertakan asumsi yang menghasilkan angka penghematan dan payback ini.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok studi kasus simple payback proyek isolasi pipa 100 m meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan membagi biaya investasi dengan penghematan energi dalam kWh lalu menyatakan hasilnya sebagai tahun; pembilang dan penyebut harus berupa biaya. Jangan pula menampilkan hasil payback tanpa menyebut bahwa harga energi dan biaya proyek merupakan ilustrasi.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Analisis sensitivitas terhadap harga energi dan faktor pemanfaatan</h3></summary>
+<details>
+<summary><h3>D. Analisis sensitivitas terhadap harga energi dan faktor pemanfaatan</h3></summary>
 
-  <p><strong>Brief:</strong> Menilai perubahan periode balik modal jika jam operasi turun atau harga bahan bakar berfluktuasi. [S1]</p>
+<p><strong>Brief:</strong> Analisis sensitivitas menguji seberapa kuat hasil ekonomi ketika asumsi operasi dan harga berubah.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 9.D mengenai analisis sensitivitas terhadap harga energi dan faktor pemanfaatan, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks perhitungan penghematan energi dan periode pengembalian modal [S1].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini menunjukkan pengaruh jam operasi dan harga energi terhadap penghematan tahunan serta simple payback. Tujuannya bukan meramalkan harga, melainkan menyajikan rentang hasil yang dapat membantu pengelola menilai risiko dan mengenali asumsi yang paling menentukan kelayakan proyek.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada analisis sensitivitas terhadap harga energi dan faktor pemanfaatan [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Hubungan jam operasi dengan energi yang berhasil dihemat.</li>
+<li>Pengaruh harga energi terhadap manfaat biaya tahunan.</li>
+<li>Penyajian skenario dasar, rendah, dan tinggi secara transparan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>F adalah faktor pemanfaatan, yaitu rasio jam operasi aktual terhadap jam acuan 8.000 jam/tahun. P adalah harga energi dalam Rp/kWh_th. Dengan kondisi termal tetap, penghematan energi berubah sebanding dengan F; penghematan rupiah berubah sebanding dengan F dan P. Biaya investasi dianggap tetap untuk uji awal.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 9.D disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk analisis sensitivitas terhadap harga energi dan faktor pemanfaatan.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung Q_skenario = 380.302 × F kWh_th/tahun, lalu S_skenario = Q_skenario × P. Periode balik modal diperoleh dari Rp 45.000.000 ÷ S_skenario. Buat tabel untuk beberapa kombinasi jam operasi dan harga, dan tandai asumsi, bukan ramalan. [S1] Incropera 8e dapat menjadi rujukan bagi dasar perpindahan kalor, sedangkan rentang harga harus disusun dari data kontrak atau skenario keuangan yang sah.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menilai perubahan periode balik modal jika jam operasi turun atau harga bahan bakar berfluktuasi. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Jika jam operasi turun menjadi 4.000 jam/tahun, maka F = 0,5; pada harga tetap Rp 1.000/kWh_th, penghematan biaya mendekati separuh skenario acuan dan payback menjadi sekitar dua kali lebih lama. Latihan: pertahankan 8.000 jam, lalu uji harga 20% lebih rendah dan 20% lebih tinggi; bandingkan perubahan payback terhadap kasus dasar.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 9.D berfokus khusus pada analisis sensitivitas terhadap harga energi dan faktor pemanfaatan dan tidak mengulang rincian subbab berikutnya (&quot;Penyusunan ringkasan bisnis untuk persetujuan investasi pabrik&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Uji proporsional ini mengasumsikan selisih laju kehilangan kalor dan biaya proyek tidak berubah. Jika suhu operasi, tarif bertingkat, efisiensi boiler, atau biaya pemasangan berubah bersamaan, setiap faktor harus dimodelkan eksplisit.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 9.D bertumpu pada subbab sebelumnya (&quot;Studi kasus simple payback proyek isolasi pipa 100 m&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Penyusunan ringkasan bisnis untuk persetujuan investasi pabrik&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Rentang hasil sensitivitas memberi konteks risiko bagi ringkasan investasi pada subbab E. Angka terendah dan tertinggi dapat ditampilkan berdampingan dengan skenario dasar, sehingga keputusan tidak hanya bergantung pada satu asumsi optimistis.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok analisis sensitivitas terhadap harga energi dan faktor pemanfaatan meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Hindari mengubah harga energi sekaligus jam operasi tanpa mencatat dampak masing-masing, karena penyebab perubahan hasil menjadi tidak terbaca. Jangan memakai skenario rendah sebagai kepastian atau menyebut skenario tinggi sebagai jaminan penghematan.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Penyusunan ringkasan bisnis untuk persetujuan investasi pabrik</h3></summary>
+<details>
+<summary><h3>E. Penyusunan ringkasan bisnis untuk persetujuan investasi pabrik</h3></summary>
 
-  <p><strong>Brief:</strong> Menggabungkan penghematan biaya, penurunan beban termal ruang, dan pengurangan emisi CO₂ secara transparan. [S1]</p>
+<p><strong>Brief:</strong> Ringkasan bisnis menghubungkan hasil teknis, ekonomi, dan lingkungan dalam format yang dapat ditinjau pengambil keputusan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 9.E mengenai penyusunan ringkasan bisnis untuk persetujuan investasi pabrik, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks perhitungan penghematan energi dan periode pengembalian modal [S1].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini membantu menyusun dasar persetujuan investasi yang ringkas, dapat ditelusuri, dan jujur terhadap ketidakpastian. Ringkasan perlu menjelaskan penghematan biaya, potensi pengurangan beban kalor yang dilepas ke ruang, serta pengurangan emisi CO₂ hanya apabila faktor emisi dan batas perhitungannya tersedia.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada penyusunan ringkasan bisnis untuk persetujuan investasi pabrik [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pencantuman lingkup proyek, asumsi, dan hasil energi.</li>
+<li>Pemisahan manfaat finansial langsung dari manfaat operasional.</li>
+<li>Pelaporan emisi dengan faktor dan batas sistem yang dinyatakan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Ringkasan bisnis adalah dokumen keputusan yang menyajikan kondisi awal, intervensi, biaya, manfaat, risiko, dan metode verifikasi. Beban termal ruang adalah kalor yang dilepas permukaan pipa ke lingkungan dalam batas area yang ditinjau. Emisi CO₂ yang dihindari memerlukan faktor emisi yang sesuai dengan jenis energi dan lokasi.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 9.E disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk penyusunan ringkasan bisnis untuk persetujuan investasi pabrik.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Susun urutan: jelaskan panjang dan spesifikasi isolasi; nyatakan energi termal tahunan; tunjukkan tarif, biaya investasi, dan simple payback; kemudian paparkan sensitivitas serta rencana verifikasi. Untuk emisi, gunakan E_CO₂ = energi yang dihindari × faktor emisi dengan satuan konsisten, dan cantumkan sumber faktor tersebut. [S4] ASTM C680-23 relevan bagi estimasi perpindahan kalor; hasil emisi tidak dapat diturunkan dari standar itu saja.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menggabungkan penghematan biaya, penurunan beban termal ruang, dan pengurangan emisi CO₂ secara transparan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk kasus DN100 sepanjang 100 m, sampaikan bahwa asumsi 50 mm dan 8.000 jam/tahun menghasilkan 380.302 kWh_th/tahun; biaya dan penghematan ilustratif masing-masing Rp 45.000.000 dan Rp 380.301.601/tahun, dengan payback 0,12 tahun (1,4 bulan). Tambahkan bahwa manfaat emisi belum dihitung apabila faktor emisi belum divalidasi. Latihan: buat satu halaman ringkasan dengan kolom asumsi, hasil, sumber data, dan pemilik verifikasi.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 9.E berfokus khusus pada penyusunan ringkasan bisnis untuk persetujuan investasi pabrik dan tidak mengulang rincian pembuka Bab 10. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Ringkasan tidak menggantikan kajian teknik terperinci, penawaran vendor, analisis arus kas terdiskonto, atau inventarisasi emisi resmi. Potensi penurunan beban termal ruang perlu diverifikasi berdasarkan kondisi tata letak dan ventilasi pabrik.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 9.E bertumpu pada subbab sebelumnya (&quot;Analisis sensitivitas terhadap harga energi dan faktor pemanfaatan&quot;) dan menjadi landasan langsung bagi pembuka Bab 10 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Dokumen ini menyatukan hasil perhitungan subbab A sampai D. Persetujuan yang baik menghubungkan angka teknis dengan skenario ekonomi, metode pengukuran pascapemasangan, dan penanggung jawab tindak lanjut.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok penyusunan ringkasan bisnis untuk persetujuan investasi pabrik meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyatakan pengurangan CO₂ tanpa faktor emisi, tahun data, dan batas sistem yang jelas. Hindari pula mencampur manfaat berupa kWh_th, rupiah, dan emisi dalam satu angka tanpa satuan atau tanpa menjelaskan dasar perhitungannya.</p>
 
-  </details>
+</details>
 
 </details>
 
 <details>
 <summary><h2>Bab 10: Jaket Pelindung Logam: Aluminium dan Stainless Steel</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini mengulas fungsi mekanis, perlindungan cuaca, kontrol radiasi, dan prosedur pemasangan jaket pelindung logam (jacketing) pada pipa berinsulasi mengacu pada [S1] dan [S2].</p>
+<p><strong>Catatan:</strong> Bab ini membahas fungsi dan pemilihan jaket logam untuk melindungi insulasi pipa dari cuaca serta kerusakan mekanis. Uraian juga mencakup emisivitas permukaan dan prinsip pemasangan sambungan yang mengarahkan air menjauh dari insulasi.</p>
 
-  <details>
-  <summary><h3>A. Peran jaket pelindung terhadap hujan, benturan, dan degradasi UV</h3></summary>
+<details>
+<summary><h3>A. Peran jaket pelindung terhadap hujan, benturan, dan degradasi UV</h3></summary>
 
-  <p><strong>Brief:</strong> Menjelaskan mengapa insulasi serat mineral tanpa jaket segera kehilangan performa saat terpapar cuaca terbuka. [S2]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 10.A mengenai peran jaket pelindung terhadap hujan, benturan, dan degradasi uv, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks jaket pelindung logam: aluminium dan stainless steel [S2].</p>
+<h4>Tujuan</h4>
+<p>Memahami mengapa lapisan insulasi serat mineral perlu dilindungi ketika dipasang di ruang terbuka. Jaket logam membentuk penghalang cuaca dan membantu menjaga kondisi insulasi agar tetap sesuai dengan fungsi termalnya.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada peran jaket pelindung terhadap hujan, benturan, dan degradasi uv [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Proteksi hujan/UV/benturan merupakan tiga fungsi dasar jaket pelindung di lingkungan terbuka.</li>
+<li>Air yang masuk dapat membasahi insulasi serat mineral, sedangkan kerusakan permukaan membuka jalur masuk air berikutnya.</li>
+<li>Paparan UV dan benturan dapat merusak atau mempercepat degradasi lapisan pelindung nonlogam dan sambungan yang terekspos.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Jaket pelindung adalah selubung luar yang dipasang mengelilingi insulasi. Dalam subbab ini, <em>paparan cuaca</em> berarti hujan dan radiasi matahari langsung; <em>kerusakan mekanis</em> mencakup penyok, goresan, atau terbukanya sambungan akibat benturan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 10.A disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk peran jaket pelindung terhadap hujan, benturan, dan degradasi uv.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tidak ada rumus tunggal untuk menilai umur jaket dari informasi yang tersedia. Prosedurnya ialah memeriksa kontinuitas selubung, sambungan, penutup ujung, dan daerah yang rawan benturan; kemudian memastikan tidak ada jalur air menuju serat mineral. ASTM C547-17 [S2] menjadi rujukan terkait insulasi serat mineral untuk pipa, bukan pengganti pemeriksaan pemasangan jaket di lapangan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Menjelaskan mengapa insulasi serat mineral tanpa jaket segera kehilangan performa saat terpapar cuaca terbuka. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada pipa luar ruang yang insulasinya dibiarkan terbuka setelah hujan, periksa apakah permukaan serat mineral basah, apakah jaket robek, dan apakah sambungan menghadap sehingga menerima aliran air. Catat temuan serta tindakan perbaikan yang diperlukan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 10.A berfokus khusus pada peran jaket pelindung terhadap hujan, benturan, dan degradasi uv dan tidak mengulang rincian subbab berikutnya (&quot;Perbandingan paduan aluminium dan baja tahan karat (stainless steel)&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Uraian ini tidak menetapkan umur pakai, ketebalan jaket, ataupun toleransi benturan tertentu. Penilaian rinci perlu mengikuti kondisi lokasi dan spesifikasi proyek.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 10.A bertumpu pada penutup Bab 9 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Perbandingan paduan aluminium dan baja tahan karat (stainless steel)&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Fungsi perlindungan ini mendasari pemilihan bahan pada subbab B dan detail penyaliran air pada subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok peran jaket pelindung terhadap hujan, benturan, dan degradasi uv meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap insulasi serat mineral tetap berkinerja baik hanya karena masih menempel pada pipa, tanpa memeriksa apakah air telah masuk melalui sambungan atau kerusakan lokal.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Perbandingan paduan aluminium dan baja tahan karat (stainless steel)</h3></summary>
+<details>
+<summary><h3>B. Perbandingan paduan aluminium dan baja tahan karat (stainless steel)</h3></summary>
 
-  <p><strong>Brief:</strong> Menilai perbedaan ketahanan korosi kimia, ketahanan api, bobot, emisivitas permukaan, dan biaya pengadaan. [S2]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 10.B mengenai perbandingan paduan aluminium dan baja tahan karat (stainless steel), pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks jaket pelindung logam: aluminium dan stainless steel [S2].</p>
+<h4>Tujuan</h4>
+<p>Membandingkan aluminium dan baja tahan karat sebagai bahan jaket berdasarkan kebutuhan proyek, bukan dengan menganggap satu bahan selalu unggul. Pemilihan harus mempertimbangkan lingkungan kimia, paparan api, bobot, karakter permukaan, dan biaya pengadaan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada perbandingan paduan aluminium dan baja tahan karat (stainless steel) [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Ketahanan korosi kimia bergantung pada jenis lingkungan dan mutu paduan; paparan bahan kimia perlu diperiksa terhadap spesifikasi material.</li>
+<li>Ketahanan api sistem tidak ditentukan oleh jaket saja, sehingga insulasi, sambungan, dan konfigurasi keseluruhan perlu dinilai.</li>
+<li>Bobot, emisivitas permukaan, ketersediaan, serta biaya pengadaan dapat mengubah pilihan yang paling sesuai.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Aluminium dan stainless steel adalah pilihan material selubung dengan sifat yang berbeda. <em>Emisivitas</em>, ε, menyatakan kemampuan permukaan memancarkan radiasi termal relatif terhadap permukaan benda hitam; nilainya dipengaruhi kondisi permukaan, bukan hanya nama logam.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 10.B disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk perbandingan paduan aluminium dan baja tahan karat (stainless steel).</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Bandingkan penawaran berdasarkan massa per luas, mutu material, ketebalan, ketersediaan, biaya total terpasang, dan kondisi korosif setempat. Verifikasi pula persyaratan kebakaran pada tingkat sistem. ASTM C547-17 [S2] berkaitan dengan insulasi serat mineral untuk pipa; persyaratan jaket dan pemilihan logam tetap perlu dirujuk pada spesifikasi proyek yang berlaku.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Menilai perbedaan ketahanan korosi kimia, ketahanan api, bobot, emisivitas permukaan, dan biaya pengadaan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk dua alternatif jaket pada jalur pipa yang sama, buat tabel berisi biaya pengadaan, bobot, ketahanan terhadap lingkungan yang diperkirakan, serta kebutuhan pemeliharaan. Jangan menetapkan pemenang sebelum kondisi kimia dan persyaratan kebakaran proyek diketahui.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 10.B berfokus khusus pada perbandingan paduan aluminium dan baja tahan karat (stainless steel) dan tidak mengulang rincian subbab berikutnya (&quot;Dampak emisivitas jaket logam terhadap suhu permukaan luar&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini tidak memberikan peringkat universal ketahanan korosi atau harga pasar. Keduanya bergantung pada mutu logam, lingkungan, dan waktu pengadaan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 10.B bertumpu pada subbab sebelumnya (&quot;Peran jaket pelindung terhadap hujan, benturan, dan degradasi UV&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Dampak emisivitas jaket logam terhadap suhu permukaan luar&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Pertimbangan emisivitas dalam perbandingan ini dijelaskan lebih terperinci pada subbab C, sedangkan tata cara sambungan dibahas pada subbab D dan E.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok perbandingan paduan aluminium dan baja tahan karat (stainless steel) meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Menyimpulkan stainless steel selalu lebih baik karena namanya, atau memilih aluminium semata-mata karena bobotnya, tanpa mengecek kesesuaian terhadap lingkungan dan kebutuhan proyek.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Dampak emisivitas jaket logam terhadap suhu permukaan luar</h3></summary>
+<details>
+<summary><h3>C. Dampak emisivitas jaket logam terhadap suhu permukaan luar</h3></summary>
 
-  <p><strong>Brief:</strong> Menjelaskan mengapa emisivitas rendah aluminium baru (ε ≈ 0,10) menaikkan sedikit suhu permukaan tetapi menurunkan laju rugi radiasi. [S4]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 10.C mengenai dampak emisivitas jaket logam terhadap suhu permukaan luar, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks jaket pelindung logam: aluminium dan stainless steel [S4].</p>
+<h4>Tujuan</h4>
+<p>Menjelaskan hubungan emisivitas permukaan jaket dengan pertukaran panas radiasi dan suhu permukaan luarnya. Pemahaman ini membantu membedakan pengaruh radiasi dari konduksi melalui insulasi dan konveksi ke udara sekitar.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada dampak emisivitas jaket logam terhadap suhu permukaan luar [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Aluminium baru memiliki emisivitas ε=0,10, sedangkan baja teroksidasi memiliki emisivitas ε=0,80 [S4].</li>
+<li>Pada kondisi pembanding yang dinyatakan, aluminium baru memiliki h<sub>rad</sub>=0,66 W/(m²·K) @39,4 °C [S4].</li>
+<li>Emisivitas aluminium baru yang rendah menurunkan laju rugi panas melalui radiasi; akibatnya, suhu permukaan dapat sedikit meningkat dibandingkan permukaan dengan emisivitas lebih tinggi.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>ε adalah emisivitas permukaan, sedangkan h<sub>rad</sub> adalah koefisien perpindahan panas radiasi yang dinyatakan dalam W/(m²·K). Nilai tersebut terkait kondisi dan suhu yang dirujuk; permukaan yang menua atau teroksidasi dapat berbeda dari aluminium baru.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 10.C disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk dampak emisivitas jaket logam terhadap suhu permukaan luar.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk pembandingan, gunakan hubungan pendekatan laju radiasi q″<sub>rad</sub> = h<sub>rad</sub>(T<sub>s</sub> − T<sub>lingkungan</sub>) pada kondisi yang sesuai. Pastikan suhu permukaan dan lingkungan memakai skala serta satuan yang konsisten. Incropera 8e [S4] menjadi rujukan untuk konsep perpindahan panas radiasi; nilai yang disebutkan di sini tidak boleh dipakai tanpa memeriksa kesesuaian kondisi.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menjelaskan mengapa emisivitas rendah aluminium baru (ε ≈ 0,10) menaikkan sedikit suhu permukaan tetapi menurunkan laju rugi radiasi. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam evaluasi jaket aluminium baru pada 39,4 °C, gunakan h<sub>rad</sub>=0,66 W/(m²·K) sebagai nilai pembanding yang diberikan. Jelaskan secara kualitatif bagaimana perubahan emisivitas menuju kondisi baja teroksidasi memengaruhi komponen radiasi, tanpa menyamakan hasilnya dengan perubahan konduksi insulasi.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 10.C berfokus khusus pada dampak emisivitas jaket logam terhadap suhu permukaan luar dan tidak mengulang rincian subbab berikutnya (&quot;Detail tumpang tindih (overlap), alur pengunci, dan pencegahan masuknya air&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Angka emisivitas dan koefisien di sini bukan jaminan untuk semua lapisan, suhu, atau tingkat oksidasi. Perhitungan desain memerlukan kondisi batas yang lengkap.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 10.C bertumpu pada subbab sebelumnya (&quot;Perbandingan paduan aluminium dan baja tahan karat (stainless steel)&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Detail tumpang tindih (overlap), alur pengunci, dan pencegahan masuknya air&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Subbab B menggunakan emisivitas sebagai salah satu faktor pemilihan material, sementara subbab A menjelaskan pentingnya menjaga permukaan jaket tetap utuh.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok dampak emisivitas jaket logam terhadap suhu permukaan luar meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap emisivitas rendah berarti seluruh kehilangan panas pipa menurun dalam proporsi yang sama, padahal perpindahan panas juga mencakup mekanisme lain.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Detail tumpang tindih (overlap), alur pengunci, dan pencegahan masuknya air</h3></summary>
+<details>
+<summary><h3>D. Detail tumpang tindih (overlap), alur pengunci, dan pencegahan masuknya air</h3></summary>
 
-  <p><strong>Brief:</strong> Merinci arah tumpang tindih ke bawah (watershedding) pada pipa vertikal maupun horizontal agar air tidak terperangkap. [S2]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 10.D mengenai detail tumpang tindih (overlap), alur pengunci, dan pencegahan masuknya air, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks jaket pelindung logam: aluminium dan stainless steel [S2].</p>
+<h4>Tujuan</h4>
+<p>Menerapkan susunan sambungan yang mengalirkan air menjauhi insulasi. Arah tumpang tindih dan keterhubungan antarpotongan perlu direncanakan sejak pemasangan, termasuk pada perubahan arah pipa dan sambungan melingkar.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada detail tumpang tindih (overlap), alur pengunci, dan pencegahan masuknya air [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Overlap watershedding menyusun lapisan agar bagian atas menutupi tepi bagian bawah searah aliran air.</li>
+<li>Pada pipa vertikal, susunan bertingkat harus menyalurkan air ke arah bawah tanpa membuat bibir sambungan menghadap ke atas.</li>
+<li>Pada pipa horizontal, overlap dan alur pengunci perlu mencegah air tertahan atau diarahkan ke celah menuju insulasi.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p><em>Overlap</em> adalah bagian tepi jaket yang saling menindih. <em>Watershedding</em> berarti pengaturan sambungan untuk mengarahkan air mengalir keluar dan turun, bukan masuk atau tertahan di balik selubung. Alur pengunci adalah bentuk sambungan mekanis pada tepi lembaran.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 10.D disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk detail tumpang tindih (overlap), alur pengunci, dan pencegahan masuknya air.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Aturan pemasangan tidak ditentukan dengan rumus. Sebelum mengencangkan, tentukan arah datangnya hujan dan jalur limpasan; pasang potongan sehingga tepi atas menutupi tepi bawah. Periksa keliling sambungan, perubahan arah, dan pertemuan dengan fitting. Pastikan alur pengunci menutup rapat tanpa mengubah susunan watershedding. ASTM C547-17 [S2] adalah rujukan insulasi serat mineral untuk pipa; detail jaket mengikuti spesifikasi pemasangan terkait.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Merinci arah tumpang tindih ke bawah (watershedding) pada pipa vertikal maupun horizontal agar air tidak terperangkap. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk segmen pipa vertikal yang menerima hujan dari atas, susun potongan bertingkat dengan tepi bagian atas menutup potongan di bawahnya. Pada pipa horizontal, periksa apakah bibir sambungan berada pada posisi yang tidak menjadi talang penampung air; tandai dan koreksi setiap sambungan yang berlawanan arah limpasan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 10.D berfokus khusus pada detail tumpang tindih (overlap), alur pengunci, dan pencegahan masuknya air dan tidak mengulang rincian subbab berikutnya (&quot;Pemasangan banding, sekrup, dan penyegelan sambungan dengan sealant&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Ukuran overlap, bentuk alur, dan konfigurasi tiap fitting tidak ditetapkan di sini karena bergantung pada produk dan gambar kerja.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 10.D bertumpu pada subbab sebelumnya (&quot;Dampak emisivitas jaket logam terhadap suhu permukaan luar&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pemasangan banding, sekrup, dan penyegelan sambungan dengan sealant&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Setelah geometri sambungan benar, metode penahanan dan penyegelan dijelaskan dalam subbab E.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok detail tumpang tindih (overlap), alur pengunci, dan pencegahan masuknya air meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Memasang semua sambungan dengan arah yang sama tanpa mempertimbangkan aliran air, sehingga tepi lembaran justru menangkap hujan dan membawanya ke balik jaket.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Pemasangan banding, sekrup, dan penyegelan sambungan dengan sealant</h3></summary>
+<details>
+<summary><h3>E. Pemasangan banding, sekrup, dan penyegelan sambungan dengan sealant</h3></summary>
 
-  <p><strong>Brief:</strong> Memilih jarak pita pengikat dan sealant tahan cuaca sambil menghindari celah kapiler yang memicu kebocoran. [S2]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 10.E mengenai pemasangan banding, sekrup, dan penyegelan sambungan dengan sealant, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks jaket pelindung logam: aluminium dan stainless steel [S2].</p>
+<h4>Tujuan</h4>
+<p>Memahami fungsi banding, sekrup, dan sealant dalam menjaga posisi serta kontinuitas jaket. Pemilihan dan pemasangannya perlu mengamankan lembaran tanpa membuat jalur masuk air atau merusak susunan overlap.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada pemasangan banding, sekrup, dan penyegelan sambungan dengan sealant [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Banding menahan jaket pada posisi terpasang; jarak pita pengikat harus mengikuti bentuk komponen dan petunjuk sistem yang digunakan.</li>
+<li>Sekrup dapat mengunci bagian tertentu, tetapi lokasi dan jumlahnya perlu mencegah kelonggaran tanpa melubangi jalur air secara tidak terkendali.</li>
+<li>Sealant tahan cuaca membantu menyegel sambungan yang ditentukan; celah kapiler yang sempit tetap dapat menarik air menuju insulasi.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p><em>Banding</em> adalah pita pengikat luar yang menahan jaket. <em>Sealant</em> ialah bahan penyegel sambungan yang dipilih untuk kondisi cuaca dan material terkait. Celah kapiler adalah celah sempit yang dapat memungkinkan air merambat di antara permukaan yang berdekatan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 10.E disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pemasangan banding, sekrup, dan penyegelan sambungan dengan sealant.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan urutan kerja: cocokkan bahan sealant dengan jaket dan kondisi paparan; pastikan permukaan sambungan bersih dan kering sesuai petunjuk produk; pasang banding pada jarak yang ditetapkan gambar kerja atau produsen; kencangkan sekrup secukupnya; lalu aplikasikan sealant pada lokasi yang ditentukan. [S2] ASTM C547-17 menjadi rujukan insulasi pipa serat mineral, sedangkan cara pemasangan pengikat dan sealant harus mengikuti spesifikasi sistem jaket.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Memilih jarak pita pengikat dan sealant tahan cuaca sambil menghindari celah kapiler yang memicu kebocoran. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Di sambungan jaket dekat penyangga pipa, periksa apakah banding menahan lembaran tanpa membuatnya berkerut. Telusuri tepi sekrup dan garis sealant setelah hujan; bila terlihat jalur basah menuju insulasi, dokumentasikan lokasi, lepaskan bagian yang diperlukan, lalu perbaiki sesuai prosedur proyek.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 10.E berfokus khusus pada pemasangan banding, sekrup, dan penyegelan sambungan dengan sealant dan tidak mengulang rincian pembuka Bab 11. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini tidak menetapkan jarak banding, ukuran sekrup, ataupun jenis kimia sealant yang universal. Gunakan detail desain dan rekomendasi produsen.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 10.E bertumpu pada subbab sebelumnya (&quot;Detail tumpang tindih (overlap), alur pengunci, dan pencegahan masuknya air&quot;) dan menjadi landasan langsung bagi pembuka Bab 11 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Pengikatan dan penyegelan yang baik mempertahankan overlap watershedding yang dibahas pada subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pemasangan banding, sekrup, dan penyegelan sambungan dengan sealant meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Mengoleskan sealant pada permukaan kotor untuk menutupi sambungan yang salah arah, atau mengencangkan banding berlebihan hingga jaket berubah bentuk dan membentuk celah baru.</p>
 
-  </details>
+</details>
 
 </details>
 
 <details>
 <summary><h2>Bab 11: Pengantar Heat Tracing pada Jaringan Pipa Industri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini memperkenalkan konsep dasar pemanasan pendamping (heat tracing) sebagai kompensator kehilangan panas untuk mencegah pembekuan atau menjaga viskositas fluida sesuai [S1] dan [S4].</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan alasan dan prinsip dasar penggunaan heat tracing untuk menjaga kondisi termal fluida dalam jaringan pipa. Pembahasan mencakup penentuan daya awal, perbandingan metode, serta pertimbangan pemasangan tanpa merancang sistem secara lengkap.</p>
 
-  <details>
-  <summary><h3>A. Kapan insulasi pasif tidak cukup dan membutuhkan heat tracing</h3></summary>
+<details>
+<summary><h3>A. Kapan insulasi pasif tidak cukup dan membutuhkan heat tracing</h3></summary>
 
-  <p><strong>Brief:</strong> Menjelaskan sifat fluida berviskositas tinggi, titik tuang tinggi, dan kondisi stagnasi aliran saat shutdown. [S4]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 11.A mengenai kapan insulasi pasif tidak cukup dan membutuhkan heat tracing, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks pengantar heat tracing pada jaringan pipa industri [S4].</p>
+<h4>Tujuan</h4>
+<p>Menentukan kapan insulasi saja tidak memadai untuk mempertahankan suhu fluida yang diperlukan selama operasi maupun penghentian sementara aliran.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada kapan insulasi pasif tidak cukup dan membutuhkan heat tracing [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Fluida berviskositas tinggi dapat menjadi lebih sulit dipompa ketika suhunya turun.</li>
+  <li>Fluida dengan titik tuang tinggi berisiko kehilangan kemampuan mengalir pada suhu rendah.</li>
+  <li>Stagnasi saat shutdown mengurangi atau menghilangkan pengangkutan panas oleh aliran.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Insulasi pasif mengurangi perpindahan panas dari pipa ke lingkungan, tetapi tidak memasok panas. Heat tracing adalah pemanasan tambahan sepanjang atau pada bagian tertentu pipa. Viskositas menyatakan ketahanan fluida terhadap aliran; titik tuang merupakan suhu acuan terkait kemampuan fluida untuk tetap mengalir. Stagnasi berarti fluida tidak bergerak secara berarti di dalam pipa.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 11.A disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk kapan insulasi pasif tidak cukup dan membutuhkan heat tracing.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Mulailah dengan menetapkan suhu minimum proses yang dapat diterima dan suhu lingkungan desain. Tinjau karakteristik fluida, durasi shutdown yang diperkirakan, serta rugi panas pipa berinsulasi. Jika insulasi hanya memperlambat pendinginan tetapi tidak mempertahankan suhu yang dibutuhkan selama kondisi tersebut, evaluasi kebutuhan heat tracing. Rujukan Incropera 8e [S4] memberikan dasar perpindahan panas untuk memahami rugi energi; keputusan penerapan tetap memerlukan data proses dan kondisi lapangan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menjelaskan sifat fluida berviskositas tinggi, titik tuang tinggi, dan kondisi stagnasi aliran saat shutdown. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Bayangkan jalur minyak kental yang berhenti mengalir semalaman. Walaupun insulasi memperlambat pelepasan panas, fluida yang stagnan tetap dapat mendingin. Latihan: catat suhu awal, suhu minimum yang diizinkan, perkiraan lama penghentian, dan kondisi lingkungan, lalu identifikasi data yang masih perlu diukur sebelum memilih pemanas.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 11.A berfokus khusus pada kapan insulasi pasif tidak cukup dan membutuhkan heat tracing dan tidak mengulang rincian subbab berikutnya (&quot;Prinsip neraca energi antara laju rugi pipa dan daya tracing&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Bagian ini tidak menetapkan suhu operasi untuk fluida tertentu atau menghitung waktu pendinginan tanpa data geometri, sifat bahan, dan kondisi batas yang memadai.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 11.A bertumpu pada penutup Bab 10 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Prinsip neraca energi antara laju rugi pipa dan daya tracing&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Setelah alasan kebutuhan pemanasan dikenali, Subbab B menjelaskan hubungan antara rugi kalor dan daya pemanas yang harus disediakan.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok kapan insulasi pasif tidak cukup dan membutuhkan heat tracing meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap insulasi dapat menghasilkan panas merupakan kekeliruan pokok. Kekeliruan lain adalah menilai kondisi operasi normal saja, tanpa memeriksa stagnasi saat shutdown atau dampak penurunan suhu terhadap viskositas dan kemampuan alir.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Prinsip neraca energi antara laju rugi pipa dan daya tracing</h3></summary>
+<details>
+<summary><h3>B. Prinsip neraca energi antara laju rugi pipa dan daya tracing</h3></summary>
 
-  <p><strong>Brief:</strong> Menetapkan aturan daya pemanas desain minimal sama dengan rugi kalor tunak dikalikan faktor keamanan. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 11.B mengenai prinsip neraca energi antara laju rugi pipa dan daya tracing, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks pengantar heat tracing pada jaringan pipa industri [S1].</p>
+<h4>Tujuan</h4>
+<p>Menjelaskan aturan dasar pemilihan daya heat tracing dengan membandingkan panas yang hilang dari pipa terhadap panas yang diberikan pemanas.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada prinsip neraca energi antara laju rugi pipa dan daya tracing [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Laju rugi kalor pipa dinyatakan per satuan panjang.</li>
+  <li>Daya tracing desain memperhitungkan faktor keamanan yang ditetapkan.</li>
+  <li>Perbandingan harus menggunakan kondisi desain dan satuan yang konsisten.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Gunakan q′<sub>loss</sub> untuk laju rugi kalor tunak per satuan panjang, dalam W/m. Gunakan P′<sub>trace</sub> untuk daya pemanas terpasang per satuan panjang, juga dalam W/m. Faktor keamanan ditulis F dan tidak berdimensi. Neraca energi sederhana ini membandingkan laju panas masuk dengan laju panas keluar pada kondisi yang ditinjau.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 11.B disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk prinsip neraca energi antara laju rugi pipa dan daya tracing.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Aturan desain awal adalah P′<sub>trace</sub> ≥ F × q′<sub>loss</sub>. Tentukan terlebih dahulu q′<sub>loss</sub> untuk konfigurasi pipa dan kondisi lingkungan yang relevan. Pilih F sesuai dasar desain proyek, kemudian hitung kebutuhan daya per meter. ASTM C680-23 [S1] dapat dirujuk untuk konteks perhitungan perpindahan panas pada sistem insulasi. Pastikan nilai rugi dan kapasitas pemanas sama-sama merujuk pada panjang pipa yang sama; evaluasi teknis lanjutan perlu memeriksa kendali dan batas operasi.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menetapkan aturan daya pemanas desain minimal sama dengan rugi kalor tunak dikalikan faktor keamanan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Jika suatu jalur mempunyai q′<sub>loss</sub> sebesar 40 W/m dan faktor keamanan yang disetujui 1,25, kebutuhan awalnya adalah sekurang-kurangnya 50 W/m. Latihan: ulangi perhitungan untuk rugi 52 W/m dengan faktor 1,15, lalu tuliskan satuan hasilnya dan alasan faktor tersebut harus disepakati, bukan diasumsikan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 11.B berfokus khusus pada prinsip neraca energi antara laju rugi pipa dan daya tracing dan tidak mengulang rincian subbab berikutnya (&quot;Perhitungan kebutuhan daya tracing untuk pipa DN100 t = 50 mm&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Persamaan ini merupakan kriteria kapasitas termal awal; persamaan tersebut tidak dengan sendirinya menentukan jenis kabel, pembagian sirkuit, atau setelan kontrol.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 11.B bertumpu pada subbab sebelumnya (&quot;Kapan insulasi pasif tidak cukup dan membutuhkan heat tracing&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Perhitungan kebutuhan daya tracing untuk pipa DN100 t = 50 mm&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Subbab C menerapkan aturan neraca energi ini pada nilai rugi pipa DN100 yang diberikan.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok prinsip neraca energi antara laju rugi pipa dan daya tracing meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan mengalikan rugi kalor dengan faktor keamanan yang tidak berdimensi tetapi kemudian mengubah satuan hasil secara keliru. Kesalahan lainnya ialah menganggap daya nominal perangkat selalu sama dengan daya yang tersedia pada kondisi pemasangan.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Perhitungan kebutuhan daya tracing untuk pipa DN100 t = 50 mm</h3></summary>
+<details>
+<summary><h3>C. Perhitungan kebutuhan daya tracing untuk pipa DN100 t = 50 mm</h3></summary>
 
-  <p><strong>Brief:</strong> Menghitung daya tracing 75,90 W/m menggunakan faktor keamanan 1,2× atas laju rugi 63,25 W/m. [S4]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 11.C mengenai perhitungan kebutuhan daya tracing untuk pipa dn100 t = 50 mm, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks pengantar heat tracing pada jaringan pipa industri [S4].</p>
+<h4>Tujuan</h4>
+<p>Menunjukkan penerapan faktor keamanan pada laju rugi kalor yang telah ditentukan untuk konfigurasi pipa DN100 dengan tebal insulasi 50 mm.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada perhitungan kebutuhan daya tracing untuk pipa dn100 t = 50 mm [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Nilai rugi kalor yang digunakan adalah 63,25 W/m.</li>
+  <li>Faktor keamanan contoh adalah 1,2.</li>
+  <li>Hasil kebutuhan daya adalah 75,90 W/m.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>DN100 menunjukkan ukuran nominal pipa, sedangkan t = 50 mm menyatakan tebal insulasi pada kasus ini. q′<sub>loss</sub> adalah rugi kalor per meter; F ialah faktor pengali keamanan; P′<sub>trace</sub> merupakan kebutuhan daya tracing per meter. Nilai-nilai ini berlaku untuk contoh yang diberikan dan tidak otomatis mewakili konfigurasi pipa lain.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 11.C disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk perhitungan kebutuhan daya tracing untuk pipa dn100 t = 50 mm.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan hubungan P′<sub>trace</sub> ≥ F × q′<sub>loss</sub>. Masukkan q′<sub>loss</sub> = 63,25 W/m dan F = 1,2: P′<sub>trace</sub> = 1,2 × 63,25 W/m = 75,90 W/m. Maka daya desain yang dipilih tidak boleh lebih kecil dari 75,90 W/m untuk asumsi contoh tersebut. Data ini dirujuk bersama [S1] ASTM C680-23 dan [S4] Incropera 8e sebagai konteks perhitungan rugi dan perpindahan panas; angka kasusnya digunakan apa adanya.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menghitung daya tracing 75,90 W/m menggunakan faktor keamanan 1,2× atas laju rugi 63,25 W/m. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk jalur sepanjang 18 m dengan asumsi seragam yang sama, hasil perkalian 75,90 W/m × 18 m adalah 1.366,2 W sebagai kebutuhan daya total awal. Latihan: hitung total untuk panjang 12 m, lalu jelaskan mengapa hasil panjang tersebut tidak menggantikan pemeriksaan kondisi tiap bagian jalur.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 11.C berfokus khusus pada perhitungan kebutuhan daya tracing untuk pipa dn100 t = 50 mm dan tidak mengulang rincian subbab berikutnya (&quot;Perbandingan umum heat tracing elektrik dan pengantar steam tracing&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh ini tidak menyatakan bahwa setiap pipa DN100 berinsulasi 50 mm mempunyai rugi yang sama; suhu, material, lingkungan, dan detail konstruksi dapat mengubah hasil.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 11.C bertumpu pada subbab sebelumnya (&quot;Prinsip neraca energi antara laju rugi pipa dan daya tracing&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Perbandingan umum heat tracing elektrik dan pengantar steam tracing&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Sesudah nilai kebutuhan diperoleh, pemilihan metode pemanasan dibahas secara umum pada Subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok perhitungan kebutuhan daya tracing untuk pipa dn100 t = 50 mm meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menambahkan faktor 1,2 dua kali apabila nilai yang digunakan sudah mencakup faktor tersebut. Jangan pula melaporkan 75,90 W/m sebagai daya total untuk seluruh jalur tanpa mengalikannya dengan panjang.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Perbandingan umum heat tracing elektrik dan pengantar steam tracing</h3></summary>
+<details>
+<summary><h3>D. Perbandingan umum heat tracing elektrik dan pengantar steam tracing</h3></summary>
 
-  <p><strong>Brief:</strong> Mengenalkan perbedaan prinsip kerja, pengendalian suhu, serta menegaskan batasan buku yang tidak membahas sistem steam tracing penuh. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 11.D mengenai perbandingan umum heat tracing elektrik dan pengantar steam tracing, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks pengantar heat tracing pada jaringan pipa industri [S1].</p>
+<h4>Tujuan</h4>
+<p>Mengenalkan perbedaan prinsip pemanasan elektrik dan steam tracing serta menetapkan batas pembahasan mengenai metode berbasis uap.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada perbandingan umum heat tracing elektrik dan pengantar steam tracing [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Heat tracing elektrik memakai elemen pemanas yang mengubah energi listrik menjadi panas.</li>
+  <li>Steam tracing memindahkan panas dari uap melalui jalur pemanas yang berdekatan dengan pipa proses.</li>
+  <li>Keduanya memerlukan pengendalian suhu yang sesuai dengan tujuan proses dan batas peralatan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Heat tracing elektrik menggunakan kabel atau elemen pemanas yang dipasang pada pipa. Steam tracing menggunakan uap sebagai media pembawa panas pada susunan pengantar panas. Setelan suhu kendali adalah nilai acuan pengoperasian kontrol, bukan jaminan bahwa seluruh permukaan pipa berada tepat pada suhu tersebut. Istilah q′<sub>loss</sub> tetap merujuk pada rugi kalor per satuan panjang.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 11.D disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk perbandingan umum heat tracing elektrik dan pengantar steam tracing.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk perbandingan awal, catat sumber energi yang tersedia, kebutuhan kendali suhu, keadaan lingkungan, dan batas suhu bahan. Pada pilihan elektrik, kapasitas elemen dan perangkat kendali harus sesuai dengan kebutuhan termal. Pada steam tracing, pertimbangkan bahwa panas berasal dari uap dan dipindahkan ke jalur proses. ASTM C680-23 [S1] memberi konteks perhitungan perpindahan panas pada insulasi. Buku ini hanya memberikan pengantar steam tracing dan tidak membahas sistem steam tracing penuh.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Mengenalkan perbedaan prinsip kerja, pengendalian suhu, serta menegaskan batasan buku yang tidak membahas sistem steam tracing penuh. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Di fasilitas dengan pasokan listrik dan kontrol lokal yang tersedia, tim dapat menilai opsi elektrik sebagai kandidat. Di area lain yang memiliki utilitas uap, steam tracing dapat dikaji secara konseptual. Latihan: buat tabel perbandingan dua opsi pada satu jalur, isi sumber energi dan kebutuhan kontrol, lalu tandai data fasilitas yang belum tersedia tanpa menganggap salah satu opsi pasti unggul.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 11.D berfokus khusus pada perbandingan umum heat tracing elektrik dan pengantar steam tracing dan tidak mengulang rincian subbab berikutnya (&quot;Pemilihan ukuran jaket dan penyediaan celah kabel pemanas&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Bagian ini tidak merancang stasiun uap, perangkap kondensat, jaringan distribusi, atau rincian instalasi steam tracing. Pemilihan nyata harus mengikuti persyaratan proyek dan tinjauan teknis terkait.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 11.D bertumpu pada subbab sebelumnya (&quot;Perhitungan kebutuhan daya tracing untuk pipa DN100 t = 50 mm&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pemilihan ukuran jaket dan penyediaan celah kabel pemanas&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Metode yang dipilih memengaruhi tata letak pemasangan, termasuk ruang yang harus disediakan di bawah jaket insulasi seperti dibahas pada Subbab E.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok perbandingan umum heat tracing elektrik dan pengantar steam tracing meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menyamakan prinsip kerja listrik dan uap mengabaikan perbedaan sumber serta cara pemindahan panasnya. Kesalahan lain ialah membaca pengantar ini sebagai panduan lengkap perancangan sistem steam tracing.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Pemilihan ukuran jaket dan penyediaan celah kabel pemanas</h3></summary>
+<details>
+<summary><h3>E. Pemilihan ukuran jaket dan penyediaan celah kabel pemanas</h3></summary>
 
-  <p><strong>Brief:</strong> Mencegah kompresi berlebih pada insulasi serta memastikan sensor suhu ditempatkan jauh dari kontak langsung elemen pemanas. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 11.E mengenai pemilihan ukuran jaket dan penyediaan celah kabel pemanas, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks pengantar heat tracing pada jaringan pipa industri [S1].</p>
+<h4>Tujuan</h4>
+<p>Menjelaskan pentingnya ukuran jaket insulasi dan ruang pemasangan agar kabel pemanas tidak terjepit serta sensor suhu dapat mengukur kondisi pipa secara wajar.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada pemilihan ukuran jaket dan penyediaan celah kabel pemanas [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Jaket perlu mengakomodasi pipa, insulasi, kabel, dan detail sambungan.</li>
+  <li>Kompresi insulasi yang berlebihan dapat mengubah kondisi rancangan lapisan insulasi.</li>
+  <li>Sensor suhu ditempatkan jauh dari kontak langsung dengan elemen pemanas.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Jaket adalah selubung luar yang melindungi dan menahan susunan insulasi. Celah kabel ialah ruang yang disediakan untuk kabel pemanas tanpa menekannya secara berlebihan. Sensor suhu mengukur temperatur pada lokasi pemasangannya; karena itu, posisi terhadap pipa dan elemen pemanas perlu dipertimbangkan. Tebal insulasi ditulis t, sedangkan q′<sub>loss</sub> menyatakan rugi kalor per satuan panjang.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 11.E disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pemilihan ukuran jaket dan penyediaan celah kabel pemanas.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tentukan diameter luar pipa, tebal insulasi, serta ruang yang diperlukan kabel dan komponen pemasangan. Pilih ukuran jaket yang dapat menutup rakitan tanpa memaksa lapisan insulasi terkompresi berlebihan. Pastikan jalur kabel memiliki ruang yang memadai dan posisi sensor tidak menempel pada elemen pemanas. ASTM C547-17 [S2] dapat menjadi rujukan konteks produk insulasi pipa; kesesuaian ukuran rakitan tetap perlu diverifikasi terhadap spesifikasi produk dan detail pemasangan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Mencegah kompresi berlebih pada insulasi serta memastikan sensor suhu ditempatkan jauh dari kontak langsung elemen pemanas. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada sambungan siku, ruang yang tersedia dapat berbeda dari bagian lurus karena bentuk fitting dan tambahan insulasi. Periksa apakah jaket menutup siku tanpa menghimpit kabel, lalu tandai lokasi sensor yang tidak bersentuhan langsung dengan elemen pemanas. Latihan: buat sketsa penampang pada bagian lurus dan siku, kemudian beri label pipa, insulasi, kabel, sensor, dan jaket.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 11.E berfokus khusus pada pemilihan ukuran jaket dan penyediaan celah kabel pemanas dan tidak mengulang rincian pembuka Bab 12. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Bagian ini tidak memberikan ukuran jaket universal atau jarak pemasangan kabel yang berlaku untuk semua produk. Ikuti gambar desain, instruksi produsen, dan ketentuan proyek.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 11.E bertumpu pada subbab sebelumnya (&quot;Perbandingan umum heat tracing elektrik dan pengantar steam tracing&quot;) dan menjadi landasan langsung bagi pembuka Bab 12 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Tata letak yang benar membantu mempertahankan susunan insulasi dan mendukung pengukuran suhu yang relevan dengan pengendalian heat tracing.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pemilihan ukuran jaket dan penyediaan celah kabel pemanas meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Memilih jaket hanya berdasarkan diameter pipa dapat mengabaikan ketebalan rakitan dan ruang kabel. Menempatkan sensor tepat pada kabel pemanas juga dapat membuat pembacaan tidak mewakili suhu pipa yang hendak dikendalikan.</p>
 
-  </details>
-
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Pengantar Isolasi Kriogenik dan Pengendalian Uap Air</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas tantangan khusus isolasi pipa dan peralatan suhu sangat rendah (kriogenik) di mana arus kalor masuk dari lingkungan dan kondensasi uap air menjadi ancaman utama menurut [S1] dan [S4].</p>
+<p><strong>Catatan:</strong> Bab ini membahas karakteristik aliran kalor dan pengendalian kelembapan pada sistem kriogenik. Fokusnya mencakup perlindungan insulasi, sambungan pipa, dan tumpuan dari risiko yang muncul pada suhu sangat rendah.</p>
 
-  <details>
-  <summary><h3>A. Perbedaan arah fluks kalor dan bahaya kondensasi pada sistem kriogenik</h3></summary>
+<details>
+<summary><h3>A. Perbedaan arah fluks kalor dan bahaya kondensasi pada sistem kriogenik</h3></summary>
 
-  <p><strong>Brief:</strong> Menjelaskan risiko pembekuan kelembapan di dalam pori insulasi yang menaikkan konduktivitas termal secara drastis. [S4]</p>
+<p><strong>Brief:</strong> Pada pipa kriogenik, kalor mengalir dari lingkungan hangat menuju fluida dingin; kelembapan yang masuk ke insulasi dapat membeku dan merusak kinerja termalnya.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 12.A mengenai perbedaan arah fluks kalor dan bahaya kondensasi pada sistem kriogenik, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks pengantar isolasi kriogenik dan pengendalian uap air [S4].</p>
+<h4>Tujuan</h4>
+<p>Memahami mengapa arah fluks kalor pada pipa kriogenik berbeda dari intuisi yang terbentuk dari pemanasan pipa biasa, serta mengenali konsekuensi masuknya uap air ke dalam lapisan insulasi.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada perbedaan arah fluks kalor dan bahaya kondensasi pada sistem kriogenik [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kalor berpindah dari udara sekitar menuju permukaan pipa yang sangat dingin.</li>
+<li>Uap air dapat berdifusi melalui sambungan atau cacat lapisan pelindung, lalu mengembun dan membeku di dalam pori.</li>
+<li>Es dan air yang terperangkap dapat menaikkan konduktivitas termal secara drastis serta memperbesar perolehan kalor.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Fluks kalor, q″, adalah laju kalor per satuan luas; q′ menyatakan laju kalor per satuan panjang pipa. Untuk sistem ini, arah positif q′ dapat ditetapkan menuju fluida dingin. Titik embun menandai suhu ketika uap air mulai mengembun pada tekanan tertentu.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 12.A disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk perbedaan arah fluks kalor dan bahaya kondensasi pada sistem kriogenik.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk analisis awal, tentukan suhu udara dan pipa, tetapkan arah positif kalor, lalu periksa jalur masuk kelembapan pada selubung, sambungan, dan penetrasi. Hitung tahanan termal lapisan kering sebelum mengevaluasi pengaruh pembasahan; jangan menganggap sifat insulasi basah tetap sama dengan kondisi kering. ASTM C680-23 [S1] dapat menjadi rujukan perhitungan perpindahan kalor, sedangkan Incropera 8e [S4] membahas dasar perpindahan kalor.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menjelaskan risiko pembekuan kelembapan di dalam pori insulasi yang menaikkan konduktivitas termal secara drastis. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada jalur nitrogen cair yang beroperasi di bawah suhu beku, kebocoran kecil di sambungan jaket dapat menjadi jalan bagi udara lembap. Sebagai latihan, tandai arah q′ pada sketsa pipa, lalu jelaskan bagaimana uap air dapat mencapai lapisan dalam dan mengapa pembekuan di pori dapat meningkatkan beban kalor. Tidak diperlukan nilai numerik untuk mengenali urutan prosesnya.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 12.A berfokus khusus pada perbedaan arah fluks kalor dan bahaya kondensasi pada sistem kriogenik dan tidak mengulang rincian subbab berikutnya (&quot;Studi kasus perolehan kalor pipa nitrogen cair DN100&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Uraian ini memperkenalkan mekanisme umum, bukan prediksi laju difusi uap atau ketebalan insulasi untuk desain tertentu. Penilaian rinci memerlukan data kondisi lingkungan, bahan, geometri, dan kualitas pemasangan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 12.A bertumpu pada penutup Bab 11 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Studi kasus perolehan kalor pipa nitrogen cair DN100&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Risiko kelembapan yang dijelaskan di sini menjadi alasan pengendalian vapor barrier pada Subbab C. Pengaruh perolehan kalor pada suatu pipa dibahas secara kuantitatif pada Subbab B.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok perbedaan arah fluks kalor dan bahaya kondensasi pada sistem kriogenik meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap insulasi kriogenik hanya perlu menahan kalor keluar. Kesalahan lain ialah menganggap permukaan luar yang tampak kering membuktikan pori di bagian dalam bebas lembap.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Studi kasus perolehan kalor pipa nitrogen cair DN100</h3></summary>
+<details>
+<summary><h3>B. Studi kasus perolehan kalor pipa nitrogen cair DN100</h3></summary>
 
-  <p><strong>Brief:</strong> Menghitung perolehan kalor 34,42 W/m dan suhu permukaan T_s = 25,6 °C pada pipa DN100 (T_i = −196 °C, T_a = 30 °C, PIR t = 100 mm, k = 0,025 W/(m·K), h_o = 8 W/(m²·K)). [S4]</p>
+<p><strong>Brief:</strong> Contoh ini menghitung perolehan kalor per meter dan suhu permukaan luar insulasi untuk pipa nitrogen cair DN100 dengan lapisan PIR.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 12.B mengenai studi kasus perolehan kalor pipa nitrogen cair dn100, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks pengantar isolasi kriogenik dan pengendalian uap air [S4].</p>
+<h4>Tujuan</h4>
+<p>Menerapkan jaringan tahanan termal silinder untuk menghubungkan suhu fluida, udara sekitar, ketebalan insulasi, konduktivitas, dan konveksi luar. Hasilnya memberi gambaran beban kalor yang harus ditangani sistem kriogenik.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada studi kasus perolehan kalor pipa nitrogen cair dn100 [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Geometri silinder mengharuskan penggunaan jari-jari dalam dan luar insulasi.</li>
+<li>Perolehan kalor berlangsung dari lingkungan bersuhu lebih tinggi menuju pipa dingin.</li>
+<li>Suhu permukaan luar dapat diperoleh dari tahanan konveksi udara setelah q′ diketahui.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>DN100 dengan OD=114,3 mm memiliki jari-jari luar pipa r₁=0,05715 m. Setelah insulasi setebal t=0,100 m, r₂=0,15715 m. Ti adalah suhu pipa, Ta suhu udara, k konduktivitas PIR, h_o koefisien konveksi luar, dan R′_tot tahanan total per satuan panjang.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 12.B disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk studi kasus perolehan kalor pipa nitrogen cair dn100.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Susun tahanan silinder dan konveksi luar dalam seri: R′_ins=ln(r₂/r₁)/(2πk), R′_o=1/(h_o·2πr₂), serta R′_tot=R′_ins+R′_o. Kemudian q′_gain=(Ta−Ti)/R′_tot. Suhu permukaan dihitung dari T_s=Ta−q′_gainR′_o. Untuk data pipa LN2 DN100 (OD=114,3 mm) Ti=−196 °C Ta=30 °C PIR t=100 mm k=0,025 h_o=8 -> R'_tot=6,566 m·K/W, q'_gain=34,42 W/m, Ts=25,6 °C [S1][S4]. ASTM C680-23 [S1] dan Incropera 8e [S4] menjadi rujukan untuk pendekatan perhitungan perpindahan kalor.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menghitung perolehan kalor 34,42 W/m dan suhu permukaan T_s = 25,6 °C pada pipa DN100 (T_i = −196 °C, T_a = 30 °C, PIR t = 100 mm, k = 0,025 W/(m·K), h_o = 8 W/(m²·K)). Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Hasil tersebut menunjukkan bahwa permukaan luar tetap lebih dingin daripada udara, walaupun perbedaan suhunya relatif kecil. Sebagai latihan, periksa satuan tiap tahanan dan jelaskan mengapa q′ dinyatakan dalam W/m, bukan W.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 12.B berfokus khusus pada studi kasus perolehan kalor pipa nitrogen cair dn100 dan tidak mengulang rincian subbab berikutnya (&quot;Peran kritis vapor barrier pada sisi hangat insulasi&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Angka contoh mengasumsikan parameter yang diberikan dan tidak memasukkan pengaruh angin, radiasi, kelembapan, sambungan, atau tumpuan. Desain akhir memerlukan verifikasi kondisi operasi aktual.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 12.B bertumpu pada subbab sebelumnya (&quot;Perbedaan arah fluks kalor dan bahaya kondensasi pada sistem kriogenik&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Peran kritis vapor barrier pada sisi hangat insulasi&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Nilai q′ menggambarkan pentingnya insulasi tetap kering, sebagaimana dijelaskan pada Subbab A dan C. Titik tumpuan dapat menambah jalur kalor lokal yang tidak tercermin dalam model silinder seragam.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok studi kasus perolehan kalor pipa nitrogen cair dn100 meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Menggunakan diameter pipa sebagai jari-jari atau melupakan tahanan konveksi luar akan mengubah hasil. Jangan pula menyamakan suhu permukaan insulasi dengan suhu udara sekitar.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Peran kritis vapor barrier pada sisi hangat insulasi</h3></summary>
+<details>
+<summary><h3>C. Peran kritis vapor barrier pada sisi hangat insulasi</h3></summary>
 
-  <p><strong>Brief:</strong> Merinci integritas penghalang uap berbahan foil berlapis atau mastic untuk menghalangi difusi kelembapan. [S1]</p>
+<p><strong>Brief:</strong> Vapor barrier membatasi masuknya uap air dari lingkungan hangat ke lapisan insulasi dingin, sehingga kontinuitas dan mutu sambungannya sangat menentukan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 12.C mengenai peran kritis vapor barrier pada sisi hangat insulasi, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks pengantar isolasi kriogenik dan pengendalian uap air [S1].</p>
+<h4>Tujuan</h4>
+<p>Menjelaskan fungsi penghalang uap pada sisi hangat insulasi kriogenik dan mengenali titik-titik pemasangan yang rentan terhadap kebocoran. Lapisan ini harus diperlakukan sebagai bagian sistem, bukan aksesori permukaan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada peran kritis vapor barrier pada sisi hangat insulasi [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Penghalang uap menghambat difusi kelembapan menuju wilayah bersuhu rendah.</li>
+<li>Foil berlapis atau mastic dapat digunakan sesuai rancangan dan kompatibilitas material.</li>
+<li>Sambungan, penetrasi, tepi penutup, serta area perbaikan perlu menjaga kontinuitas lapisan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Vapor barrier adalah lapisan dengan hambatan terhadap perpindahan uap air. Sisi hangat berarti sisi yang menghadap lingkungan relatif lebih hangat daripada pipa dingin; bukan selalu sisi luar jika susunan sistem atau kondisi operasinya berbeda. Permeansi menyatakan kemampuan uap menembus suatu lapisan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 12.C disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk peran kritis vapor barrier pada sisi hangat insulasi.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Mulailah dengan menetapkan arah gradien suhu dan lokasi sisi hangat. Pilih sistem foil berlapis atau mastic yang sesuai spesifikasi, lalu siapkan permukaan, tutup sambungan secara berkesinambungan, dan segel penetrasi serta terminasi. Periksa hasil sebelum penutupan pelindung, termasuk kerusakan, lipatan terbuka, atau area yang tidak menempel. Catat lokasi sambungan agar inspeksi berikutnya terarah. ASTM C680-23 [S1] memberi konteks perhitungan termal; pemilihan penghalang uap tetap harus mengikuti spesifikasi produk dan sistem insulasi.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Merinci integritas penghalang uap berbahan foil berlapis atau mastic untuk menghalangi difusi kelembapan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada pipa dingin di ruang mesin lembap, lembar foil yang terputus di sekitar katup dapat membentuk jalur masuk uap meskipun bidang lurus tampak utuh. Latihan: tandai tiga detail yang harus disegel pada gambar isometrik pipa berinsulasi dan susun urutan inspeksi sebelum jaket luar dipasang.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 12.C berfokus khusus pada peran kritis vapor barrier pada sisi hangat insulasi dan tidak mengulang rincian subbab berikutnya (&quot;Kontraksi termal pipa dan kompensasi sambungan ekspansi&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini tidak menetapkan nilai permeansi, ketebalan foil, ataupun metode uji penerimaan universal. Persyaratan tersebut bergantung pada bahan, lingkungan, dan standar proyek yang berlaku.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 12.C bertumpu pada subbab sebelumnya (&quot;Studi kasus perolehan kalor pipa nitrogen cair DN100&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Kontraksi termal pipa dan kompensasi sambungan ekspansi&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Penghalang yang kontinu membantu mencegah pembasahan dan pembekuan kelembapan yang dibahas pada Subbab A. Perlindungan ini juga mendukung kestabilan hasil perhitungan kasus pada Subbab B.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok peran kritis vapor barrier pada sisi hangat insulasi meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap lapisan foil utuh pada bidang datar sudah cukup, tanpa memeriksa sambungan dan penetrasi. Kesalahan lainnya ialah menambal permukaan kotor atau basah sehingga adhesi dan kontinuitas tidak terjamin.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Kontraksi termal pipa dan kompensasi sambungan ekspansi</h3></summary>
+<details>
+<summary><h3>D. Kontraksi termal pipa dan kompensasi sambungan ekspansi</h3></summary>
 
-  <p><strong>Brief:</strong> Menghindari retakan insulasi akibat penyusutan pipa baja tahan karat pada suhu operasi di bawah −100 °C. [S1]</p>
+<p><strong>Brief:</strong> Penurunan suhu ekstrem menyebabkan pipa menyusut; gerakan yang tidak diakomodasi dapat membebani sambungan dan meretakkan insulasi di sekitarnya.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 12.D mengenai kontraksi termal pipa dan kompensasi sambungan ekspansi, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks pengantar isolasi kriogenik dan pengendalian uap air [S1].</p>
+<h4>Tujuan</h4>
+<p>Mengenali hubungan antara kontraksi termal pipa dan kerusakan mekanis pada sistem insulasi. Perhatian khusus diberikan pada baja tahan karat yang beroperasi di bawah −100 °C serta kebutuhan untuk mengakomodasi gerakan tanpa mengekang pipa secara sembarang.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada kontraksi termal pipa dan kompensasi sambungan ekspansi [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Perubahan suhu mengubah panjang pipa dan dapat menimbulkan pergeseran relatif di sambungan.</li>
+<li>Insulasi yang kaku atau terpasang tanpa celah gerak dapat retak ketika pipa menyusut.</li>
+<li>Kompensasi ekspansi dan detail insulasi perlu dikoordinasikan dengan penyangga serta tata letak pipa.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Kontraksi termal adalah pengurangan panjang akibat penurunan suhu. Pendekatan perubahan panjang bebas ditulis ΔL=αLΔT, dengan α koefisien muai panjang, L panjang awal, dan ΔT perubahan suhu. Jika ΔT negatif, nilai ΔL menunjukkan pemendekan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 12.D disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk kontraksi termal pipa dan kompensasi sambungan ekspansi.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tentukan panjang segmen antara titik penahan, rentang suhu dari kondisi pemasangan ke operasi, dan data α material pipa. Hitung perubahan panjang bebas sebagai perkiraan awal, kemudian minta evaluasi rekayasa untuk menentukan lokasi sambungan ekspansi, konfigurasi penyangga, dan toleransi gerak. Rancang detail insulasi agar gerakan tidak memusatkan tegangan pada satu sambungan. ASTM C680-23 [S1] dapat membantu menilai aspek termal, tetapi pemeriksaan mekanis harus mengacu pada spesifikasi perpipaan proyek.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menghindari retakan insulasi akibat penyusutan pipa baja tahan karat pada suhu operasi di bawah −100 °C. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Bayangkan segmen baja tahan karat panjang yang mendingin saat sistem mulai beroperasi di bawah −100 °C. Bila selubung insulasi di sambungan dibuat kaku tanpa ruang gerak, penyusutan pipa dapat membuka retakan. Latihan: identifikasi titik penahan dan arah gerak pada sketsa, lalu jelaskan lokasi yang perlu diperiksa setelah siklus pendinginan pertama.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 12.D berfokus khusus pada kontraksi termal pipa dan kompensasi sambungan ekspansi dan tidak mengulang rincian subbab berikutnya (&quot;Penghindaran thermal bridge pada tumpuan pipa dingin&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Rumus sederhana mengestimasi pemendekan bebas dan tidak menghitung tegangan terkekang, fleksibilitas siku, beban nosel, atau perilaku sambungan tertentu. Penentuan desain wajib melibatkan analisis mekanis.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 12.D bertumpu pada subbab sebelumnya (&quot;Peran kritis vapor barrier pada sisi hangat insulasi&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Penghindaran thermal bridge pada tumpuan pipa dingin&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Retakan di sekitar sambungan dapat merusak kontinuitas vapor barrier yang dijelaskan pada Subbab C dan membuka jalan bagi kelembapan. Gerakan pipa juga perlu diperhitungkan ketika merancang tumpuan Subbab E.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok kontraksi termal pipa dan kompensasi sambungan ekspansi meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menggunakan ΔT dengan tanda atau satuan yang keliru menghasilkan perkiraan kontraksi yang menyesatkan. Menganggap insulasi dapat berfungsi sebagai penahan mekanis juga berisiko merusak lapisan dan sambungan.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Penghindaran thermal bridge pada tumpuan pipa dingin</h3></summary>
+<details>
+<summary><h3>E. Penghindaran thermal bridge pada tumpuan pipa dingin</h3></summary>
 
-  <p><strong>Brief:</strong> Menggunakan blok insulasi berdensitas tinggi seperti PIR atau cellular glass pada titik klem pipa. [S1]</p>
+<p><strong>Brief:</strong> Tumpuan yang menghantarkan kalor dapat menjadi jalur lokal antara lingkungan dan pipa dingin; blok insulasi struktural membantu mengurangi jembatan termal di titik klem.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 12.E mengenai penghindaran thermal bridge pada tumpuan pipa dingin, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks pengantar isolasi kriogenik dan pengendalian uap air [S1].</p>
+<h4>Tujuan</h4>
+<p>Menjelaskan cara mengenali dan mengurangi thermal bridge pada tumpuan pipa kriogenik tanpa mengabaikan fungsi mekanis penyangga. Detail tumpuan harus menahan beban yang ditetapkan sekaligus membatasi aliran kalor lokal.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada penghindaran thermal bridge pada tumpuan pipa dingin [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kontak langsung antara pipa dingin dan komponen penghantar dapat melewati lapisan insulasi.</li>
+<li>Blok insulasi berdensitas tinggi, seperti PIR atau cellular glass, dapat ditempatkan pada titik klem sesuai desain.</li>
+<li>Kesinambungan insulasi dan penghalang uap perlu dijaga di sekitar tumpuan serta pengikat.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Thermal bridge adalah jalur perpindahan kalor yang relatif mudah dibandingkan jalur melalui insulasi sekeliling. Pada tumpuan, jalur ini dapat muncul melalui klem, sepatu pipa, batang penggantung, atau kontak lokal. Konduktivitas bahan dan luas penampang jalur memengaruhi besarnya pengaruh.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 12.E disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk penghindaran thermal bridge pada tumpuan pipa dingin.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Petakan setiap lokasi penopang pada gambar, lalu tentukan jalur kontak dari lingkungan ke pipa. Pilih blok PIR atau cellular glass yang sesuai spesifikasi beban, suhu operasi, dan kompatibilitas sistem. Pastikan geometri blok menyambungkan insulasi di kedua sisi tumpuan, tanpa celah terbuka; detail segel uap diselesaikan setelah pemasangan mekanis diperiksa. ASTM C533 [S3] dapat menjadi rujukan terkait produk cellular glass. Pemeriksaan termal tumpuan sebaiknya dibedakan dari perhitungan satu dimensi pipa lurus.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menggunakan blok insulasi berdensitas tinggi seperti PIR atau cellular glass pada titik klem pipa. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada pipa LN2 yang dijepit ke struktur baja, kontak langsung melalui klem dapat menciptakan titik dingin dan meningkatkan masuknya kalor lokal. Sebagai latihan, gambar penampang tumpuan berinsulasi, tandai blok pemisah dan jalur penghalang uap, lalu sebutkan bagian yang harus diperiksa sebelum sistem ditutup.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 12.E berfokus khusus pada penghindaran thermal bridge pada tumpuan pipa dingin dan tidak mengulang rincian pembuka Bab 13. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Uraian ini tidak menentukan dimensi blok, kapasitas beban, atau desain klem. Nilai tersebut memerlukan data mekanis, geometri aktual, dan persyaratan produsen serta proyek.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 12.E bertumpu pada subbab sebelumnya (&quot;Kontraksi termal pipa dan kompensasi sambungan ekspansi&quot;) dan menjadi landasan langsung bagi pembuka Bab 13 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Tumpuan yang dirancang baik membantu mempertahankan manfaat insulasi dan mengurangi perolehan kalor setempat. Detailnya juga perlu memberi ruang bagi kontraksi pipa sebagaimana dibahas pada Subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok penghindaran thermal bridge pada tumpuan pipa dingin meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap blok insulasi cukup hanya karena bahan berkonduktivitas rendah, tanpa memeriksa kapasitas menahan beban dan sambungannya. Celah di tepi blok atau segel uap yang terputus dapat mengurangi efektivitas detail.</p>
 
-  </details>
-
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Komponen Khusus: Katup, Flensa, Siku, dan Tumpuan Pipa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menguraikan strategi mengisolasi aksesori perpipaan non-silinder yang sering menjadi penyumbang terbesar rugi energi tersembunyi berdasarkan [S1] dan [S2].</p>
+<p><strong>Catatan:</strong> Bab ini membahas titik-titik pada sistem perpipaan yang memerlukan perhatian khusus karena bentuk, akses perawatan, atau hubungannya dengan struktur dapat memengaruhi kinerja insulasi. Uraian mencakup pemilihan, pemasangan, pemeriksaan, dan penyerahan insulasi aksesori.</p>
 
-  <details>
-  <summary><h3>A. Kehilangan panas tak terduga dari katup dan flensa telanjang</h3></summary>
+<details>
+<summary><h3>A. Kehilangan panas tak terduga dari katup dan flensa telanjang</h3></summary>
 
-  <p><strong>Brief:</strong> Menunjukkan bagaimana satu katup tanpa isolasi dapat menyamai rugi kalor beberapa meter pipa lurus. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 13.A mengenai kehilangan panas tak terduga dari katup dan flensa telanjang, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks komponen khusus: katup, flensa, siku, dan tumpuan pipa [S1].</p>
+<h4>Tujuan</h4>
+<p>Menjelaskan mengapa katup atau flensa yang dibiarkan telanjang dapat menjadi sumber rugi panas yang tidak sebanding dengan luas permukaannya. Dalam perhitungan dan pemeriksaan lapangan, komponen tersebut perlu diperlakukan sebagai bagian tersendiri, bukan dianggap otomatis terlindungi oleh insulasi pipa di sebelahnya.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada kehilangan panas tak terduga dari katup dan flensa telanjang [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Rugi panas katup/flensa telanjang dapat berarti kehilangan energi yang besar pada titik lokal.</li>
+<li>Satu katup tanpa insulasi dapat menyamai rugi kalor beberapa meter pipa lurus, bergantung pada suhu, ukuran, dan kondisi permukaan.</li>
+<li>Periksa celah antara insulasi pipa dan badan katup, leher flensa, serta baut yang terbuka.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Katup telanjang ialah katup yang badan dan permukaan terkaitnya tidak ditutup insulasi. Flensa telanjang ialah pasangan flensa dan perangkat pengikat yang masih terpapar lingkungan. Rugi panas dinyatakan sebagai laju kalor <em>Q̇</em> dalam watt; luas permukaan terpapar dinyatakan dengan <em>A</em> dalam meter persegi. Nilainya bergantung pada beda suhu dan perpindahan panas konveksi serta radiasi.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 13.A disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk kehilangan panas tak terduga dari katup dan flensa telanjang.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk penyaringan awal, gunakan <em>Q̇ = U A ΔT</em>, dengan <em>U</em> sebagai koefisien perpindahan panas menyeluruh dan <em>ΔT</em> sebagai beda suhu permukaan terhadap lingkungan. Persamaan ini bukan pengganti evaluasi geometri katup. Catat kondisi operasi, ukur suhu permukaan, identifikasi aksesori telanjang, lalu bandingkan rugi panasnya dengan segmen pipa lurus pada kondisi yang sama. Metode evaluasi perpindahan panas dapat merujuk pada Incropera 8e [S1].</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menunjukkan bagaimana satu katup tanpa isolasi dapat menyamai rugi kalor beberapa meter pipa lurus. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam survei lapangan, sebuah katup panas dicatat memiliki laju rugi 180 W, sedangkan pipa lurus di dekatnya kehilangan 30 W per meter. Perbandingan sederhana menunjukkan katup itu setara dengan rugi 6 m pipa. Latihan: tentukan tindakan pemeriksaan yang diperlukan sebelum memilih penutup, termasuk memastikan katup tetap dapat dioperasikan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 13.A berfokus khusus pada kehilangan panas tak terduga dari katup dan flensa telanjang dan tidak mengulang rincian subbab berikutnya (&quot;Jaket insulasi lepas-pasang (removable blanket/jacket)&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Perbandingan tersebut merupakan ilustrasi, bukan nilai universal untuk semua katup. Pengaruh angin, emisivitas permukaan, geometri rumit, dan variasi suhu perlu dipertimbangkan untuk analisis rinci. Bab ini tidak menetapkan tebal insulasi berdasarkan peraturan proses tertentu.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 13.A bertumpu pada penutup Bab 12 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Jaket insulasi lepas-pasang (removable blanket/jacket)&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Hasil inventarisasi katup dan flensa telanjang menjadi masukan bagi pemilihan jaket lepas-pasang pada subbab B dan pemeriksaan aksesibilitas pada subbab E. Catatan kondisi awal juga membantu menetapkan prioritas perbaikan.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok kehilangan panas tak terduga dari katup dan flensa telanjang meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menghitung hanya panjang pipa berinsulasi dan mengabaikan permukaan aksesori. Kekeliruan lain adalah menganggap penutupan sebagian badan katup sudah memadai tanpa memeriksa flensa, baut, dan sambungan penutup.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Jaket insulasi lepas-pasang (removable blanket/jacket)</h3></summary>
+<details>
+<summary><h3>B. Jaket insulasi lepas-pasang (removable blanket/jacket)</h3></summary>
 
-  <p><strong>Brief:</strong> Memilih selimut isolasi berbasis serat keramik/mineral berlapis kain tahan suhu untuk mempermudah perawatan. [S2]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 13.B mengenai jaket insulasi lepas-pasang (removable blanket/jacket), pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks komponen khusus: katup, flensa, siku, dan tumpuan pipa [S2].</p>
+<h4>Tujuan</h4>
+<p>Memberikan dasar pemilihan jaket insulasi yang dapat dilepas dan dipasang kembali pada katup, flensa, atau komponen yang membutuhkan perawatan berkala. Rancangan yang tepat membantu mempertahankan perlindungan termal sekaligus menghindari kerusakan insulasi tetap ketika akses ke komponen diperlukan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada jaket insulasi lepas-pasang (removable blanket/jacket) [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pilih selimut isolasi berbasis serat keramik atau mineral dengan lapisan kain tahan suhu yang sesuai kondisi operasi.</li>
+<li>Pastikan bentuk jaket mengikuti kontur komponen dan tidak menghalangi tuas, aktuator, atau titik inspeksi.</li>
+<li>Rancang pengikat agar dapat dibuka tanpa merusak bahan atau mengganggu jaket di sekitarnya.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p><em>Removable blanket</em> atau <em>jacket</em> adalah selimut insulasi berpenutup yang dirancang untuk dilepas dan dipasang kembali. Suhu desain <em>T<sub>d</sub></em> adalah suhu maksimum yang dijadikan acuan pemilihan bahan pada kondisi layanan yang ditetapkan. Ketahanan suhu kain penutup dan bahan pengisi perlu ditinjau terpisah; kecocokan salah satunya tidak membuktikan kecocokan seluruh rakitan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 13.B disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk jaket insulasi lepas-pasang (removable blanket/jacket).</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tentukan suhu dan lingkungan kerja, identifikasi kontur serta kebutuhan pembukaan, lalu pilih bahan dengan batas layanan yang sesuai. Buat pola mengikuti dimensi aktual; sisakan bagian yang memungkinkan penutupan rapat tanpa menekan komponen bergerak. Sebelum pemasangan, periksa jahitan, pengikat, dan label identifikasi. ASTM C680-23 [S2] dapat menjadi rujukan untuk estimasi perpindahan panas pada permukaan berinsulasi, tetapi pemilihan jaket tetap harus mempertimbangkan data produk dan kondisi proyek.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Memilih selimut isolasi berbasis serat keramik/mineral berlapis kain tahan suhu untuk mempermudah perawatan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Katup kontrol pada jalur proses dibuka setiap bulan untuk pemeliharaan. Alih-alih membongkar insulasi pipa permanen, tim membuat jaket berpanel dengan penutup yang dapat dibuka dari sisi aktuator. Latihan: susun tiga pemeriksaan sebelum fabrikasi, termasuk pengukuran ruang gerak tuas dan pencatatan suhu maksimum operasi.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 13.B berfokus khusus pada jaket insulasi lepas-pasang (removable blanket/jacket) dan tidak mengulang rincian subbab berikutnya (&quot;Pemasangan segmen siku (elbow) dan sambungan T (tee)&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Jaket lepas-pasang tidak otomatis kedap air atau cocok untuk setiap paparan kimia, getaran, maupun temperatur. Verifikasi kompatibilitas lapisan kain, benang, pengikat, dan bahan insulasi terhadap kondisi layanan berdasarkan data pemasok dan spesifikasi proyek.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 13.B bertumpu pada subbab sebelumnya (&quot;Kehilangan panas tak terduga dari katup dan flensa telanjang&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pemasangan segmen siku (elbow) dan sambungan T (tee)&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Pemilihan jaket menindaklanjuti identifikasi sumber rugi panas pada subbab A. Dimensi dan kemudahan pembukaannya perlu dicatat pada dokumen serah terima agar pemeriksaan berkala dapat dilakukan tanpa mengorbankan insulasi sekitar.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok jaket insulasi lepas-pasang (removable blanket/jacket) meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Jaket yang terlalu longgar dapat membentuk celah dan kehilangan kontak pada bagian yang harus tertutup. Sebaliknya, jaket yang dibuat terlalu ketat bisa menghambat gerakan aktuator atau menyulitkan pelepasan, lalu mendorong petugas merusak penutup saat perawatan.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Pemasangan segmen siku (elbow) dan sambungan T (tee)</h3></summary>
+<details>
+<summary><h3>C. Pemasangan segmen siku (elbow) dan sambungan T (tee)</h3></summary>
 
-  <p><strong>Brief:</strong> Membentuk segmen miter yang rapat agar tidak menyisakan rongga udara konvektif pada belokan pipa. [S2]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 13.C mengenai pemasangan segmen siku (elbow) dan sambungan t (tee), pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks komponen khusus: katup, flensa, siku, dan tumpuan pipa [S2].</p>
+<h4>Tujuan</h4>
+<p>Menguraikan cara membentuk insulasi pada belokan pipa dan sambungan bercabang agar penutupan mengikuti geometri komponen. Segmen yang tersusun baik mengurangi celah, mendukung kekuatan lapisan luar, dan menjaga kesinambungan insulasi di pertemuan dengan pipa lurus.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada pemasangan segmen siku (elbow) dan sambungan t (tee) [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Gunakan segmen siku (elbow) yang disesuaikan dengan sudut dan jari-jari belokan aktual.</li>
+<li>Bentuk sambungan T miter secara terukur agar bidang potong bertemu rapat pada cabang dan jalur utama.</li>
+<li>Atur sambungan lapisan luar agar air tidak mudah masuk dan tidak terbentuk rongga udara konvektif.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Elbow adalah komponen pipa yang mengubah arah aliran, sedangkan tee menyediakan cabang dari jalur utama. Miter merupakan bidang potong miring pada segmen yang dirangkai untuk mengikuti perubahan arah atau pertemuan cabang. Sudut potong dilambangkan <em>θ</em>; jumlah dan ukuran segmen ditentukan dari geometri aktual, bukan dari asumsi bahwa semua siku memiliki radius yang sama.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 13.C disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pemasangan segmen siku (elbow) dan sambungan t (tee).</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Ukur diameter luar, sudut perubahan arah, dan radius siku. Bagi geometri menjadi segmen yang dapat dipasang tanpa celah besar; tandai bidang potong sesuai tata letak. Untuk tee, cocokkan potongan pada pipa utama dan cabang sebelum mengikat lapisan luar. Tutup celah sesuai sistem material yang ditentukan, tanpa memadatkan insulasi secara berlebihan. ASTM C547-17 [S2] dapat dirujuk untuk konteks produk insulasi pipa mineral; bentuk fabrikasi aksesori tetap harus diverifikasi terhadap desain dan instruksi pemasangan yang berlaku.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Membentuk segmen miter yang rapat agar tidak menyisakan rongga udara konvektif pada belokan pipa. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada siku 90° dengan radius panjang, pemasang membagi penutup menjadi beberapa segmen miter agar tiap bagian mengikuti lengkungan. Saat uji pasang, terlihat celah tipis di sisi dalam belokan. Latihan: tentukan urutan koreksi—ukur ulang, sesuaikan potongan, pasang kembali, lalu periksa kesinambungan penutup—sebelum melapisi bagian luar.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 13.C berfokus khusus pada pemasangan segmen siku (elbow) dan sambungan t (tee) dan tidak mengulang rincian subbab berikutnya (&quot;Pengelolaan tumpuan pipa (pipe shoe) dan klem gantungan&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Rincian sudut dan jumlah segmen bergantung pada ukuran, radius, jenis bahan, dan metode fabrikasi. Uraian ini tidak menggantikan gambar kerja, toleransi pemasok, ataupun ketentuan sistem penghalang cuaca untuk lokasi tertentu.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 13.C bertumpu pada subbab sebelumnya (&quot;Jaket insulasi lepas-pasang (removable blanket/jacket)&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pengelolaan tumpuan pipa (pipe shoe) dan klem gantungan&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Ketelitian pada elbow dan tee melengkapi pengendalian rugi panas lokal yang dibahas pada subbab A. Pemeriksaan akhir geometri dan penutupan sambungan perlu dimasukkan dalam checklist serah terima subbab E.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pemasangan segmen siku (elbow) dan sambungan t (tee) meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Memotong segmen berdasarkan sudut nominal tanpa mengukur radius dapat menghasilkan sambungan bertumpuk pada satu sisi dan terbuka pada sisi lain. Membiarkan rongga di belokan juga berisiko menimbulkan sirkulasi udara di dalam penutup dan menurunkan kinerja insulasi.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Pengelolaan tumpuan pipa (pipe shoe) dan klem gantungan</h3></summary>
+<details>
+<summary><h3>D. Pengelolaan tumpuan pipa (pipe shoe) dan klem gantungan</h3></summary>
 
-  <p><strong>Brief:</strong> Mencegah jalur pintas konduksi panas dari dinding pipa menuju struktur rak baja. [S1]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 13.D mengenai pengelolaan tumpuan pipa (pipe shoe) dan klem gantungan, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks komponen khusus: katup, flensa, siku, dan tumpuan pipa [S1].</p>
+<h4>Tujuan</h4>
+<p>Menjelaskan pengendalian jalur konduksi panas pada tumpuan dan klem yang menghubungkan pipa dengan struktur. Detail di area ini harus menjaga fungsi mekanis penyangga sekaligus membatasi hubungan langsung antara permukaan pipa panas dan rak baja.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada pengelolaan tumpuan pipa (pipe shoe) dan klem gantungan [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kelola pipe shoe dan klem agar tidak membentuk jembatan termal melalui lapisan insulasi.</li>
+<li>Periksa kesinambungan insulasi di sekitar tumpuan tanpa mengubah fungsi penyangga atau sambungan mekanis.</li>
+<li>Pastikan detail penghalang cuaca dan drainase tidak memerangkap air pada titik kontak.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p><em>Pipe shoe</em> adalah komponen penyangga yang dipasang pada pipa untuk meneruskan beban ke struktur. Klem gantungan menahan atau menggantung pipa pada sistem penopang. Jembatan termal ialah jalur konduksi yang melewati bagian dengan hambatan panas lebih rendah daripada insulasi di sekitarnya. Laju kalor melalui jalur tersebut dapat dinyatakan sebagai <em>Q̇</em>, tetapi geometri kontak menentukan besarnya.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 13.D disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pengelolaan tumpuan pipa (pipe shoe) dan klem gantungan.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Petakan titik tumpuan, identifikasi kontak logam dan konfigurasi insulasi, lalu tinjau detail yang disetujui untuk jenis penyangga tersebut. Periksa apakah elemen pemutus termal atau blok penyangga yang ditentukan tersedia dan terpasang sesuai rancangan. Jangan memotong, mengganjal, atau memindahkan pipe shoe tanpa persetujuan teknis. Evaluasi konduksi dan perpindahan panas dapat dikaji dengan prinsip dalam Incropera 8e [S1], sementara penerapan detail harus mengikuti gambar proyek.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Mencegah jalur pintas konduksi panas dari dinding pipa menuju struktur rak baja. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Saat inspeksi rak, teknisi menemukan klem logam menyentuh pipa panas melalui celah pada selubung insulasi. Ia mencatat lokasi, suhu permukaan di sekitar klem, dan kondisi penutup, kemudian meminta peninjauan detail penyangga sebelum perbaikan. Latihan: buat daftar informasi yang harus disertakan dalam laporan agar rancangan koreksi dapat ditinjau.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 13.D berfokus khusus pada pengelolaan tumpuan pipa (pipe shoe) dan klem gantungan dan tidak mengulang rincian subbab berikutnya (&quot;Checklist kualitas insulasi aksesoris sebelum serah terima&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Bab ini tidak menentukan kapasitas beban, jarak penyangga, atau desain struktural. Keputusan tentang shoe, klem, dan perubahan perangkat penumpu harus ditangani oleh pihak yang berwenang atas desain mekanis dan struktur.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 13.D bertumpu pada subbab sebelumnya (&quot;Pemasangan segmen siku (elbow) dan sambungan T (tee)&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Checklist kualitas insulasi aksesoris sebelum serah terima&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Pengelolaan tumpuan melengkapi pemeriksaan sambungan insulasi pada subbab C karena celah di sekitar penyangga dapat merusak kesinambungan sistem. Kondisi yang ditemukan perlu dicatat sebagai butir inspeksi tersendiri saat serah terima.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pengelolaan tumpuan pipa (pipe shoe) dan klem gantungan meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menutup klem dengan material insulasi tanpa memeriksa kontak logam dapat menyamarkan jembatan termal, bukan menghilangkannya. Kesalahan lain ialah mengubah konfigurasi tumpuan di lapangan tanpa penilaian struktural atau mekanis yang sesuai.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Checklist kualitas insulasi aksesoris sebelum serah terima</h3></summary>
+<details>
+<summary><h3>E. Checklist kualitas insulasi aksesoris sebelum serah terima</h3></summary>
 
-  <p><strong>Brief:</strong> Memastikan seluruh flensa, baut drain, dan katup kontrol tetap mudah diakses tanpa merusak insulasi sekitar. [S2]</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 13.E mengenai checklist kualitas insulasi aksesoris sebelum serah terima, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks komponen khusus: katup, flensa, siku, dan tumpuan pipa [S2].</p>
+<h4>Tujuan</h4>
+<p>Menyediakan pemeriksaan terarah sebelum pekerjaan insulasi aksesori dinyatakan selesai. Checklist yang terdokumentasi membantu memastikan penutupan rapi, akses perawatan tetap tersedia, dan kondisi khusus pada katup, flensa, drain, siku, tee, serta tumpuan tidak terlewat.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada checklist kualitas insulasi aksesoris sebelum serah terima [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pastikan seluruh flensa, baut drain, dan katup kontrol tetap mudah diakses tanpa merusak insulasi sekitar.</li>
+<li>Periksa kekencangan pengikat, sambungan penutup, label, dan kondisi lapisan luar.</li>
+<li>Catat ketidaksesuaian, tindakan koreksi, serta status inspeksi pada dokumen serah terima.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Checklist serah terima adalah daftar butir pemeriksaan yang diisi dan disahkan sesuai prosedur proyek. Status dapat ditandai <em>L</em> untuk lulus, <em>K</em> untuk koreksi, atau <em>NA</em> untuk tidak berlaku. Aksesibilitas berarti komponen dapat diperiksa atau dioperasikan sesuai kebutuhan tanpa pembongkaran yang tidak direncanakan pada insulasi di sekitarnya.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 13.E disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk checklist kualitas insulasi aksesoris sebelum serah terima.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Periksa daftar komponen terhadap gambar atau inventaris lapangan. Untuk setiap aksesori, konfirmasi penutupan, akses operasi, kondisi pengikat, dan identifikasi jaket yang dapat dilepas. Uji buka-tutup pada penutup yang dirancang untuk perawatan, lalu pastikan dapat dipasang kembali dengan benar. Foto kondisi akhir dan catat temuan beserta penanggung jawabnya. ASTM C680-23 [S2] dapat mendukung pertimbangan teknis perpindahan panas, tetapi penerimaan pekerjaan harus mengikuti kriteria inspeksi proyek.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Memastikan seluruh flensa, baut drain, dan katup kontrol tetap mudah diakses tanpa merusak insulasi sekitar. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada jalur uap, pemeriksa menemukan jaket katup terpasang baik, tetapi akses ke baut drain tertutup oleh penutup yang tidak memiliki bukaan. Catatan diberi status K; kontraktor menyesuaikan panel akses, kemudian pemeriksa mengulang uji akses dan memperbarui status menjadi L. Latihan: susun rekaman minimum untuk menunjukkan urutan temuan, koreksi, dan verifikasi ulang.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 13.E berfokus khusus pada checklist kualitas insulasi aksesoris sebelum serah terima dan tidak mengulang rincian pembuka Bab 14. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Checklist bukan pengganti uji keselamatan operasi, pengujian kebocoran, atau penerimaan mekanis pipa. Butir dan kriteria lulus harus diselaraskan dengan spesifikasi, gambar, prosedur mutu, serta kebutuhan pemilik fasilitas.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 13.E bertumpu pada subbab sebelumnya (&quot;Pengelolaan tumpuan pipa (pipe shoe) dan klem gantungan&quot;) dan menjadi landasan langsung bagi pembuka Bab 14 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Checklist menggabungkan hasil pengendalian katup dan flensa pada subbab A, jaket lepas-pasang pada subbab B, fabrikasi siku dan tee pada subbab C, serta detail penyangga pada subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok checklist kualitas insulasi aksesoris sebelum serah terima meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Mencentang pekerjaan selesai hanya berdasarkan tampilan luar dapat melewatkan akses yang terhalang atau pengikat yang belum berfungsi. Mengisi status tanpa bukti foto, lokasi, dan verifikasi ulang juga menyulitkan penelusuran setelah fasilitas beroperasi.</p>
 
-  </details>
-
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Korosi di Bawah Insulasi (CUI) dan Strategi Pencegahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas mekanisme kegagalan akibat korosi di bawah insulasi (Corrosion Under Insulation), identifikasi rentang suhu kritis, serta pengendalian kelembapan mengacu pada [S2] dan [S3].</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara air memicu korosi tersembunyi di bawah insulasi serta langkah untuk mengurangi risikonya. Materi mencakup pemilihan bahan, rancangan drainase, dan pemeliharaan yang mendukung keandalan sistem berinsulasi.</p>
 
-  <details>
-  <summary><h3>A. Mekanisme masuknya air dan terjadinya korosi tersembunyi</h3></summary>
+<details>
+<summary><h3>A. Mekanisme masuknya air dan terjadinya korosi tersembunyi</h3></summary>
 
-  <p><strong>Brief:</strong> Menguraikan siklus pembasahan dan pengeringan di antarmuka logam-insulasi yang tidak terlihat dari luar jaket. [S2]</p>
+<p><strong>Brief:</strong> Air dapat mencapai permukaan logam melalui kerusakan jaket atau sambungan, lalu bertahan di antarmuka logam-insulasi tanpa terlihat dari luar.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 14.A mengenai mekanisme masuknya air dan terjadinya korosi tersembunyi, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks korosi di bawah insulasi (cui) dan strategi pencegahan [S2].</p>
+<h4>Tujuan</h4>
+<p>Memahami jalur masuk air dan siklus basah-kering yang memungkinkan korosi berkembang tersembunyi, sehingga inspeksi tidak hanya mengandalkan kondisi permukaan jaket.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada mekanisme masuknya air dan terjadinya korosi tersembunyi [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Air hujan, pencucian, kondensasi, atau kebocoran proses dapat masuk melalui sambungan, penetrasi, dan kerusakan jaket.</li>
+<li>Insulasi yang basah menahan air di dekat logam; penguapan dan pembasahan berulang membentuk siklus basah-kering.</li>
+<li>Endapan dan kondisi kimia air dapat memengaruhi laju korosi, sedangkan jaket yang tampak utuh tidak membuktikan antarmuka kering.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Korosi di bawah insulasi (CUI) ialah korosi pada permukaan logam yang tertutup sistem insulasi. Notasi <em>t</em><sub>basah</sub> menyatakan waktu antarmuka berada dalam keadaan basah; ini parameter pengamatan, bukan nilai baku.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 14.A disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk mekanisme masuknya air dan terjadinya korosi tersembunyi.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tidak ada rumus tunggal yang dapat meramalkan CUI hanya dari tampilan luar. Petakan sambungan dan titik penetrasi, telusuri riwayat kebocoran, lalu buka insulasi secara terpilih pada lokasi berisiko. Catat kondisi logam dan kelembapan sebelum pemasangan kembali. Prinsip perlindungan insulasi pipa dibahas dalam [S2] ASTM C547-17.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Menguraikan siklus pembasahan dan pengeringan di antarmuka logam-insulasi yang tidak terlihat dari luar jaket. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada pipa horizontal di area pencucian, jaket terlihat utuh, tetapi sambungan bawah pernah terbuka. Anggap lokasi itu berisiko: dokumentasikan jalur air, periksa antarmuka pada bukaan inspeksi, dan bandingkan hasilnya dengan segmen yang tidak terpapar.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 14.A berfokus khusus pada mekanisme masuknya air dan terjadinya korosi tersembunyi dan tidak mengulang rincian subbab berikutnya (&quot;Zona suhu kritis untuk baja karbon dan baja tahan karat&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Uraian ini mengidentifikasi mekanisme dan pendekatan pemeriksaan, bukan menetapkan laju korosi atau interval inspeksi universal. Penilaian harus mempertimbangkan material, lingkungan, suhu operasi, dan riwayat unit.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 14.A bertumpu pada penutup Bab 13 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Zona suhu kritis untuk baja karbon dan baja tahan karat&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Temuan tentang sumber air menjadi masukan untuk rancangan weep hole dan segel jaket pada subbab D, serta untuk evaluasi kemampuan insulasi mengering pada subbab E.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok mekanisme masuknya air dan terjadinya korosi tersembunyi meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Menyimpulkan tidak ada CUI karena jaket tampak baik merupakan kekeliruan. Kerusakan dapat tersembunyi; pemeriksaan perlu diarahkan oleh riwayat paparan, geometri, dan kondisi sambungan.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Zona suhu kritis untuk baja karbon dan baja tahan karat</h3></summary>
+<details>
+<summary><h3>B. Zona suhu kritis untuk baja karbon dan baja tahan karat</h3></summary>
 
-  <p><strong>Brief:</strong> Mengenali rentang suhu operasi yang paling rentan mempercepat laju korosi dan retak korosi tegangan. [S3]</p>
+<p><strong>Brief:</strong> Suhu operasi membantu menentukan prioritas pemeriksaan, tetapi rentang rentan berbeda menurut material, lingkungan, dan kondisi permukaan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 14.B mengenai zona suhu kritis untuk baja karbon dan baja tahan karat, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks korosi di bawah insulasi (cui) dan strategi pencegahan [S3].</p>
+<h4>Tujuan</h4>
+<p>Menggunakan zona suhu sebagai penyaring risiko CUI, bukan sebagai batas mutlak yang menjamin aman atau rusaknya suatu pipa.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada zona suhu kritis untuk baja karbon dan baja tahan karat [S3].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pada baja karbon, keberadaan air dan lamanya pembasahan berpengaruh besar terhadap korosi; rentang operasi menengah kerap menjadi perhatian dalam penilaian CUI.</li>
+<li>Pada baja tahan karat, endapan klorida dan kelembapan dapat mendukung retak korosi tegangan pada kondisi yang sesuai.</li>
+<li>Suhu permukaan aktual dan siklus operasi perlu dinilai, bukan sekadar suhu nominal desain.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S3]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p><em>T</em><sub>op</sub> adalah suhu operasi, sedangkan <em>T</em><sub>perm</sub> adalah suhu permukaan logam. Zona kritis merupakan rentang penyaringan untuk memprioritaskan pemeriksaan; nilainya bergantung pada material dan lingkungan sehingga tidak boleh dianggap universal.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 14.B disusun bertahap berdasarkan [S3] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk zona suhu kritis untuk baja karbon dan baja tahan karat.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan neraca panas atau metode perhitungan perpindahan panas yang sesuai untuk memperkirakan suhu permukaan, kemudian cocokkan dengan data operasi dan siklus hidup-mati. ASTM C680-23 [S1] menyediakan metode perhitungan perpindahan panas untuk sistem berinsulasi. Panduan pemilihan dan pemasangan insulasi temperatur tinggi dapat ditinjau bersama ASTM C533 [S3]; keduanya bukan pengganti penilaian korosi material-spesifik.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S3]: Mengenali rentang suhu operasi yang paling rentan mempercepat laju korosi dan retak korosi tegangan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah jalur baja karbon beroperasi bergantian pada dua tingkat beban. Catat suhu permukaan saat beban tinggi dan rendah, lalu tandai lokasi yang lama berada dalam keadaan lembap. Gunakan hasil untuk menyusun urutan inspeksi, bukan menyatakan korosi pasti terjadi.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 14.B berfokus khusus pada zona suhu kritis untuk baja karbon dan baja tahan karat dan tidak mengulang rincian subbab berikutnya (&quot;Pemilihan pelapisan tahan korosi dan material bebas klorida&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S3].</p>
+<h4>Batas Cakupan</h4>
+<p>Tanpa data paduan, kimia air, kondisi tegangan, dan riwayat temperatur, angka batas tidak dapat ditetapkan secara bertanggung jawab. Untuk baja tahan karat, evaluasi retak korosi tegangan memerlukan pemeriksaan khusus.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 14.B bertumpu pada subbab sebelumnya (&quot;Mekanisme masuknya air dan terjadinya korosi tersembunyi&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pemilihan pelapisan tahan korosi dan material bebas klorida&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S3].</p>
+<h4>Keterkaitan</h4>
+<p>Penyaringan suhu membantu menetapkan prioritas pemeriksaan pada subbab A serta mendukung pemilihan pelapisan dan bahan insulasi pada subbab C.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok zona suhu kritis untuk baja karbon dan baja tahan karat meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S3].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap satu rentang suhu sebagai ambang universal untuk semua baja karbon atau baja tahan karat dapat menghasilkan rasa aman palsu. Nilai suhu harus ditafsirkan bersama paparan air dan kondisi material.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Pemilihan pelapisan tahan korosi dan material bebas klorida</h3></summary>
+<details>
+<summary><h3>C. Pemilihan pelapisan tahan korosi dan material bebas klorida</h3></summary>
 
-  <p><strong>Brief:</strong> Memastikan kesesuaian spesifikasi kandungan ion klorida rendah ketika mengisolasi pipa stainless steel. [S3]</p>
+<p><strong>Brief:</strong> Pengendalian CUI pada stainless steel mencakup perlindungan permukaan, mutu insulasi, dan pencegahan kontaminasi klorida.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 14.C mengenai pemilihan pelapisan tahan korosi dan material bebas klorida, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks korosi di bawah insulasi (cui) dan strategi pencegahan [S3].</p>
+<h4>Tujuan</h4>
+<p>Menetapkan cara memeriksa kesesuaian bahan insulasi dan pelapisan sebelum pemasangan, terutama pada sistem baja tahan karat yang sensitif terhadap kondisi pemicu retak korosi tegangan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada pemilihan pelapisan tahan korosi dan material bebas klorida [S3].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pelapisan dipilih berdasarkan material dasar, suhu, lingkungan, persiapan permukaan, serta kesesuaian dengan sistem insulasi.</li>
+<li>Untuk stainless steel, persyaratan rendah ion klorida perlu dicantumkan dan diverifikasi melalui dokumen mutu bahan.</li>
+<li>ASTM C533 [S3] menjadi rujukan spesifikasi insulasi kalsium silikat; persyaratan kandungan ion klorida rendah harus diperiksa terhadap edisi, kelas, dan ketentuan proyek yang berlaku.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S3]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Ion klorida ditulis Cl<sup>−</sup>. “Bebas klorida” dalam spesifikasi proyek perlu diartikan secara terukur, misalnya sebagai batas kandungan yang disepakati, bukan klaim bahwa bahan sama sekali tidak mengandung ion tersebut.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 14.C disusun bertahap berdasarkan [S3] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pemilihan pelapisan tahan korosi dan material bebas klorida.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tidak ada rumus umum untuk membuktikan kesesuaian bahan hanya dari nama dagang. Tinjau lembar data dan sertifikat uji, cocokkan kandungan klorida dengan batas ASTM C533 dan dokumen proyek, lalu pastikan pelapisan kompatibel dengan suhu serta prosedur pemasangan. Simpan nomor lot dan hasil pemeriksaan untuk ketertelusuran. ASTM C680-23 [S1] dapat membantu perhitungan kinerja termal, tetapi tidak menetapkan kelayakan korosi.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S3]: Memastikan kesesuaian spesifikasi kandungan ion klorida rendah ketika mengisolasi pipa stainless steel. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam pengadaan insulasi untuk pipa stainless steel, dua produk menawarkan kinerja termal setara. Minta bukti kandungan klorida dari masing-masing pemasok, bandingkan dengan persyaratan proyek dan ASTM C533, lalu dokumentasikan keputusan beserta lot bahan terpilih.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 14.C berfokus khusus pada pemilihan pelapisan tahan korosi dan material bebas klorida dan tidak mengulang rincian subbab berikutnya (&quot;Desain titik pembuangan air (weep hole) dan segel jaket&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S3].</p>
+<h4>Batas Cakupan</h4>
+<p>Pemenuhan spesifikasi insulasi tidak menjamin bebasnya sistem dari CUI. Kerusakan jaket, air yang terperangkap, kontaminasi saat konstruksi, dan ketidakcocokan pelapisan tetap perlu dikendalikan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 14.C bertumpu pada subbab sebelumnya (&quot;Zona suhu kritis untuk baja karbon dan baja tahan karat&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Desain titik pembuangan air (weep hole) dan segel jaket&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S3].</p>
+<h4>Keterkaitan</h4>
+<p>Persyaratan bahan melengkapi pengendalian air pada subbab A dan rancangan jaket pada subbab D; hasilnya juga menjadi bagian dari program keandalan pada subbab E.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pemilihan pelapisan tahan korosi dan material bebas klorida meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S3].</p>
+<h4>Kesalahan umum</h4>
+<p>Menerima pernyataan pemasok “sesuai standar” tanpa sertifikat, edisi standar, atau batas kandungan yang jelas menyulitkan verifikasi. Pastikan persyaratan dinyatakan tertulis dan dapat ditelusuri.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Desain titik pembuangan air (weep hole) dan segel jaket</h3></summary>
+<details>
+<summary><h3>D. Desain titik pembuangan air (weep hole) dan segel jaket</h3></summary>
 
-  <p><strong>Brief:</strong> Menempatkan lubang drainase di sisi bawah pipa horizontal agar air rembesan dapat keluar. [S2]</p>
+<p><strong>Brief:</strong> Drainase dan segel yang dirancang dengan benar membatasi masuknya air sekaligus memberi jalan keluar bagi air rembesan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 14.D mengenai desain titik pembuangan air (weep hole) dan segel jaket, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks korosi di bawah insulasi (cui) dan strategi pencegahan [S2].</p>
+<h4>Tujuan</h4>
+<p>Menerapkan rancangan jaket yang mengurangi peluang air terperangkap, dengan menempatkan weep hole pada posisi yang memungkinkan drainase dan menjaga integritas sambungan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada desain titik pembuangan air (weep hole) dan segel jaket [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Weep hole ditempatkan pada sisi bawah pipa horizontal agar air rembesan dapat keluar, dengan jumlah dan ukuran ditetapkan berdasarkan rancangan sistem.</li>
+<li>Segel pada sambungan, ujung jaket, penetrasi, dan penutup harus menghambat masuknya air dari luar.</li>
+<li>Drainase tidak menggantikan pencegahan kebocoran; jalur keluar perlu tetap terbuka dan dapat diperiksa.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p><em>d</em><sub>w</sub> menyatakan diameter weep hole dan <em>z</em><sub>w</sub> posisi vertikal lubang terhadap titik terendah jaket. Notasi ini membantu gambar kerja, tetapi tidak menentukan ukuran baku.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 14.D disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk desain titik pembuangan air (weep hole) dan segel jaket.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Rancangan mengikuti geometri, orientasi pipa, jenis jaket, serta persyaratan proyek; tidak ada ukuran tunggal yang tepat untuk semua instalasi. Tandai sisi bawah pipa, tentukan titik rendah dan kemungkinan genangan, lalu rancang weep hole agar air dapat keluar tanpa mengorbankan perlindungan mekanis. Segel sambungan dan penetrasi sesuai sistem jaket, kemudian verifikasi aliran keluar serta kondisi segel saat inspeksi. Praktik perlindungan insulasi dapat ditinjau dalam [S2] ASTM C547-17.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Menempatkan lubang drainase di sisi bawah pipa horizontal agar air rembesan dapat keluar. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada segmen pipa horizontal dengan sambungan jaket di bagian bawah, periksa apakah sambungan membentuk kantong air. Sesuaikan detail drainase pada gambar, pastikan bukaan menghadap posisi terendah, lalu lakukan pemeriksaan visual setelah pemasangan untuk memastikan segel tidak menutup jalur keluar.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 14.D berfokus khusus pada desain titik pembuangan air (weep hole) dan segel jaket dan tidak mengulang rincian subbab berikutnya (&quot;Integrasi pemilihan insulasi hidrofobik dalam program keandalan&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Weep hole tidak mengatasi air yang masuk terus-menerus akibat kebocoran proses, dan dapat menjadi jalur masuk air bila orientasi atau perlindungannya keliru. Rincian harus disetujui sesuai standar proyek dan kondisi lapangan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 14.D bertumpu pada subbab sebelumnya (&quot;Pemilihan pelapisan tahan korosi dan material bebas klorida&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Integrasi pemilihan insulasi hidrofobik dalam program keandalan&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Temuan jalur masuk air dari subbab A menentukan lokasi yang perlu diperiksa. Drainase yang efektif juga membantu insulasi pada subbab E mengering setelah kebocoran tertangani.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok desain titik pembuangan air (weep hole) dan segel jaket meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Menambahkan lubang tanpa memastikan letaknya di titik rendah dapat membuat air tetap menggenang. Sebaliknya, menyegel semua bukaan tanpa mempertimbangkan drainase berisiko mengurung air di dalam jaket.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Integrasi pemilihan insulasi hidrofobik dalam program keandalan</h3></summary>
+<details>
+<summary><h3>E. Integrasi pemilihan insulasi hidrofobik dalam program keandalan</h3></summary>
 
-  <p><strong>Brief:</strong> Menilai keseimbangan antara ketahanan penyerapan air dan kemudahan pengeringan setelah terjadi kebocoran. [S2]</p>
+<p><strong>Brief:</strong> Insulasi hidrofobik dapat mengurangi penyerapan air, tetapi pemilihannya tetap harus mempertimbangkan pengeringan, perlindungan jaket, dan inspeksi.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 14.E mengenai integrasi pemilihan insulasi hidrofobik dalam program keandalan, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks korosi di bawah insulasi (cui) dan strategi pencegahan [S2].</p>
+<h4>Tujuan</h4>
+<p>Mengintegrasikan karakteristik insulasi ke dalam pengelolaan risiko CUI, dengan menilai manfaat penolakan air sekaligus kemampuan sistem mengering setelah kebocoran terjadi.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada integrasi pemilihan insulasi hidrofobik dalam program keandalan [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Insulasi hidrofobik membantu membatasi penyerapan air, tetapi tidak membuat seluruh sistem kedap air.</li>
+<li>Kinerja aktual bergantung pada sambungan, pemotongan, pemadatan, jaket, dan kondisi pemasangan.</li>
+<li>Pemilihan bahan perlu diseimbangkan dengan drainase, akses inspeksi, kebutuhan termal, serta prosedur perbaikan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Hidrofobik berarti permukaan atau bahan cenderung menolak air; istilah ini tidak sama dengan impermeabel. <em>t</em><sub>kering</sub> adalah waktu yang diamati hingga insulasi kembali kering setelah terpapar air, bukan nilai tetap yang berlaku untuk semua bahan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 14.E disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk integrasi pemilihan insulasi hidrofobik dalam program keandalan.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Bandingkan bahan melalui data uji penyerapan air, sifat termal, batas suhu, kompatibilitas, dan ketentuan pemasok. Nilai pula jalur pengeringan serta kemudahan penggantian setelah kebocoran. Masukkan hasil ke daftar material yang disetujui, rencana inspeksi, dan catatan riwayat gangguan. ASTM C547-17 [S2] dapat menjadi rujukan spesifikasi insulasi pipa; perhitungan kinerja termal dapat diperiksa dengan ASTM C680-23 [S1]. Pemilihan akhir tetap mengikuti kesesuaian proyek.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Menilai keseimbangan antara ketahanan penyerapan air dan kemudahan pengeringan setelah terjadi kebocoran. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk pipa luar ruang yang pernah mengalami kebocoran pada sambungan, bandingkan dua kandidat insulasi: catat data penyerapan air, evaluasi bagaimana masing-masing mengering setelah pembasahan, dan telaah detail jaket. Pilih berdasarkan bukti dan dokumentasikan rencana inspeksi setelah pemasangan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 14.E berfokus khusus pada integrasi pemilihan insulasi hidrofobik dalam program keandalan dan tidak mengulang rincian pembuka Bab 15. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Sifat hidrofobik bukan jaminan pencegahan CUI dan tidak menghilangkan kebutuhan akan segel yang baik, drainase, atau pemeriksaan berkala. Data produk harus ditafsirkan sesuai metode uji dan kondisi pemakaian.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 14.E bertumpu pada subbab sebelumnya (&quot;Desain titik pembuangan air (weep hole) dan segel jaket&quot;) dan menjadi landasan langsung bagi pembuka Bab 15 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Keputusan material menggabungkan pengendalian klorida dari subbab C dengan drainase pada subbab D. Riwayat kebocoran dan pemeriksaan dari subbab A membantu menilai keberhasilan pilihan tersebut.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok integrasi pemilihan insulasi hidrofobik dalam program keandalan meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap insulasi hidrofobik tidak perlu jaket atau pemeriksaan dapat memperbesar risiko saat air masuk melalui sambungan. Sifat bahan hanya satu lapisan kendali dalam program keandalan.</p>
 
-  </details>
-
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Inspeksi Lapangan dan Pemeliharaan Insulasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menyajikan prosedur sistematis inspeksi visual, pemeriksaan kerusakan mekanis, serta pengelolaan jadwal perbaikan insulasi di lingkungan pabrik menurut [S1] dan [S2].</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara menemukan kerusakan, menetapkan prioritas perbaikan, dan menjaga catatan kondisi insulasi. Pemeriksaan yang teratur membantu mengurangi kehilangan panas sekaligus mengendalikan risiko keselamatan.</p>
 
   <details>
   <summary><h3>A. Pemeriksaan visual jaket, sambungan, dan tanda masuknya air</h3></summary>
 
-  <p><strong>Brief:</strong> Mencari penyok, celah overlap terbuka, karat pada sekrup, dan noda lembap pada permukaan bawah pipa. [S2]</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 15.A mengenai pemeriksaan visual jaket, sambungan, dan tanda masuknya air, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks inspeksi lapangan dan pemeliharaan insulasi [S2].</p>
+  <p>Menilai kondisi permukaan pelindung insulasi untuk menemukan kerusakan yang dapat membuka jalan bagi air atau mempercepat penurunan kinerja. Pemeriksaan visual jaket, overlap, dan karat sekrup merupakan langkah awal inspeksi [S2] (ASTM C547-17).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti konsep dan parameter kunci pada pemeriksaan visual jaket, sambungan, dan tanda masuknya air [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
+    <li>Periksa penyok, sobekan, dan perubahan bentuk jaket; tandai lokasi serta perkiraan ukurannya.</li>
+    <li>Telusuri sambungan overlap untuk menemukan bagian terbuka, terangkat, atau tidak rapat.</li>
+    <li>Amati karat sekrup dan noda lembap pada permukaan bawah pipa sebagai petunjuk yang perlu ditindaklanjuti.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+  <p>Jaket adalah lapisan luar yang melindungi insulasi. Overlap ialah bagian dua tepi jaket yang saling menutupi. Untuk catatan lapangan, gunakan L sebagai nomor lokasi, D sebagai ukuran kerusakan dalam milimeter, dan K sebagai kode kondisi: baik, perlu pemantauan, atau perlu perbaikan. Kode ini merupakan alat pencatatan, bukan kelas baku suatu standar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 15.A disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pemeriksaan visual jaket, sambungan, dan tanda masuknya air.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+  <p>Tidak diperlukan rumus perpindahan panas untuk penyaringan visual awal. Tetapkan lokasi aset, amati seluruh keliling yang dapat diakses, catat jenis temuan, ukur kerusakan, lalu ambil foto dengan penanda skala. Jangan menyentuh bagian yang diduga panas atau membuka jaket tanpa izin kerja dan prosedur keselamatan setempat. Bila ditemukan kelembapan, lanjutkan evaluasi sebelum menutup kembali permukaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Mencari penyok, celah overlap terbuka, karat pada sekrup, dan noda lembap pada permukaan bawah pipa. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+  <p>Pada pipa P-204, petugas menemukan satu overlap terbuka sepanjang 80 mm dan dua sekrup berkarat di sisi bawah. Catat sebagai L=P-204, D=80 mm, K=perlu perbaikan; foto dari jarak yang memperlihatkan identitas aset. Latihan: tentukan informasi tambahan yang diperlukan untuk membedakan noda lama dari masuknya air yang masih berlangsung.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab 15.A berfokus khusus pada pemeriksaan visual jaket, sambungan, dan tanda masuknya air dan tidak mengulang rincian subbab berikutnya (&quot;Audit komponen hilang pasca-pemeliharaan (re-insulation gap)&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+  <p>Pemeriksaan ini tidak membuktikan kondisi bagian dalam insulasi atau tingkat korosi di bawah jaket. Temuan visual yang mencurigakan perlu pemeriksaan lanjutan oleh personel berwenang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 15.A bertumpu pada penutup Bab 14 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Audit komponen hilang pasca-pemeliharaan (re-insulation gap)&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+  <p>Noda lembap dan celah dapat menjadi alasan untuk menguji kadar air sebagaimana dibahas pada Subbab C. Catatan lokasi juga menjadi masukan bagi klasifikasi prioritas pada Subbab D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pemeriksaan visual jaket, sambungan, dan tanda masuknya air meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+  <p>Menganggap jaket yang tampak utuh pasti kering merupakan kekeliruan; air dapat masuk melalui titik kecil yang tidak terlihat dari sudut pemeriksaan. Hindari pula mencatat “rusak” tanpa lokasi, ukuran, atau foto pendukung.</p>
 
   </details>
 
   <details>
   <summary><h3>B. Audit komponen hilang pasca-pemeliharaan (re-insulation gap)</h3></summary>
 
-  <p><strong>Brief:</strong> Mencatat katup dan flensa yang belum dipasang kembali insulasinya setelah perbaikan rutin pabrik. [S1]</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 15.B mengenai audit komponen hilang pasca-pemeliharaan (re-insulation gap), pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks inspeksi lapangan dan pemeliharaan insulasi [S1].</p>
+  <p>Memastikan komponen yang insulasinya dibuka untuk pekerjaan pabrik telah dipasang kembali dengan lengkap. Audit re-insulation gap pasca-maintenance [S1] (ASTM C680-23) membantu mengidentifikasi bagian yang luput dari penutupan pekerjaan, termasuk katup dan flensa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti konsep dan parameter kunci pada audit komponen hilang pasca-pemeliharaan (re-insulation gap) [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
+    <li>Bandingkan daftar komponen yang dibuka pada izin kerja dengan kondisi aktual di lapangan.</li>
+    <li>Periksa katup, flensa, sambungan, dan penutup lepasan yang berada dalam batas pekerjaan.</li>
+    <li>Catat komponen yang belum dipasang kembali, status akses, serta pihak yang perlu menindaklanjuti.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+  <p>Re-insulation gap adalah celah cakupan insulasi setelah kegiatan pemeliharaan, ketika bagian yang sebelumnya berinsulasi belum dipulihkan. Gunakan N untuk jumlah komponen yang diperiksa, G untuk jumlah komponen dengan celah, dan ID sebagai identitas aset atau komponen. Nilai G/N dapat membantu menunjukkan proporsi temuan dalam satu daftar periksa, tetapi tidak menggantikan penilaian risiko.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 15.B disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk audit komponen hilang pasca-pemeliharaan (re-insulation gap).</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+  <p>Ambil daftar pekerjaan yang telah selesai, lalu telusuri setiap item di lapangan berdasarkan ID. Cocokkan keberadaan insulasi, penutup, pengikat, dan kondisi sambungannya dengan lingkup pekerjaan yang disetujui. Catat temuan sebelum pekerjaan ditutup secara administratif, kirimkan daftar tindak lanjut kepada penanggung jawab, kemudian verifikasi pemasangan ulang setelah perbaikan. Jangan menganggap item selesai hanya karena status pada dokumen telah ditandatangani.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Mencatat katup dan flensa yang belum dipasang kembali insulasinya setelah perbaikan rutin pabrik. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+  <p>Daftar pekerjaan berisi 12 komponen; inspeksi menemukan katup V-12 dan flensa F-07 belum berinsulasi. Maka N=12, G=2, dan proporsi temuan adalah 2/12 atau sekitar 16,7%. Catat keduanya sebagai temuan terpisah karena bentuk, akses, dan kebutuhan penutupnya dapat berbeda. Latihan: buat cara verifikasi yang membuktikan kedua komponen telah dipulihkan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab 15.B berfokus khusus pada audit komponen hilang pasca-pemeliharaan (re-insulation gap) dan tidak mengulang rincian subbab berikutnya (&quot;Pengujian kadar air pada insulasi basah&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+  <p>Audit ini memeriksa kelengkapan pemulihan insulasi, bukan menyetujui mutu proses perbaikan mekanis atau kecocokan desain insulasi. Perubahan rancangan harus ditinjau melalui jalur teknis yang berwenang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 15.B bertumpu pada subbab sebelumnya (&quot;Pemeriksaan visual jaket, sambungan, dan tanda masuknya air&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pengujian kadar air pada insulasi basah&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+  <p>Hasil audit melengkapi pemeriksaan visual pada Subbab A dan perlu masuk ke buku log pada Subbab E. Komponen yang terbuka juga dapat memengaruhi urutan tindakan pada Subbab D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok audit komponen hilang pasca-pemeliharaan (re-insulation gap) meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+  <p>Kesalahan yang sering terjadi ialah hanya memeriksa jalur pipa lurus, padahal celah justru dapat tertinggal pada katup, flensa, atau penutup lepasan. Jangan pula menggabungkan beberapa komponen dalam satu catatan tanpa ID masing-masing.</p>
 
   </details>
 
   <details>
   <summary><h3>C. Pengujian kadar air pada insulasi basah</h3></summary>
 
-  <p><strong>Brief:</strong> Mengenali penurunan drastis efektivitas insulasi saat rongga udara tergantikan air cair. [S2]</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 15.C mengenai pengujian kadar air pada insulasi basah, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks inspeksi lapangan dan pemeliharaan insulasi [S2].</p>
+  <p>Menilai apakah insulasi yang diduga basah memerlukan pengeringan, penggantian, atau pemeriksaan lebih lanjut. Air cair yang menggantikan rongga udara dapat menurunkan drastis efektivitas insulasi [S2] (ASTM C547-17), sehingga tampilan permukaan saja tidak cukup untuk menentukan kondisinya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti konsep dan parameter kunci pada pengujian kadar air pada insulasi basah [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
+    <li>Gunakan noda lembap, kebocoran yang diketahui, atau pembacaan alat yang tidak lazim sebagai alasan pemeriksaan terarah.</li>
+    <li>Catat titik pengambilan sampel, kedalaman, waktu, kondisi cuaca, dan metode pengukuran.</li>
+    <li>Bandingkan hasil dengan bahan kering sejenis atau kriteria proyek yang telah disetujui, bukan ambang yang diasumsikan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+  <p>Kadar air menyatakan banyaknya air pada sampel menurut metode dan dasar pelaporan yang ditetapkan. Untuk metode gravimetrik, m<sub>b</sub> dapat menyatakan massa sampel basah dan m<sub>k</sub> massa sampel setelah pengeringan yang ditentukan. Pastikan satuan, kondisi pengeringan, dan apakah hasil dilaporkan terhadap massa basah atau kering tercantum jelas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 15.C disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pengujian kadar air pada insulasi basah.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+  <p>Jika prosedur proyek menetapkan metode gravimetrik berbasis massa kering, kadar air dapat dihitung sebagai w = (m<sub>b</sub> − m<sub>k</sub>)/m<sub>k</sub> × 100%. Ambil sampel dengan izin kerja, dari titik yang mewakili area dicurigai, dan simpan dalam wadah tertutup berlabel. Timbang, keringkan sesuai metode yang disetujui, lalu timbang kembali. Perhitungan ini tidak boleh digunakan tanpa memastikan bahwa metode tersebut sesuai untuk jenis bahan yang diuji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Mengenali penurunan drastis efektivitas insulasi saat rongga udara tergantikan air cair. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+  <p>Sampel memiliki m<sub>b</sub>=110 g dan m<sub>k</sub>=100 g. Dengan basis massa kering, w=(110−100)/100×100%=10%. Catat hasil sebagai 10% menurut metode yang digunakan, bukan sebagai ukuran universal tingkat kerusakan. Latihan: jelaskan mengapa sampel dari permukaan saja mungkin tidak mewakili bagian bawah yang lembap.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab 15.C berfokus khusus pada pengujian kadar air pada insulasi basah dan tidak mengulang rincian subbab berikutnya (&quot;Klasifikasi prioritas perbaikan berdasarkan tingkat rugi energi&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+  <p>Hasil satu sampel tidak otomatis menggambarkan seluruh panjang pipa. Pengujian kadar air juga tidak menentukan sendiri penyebab masuknya air maupun kondisi korosi di bawah insulasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 15.C bertumpu pada subbab sebelumnya (&quot;Audit komponen hilang pasca-pemeliharaan (re-insulation gap)&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Klasifikasi prioritas perbaikan berdasarkan tingkat rugi energi&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+  <p>Temuan visual Subbab A dapat menentukan lokasi sampel. Hasil pengujian perlu dicatat pada buku log Subbab E dan dipertimbangkan dalam penetapan tindakan pada Subbab D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pengujian kadar air pada insulasi basah meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+  <p>Mencampur basis massa basah dan massa kering membuat angka tidak sebanding. Kesalahan lain adalah mengambil sampel tanpa label lokasi atau membiarkannya terbuka sehingga massanya berubah sebelum ditimbang.</p>
 
   </details>
 
   <details>
   <summary><h3>D. Klasifikasi prioritas perbaikan berdasarkan tingkat rugi energi</h3></summary>
 
-  <p><strong>Brief:</strong> Mengurutkan temuan inspeksi dari pipa suhu tertinggi dan area berisiko keselamatan sentuh terlebih dahulu. [S1]</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 15.D mengenai klasifikasi prioritas perbaikan berdasarkan tingkat rugi energi, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks inspeksi lapangan dan pemeliharaan insulasi [S1].</p>
+  <p>Menyusun urutan tindak lanjut yang konsisten ketika waktu dan sumber daya perbaikan terbatas. Prioritas perbaikan berdasarkan suhu &amp; risiko sentuh [S1] (ASTM C680-23) menempatkan pipa bersuhu tertinggi serta area berisiko keselamatan sentuh terlebih dahulu, dengan mempertimbangkan bukti lapangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti konsep dan parameter kunci pada klasifikasi prioritas perbaikan berdasarkan tingkat rugi energi [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
+    <li>Catat suhu operasi atau suhu permukaan beserta titik ukur dan kondisi saat pengukuran.</li>
+    <li>Nilai kemungkinan paparan manusia, akses publik, dan konsekuensi bila insulasi gagal.</li>
+    <li>Gunakan tingkat kerusakan, potensi kehilangan panas, dan keandalan data untuk membedakan urgensi tindakan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+  <p>Prioritas adalah urutan penanganan relatif, bukan pengganti penilaian keselamatan formal. T menyatakan suhu terukur dalam °C, R kategori risiko sentuh menurut prosedur lokasi, dan U tingkat ketidakpastian data. Tetapkan kategori prioritas tinggi, sedang, atau terencana melalui aturan yang disahkan perusahaan; jangan menganggap nilai kategori sebagai ambang standar universal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 15.D disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk klasifikasi prioritas perbaikan berdasarkan tingkat rugi energi.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+  <p>Mulai dengan mengisolasi temuan yang menimbulkan bahaya langsung sesuai prosedur keselamatan fasilitas. Berikutnya, susun daftar berdasarkan T, R, kondisi jaket, dan bukti kebasahan; dahulukan suhu tertinggi serta area dengan paparan sentuh yang berarti. Bila dua temuan serupa, gunakan tingkat kerusakan dan ketidakpastian untuk menentukan pemeriksaan tambahan. Perhitungan kehilangan panas hanya dilakukan jika data geometri, bahan, suhu, dan kondisi lingkungan cukup serta metode analisisnya disetujui.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Mengurutkan temuan inspeksi dari pipa suhu tertinggi dan area berisiko keselamatan sentuh terlebih dahulu. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+  <p>Temuan X memiliki suhu permukaan 145°C di lorong kerja yang sering dilalui, sedangkan Y bersuhu 95°C di area berpagar dan menunjukkan noda air. X memerlukan pengendalian paparan segera; Y tetap harus dijadwalkan untuk evaluasi kebasahan. Latihan: jelaskan data tambahan yang diperlukan sebelum menyimpulkan bahwa X juga memiliki rugi energi lebih besar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab 15.D berfokus khusus pada klasifikasi prioritas perbaikan berdasarkan tingkat rugi energi dan tidak mengulang rincian subbab berikutnya (&quot;Dokumentasi foto, pelabelan aset, dan riwayat perbaikan&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+  <p>Urutan awal bukan persetujuan untuk bekerja pada peralatan panas. Pengukuran dan pekerjaan harus mengikuti izin kerja, pengendalian bahaya, serta aturan fasilitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 15.D bertumpu pada subbab sebelumnya (&quot;Pengujian kadar air pada insulasi basah&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Dokumentasi foto, pelabelan aset, dan riwayat perbaikan&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+  <p>Temuan dari Subbab A sampai C menjadi masukan klasifikasi. Keputusan, alasan, dan perubahan status prioritas perlu ditulis pada buku log sebagaimana dijelaskan pada Subbab E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok klasifikasi prioritas perbaikan berdasarkan tingkat rugi energi meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+  <p>Mengurutkan semua temuan hanya berdasarkan suhu mengabaikan paparan manusia dan kondisi setempat. Sebaliknya, menganggap satu noda lembap sebagai keadaan darurat tanpa verifikasi dapat mengalihkan sumber daya dari bahaya yang lebih mendesak.</p>
 
   </details>
 
   <details>
   <summary><h3>E. Dokumentasi foto, pelabelan aset, dan riwayat perbaikan</h3></summary>
 
-  <p><strong>Brief:</strong> Menyusun buku log kondisi insulasi agar program pemeliharaan preventif berjalan berkelanjutan. [S1]</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 15.E mengenai dokumentasi foto, pelabelan aset, dan riwayat perbaikan, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks inspeksi lapangan dan pemeliharaan insulasi [S1].</p>
+  <p>Menjaga rekam kondisi insulasi yang dapat ditelusuri dari satu inspeksi ke inspeksi berikutnya. Dokumentasi foto &amp; buku log aset memberi dasar untuk melihat perubahan, memantau penyelesaian tindakan, dan merencanakan pemeliharaan preventif [S1] (ASTM C680-23).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti konsep dan parameter kunci pada dokumentasi foto, pelabelan aset, dan riwayat perbaikan [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
+    <li>Hubungkan setiap foto dan temuan dengan identitas aset serta lokasi yang mudah ditemukan.</li>
+    <li>Catat tanggal, nama atau peran pemeriksa, kondisi operasi, uraian temuan, dan tindakan yang disepakati.</li>
+    <li>Perbarui riwayat setelah perbaikan, termasuk tanggal verifikasi dan status akhir temuan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+  <p>Buku log aset adalah catatan terstruktur mengenai kondisi, inspeksi, dan perbaikan suatu aset. Gunakan ID sebagai pengenal tetap aset, F sebagai nomor foto, Tanggal sebagai waktu inspeksi, dan Status sebagai keadaan tindakan: terbuka, dalam proses, atau terverifikasi selesai. Pastikan setiap kode foto mengacu pada entri yang sama, bukan hanya nama berkas kamera.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 15.E disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk dokumentasi foto, pelabelan aset, dan riwayat perbaikan.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+  <p>Ambil foto konteks yang memperlihatkan identitas dan posisi aset, kemudian foto dekat yang menunjukkan detail temuan. Masukkan keduanya dengan ID, tanggal, arah pandang, dan skala bila ukuran perlu dibandingkan. Tulis temuan secara faktual, pisahkan pengamatan dari dugaan penyebab, lalu tetapkan penanggung jawab serta tenggat menurut sistem kerja setempat. Setelah perbaikan, ambil foto pembanding dan ubah status hanya setelah verifikasi. Simpan catatan sesuai aturan pengendalian dokumen perusahaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menyusun buku log kondisi insulasi agar program pemeliharaan preventif berjalan berkelanjutan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+  <p>Entri untuk P-204 mencatat foto F-031 sebagai gambar konteks dan F-032 sebagai detail overlap terbuka, inspeksi 12 Mei, status terbuka, serta tindakan penggantian penutup. Setelah verifikasi 16 Mei, tambahkan foto F-045 dan catat status terverifikasi selesai; jangan menghapus riwayat awal. Latihan: buat format entri untuk temuan katup yang menunggu suku cadang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab 15.E berfokus khusus pada dokumentasi foto, pelabelan aset, dan riwayat perbaikan dan tidak mengulang rincian pembuka Bab 16. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+  <p>Foto dan log mendukung pengelolaan kondisi, tetapi tidak menggantikan hasil uji, dokumen desain, atau persetujuan teknis. Pembatasan akses dan masa simpan mengikuti kebijakan fasilitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 15.E bertumpu pada subbab sebelumnya (&quot;Klasifikasi prioritas perbaikan berdasarkan tingkat rugi energi&quot;) dan menjadi landasan langsung bagi pembuka Bab 16 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+  <p>Catatan dari seluruh pemeriksaan pada Subbab A sampai D dirangkum di sini. Riwayat yang rapi memungkinkan tim membandingkan temuan lama dengan hasil inspeksi baru dan melihat tindakan yang masih tertunda.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok dokumentasi foto, pelabelan aset, dan riwayat perbaikan meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+  <p>Foto tanpa skala, arah pandang, atau ID aset sulit dibandingkan pada inspeksi berikutnya. Hindari pula menghapus temuan lama setelah perbaikan; perubahan status dan bukti verifikasi perlu mempertahankan jejak riwayat.</p>
 
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 16: Termografi Inframerah (Thermal Imaging) untuk Audit Insulasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas penggunaan kamera inframerah untuk mendeteksi insulasi rusak, celah sambungan, atau kebocoran panas secara non-kontak sesuai prinsip radiasi [S4] dan [S1].</p>
+<p><strong>Catatan:</strong> Bab ini membahas penggunaan kamera inframerah untuk menilai kondisi insulasi pipa secara nonkontak. Hasil termogram membantu menemukan anomali dan, dengan batasan yang tepat, mendukung estimasi rugi kalor.</p>
 
-  <details>
-  <summary><h3>A. Prinsip kerja kamera inframerah dan pembacaan suhu radiometrik</h3></summary>
+<details>
+<summary><h3>A. Prinsip kerja kamera inframerah dan pembacaan suhu radiometrik</h3></summary>
 
-  <p><strong>Brief:</strong> Menghubungkan radiasi gelombang inframerah yang diterima sensor kamera dengan suhu permukaan objek. [S4]</p>
+<p><strong>Brief:</strong> Kamera IR merekam radiasi inframerah yang diterima sensor, lalu mengolahnya menjadi citra termal dan perkiraan suhu radiometrik permukaan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 16.A mengenai prinsip kerja kamera inframerah dan pembacaan suhu radiometrik, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks termografi inframerah (thermal imaging) untuk audit insulasi [S4].</p>
+<h4>Tujuan</h4>
+<p>Memahami bahwa warna pada termogram merupakan representasi radiasi yang terukur dan parameter pengolahan, bukan pembacaan suhu langsung tanpa asumsi. Prinsip hubungan radiasi dan suhu dibahas dalam Incropera 8e [S4].</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada prinsip kerja kamera inframerah dan pembacaan suhu radiometrik [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sensor menangkap radiasi inframerah dari bidang pandang; perangkat mengonversi sinyal menjadi nilai termal.</li>
+<li>Suhu radiometrik dihitung dengan memasukkan emisivitas serta kondisi pengukuran yang relevan.</li>
+<li>Jarak, fokus, ukuran area ukur, dan kondisi atmosfer dapat memengaruhi ketelitian hasil.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Suhu radiometrik, \(T_r\), ialah suhu permukaan yang diperkirakan dari radiasi terukur berdasarkan pengaturan kamera. Emisivitas, \(\varepsilon\), menyatakan kemampuan permukaan memancarkan radiasi dibandingkan pemancar ideal; nilainya tidak boleh diasumsikan sama untuk semua jaket pipa.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 16.A disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk prinsip kerja kamera inframerah dan pembacaan suhu radiometrik.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Hubungan dasar pemancaran ideal dinyatakan \(E=\sigma T^4\), dengan \(E\) daya radiasi per satuan luas, \(\sigma\) konstanta Stefan–Boltzmann, dan \(T\) suhu mutlak. Untuk permukaan nyata, emisivitas dan radiasi pantulan turut memengaruhi sinyal. Atur parameter kamera, fokuskan pada area yang cukup besar, catat suhu pantulan yang relevan, lalu simpan termogram beserta kondisi inspeksi.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menghubungkan radiasi gelombang inframerah yang diterima sensor kamera dengan suhu permukaan objek. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada satu titik jaket yang stabil, kamera menampilkan \(T_r=62\ ^\circ\mathrm{C}\) setelah emisivitas ditetapkan berdasarkan permukaan. Catat nilai itu sebagai hasil bersyarat, bukan suhu pasti; ulangi pengukuran dari sudut berbeda dan bandingkan konsistensinya.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 16.A berfokus khusus pada prinsip kerja kamera inframerah dan pembacaan suhu radiometrik dan tidak mengulang rincian subbab berikutnya (&quot;Pengaturan emisivitas permukaan jaket dan jebakan refleksi&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Kamera mengukur radiasi permukaan yang terlihat, bukan suhu inti pipa atau ketebalan insulasi secara langsung. Pemeriksaan visual dan data proses tetap diperlukan untuk menafsirkan temuan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 16.A bertumpu pada penutup Bab 15 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pengaturan emisivitas permukaan jaket dan jebakan refleksi&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Dasar radiometrik pada subbab ini diperlukan sebelum menilai emisivitas jaket dan pola anomali pada subbab berikutnya.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok prinsip kerja kamera inframerah dan pembacaan suhu radiometrik meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap palet warna sebagai skala suhu universal dapat menghasilkan kesimpulan keliru. Selalu periksa rentang tampilan, skala, parameter emisivitas, dan titik ukur sebelum membandingkan dua citra.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Pengaturan emisivitas permukaan jaket dan jebakan refleksi</h3></summary>
+<details>
+<summary><h3>B. Pengaturan emisivitas permukaan jaket dan jebakan refleksi</h3></summary>
 
-  <p><strong>Brief:</strong> Menjelaskan kesalahan pembacaan besar pada aluminium baru (ε ≈ 0,10) yang memantulkan suhu lingkungan sekitar. [S4]</p>
+<p><strong>Brief:</strong> Permukaan jaket yang mengilap dapat memantulkan radiasi dari sekitarnya. Pengaturan emisivitas yang tidak sesuai berisiko membuat pembacaan kamera berbeda jauh dari suhu permukaan sebenarnya.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 16.B mengenai pengaturan emisivitas permukaan jaket dan jebakan refleksi, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks termografi inframerah (thermal imaging) untuk audit insulasi [S4].</p>
+<h4>Tujuan</h4>
+<p>Menetapkan pendekatan pengukuran yang mengurangi salah tafsir pada permukaan beremisivitas rendah. Incropera 8e [S4] menjadi rujukan untuk memahami pertukaran radiasi, sementara pemeriksaan lapangan perlu mempertimbangkan refleksi lingkungan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada pengaturan emisivitas permukaan jaket dan jebakan refleksi [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Aluminium baru memiliki emisivitas sekitar \(\varepsilon \approx 0{,}10\), sehingga radiasi pantulan dapat dominan.</li>
+<li>Kamera dapat menangkap pantulan langit, operator, peralatan panas, atau objek lain di seberang pipa.</li>
+<li>Permukaan kusam, teroksidasi, atau dicat dapat memiliki perilaku radiometrik berbeda dari aluminium baru.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Emisivitas, \(\varepsilon\), adalah parameter yang mengaitkan radiasi permukaan dengan radiasi pemancar ideal pada suhu yang sama. Suhu pantulan, \(T_{\mathrm{ref}}\), mewakili pengaruh radiasi lingkungan yang dipantulkan menuju kamera; nilai ini bukan suhu jaket.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 16.B disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pengaturan emisivitas permukaan jaket dan jebakan refleksi.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Catat jenis dan kondisi permukaan sebelum pengukuran. Untuk aluminium baru, jangan memakai setelan emisivitas tinggi secara otomatis: gunakan nilai yang sesuai atau metode pembanding yang tervalidasi. Hindari posisi kamera yang memantulkan sumber panas, dan uji beberapa sudut pandang. Bila memakai pita ukur beremisivitas diketahui, tempelkan hanya jika aman dan diizinkan, tunggu kesetimbangan, lalu bandingkan pembacaan pada pita dan logam.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Menjelaskan kesalahan pembacaan besar pada aluminium baru (ε ≈ 0,10) yang memantulkan suhu lingkungan sekitar. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Aluminium baru yang sebenarnya bersuhu 55 °C dapat menampilkan nilai yang tertarik ke suhu langit atau operator yang terpantul. Ulangi pengamatan dari sisi lain; jika pola berubah besar saat sudut berubah, curigai refleksi sebelum menyatakan adanya titik panas.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 16.B berfokus khusus pada pengaturan emisivitas permukaan jaket dan jebakan refleksi dan tidak mengulang rincian subbab berikutnya (&quot;Identifikasi anomali khas: titik panas, insulasi basah, dan celah sambungan&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Nilai emisivitas tidak dapat ditetapkan hanya dari warna citra. Kondisi permukaan dan metode verifikasi menentukan seberapa jauh angka suhu layak digunakan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 16.B bertumpu pada subbab sebelumnya (&quot;Prinsip kerja kamera inframerah dan pembacaan suhu radiometrik&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Identifikasi anomali khas: titik panas, insulasi basah, dan celah sambungan&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Pengendalian refleksi menjadi prasyarat untuk membandingkan suhu antarbagian pipa dan mengenali anomali pada subbab C.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pengaturan emisivitas permukaan jaket dan jebakan refleksi meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Menerapkan setelan emisivitas jaket bercat pada aluminium baru dapat memicu kesalahan besar. Kesalahan lain ialah mengarahkan kamera ke permukaan mengilap tanpa memeriksa apa yang terpantul di dalamnya.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Identifikasi anomali khas: titik panas, insulasi basah, dan celah sambungan</h3></summary>
+<details>
+<summary><h3>C. Identifikasi anomali khas: titik panas, insulasi basah, dan celah sambungan</h3></summary>
 
-  <p><strong>Brief:</strong> Membedakan pola termogram insulasi melorot dari pola sambungan flensa atau kebocoran uap kecil. [S1]</p>
+<p><strong>Brief:</strong> Bentuk, letak, dan keberulangan pola termal membantu memilah area yang perlu diperiksa lebih lanjut. Termogram menunjukkan anomali permukaan, tetapi tidak dengan sendirinya memastikan penyebabnya.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 16.C mengenai identifikasi anomali khas: titik panas, insulasi basah, dan celah sambungan, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks termografi inframerah (thermal imaging) untuk audit insulasi [S1].</p>
+<h4>Tujuan</h4>
+<p>Membedakan pola yang mungkin berkaitan dengan insulasi melorot atau basah dari pola lokal pada sambungan dan kebocoran uap kecil. Pendekatan inspeksi kondisi ini selaras dengan penggunaan termografi untuk audit insulasi [S1].</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada identifikasi anomali khas: titik panas, insulasi basah, dan celah sambungan [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Titik panas setempat dapat menandai kehilangan panas lokal, tetapi perlu disisihkan dahulu pengaruh refleksi dan geometri.</li>
+<li>Insulasi basah atau melorot dapat menghasilkan pola menyebar atau memanjang yang tidak seragam sepanjang pipa.</li>
+<li>Celah sambungan flensa dan kemungkinan kebocoran uap kecil cenderung berpusat pada lokasi sambungan; verifikasi lapangan tetap diperlukan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Anomali termal adalah perbedaan pola atau suhu permukaan terhadap area pembanding yang sejenis dalam kondisi serupa. \(T_a\) menyatakan suhu area anomali dan \(T_b\) suhu area pembanding; \(\Delta T=T_a-T_b\) hanya bermakna jika parameter dan kondisi pengukuran sebanding.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 16.C disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk identifikasi anomali khas: titik panas, insulasi basah, dan celah sambungan.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Pindai jalur pipa secara berurutan, tandai posisi, ukuran, bentuk, dan orientasi anomali, lalu ambil citra tampak dan termal. Bandingkan dengan bagian pipa serupa yang kondisinya diketahui. Periksa sambungan dan penyangga secara visual dari jarak aman. Jangan menyimpulkan kebocoran uap hanya dari satu titik panas; gunakan pemeriksaan proses atau metode inspeksi lain yang sesuai.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Membedakan pola termogram insulasi melorot dari pola sambungan flensa atau kebocoran uap kecil. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada pipa panas, satu zona selebar sekitar 0,4 m tampak memanjang dan temperaturnya 8 °C di atas bagian pembanding. Catat sebagai indikasi yang layak diperiksa untuk kemungkinan insulasi basah atau bergeser; inspeksi penutup dan kondisi drainase diperlukan sebelum menetapkan penyebab.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 16.C berfokus khusus pada identifikasi anomali khas: titik panas, insulasi basah, dan celah sambungan dan tidak mengulang rincian subbab berikutnya (&quot;Pengaruh kondisi lingkungan: angin, hujan, dan radiasi matahari&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Termografi tidak menentukan kadar air, posisi kerusakan di dalam selubung, atau laju kebocoran secara langsung. Diagnosis memerlukan bukti tambahan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 16.C bertumpu pada subbab sebelumnya (&quot;Pengaturan emisivitas permukaan jaket dan jebakan refleksi&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pengaruh kondisi lingkungan: angin, hujan, dan radiasi matahari&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Pola yang telah dipetakan dapat diprioritaskan untuk estimasi rugi kalor, setelah pengaruh cuaca ditinjau sebagaimana dijelaskan pada subbab D.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok identifikasi anomali khas: titik panas, insulasi basah, dan celah sambungan meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menyebut setiap area berwarna terang sebagai insulasi gagal mengabaikan pantulan dan pemanasan lokal. Menetapkan kebocoran uap tanpa konfirmasi juga berisiko menyesatkan prioritas perbaikan.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Pengaruh kondisi lingkungan: angin, hujan, dan radiasi matahari</h3></summary>
+<details>
+<summary><h3>D. Pengaruh kondisi lingkungan: angin, hujan, dan radiasi matahari</h3></summary>
 
-  <p><strong>Brief:</strong> Memilih waktu inspeksi paling stabil (pagi/mendung) guna mengurangi bias pemanasan surya pada permukaan jaket. [S1]</p>
+<p><strong>Brief:</strong> Kondisi cuaca mengubah pertukaran panas pada permukaan jaket dan dapat menggeser pola termal. Pemilihan waktu yang tepat membantu menghasilkan citra yang lebih mudah dibandingkan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 16.D mengenai pengaruh kondisi lingkungan: angin, hujan, dan radiasi matahari, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks termografi inframerah (thermal imaging) untuk audit insulasi [S1].</p>
+<h4>Tujuan</h4>
+<p>Mengurangi bias lingkungan saat menginspeksi insulasi dan membedakan variasi cuaca dari indikasi kerusakan. Faktor angin, hujan, dan surya perlu dicatat dalam audit termografi [S1].</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada pengaruh kondisi lingkungan: angin, hujan, dan radiasi matahari [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Angin meningkatkan pelepasan panas dari permukaan dan dapat membuat beda suhu antararea berubah.</li>
+<li>Hujan membasahi atau mendinginkan jaket; permukaan basah tidak selalu menandakan air telah masuk ke insulasi.</li>
+<li>Radiasi matahari memanaskan jaket secara tidak merata, terutama pada permukaan yang terpapar langsung.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Bias lingkungan adalah perubahan hasil ukur akibat kondisi luar yang bukan berasal dari perbedaan insulasi yang sedang dinilai. \(v\) menyatakan kecepatan angin, \(t\) waktu sejak pembasahan atau penyinaran, dan \(T_s\) suhu permukaan terukur.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 16.D disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pengaruh kondisi lingkungan: angin, hujan, dan radiasi matahari.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Rencanakan inspeksi saat kondisi relatif stabil, misalnya pagi hari sebelum pemanasan surya kuat atau ketika mendung tanpa hujan. Catat arah dan kondisi angin, cuaca sebelumnya, paparan matahari, serta keadaan permukaan. Hindari membandingkan citra yang diambil sebelum dan sesudah hujan seolah-olah keduanya setara. Jika cuaca berubah selama survei, tandai bagian yang terpengaruh dan jadwalkan pengukuran ulang.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Memilih waktu inspeksi paling stabil (pagi/mendung) guna mengurangi bias pemanasan surya pada permukaan jaket. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Bagian atas pipa yang tersinari siang hari terukur 7 °C lebih hangat daripada bagian bawah. Pada pagi mendung berikutnya, selisihnya mengecil menjadi 2 °C. Perbedaan awal lebih mungkin dipengaruhi pemanasan surya; kedua pengukuran perlu dibandingkan dengan catatan paparan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 16.D berfokus khusus pada pengaruh kondisi lingkungan: angin, hujan, dan radiasi matahari dan tidak mengulang rincian subbab berikutnya (&quot;Korelasi hasil termogram dengan estimasi rugi kalor ASTM C680-23&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Waktu pagi atau kondisi mendung mengurangi sebagian bias, tetapi tidak menjamin cuaca seragam. Angin setempat, bayangan, dan riwayat hujan tetap harus dipertimbangkan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 16.D bertumpu pada subbab sebelumnya (&quot;Identifikasi anomali khas: titik panas, insulasi basah, dan celah sambungan&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Korelasi hasil termogram dengan estimasi rugi kalor ASTM C680-23&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Catatan lingkungan melengkapi interpretasi pola pada subbab C dan menentukan apakah data suhu layak diteruskan ke estimasi rugi kalor.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pengaruh kondisi lingkungan: angin, hujan, dan radiasi matahari meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap permukaan yang baru terkena hujan mencerminkan kondisi operasi normal dapat memicu diagnosis salah. Kesalahan serupa terjadi ketika citra sisi teduh dibandingkan langsung dengan sisi yang baru tersinari.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Korelasi hasil termogram dengan estimasi rugi kalor ASTM C680-23</h3></summary>
+<details>
+<summary><h3>E. Korelasi hasil termogram dengan estimasi rugi kalor ASTM C680-23</h3></summary>
 
-  <p><strong>Brief:</strong> Mengubah perbedaan suhu permukaan terukur menjadi estimasi kerugian energi dalam W/m untuk justifikasi perbaikan. [S1]</p>
+<p><strong>Brief:</strong> Suhu permukaan dari termogram dapat menjadi salah satu masukan untuk memperkirakan rugi kalor, tetapi bukan pengganti perhitungan rekayasa. Estimasi perlu menggabungkan geometri, bahan, dan kondisi operasi.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 16.E mengenai korelasi hasil termogram dengan estimasi rugi kalor astm c680-23, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks termografi inframerah (thermal imaging) untuk audit insulasi [S1].</p>
+<h4>Tujuan</h4>
+<p>Menghubungkan temuan termografi dengan besaran rugi kalor per panjang pipa untuk membantu membandingkan prioritas perbaikan. ASTM C680-23 [S1] menyediakan kerangka perhitungan perpindahan panas melalui insulasi; penerapannya memerlukan data masukan yang memadai.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada korelasi hasil termogram dengan estimasi rugi kalor astm c680-23 [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Termogram memberi suhu permukaan terukur yang dapat digunakan sebagai pemeriksaan kewajaran atau masukan terbatas.</li>
+<li>Estimasi memerlukan suhu fluida, diameter, ketebalan dan konduktivitas insulasi, serta kondisi batas lingkungan.</li>
+<li>Hasil dinyatakan sebagai rugi kalor per panjang, misalnya W/m, dan ketidakpastian harus dicatat.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>\(q'\) adalah laju perpindahan kalor per satuan panjang pipa, dalam W/m. \(T_s\) ialah suhu permukaan jaket, sedangkan \(T_\infty\) adalah suhu lingkungan. Nilai \(\Delta T=T_s-T_\infty\) membantu pemeriksaan kondisi batas, tetapi tidak cukup sendiri untuk menentukan \(q'\).</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 16.E disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk korelasi hasil termogram dengan estimasi rugi kalor astm c680-23.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan metode dan asumsi yang sesuai dengan ASTM C680-23, dengan geometri serta sifat termal yang terdokumentasi. Masukkan data operasi dan lingkungan, lalu hitung \(q'\) untuk kondisi aktual dan kondisi acuan yang mewakili perbaikan. Termogram dapat membantu memeriksa konsistensi suhu permukaan hasil model. Laporkan panjang segmen, parameter, satuan, asumsi, dan ketidakpastian; jangan mengubah \(\Delta T\) langsung menjadi W/m tanpa model perpindahan panas.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Mengubah perbedaan suhu permukaan terukur menjadi estimasi kerugian energi dalam W/m untuk justifikasi perbaikan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk segmen 10 m, perhitungan terdokumentasi menghasilkan \(q'=120\ \mathrm{W/m}\) pada kondisi saat ini dan \(q'=75\ \mathrm{W/m}\) setelah perbaikan yang dimodelkan. Selisih perkiraan daya ialah \(45\ \mathrm{W/m}\), atau 450 W untuk segmen tersebut. Angka ini adalah hasil model, bukan pembacaan langsung kamera.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 16.E berfokus khusus pada korelasi hasil termogram dengan estimasi rugi kalor astm c680-23 dan tidak mengulang rincian pembuka Bab 17. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Termogram saja tidak mengungkap konduktivitas, ketebalan, atau kondisi bagian dalam insulasi. Estimasi tidak menggantikan pengukuran operasi dan evaluasi teknis.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 16.E bertumpu pada subbab sebelumnya (&quot;Pengaruh kondisi lingkungan: angin, hujan, dan radiasi matahari&quot;) dan menjadi landasan langsung bagi pembuka Bab 17 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Prioritas perbaikan dapat menggabungkan pola anomali, tingkat keyakinan inspeksi, dan selisih \(q'\) hasil perhitungan.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok korelasi hasil termogram dengan estimasi rugi kalor astm c680-23 meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung rugi kalor hanya dari selisih suhu permukaan mengabaikan resistansi termal dan perpindahan panas konveksi maupun radiasi. Jangan menyajikan angka model sebagai nilai pasti tanpa asumsi serta ketidakpastian.</p>
 
-  </details>
-
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Keselamatan Kerja, Aspek Lingkungan, dan Pemasangan Profesional</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merangkum standar perlindungan personel terhadap luka bakar sentuh, penanganan serat insulasi yang aman, serta prosedur pemasangan di lapangan mengacu pada [S2], [S3], dan [S1].</p>
+<p><strong>Catatan:</strong> Bab ini membahas pengendalian risiko keselamatan, kepatuhan pemasangan, pengelolaan limbah, dan koordinasi kerja pada sistem perpipaan berinsulasi. Penerapan langkah-langkah tersebut membantu menjaga kinerja termal sekaligus keselamatan personel dan lingkungan.</p>
 
-  <details>
-  <summary><h3>A. Pengendalian suhu permukaan untuk pencegahan luka bakar sentuh</h3></summary>
+<details>
+<summary><h3>A. Pengendalian suhu permukaan untuk pencegahan luka bakar sentuh</h3></summary>
 
-  <p><strong>Brief:</strong> Membandingkan suhu permukaan DN100 t = 50 mm (39,4 °C) terhadap batas aman sentuh kulit pada logam panas. [S1]</p>
+<p><strong>Brief:</strong> Nilai suhu permukaan insulasi perlu diperiksa untuk menilai risiko luka bakar sentuh dan menentukan pengendalian yang sesuai.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 17.A mengenai pengendalian suhu permukaan untuk pencegahan luka bakar sentuh, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks keselamatan kerja, aspek lingkungan, dan pemasangan profesional [S1].</p>
+<h4>Tujuan</h4>
+<p>Tujuannya ialah memastikan permukaan luar pipa yang dapat dijangkau pekerja tidak menimbulkan bahaya sentuh yang tidak terkendali. Pemeriksaan dilakukan pada kondisi operasi yang relevan, bukan hanya saat sistem dingin atau belum beroperasi.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada pengendalian suhu permukaan untuk pencegahan luka bakar sentuh [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Pencegahan luka bakar sentuh logam dilakukan dengan membandingkan DN100 t=50 mm Ts=39,4 °C terhadap batas 60 °C [S1].</li>
+  <li>Nilai suhu permukaan harus dinilai pada lokasi yang benar-benar dapat disentuh, termasuk sambungan dan bagian terbuka.</li>
+  <li>Jika kondisi operasi berubah, evaluasi ulang diperlukan sebelum area dinyatakan aman untuk akses rutin.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Ts adalah suhu permukaan luar yang dinilai. DN100 menunjukkan ukuran nominal pipa, sedangkan t=50 mm menyatakan tebal insulasi. Batas 60 °C merupakan nilai pembanding dalam fakta yang digunakan di sini; nilai tersebut bukan jaminan bahwa seluruh kondisi sentuh bebas risiko. Rujukan pembahasan ini adalah [S1] ASTM C680-23.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 17.A disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pengendalian suhu permukaan untuk pencegahan luka bakar sentuh.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Catat suhu permukaan pada keadaan operasi yang mewakili, lalu bandingkan dengan batas yang ditetapkan proyek. Untuk kasus DN100 dengan t=50 mm, Ts=39,4 °C lebih rendah daripada batas 60 °C. Tetap periksa variasi suhu, aksesibilitas, dan kondisi lokal; pasang penandaan atau pembatas bila hasil pemeriksaan mengindikasikan bahaya.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Membandingkan suhu permukaan DN100 t = 50 mm (39,4 °C) terhadap batas aman sentuh kulit pada logam panas. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam inspeksi jalur DN100, pengukuran pada permukaan insulasi menunjukkan 39,4 °C. Selisih terhadap batas 60 °C adalah 20,6 °C. Peserta latihan diminta menentukan apakah titik tersebut memenuhi perbandingan yang dicantumkan, lalu menyebutkan dua lokasi tambahan yang perlu diperiksa, misalnya sambungan dan area insulasi yang rusak.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 17.A berfokus khusus pada pengendalian suhu permukaan untuk pencegahan luka bakar sentuh dan tidak mengulang rincian subbab berikutnya (&quot;Alat pelindung diri saat memotong dan memasang serat mineral&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Perbandingan suhu ini tidak menggantikan penilaian risiko sentuh untuk semua material, durasi kontak, atau kondisi kerja. Persyaratan keselamatan fasilitas dan prosedur setempat tetap berlaku.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 17.A bertumpu pada penutup Bab 16 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Alat pelindung diri saat memotong dan memasang serat mineral&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Hasil pemeriksaan suhu memberi masukan kepada tim proses dan pemeliharaan saat mengevaluasi kebutuhan perbaikan insulasi atau pembatasan akses.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pengendalian suhu permukaan untuk pencegahan luka bakar sentuh meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari ialah menganggap hasil satu titik mewakili seluruh pipa. Pengukuran tanpa mencatat kondisi operasi juga dapat menghasilkan kesimpulan yang tidak sesuai dengan paparan aktual.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Alat pelindung diri saat memotong dan memasang serat mineral</h3></summary>
+<details>
+<summary><h3>B. Alat pelindung diri saat memotong dan memasang serat mineral</h3></summary>
 
-  <p><strong>Brief:</strong> Menetapkan pemakaian respirator debu, sarung tangan, kacamata pelindung, dan ventilasi memadai. [S2]</p>
+<p><strong>Brief:</strong> Pekerjaan dengan serat mineral memerlukan perlindungan personel, praktik pemotongan yang tertib, dan ventilasi memadai.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 17.B mengenai alat pelindung diri saat memotong dan memasang serat mineral, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks keselamatan kerja, aspek lingkungan, dan pemasangan profesional [S2].</p>
+<h4>Tujuan</h4>
+<p>Subbab ini bertujuan mengurangi paparan debu dan kontak langsung selama pemotongan, penyesuaian, serta pemasangan bahan berserat. Pengendalian dilakukan dengan mengutamakan cara kerja yang mengurangi penyebaran partikel dan pemakaian APD yang sesuai.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada alat pelindung diri saat memotong dan memasang serat mineral [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>APD serat mineral mencakup respirator, sarung tangan, dan kacamata [S2].</li>
+  <li>Ventilasi memadai diperlukan agar debu tidak menumpuk di ruang kerja atau berpindah ke area lain.</li>
+  <li>Potongan dan sisa bahan dikumpulkan dengan cara yang membatasi debu, bukan dibiarkan berserakan.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>APD adalah alat pelindung diri yang dipakai pekerja sesuai tugas dan penilaian bahaya. Dalam pekerjaan ini, respirator debu melindungi pernapasan, sarung tangan mengurangi kontak kulit, dan kacamata pelindung membantu mencegah partikel mengenai mata. Rujukan bahan dan praktik yang dibahas adalah [S2] ASTM C547-17.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 17.B disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk alat pelindung diri saat memotong dan memasang serat mineral.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tidak ada rumus termal yang digunakan untuk menentukan APD pada pekerjaan ini. Sebelum memotong, periksa kondisi ventilasi, kenakan respirator, sarung tangan, dan kacamata, lalu lakukan pemotongan pada area yang ditetapkan. Setelah pekerjaan, kumpulkan sisa serat dengan metode yang disetujui di lokasi dan bersihkan area tanpa menyebarkan debu kembali.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Menetapkan pemakaian respirator debu, sarung tangan, kacamata pelindung, dan ventilasi memadai. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Tim memasang insulasi pada pipa di ruang utilitas. Sebelum mulai, pengawas memastikan ventilasi berfungsi, setiap pekerja menggunakan ketiga jenis APD, dan wadah penampung sisa tersedia. Latihan bagi peserta ialah mengidentifikasi tindakan yang harus ditunda jika ventilasi tidak memadai, lalu menyusun urutan penyiapan area sebelum pemotongan dimulai.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 17.B berfokus khusus pada alat pelindung diri saat memotong dan memasang serat mineral dan tidak mengulang rincian subbab berikutnya (&quot;Kepatuhan spesifikasi pemasangan dan toleransi dimensional&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Rincian jenis respirator, pemilihan ukuran, pemeriksaan kelayakan, dan batas paparan harus mengikuti penilaian bahaya serta ketentuan keselamatan kerja yang berlaku. APD bukan pengganti pengendalian debu di sumbernya.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 17.B bertumpu pada subbab sebelumnya (&quot;Pengendalian suhu permukaan untuk pencegahan luka bakar sentuh&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Kepatuhan spesifikasi pemasangan dan toleransi dimensional&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Pengendalian paparan harus diselaraskan dengan jadwal pemasangan dan penanganan limbah, sehingga area kerja tetap aman selama bahan dipotong maupun setelah pekerjaan selesai.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok alat pelindung diri saat memotong dan memasang serat mineral meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Menggunakan kacamata tetapi mengabaikan respirator, atau mengenakan APD hanya saat pemotongan awal, tidak memadai. Debu juga dapat muncul saat penyesuaian dan pembersihan.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Kepatuhan spesifikasi pemasangan dan toleransi dimensional</h3></summary>
+<details>
+<summary><h3>C. Kepatuhan spesifikasi pemasangan dan toleransi dimensional</h3></summary>
 
-  <p><strong>Brief:</strong> Memastikan tebal terpasang sesuai rencana desain tanpa pemampatan berlebihan yang mengurangi nilai R. [S3]</p>
+<p><strong>Brief:</strong> Ketebalan terpasang, kecocokan bentuk, dan mutu sambungan harus diperiksa terhadap dokumen desain tanpa menekan bahan secara berlebihan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 17.C mengenai kepatuhan spesifikasi pemasangan dan toleransi dimensional, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks keselamatan kerja, aspek lingkungan, dan pemasangan profesional [S3].</p>
+<h4>Tujuan</h4>
+<p>Pemasangan yang sesuai spesifikasi menjaga kesinambungan lapisan insulasi dan kinerja termalnya. Pemeriksaan dimensional membantu menemukan bagian yang terlalu tipis, celah yang tidak direncanakan, atau sambungan yang tidak menutup dengan baik sebelum jaket luar dipasang.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada kepatuhan spesifikasi pemasangan dan toleransi dimensional [S3].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Toleransi pemasangan harus dipenuhi tanpa kompresi berlebih [S3].</li>
+  <li>Tebal terpasang diperiksa terhadap rancangan, dengan perhatian pada siku, sambungan, dan penyangga.</li>
+  <li>Perubahan bentuk bahan yang menekan ketebalan efektif perlu diperbaiki sebelum pekerjaan ditutup.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S3]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Tebal terpasang adalah dimensi lapisan setelah bahan berada pada posisi akhir di pipa. Toleransi dimensional adalah rentang penyimpangan yang diizinkan oleh spesifikasi proyek. Kompresi berlebih berarti pemampatan di luar kondisi pemasangan yang ditetapkan sehingga dapat mengurangi nilai R. Rujukan pembahasan adalah [S3] ASTM C533.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 17.C disusun bertahap berdasarkan [S3] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk kepatuhan spesifikasi pemasangan dan toleransi dimensional.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan ukuran nominal dan toleransi pada dokumen desain sebagai dasar pemeriksaan; jangan mengganti persyaratan proyek dengan satu angka umum. Ukur ketebalan pada titik representatif menggunakan alat yang sesuai, periksa kecocokan sambungan, dan dokumentasikan penyimpangan. Jika bahan tertekan atau lapisan tidak mencapai tebal yang direncanakan, koreksi pemasangan sebelum jaket logam menutup akses inspeksi.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S3]: Memastikan tebal terpasang sesuai rencana desain tanpa pemampatan berlebihan yang mengurangi nilai R. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada jalur yang dirancang memakai insulasi 50 mm, pemeriksaan menemukan bagian pada penyangga tertekan dan tebal terpasangnya kurang dari target desain. Tim mencatat lokasinya, mengevaluasi penyebab tekanan, lalu menyesuaikan potongan atau detail penyangga. Latihan peserta ialah membedakan kekurangan ketebalan akibat pemotongan dari penyimpangan yang berasal dari pemampatan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 17.C berfokus khusus pada kepatuhan spesifikasi pemasangan dan toleransi dimensional dan tidak mengulang rincian subbab berikutnya (&quot;Pengelolaan limbah insulasi lama dan daur ulang jaket logam&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S3].</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini tidak menetapkan toleransi numerik universal karena nilai penerimaan bergantung pada spesifikasi proyek dan produk yang digunakan. Pemeriksaan dimensi juga tidak menggantikan pemeriksaan mutu bahan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 17.C bertumpu pada subbab sebelumnya (&quot;Alat pelindung diri saat memotong dan memasang serat mineral&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pengelolaan limbah insulasi lama dan daur ulang jaket logam&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S3].</p>
+<h4>Keterkaitan</h4>
+<p>Catatan pemeriksaan menjadi dasar bagi inspektur untuk menerima, meminta perbaikan, atau menahan penutupan jaket pada bagian yang belum sesuai.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok kepatuhan spesifikasi pemasangan dan toleransi dimensional meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S3].</p>
+<h4>Kesalahan umum</h4>
+<p>Menilai hasil hanya dari tampilan permukaan dapat menyembunyikan kompresi di bawah jaket. Kesalahan lain ialah memaksa bahan agar pas tanpa memeriksa dampaknya terhadap ketebalan rencana.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Pengelolaan limbah insulasi lama dan daur ulang jaket logam</h3></summary>
+<details>
+<summary><h3>D. Pengelolaan limbah insulasi lama dan daur ulang jaket logam</h3></summary>
 
-  <p><strong>Brief:</strong> Memisahkan potongan aluminium atau stainless steel yang masih bernilai ekonomi dari limbah serat non-daur ulang. [S2]</p>
+<p><strong>Brief:</strong> Pemisahan bahan saat pembongkaran mendukung pemulihan material yang masih bernilai dan mencegah pencampuran limbah yang berbeda.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 17.D mengenai pengelolaan limbah insulasi lama dan daur ulang jaket logam, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks keselamatan kerja, aspek lingkungan, dan pemasangan profesional [S2].</p>
+<h4>Tujuan</h4>
+<p>Pengelolaan limbah yang tertib bertujuan mengurangi bahan yang dikirim ke pembuangan dan memastikan sisa serat ditangani secara terkendali. Jaket logam yang dapat dipulihkan perlu dipisahkan dari limbah insulasi, dengan memperhatikan kondisi bahan serta aturan fasilitas.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada pengelolaan limbah insulasi lama dan daur ulang jaket logam [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Pengelolaan limbah serat dan daur ulang jaket logam merupakan bagian dari pekerjaan [S2].</li>
+  <li>Potongan aluminium atau stainless steel yang masih bernilai ekonomi dipisahkan dari limbah serat non-daur ulang.</li>
+  <li>Wadah, pelabelan, dan alur pemindahan mengikuti prosedur lokasi agar bahan tidak tercampur kembali.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Limbah serat adalah bahan insulasi yang dilepas dan tidak dapat digunakan kembali sesuai kriteria proyek. Jaket logam adalah lapisan pelindung luar, misalnya aluminium atau baja tahan karat, yang dapat dikumpulkan untuk daur ulang bila kondisinya memungkinkan. Rujukan pembahasan adalah [S2] ASTM C547-17.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 17.D disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pengelolaan limbah insulasi lama dan daur ulang jaket logam.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tidak digunakan rumus untuk menetapkan kelayakan daur ulang. Sebelum pembongkaran, tentukan wadah terpisah untuk logam dan serat. Lepaskan jaket dengan teknik yang aman, masukkan potongan logam yang layak ke wadah pemulihan, lalu kumpulkan serat dalam kemasan atau wadah yang ditentukan. Beri identitas pada setiap aliran dan serahkan melalui jalur pengelolaan yang disetujui.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Memisahkan potongan aluminium atau stainless steel yang masih bernilai ekonomi dari limbah serat non-daur ulang. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Saat membongkar satu segmen pipa, pekerja memperoleh lembaran aluminium yang masih dapat dipisahkan dan serat lama yang tidak digunakan kembali. Keduanya ditempatkan pada wadah berbeda dan dicatat sebelum diangkut. Dalam latihan, peserta diminta memeriksa apakah serpihan serat yang menempel pada logam harus dibersihkan sesuai prosedur sebelum material masuk ke aliran daur ulang.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 17.D berfokus khusus pada pengelolaan limbah insulasi lama dan daur ulang jaket logam dan tidak mengulang rincian subbab berikutnya (&quot;Koordinasi lintas disiplin antara proses, inspeksi, dan pemeliharaan&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini tidak mengklasifikasikan limbah berdasarkan karakteristik kimia atau menetapkan tujuan akhir untuk bahan yang terkontaminasi. Penilaian khusus dan ketentuan lingkungan setempat tetap harus diikuti.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 17.D bertumpu pada subbab sebelumnya (&quot;Kepatuhan spesifikasi pemasangan dan toleransi dimensional&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Koordinasi lintas disiplin antara proses, inspeksi, dan pemeliharaan&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Rencana pengelolaan limbah perlu disepakati sebelum pembongkaran agar ruang penyimpanan, wadah, dan pengangkutan siap pada saat material dilepas.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pengelolaan limbah insulasi lama dan daur ulang jaket logam meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Mencampurkan sisa serat dengan potongan logam membuat pemulihan material lebih sulit dan dapat menurunkan mutu aliran daur ulang. Membiarkan limbah tanpa label juga berisiko menimbulkan salah penanganan.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Koordinasi lintas disiplin antara proses, inspeksi, dan pemeliharaan</h3></summary>
+<details>
+<summary><h3>E. Koordinasi lintas disiplin antara proses, inspeksi, dan pemeliharaan</h3></summary>
 
-  <p><strong>Brief:</strong> Menjaga komunikasi jelas agar modifikasi pipa selalu disertai pemulihan insulasi yang setara. [S1]</p>
+<p><strong>Brief:</strong> Komunikasi lintas disiplin menjaga agar perubahan pada pipa tidak menyebabkan insulasi tertinggal, terlewat, atau dipulihkan dengan mutu yang berbeda.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 17.E mengenai koordinasi lintas disiplin antara proses, inspeksi, dan pemeliharaan, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks keselamatan kerja, aspek lingkungan, dan pemasangan profesional [S1].</p>
+<h4>Tujuan</h4>
+<p>Koordinasi bertujuan menyatukan keputusan operasional, persyaratan pemeriksaan, dan pekerjaan pemeliharaan. Setiap pembukaan atau modifikasi pipa perlu memiliki penanggung jawab, urutan kerja, serta kriteria pemulihan insulasi yang disepakati.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada koordinasi lintas disiplin antara proses, inspeksi, dan pemeliharaan [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Koordinasi lintas disiplin antara proses, inspeksi, dan pemeliharaan diperlukan [S1].</li>
+  <li>Modifikasi pipa selalu disertai pemulihan insulasi yang setara dengan persyaratan desain.</li>
+  <li>Catatan perubahan dan pemeriksaan membantu memastikan kondisi akhir dapat ditelusuri.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Koordinasi lintas disiplin adalah pertukaran informasi dan pembagian tanggung jawab antarunit yang terlibat dalam perubahan sistem. Pemulihan setara berarti insulasi dikembalikan sesuai spesifikasi yang berlaku, termasuk ketebalan, sambungan, dan perlindungan luarnya. Rujukan koordinasi teknis adalah [S1] ASTM C680-23.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 17.E disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk koordinasi lintas disiplin antara proses, inspeksi, dan pemeliharaan.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan alur persetujuan kerja yang menetapkan alasan modifikasi, batas area yang dibuka, pihak yang memeriksa, dan pihak yang memulihkan insulasi. Sebelum pekerjaan ditutup, cocokkan kondisi akhir dengan dokumen desain dan catat penyimpangan. Jika terjadi perubahan material atau geometri, minta peninjauan teknis sebelum menyatakan pekerjaan selesai.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menjaga komunikasi jelas agar modifikasi pipa selalu disertai pemulihan insulasi yang setara. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Tim proses meminta perubahan sambungan pada jalur yang sudah berinsulasi. Pemeliharaan menjadwalkan pembukaan, inspeksi memeriksa bagian pipa yang terekspos, lalu petugas pemasangan mengembalikan insulasi dan jaket. Dalam latihan, peserta menyusun daftar informasi yang harus disampaikan sebelum pembongkaran dan bukti yang diperlukan sebelum serah terima.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 17.E berfokus khusus pada koordinasi lintas disiplin antara proses, inspeksi, dan pemeliharaan dan tidak mengulang rincian pembuka Bab 18. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Koordinasi tidak menggantikan persetujuan teknis, prosedur izin kerja, atau pemeriksaan keselamatan. Pembagian kewenangan mengikuti tata kelola fasilitas dan dokumen proyek.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 17.E bertumpu pada subbab sebelumnya (&quot;Pengelolaan limbah insulasi lama dan daur ulang jaket logam&quot;) dan menjadi landasan langsung bagi pembuka Bab 18 dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Komunikasi yang baik menyambungkan evaluasi suhu permukaan, pengendalian paparan saat pemasangan, pemeriksaan toleransi, dan pemilahan limbah dalam satu alur kerja.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok koordinasi lintas disiplin antara proses, inspeksi, dan pemeliharaan meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menutup pekerjaan setelah modifikasi mekanis tanpa memastikan insulasi dipulihkan merupakan kelalaian koordinasi. Perubahan yang hanya disampaikan secara lisan juga dapat menyebabkan perbedaan pemahaman antarregu.</p>
 
-  </details>
+</details>
 
 </details>
 
 <details>
 <summary><h2>Bab 18: Studi Kasus Terpadu Audit dan Perancangan Insulasi Pabrik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab penutup ini mengintegrasikan seluruh konsep perhitungan rugi panas, pemilihan material, tebal optimal, jaket pelindung, payback, inspeksi, dan termografi ke dalam satu studi kasus lengkap mengacu pada [S1]–[S4].</p>
+<p><strong>Catatan:</strong> Bab ini menggabungkan audit lapangan, estimasi kehilangan panas, pemilihan insulasi, dan rencana pemantauan dalam satu studi kasus jaringan pipa uap. Hasilnya menjadi contoh alur perancangan, bukan pengganti pemeriksaan teknik khusus untuk setiap pabrik.</p>
 
-  <details>
-  <summary><h3>A. Inventarisasi data lapangan jaringan pipa uap DN100 sepanjang 100 m</h3></summary>
+<details>
+<summary><h3>A. Inventarisasi data lapangan jaringan pipa uap DN100 sepanjang 100 m</h3></summary>
 
-  <p><strong>Brief:</strong> Mengumpulkan parameter diameter luar, suhu fluida 180 °C, ambien 30 °C, kecepatan angin, dan jam operasi 8.000 jam/tahun. [S1]</p>
+<p><strong>Brief:</strong> Inventarisasi yang tertib menetapkan kondisi acuan bagi perhitungan dan keputusan desain berikutnya. Data lapangan perlu dibedakan antara hasil ukur, informasi operasi, dan asumsi yang belum diverifikasi.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 18.A mengenai inventarisasi data lapangan jaringan pipa uap dn100 sepanjang 100 m, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks studi kasus terpadu audit dan perancangan insulasi pabrik [S1].</p>
+<h4>Tujuan</h4>
+<p>Menyusun rekaman kondisi pipa yang dapat ditelusuri sebelum menghitung kehilangan panas. Kasus ini memakai inventarisasi DN100 L=100 m Ti=180 °C Ta=30 °C 8.000 jam/tahun [S1], dengan sumber utama ASTM C680-23 [S1].</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada inventarisasi data lapangan jaringan pipa uap dn100 sepanjang 100 m [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pastikan DN dan ukur diameter luar aktual; DN100 adalah ukuran nominal, bukan pengganti pengukuran diameter luar.</li>
+<li>Catat suhu fluida 180 °C, suhu ambien 30 °C, kecepatan angin, lokasi, kondisi permukaan, serta jam operasi tahunan.</li>
+<li>Petakan katup, sambungan, penyangga, perubahan elevasi, dan bagian yang tidak dapat diakses.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>DN menyatakan ukuran nominal pipa; L adalah panjang jaringan; Ti ialah suhu fluida; Ta ialah suhu lingkungan. Kecepatan angin dicatat sebagai kondisi batas eksternal. Angka 8.000 jam/tahun merupakan waktu operasi yang dinyatakan untuk kasus ini, bukan angka baku semua pabrik.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 18.A disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk inventarisasi data lapangan jaringan pipa uap dn100 sepanjang 100 m.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Susun lembar data per ruas: identitas, panjang, diameter luar terukur, suhu, angin, kondisi permukaan, dan jam operasi. Ukur suhu dengan instrumen yang sesuai dan catat waktu serta titik pengukuran. Foto lokasi dan beri kode unik pada setiap komponen. Tandai data yang masih berupa asumsi, lalu minta konfirmasi operator sebelum digunakan dalam model.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Mengumpulkan parameter diameter luar, suhu fluida 180 °C, ambien 30 °C, kecepatan angin, dan jam operasi 8.000 jam/tahun. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk ruas DN100 sepanjang 100 m, peserta diminta menambahkan diameter luar terukur dan kecepatan angin hasil survei. Bandingkan hasil dua pengukuran suhu pada lokasi dan waktu berbeda; jelaskan apakah variasi itu berasal dari proses, instrumen, atau kondisi lingkungan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 18.A berfokus khusus pada inventarisasi data lapangan jaringan pipa uap dn100 sepanjang 100 m dan tidak mengulang rincian subbab berikutnya (&quot;Pemodelan kondisi awal tanpa insulasi dan kerugian tahunan&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Inventarisasi ini tidak menetapkan ketebalan akhir atau menjamin kesesuaian mekanis penyangga. Nilai lapangan yang tidak tersedia harus tetap dinyatakan sebagai data belum terverifikasi, bukan dikarang.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 18.A bertumpu pada penutup Bab 17 dan menjadi landasan langsung bagi subbab berikutnya (&quot;Pemodelan kondisi awal tanpa insulasi dan kerugian tahunan&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Rekaman ini menjadi masukan untuk baseline pada Subbab B dan pembandingan pilihan material pada Subbab C. Perubahan kondisi operasi perlu dicatat agar hasil audit dapat diperbarui.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok inventarisasi data lapangan jaringan pipa uap dn100 sepanjang 100 m meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap DN sebagai diameter luar, mengabaikan angin, atau memakai jam kalender sebagai jam operasi tanpa konfirmasi dapat menggeser estimasi. Kesalahan lain ialah menggabungkan ruas dengan kondisi berbeda menjadi satu data tanpa penjelasan.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>B. Pemodelan kondisi awal tanpa insulasi dan kerugian tahunan</h3></summary>
+<details>
+<summary><h3>B. Pemodelan kondisi awal tanpa insulasi dan kerugian tahunan</h3></summary>
 
-  <p><strong>Brief:</strong> Merekap rugi konveksi 538,63 W/m dan radiasi teroksidasi 549,28 W/m sebagai baseline konservatif. [S4]</p>
+<p><strong>Brief:</strong> Kondisi pipa telanjang berfungsi sebagai pembanding kuantitatif untuk menilai manfaat insulasi. Perhitungan harus menyebutkan mekanisme perpindahan panas dan batas asumsi agar angka baseline tidak disalahartikan sebagai hasil pengukuran langsung.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 18.B mengenai pemodelan kondisi awal tanpa insulasi dan kerugian tahunan, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks studi kasus terpadu audit dan perancangan insulasi pabrik [S4].</p>
+<h4>Tujuan</h4>
+<p>Menetapkan laju kehilangan panas per satuan panjang dan mengubahnya menjadi estimasi energi tahunan dengan panjang serta jam operasi kasus. Nilai acuan berasal dari Incropera 8e [S4].</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada pemodelan kondisi awal tanpa insulasi dan kerugian tahunan [S4].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pisahkan kontribusi konveksi dari radiasi agar sumber kehilangan panas dapat ditinjau.</li>
+<li>Gunakan baseline telanjang konveksi 538,63 W/m + radiasi 549,28 W/m = 1.087,91 W/m [S4].</li>
+<li>Kalikan laju kehilangan dengan panjang pipa dan waktu operasi untuk memperoleh energi tahunan dalam kondisi asumsi tetap.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S4]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>q′ menyatakan laju kehilangan panas per panjang dalam W/m; Q̇ adalah laju total dalam W; E ialah energi selama periode operasi. Konveksi memindahkan energi antara permukaan dan fluida sekitar, sedangkan radiasi merupakan pertukaran melalui pancaran termal.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 18.B disusun bertahap berdasarkan [S4] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk pemodelan kondisi awal tanpa insulasi dan kerugian tahunan.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Jumlahkan kontribusi konveksi dan radiasi untuk memperoleh q′. Untuk ruas seragam, hitung Q̇ = q′L; kemudian E = Q̇t. Dengan q′ = 1.087,91 W/m, L = 100 m, dan t = 8.000 jam/tahun, hasilnya sekitar 870.328 kWh/tahun. Angka tersebut adalah estimasi energi panas yang hilang, bukan otomatis penghematan bahan bakar atau biaya.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S4]: Merekap rugi konveksi 538,63 W/m dan radiasi teroksidasi 549,28 W/m sebagai baseline konservatif. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Gunakan hasil di atas sebagai baseline, lalu jelaskan perubahan hasil jika ruas beroperasi hanya 6.000 jam/tahun. Nyatakan satuan pada setiap langkah dan sebutkan asumsi bahwa q′ tetap sepanjang pipa serta selama periode yang dihitung.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 18.B berfokus khusus pada pemodelan kondisi awal tanpa insulasi dan kerugian tahunan dan tidak mengulang rincian subbab berikutnya (&quot;Evaluasi opsi material mineral wool dan ketebalan 25–100 mm&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S4].</p>
+<h4>Batas Cakupan</h4>
+<p>Model ini menyederhanakan kondisi permukaan dan lingkungan. Perubahan angin, suhu proses, emisivitas, atau geometri dapat mengubah hasil; angka baseline konservatif bukan jaminan nilai aktual di seluruh lokasi.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 18.B bertumpu pada subbab sebelumnya (&quot;Inventarisasi data lapangan jaringan pipa uap DN100 sepanjang 100 m&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Evaluasi opsi material mineral wool dan ketebalan 25–100 mm&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S4].</p>
+<h4>Keterkaitan</h4>
+<p>Baseline menyediakan pembagi untuk menghitung persentase penghematan pada Subbab C. Tanpa kondisi acuan yang konsisten, perbandingan ketebalan insulasi dan verifikasi kinerja menjadi tidak sepadan.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok pemodelan kondisi awal tanpa insulasi dan kerugian tahunan meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S4].</p>
+<h4>Kesalahan umum</h4>
+<p>Menjumlahkan W/m langsung dengan energi tahunan, menghilangkan komponen radiasi, atau menyebut seluruh kehilangan sebagai beban konveksi akan menghasilkan interpretasi keliru. Hindari pula menganggap energi panas setara dengan penghematan biaya tanpa data efisiensi sistem dan tarif.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>C. Evaluasi opsi material mineral wool dan ketebalan 25–100 mm</h3></summary>
+<details>
+<summary><h3>C. Evaluasi opsi material mineral wool dan ketebalan 25–100 mm</h3></summary>
 
-  <p><strong>Brief:</strong> Membandingkan kinerja termal, suhu permukaan (49,7 °C hingga 34,1 °C), serta penghematan energi (81,1% hingga 92,4%). [S2]</p>
+<p><strong>Brief:</strong> Pemilihan ketebalan bukan sekadar mencari suhu permukaan terendah. Evaluasi harus mengaitkan kinerja termal dengan keselamatan, ruang pemasangan, perlindungan cuaca, serta kebutuhan pemeliharaan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 18.C mengenai evaluasi opsi material mineral wool dan ketebalan 25–100 mm, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks studi kasus terpadu audit dan perancangan insulasi pabrik [S2].</p>
+<h4>Tujuan</h4>
+<p>Membandingkan opsi mineral wool pada rentang ketebalan yang ditentukan terhadap pipa telanjang. Data studi menyatakan opsi mineral wool 25–100 mm (Ts 49,7–34,1 °C; hemat 81,1%–92,4%) [S2], dengan rujukan ASTM C547-17 [S2].</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada evaluasi opsi material mineral wool dan ketebalan 25–100 mm [S2].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Periksa apakah ruang bebas, komponen sekitar, dan penyangga memungkinkan ketebalan terpilih.</li>
+<li>Nilai suhu permukaan Ts bersama pengurangan kehilangan panas, bukan sebagai satu-satunya ukuran keberhasilan.</li>
+<li>Pastikan sistem pelapis luar melindungi material dari masuknya air dan kerusakan selama operasi.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S2]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Ts adalah suhu permukaan luar sistem insulasi. Ketebalan merujuk pada lapisan mineral wool radial. Persentase penghematan membandingkan kehilangan panas berinsulasi dengan baseline tanpa insulasi pada kondisi acuan yang sama.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 18.C disusun bertahap berdasarkan [S2] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk evaluasi opsi material mineral wool dan ketebalan 25–100 mm.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk setiap opsi, hitung atau gunakan hasil model kehilangan panas q′ins. Persentase pengurangan dapat dinyatakan sebagai 100 × (q′telanjang − q′ins)/q′telanjang. Samakan suhu operasi, suhu ambien, geometri, dan asumsi permukaan saat membandingkan opsi. Setelah itu, tinjau kelayakan pemasangan dan perlindungan eksternal sebelum rekomendasi dipilih.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S2]: Membandingkan kinerja termal, suhu permukaan (49,7 °C hingga 34,1 °C), serta penghematan energi (81,1% hingga 92,4%). Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Bandingkan ujung rentang: ketebalan 25 mm berpasangan dengan Ts 49,7 °C dan penghematan 81,1%, sedangkan 100 mm berpasangan dengan Ts 34,1 °C dan penghematan 92,4% [S2]. Peserta diminta menjelaskan manfaat tambahan ketebalan lebih besar dan mengidentifikasi kendala ruang yang perlu disurvei.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 18.C berfokus khusus pada evaluasi opsi material mineral wool dan ketebalan 25–100 mm dan tidak mengulang rincian subbab berikutnya (&quot;Integrasi jaket aluminium, pelindung katup, dan estimasi payback&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S2].</p>
+<h4>Batas Cakupan</h4>
+<p>Rentang hasil tersebut berlaku untuk studi kasus dan kondisi pemodelan yang mendasarinya. Hasil tidak boleh dipindahkan begitu saja ke pipa dengan suhu, angin, material, atau konfigurasi berbeda.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 18.C bertumpu pada subbab sebelumnya (&quot;Pemodelan kondisi awal tanpa insulasi dan kerugian tahunan&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Integrasi jaket aluminium, pelindung katup, dan estimasi payback&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S2].</p>
+<h4>Keterkaitan</h4>
+<p>Opsi terpilih perlu dipadukan dengan jaket dan perlindungan komponen pada Subbab D. Nilai termal juga menjadi sasaran yang diperiksa melalui termografi pascapemasangan pada Subbab E.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok evaluasi opsi material mineral wool dan ketebalan 25–100 mm meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S2].</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap ketebalan terbesar selalu paling layak tanpa menguji ruang, biaya, dan akses pemeliharaan dapat menimbulkan desain yang sulit dipasang. Membandingkan persentase dari baseline berbeda juga membuat angka penghematan tampak lebih baik atau lebih buruk secara semu.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>D. Integrasi jaket aluminium, pelindung katup, dan estimasi payback</h3></summary>
+<details>
+<summary><h3>D. Integrasi jaket aluminium, pelindung katup, dan estimasi payback</h3></summary>
 
-  <p><strong>Brief:</strong> Menyatukan biaya material dan jasa (Rp 45.000.000) dengan hasil penghematan tahunan sehingga tercapai payback 1,4 bulan. [S1]</p>
+<p><strong>Brief:</strong> Perancangan terpadu harus mencakup bukan hanya bagian pipa lurus, melainkan juga katup, sambungan, dan detail terminasi. Keputusan investasi kemudian menghubungkan biaya terpasang dengan manfaat ekonomi yang dihitung secara transparan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 18.D mengenai integrasi jaket aluminium, pelindung katup, dan estimasi payback, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks studi kasus terpadu audit dan perancangan insulasi pabrik [S1].</p>
+<h4>Tujuan</h4>
+<p>Menggabungkan insulasi, pelapis luar, penanganan katup, serta evaluasi waktu pengembalian investasi. Data kasus menyebut jaket aluminium, pelindung katup, Rp 45.000.000 &amp; payback 1,4 bulan [S1], dengan acuan ASTM C680-23 [S1].</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada integrasi jaket aluminium, pelindung katup, dan estimasi payback [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Rencanakan jaket aluminium dengan overlap dan arah sambungan yang membantu mengurangi jalur masuk air.</li>
+<li>Gunakan pelindung katup yang dapat dibuka untuk inspeksi dan pekerjaan pemeliharaan.</li>
+<li>Catat biaya material dan jasa bersama asumsi penghematan yang mendasari estimasi payback.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Payback adalah waktu yang diperlukan agar penghematan kumulatif menyamai investasi awal. Biaya terpasang mencakup komponen material dan jasa sesuai lingkup kasus; penghematan tahunan harus didefinisikan konsisten, misalnya sebagai penghematan energi atau biaya energi.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 18.D disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk integrasi jaket aluminium, pelindung katup, dan estimasi payback.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Susun daftar kuantitas untuk pipa lurus, fitting, katup, pelapis, dan pekerjaan pemasangan. Hitung penghematan tahunan berdasarkan model yang telah disetujui, lalu bagi biaya awal dengan penghematan dalam satuan biaya per bulan untuk memperoleh payback. Pertahankan Rp 45.000.000 dan hasil payback 1,4 bulan sebagai angka kasus [S1]; verifikasi kembali keduanya jika harga energi, jam operasi, atau lingkup berubah.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Menyatukan biaya material dan jasa (Rp 45.000.000) dengan hasil penghematan tahunan sehingga tercapai payback 1,4 bulan. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam rapat investasi, sajikan biaya Rp 45.000.000, rancangan jaket aluminium dan pelindung katup, serta payback 1,4 bulan [S1]. Latihan: buat daftar data finansial yang harus diperiksa auditor sebelum menyampaikan estimasi tersebut sebagai proyeksi untuk fasilitas lain.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 18.D berfokus khusus pada integrasi jaket aluminium, pelindung katup, dan estimasi payback dan tidak mengulang rincian subbab berikutnya (&quot;Rencana inspeksi pasca-pemasangan dan pemantauan termografi berkala&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Payback sederhana tidak sama dengan analisis siklus hidup. Perhitungan ini belum otomatis mencakup nilai waktu uang, biaya pemeliharaan, downtime, atau perubahan harga energi.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 18.D bertumpu pada subbab sebelumnya (&quot;Evaluasi opsi material mineral wool dan ketebalan 25–100 mm&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Rencana inspeksi pasca-pemasangan dan pemantauan termografi berkala&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Detail konstruksi yang dipilih menentukan titik inspeksi pada Subbab E. Catatan biaya dan asumsi penghematan juga menjadi bagian dokumentasi audit, bukan sekadar angka pada proposal.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok integrasi jaket aluminium, pelindung katup, dan estimasi payback meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan katup saat menghitung lingkup, menyamakan biaya awal dengan biaya operasi, atau menyajikan payback tanpa dasar penghematan membuat keputusan sulit diaudit. Kesalahan pemasangan overlap juga dapat meniadakan manfaat jaket meski bahan insulasi sesuai.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>E. Rencana inspeksi pasca-pemasangan dan pemantauan termografi berkala</h3></summary>
+<details>
+<summary><h3>E. Rencana inspeksi pasca-pemasangan dan pemantauan termografi berkala</h3></summary>
 
-  <p><strong>Brief:</strong> Menetapkan titik pantau kritis untuk mencegah CUI, menjaga integritas overlap jaket, dan memverifikasi penghematan aktual. [S3]</p>
+<p><strong>Brief:</strong> Kinerja insulasi bergantung pada kondisi lapisan selama masa operasi, bukan hanya mutu pemasangan awal. Inspeksi terencana membantu menemukan kerusakan, indikasi masuknya air, dan penyimpangan suhu yang perlu ditindaklanjuti.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 18.E mengenai rencana inspeksi pasca-pemasangan dan pemantauan termografi berkala, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks studi kasus terpadu audit dan perancangan insulasi pabrik [S3].</p>
+<h4>Tujuan</h4>
+<p>Menetapkan pemantauan pascapemasangan untuk menjaga integritas jaket dan mendeteksi risiko korosi di bawah insulasi. Rencana inspeksi/CUI/termografi [S3] mengikuti prinsip pemeriksaan yang dirujuk ASTM C533 [S3].</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada rencana inspeksi pasca-pemasangan dan pemantauan termografi berkala [S3].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tandai lokasi rawan air, termasuk overlap, terminasi, penyangga, sambungan, dan area sekitar katup.</li>
+<li>Periksa deformasi, celah, korosi luar, serta kerusakan pelindung setelah pemasangan dan pada jadwal berkala.</li>
+<li>Gunakan termografi untuk membandingkan pola suhu, lalu konfirmasi anomali dengan pemeriksaan lapangan yang sesuai.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S3]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>CUI (corrosion under insulation) adalah korosi pada permukaan logam yang tersembunyi di bawah insulasi. Termografi merekam distribusi suhu permukaan; hasilnya menunjukkan anomali termal, tetapi tidak dengan sendirinya membuktikan penyebab atau kondisi logam di balik jaket.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 18.E disusun bertahap berdasarkan [S3] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk rencana inspeksi pasca-pemasangan dan pemantauan termografi berkala.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Buat daftar titik pantau dengan kode, foto acuan, kondisi jaket, serta tanggal inspeksi. Terapkan pemeriksaan visual pada overlap dan penetrasi, lalu lakukan survei termografi dengan mencatat kondisi operasi dan lingkungan. Bandingkan citra berkala pada kondisi yang sebanding. Jika ditemukan pola tidak lazim atau indikasi kelembapan, buka area secara terkendali untuk pemeriksaan lanjutan dan dokumentasikan perbaikan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S3]: Menetapkan titik pantau kritis untuk mencegah CUI, menjaga integritas overlap jaket, dan memverifikasi penghematan aktual. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada sambungan jaket di dekat katup, tim melihat perubahan pola termal dibandingkan citra awal. Buat urutan tindakan: verifikasi operasi, inspeksi overlap, dokumentasi, dan pemeriksaan lanjutan bila diperlukan. Jangan menyimpulkan CUI hanya dari satu citra termografi.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 18.E berfokus khusus pada rencana inspeksi pasca-pemasangan dan pemantauan termografi berkala dan tidak mengulang rincian subbab berikutnya (&quot;Ringkasan batas keilmuan dan arah pengembangan ke sistem lanjutan&quot;). Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S3].</p>
+<h4>Batas Cakupan</h4>
+<p>Frekuensi inspeksi harus menyesuaikan lingkungan, konsekuensi kegagalan, dan prosedur fasilitas. Termografi bukan pengganti pemeriksaan integritas yang dirancang untuk memastikan kondisi logam tersembunyi.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 18.E bertumpu pada subbab sebelumnya (&quot;Integrasi jaket aluminium, pelindung katup, dan estimasi payback&quot;) dan menjadi landasan langsung bagi subbab berikutnya (&quot;Ringkasan batas keilmuan dan arah pengembangan ke sistem lanjutan&quot;) dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S3].</p>
+<h4>Keterkaitan</h4>
+<p>Temuan inspeksi dapat memicu perbaikan jaket, pembukaan lokal, atau peninjauan ulang desain pada Subbab D. Tren termal juga membantu memverifikasi apakah penghematan aktual sejalan dengan sasaran Subbab C.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok rencana inspeksi pasca-pemasangan dan pemantauan termografi berkala meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S3].</p>
+<h4>Kesalahan umum</h4>
+<p>Merekam termogram tanpa mencatat beban proses dan suhu ambien merusak nilai perbandingannya. Menutup kembali area yang pernah basah tanpa memeriksa kondisi dan mengganti material yang terdampak berisiko menyembunyikan masalah berulang.</p>
 
-  </details>
+</details>
 
-  <details>
-  <summary><h3>F. Ringkasan batas keilmuan dan arah pengembangan ke sistem lanjutan</h3></summary>
+<details>
+<summary><h3>F. Ringkasan batas keilmuan dan arah pengembangan ke sistem lanjutan</h3></summary>
 
-  <p><strong>Brief:</strong> Mengarahkan pembaca yang ingin mendalami steam tracing sistem penuh atau pemodelan perpipaan CAD ke referensi lanjutan di luar seri ini. [S1]</p>
+<p><strong>Brief:</strong> Studi kasus memberi kerangka kerja untuk keputusan insulasi, tetapi tetap memiliki batas model dan lingkup. Pembaca perlu membedakan contoh perhitungan dari rekayasa terperinci yang menuntut data serta perangkat analisis tambahan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab 18.F mengenai ringkasan batas keilmuan dan arah pengembangan ke sistem lanjutan, pembaca mampu menerapkan prinsip yang diuraikan untuk mengevaluasi kinerja termal dan menentukan keputusan teknis yang terukur dalam konteks studi kasus terpadu audit dan perancangan insulasi pabrik [S1].</p>
+<h4>Tujuan</h4>
+<p>Menjelaskan batas keilmuan buku dan menunjukkan arah pendalaman bagi pembaca yang menangani sistem perpipaan lebih kompleks. Batas keilmuan buku [S1] dirujuk pada ASTM C680-23 [S1] sebagai konteks perhitungan termal.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti konsep dan parameter kunci pada ringkasan batas keilmuan dan arah pengembangan ke sistem lanjutan [S1].</li>
-    <li>Keterkaitan langsung terhadap kehilangan panas per meter, suhu permukaan, atau umur pakai sistem insulasi.</li>
-    <li>Langkah pemilihan spesifikasi praktis atau evaluasi kondisi lapangan yang dapat langsung diaudit.</li>
-  </ul>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kenali bahwa hasil studi kasus bergantung pada asumsi, mutu data, dan kondisi operasi yang dicatat.</li>
+<li>Bedakan pemilihan insulasi lokal dari analisis menyeluruh jaringan proses dan sistem pendukungnya.</li>
+<li>Untuk steam tracing sistem penuh atau pemodelan perpipaan CAD, gunakan referensi lanjutan di luar seri ini.</li>
+</ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi utama yang digunakan secara konsisten mengikuti konvensi SI dan acuan [S1]: laju rugi kalor per meter <em>q′</em> (W/m), fluks kalor <em>q″</em> (W/m²), konduktivitas termal <em>k</em> (W/(m·K)), koefisien perpindahan kalor permukaan <em>h<sub>o</sub></em> (W/(m²·K)), radius dalam/luar insulasi <em>r₁</em> dan <em>r₂</em> (m), ketebalan insulasi <em>t</em> (m), suhu fluida <em>T<sub>i</sub></em>, suhu permukaan <em>T<sub>s</sub></em>, serta suhu ambien <em>T<sub>a</sub></em> (°C).</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Batas keilmuan adalah cakupan persoalan yang dapat dijawab secara bertanggung jawab oleh metode dan data yang tersedia. Sistem penuh mencakup interaksi antarkomponen dan persyaratan operasi yang tidak selalu terwakili oleh model kehilangan panas satu ruas.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi pada subbab 18.F disusun bertahap berdasarkan [S1] agar setiap asumsi dan angka dapat diperiksa ulang:</p>
-  <ul>
-    <li>Identifikasi geometri (silinder pipa atau dinding datar), suhu operasi <em>T<sub>i</sub></em>, suhu lingkungan <em>T<sub>a</sub></em>, dan batas spesifikasi material untuk ringkasan batas keilmuan dan arah pengembangan ke sistem lanjutan.</li>
-    <li>Tentukan nilai <em>k</em> pada suhu rata-rata lapisan dan hitung hambatan termal konduksi serta konveksi-radiasi permukaan.</li>
-    <li>Lakukan perhitungan rugi kalor dan uji konvergensi suhu permukaan luar sebelum menarik kesimpulan teknis atau ekonomis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Sebelum memakai hasil, cocokkan kondisi proyek dengan asumsi studi: geometri, suhu, lingkungan, material, dan waktu operasi. Catat selisih yang dapat memengaruhi keputusan; bila selisih penting, lakukan pengukuran tambahan atau analisis yang sesuai. Untuk persoalan di luar cakupan, tetapkan kebutuhan data, kompetensi, perangkat, dan rujukan teknis sebelum pekerjaan desain dimulai.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan studi kasus terverifikasi [S1]: Mengarahkan pembaca yang ingin mendalami steam tracing sistem penuh atau pemodelan perpipaan CAD ke referensi lanjutan di luar seri ini. Selanjutnya, lakukan latihan analisis sensitivitas dengan mengubah satu parameter utama (misalnya ketebalan insulasi atau kecepatan angin luar ruang) dan hitung persentase perubahan laju rugi kalor terhadap kondisi acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Jika proyek berikutnya mencakup jaringan steam tracing yang saling terhubung, peserta diminta membuat daftar hal yang tidak tercakup oleh audit ruas DN100: konfigurasi sistem, kondisi operasi antarjalur, dan kebutuhan pemodelan. Susun juga rencana memperoleh referensi serta tinjauan tenaga ahli yang sesuai.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab 18.F berfokus khusus pada ringkasan batas keilmuan dan arah pengembangan ke sistem lanjutan dan tidak mengulang rincian Daftar Pustaka buku ini. Pembahasan tetap tunduk pada Batas Cakupan buku di awal berkas (tidak mencakup insulasi bangunan penuh, sistem steam tracing penuh, atau desain perpipaan detail) [S1].</p>
+<h4>Batas Cakupan</h4>
+<p>Buku ini tidak dimaksudkan sebagai perangkat lunak desain, sertifikasi, atau pengganti standar dan prosedur fasilitas. Contoh angka hanya berlaku dalam konteks data serta asumsi sumbernya.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Secara alur belajar, subbab 18.F bertumpu pada subbab sebelumnya (&quot;Rencana inspeksi pasca-pemasangan dan pemantauan termografi berkala&quot;) dan menjadi landasan langsung bagi Daftar Pustaka buku ini dalam struktur 18 bab buku Isolasi dan Pipa: Kehilangan Panas dan Insulasi [S1].</p>
+<h4>Keterkaitan</h4>
+<p>Bab ini menyatukan inventarisasi, baseline, evaluasi material, keputusan ekonomi, dan pemantauan. Siklus tersebut memberi fondasi untuk pekerjaan lebih lanjut, sekaligus membantu pembaca mengetahui kapan analisis perlu diperluas.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang kerap terjadi pada pokok ringkasan batas keilmuan dan arah pengembangan ke sistem lanjutan meliputi pemakaian nilai konduktivitas suhu ruang untuk pipa panas, pengabaian pengaruh emisivitas permukaan jaket, pencampuran satuan mm dengan m pada rumus logaritma silinder, serta penilaian kelayakan ekonomi tanpa memperhitungkan jam operasi aktual [S1].</p>
+<h4>Kesalahan umum</h4>
+<p>Menerapkan angka contoh ke jaringan lain tanpa validasi adalah kekeliruan cakupan. Demikian pula, menganggap pemodelan CAD otomatis menjawab persoalan termal atau menganggap satu persamaan menggantikan kajian sistem penuh akan memberi keyakinan yang tidak sebanding dengan bukti.</p>
 
-  </details>
+</details>
 
 </details>
 
