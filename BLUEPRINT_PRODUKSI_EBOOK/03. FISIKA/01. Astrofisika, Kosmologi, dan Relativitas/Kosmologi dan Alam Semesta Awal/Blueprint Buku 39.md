@@ -29,7 +29,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Komposisi fraksi densitas total dinyatakan dengan penjumlahan Ω_tot = Ω_r + Ω_b + Ω_c + Ω_ν + Ω_Λ + Ω_k = 1. Untuk model datar dasar (base-ΛCDM), Ω_k ditetapkan nol sehingga anggaran energi terbagi habis antara radiasi, materi, dan konstanta kosmologis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Menggunakan nilai Planck 2018 (Ω_b = 0,0493; Ω_c = 0,2645; Ω_ν = 0,0014; Ω_r = 9,22×10⁻⁵; Ω_Λ = 0,6847), hitung Ω_m total dan verifikasi bahwa selisih |1 − Ω_tot| berada di bawah 10⁻³.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan nilai Planck 2018 (Ω_b = 0,0493; Ω_c = 0,2645; Ω_ν = 0,0014; Ω_r = 9,22×10⁻⁵; Ω_Λ = 0,6847), total materi Ω_m = 0,0493 + 0,2645 + 0,0014 = 0,3152. Jumlah seluruh komponen Ω_tot = 0,3152 + 0,0000922 + 0,6847 = 0,999992, sehingga |1 − Ω_tot| ≈ 8×10⁻⁶ < 10⁻³ (konsisten model datar). <strong>Latihan:</strong> Apabila model hipotetis menetapkan Ω_c = 0,2400 sementara Ω_b = 0,0493, Ω_ν = 0,0014, dan Ω_r = 9,22×10⁻⁵ tetap, hitung nilai Ω_Λ yang diperlukan agar Ω_tot = 1 tepat.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada identifikasi komponen dan konvensi nama model. Pembahasan fisika partikel kandidat CDM tidak dibahas di sini dan dirujuk ke Buku 38.</p>
   <h4>Keterkaitan</h4>
@@ -55,7 +55,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur uji skala: bandingkan variasi relatif kerapatan massa δ(R) = (ρ_R − ρ̄)/ρ̄ dalam bola berjejari R. Model ΛCDM latar sah dipakai ketika rata-rata ⟨δ²(R)⟩^(1/2) ≪ 1 pada skala R ≳ 100 h⁻¹ Mpc.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah survei menghitung variasi jumlah galaksi dalam sel kubus 10 Mpc sebesar ±65%, sedangkan dalam sel 150 Mpc sebesar ±4%. Tentukan skala mana yang layak dimodelkan dengan metrik seragam latar.</p>
+  <p><strong>Contoh terhitung:</strong> Sebuah survei mengukur fluktuasi jumlah galaksi relatif ⟨δ²(R)⟩^(1/2) sebesar ±0,65 pada sel kubus 10 Mpc dan ±0,04 pada sel 150 Mpc. Karena syarat homogenitas latar memerlukan ⟨δ²⟩^(1/2) ≪ 1, hanya skala 150 Mpc yang layak dimodelkan dengan metrik seragam latar ΛCDM. <strong>Latihan:</strong> Jika sebuah survei baru mencatat ⟨δ²(R)⟩^(1/2) = 0,18 pada R = 40 Mpc dan 0,02 pada R = 200 Mpc, tentukan skala mana yang masih didominasi penggumpalan lokal dan hitung rasio penurunan amplitudo fluktuasinya.</p>
   <h4>Batas Cakupan</h4>
   <p>Mencakup verifikasi statistik skala besar secara konseptual; tidak membahas korelasi spasial tingkat lanjut atau statistika Bayesian (ranah Bidang 01 Matematika).</p>
   <h4>Keterkaitan</h4>
@@ -81,7 +81,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Diferensiasi r(t) terhadap waktu kosmik t menghasilkan v(t) = ȧ χ + a χ̇ = H(t) r + v_pek, dengan parameter Hubble H(t) ≡ ȧ/a. Pada jarak besar, suku ekspansi H(t) r mendominasi atas gerak pekuliar v_pek ~ 300 km/s.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Galaksi teramati pada z = 1,5. Hitung faktor skala saat cahaya dipancarkan, rasio kerapatan ruang fisis saat itu dibanding masa kini, dan tentukan apakah rasio energi foton mengecil dengan faktor (1+z) atau (1+z)².</p>
+  <p><strong>Contoh terhitung:</strong> Untuk galaksi pada z = 1,5, faktor skala saat emisi ialah a = 1/(1 + 1,5) = 0,40. Karena volume fisis mengembang sebagai a³, kerapatan materi saat itu ialah 1/a³ = (2,5)³ = 15,625 kali kerapatan masa kini, sedangkan energi tiap foton mengecil dengan faktor (1 + z) = 2,5. <strong>Latihan:</strong> Sebuah kuasar teramati pada z = 3,0. Hitung faktor skala a saat cahaya dipancarkan, rasio kerapatan ruang fisis saat itu terhadap masa kini, serta faktor penurunan energi per foton akibat redshift.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan metrik FLRW dari tensor Riemann atau geodesik relativistik (dipelajari di Buku 53).</p>
   <h4>Keterkaitan</h4>
@@ -107,7 +107,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan usia EdS terhadap usia kluster globular (12–13 Gyr). Untuk H_0 = 70 km s⁻¹ Mpc⁻¹ (t_H = 13,97 Gyr), model EdS memberi t_0 = 9,31 Gyr, terlalu muda lebih dari 3 miliar tahun dibanding bintang tertua.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung usia t_0 model EdS apabila H_0 = 67,36 km s⁻¹ Mpc⁻¹ dan bandingkan dengan usia Planck 2018 ΛCDM sebesar 13,80 Gyr. Jelaskan peran fisik Ω_Λ > 0 dalam memperpanjang usia semesta.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan H_0 = 67,36 km s⁻¹ Mpc⁻¹ (t_H = 14,516 Gyr), model Einstein–de Sitter (Ω_m = 1, Ω_Λ = 0) memberi usia t_0 = (2/3)×14,516 = 9,68 Gyr. Nilai ini lebih muda ~4,12 Gyr dibanding usia Planck 2018 ΛCDM (13,80 Gyr) dan ~3 Gyr lebih muda dari kluster globular tertua. <strong>Latihan:</strong> Hitung usia t_0 model Einstein–de Sitter jika digunakan nilai H_0 lokal SH0ES (73,17 km s⁻¹ Mpc⁻¹; t_H = 13,36 Gyr), lalu nyatakan selisihnya terhadap batas usia bintang tertua ~12,5 Gyr.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada kronologi parameter kosmologis; detail instrumen teleskop dan fotometri supernova dibahas di Bab 10.</p>
   <h4>Keterkaitan</h4>
@@ -133,7 +133,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan matriks alokasi topik: setiap kali membutuhkan rincian fisika dekopling CMB, rujuk Buku 35; untuk kalibrasi Cepheid/TRGB, rujuk Buku 40; untuk derivasi persamaan medan G_μν = 8πG T_μν / c⁴, rujuk Buku 53.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Kategorikan empat pertanyaan berikut ke buku yang tepat: (1) menghitung z_acc dari Ω_m dan Ω_Λ, (2) menurunkan rasio deuterium primodial, (3) membangun kalibrasi paralaks Cepheid, (4) menurunkan tensor energi-momentum fluida ideal.</p>
+  <p><strong>Contoh terhitung:</strong> Pemetaan cepat tiga pertanyaan: (1) menghitung z_acc dari Ω_m dan Ω_Λ → Buku 39 (Bab 5.B); (2) menurunkan kelimpahan deuterium primordial (D/H)_p → Buku 37; (3) mengkalibrasi relasi periode–luminositas Cepheid → Buku 40. <strong>Latihan:</strong> Kategorikan pertanyaan berikut ke buku yang tepat: (a) menurunkan persamaan medan Einstein G_μν = 8πG T_μν/c⁴, (b) menguji apakah S_8 DES Y6 selaras dengan Planck 2018, (c) menghitung penampang lintang deteksi langsung WIMP.</p>
   <h4>Batas Cakupan</h4>
   <p>Mencegah duplikasi materi di seluruh rumpun Kosmologi dan Alam Semesta Awal.</p>
   <h4>Keterkaitan</h4>
@@ -164,7 +164,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk bola homogen bermassa M = (4/3)πρR³, energi total per satuan massa E = ½Ṙ² − GM/R = −½kc². Subtitusi R = aχ dan membagi dengan ½a²χ² menghasilkan persamaan Friedmann tanpa suku Λ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila kerapatan massa saat ini ρ_0 = 2,69×10⁻²⁷ kg m⁻³ dan k = 0, hitung kontribusi (8πG/3)ρ_0 dalam s⁻² serta bandingkan terhadap H_0² = (2,183×10⁻¹⁸ s⁻¹)².</p>
+  <p><strong>Contoh terhitung:</strong> Untuk ρ_m,0 = 2,69×10⁻²⁷ kg m⁻³ dan G = 6,6743×10⁻¹¹ m³ kg⁻¹ s⁻², suku materi memberi (8πG/3)ρ_m,0 = 1,50×10⁻³⁶ s⁻². Dibandingkan dengan H_0² = (2,183×10⁻¹⁸ s⁻¹)² = 4,77×10⁻³⁶ s⁻², selisihnya ~3,26×10⁻³⁶ s⁻² (68,5%) tepat diisi oleh suku energi vakum Λc²/3. <strong>Latihan:</strong> Jika sebuah model hipotetis memiliki Ω_m = 0,30 dan H_0 = 70 km s⁻¹ Mpc⁻¹ (H_0 = 2,268×10⁻¹⁸ s⁻¹), hitung nilai numerik suku Λc²/3 (dalam s⁻²) yang dibutuhkan agar semesta tetap datar (k = 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan ini dari metrik FLRW dan persamaan medan Einstein (cakupan Buku 53).</p>
   <h4>Keterkaitan</h4>
@@ -190,7 +190,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah evaluasi tanda ä: substitusi p = wρc² ke persamaan kedua sehingga ä/a = −(4πG/3)ρ(1 + 3w). Ekspansi dipercepat jika dan hanya jika 1 + 3w < 0, yakni w < −1/3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung tanda dan nilai relatif ä/(a H_0²) masa kini untuk campuran datar Ω_m = 0,315 (w = 0) dan Ω_Λ = 0,685 (w = −1), lalu bandingkan terhadap parameter deselerasi q_0 = −ä a/ȧ².</p>
+  <p><strong>Contoh terhitung:</strong> Untuk campuran datar Ω_m = 0,315 (w = 0) dan Ω_Λ = 0,685 (w = −1), percepatan ternormalisasi ialah ä/(a H_0²) = −½Ω_m + Ω_Λ = −0,1575 + 0,685 = +0,5275 > 0. Karena bertanda positif, ekspansi semesta hari ini mengalami percepatan dengan q_0 = −0,5275. <strong>Latihan:</strong> Hitung nilai ä/(a H_0²) pada saat z = 1 ketika Ω_m(1) = 0,786 dan Ω_Λ(1) = 0,214. Tentukan apakah ekspansi semesta pada z = 1 sedang melambat atau dipercepat.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan teoretis medan skalar quintessence yang menghasilkan w ≠ −1 dibatasi hingga pengantar fenomenologis di Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -216,7 +216,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dari d(ρc²a³) = −p d(a³), bagi dengan c²a³ dt untuk memperoleh ρ̇ + 3H(ρ + p/c²) = 0. Untuk w konstan, pisahkan variabel dρ/ρ = −3(1+w) da/a dan integrasikan dari a_0 = 1 ke a.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Tentukan eksponen hukum pangkat ρ(a) untuk (a) debu dingin (w = 0), (b) foton (w = 1/3), (c) konstanta kosmologis (w = −1), dan (d) energi fantom hipotetis (w = −1,5).</p>
+  <p><strong>Contoh terhitung:</strong> Dari ρ(a) = ρ_0 a^(−3(1+w)): debu dingin (w = 0) memberi a⁻³; foton (w = 1/3) memberi a⁻⁴; konstanta kosmologis (w = −1) memberi a⁰ (konstan). Pada a = 0,5 (z = 1), kerapatan materi naik 8×, radiasi naik 16×, sedangkan Λ tetap 1×. <strong>Latihan:</strong> Hitung faktor perubahan kerapatan energi ρ(a)/ρ_0 pada a = 0,5 dan a = 2,0 untuk fluida energi fantom hipotetis dengan w = −1,5.</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi komponen fluida tidak saling bertukar energi (non-interacting). Skenario interaksi materi gelap–energi gelap berada di luar model dasar.</p>
   <h4>Keterkaitan</h4>
@@ -242,7 +242,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur klasifikasi: bandingkan laju penurunan ρ_i ∝ a^(−3(1+w_i)). Komponen dengan w lebih kecil (lebih negatif) akan selalu mendominasi pada skala faktor a yang semakin besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila pada z = 0 rasio Ω_Λ/Ω_m = 2,17, hitung nilai w_eff hari ini dengan mengabaikan radiasi (w_r = 1/3) karena Ω_r ≪ 10⁻³.</p>
+  <p><strong>Contoh terhitung:</strong> Pada z = 0 dengan Ω_Λ/Ω_m = 2,17 (Ω_m = 0,315; Ω_Λ = 0,685; radiasi diabaikan), persamaan keadaan efektif campuran ialah w_eff = (w_m Ω_m + w_Λ Ω_Λ)/(Ω_m + Ω_Λ) = (0 − 0,685)/1,000 = −0,685. Karena −0,685 < −1/3, ekspansi total saat ini dipercepat. <strong>Latihan:</strong> Evaluasi nilai w_eff pada z = 1 (dengan ρ_m(1)/ρ_m,0 = 8 dan ρ_Λ konstan sehingga Ω_m(1) = 0,786 dan Ω_Λ(1) = 0,214), lalu bandingkan dengan ambang percepatan w = −1/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas turunan kuantum pelanggaran dominant energy condition (w < −1) secara mendalam; implikasi kosmologisnya diulas di Bab 18.</p>
   <h4>Keterkaitan</h4>
@@ -268,7 +268,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Substitusi ρ_i(z) = ρ_{i,0}(1+z)^{3(1+w_i)} dan definisi Ω_i ≡ ρ_{i,0}/ρ_c ke persamaan Friedmann pertama, lalu bagi kedua ruas dengan H_0² = 8πGρ_c/3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Evaluasi E(z) pada z = 0,5, z = 1,0, dan z = 2,0 untuk model Planck 2018 datar (Ω_m = 0,3152; Ω_Λ = 0,6847; Ω_r = 9,22×10⁻⁵). Hitung H(z) dalam km s⁻¹ Mpc⁻¹.</p>
+  <p><strong>Contoh terhitung:</strong> Menggunakan model Planck datar (Ω_m = 0,3152; Ω_Λ = 0,6847; Ω_r = 9,22×10⁻⁵) pada z = 1,0: E(1) = √[9,22×10⁻⁵×16 + 0,3152×8 + 0,6847] = √3,2078 = 1,791. Dengan H_0 = 67,36, diperoleh H(z = 1) = 120,6 km s⁻¹ Mpc⁻¹. <strong>Latihan:</strong> Hitung nilai E(z) dan H(z) (dalam km s⁻¹ Mpc⁻¹) pada z = 0,5 dan z = 2,0 menggunakan parameter model Planck datar yang sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada perumusan numerik persamaan latar; studi stabilitas perturbasi linier δ(z) berada di Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -299,7 +299,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Konversi satuan: ubah H_0 (km s⁻¹ Mpc⁻¹) menjadi s⁻¹ dengan faktor 10³ m/km dibagi 3,0857×10²² m/Mpc. Hitung 3H_0²/(8πG). Bagi dengan massa proton m_p = 1,6726×10⁻²⁷ kg untuk densitas bilangan ekuivalen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk H_0 = 67,36 km s⁻¹ Mpc⁻¹ (h = 0,6736), hitung ρ_c = 8,523×10⁻²⁷ kg m⁻³. Verifikasi bahwa angka ini setara dengan sekitar 5,1 massa proton per meter kubik.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk H_0 = 67,36 km s⁻¹ Mpc⁻¹ (H_0 = 2,1830×10⁻¹⁸ s⁻¹), ρ_c = 3H_0²/(8πG) = 8,523×10⁻²⁷ kg m⁻³. Dibagi massa proton m_p = 1,6726×10⁻²⁷ kg, ini setara dengan 5,10 atom hidrogen per meter kubik. <strong>Latihan:</strong> Hitung ρ_c (dalam kg m⁻³ dan jumlah massa proton per m³) apabila digunakan nilai H_0 = 73,17 km s⁻¹ Mpc⁻¹, lalu nyatakan selisih persentasenya terhadap ρ_c Planck 2018.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada nilai latar rata-rata; variasi densitas lokal bintang, galaksi, dan gugus tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
@@ -325,7 +325,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung u_γ/c² = 4,64×10⁻³¹ kg m⁻³. Kalikan dengan faktor (1 + 0,2271 × N_eff) untuk memperoleh ρ_r pada zaman radiasi dini ketika neutrino masih ultrarelativistik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Dengan N_eff = 3,044 dan h = 0,6736, verifikasi bahwa Ω_γ h² ≈ 2,47×10⁻⁵ dan Ω_r ≈ 9,22×10⁻⁵, sehingga radiasi hari ini kurang dari 0,01% anggaran energi.</p>
+  <p><strong>Contoh terhitung:</strong> Dari T_0 = 2,72548 K, u_γ = a_B T_0⁴ = 4,175×10⁻¹⁴ J m⁻³, sehingga Ω_γ h² = 2,47×10⁻⁵. Dengan N_eff = 3,044, faktor neutrino memberi 1 + 0,2271×3,044 = 1,691, sehingga Ω_r h² = 4,18×10⁻⁵ dan untuk h = 0,6736 diperoleh Ω_r = 9,22×10⁻⁵ (<0,01% total energi). <strong>Latihan:</strong> Hitung perubahan persentase Ω_r apabila secara hipotetis terdapat satu spesies neutrino steril tambahan sehingga N_eff naik dari 3,044 menjadi 4,044.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sejarah rekombinasi atau distorsi spektrum CMB (cakupan Buku 35).</p>
   <h4>Keterkaitan</h4>
@@ -351,7 +351,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Konversi ω_b ke Ω_b dilakukan dengan membagi terhadap h². Contoh: 0,02237 / (0,6736)² = 0,04930 (~4,93% dari total energi semesta).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Apabila fraksi massa bintang terhadap total barion hanya ~7%, hitung fraksi Ω_bintang relatif terhadap kerapatan kritis ρ_c semesta.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan ω_b = 0,02237 dan h = 0,6736 (h² = 0,4537), fraksi barion total ialah Ω_b = 0,02237/0,4537 = 0,04930 (4,93%). Jika hanya ~7% barion terikat di bintang, maka fraksi massa bintang terhadap ρ_c hanya Ω_bintang ≈ 0,07×0,0493 = 0,00345 (~0,35%). <strong>Latihan:</strong> Apabila pengamatan baru menggeser ω_b menjadi 0,02250 pada h = 0,6800, hitung nilai Ω_b yang bersangkutan dalam persen.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan jaringan reaksi nuklir deuterium/helium pada menit pertama (ranah Buku 37).</p>
   <h4>Keterkaitan</h4>
@@ -377,7 +377,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan rumus f_b ≡ Ω_b/Ω_m untuk menghitung fraksi barion kosmik. Pada gugus galaksi masif, fraksi massa gas + bintang terhadap massa total mendekati f_b universal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dari ω_b = 0,02237 dan ω_c = 0,1200, hitung rasio f_b = ω_b / (ω_b + ω_c) = 0,1571. Bandingkan dengan perkiraan apabila massa neutrino Σm_ν = 0,06 eV ikut disertakan.</p>
+  <p><strong>Contoh terhitung:</strong> Dari ω_b = 0,02237 dan ω_c = 0,1200, fraksi barion kosmik (tanpa neutrino) ialah f_b = 0,02237/(0,02237 + 0,1200) = 0,1571 (15,71%). Bila massa neutrino minimal ω_ν = 0,00064 ikut ditambahkan, f_b sedikit turun menjadi 0,02237/0,14301 = 0,1564. <strong>Latihan:</strong> Hitung rasio Ω_c/Ω_b menggunakan nilai Planck 2018 dan taksir massa materi gelap dalam gugus galaksi bila massa barionnya terukur 1,5×10¹⁴ M_⊙.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas deteksi langsung WIMP, aksion, atau lubang hitam primordial (dibahas khusus di Buku 38).</p>
   <h4>Keterkaitan</h4>
@@ -403,7 +403,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi Ω_ν h² = 0,06 / 93,14 = 6,44×10⁻⁴. Bagi dengan h² = (0,6736)² menghasilkan Ω_ν = 0,00142. Kemudian hitung Ω_Λ = 1 − (Ω_b + Ω_c + Ω_ν + Ω_r).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Jika batas atas kosmologi Σm_ν naik ke 0,12 eV (Planck+BAO), hitung nilai baru Ω_ν dan persentase pergeseran terhadap Ω_m = 0,3152.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk Σm_ν = 0,06 eV, Ω_ν h² = 0,06/93,14 = 6,44×10⁻⁴. Dibagi h² = (0,6736)² = 0,4537 menghasilkan Ω_ν = 0,00142. Maka Ω_Λ = 1 − (0,0493 + 0,2645 + 0,00142 + 0,00009) = 0,6847 (68,47%). <strong>Latihan:</strong> Apabila batas atas kosmologi Σm_ν naik ke 0,12 eV (Planck+BAO), hitung nilai baru Ω_ν dan persentase kenaikannya terhadap Ω_m = 0,3152 (dengan ω_b dan ω_c tetap).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada neraca kerapatan makroskopik; masalah nilai teoretis QFT energi vakum ditangani di Bab 17.</p>
   <h4>Keterkaitan</h4>
@@ -421,15 +421,15 @@
   <ul>
     <li>Kesetaraan materi–radiasi pada z_eq ≈ 3418</li>
     <li>Kesetaraan materi–Λ pada z_mΛ ≈ 0,295</li>
-    <li>Perbandingan z_mΛ ≈ 0,295 dengan transisi akselerasi z_acc ≈ 0,632</li>
+    <li>Rujukan ke transisi kinematik percepatan z_acc yang dihitung khusus di Bab 5.B</li>
     <li>Implikasi waktu pertumbuhan perturbasi gravitasi selama era materi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>z_eq didefinisikan saat Ω_r(1+z_eq)⁴ = Ω_m(1+z_eq)³. z_mΛ didefinisikan saat Ω_m(1+z_mΛ)³ = Ω_Λ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selesaikan persamaan aljabar z_eq = (Ω_m/Ω_r) − 1 dan z_mΛ = (Ω_Λ/Ω_m)^(1/3) − 1. Bandingkan dengan rumus akselerasi z_acc = (2Ω_Λ/Ω_m)^(1/3) − 1.</p>
+  <p>Selesaikan persamaan aljabar z_eq = (Ω_m/Ω_r) − 1 dan z_mΛ = (Ω_Λ/Ω_m)^(1/3) − 1. Penentuan redshift transisi akselerasi kinematik (q = 0) ditangani terpisah pada Bab 5.B.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan Ω_m = 0,3152, Ω_r = 9,219×10⁻⁵, dan Ω_Λ = 0,6847, hitung ketiga redshift transisi dan urutkan dari masa paling lampau ke masa kini.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan Ω_m = 0,3152, Ω_r = 9,219×10⁻⁵, dan Ω_Λ = 0,6847, kesetaraan materi–radiasi terjadi di z_eq = (0,3152/9,219×10⁻⁵) − 1 ≈ 3418, sedangkan kesetaraan materi–Λ terjadi di z_mΛ = (0,6847/0,3152)^(1/3) − 1 ≈ 0,295. <strong>Latihan:</strong> Hitung ulang z_eq dan z_mΛ apabila Ω_m = 0,295 dan Ω_Λ = 0,705 (menggunakan nilai Ω_r = 9,219×10⁻⁵ yang sama).</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan menggunakan asumsi radiasi tetap mencakup neutrino tak bermassa sebagai aproksimasi latar orde pertama.</p>
   <h4>Keterkaitan</h4>
@@ -460,7 +460,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur diagnostik kualitatif: menaikkan ω_b memperdalam sumur kompresi sehingga puncak akustik ganjil menguat dibanding puncak genap; menaikkan ω_c memundurkan z_eq sehingga tinggi seluruh puncak pertama hingga ketiga turun merata.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung persentase ketidakpastian relatif masing-masing parameter ω_b dan ω_c pada Planck 2018, lalu jelaskan parameter mana yang dibatasi paling ketat.</p>
+  <p><strong>Contoh terhitung:</strong> Dari Planck 2018: ketidakpastian relatif ω_b = 0,00015/0,02237 = 0,67%, sedangkan ketidakpastian relatif ω_c = 0,0012/0,1200 = 1,00%. Artinya kerapatan fisik barion dibatasi lebih ketat sekitar 1,5 kali lipat dibanding materi gelap dingin. <strong>Latihan:</strong> Hitung ketidakpastian relatif gabungan bagi ω_m = ω_b + ω_c (asumsikan tidak berkorelasi sebagai taksiran kasar) dan nyatakan hasilnya dalam persen.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan fungsi transfer Boltzmann atau persamaan Einstein–Boltzmann (dirujuk ke Buku 35).</p>
   <h4>Keterkaitan</h4>
@@ -486,7 +486,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung θ_* dalam radian: 144,4 / 13869 ≈ 0,01041 rad, kemudian kalikan 100 untuk memperoleh 1,041.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Apabila jarak D_M(z_*) bertambah 1% sedangkan r_* tetap, hitung perubahan 100θ_* dan apakah selisihnya signifikan dibanding ketidakpastian 0,00030.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan radius horizon bunyi r_* ≈ 144,4 Mpc dan jarak komoving transversal D_M(z_*) ≈ 13.869 Mpc, sudut akustik CMB ialah θ_* = 144,4/13.869 = 0,010412 rad (0,597°), sehingga 100θ_* = 1,0412 (sangat dekat dengan nilai Planck 1,04109 ± 0,00030). <strong>Latihan:</strong> Apabila jarak D_M(z_*) bertambah 1% sementara r_* tetap, hitung nilai baru 100θ_* dan tentukan berapa σ pergeseran itu dibanding galat 0,00030.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas peran geometris θ_*; detail termodinamika rekombinasi hidrogen berada di Buku 35.</p>
   <h4>Keterkaitan</h4>
@@ -512,7 +512,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung faktor transmisi daya suhu: e^(−2τ). Untuk τ = 0,0544, daya spektrum suhu pada skala kecil teredam ~10,3%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika nilai τ digandakan menjadi 0,1088 tanpa mengubah amplitudo teramati A_s e^(−2τ), hitung berapa persen kenaikan nilai A_s yang diperlukan.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk τ = 0,0544, faktor redaman daya spektrum suhu skala kecil ialah e^(−2τ) = e^(−0,1088) = 0,8969, berarti daya teredam 10,31%. Jika τ digandakan menjadi 0,1088 sambil menjaga produk A_s e^(−2τ) tetap, maka A_s harus naik sebesar e^(+0,1088) − 1 ≈ +11,5%. <strong>Latihan:</strong> Hitung persentase perubahan A_s yang diperlukan apabila τ turun dari 0,0544 menjadi 0,0471 (turun 1σ) pada amplitudo teramati A_s e^(−2τ) tetap.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas astrofisika kuasar atau galaksi pengionisasi pada z ~ 6–10 secara rinci.</p>
   <h4>Keterkaitan</h4>
@@ -538,7 +538,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Konversi balik dilakukan lewat A_s = 10⁻¹⁰ × exp(ln(10¹⁰ A_s)). Untuk nilai 3,044, diperoleh A_s ≈ 2,099×10⁻⁹.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung nilai √A_s untuk mengonfirmasi orde magnitudo ~4,58×10⁻⁵ serta kaitkan dengan amplitudo anisotropi suhu CMB terukur ΔT/T ~ 10⁻⁵.</p>
+  <p><strong>Contoh terhitung:</strong> Dari ln(10¹⁰ A_s) = 3,044, diperoleh A_s = 10⁻¹⁰ × e^(3,044) = 2,099×10⁻⁹. Akar kuadratnya √A_s = 4,58×10⁻⁵ seorde dengan amplitudo anisotropi suhu CMB ΔT/T ~ 10⁻⁵ setelah memperhitungkan efek Sachs–Wolfe. <strong>Latihan:</strong> Hitung nilai A_s untuk batas ±1σ Planck 2018 (ln(10¹⁰ A_s) = 3,030 dan 3,058) dan nyatakan ketidakpastian relatifnya dalam persen.</p>
   <h4>Batas Cakupan</h4>
   <p>Mekanisme inflasi kuantum yang melahirkan nilai A_s diserahkan kepada Buku 36.</p>
   <h4>Keterkaitan</h4>
@@ -564,7 +564,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung rasio daya primordial antara dua skala k_1 dan k_2: P_R(k_2)/P_R(k_1) = (k_2/k_1)^(n_s−1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bandingkan amplitudo daya primordial pada skala 1000 Mpc (k = 0,0063 Mpc⁻¹) terhadap skala 1 Mpc (k = 6,3 Mpc⁻¹) dengan n_s = 0,9649.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan n_s = 0,9649 (n_s − 1 = −0,0351), rasio daya primordial antara skala 1 Mpc (k_2 = 6,3 Mpc⁻¹) dan skala 1000 Mpc (k_1 = 0,0063 Mpc⁻¹) ialah P_R(k_2)/P_R(k_1) = (1000)^(−0,0351) = 0,785, artinya daya pada skala kecil ~21,5% lebih lemah. <strong>Latihan:</strong> Hitung rasio P_R(k_2)/P_R(k_1) bila k_2/k_1 = 100 dan bandingkan hasilnya terhadap model skala-invarian murni (n_s = 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memilih satu model potensial inflasi tertentu dari ratusan model yang bersaing (cakupan Buku 36).</p>
   <h4>Keterkaitan</h4>
@@ -595,7 +595,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk nilai H_0 apapun, hitung t_H (Gyr) = 977,78 / H_0. Evaluasi mengapa rasio t_0/t_H ≈ 0,95 mendekati satu pada model ΛCDM datar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung selisih nilai t_H bila menggunakan H_0 Planck (67,36) versus H_0 SH0ES (73,17 km s⁻¹ Mpc⁻¹). Nilai mana yang memberi waktu kosmik lebih pendek?</p>
+  <p><strong>Contoh terhitung:</strong> Menggunakan t_H = 977,78/H_0 Gyr: nilai Planck (67,36) memberi t_H = 14,516 Gyr, sedangkan nilai SH0ES (73,17) memberi t_H = 13,363 Gyr. Selisihnya ialah 1,153 Gyr (~7,9% lebih pendek pada H_0 lokal). <strong>Latihan:</strong> Hitung waktu Hubble t_H (dalam Gyr) untuk nilai H_0 = 68,52 km s⁻¹ Mpc⁻¹ dan bandingkan dengan usia Planck 2018 t_0 = 13,80 Gyr.</p>
   <h4>Batas Cakupan</h4>
   <p>Ketegangan statistik antara kedua nilai H_0 dikaji mendalam pada Bab 14.</p>
   <h4>Keterkaitan</h4>
@@ -621,7 +621,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tetapkan q(z) = ½Ω_m(z) − Ω_Λ(z) = 0 (abaikan Ω_r). Ini menghasilkan (1+z_acc)³ = 2Ω_Λ/Ω_m.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji konsistensi nilai q_0 = 0,5(0,3152) − 0,6847 = −0,5271 dan hitung z_acc untuk Ω_m = 0,30 dan Ω_Λ = 0,70 sebagai pembanding.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan Ω_m = 0,3152 dan Ω_Λ = 0,6847 (Ω_r diabaikan), q_0 = 0,5(0,3152) − 0,6847 = −0,5271. Transisi dari melambat ke dipercepat (q = 0) terjadi di z_acc = (2×0,6847/0,3152)^(1/3) − 1 = (4,3445)^(1/3) − 1 = 0,632. <strong>Latihan:</strong> Hitung nilai q_0 dan z_acc untuk model acuan bulat Ω_m = 0,30 dan Ω_Λ = 0,70, lalu bandingkan pergeserannya terhadap nilai Planck 2018.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rekonstruksi model-bebas kosmografi orde tinggi (snap, crackle).</p>
   <h4>Keterkaitan</h4>
@@ -647,7 +647,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk kasus datar Ω_m + Ω_Λ = 1 (Ω_r diabaikan), solusi analitik: t_0 = (2 / (3 H_0 √Ω_Λ)) arcsinh(√(Ω_Λ/Ω_m)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Evaluasi rumus analitik arcsinh untuk H_0 = 67,36 km s⁻¹ Mpc⁻¹, Ω_m = 0,3152, Ω_Λ = 0,6847 dan bandingkan dengan hasil integrasi numerik 13,797 Gyr.</p>
+  <p><strong>Contoh terhitung:</strong> Menggunakan rumus analitik datar t_0 = [2/(3 H_0 √Ω_Λ)] arcsinh(√(Ω_Λ/Ω_m)) dengan t_H = 14,516 Gyr, Ω_m = 0,3152, dan Ω_Λ = 0,6847: √(Ω_Λ/Ω_m) = 1,4739; arcsinh(1,4739) = 1,1805; faktor depan 2×14,516/(3×0,8275) = 11,695 Gyr, sehingga t_0 = 13,806 Gyr (cocok dengan integrasi penuh 13,797 Gyr yang menyertakan radiasi). <strong>Latihan:</strong> Hitung usia analitik t_0 untuk model datar Ω_m = 0,30, Ω_Λ = 0,70, dan H_0 = 70,0 km s⁻¹ Mpc⁻¹.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas usia bintang atau nukleokosmokronologi unsur radioaktif secara terpisah.</p>
   <h4>Keterkaitan</h4>
@@ -673,7 +673,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung S_8 langsung dari tabel parameter dengan S_8 = σ_8 (Ω_m/0,3)^0,5. Periksa sensitivitas relatif ΔS_8/S_8 ≈ Δσ_8/σ_8 + ½ΔΩ_m/Ω_m.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Verifikasi bahwa σ_8 = 0,8111 dan Ω_m = 0,3152 menghasilkan S_8 = 0,8314. Bandingkan dengan S_8 apabila Ω_m turun menjadi 0,285 pada σ_8 tetap.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk σ_8 = 0,8111 dan Ω_m = 0,3152, S_8 = 0,8111 × √(0,3152/0,30) = 0,8111 × 1,0250 = 0,8314 (selaras dengan nilai tabel Planck 0,832 ± 0,013). Jika Ω_m turun ke 0,285 pada σ_8 tetap, S_8 turun menjadi 0,7906. <strong>Latihan:</strong> Sebuah survei lensa lemah mencatat σ_8 = 0,75 dan Ω_m = 0,33. Hitung nilai S_8 survei tersebut dan bandingkan terhadap acuan Planck 0,832.</p>
   <h4>Batas Cakupan</h4>
   <p>Pengukuran observasional σ_8 dan ketegangan S_8 terhadap lensa lemah dikaji rinci di Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -699,7 +699,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk redshift sangat kecil (z ≪ 1), gunakan deret t_L(z) ≈ t_H [z − (1 + q_0/2) z²]. Pada z besar, lakukan integrasi numerik Simpson atau kuadratur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung aproksimasi orde pertama dan orde kedua waktu balik untuk galaksi pada z = 0,10 dengan t_H = 14,52 Gyr dan q_0 = −0,527.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk z = 0,10, t_H = 14,516 Gyr, dan q_0 = −0,527: aproksimasi orde pertama memberi t_L ≈ 14,516×0,10 = 1,452 Gyr; orde kedua memberi t_L ≈ 14,516×[0,10 − (1 − 0,2635)×0,01] = 1,345 Gyr (koreksi 0,107 Gyr). <strong>Latihan:</strong> Ulangi perhitungan aproksimasi orde pertama dan orde kedua waktu balik untuk galaksi dekat pada z = 0,05 dengan parameter yang sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Pengamatan galaksi spesifik pada z > 10 tidak dibahas secara astrofisika evolusi bintang.</p>
   <h4>Keterkaitan</h4>
@@ -730,7 +730,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Substitusi fungsi E(z) ke integral D_C. Bila Ω_k > 0, gunakan D_M = (R_H/√Ω_k) sinh(√Ω_k D_C/R_H).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Evaluasi D_C(z = 0,51) untuk model Planck datar (hasil ~1,986 Gpc) yang dipakai pada pengamatan sudut BAO Bab 9.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan R_H = c/H_0 = 4,451 Gpc dan integral numerik ∫_0^{0,51} dz/E(z) = 0,4462 (model Planck datar), jarak komoving ke z = 0,51 ialah D_C = 4,451×0,4462 = 1,986 Gpc. Karena Ω_k = 0, maka D_M(0,51) = D_C(0,51) = 1,986 Gpc. <strong>Latihan:</strong> Dengan integral ∫_0^{1,0} dz/E(z) = 0,7645, hitung jarak komoving D_C(z = 1,0) dalam Gpc dan bandingkan terhadap jarak tempuh cahaya Euclidean naif c×t_L(1) ≈ 2,42 Gpc.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mencakup aspek integrasi matematis jarak; metode kalibrasi lilin/penggaris fisik berada di Buku 40.</p>
   <h4>Keterkaitan</h4>
@@ -756,7 +756,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung D_M(z) lalu bagi dengan (1+z). Untuk mencari puncak D_A(z), selesaikan turunan d[D_M/(1+z)]/dz = 0 secara numerik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung ukuran sudut 100 kpc pada z = 1 dan bandingkan terhadap ukuran sudutnya pada z = 3 dengan model datar Ω_m = 0,3152.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk struktur berukuran fisis l = 100 kpc pada z = 1 (D_M = 3,403 Gpc), D_A(1) = 3,403/2 = 1,702 Gpc, sehingga sudut θ = 0,0001/1,702 = 5,88×10⁻⁵ rad = 12,1 detik busur. Pada z = 3 (D_M ≈ 6,46 Gpc), D_A(3) = 1,615 Gpc sehingga sudutnya 12,8 detik busur (lebih besar meski lebih jauh!). <strong>Latihan:</strong> Hitung ukuran sudut (dalam detik busur) dari galaksi berdiameter 30 kpc pada z = 1,0 dan z = 3,0 menggunakan nilai D_A yang sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan lensa gravitasi kuat yang mendistorsi ukuran sudut dibahas terpisah pada referensi relativistik.</p>
   <h4>Keterkaitan</h4>
@@ -782,7 +782,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Konversi D_L dalam Mpc ke modulus jarak lewat μ(z) = 5 log₁₀(D_L [Mpc]) + 25. Bandingkan selisih Δμ terhadap model tanpa energi gelap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila D_M(z = 1) = 3,403 Gpc, hitung D_L(z = 1) = 6,806 Gpc dan modulus jarak μ(1) ≈ 44,16 mag.</p>
+  <p><strong>Contoh terhitung:</strong> Dari D_M(z = 1) = 3,403 Gpc, relasi Etherington memberi D_L(1) = (1 + 1)×3,403 = 6,806 Gpc = 6806 Mpc. Modulus jaraknya μ(1) = 5 log₁₀(6806) + 25 = 5×3,8329 + 25 = 44,16 mag. <strong>Latihan:</strong> Apabila sebuah supernova teramati pada z = 0,51 (D_M = 1,986 Gpc), hitung D_L(0,51) dalam Mpc dan modulus jarak μ(0,51) dalam magnitudo.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas koreksi extinction debu galaksi atau kalibrasi kurva cahaya SALT2/SALT3 (cakupan Bab 10).</p>
   <h4>Keterkaitan</h4>
@@ -808,7 +808,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Integrasikan dV_c/dz sepanjang rentang survei [z_min, z_max] dan kalikan dengan fraksi luas langit survei f_sky.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung elemen volume dV_c/dz pada z = 0,51 untuk f_sky = 0,34 (~14.000 deg² yang sebanding cakupan survei DESI).</p>
+  <p><strong>Contoh terhitung:</strong> Pada z = 0,51 (D_M = 1,986 Gpc; E(0,51) = 1,316; R_H = 4,451 Gpc) dengan f_sky = 0,34 (≈14.000 deg²): dV_c/dz = 4π f_sky R_H D_M² / E(z) = 4π(0,34)(4,451)(1,986)² / 1,316 = 57,0 Gpc³ per satuan redshift. <strong>Latihan:</strong> Hitung elemen volume komoving dV_c/dz pada z = 1,0 (D_M = 3,403 Gpc; E(1) = 1,791) untuk fraksi langit f_sky = 0,34 yang sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Efek seleksi magnitudo dan kelengkapan spektroskopi tidak dibahas mendalam.</p>
   <h4>Keterkaitan</h4>
@@ -834,7 +834,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi konvergensi integral ∫_1^∞ da/[a² E(a)]. Karena ΛCDM didominasi Λ (E(a) → √Ω_Λ), integral ini konvergen menuju nilai hingga ~5,1 Gpc.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung radius asimtotik horizon peristiwa de Sitter fisis R_dS = c/(H_0 √Ω_Λ) dalam Gpc dan bandingkan dengan R_H masa kini (4,451 Gpc).</p>
+  <p><strong>Contoh terhitung:</strong> Radius asimtotik horizon peristiwa de Sitter fisis ialah R_dS = c/(H_0 √Ω_Λ) = R_H / √Ω_Λ = 4,451 / √0,6847 = 5,379 Gpc (~17,5 miliar tahun cahaya). Nilai ini ~21% lebih besar daripada radius Hubble saat ini R_H = 4,451 Gpc. <strong>Latihan:</strong> Hitung R_dS jika Ω_Λ = 0,70 dan H_0 = 70 km s⁻¹ Mpc⁻¹, lalu nyatakan dalam miliar tahun cahaya (1 Gpc ≈ 3,2616 miliar tahun cahaya).</p>
   <h4>Batas Cakupan</h4>
   <p>Topologi global tak terhingga di luar horizon partikel tidak diuji oleh pengamatan standar.</p>
   <h4>Keterkaitan</h4>
@@ -865,7 +865,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan D_M(z) untuk nilai Ω_k = −0,05, 0, dan +0,05 pada z = 1090; efek lensa geometris ini menggeser posisi puncak pertama CMB secara tajam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung radius kelengkungan komoving R_k = (c/H_0)/√|Ω_k| apabila |Ω_k| = 0,002 dan bandingkan dengan radius semesta teramati ~14,1 Gpc.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk batas |Ω_k| = 0,002 dan R_H = 4,451 Gpc, radius kelengkungan komoving ialah R_k = 4,451/√0,002 = 99,5 Gpc. Angka ini ~7,1 kali lebih besar daripada radius semesta teramati (χ_p ≈ 14,1 Gpc), menjelaskan mengapa ruang tampak datar secara lokal. <strong>Latihan:</strong> Apabila batas kelengkungan diperketat menjadi |Ω_k| = 0,0005, hitung nilai R_k baru dalam Gpc dan rasionya terhadap χ_p = 14,1 Gpc.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas ruang homogen ber-kelengkungan konstan; topologi eksotis seperti torus 3D berada di luar lingkup buku.</p>
   <h4>Keterkaitan</h4>
@@ -891,7 +891,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tinjau pergeseran ℓ_1 ∝ D_M(z_*)/r_*. Bila Ω_k < 0 (tertutup), lintasan foton memusat sehingga sudut tampak lebih besar dan ℓ_1 bergeser ke nilai lebih kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika ℓ_1 berubah dari 220 menjadi 215 akibat perubahan jarak D_M, hitung persentase pergeseran sudut θ_* yang bersangkutan.</p>
+  <p><strong>Contoh terhitung:</strong> Dari hubungan ℓ_1 ≈ π/θ_*, bila ℓ_1 bergeser dari 220 menjadi 215, maka θ_* berubah dengan faktor 220/215 = 1,0233 (+2,33%, yakni dari 0,818° menjadi 0,837° pada taksiran orde nol). <strong>Latihan:</strong> Jika sebuah model tertutup menggeser posisi puncak pertama CMB dari ℓ_1 = 220 menjadi ℓ_1 = 210, hitung persentase perubahan sudut θ_* yang bersesuaian.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rincian amplitudo lensa A_L yang memicu preferensi semu kelengkungan tertutup (akan ditinjau ringkas pada Bab 16).</p>
   <h4>Keterkaitan</h4>
@@ -917,7 +917,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi signifikansi z-score deviasi dari datar: |Ω_k − 0| / σ_Ωk. Nilai 0,001 / 0,002 = 0,5σ berarti tidak ada bukti kelengkungan signifikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung radius kelengkungan minimum pada batas 95% (2σ) jika |Ω_k| < 0,005 dan nyatakan berapa kali lebih besar daripada radius Hubble R_H = 4,45 Gpc.</p>
+  <p><strong>Contoh terhitung:</strong> Pada Planck+BAO (Ω_k = 0,001 ± 0,002), signifikansi deviasi dari datar ialah z = 0,001/0,002 = 0,5σ. Untuk batas atas |Ω_k| < 0,005 (≈2σ), radius kelengkungan minimum ialah R_k,min = 4,451/√0,005 = 62,9 Gpc (~14,1× radius Hubble). <strong>Latihan:</strong> Hitung nilai z-score deviasi dari datar untuk hasil DESI 2024 BAO+CMB Ω_k = 0,0024 ± 0,0016 dan simpulkan apakah deviasinya signifikan (>3σ).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menjalankan kode MCMC gabungan; menyajikan hasil ringkasan publikasi resmi.</p>
   <h4>Keterkaitan</h4>
@@ -943,7 +943,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan perbandingan |Ω_k(z)| / |Ω_k(0)| ≈ (1+z)⁻² (selama era radiasi setelah z_eq) untuk memproyeksikan batas kelengkungan ke masa lalu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Bila hari ini |Ω_k(0)| < 0,002, hitung batas atas |Ω_k| pada zaman rekombinasi (z = 1090) dengan mengaproksimasi dominasi materi.</p>
+  <p><strong>Contoh terhitung:</strong> Dalam pendekatan era materi (|Ω_k(z)| ∝ (1+z)⁻¹), batas hari ini |Ω_k(0)| < 0,002 memaksa pada zaman rekombinasi (z = 1090) nilai kelengkungan hanya |Ω_k(1090)| < 0,002/1091 = 1,83×10⁻⁶ (kurang dari dua bagian per sejuta). <strong>Latihan:</strong> Menggunakan nilai |Ω_k(0)| < 0,002 yang sama, taksir batas atas |Ω_k| pada kesetaraan materi–radiasi z_eq ≈ 3418.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan potensial inflasi dan jumlah e-folding diserahkan kepada Buku 36.</p>
   <h4>Keterkaitan</h4>
@@ -969,7 +969,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan presisi saat ini (~2×10⁻³) terhadap target masa depan (~5×10⁻⁴) dan lantai cosmic variance (~10⁻⁴).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Berapa faktor peningkatan presisi yang masih dibutuhkan survei generasi baru untuk mencapai ambang 10⁻⁴ dari capaian DESI 2024?</p>
+  <p><strong>Contoh terhitung:</strong> Dari presisi DESI 2024 (σ_Ωk ≈ 0,0016) menuju lantai cosmic variance (~10⁻⁴), faktor peningkatan presisi yang masih dibutuhkan ialah 0,0016/0,0001 = 16 kali lipat. <strong>Latihan:</strong> Jika survei generasi berikutnya berhasil menurunkan ketidakpastian σ_Ωk menjadi 5×10⁻⁴, hitung faktor peningkatannya terhadap DESI 2024 serta jaraknya dari lantai cosmic variance 10⁻⁴.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain teknis satelit atau detektor kriogenik survei masa depan.</p>
   <h4>Keterkaitan</h4>
@@ -1000,7 +1000,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pembacaan parameter: kunci posisi ℓ_1 (geometri/θ_*), bandingkan tinggi puncak 1 vs 2 (ω_b), periksa puncak 3 (ω_c), dan cek kemiringan keseluruhan (n_s).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Susun tabel pemetaan 4 fitur spektrum TT terhadap parameter yang paling kuat bergeser bila nilai fitur tersebut berubah sebesar +5%.</p>
+  <p><strong>Contoh terhitung:</strong> Pemetaan ringkas 4 fitur terhadap kenaikan parameter +5%: (1) menaikkan ω_b → puncak 1 menguat relatif terhadap puncak 2; (2) menaikkan ω_c → seluruh tinggi puncak 1–3 menurun; (3) menaikkan θ_* → posisi ℓ_1 bergeser ke ℓ lebih rendah; (4) menaikkan n_s → rasio daya ℓ tinggi terhadap ℓ rendah meningkat. <strong>Latihan:</strong> Jika pengamatan baru memperlihatkan puncak akustik kedua tampak lebih tinggi relatif terhadap puncak pertama dibandingkan model acuan, arah perubahan parameter ω_b mana yang menjelaskan pergeseran tersebut?</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan Boltzmann atau integral fungsi Bessel sferis (ranah Buku 35).</p>
   <h4>Keterkaitan</h4>
@@ -1026,7 +1026,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan nilai pusat ω_c dan H_0 yang diekstraksi dari masing-masing spektrum independen; tidak adanya selisih signifikan menjadi bukti kuat tidak adanya sistematis besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila polarisasi E-mode memiliki lebar puncak lebih tajam dari TT, jelaskan mengapa hal ini memperbaiki batas ω_b dan θ_* secara substansial.</p>
+  <p><strong>Contoh terhitung:</strong> Pada spektrum daya polarisasi EE, puncak muncul tajam pada fase kecepatan (bukan kompresi densitas) dan berlawanan fasa terhadap TT sehingga tidak tercampur efek Doppler sekunder. Hal ini memangkas degenerasi antara ω_b dan ω_c serta mengunci θ_* pada presisi ~0,03%. <strong>Latihan:</strong> Mengapa kombinasi korelasi silang TE sangat peka terhadap kesalahan sistematis fasa antara peta suhu dan peta polarisasi pada ℓ ≈ 150–300?</p>
   <h4>Batas Cakupan</h4>
   <p>Pencarian B-mode primordial dari gelombang gravitasi inflasi berada di cakupan Buku 36.</p>
   <h4>Keterkaitan</h4>
@@ -1052,7 +1052,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung σ_8 Ω_m^0,25 dari nilai dasar Planck 2018 dan bandingkan terhadap hasil rekonstruksi murni C_ℓ^{φφ} sebagai uji konsistensi internal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Evaluasi 0,811 × (0,315)^0,25 dan periksa apakah jatuh di dalam selang 1σ dari 0,589 ± 0,020.</p>
+  <p><strong>Contoh terhitung:</strong> Evaluasi kombinasi lensing CMB dari parameter dasar Planck 2018: σ_8 Ω_m^0,25 = 0,811 × (0,315)^0,25 = 0,811 × 0,7492 = 0,608. Dibandingkan rekonstruksi murni C_ℓ^{φφ} (0,589 ± 0,020), selisihnya hanya 0,019 (~0,95σ, konsisten penuh). <strong>Latihan:</strong> Hitung nilai σ_8 Ω_m^0,25 untuk model dengan σ_8 = 0,78 dan Ω_m = 0,30, lalu bandingkan dengan 0,589 ± 0,020.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma estimator kuadratik Hu–Okamoto untuk ekstraksi φ_len.</p>
   <h4>Keterkaitan</h4>
@@ -1078,7 +1078,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan selisih S_8 antara Planck sendiri (0,832 ± 0,013) dan gabungan CMB modern (0,836^{+0,012}_{−0,013}) untuk menguji tidak adanya kesalahan sistematis satelit tunggal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung selisih |0,836 − 0,832| relatif terhadap galat kuadratur; simpulkan apakah data darat mengonfirmasi atau membantah Planck.</p>
+  <p><strong>Contoh terhitung:</strong> Selisih S_8 antara gabungan CMB modern (Planck+ACT DR6+SPT-3G: 0,836 ± 0,0125) dan Planck tunggal (0,832 ± 0,013) ialah 0,004. Bila galat dianggap terpisah, 0,004/√(0,013² + 0,0125²) = 0,22σ (selaras sangat kuat; catatan: sebagian data Planck tumpang tindih). <strong>Latihan:</strong> Hitung selisih persentase antara nilai S_8 = 0,836 (CMB gabungan) dan S_8 = 0,832 (Planck 2018), lalu jelaskan mengapa kesamaan ini menyingkirkan hipotesis bias instrumen tunggal Planck.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail kriogenik detektor TES atau pembersihan atmosfer darat.</p>
   <h4>Keterkaitan</h4>
@@ -1104,7 +1104,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tunjukkan secara konseptual bahwa menaikkan w sedikit (menjadi > −1) dapat dikompensasi dengan menurunkan H_0 sehingga D_M(z_*) tetap tidak berubah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Tuliskan dua pasangan parameter (Ω_m, w) yang secara kasar menjaga jarak integral ke z = 1090 tetap sama, lalu jelaskan mengapa survei z = 0,5 dapat membedakannya.</p>
+  <p><strong>Contoh terhitung:</strong> Pasangan ilustratif penjaga D_M(z_*): jika w dinaikkan dari −1,0 menjadi −0,9 (menurunkan jarak ke z < 1), nilai H_0 dapat diturunkan sedikit (~65 km s⁻¹ Mpc⁻¹) atau Ω_m disesuaikan agar integral jarak ke z = 1090 tetap konstan; namun pengamatan BAO di z = 0,5 langsung mematahkan kompensasi tersebut. <strong>Latihan:</strong> Jelaskan secara kualitatif mengapa pengukuran jarak komoving pada z = 0,5 dan z = 1,0 sanggup memutus degenerasi geometris Ω_k–H_0 yang tertinggal pada data CMB saja.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rincian statistika matriks Fisher atau korelasi posterior kovarians penuh.</p>
   <h4>Keterkaitan</h4>
@@ -1135,7 +1135,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Karena r_d hanya bergantung pada fisika awal (ω_b, ω_c, N_eff), ia bertindak sebagai penggaris standar komoving sepanjang sejarah ekspansi selanjutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Evaluasi kecepatan bunyi plasma pada z = 1100 bila R ≈ 0,62; bandingkan terhadap c/√3 ≈ 0,577 c untuk plasma foton murni.</p>
+  <p><strong>Contoh terhitung:</strong> Pada z = 1100 dengan rasio momentum barion–foton R = 0,62, kecepatan bunyi plasma ialah c_s = c/√[3(1 + 0,62)] = c/√4,86 = 0,454 c. Nilai ini ~21% lebih lambat dibanding kecepatan bunyi plasma foton murni c/√3 = 0,577 c. <strong>Latihan:</strong> Hitung kecepatan bunyi c_s (dalam fraksi c) pada zaman lebih awal z = 3000 ketika rasio R ≈ 0,23.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan osilasi terkopel barion–foton dari awal (dirujuk ke Buku 35).</p>
   <h4>Keterkaitan</h4>
@@ -1161,7 +1161,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk redshift z yang diketahui, ubah posisi puncak korelasi dua-titik Δθ dan Δz menjadi perbandingan langsung terhadap prediksi integrasi E(z) ΛCDM.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Pada z = 0,51 dengan D_M = 1,986 Gpc dan r_d = 147,09 Mpc, hitung θ_BAO dalam derajat (~4,24°) dan D_M/r_d (~13,50).</p>
+  <p><strong>Contoh terhitung:</strong> Pada z = 0,51 dengan D_M = 1,986 Gpc dan r_d = 147,09 Mpc: rasio transversal ialah D_M/r_d = 1986/147,09 = 13,50, dan sudut BAO ialah θ_BAO = (1/13,50) rad = 0,07407 rad = 4,24°. <strong>Latihan:</strong> Hitung nilai θ_BAO (dalam derajat) dan rasio D_M/r_d pada z = 1,0 menggunakan D_M = 3,403 Gpc dan r_d = 147,09 Mpc.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas koreksi redshift-space distortions (Kaiser/Finger-of-God) secara matematis rinci.</p>
   <h4>Keterkaitan</h4>
@@ -1187,7 +1187,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Re-skala ketelitian puncak: secara statistik ketidakpastian relatif ΔD/D menurun mendekati 1/√V_eff dengan V_eff volume efektif survei.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bandingkan cakupan jumlah objek antara SDSS 2005 (~4,7×10⁴ LRG) dan generasi survei modern (>10⁶ spektrum) terhadap penurunan ketidakpastian jarak.</p>
+  <p><strong>Contoh terhitung:</strong> Melompat dari 46.748 galaksi LRG (SDSS 2005) ke >10⁶ spektrum survei modern berarti jumlah sampel naik >20×. Dengan hukum skala statistik sederhana 1/√N, galat penentuan posisi puncak BAO menyusut sekitar Faktor √20 ≈ 4,5× (dari ~4% menjadi <1%). <strong>Latihan:</strong> Jika sebuah survei masa depan menaikkan volume efektif V_eff sebesar 4 kali lipat dibanding DESI tahun pertama, perkirakan faktor perbaikan presisi jarak BAO.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada lintasan hasil kosmologis; instrumentasi serat optik spektrograf tidak dirinci.</p>
   <h4>Keterkaitan</h4>
@@ -1204,7 +1204,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Nilai Ω_m = 0,295 ± 0,015 dari DESI BAO saja dalam model ΛCDM datar</li>
-    <li>Kombinasi DESI+BBN+θ_*: H_0 = 68,52 ± 0,62 km s⁻¹ Mpc⁻¹</li>
+    <li>Pemetaan presisi rasio jarak D_M/r_d dan D_H/r_d pada rentang 0,1 &lt; z &lt; 4,2 (kombinasi DESI+BBN+θ_* dirinci di Bab 11.C)</li>
     <li>Kombinasi DESI+Planck+ACT: Ω_m = 0,307 ± 0,005 dan H_0 = 67,97 ± 0,38 km s⁻¹ Mpc⁻¹</li>
     <li>Uji persamaan keadaan konstan BAO sendiri: w = −0,99^{+0,15}_{−0,13}</li>
   </ul>
@@ -1213,7 +1213,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji konsistensi: bandingkan produk H_0 r_d antara kombinasi tangga jarak terbalik (BAO + BBN) dengan Planck CMB; keduanya berada dalam kesepakatan ~1σ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung selisih H_0 antara DESI+BBN+θ_* (68,52 ± 0,62) dan SH0ES (73,17 ± 0,86) dalam satuan standar deviasi σ.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan data DESI BAO sendiri (Ω_m = 0,295 ± 0,015), selisih terhadap Planck 2018 (Ω_m = 0,315 ± 0,007) ialah 0,020. Menggunakan kuadratur galat √(0,015² + 0,007²) = 0,01655, signifikansinya z = 1,21σ (selaras penuh). <strong>Latihan:</strong> Hitung selisih Ω_m antara kombinasi DESI+Planck+ACT (0,307 ± 0,005) dan Planck 2018 tunggal (0,315 ± 0,007), lalu nyatakan apakah keduanya konsisten.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan petunjuk energi gelap dinamis w_0 w_a dari DESI+SN dikaji khusus di Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -1239,7 +1239,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bila kita menebak Ω_m terlalu rendah, perbandingan Δθ vs Δz membuat kontur korelasi tampak lonjong (tertekan sepanjang garis pandang atau melebar secara transversal).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung rasio D_M(z)/D_H(z) pada z = 0,51 dan z = 1,5 dalam model Planck 2018 datar (abaikan Ω_r).</p>
+  <p><strong>Contoh terhitung:</strong> Pada z = 0,51 (D_M = 1,986 Gpc; H(0,51) = 88,65 km s⁻¹ Mpc⁻¹ → D_H = 3,382 Gpc), parameter Alcock–Paczynski ialah F_AP(0,51) = D_M/D_H = 1,986/3,382 = 0,587. Pada z = 1,5 (D_M ≈ 4,48 Gpc; D_H ≈ 1,91 Gpc), F_AP naik menjadi ≈2,35. <strong>Latihan:</strong> Hitung nilai F_AP(z = 1,0) menggunakan D_M = 3,403 Gpc dan H(1,0) = 120,6 km s⁻¹ Mpc⁻¹ (D_H = c/H(1) = 2,486 Gpc).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengaruh gerak pekuliar lokal terhadap pemisahan kontribusi Alcock–Paczynski penuh.</p>
   <h4>Keterkaitan</h4>
@@ -1270,7 +1270,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk sampel SN Ia tanpa kalibrasi Cepheid, M_B dan 5 log₁₀(c/H_0) saling terdegenerasi menjadi satu parameter offset. Dengan demikian SN Ia mengukur bentuk kurva E(z) secara mandiri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Jika sebuah supernova memiliki m_B = 24,80, M_B = −19,25, α x_1 = +0,10, dan −β c = −0,05 (δ_bias = 0), hitung modulus jarak μ dan jarak luminositas D_L dalam Gpc.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan m_B = 24,80, M_B = −19,25, α x_1 = +0,10, dan −β c = −0,05 (δ_bias = 0): modulus jarak μ = 24,80 − (−19,25) + 0,10 − 0,05 = 44,10 mag. Maka D_L = 10^((44,10−25)/5) = 10^(3,82) = 6607 Mpc ≈ 6,61 Gpc. <strong>Latihan:</strong> Hitung modulus jarak μ dan D_L (dalam Gpc) untuk supernova dengan m_B = 22,50, M_B = −19,25, α x_1 = −0,08, dan −β c = +0,03.</p>
   <h4>Batas Cakupan</h4>
   <p>Detail mekanisme pembakaran deflagrasi–detonasi katai putih berada di luar fokus buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -1296,7 +1296,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ubah selisih magnitudo menjadi rasio fluks lewat F_1/F_2 = 10^(−0,4 Δμ). Untuk Δμ = +0,25 mag, fluks teramati sekitar 79% dari prediksi EdS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung rasio jarak luminositas D_L,ΛCDM / D_L,EdS bila Δμ = +0,25 mag pada z = 0,5.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk selisih modulus jarak Δμ = +0,25 mag pada z = 0,5, rasio jarak luminositas ialah D_L,ΛCDM/D_L,EdS = 10^(0,2 Δμ) = 10^(0,05) = 1,122 (+12,2% lebih jauh), sehingga fluks teramati turun menjadi 10^(−0,4×0,25) = 0,794 (~20,6% lebih redup). <strong>Latihan:</strong> Apabila Δμ = +0,35 mag, hitung rasio jarak luminositas D_L dan rasio fluks teramati terhadap model tanpa energi gelap.</p>
   <h4>Batas Cakupan</h4>
   <p>Histori lengkap penemuan Nobel 2011 tidak diuraikan sebagai biografi; fokus pada argumen fisis observasional.</p>
   <h4>Keterkaitan</h4>
@@ -1322,7 +1322,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa ketergantungan: tanpa kalibrator jarak absolut lokal, Pantheon+ tidak membatasi H_0 secara mandiri, namun mengunci parameter Ω_m dan kurva w(z) dengan sangat kuat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bandingkan nilai Ω_m dari Pantheon+ (0,334 ± 0,018) terhadap Planck 2018 (0,315 ± 0,007); hitung selisihnya dalam standar deviasi σ.</p>
+  <p><strong>Contoh terhitung:</strong> Selisih Ω_m antara Pantheon+ saja (0,334 ± 0,018) dan Planck 2018 (0,315 ± 0,007) ialah 0,019. Dengan galat kuadratur √(0,018² + 0,007²) = 0,0193, signifikansi selisihnya ialah z = 0,98σ (konsisten di bawah 1σ). <strong>Latihan:</strong> Hitung selisih σ antara Ω_m Pantheon+ (0,334 ± 0,018) dan Ω_m DESI 2024 BAO saja (0,295 ± 0,015).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur teknis pengurangan citra teleskop atau kalibrasi spektrum bintang standar.</p>
   <h4>Keterkaitan</h4>
@@ -1348,7 +1348,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika jumlah supernova naik 4 kali lipat, galat statistik turun faktor 2, namun galat sistematis dasar (seperti kalibrasi nol-point filter) tidak otomatis turun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung seberapa besar kesalahan magnitudo sistematis Δμ = 0,02 mag dapat menggeser nilai D_L secara persentase (gunakan ΔD_L/D_L ≈ 0,461 Δμ).</p>
+  <p><strong>Contoh terhitung:</strong> Kesalahan sistematis magnitudo Δμ = 0,02 mag menggeser jarak luminositas sebesar ΔD_L/D_L ≈ (ln 10 / 5)×0,02 = 0,4605×0,02 = 0,92% — angka ini sudah cukup besar dibanding target presisi kosmologi 1%. <strong>Latihan:</strong> Hitung berapa persen pergeseran jarak luminositas D_L apabila terdapat bias mass step tak terkoreksi sebesar Δμ = 0,05 mag.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan detail koreksi Cepheid/TRGB lokal berada di cakupan Buku 40.</p>
   <h4>Keterkaitan</h4>
@@ -1374,7 +1374,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan gradien garis kontur q_0 = ½Ω_m − Ω_Λ = konstan (kemiringan +0,5) terhadap garis datar Ω_m + Ω_Λ = 1 (kemiringan −1) untuk melihat sifat saling memotong.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Gunakan nilai q_0 = −0,527 dan kondisi datar Ω_m + Ω_Λ = 1 untuk memecahkan sistem dua persamaan linier mencari (Ω_m, Ω_Λ).</p>
+  <p><strong>Contoh terhitung:</strong> Dari dua persamaan linier q_0 = ½Ω_m − Ω_Λ = −0,527 dan Ω_m + Ω_Λ = 1: substitusi Ω_Λ = 1 − Ω_m menghasilkan 1,5 Ω_m − 1 = −0,527 → 1,5 Ω_m = 0,473 → Ω_m = 0,3153 dan Ω_Λ = 0,6847. <strong>Latihan:</strong> Selesaikan sistem dua persamaan linier yang sama apabila pengamatan baru memberikan q_0 = −0,550 pada asumsi datar Ω_m + Ω_Λ = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Penurunan formal matriks Fisher untuk sudut perpotongan kontur diserahkan ke ranah Bidang 01 Matematika.</p>
   <h4>Keterkaitan</h4>
@@ -1405,7 +1405,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun tabel tiga baris × empat kolom membandingkan: era redshift dominan, besaran fisis terukur langsung, degenerasi tersisa, dan jangkar kalibrasi untuk CMB, BAO, dan SN Ia.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Jelaskan secara naratif mengapa menghapus salah satu dari tiga pilar (misalnya BAO) langsung memperlebar ketidakpastian parameter Ω_k dan w secara drastis.</p>
+  <p><strong>Contoh terhitung:</strong> Ringkasan 3 jangkar: (1) CMB (z = 1090; θ_*, puncak akustik; degenerasi Ω_k–H_0; kalibrasi fisika plasma); (2) BAO (z = 0,1–2,3; D_M/r_d, D_H/r_d; degenerasi H_0 r_d; kalibrasi r_d); (3) SN Ia (z < 2,2; bentuk μ(z); degenerasi M_B–H_0; kalibrasi lokal). Menghapus BAO menghilangkan pengikat tengah sehingga galat Ω_k dan w melebar tajam. <strong>Latihan:</strong> Jelaskan dalam dua kalimat apa yang terjadi pada ketidakpastian Ω_m dan w bila data supernova Tipe Ia dihilangkan dari fit gabungan.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma pengambilan sampel MCMC (ranah komputasi dan Bidang 01 Matematika).</p>
   <h4>Keterkaitan</h4>
@@ -1431,7 +1431,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan pergeseran parameter dari Planck tunggal ke Planck+BAO menggunakan rumus metrik selisih Δp / √(σ_1² + σ_2²) secara aproksimasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Verifikasi bahwa penambahan BAO menurunkan ketidakpastian H_0 dari 0,54 menjadi 0,42 km s⁻¹ Mpc⁻¹ (perbaikan presisi ~22%).</p>
+  <p><strong>Contoh terhitung:</strong> Penambahan BAO ke Planck memangkas ketidakpastian H_0 dari 0,54 menjadi 0,42 km s⁻¹ Mpc⁻¹: pengurangan galat sebesar (0,54 − 0,42)/0,54 = 22,2%. Pergeseran nilai tengah |67,66 − 67,36| = 0,30 km s⁻¹ Mpc⁻¹ berada di dalam selang 0,6σ Planck. <strong>Latihan:</strong> Hitung persentase pengurangan ketidakpastian parameter Ω_m dari Planck tunggal (±0,0073) menjadi Planck+BAO (±0,0056).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggabungkan sampel supernova yang memiliki korelasi tumpang tindih tanpa kovarians resmi.</p>
   <h4>Keterkaitan</h4>
@@ -1457,7 +1457,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan H_0 tangga jarak terbalik (~68 km s⁻¹ Mpc⁻¹) terhadap tangga jarak lokal SH0ES (~73,2 km s⁻¹ Mpc⁻¹) untuk melihat bahwa dikotomi awal–akhir bersifat universal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung selisih antara 68,52 ± 0,62 (DESI+BBN+θ_*) dan 67,36 ± 0,54 (Planck) untuk memverifikasi kompatibilitas keduanya.</p>
+  <p><strong>Contoh terhitung:</strong> Selisih H_0 antara tangga jarak terbalik DESI+BBN+θ_* (68,52 ± 0,62) dan Planck 2018 (67,36 ± 0,54) ialah 1,16 ± 0,82 km s⁻¹ Mpc⁻¹ (1,41σ, konsisten). Sebaliknya terhadap SH0ES (73,17 ± 0,86), selisihnya 4,65 ± 1,06 km s⁻¹ Mpc⁻¹ (~4,4σ tegang). <strong>Latihan:</strong> Hitung selisih σ antara DESI+BBN+θ_* (68,52 ± 0,62) dan Planck+BAO (67,66 ± 0,42).</p>
   <h4>Batas Cakupan</h4>
   <p>Detail eksperimen pengukuran serapan deuterium pada kuasar dirujuk ke Buku 37.</p>
   <h4>Keterkaitan</h4>
@@ -1483,7 +1483,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan aturan praktis: perbaikan fit Δχ² ≈ 4 untuk 1 parameter tambahan setara ~2σ (belum konklusif); Δχ² ≥ 25 setara ~5σ (standar penemuan baru).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sebuah model ekstensi menambah 2 parameter baru (w_0 dan w_a) dan menurunkan χ² sebesar 5,0. Nilai secara kualitatif apakah ini cukup untuk meninggalkan base-ΛCDM.</p>
+  <p><strong>Contoh terhitung:</strong> Bila sebuah ekstensi menambah 2 parameter bebas (w_0 dan w_a) dan menurunkan χ² sebesar 5,0, rata-rata Δχ² per parameter ialah 2,5 (kurang dari ambang 2σ ≈ 6,18 untuk 2 parameter bebas), sehingga belum memadai untuk meninggalkan base-ΛCDM. <strong>Latihan:</strong> Tentukan nilai minimum Δχ² untuk 2 parameter tambahan agar mencapai tingkat penemuan 5σ (untuk 2 derajat kebebasan, ambang 5σ ≈ 28,74), lalu bandingkan terhadap Δχ² = 5,0.</p>
   <h4>Batas Cakupan</h4>
   <p>Penurunan formal kriteria AIC, BIC, dan Bayesian Evidence Z diklasifikasikan ke ranah Bidang 01 Matematika.</p>
   <h4>Keterkaitan</h4>
@@ -1509,7 +1509,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun garis waktu 3 tonggak (WMAP, Planck 2018, DESI 2024) dan periksa bagaimana nilai Ω_m stabil di kisaran 0,30–0,32 dan H_0 awal di kisaran 67–69 km s⁻¹ Mpc⁻¹.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila sebuah parameter diketahui dengan galat 5% pada 2003 dan 0,5% pada 2024, hitung berapa faktor peningkatan presisi (10×) serta luas volume ruang parameter yang tereliminasi (untuk 6 parameter).</p>
+  <p><strong>Contoh terhitung:</strong> Jika ketidakpastian tiap parameter dari 6 parameter independen menyusut 10× (misalnya dari 5% ke 0,5% antara 2003 dan 2024), volume ruang parameter enam dimensi menyusut dengan faktor 10⁶ = satu juta kali lipat. <strong>Latihan:</strong> Hitung faktor penyusutan volume ruang parameter apabila 6 parameter hanya membaik presisinya sebesar 2 kali lipat per parameter.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak merinci sejarah pembangunan satelit WMAP.</p>
   <h4>Keterkaitan</h4>
@@ -1540,7 +1540,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan nilai (D/H)_p teramati terhadap kurva sensitivitas ω_b; ketergantungan tajam D/H ∝ (ω_b)^(−1,6) menjadikan deuterium ‘barometer barion’ luar biasa sensitif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung persentase ketidakpastian relatif dari pengukuran (D/H)_p = (25,08 ± 0,29)×10⁻⁶ serta batas deviasi N_eff dari nilai standar 3,044 dalam σ.</p>
+  <p><strong>Contoh terhitung:</strong> Ketidakpastian relatif (D/H)_p = 0,29/25,08 = 1,16%. Deviasi N_eff dari prediksi standar 3,044 untuk hasil Planck+BAO (2,99 ± 0,17) ialah |2,99 − 3,044|/0,17 = 0,32σ (sangat konsisten). <strong>Latihan:</strong> Hitung ketidakpastian relatif pengukuran fraksi massa helium-4 primordial Y_p = 0,245 ± 0,003 dalam persen.</p>
   <h4>Batas Cakupan</h4>
   <p>Mekanisme reaksi nuklir lengkap proton–neutron dan pemecahan astrofisika masalah Litium-7 berada di Buku 37.</p>
   <h4>Keterkaitan</h4>
@@ -1566,7 +1566,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Karena sinyal korelasi dua-titik shear sebanding dengan σ_8² Ω_m (aproksimasi orde pertama), kontur kepercayaannya memanjang mengikuti garis S_8 konstan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila sebuah survei melaporkan σ_8 = 0,76 pada Ω_m = 0,32, hitung nilai S_8 dan bandingkan terhadap garis acuan Planck (0,832).</p>
+  <p><strong>Contoh terhitung:</strong> Untuk survei lensa lemah dengan σ_8 = 0,76 dan Ω_m = 0,32, diperoleh S_8 = 0,76×√(0,32/0,30) = 0,785. Selisih terhadap garis acuan Planck (0,832) ialah −0,047 (~5,6% lebih rendah). <strong>Latihan:</strong> Hitung nilai S_8 apabila sebuah survei melaporkan σ_8 = 0,80 dan Ω_m = 0,29.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan mendalam mengenai selisih statistik antara survei ini terhadap Planck dibahas di Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -1592,7 +1592,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung nilai prediksi teoretis fσ_8(0) = f(0) × σ_8(0) menggunakan parameter Planck 2018 dan bandingkan dengan pengukuran survei spektroskopi redshift rendah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung Ω_m(z = 0,5) dalam model datar Ω_m,0 = 0,3152 lalu evaluasi prediksi f(0,5) ≈ Ω_m(0,5)^0,55.</p>
+  <p><strong>Contoh terhitung:</strong> Pada z = 0,5 dengan model datar Ω_m,0 = 0,3152: Ω_m(0,5) = 0,3152×(1,5)³ / [0,3152×(1,5)³ + 0,6847] = 1,0638 / 1,7485 = 0,608. Maka prediksi laju pertumbuhan f(0,5) ≈ (0,608)^0,55 = 0,760. <strong>Latihan:</strong> Hitung Ω_m(z) dan laju pertumbuhan f(z) ≈ Ω_m(z)^0,55 pada z = 0 dan z = 1,0 untuk Ω_m,0 = 0,3152.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan perturbasi kosmologi dalam metrik gauge longitudinal.</p>
   <h4>Keterkaitan</h4>
@@ -1618,7 +1618,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bila kalibrasi massa salah 15–20% (karena tekanan non-termal turbulensi gas), nilai σ_8 hasil pencacahan gugus akan bergeser cukup besar sehingga memicu ketegangan semu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung rasio fraksi barion f_b = Ω_b/Ω_m = 0,157; bila suatu gugus galaksi memiliki massa total 10¹⁵ M_⊙, perkirakan massa barion totalnya.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan fraksi barion kosmik f_b = Ω_b/Ω_m = 0,157, sebuah gugus galaksi masif bermassa total M_tot = 10¹⁵ M_⊙ diperkirakan memiliki massa barion total M_b ≈ 0,157×10¹⁵ = 1,57×10¹⁴ M_⊙ (sebagian besar sebagai gas panas intragugus). <strong>Latihan:</strong> Jika sebuah gugus memiliki massa total 5×10¹⁴ M_⊙ namun massa gas+bintang yang terdeteksi hanya 6,5×10¹³ M_⊙, hitung fraksi barion terukur dan persentase selisihnya terhadap f_b = 0,157.</p>
   <h4>Batas Cakupan</h4>
   <p>Detail astrofisika pendinginan gas intragugus (cooling flow) tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1644,7 +1644,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa selisih: dengan t_0 = 13,797 ± 0,023 Gyr dan usia kluster tertua ≈ 13,0 ± 0,5 Gyr, terdapat ruang aman ~0,8 Gyr bagi pembentukan galaksi pertama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Tentukan berapa nilai maksimum H_0 yang masih diizinkan oleh model datar Ω_m = 0,315 agar usia kosmik t_0 tetap minimal 12,5 Gyr.</p>
+  <p><strong>Contoh terhitung:</strong> Agar usia t_0 minimal 12,5 Gyr pada model datar Ω_m = 0,315 (rasio t_0/t_H = 0,950), waktu Hubble minimum ialah t_H = 12,5/0,950 = 13,16 Gyr, sehingga batas atas H_0 ≤ 977,78/13,16 = 74,3 km s⁻¹ Mpc⁻¹. <strong>Latihan:</strong> Hitung batas atas H_0 yang diizinkan apabila batas usia minimum dinaikkan menjadi 13,2 Gyr pada Ω_m = 0,315.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail komputasi isokron evolusi bintang.</p>
   <h4>Keterkaitan</h4>
@@ -1675,7 +1675,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan jumlah derajat kebebasan data (ribuan titik multipol independen) terhadap 6 parameter model sebagai ukuran daya prediksi kompresi data.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sebutkan dua sifat polarisasi TE pada ℓ ≈ 150–300 yang membedakan model perturbasi adiabatik ΛCDM dari model isokurvatur murni.</p>
+  <p><strong>Contoh terhitung:</strong> Dua ciri pembeda perturbasi adiabatik ΛCDM pada korelasi silang TE: (1) anti-korelasi tajam pada ℓ ≈ 150 (lembah negatif dalam), dan (2) puncak positif tajam pada ℓ ≈ 300. Model isokurvatur murni memiliki pergeseran fasa π/2 sehingga menghasilkan pola terbalik. <strong>Latihan:</strong> Jelaskan dalam satu kalimat mengapa pengamatan polarisasi EE dan TE dianggap sebagai uji buta independen terhadap parameter yang diperoleh dari spektrum TT.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada argumen metodologis keberhasilan prediktif; fisika mikro hamburan dirujuk ke Buku 35.</p>
   <h4>Keterkaitan</h4>
@@ -1701,7 +1701,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Konversi skala r_d = 147,09 Mpc ke satuan h⁻¹ Mpc dengan mengalikan h = 0,6736 (hasil ~99,1 h⁻¹ Mpc) untuk mencocokkan plot literatur SDSS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mengapa puncak BAO di galaksi jauh lebih lemah (kontras beberapa persen) dibanding puncak akustik CMB?</p>
+  <p><strong>Contoh terhitung:</strong> Konversi skala BAO r_d = 147,09 Mpc ke satuan literatur h⁻¹ Mpc menggunakan h = 0,6736 memberi r_d = 147,09×0,6736 = 99,08 h⁻¹ Mpc (~100 h⁻¹ Mpc). Puncak di galaksi kontrasnya hanya beberapa persen karena gravitasi sejak z = 1100 telah melapisinya dengan mode acak non-linier. <strong>Latihan:</strong> Konversi nilai r_d = 147,09 Mpc ke satuan h⁻¹ Mpc apabila digunakan nilai H_0 lokal h = 0,7317.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan spektrum daya materi non-linier atau model halo occupation distribution.</p>
   <h4>Keterkaitan</h4>
@@ -1727,7 +1727,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa kecocokan daya P(k): pada k < 0,1 h Mpc⁻¹ solusi analitik linier cocok sempurna; pada k > 0,2 h Mpc⁻¹ simulasi N-body diperlukan untuk menangkap keruntuhan non-linier.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung perkiraan panjang skala fisis λ = 2π/k yang berkorespondensi dengan batas transisi linier k ≈ 0,15 h Mpc⁻¹ (untuk h = 0,6736).</p>
+  <p><strong>Contoh terhitung:</strong> Untuk batas transisi teori linier k = 0,15 h Mpc⁻¹ dengan h = 0,6736 (k = 0,101 Mpc⁻¹), panjang skala fisis yang bersesuaian ialah λ = 2π/k = 6,283/0,101 = 62,2 Mpc (atau ~41,9 h⁻¹ Mpc). <strong>Latihan:</strong> Hitung panjang skala λ (dalam Mpc) yang bersesuaian dengan batas non-linier kuat k = 0,5 h Mpc⁻¹ untuk h = 0,6736.</p>
   <h4>Batas Cakupan</h4>
   <p>Masalah skala kecil kpc di dalam pusat galaksi (cusp-core, missing satellites) ditangani terpisah di Bab 17.</p>
   <h4>Keterkaitan</h4>
@@ -1753,7 +1753,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun garis diagonal waktu logaritmik yang mencantumkan era, temperatur T ≈ T_0(1+z), dan satu uji utama ΛCDM pada tiap titik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung suhu CMB rata-rata pada era kesetaraan materi–radiasi (z_eq ≈ 3418) dan pada era rekombinasi (z_* ≈ 1090) menggunakan T_0 = 2,7255 K.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan T_0 = 2,7255 K: pada rekombinasi (z_* = 1090), suhu CMB ialah T = 2,7255×1091 = 2974 K; pada kesetaraan materi–radiasi (z_eq = 3418), T = 2,7255×3419 = 9318 K. <strong>Latihan:</strong> Hitung suhu CMB rata-rata pada z = 10 (akhir masa gelap / fajar kosmik) dan z = 10⁶ (menjelang awal era pembentukan inti ringan).</p>
   <h4>Batas Cakupan</h4>
   <p>Skenario sebelum BBN (inflasi, bariogenesis) bukan syarat langsung pengujian ΛCDM latar.</p>
   <h4>Keterkaitan</h4>
@@ -1779,7 +1779,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan dua uji falsifikasi utama masa kini: (1) deviasi signifikan w(z) ≠ −1 (>5σ), dan (2) pemastian bahwa ketegangan H_0 bukan sistematis lokal (>5σ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Buat daftar singkat 3 fitur yang sudah dipahami sangat baik oleh ΛCDM dan 3 pertanyaan mendasar yang sengaja dibiarkan sebagai parameter input.</p>
+  <p><strong>Contoh terhitung:</strong> Tiga fitur yang berhasil diprediksi ΛCDM: (1) tinggi dan fasa puncak akustik TT/TE/EE, (2) posisi puncak BAO ~147 Mpc di survei galaksi, (3) keselarasan usia t_0 = 13,80 Gyr. Tiga pertanyaan input yang masih terbuka: (1) nilai fisis ρ_Λ, (2) identitas partikel CDM, (3) mekanisme awal inflasi. <strong>Latihan:</strong> Berikan satu kriteria observasional terukur (dengan ambang σ) yang jika terpenuhi akan memaksa fisikawan mengganti ΛCDM sebagai teori efektif standar.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas filsafat sains umum secara bertele-tele; langsung bertumpu pada parameter fisika.</p>
   <h4>Keterkaitan</h4>
@@ -1810,7 +1810,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi z untuk data terbaru: √(0,86² + 0,54²) = 1,015; lalu 5,81 / 1,015 = 5,72σ. Peluang fluktuasi statistik acak pada level 5σ kurang dari 1 dalam 1,7 juta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung selisih persentase dan nilai σ jika nilai H_0 pembanding diambil dari gabungan Planck+BAO (67,66 ± 0,42 km s⁻¹ Mpc⁻¹).</p>
+  <p><strong>Contoh terhitung:</strong> Selisih H_0 antara SH0ES (73,17 ± 0,86) dan Planck+BAO (67,66 ± 0,42) ialah 5,51 km s⁻¹ Mpc⁻¹. Dengan kuadratur galat √(0,86² + 0,42²) = 0,957, diperoleh signifikansi z = 5,51/0,957 = 5,76σ (lebih tajam daripada terhadap Planck tunggal 5,72σ). <strong>Latihan:</strong> Hitung persentase selisih relatif (H_0,SH0ES − H_0,Planck)/H_0,Planck menggunakan H_0 Planck tunggal 67,36 km s⁻¹ Mpc⁻¹.</p>
   <h4>Batas Cakupan</h4>
   <p>Detail kalibrasi fotometrik bintang Cepheid dan paralaks Gaia dibahas rinci di Buku 40.</p>
   <h4>Keterkaitan</h4>
@@ -1836,7 +1836,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kelompokkan hasil tiap metode pada garis sumbu H_0 dari 65 hingga 76 km s⁻¹ Mpc⁻¹ untuk mendeteksi adanya tumpang tindih antar-kubu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Bila galat satu kejadian sirene standar gelombang gravitasi adalah ±10 km s⁻¹ Mpc⁻¹, perkirakan jumlah kejadian independen N untuk mencapai galat ±1 km s⁻¹ Mpc⁻¹ (asumsi skala 1/√N).</p>
+  <p><strong>Contoh terhitung:</strong> Jika satu kejadian sirene standar gelombang gravitasi memberi ketidakpastian ±10 km s⁻¹ Mpc⁻¹, dengan skala statistik 1/√N untuk mencapai galat ±1 km s⁻¹ Mpc⁻¹ dibutuhkan N = (10/1)² = 100 kejadian independen. <strong>Latihan:</strong> Hitung jumlah kejadian sirene standar yang diperlukan apabila masing-masing kejadian diperbaiki presisinya menjadi ±5 km s⁻¹ Mpc⁻¹ untuk target galat akhir ±0,7 km s⁻¹ Mpc⁻¹.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis deteksi gelombang gravitasi berada di luar fokus buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -1862,7 +1862,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan uji sensitivitas besaran: untuk menurunkan H_0 dari 73,2 menjadi 67,4 km s⁻¹ Mpc⁻¹, seluruh jarak lokal harus salah sebesar ~8,6% (~0,18 mag sistematik).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung pergeseran magnitudo Δμ = 5 log₁₀(73,17/67,36) yang diperlukan untuk menutup penuh ketegangan H_0.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk menutup selisih H_0 dari 73,17 ke 67,36 km s⁻¹ Mpc⁻¹ secara penuh hanya melalui kalibrasi titik-nol lokal, pergeseran modulus jarak yang dibutuhkan ialah Δμ = 5 log₁₀(73,17/67,36) = 5×0,03593 = 0,180 mag (~8,6% jarak). <strong>Latihan:</strong> Hitung pergeseran magnitudo Δμ yang diperlukan bila kita hanya ingin menurunkan H_0 dari 73,17 ke nilai menengah 70,0 km s⁻¹ Mpc⁻¹.</p>
   <h4>Batas Cakupan</h4>
   <p>Uji pengamatan citra spesifik JWST dirujuk ke Buku 40 dan literatur observasional.</p>
   <h4>Keterkaitan</h4>
@@ -1888,7 +1888,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dari produk terkunci H_0 r_d ≈ konstan (dari BAO dan θ_*), gunakan H_{0,baru}/H_{0,lama} ≈ r_{d,lama}/r_{d,baru}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Bila r_d awal adalah 147,09 Mpc dan H_0 = 67,36 km s⁻¹ Mpc⁻¹, hitung berapa nilai r_d baru yang dibutuhkan agar H_0 naik menjadi 73,17 km s⁻¹ Mpc⁻¹.</p>
+  <p><strong>Contoh terhitung:</strong> Menjaga produk H_0 r_d tetap konstan: dari r_d = 147,09 Mpc dan H_0 = 67,36 km s⁻¹ Mpc⁻¹, menaikkan H_0 menjadi 73,17 menuntut r_d baru = 147,09 × (67,36/73,17) = 135,4 Mpc (penyusutan ~7,9%). <strong>Latihan:</strong> Apabila model Early Dark Energy hanya sanggup mengecilkan r_d menjadi 141,0 Mpc, hitung nilai H_0 yang diprediksi model tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan potensial aksion EDE dari teori medan skalar.</p>
   <h4>Keterkaitan</h4>
@@ -1914,7 +1914,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan kurva D_L(z) dari SN Ia terhadap lonjakan H_0 lokal: mempertahankan produk H_0 D_L yang teramati memaksa w < −1 secara ekstrem di dekat z = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Evaluasi apakah menaikkan H_0 secara konstan sebesar +8% sambil membiarkan r_d = 147 Mpc menjaga produk H_0 r_d BAO tetap konstan.</p>
+  <p><strong>Contoh terhitung:</strong> Menaikkan H_0 sebesar +8% sambil membiarkan r_d = 147,09 Mpc tetap akan menaikkan produk H_0 r_d sebesar +8% (>8σ melanggar data BAO DESI/BOSS). Karena itulah solusi semesta akhir tidak dapat menggeser H_0 secara seragam. <strong>Latihan:</strong> Jika sebuah model memodifikasi H(z) hanya di z < 0,1 agar naik +8% di z = 0, perubahan kurva μ(z) supernova berapa magnitudo yang akan terdeteksi di z = 0,05–0,2?</p>
   <h4>Batas Cakupan</h4>
   <p>Uji numerik penuh untuk ratusan model gravitasi termodifikasi berada di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
@@ -1940,7 +1940,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan ketidakpastian proyeksi H_0 tiap metode masa depan terhadap jarak selisih ΔH_0 ≈ 5,8 km s⁻¹ Mpc⁻¹.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Bila dua metode masa depan masing-masing mencapai presisi ±0,5 km s⁻¹ Mpc⁻¹, berapa signifikansi σ bila selisih tetap 5,8 km s⁻¹ Mpc⁻¹?</p>
+  <p><strong>Contoh terhitung:</strong> Apabila dua metode masa depan masing-masing mencapai galat ±0,5 km s⁻¹ Mpc⁻¹ sementara selisih tetap ΔH_0 = 5,8 km s⁻¹ Mpc⁻¹, signifikansinya melonjak ke z = 5,8 / √(0,5² + 0,5²) = 5,8 / 0,707 = 8,20σ. <strong>Latihan:</strong> Hitung signifikansi z apabila selisih di masa depan menyusut menjadi 2,0 km s⁻¹ Mpc⁻¹ dengan galat kedua metode tetap ±0,5 km s⁻¹ Mpc⁻¹.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membuat ramalan tanggal penemuan pasti.</p>
   <h4>Keterkaitan</h4>
@@ -1967,11 +1967,11 @@
     <li>HSC Y3 (2023): S_8 = 0,775^{+0,043}_{−0,038}</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>S_8 ≡ σ_8 (Ω_m/0,3)^0,5 mengukur kekuatan fluktuasi densitas terintegrasi. Semua survei lensa awal berada konsisten sedikit di bawah prediksi Planck (~2–3σ).</p>
+  <p>Menggunakan definisi S_8 yang telah ditetapkan di Bab 5.D, seluruh survei lensa lemah awal (2021–2023) berada konsisten sedikit di bawah acuan Planck 2018 (~2–3σ).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung deviasi masing-masing survei terhadap 0,832 menggunakan selisih relatif dan kuadratur galat (gunakan galat sisi atas bila asimetris).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Evaluasi signifikansi selisih S_8 antara Planck (0,832 ± 0,013) dan DES Y3 (0,776 ± 0,017).</p>
+  <p><strong>Contoh terhitung:</strong> Selisih S_8 antara Planck 2018 (0,832 ± 0,013) dan DES Y3 (0,776 ± 0,017) ialah 0,056. Dengan kuadratur galat √(0,013² + 0,017²) = 0,0214, diperoleh signifikansi z = 0,056/0,0214 = 2,62σ. <strong>Latihan:</strong> Hitung signifikansi selisih S_8 antara Planck 2018 (0,832 ± 0,013) dan KiDS-1000 (0,759^{+0,024}_{−0,021}) menggunakan galat atas KiDS (+0,024).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada interpretasi nilai S_8; detail estimator dua-titik ξ_± tidak diturunkan.</p>
   <h4>Keterkaitan</h4>
@@ -1997,7 +1997,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung pergeseran antara KiDS-1000 (0,759) dan KiDS-Legacy (0,815) serta DES Y3 (0,776) dan DES Y6 (0,789) untuk melacak tren pembaruan kalibrasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Verifikasi selisih 0,832 ± 0,013 vs 0,789 ± 0,012 menghasilkan ~2,43σ, sedangkan vs 0,815 (+0,016/−0,021) berada di bawah 1σ.</p>
+  <p><strong>Contoh terhitung:</strong> Selisih S_8 antara DES Y6 (0,789 ± 0,012) dan Planck 2018 (0,832 ± 0,013) ialah 0,043 ± 0,0177 (2,43σ). Sementara antara KiDS-Legacy (0,815^{+0,016}_{−0,021}) dan Planck (0,832 ± 0,013), selisihnya hanya 0,017 (~0,69σ–0,73σ). <strong>Latihan:</strong> Hitung berapa besar pergeseran nilai tengah S_8 dari KiDS-1000 (0,759) ke KiDS-Legacy (0,815) dan dari DES Y3 (0,776) ke DES Y6 (0,789).</p>
   <h4>Batas Cakupan</h4>
   <p>Angka merujuk rilis publikasi terbaru 2025–2026 sebagaimana tercatat dalam daftar pustaka.</p>
   <h4>Keterkaitan</h4>
@@ -2023,7 +2023,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bila model teori mengabaikan penekanan daya non-linier tersebut, fit ke data lensa lemah akan secara otomatis menurunkan nilai σ_8 global untuk mengimbangi kurva rendah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Jika 15% materi bergeser keluar pada skala k = 3 h Mpc⁻¹ sehingga menekan P(k) sebesar 20%, jelaskan arah perubahan bias σ_8 apabila efek itu tidak dimodelkan.</p>
+  <p><strong>Contoh terhitung:</strong> Jika 15% materi (barion) terdorong keluar oleh umpan balik AGN pada skala k = 3 h Mpc⁻¹ dan menekan P(k) sebesar 20%, model non-linier tanpa koreksi barion akan mengompensasi daya rendah tersebut dengan menurunkan σ_8 sekitar ~10% secara bias (karena P(k) ∝ σ_8²). <strong>Latihan:</strong> Taksir seberapa besar penurunan semu σ_8 apabila daya P(k) skala kecil teredam sebesar 10% akibat umpan balik supernova dan AGN.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak merinci simulasi magnetohidrodinamika AGN secara komputasional.</p>
   <h4>Keterkaitan</h4>
@@ -2049,7 +2049,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan batas Σm_ν < 0,072 eV (DESI+Planck dalam model ΛCDM datar) terhadap massa yang diperlukan untuk menurunkan S_8 dari 0,83 ke 0,78.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Jelaskan secara kualitatif mengapa menaikkan Σm_ν menuntut penyesuaian H_0 dan Ω_m agar jarak D_M ke CMB tetap sesuai.</p>
+  <p><strong>Contoh terhitung:</strong> Menaikkan Σm_ν menekan pertumbuhan struktur σ_8 (efek free-streaming), namun sekaligus mengurangi fraksi CDM untuk ω_m tetap dan menggeser D_M(z_*), sehingga harus dikompensasi dengan menurunkan H_0 agar posisi puncak CMB θ_* tidak rusak. <strong>Latihan:</strong> Mengapa batas atas DESI+Planck Σm_ν < 0,072 eV (95% CL) mempersempit ruang solusi massa neutrino terhadap ketegangan S_8?</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas hirarki massa neutrino normal versus terbalik secara fisika partikel rinci.</p>
   <h4>Keterkaitan</h4>
@@ -2075,7 +2075,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Buat matriks keputusan dua kolom membandingkan tanda observasional khas yang diharapkan pada skenario sistematis barion vs fisika baru gravitasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Jika pemotongan skala kecil (θ < 10') membuat S_8 DES Y6 naik dari 0,789 ke 0,825, hipotesis mana yang memperoleh dukungan lebih kuat?</p>
+  <p><strong>Contoh terhitung:</strong> Jika pemotongan skala sudut kecil (θ < 10') menaikkan nilai S_8 DES Y6 dari 0,789 ke 0,825 (kembali menyentuh 1σ Planck), hasil ini memberi dukungan kuat bagi hipotesis sistematis umpan balik barionik pada skala non-linier dibanding modifikasi gravitasi global. <strong>Latihan:</strong> Sebaliknya, jelaskan kesimpulan yang akan diambil bila nilai S_8 justru tetap rendah (~0,78) meskipun seluruh data skala kecil k > 0,2 h Mpc⁻¹ telah dibuang.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memihak satu teori spekulatif tunggal.</p>
   <h4>Keterkaitan</h4>
@@ -2106,7 +2106,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji signifikansi z-score dari konstanta kosmologis: |w − (−1)| / σ_w. Untuk w = −1,03 ± 0,03, nilai z = 1,0σ (konsisten penuh dengan Λ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung faktor pertumbuhan atau peluruhan kerapatan ρ_DE(z)/ρ_DE(0) = (1+z)^(3(1+w)) pada z = 1 untuk w = −0,90, w = −1,00, dan w = −1,10.</p>
+  <p><strong>Contoh terhitung:</strong> Evaluasi faktor densitas ρ_DE(z=1)/ρ_DE(0) = 2^(3(1+w)): untuk w = −0,90 diperoleh 2^(0,30) = 1,231 (+23,1% lebih padat dulu); untuk w = −1,00 diperoleh 1,000 (konstan); untuk w = −1,10 diperoleh 2^(−0,30) = 0,812 (dulu lebih rendah). <strong>Latihan:</strong> Hitung rasio ρ_DE(z=2)/ρ_DE(0) untuk nilai w = −0,85 dan w = −1,15.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan teoretis medan skalar Lagrangian quintessence tidak diturunkan secara penuh.</p>
   <h4>Keterkaitan</h4>
@@ -2132,7 +2132,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi perilaku asimtotik CPL di masa lalu jauh (z → ∞, a → 0): w(z → ∞) → w_0 + w_a. Ini mencegah divergensi tak terhingga yang terjadi pada model linier w(z) = w_0 + w_1 z.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila w_0 = −0,75 dan w_a = −1,0, hitung nilai w(z) pada z = 0,5, z = 1, dan z = ∞ serta tentukan di redshift berapa garis w(z) memotong batas fantom −1.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk contoh parametrisasi CPL w_0 = −0,75 dan w_a = −1,0: pada z = 0,5 (a = 2/3), w = −0,75 − 1/3 = −1,083; pada z = 1 (a = 0,5), w = −1,25; dan pada z → ∞ (a → 0), w → −1,75. Kurva memotong batas −1 saat 1 − a = 0,25 → a = 0,75 (z = 0,33). <strong>Latihan:</strong> Ulangi perhitungan nilai w(z) pada z = 0,5 dan z = 1,0 untuk parameter w_0 = −0,80 dan w_a = −0,60.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada interpretasi data 2024; pembaruan rilis DESI berikutnya di luar cakupan sitasi tetap harus diverifikasi saat terbit.</p>
   <h4>Keterkaitan</h4>
@@ -2158,7 +2158,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selesaikan persamaan w_0 + w_a(1 − a_cross) = −1 untuk mencari z_cross = (1/a_cross) − 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Menggunakan parameter ilustratif w_0 = −0,727 dan w_a = −1,05, hitung redshift tempat w(z) memotong garis −1.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan w_0 = −0,727 dan w_a = −1,05, syarat w(a_cross) = −1 memberi 1 − a_cross = (−1 + 0,727)/(−1,05) = 0,260, sehingga a_cross = 0,740 dan redshift persilangan fantom ialah z_cross = (1/0,740) − 1 = 0,351. <strong>Latihan:</strong> Hitung z_cross untuk pasangan parameter w_0 = −0,70 dan w_a = −1,20.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan kestabilan perturbasi medan k-essence atau Horndeski.</p>
   <h4>Keterkaitan</h4>
@@ -2184,7 +2184,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa ketegangan dengan fisika osilasi neutrino terestrial: batas bawah hirarki normal Σm_ν ≥ 0,059 eV, dan hirarki terbalik Σm_ν ≥ 0,099 eV.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Jelaskan mengapa batas atas kosmologis Σm_ν < 0,072 eV (95% CL) dalam model datar ΛCDM mulai memberi tekanan kuat terhadap hirarki massa neutrino terbalik.</p>
+  <p><strong>Contoh terhitung:</strong> Karena batas bawah hirarki massa neutrino terbalik ialah Σm_ν ≥ 0,099 eV sedangkan batas atas kosmologi datar ΛCDM DESI+Planck (95% CL) ialah < 0,072 eV, hirarki terbalik mengalami tekanan >2σ bila asumsi model dasar ΛCDM berlaku mutlak. <strong>Latihan:</strong> Berapa persen selisih antara batas atas 0,072 eV dan batas bawah hirarki normal 0,059 eV?</p>
   <h4>Batas Cakupan</h4>
   <p>Detail eksperimen osilasi neutrino detektor bawah tanah tidak dibahas di buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -2210,7 +2210,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji signifikansi: perhitungkan jumlah fitur bebas yang diamati; anomali 2,5σ di satu sudut multipol sering muncul murni akibat kebetulan ketika memeriksa puluhan fitur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Berapa peluang menemukan minimal satu fluktuasi ≥2σ apabila Anda menjalankan 20 pengujian independen sekaligus (1 − 0,9545²⁰)?</p>
+  <p><strong>Contoh terhitung:</strong> Untuk satu pengujian Gaussian, peluang memperoleh fluktuasi ≥2σ ialah 4,55% (peluang tidak muncul 95,45%). Dalam 20 pengujian independen, peluang muncul minimal satu fluktuasi ≥2σ ialah 1 − (0,9545)²⁰ = 1 − 0,394 = 60,6%. <strong>Latihan:</strong> Hitung peluang muncul minimal satu fluktuasi ≥2σ apabila Anda menjalankan 10 pengujian independen.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas klaim multiverse atau tabrakan gelembung yang tidak teruji.</p>
   <h4>Keterkaitan</h4>
@@ -2241,7 +2241,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung rasio ρ_Pl / ρ_Λ dan konversi ke skala energi per derajat kebebasan (k_B T setara ρ_Λ c²)^(1/4) ≈ 2,3 meV.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Verifikasi bahwa skala energi (ρ_Λ c² × (ħc)³)^(1/4) bernilai sekitar 2,3 milielektronvolt (meV), bandingkan dengan skala massa neutrino (~0,05 eV).</p>
+  <p><strong>Contoh terhitung:</strong> Menggunakan u_Λ = ρ_Λ c² = 5,24×10⁻¹⁰ J m⁻³ dan ħc = 3,162×10⁻²⁶ J m: skala energi (u_Λ (ħc)³)^(1/4) = (1,656×10⁻⁸⁶)^(1/4) = 3,59×10⁻²² J = 2,24 meV (sekitar 2,3 milielektronvolt, setara orde massa neutrino). <strong>Latihan:</strong> Hitung rasio logaritmik log₁₀(ρ_Pl/ρ_Λ) menggunakan ρ_Pl = 5,16×10⁹⁶ kg m⁻³ dan ρ_Λ = 5,83×10⁻²⁷ kg m⁻³.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan diagram Feynman atau mekanisme renormalisasi gravitasi kuantum.</p>
   <h4>Keterkaitan</h4>
@@ -2267,7 +2267,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan rumus log₁₀(ρ_Λ/ρ_m) = log₁₀(2,17) − 3 log₁₀(1+z) untuk memetakan seberapa sempit jendela kesetaraan dalam rentang waktu kosmik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung faktor skala a dan perkiraan waktu masa depan ketika ρ_Λ/ρ_m mencapai 1000 kali lebih besar daripada masa kini.</p>
+  <p><strong>Contoh terhitung:</strong> Dari ρ_Λ/ρ_m = 2,17 a³, agar rasio ini mencapai 1000 kali nilai hari ini (2170), faktor skala harus mencapai a = (1000)^(1/3) = 10,0. Pada era de Sitter (τ_Λ = 17,54 Gyr), ini tercapai dalam Δt ≈ 17,54 × ln(10) = 40,4 Gyr mendatang. <strong>Latihan:</strong> Hitung berapa faktor skala a dan waktu masa depan Δt (dalam Gyr) saat ρ_Λ/ρ_m mencapai 10⁶ kali lebih besar dari hari ini.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas argumen filosofis prinsip antropik secara berkepanjangan (cukup sebagai salah satu usulan klasik Weinberg).</p>
   <h4>Keterkaitan</h4>
@@ -2293,7 +2293,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan gradien logaritmik α ≡ d ln ρ / d ln r di dekat pusat: NFW memberi α ≈ −1, sedangkan profil core memberi α ≈ 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung rasio ρ(0,1 r_s) / ρ(r_s) untuk profil NFW standar dan bandingkan dengan profil core sederhana ρ(r) = ρ_0 / [1 + (r/r_s)²].</p>
+  <p><strong>Contoh terhitung:</strong> Bandingkan rasio kerapatan ρ(0,1 r_s)/ρ(r_s): profil NFW memberi [(0,1)⁻¹(1,1)⁻²] / [(1)⁻¹(2)⁻²] = 8,26 / 0,25 = 33,1× lebih padat di pusat; profil core datar memberi [1 + 0,01]⁻¹ / [1 + 1]⁻¹ = 0,99 / 0,5 = 1,98× saja. <strong>Latihan:</strong> Hitung rasio ρ(0,05 r_s)/ρ(r_s) untuk kedua profil (NFW versus core datar) dan amati tajamnya divergensi cusp.</p>
   <h4>Batas Cakupan</h4>
   <p>Ulasan sifat kandidat partikel SIDM atau ultralight axion dirujuk ke Buku 38.</p>
   <h4>Keterkaitan</h4>
@@ -2319,7 +2319,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan jumlah satelit Bima Sakti yang diketahui tahun 1999 (~11 klasik) versus tahun 2020-an (>60 termasuk ultra-faint) yang secara dramatis mempersempit kesenjangan teori–observasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Jika sebuah subhalo bermassa 10⁹ M_⊙ hanya berhasil mempertahankan 0,1% massanya menjadi bintang, hitung massa bintang galaksi kerdil yang terbentuk.</p>
+  <p><strong>Contoh terhitung:</strong> Jika sebuah subhalo materi gelap bermassa total 10⁹ M_⊙ hanya mampu mempertahankan 0,1% (10⁻³) massanya menjadi bintang akibat reionisasi dan angin supernova, massa bintang galaksi kerdil yang terbentuk ialah M_* = 10⁶ M_⊙. <strong>Latihan:</strong> Hitung perkiraan massa bintang apabila efisiensi pembentukan bintang hanya 0,01% pada halo bermassa 5×10⁸ M_⊙.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada interaksi dengan prediksi ΛCDM; evolusi bintang spesifik dirujuk ke buku galaksi (Buku 27).</p>
   <h4>Keterkaitan</h4>
@@ -2345,7 +2345,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi tiga tanda batas: (1) energi terlalu tinggi (t < t_Pl), (2) skala terlalu kecil & non-linier (r < 1 kpc), dan (3) sifat kuantum energi vakum (ρ_Λ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung radius faktor skala relatif terhadap hari ini saat kepadatan radiasi mencapai ρ_Pl (gunakan ρ_r ∝ a⁻⁴ dan ρ_r,0 ≈ 7,86×10⁻³¹ kg m⁻³).</p>
+  <p><strong>Contoh terhitung:</strong> Dengan ρ_r ∝ a⁻⁴, ρ_r,0 = 7,86×10⁻³¹ kg m⁻³, dan ρ_Pl = 5,16×10⁹⁶ kg m⁻³: rasio ρ_Pl/ρ_r,0 = 6,56×10¹²⁶, sehingga faktor skala ekstrapolasi klasik saat menyentuh densitas Planck ialah a_Pl = (6,56×10¹²⁶)^(−1/4) ≈ 1,98×10⁻³². <strong>Latihan:</strong> Hitung suhu CMB ekstrapolasi klasik pada a_Pl menggunakan T = T_0/a_Pl dengan T_0 = 2,7255 K dan bandingkan terhadap suhu Planck T_Pl ≈ 1,42×10³² K.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teori dawai atau loop quantum gravity secara matematis.</p>
   <h4>Keterkaitan</h4>
@@ -2376,7 +2376,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung rasio perbesaran faktor skala tiap 100 Gyr pada era de Sitter: a(t + Δt)/a(t) ≈ exp(Δt/τ_Λ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Menggunakan τ_Λ = 17,54 Gyr, hitung berapa kali ukuran jarak komoving antar-gugus tak terikat mengembang setelah 100 Gyr.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan konstanta waktu de Sitter τ_Λ = 1/(H_0 √Ω_Λ) = 17,54 Gyr, dalam Δt = 100 Gyr ke depan faktor skala antar-gugus tak terikat memuai sebesar exp(100/17,54) = exp(5,701) = 299 kali lipat. <strong>Latihan:</strong> Hitung berapa kali ukuran jarak antar-gugus tak terikat akan memuai setelah Δt = 50 Gyr menggunakan τ_Λ = 17,54 Gyr.</p>
   <h4>Batas Cakupan</h4>
   <p>Berpijak pada asumsi tidak adanya peluruhan vakum atau perubahan w di masa depan.</p>
   <h4>Keterkaitan</h4>
@@ -2402,7 +2402,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk lubang hitam bermassa matahari, t_evap ≈ 2,1×10⁶⁷ tahun. Gunakan penskalaan M³ untuk menghitung waktu penguapan lubang hitam supermasif 10¹⁰ M_⊙ (~10⁹⁷–10¹⁰⁰ tahun).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung perkiraan waktu penguapan Hawking untuk lubang hitam bermassa 4×10⁶ M_⊙ (sekitar massa Sagittarius A*).</p>
+  <p><strong>Contoh terhitung:</strong> Dengan hukum skala penguapan Hawking t_evap = 2,1×10⁶⁷ (M/M_⊙)³ tahun, untuk lubang hitam supermasif Sagittarius A* (M ≈ 4×10⁶ M_⊙): t_evap ≈ 2,1×10⁶⁷ × (6,4×10¹⁹) = 1,3×10⁸⁷ tahun. <strong>Latihan:</strong> Hitung perkiraan waktu penguapan Hawking untuk lubang hitam supermasif bermassa 10¹⁰ M_⊙ (dalam tahun).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan radiasi Hawking melalui teori medan kuantum pada ruang melengkung.</p>
   <h4>Keterkaitan</h4>
@@ -2428,7 +2428,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Substitusi nilai Ω_k = −0,002 dan Ω_Λ = 0,685: suku Ω_Λ selalu mendominasi pada a > 1 sehingga H² tidak pernah mencapai nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Untuk model fiktif tanpa energi gelap (Ω_Λ = 0, Ω_r = 0) dengan Ω_m = 2,0 dan Ω_k = −1,0, cari nilai a_max saat H(a_max) = 0.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk model fiktif tanpa energi gelap (Ω_Λ = 0, Ω_r = 0) dengan Ω_m = 2,0 dan Ω_k = −1,0, syarat titik balik H(a_max) = 0 memberi 2,0/a_max³ − 1,0/a_max² = 0 → 2,0/a_max = 1,0 → a_max = 2,0 (semesta berbalik runtuh saat 2× ukuran hari ini). <strong>Latihan:</strong> Hitung a_max apabila Ω_m = 1,2 dan Ω_k = −0,2 (tanpa energi gelap dan radiasi).</p>
   <h4>Batas Cakupan</h4>
   <p>Skenario big bounce kuantum sesudah Big Crunch bersifat spekulatif dan di luar kerangka ΛCDM.</p>
   <h4>Keterkaitan</h4>
@@ -2454,7 +2454,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Substitusi w = −1,5, H_0 = 70 km s⁻¹ Mpc⁻¹ (t_H = 13,97 Gyr), dan Ω_m = 0,30 ke rumus aproksimasi untuk memverifikasi t_rip − t_0 ≈ 22,3 Gyr.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Apabila data membatasi w = −1,03 (masih selaras 1σ dengan −1), hitung batas bawah waktu sisa minimum menuju Big Rip menggunakan Ω_m = 0,315 dan H_0 = 67,4 km s⁻¹ Mpc⁻¹ (~380 Gyr).</p>
+  <p><strong>Contoh terhitung:</strong> Menggunakan rumus Caldwell et al. (2003) t_rip − t_0 ≈ 2/(3|1+w| H_0 √(1−Ω_m)): untuk w = −1,5, H_0 = 70 (t_H = 13,97 Gyr), dan Ω_m = 0,30 diperoleh 2×13,97 / (1,5×√0,70) = 22,3 Gyr. Bila w = −1,03 (Ω_m = 0,315, t_H = 14,52 Gyr), waktu sisa minimumnya melonjak ke ~390 Gyr. <strong>Latihan:</strong> Hitung waktu sisa menuju Big Rip apabila w = −1,20, H_0 = 67,36 km s⁻¹ Mpc⁻¹ (t_H = 14,52 Gyr), dan Ω_m = 0,315.</p>
   <h4>Batas Cakupan</h4>
   <p>Pelanggaran kondisi energi dominan (DEC) dan kestabilan vakum kuantum energi fantom hanya disinggung konseptual.</p>
   <h4>Keterkaitan</h4>
@@ -2480,7 +2480,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rangkum perbandingan tiga takdir akhir (Heat Death, Big Crunch, Big Rip) dalam matriks ringkas berdasarkan parameter (w, Ω_Λ, Ω_k) dan status dukungan data observasi terkini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan sintesis akhir: Susun ringkasan satu halaman yang menyambungkan persamaan Friedmann (Bab 2), 6 parameter Planck (Bab 4), segitiga CMB+BAO+SN (Bab 11), ketegangan H_0/S_8 (Bab 14–15), dan proyeksi takdir akhir (Bab 18).</p>
+  <p><strong>Contoh terhitung:</strong> Sintesis akhir dalam matriks 3 takdir: (1) Heat Death (w = −1, Ω_Λ > 0; didukung terkuat oleh data saat ini); (2) Big Crunch (memerlukan Ω_Λ efektif negatif atau peluruhan vakum; belum didukung); (3) Big Rip (memerlukan w < −1 konstan; tertekan jika w = −1 tetap dalam 1σ). <strong>Latihan:</strong> Tuliskan satu paragraf sintesis (4–5 kalimat) yang menghubungkan nilai Ω_m = 0,315, Ω_Λ = 0,685, dan H_0 = 67,4 dengan jembatan menuju kalibrasi tangga jarak lokal di Buku 40.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail potensial Higgs elektroweak secara kuantum penuh.</p>
   <h4>Keterkaitan</h4>
@@ -2504,7 +2504,7 @@
   <li><strong>Caldwell2003:</strong> Caldwell, R. R., Kamionkowski, M., & Weinberg, N. N. (2003). Phantom energy and cosmic doomsday. Physical Review Letters, 91(7), 071301. https://arxiv.org/abs/astro-ph/0302506</li>
   <li><strong>Carroll2001:</strong> Carroll, S. M. (2001). The cosmological constant. Living Reviews in Relativity, 4, 1. https://doi.org/10.12942/lrr-2001-1</li>
   <li><strong>Chevallier2001:</strong> Chevallier, M., & Polarski, D. (2001). Accelerating universes with scaling dark matter. International Journal of Modern Physics D, 10(2), 213–223. https://doi.org/10.1142/S0218271801000822</li>
-  <li><strong>DESI2024:</strong> DESI Collaboration (Adame, A. G., et al.). (2024). DESI 2024 VI: Cosmological constraints from the measurements of baryon acoustic oscillations. Journal of Cosmology and Astroparticle Physics. https://arxiv.org/abs/2404.03002</li>
+  <li><strong>DESI2024:</strong> DESI Collaboration (Adame, A. G., et al.). (2024). DESI 2024 VI: Cosmological constraints from the measurements of baryon acoustic oscillations. arXiv:2404.03002 (pracetak resmi kolaborasi DESI). https://arxiv.org/abs/2404.03002</li>
   <li><strong>DESY6_2026:</strong> Abbott, T. M. C., et al. (DES Collaboration). (2026). Dark Energy Survey Year 6 cosmic shear and combined cosmological constraints (arXiv review). https://arxiv.org/pdf/2602.12238</li>
   <li><strong>DiValentino2021:</strong> Di Valentino, E., et al. (2021). In the realm of the Hubble tension—a review of solutions. Classical and Quantum Gravity, 38(15), 153001. https://doi.org/10.1088/1361-6382/ac086d</li>
   <li><strong>Dodelson2020:</strong> Dodelson, S., & Schmidt, F. (2020). Modern Cosmology (2nd ed.). Academic Press.</li>
