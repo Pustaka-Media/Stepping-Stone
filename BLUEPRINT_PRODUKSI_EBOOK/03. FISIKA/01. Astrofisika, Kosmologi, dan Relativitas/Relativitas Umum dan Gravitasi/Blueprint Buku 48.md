@@ -11,7 +11,7 @@
 <tr><th>Target Pembaca</th><td>Mahasiswa sarjana fisika/teknik semester awal, pengajar, dan pembaca sains serius dengan penguasaan kalkulus dasar serta aljabar linear elementer</td></tr>
 <tr><th>Konvensi Metrik &amp; Satuan</th><td>Metrik Minkowski Timur-Pantai $(-,+,+,+)$, satuan Sistem Internasional (SI), serta konversi standar fisika energi tinggi ($\mathrm{eV}$, $\mathrm{MeV}$, $\mathrm{GeV}$, $\mathrm{TeV}$)</td></tr>
 <tr><th>Struktur</th><td>18 bab, 93 subbab (masing-masing memuat 7 label Brief wajib + 1 label opsional <em>Kesalahan umum</em>)</td></tr>
-<tr><th>Pustaka Kunci Unik</th><td>143 entri rujukan primer dan buku teks otoritatif</td></tr>
+<tr><th>Pustaka Kunci Unik</th><td>91 entri rujukan primer dan buku teks otoritatif</td></tr>
 </table>
 <p><strong>Ringkasan Eksekutif:</strong> Blueprint ini merancang buku teks terstruktur mengenai teori relativitas khusus Albert Einstein, dimulai dari krisis fisika klasik dan dua postulat dasar, berlanjut ke transformasi Lorentz, dilatasi waktu, kontraksi panjang, ruang-waktu Minkowski, penyelesaian paradoks klasik, pengantar empat-vektor datar, momentum serta energi relativistik ($E = mc^2$), hingga aplikasi mutakhir pada akselerator partikel (LHC Run 3), astrofisika jet AGN/GRB, koreksi harian GPS, uji presisi invariansi Lorentz ($10^{-18}$), serta gerak dipercepat Rindler sebagai jembatan menuju relativitas umum.</p>
 </details>
@@ -316,17 +316,17 @@
   <h4>Kesalahan umum</h4><p>Menganggap muon berubah kelajuannya akibat dilatasi waktu; yang berubah adalah laju peluruhan jam internalnya di kerangka Bumi.</p>
   </details>
   <details>
-  <summary><h3>D. Eksperimen Ives–Stilwell Klasik dan Presisi Tinggi Modern (Botermann 2014)</h3></summary>
-  <p><strong>Catatan:</strong> Menelaah pengujian langsung faktor dilatasi waktu melalui pergeseran Doppler orde dua (transversal) pada berkas ion berkecepatan relativistik.</p>
+  <summary><h3>D. Eksperimen Historis Ives–Stilwell (1938) pada Berkas Kanal Hidrogen</h3></summary>
+  <p><strong>Catatan:</strong> Menelaah pengujian laboratorium pertama yang berhasil mengisolasi pergeseran Doppler transversal orde kedua ($\beta^2$) menggunakan berkas atom hidrogen cepat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menurunkan hubungan $\nu_\parallel \nu_\perp = \nu_0^2$ pada uji Ives–Stilwell dan menafsirkan presisi eksperimen modern.</p>
-  <h4>Poin bahasan</h4><ul><li>Keterbatasan pengamatan sudut tepat $90^\circ$ yang peka terhadap galat sudut kecil</li><li>Trik Ives–Stilwell (1938): mengalikan frekuensi laser sejajar ($\nu_a$) dan berlawanan ($\nu_p$) arah gerak ion untuk menghapus suku Doppler orde satu</li><li>Eksperimen modern cincin simpan ESR Darmstadt (Botermann dkk. 2014) memakai ion $\mathrm{Li}^+$ pada $\beta = 0{,}338$</li><li>Verifikasi hubungan $\gamma\sqrt{1-\beta^2} = 1 \pm 2{,}3\times 10^{-9}$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Frekuensi Doppler kolinear $\nu_a = \nu_0 \sqrt{(1+\beta)/(1-\beta)}$ dan $\nu_p = \nu_0 \sqrt{(1-\beta)/(1+\beta)}$; parameter uji $\hat{\alpha}$ dalam $\nu_a\nu_p/\nu_0^2 = 1 + 2\hat{\alpha}\beta^2$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kalikan keduanya: $\nu_a \nu_p = \nu_0^2 / [\gamma^2(1-\beta^2)]$. Bila relativitas khusus benar, $\sqrt{\nu_a \nu_p} = \nu_0$ tepat (terlepas dari $\beta$); dalam teori non-relativistik tanpa dilatasi waktu, $\nu_a \nu_p = \nu_0^2(1 - \beta^2)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada eksperimen Botermann dkk. (2014) dengan $\beta = 0{,}338$ ($\gamma \approx 1{,}063$), ketelitian spektroskopi resonansi ganda optik-optik memverifikasi dilatasi waktu hingga $2{,}3 \times 10^{-9}$. Latihan: Hitung nilai rasio $\nu_a/\nu_p$ pada $\beta = 0{,}338$ dan bandingkan dengan prediksi klasik.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan menyeluruh batasan parameter SME dari berbagai uji disimpan di Bab 17B.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani pembahasan dilatasi waktu menuju rumus Doppler relativistik penuh di Subbab 4E. Sumber kunci: Ives, H. E., &amp; Stilwell, G. R. (1938), J. Opt. Soc. Am. 28, 215; Botermann, B., et al. (2014), Phys. Rev. Lett. 113, 120405.</p>
-  <h4>Kesalahan umum</h4><p>Menyebut pergeseran rata-rata panjang gelombang dalam Ives–Stilwell hanya berasal dari kecepatan cahaya klasik tanpa dilatasi waktu.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan desain spektroskopi berkas kanal Ives–Stilwell (1938) serta membandingkan pergeseran rata-rata garis Balmer $\mathrm{H}_\beta$ dengan prediksi relativitas khusus.</p>
+  <h4>Poin bahasan</h4><ul><li>Rancangan aparat Ives &amp; Stilwell (1938): tabung kanal hidrogen dengan tegangan pemercepat $7\text{–}20\ \mathrm{kV}$ ($\beta \approx 0{,}004\text{–}0{,}006$)</li><li>Pengukuran serentak garis spektral langsung ke depan dan pantulan cermin ke belakang pada satu pelat fotografi</li><li>Eliminasi efek Doppler orde pertama melalui rata-rata panjang gelombang $\frac{1}{2}(\lambda_b + \lambda_r)$</li><li>Verifikasi pergeseran merah sisa orde kedua $\Delta\lambda_2 = \frac{1}{2}\beta^2 \lambda_0$ sebagai bukti langsung dilatasi waktu jam bergerak</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Untuk garis spektral Balmer $\mathrm{H}_\beta$ ($\lambda_0 = 486{,}1\ \mathrm{nm}$), panjang gelombang teramati ke depan (biru) $\lambda_b = \gamma\lambda_0(1 - \beta)$ dan ke belakang (merah) $\lambda_r = \gamma\lambda_0(1 + \beta)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil rata-rata aritmetika kedua panjang gelombang: $\bar{\lambda} = \frac{\lambda_b + \lambda_r}{2} = \gamma\lambda_0 \approx \lambda_0\left(1 + \frac{1}{2}\beta^2\right)$. Pergeseran pusat garis sebesar $\Delta\lambda_2 = \bar{\lambda} - \lambda_0 = \frac{1}{2}\beta^2\lambda_0$ sepenuhnya berasal dari dilatasi waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada kelajuan ion hidrogen $\beta = 0{,}005$, efek Doppler orde pertama sekitar $\pm 2{,}43\ \mathrm{nm}$, sedangkan pergeseran rata-rata orde kedua bernilai $\Delta\lambda_2 \approx \frac{1}{2}(2{,}5\times 10^{-5})(486{,}1\ \mathrm{nm}) \approx 0{,}0061\ \mathrm{nm}$ ($0{,}061\ \mathrm{\AA}$) yang berhasil diukur Ives &amp; Stilwell. Latihan: Hitung pergeseran orde kedua $\Delta\lambda_2$ untuk tegangan pemercepat proton $18\ \mathrm{kV}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas eksperimen ion tersimpan laser modern di cincin penyimpan ESR (ditempatkan secara khusus dan lengkap pada Bab 17C).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi bukti dilatasi waktu sinar kosmik pada Subbab 4C dan menjadi jembatan menuju uji presisi tinggi di Bab 17C. Sumber kunci: Ives, H. E., &amp; Stilwell, G. R. (1938), An Experimental Study of the Rate of a Moving Atomic Clock, Journal of the Optical Society of America 28(7), 215–226.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap cermin dalam eksperimen Ives–Stilwell hanya berfungsi memperkuat intensitas cahaya, padahal ia krusial untuk membandingkan $\lambda_b$ dan $\lambda_r$ secara simultan agar ketidakpastian kelajuan ion saling meniadakan.</p>
   </details>
   <details>
   <summary><h3>E. Efek Doppler Relativistik Longitudinal dan Transversal</h3></summary>
@@ -374,30 +374,30 @@
   <h4>Kesalahan umum</h4><p>Mengalikan ketiga dimensi volume dengan $1/\gamma$ (memperoleh $V_0/\gamma^3$), padahal hanya satu dimensi sejajar gerak yang menyusut.</p>
   </details>
   <details>
-  <summary><h3>C. Tampilan Visual Relativistik dan Rotasi Terrell–Penrose (1959)</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan apa yang 'diukur' secara simultan oleh jaringan penggaris dengan apa yang 'terlihat' dalam foto sesaat kamera akibat jeda rambat cahaya.</p>
+  <summary><h3>C. Pengukuran Panjang dengan Radar: Metode Gema Cahaya vs. Penggaris Simultan</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan prosedur pengukuran jarak operasional menggunakan gema sinyal radar terhadap pembacaan simultan penggaris yang tersinkronisasi Einstein.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa kubus bergerak cepat tampak terotasi (bukan sekadar gepeng) dalam kamera berkecepatan rana sangat tinggi.</p>
-  <h4>Poin bahasan</h4><ul><li>Perbedaan fundamental antara <em>pengukuran</em> ($\Delta t = 0$) dan <em>penglihatan/fotografi</em> (foton tiba bersamaan di lensa)</li><li>Keterlambatan cahaya dari sisi jauh kubus sehingga bagian belakang tampak 'mengintip' ke depan</li><li>Teorema Terrell–Penrose (1959): untuk benda bersudut pandang kecil, kontraksi Lorentz + waktu rambat cahaya menghasilkan rotasi tampak sebesar $\sin\theta' = \beta$ (atau sudut $\arccos\beta$)</li><li>Mengapa bola tetap terlihat bulat dalam foto relativistik meski secara geometris berupa ellipsoid pipih</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Sudut rotasi tampak Terrell $\alpha$ memenuhi $\cos\alpha = \beta$ (untuk pengamat di sudut $90^\circ$ saat benda melintas).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Foton dari ujung belakang kubus berlebar $L$ menempuh jarak ekstra $L$, sehingga dipancarkan waktu $\Delta t = L/c$ lebih awal. Selama waktu itu kubus maju sejauh $vL/c = \beta L$, sehingga sisi belakang tepat tampak terlihat selebar $\beta L$!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah kubus melintas tegak lurus kamera pada $\beta = 0{,}6$ ($\gamma = 1{,}25$). Sisi depannya tampak menyusut menjadi $L/\gamma = 0{,}8L$, sementara sisi belakang yang tersembunyi terlihat selebar $\beta L = 0{,}6L$. Rasio proyeksinya tepat sama dengan kubus utuh yang diputar sebesar $\arcsin(0{,}6) = 36{,}9^\circ$! Latihan: Mengapa bola bergerak tampak tetap bulat pada foto, bukan berbentuk oval?</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas efek pergeseran warna Doppler pada citra simulasi komputer (<em>ray-tracing</em> lanjut).</p>
-  <h4>Keterkaitan</h4><p>Mencegah miskonsepsi populer saat memvisualisasikan benda bergerak cepat. Sumber kunci: Terrell, J. (1959), Phys. Rev. 116, 1041; Penrose, R. (1959), Proc. Cambridge Philos. Soc. 55, 137.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan hasil foto kamera berkecepatan tinggi dengan panjang terukur kontraksi Lorentz.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan panjang sejati batang bergerak dari waktu pancar $t_1$ dan waktu terima gema $t_2$ serta membedakannya dari panjang terkontraksi Lorentz.</p>
+  <h4>Poin bahasan</h4><ul><li>Prosedur radar Einstein–Bondi untuk menentukan koordinat peristiwa jauh $(t, x) = (\frac{t_2+t_1}{2}, \frac{c(t_2-t_1)}{2})$</li><li>Perbedaan jarak radar satu arah terhadap panjang batang yang bergerak relatif terhadap stasiun pengamat</li><li>Pengaruh efek waktu tempuh cahaya (light-travel-time) pada pembacaan gema dari ujung depan dan ujung belakang batang</li><li>Mengapa prosedur radar tetap menghasilkan panjang kontraksi $L = L_0/\gamma$ setelah efek gerak batang dikompensasi</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Sebuah stasiun radar memancarkan pulsa pada waktu $t_1$ yang memantul di target bergerak pada peristiwa $(t_r, x_r)$ lalu kembali pada waktu $t_2$. Koordinat radar peristiwa pantul adalah $t_r = \frac{1}{2}(t_2 + t_1)$ dan $x_r = \frac{c}{2}(t_2 - t_1)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menentukan panjang batang bergerak berkecepatan $v$, pantulkan dua sinyal pada dua ujung batang sehingga waktu pantul terhitung sama ($t_{rA} = t_{rB}$). Selisih posisi terhitung $x_{rB} - x_{rA}$ harus tepat sama dengan $L_0\sqrt{1 - v^2/c^2}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Batang sepanjang sejati $L_0 = 10\ \mathrm{m}$ bergerak menjauh dengan $\beta = 0{,}6$ ($\gamma = 1{,}25$). Dua pantulan yang dicatat simultan pada $t_r = 0$ memberi selisih posisi radar $L = 10/1{,}25 = 8{,}0\ \mathrm{m}$. Latihan: Tentukan pasangan waktu pancar dan terima $(t_1, t_2)$ agar dua pulsa memantul tepat simultan pada $t_r = 0$ di kedua ujung batang tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas tampilan foto optik kubus maupun efek rotasi Terrell–Penrose yang dibahas tuntas pada Bab 9D.</p>
+  <h4>Keterkaitan</h4><p>Memperluas definisi operasional pengukuran simultan dari Subbab 5A dan menjadi metode dasar yang relevan untuk navigasi jarak jauh di Bab 16. Sumber kunci: Bondi, H. (1964), Relativity and Common Sense (Doubleday); d'Inverno, R. (1992), Introducing Einstein's Relativity (Oxford University Press, Bab 2).</p>
+  <h4>Kesalahan umum</h4><p>Mengambil selisih waktu tiba dua gema cahaya $\Delta t_2$ dan langsung mengalikannya dengan $c/2$ tanpa mengoreksi apakah kedua pantulan benar-benar terjadi secara simultan di kerangka radar.</p>
   </details>
   <details>
-  <summary><h3>D. Paradoks Tiang dan Gudang (Ladder/Barn Paradox)</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan kontradiksi klasik antara pelari cepat yang melihat gudang menyusut vs. pengamat gudang yang melihat tiang menyusut.</p>
+  <summary><h3>D. Kontraksi Panjang pada Kerangka Umum dan Transformasi Sudut Batang Miring</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus perubahan panjang sekaligus kemiringan sudut sebuah batang dua dimensi yang tidak sejajar dengan arah gerak relatif pengamat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan secara kuantitatif bagaimana relativitas simultanitas membuat kedua pengamat sepakat tentang apakah tiang pernah berada di dalam gudang pada titik lokal yang sama.</p>
-  <h4>Poin bahasan</h4><ul><li>Pernyataan paradoks: tiang ($L_{0,t} = 20\ \mathrm{m}$) berlari dengan $\gamma = 2$ menuju gudang ($L_{0,g} = 12\ \mathrm{m}$)</li><li>Kerangka gudang: tiang menyusut menjadi $10\ \mathrm{m} < 12\ \mathrm{m}$, sehingga kedua pintu dapat ditutup dan dibuka bersamaan</li><li>Kerangka pelari: gudang menyusut menjadi $6\ \mathrm{m} < 20\ \mathrm{m}$, sehingga pintu depan ditutup lebih dulu lalu dibuka sebelum pintu belakang ditutup</li><li>Ketiadaan paradoks saat menguji kejadian penumbukan lokal (ujung belakang vs. pintu belakang)</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Selisih waktu antara penutupan pintu depan dan belakang di kerangka pelari: $\Delta t' = -\gamma v L_{0,g}/c^2$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Di kerangka gudang, kedua pintu menutup di $t = 0$ pada $x_B = 0$ dan $x_D = 12\ \mathrm{m}$. Transformasi Lorentz ke pelari ($v = 0{,}866c, \gamma = 2$): $t'_D - t'_B = -2(0{,}866)(12)/c = -20{,}8/c \approx -69{,}3\ \mathrm{ns}$ (pintu depan menutup 69,3 ns lebih awal!).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada skenario di atas, ketika tiang menabrak dinding belakang yang kokoh permanen, gelombang kejut mekanis hanya merambat paling cepat sekelajuan suara (jauh di bawah $c$), sehingga bagian belakang tiang tetap masuk ke dalam gudang sebelum 'tahu' ujung depannya telah menabrak! Latihan: Hitung kecepatan minimum agar tiang $20\ \mathrm{m}$ tepat muat di gudang $10\ \mathrm{m}$ menurut pengamat gudang.</p>
-  <h4>Batas Cakupan</h4><p>Diskusi detail propagasi gelombang kejut dalam benda pejal relativistik (ketiadaan benda tegar sempurna) dituntaskan pada Bab 9B.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat penguasaan relativitas simultanitas (Bab 2D) dan menyiapkan analisis paradoks Bell (Bab 9A). Sumber kunci: Rindler, W. (1961), Am. J. Phys. 29, 365; Taylor, E. F., &amp; Wheeler, J. A. (1992), Spacetime Physics.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap kedua pintu dapat ditutup dan tetap menempel secara simultan menurut kedua pengamat atau mengasumsikan adanya benda tegar sempurna (<em>rigid body</em>).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung panjang total $L'$ dan sudut orientasi $\theta'$ batang miring yang diam di $S$ ketika diamati dari kerangka bergerak $S'$.</p>
+  <h4>Poin bahasan</h4><ul><li>Dekomposisi vektor panjang sejati menjadi komponen sejajar ($L_{0x} = L_0\cos\theta_0$) dan tegak lurus ($L_{0y} = L_0\sin\theta_0$)</li><li>Penerapan kontraksi hanya pada komponen sejajar: $L'_x = L_{0x}/\gamma$ dan $L'_y = L_{0y}$</li><li>Rumus panjang tampak umum $L' = L_0\sqrt{\sin^2\theta_0 + \cos^2\theta_0/\gamma^2}$</li><li>Perubahan sudut orientasi batang memenuhi $\tan\theta' = \gamma\tan\theta_0$ (batang tampak makin tegak)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Batang diam di kerangka $S$ membentuk sudut $\theta_0$ terhadap sumbu-$x$. Di kerangka $S'$ yang bergerak dengan kelajuan $v = \beta c$ sepanjang sumbu-$x$, komponen vektor panjang menjadi $L'_x = L_0\cos\theta_0\sqrt{1-\beta^2}$ dan $L'_y = L_0\sin\theta_0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung besar panjang: $L' = \sqrt{(L'_x)^2 + (L'_y)^2} = L_0\sqrt{1 - \beta^2\cos^2\theta_0}$. Hitung sudut orientasi baru: $\tan\theta' = \frac{L'_y}{L'_x} = \gamma\tan\theta_0$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Batang sepanjang $L_0 = 2\ \mathrm{m}$ dimiringkan $\theta_0 = 45^\circ$ di $S$ lalu diamati dari $S'$ berkecepatan $\beta = 0{,}8$ ($\gamma = 5/3$). Komponen $L'_x = 0{,}6\sqrt{2}\ \mathrm{m}$ dan $L'_y = \sqrt{2}\ \mathrm{m}$, sehingga $L' \approx 1{,}65\ \mathrm{m}$ dan $\theta' = \arctan(5/3) \approx 59{,}0^\circ$. Latihan: Tunjukkan bahwa untuk $\theta_0 = 0^\circ$ dan $\theta_0 = 90^\circ$, rumus umum kembali ke kontraksi sejajar dan invariansi transversal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas skenario paradoks dua pintu gudang (Ladder–Barn Paradox), yang dibahas khusus dan lengkap pada Bab 9A.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan simetri kontraksi panjang Subbab 5B dan menjadi prasyarat geometris untuk memahami transformasi arah sinar/aberasi pada Bab 6D. Sumber kunci: French, A. P. (1968), Special Relativity (W. W. Norton, Bab 4); Morin, D. (2008), Introduction to Classical Mechanics (Cambridge University Press, Bab 11).</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan panjang total $L_0$ dari batang miring dengan $1/\gamma$ secara langsung sehingga keliru ikut memendekkan komponen yang tegak lurus terhadap arah gerak.</p>
   </details>
   <details>
   <summary><h3>E. Penyatuan Dilatasi Waktu dan Kontraksi Panjang pada Muon Atmosfer</h3></summary>
@@ -470,18 +470,17 @@
   <h4>Kesalahan umum</h4><p>Menukar tanda $+\beta$ dan $-\beta$ sehingga memfokuskan berkas ke arah belakang sumber.</p>
   </details>
   <details>
-  <summary><h3>E. Batas Kausal c: Kecepatan Grup, Fase, dan Superluminal Semu</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan mengapa tidak ada informasi atau materi bermassa yang dapat melampaui $c$ sembari mengklasifikasikan berbagai fenomena 'tampak melebihi $c$'.</p>
+  <summary><h3>E. Kecepatan Penutupan (Closing Speed), Kecepatan Fase/Grup, dan Superluminal Geometris</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan kecepatan relatif Einstein terhadap laju perubahan jarak antara dua objek menurut satu pengamat (kecepatan penutupan) serta menjelaskan mengapa titik bayangan atau bilah gunting boleh menyapu lebih cepat dari $c$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan kecepatan sinyal (kausal) dari kecepatan fase, kecepatan bayangan, dan titik potong gunting.</p>
-  <h4>Poin bahasan</h4><ul><li>Kecepatan fase $v_p = \omega/k$ dalam plasma atau pandu gelombang yang boleh melebihi $c$</li><li>Kecepatan grup $v_g = d\omega/dk$ dan kecepatan muka sinyal Sommerfeld–Brillouin</li><li>Fenomena superluminal geometris: titik potong gunting raksasa dan sapuan berkas mercusuar di Bulan</li><li>Mengapa sinyal lebih cepat dari $c$ memungkinkan pelanggaran kausalitas (kirim pesan ke masa lalu) via boost Lorentz</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Pada plasma dengan frekuensi potong $\omega_p$: $\omega^2 = \omega_p^2 + c^2 k^2$, sehingga $v_p v_g = c^2$ dengan $v_p > c$ dan $v_g < c$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika sinyal informasi merambat dengan kecepatan $u > c$ di kerangka $S$ ($
-\Delta x = u\Delta t$), maka terdapat boost Lorentz dengan $c^2/u < v < c$ yang membalik urutan waktu menjadi $\Delta t' = \gamma\Delta t(1 - vu/c^2) < 0$!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Apabila sinyal hipotetis dikirim dengan laju $u = 2c$ sepanjang $x$, setiap pengamat yang bergerak dengan $v = 0{,}6c$ melihat sinyal tiba <em>sebelum</em> dikirim ($1 - 0{,}6 \times 2 = -0{,}2 < 0$). Latihan: Berikan 2 contoh fenomena dengan laju teramati $> c$ yang tidak memindahkan informasi antar-titik.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan kuantitatif gerak superluminal semu di jet blazar dibahas terperinci di Bab 15B.</p>
-  <h4>Keterkaitan</h4><p>Membuka jalan langsung ke struktur kausalitas ruang-waktu Minkowski pada Bab 7. Sumber kunci: Brillouin, L. (1960), Wave Propagation and Group Velocity (Academic Press); Tolman, R. C. (1917), The Theory of the Relativity of Motion.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap kecepatan fase $v_p > c$ dalam pandu gelombang membuktikan adanya transmisi informasi superluminal.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung kecepatan penutupan hingga $2c$, membedakan kecepatan fase ($v_p$) dari kecepatan grup ($v_g$) dalam medium dispersif, dan mengidentifikasi fenomena superluminal geometris murni.</p>
+  <h4>Poin bahasan</h4><ul><li>Perbedaan tegas antara kecepatan penutupan (maksimum $2c$ di satu kerangka) dan kecepatan relatif antar-objek (selalu $< c$)</li><li>Kecepatan fase $v_p = \omega/k$ yang dapat melampaui $c$ di dalam plasma atau pandu gelombang tanpa membawa informasi</li><li>Kecepatan grup $v_g = d\omega/dk$ dan hubungannya dengan perambatan paket energi gelombang</li><li>Contoh geometris murni: titik potong bilah gunting raksasa dan sapuan bintik laser di permukaan Bulan</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Untuk dua partikel bergerak saling mendekat pada kerangka laboratorium dengan kecepatan $u_1$ dan $-u_2$, kecepatan penutupan di kerangka laboratorium adalah $v_{\text{tutup}} = u_1 + u_2 \le 2c$. Pada gelombang bidang, $v_p = \omega/k$ dan $v_g = d\omega/dk$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dalam plasma bebas dengan relasi dispersi $\omega^2 = \omega_p^2 + c^2 k^2$, hasil kali kedua kecepatan memenuhi $v_p v_g = c^2$. Karena $v_p > c$, kecepatan grup tetap subluminal ($v_g < c$). Untuk bintik laser yang diputar dengan kecepatan sudut $\Omega$ pada jarak $R$, laju sapuannya adalah $v_{\text{sapu}} = \Omega R$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua berkas proton LHC yang saling berhadapan masing-masing $\beta \approx 0{,}99999999$ memiliki kecepatan penutupan $v_{\text{tutup}} \approx 2c$ di detektor ATLAS, tetapi menurut salah satu proton, rekannya tetap mendekat dengan laju $< c$. Bintik laser di Bulan ($R = 3{,}84 \times 10^8\ \mathrm{m}$) yang diputar $1\ \mathrm{rad\ s^{-1}}$ menyapu dengan $v_{\text{sapu}} \approx 1{,}28c$. Latihan: Hitung $v_p$ dan $v_g$ di dalam plasma ketika $\omega = 2\omega_p$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pembalikan urutan waktu $\Delta t' < 0$ pada sinyal kausal atau argumen antitelepon Tolman (keduanya dibahas khusus melalui diagram Minkowski pada Bab 7E).</p>
+  <h4>Keterkaitan</h4><p>Menutup pembahasan kinematika kecepatan pada Bab 6 sekaligus membedakan fenomena semu dari larangan kausalitas kerucut cahaya di Bab 7E. Sumber kunci: Griffiths, D. J. (2017), Introduction to Electrodynamics (4th ed., Cambridge University Press, Bab 9); Jackson, J. D. (1999), Classical Electrodynamics (3rd ed., Wiley, Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan penutupan $2c$ di antara dua berkas collider melanggar batas Einstein, padahal tidak ada satu pun partikel atau informasi yang bergerak melebihi $c$ di kerangka inersia mana pun.</p>
   </details>
 </details>
 
@@ -522,7 +521,7 @@
   <h4>Poin bahasan</h4><ul><li>Perbedaan konseptual antara waktu koordinat $t$ dan waktu sejati $\tau$ milik partikel</li><li>Prinsip maksimalitas waktu sejati untuk garis dunia lurus (inersia) di ruang-waktu datar</li><li>Perumusan diferensial $d\tau = dt\sqrt{1 - v(t)^2/c^2}$ untuk gerak non-seragam</li><li>Kaitan langsung antara waktu sejati dan umur paruh partikel yang dipercepat</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Waktu sejati diferensial: $d\tau = \frac{1}{c}\sqrt{-ds^2} = dt\sqrt{1 - \beta(t)^2}$ dengan $\beta(t) = v(t)/c$ dan syarat lintasan selalu timelike ($\beta(t) < 1$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung integral garis $\tau_{AB} = \int_{t_A}^{t_B} \sqrt{1 - [v(t)/c]^2}\,dt$ sepanjang lintasan yang menghubungkan peristiwa $A$ dan $B$. Di antara semua lintasan timelike antara $A$ dan $B$, lintasan lurus tanpa percepatan memaksimumkan nilai $\tau_{AB}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jam yang bergerak bolak-balik dengan profil kecepatan segitiga maksimum $\beta_{\max}=0{,}8$ selama $T=10\ \mathrm{tahun}$ di kerangka bumi mencatat $\tau = 10 \int_0^1 \sqrt{1-0{,}64u^2}\,du \approx 8{,}91\ \mathrm{tahun}$. Latihan: Buktikan dengan ketidaksamaan atau kalkulus variasi bahwa lintasan lurus memberi $\tau$ terbesar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jam yang bergerak bolak-balik dengan profil kecepatan segitiga maksimum $\beta_{\max}=0{,}8$ selama $T=10\ \mathrm{tahun}$ di kerangka bumi mencatat $\tau = 10 \int_0^1 \sqrt{1-0{,}64u^2}\,du \approx 8{,}796\ \mathrm{tahun}$ (dibulatkan $8{,}80\ \mathrm{tahun}$). Latihan: Buktikan dengan ketidaksamaan atau kalkulus variasi bahwa lintasan lurus memberi $\tau$ terbesar.</p>
   <h4>Batas Cakupan</h4><p>Tidak memasukkan koreksi potensial gravitasi $\Phi/c^2$ pada elemen waktu sejati (diperkenalkan pada Bab 8E secara fenomenologis dan diturunkan penuh di Buku 49).</p>
   <h4>Keterkaitan</h4><p>Menjadi kunci penyelesaian matematis Paradoks Kembar pada Bab 8B dan definisi empat-kecepatan pada Bab 10B. Sumber kunci: Carroll, S. M. (2004), Spacetime and Geometry (Addison-Wesley, Bab 1); French, A. P. (1968), Special Relativity (W. W. Norton).</p>
   <h4>Kesalahan umum</h4><p>Mengira lintasan terpendek pada kertas diagram Minkowski memiliki waktu sejati paling kecil, padahal dalam metrik Lorentzian justru garis lurus memaksimumkan waktu sejati.</p>
@@ -542,13 +541,13 @@
   </details>
   <details>
   <summary><h3>E. Kausalitas Relativistik dan Larangan Sinyal Superluminal</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis struktur kerucut cahaya masa lalu dan masa depan untuk menunjukkan mengapa transmisi informasi melebihi kelajuan cahaya merusak urutan sebab–akibat.</p>
+  <p><strong>Catatan:</strong> Memetakan struktur kerucut cahaya (masa lalu, masa depan, dan elsewhere) pada diagram Minkowski serta menurunkan paradoks antitelepon Tolman untuk sinyal kausal superluminal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membuktikan keberadaan kerangka inersia yang membalik urutan waktu dua peristiwa spacelike dan membedakan kecepatan fase dari kecepatan sinyal.</p>
-  <h4>Poin bahasan</h4><ul><li>Pembagian ruang-waktu menjadi kerucut masa depan, kerucut masa lalu, dan wilayah 'di tempat lain' (elsewhere)</li><li>Bukti transformasi Lorentz bahwa sinyal dengan $u > c$ dapat diterima sebelum dikirim di kerangka $S'$</li><li>Perbedaan kecepatan fase ($v_p$), kecepatan grup ($v_g$), dan kecepatan muka gelombang (front velocity)</li><li>Mengapa bayangan laser di Bulan yang menyapu lebih cepat dari $c$ tidak melanggar kausalitas</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Pembagian ruang-waktu menjadi kerucut masa depan, kerucut masa lalu, dan wilayah 'di tempat lain' (elsewhere)</li><li>Bukti transformasi Lorentz bahwa sinyal dengan $u > c$ dapat diterima sebelum dikirim di kerangka $S'$</li><li>Konstruksi antitelepon Tolman: dua pengamat saling membalas pesan superluminal hingga balasan tiba sebelum pertanyaan dikirim</li><li>Batas tegas: seluruh interaksi fisis kausal wajib tetap berada di dalam atau pada permukaan kerucut cahaya masa depan</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Dua peristiwa dengan $\Delta x > 0$ dan $\Delta t > 0$ bersifat spacelike bila $u = \Delta x / \Delta t > c$. Dalam kerangka $S'$ berkecepatan $v$, diperoleh $\Delta t' = \gamma(\Delta t - v\Delta x/c^2)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Syarat agar $\Delta t' < 0$ (urutan terbalik) adalah $v > c^2\Delta t/\Delta x = c^2/u$. Karena $u > c$, selalu tersedia nilai $v$ subluminal ($c^2/u < v < c$) yang membalik sebab dan akibat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sinyal hipotetis dikirim sejauh $\Delta x = 10\ \mathrm{tahun\ cahaya}$ dalam $\Delta t = 5\ \mathrm{tahun}$ ($u = 2c$), setiap pengamat bergerak dengan $v > 0{,}5c$ searah pengiriman melihat pesan tiba sebelum dipancarkan. Latihan: Jelaskan mengapa titik cahaya senter yang digeser melintasi layar melengkung tidak membawa informasi melampaui $c$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sinyal hipotetis dikirim sejauh $\Delta x = 10\ \mathrm{tahun\ cahaya}$ dalam $\Delta t = 5\ \mathrm{tahun}$ ($u = 2c$), setiap pengamat bergerak dengan $v > 0{,}5c$ searah pengiriman melihat pesan tiba sebelum dipancarkan. Latihan: Susun skenario antitelepon Tolman dengan dua stasiun bergerak relatif $v = 0{,}6c$ yang saling mengirim sinyal berkecepatan $u = 3c$, lalu tunjukkan balasan tiba sebelum pesan awal dikirim.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas paradoks mekanika kuantum EPR maupun teorema Bell secara formal; fokus hanya pada struktur kausalitas klasik ruang-waktu datar.</p>
   <h4>Keterkaitan</h4><p>Menutup kerangka geometris Bab 7 dan menjadi bekal penting saat membahas efek Cherenkov dan jet superluminal semu di Bab 15. Sumber kunci: Brillouin, L. (1960), Wave Propagation and Group Velocity (Academic Press); Liberati, S., Sonego, S., &amp; Visser, M. (2002), Faster-than-c signals, special relativity, and causality, Annals of Physics 298, 167–185.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa setiap kecepatan yang angkanya melebihi $c$ (seperti kecepatan fase di plasma atau titik bayangan) melanggar teori Einstein.</p>
@@ -758,9 +757,9 @@
   <h4>Poin bahasan</h4><ul><li>Fase gelombang bidang $\phi = \mathbf{k}\cdot\mathbf{x} - \omega t = k_\mu x^\mu$ sebagai skalar invarian</li><li>Sifat null empat-gelombang cahaya di vakum: $k^\mu k_\mu = 0$</li><li>Penurunan efek Doppler untuk sudut rambat sembarang $\theta$</li><li>Efek Doppler transversal (pada $\theta = \pi/2$) sebagai bukti murni dilatasi waktu</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Empat-vektor gelombang: $k^\mu = (\omega/c, k_x, k_y, k_z)$ dengan $|\mathbf{k}| = \omega/c$ di ruang hampa. Dalam kerangka $S'$ yang bergerak $+v$ sepanjang sumbu-$x$, $\omega' = \gamma(\omega - v k_x)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan $k_x = (\omega/c)\cos\theta$ sehingga diperoleh $\omega' = \gamma\omega(1 - \beta\cos\theta)$. Pada sudut $\theta = \pi/2$, $\omega' = \gamma\omega$ (dalam kerangka pengamat yang bergerak tegak lurus sumber).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada eksperimen Ives–Stilwell modern (Botermann et al. 2014, $\beta = 0{,}338$), frekuensi optik yang terukur ke depan dan ke belakang dikalikan untuk mengeliminasi efek orde pertama sehingga mengisolasi faktor $\gamma\sqrt{1-\beta^2} = 1 \pm 2{,}3\times 10^{-9}$. Latihan: Tunjukkan bahwa rumus $\cos\theta' = (\cos\theta - \beta)/(1 - \beta\cos\theta)$ muncul otomatis dari komponen $k'_x/k'^0$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pemancar radio ruang dalam yang melintas tegak lurus Bumi dengan kelajuan $\beta = 0{,}6$ ($\gamma = 1{,}25$), frekuensi nominal $f_0 = 100\ \mathrm{MHz}$ terukur mengalami pergeseran merah transversal menjadi $f = f_0/\gamma = 80\ \mathrm{MHz}$ (ketika sudut pancar di kerangka pengamat $\theta' = 90^\circ$). Latihan: Tunjukkan bahwa rumus $\cos\theta' = (\cos\theta - \beta)/(1 - \beta\cos\theta)$ muncul otomatis dari komponen $k'_x/k'^0$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas indeks bias medium dispersif atau kopling gelombang elektromagnetik terhadap tensor Faraday $F_{\mu\nu}$.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan kembali aberasi cahaya Bab 6 dan Doppler longitudinal Bab 8C ke dalam kerangka empat-vektor tunggal serta mempersiapkan konsep foton $p^\mu = \hbar k^\mu$ pada Bab 12D. Sumber kunci: Botermann, B., Bing, D., Geppert, C., et al. (2014), Test of Time Dilation Using Stored Li+ Ions as Clocks at Relativistic Speed, Physical Review Letters 113, 120405; Griffiths, D. J. (2017), Introduction to Electrodynamics (4th ed., Bab 12).</p>
+  <h4>Keterkaitan</h4><p>Menyatukan kembali aberasi cahaya Bab 6 dan Doppler longitudinal Bab 8C ke dalam kerangka empat-vektor tunggal serta mempersiapkan konsep foton $p^\mu = \hbar k^\mu$ pada Bab 12D. Sumber kunci: Griffiths, D. J. (2017), Introduction to Electrodynamics (4th ed., Bab 12).</p>
   <h4>Kesalahan umum</h4><p>Menukar sudut pancar $\theta$ (di kerangka sumber) dengan sudut terima $\theta'$ (di kerangka pengamat) sehingga membalik tanda faktor $\gamma$ pada efek Doppler transversal.</p>
   </details>
   <details>
@@ -1361,69 +1360,43 @@
 <li>Michelson, A. A., &amp; Morley, E. W. (1887), Am. J. Sci. 34, 333–345.</li>
 <li>Rindler, W. (2006), Relativity: Special, General, and Cosmological (2nd ed., Oxford University Press).</li>
 <li>Kennedy, R. J., &amp; Thorndike, E. M. (1932), Phys. Rev. 42, 400–418.</li>
-<li>Robertson, H. P. (1949), Rev. Mod. Phys. 21, 378.</li>
+<li>Robertson, H. P. (1949), Postulate versus Observation in the Special Theory of Relativity, Reviews of Modern Physics 21, 378–382.</li>
 <li>Pais, A. (1982), Subtle is the Lord (Oxford University Press).</li>
 <li>Lorentz, H. A. (1904), Proc. R. Neth. Acad. Arts Sci. 6, 809.</li>
-<li>Einstein, A. (1905), Ann. Phys. 17, 891–921.</li>
+<li>Einstein, A. (1905), Zur Elektrodynamik bewegter Körper, Annalen der Physik 17, 891–921.</li>
 <li>Morin, D. (2008), Introduction to Classical Mechanics (Cambridge University Press).</li>
 <li>Alväger, T., et al. (1964), Phys. Lett. 12, 260–262.</li>
 <li>de Sitter, W. (1913), Phys. Z. 14, 429.</li>
-<li>Einstein, A. (1905), Ann. Phys. 17, 891.</li>
 <li>Taylor, E. F., &amp; Wheeler, J. A. (1992), Spacetime Physics (2nd ed., W. H. Freeman).</li>
 <li>Resnick, R. (1968), Introduction to Special Relativity (Wiley).</li>
 <li>French, A. P. (1968), Special Relativity (W. W. Norton).</li>
 <li>Einstein, A. (1916), Relativity: The Special and the General Theory (Bab 9).</li>
 <li>Mermin, N. D. (2005), It's About Time (Princeton University Press).</li>
 <li>Kleppner, D., &amp; Kolenkow, R. (2013), An Introduction to Mechanics (2nd ed., Cambridge University Press).</li>
-<li>Rindler, W. (2006), Relativity: Special, General, and Cosmological.</li>
-<li>Particle Data Group (PDG) (2024), Kinematics Review.</li>
+<li>Particle Data Group (2024), Review of Particle Physics, Physical Review D 110, 030001.</li>
 <li>Tung, W.-K. (1985), Group Theory in Physics (World Scientific).</li>
 <li>Jackson, J. D. (1999), Classical Electrodynamics (3rd ed., Wiley).</li>
-<li>Taylor, E. F., &amp; Wheeler, J. A. (1992), Spacetime Physics.</li>
-<li>Carroll, S. (2004), Spacetime and Geometry (Addison-Wesley).</li>
-<li>Morin, D. (2008), Introduction to Classical Mechanics.</li>
-<li>Ashby, N. (2003), Living Rev. Relativ. 6, 1.</li>
+<li>Carroll, S. M. (2004), Spacetime and Geometry (Addison-Wesley).</li>
+<li>Ashby, N. (2003), Relativity in the Global Positioning System, Living Reviews in Relativity 6, 1.</li>
 <li>Thomas, L. H. (1926), The Motion of the Spinning Electron, Nature 117, 514.</li>
-<li>Jackson, J. D. (1999), Classical Electrodynamics (3rd ed., Wiley, Bab 11).</li>
 <li>Feynman, R. P., Leighton, R. B., &amp; Sands, M. (1964), The Feynman Lectures on Physics Vol. I, Ch. 15.</li>
-<li>Carroll, S. (2004), Spacetime and Geometry.</li>
 <li>Frisch, D. H., &amp; Smith, J. H. (1963), Am. J. Phys. 31, 342–355.</li>
 <li>Rossi, B., &amp; Hall, D. B. (1941), Phys. Rev. 59, 223.</li>
-<li>Ives, H. E., &amp; Stilwell, G. R. (1938), J. Opt. Soc. Am. 28, 215.</li>
-<li>Botermann, B., et al. (2014), Phys. Rev. Lett. 113, 120405.</li>
-<li>French, A. P. (1968), Special Relativity.</li>
+<li>Ives, H. E., &amp; Stilwell, G. R. (1938), An Experimental Study of the Rate of a Moving Atomic Clock, Journal of the Optical Society of America 28(7), 215–226.</li>
 <li>Rybicki, G. B., &amp; Lightman, A. P. (1979), Radiative Processes in Astrophysics (Wiley).</li>
-<li>Resnick, R. (1968), Introduction to Special Relativity.</li>
 <li>Purcell, E. M., &amp; Morin, D. J. (2013), Electricity and Magnetism (3rd ed., Cambridge University Press).</li>
-<li>Griffiths, D. J. (2017), Introduction to Electrodynamics.</li>
-<li>Terrell, J. (1959), Phys. Rev. 116, 1041.</li>
-<li>Penrose, R. (1959), Proc. Cambridge Philos. Soc. 55, 137.</li>
-<li>Rindler, W. (1961), Am. J. Phys. 29, 365.</li>
-<li>Frisch, D. H., &amp; Smith, J. H. (1963), Am. J. Phys. 31, 342.</li>
-<li>Kleppner, D., &amp; Kolenkow, R. (2013), An Introduction to Mechanics.</li>
+<li>Bondi, H. (1964), Relativity and Common Sense (Doubleday).</li>
+<li>d'Inverno, R. (1992), Introducing Einstein's Relativity (Oxford University Press).</li>
 <li>Fizeau, H. (1851), C. R. Acad. Sci. 33, 349.</li>
 <li>Zeeman, P. (1914), Proc. R. Neth. Acad. Arts Sci. 17, 445.</li>
-<li>Rybicki, G. B., &amp; Lightman, A. P. (1979), Radiative Processes in Astrophysics.</li>
 <li>Bradley, J. (1728), Phil. Trans. R. Soc. Lond. 35, 637.</li>
-<li>Brillouin, L. (1960), Wave Propagation and Group Velocity (Academic Press).</li>
-<li>Tolman, R. C. (1917), The Theory of the Relativity of Motion.</li>
 <li>Minkowski, H. (1908), Raum und Zeit, Physikalische Zeitschrift 10, 104–111.</li>
-<li>Morin, D. (2008), Introduction to Classical Mechanics (Cambridge University Press, Bab 11).</li>
-<li>Carroll, S. M. (2004), Spacetime and Geometry (Addison-Wesley, Bab 1).</li>
-<li>Griffiths, D. J. (2017), Introduction to Electrodynamics (4th ed., Cambridge University Press, Bab 12).</li>
+<li>Brillouin, L. (1960), Wave Propagation and Group Velocity (Academic Press).</li>
 <li>Liberati, S., Sonego, S., &amp; Visser, M. (2002), Faster-than-c signals, special relativity, and causality, Annals of Physics 298, 167–185.</li>
-<li>Taylor, E. F., &amp; Wheeler, J. A. (1992), Spacetime Physics (2nd ed., W. H. Freeman, Bab 1).</li>
 <li>Langevin, P. (1911), L'évolution de l'espace et du temps, Scientia 10, 31–54.</li>
-<li>Einstein, A. (1905), Zur Elektrodynamik bewegter Körper, Annalen der Physik 17, 891–921.</li>
-<li>Taylor, E. F., &amp; Wheeler, J. A. (1992), Spacetime Physics (2nd ed., W. H. Freeman, Bab 1 &amp; 4).</li>
-<li>Morin, D. (2008), Introduction to Classical Mechanics (Bab 11).</li>
-<li>Bondi, H. (1964), Relativity and Common Sense (Doubleday).</li>
 <li>Boughn, S. P. (1989), The case of the identically accelerated twins, American Journal of Physics 57, 791–793.</li>
 <li>Hafele, J. C., &amp; Keating, R. E. (1972a), Around-the-World Atomic Clocks: Predicted Relativistic Time Gains, Science 177(4044), 166–168.</li>
 <li>Hafele, J. C., &amp; Keating, R. E. (1972b), Around-the-World Atomic Clocks: Observed Relativistic Time Gains, Science 177(4044), 168–170.</li>
-<li>Hafele, J. C., &amp; Keating, R. E. (1972a), Science 177, 166–168.</li>
-<li>Ashby, N. (2003), Relativity in the Global Positioning System, Living Reviews in Relativity 6, 1.</li>
-<li>Taylor, E. F., &amp; Wheeler, J. A. (1992), Spacetime Physics (2nd ed., W. H. Freeman, Bab 3).</li>
 <li>Rindler, W. (1961), Length Contraction Paradox, American Journal of Physics 29, 365–366.</li>
 <li>Bell, J. S. (1976), How to teach special relativity, Progress in Scientific Culture 1(2) (dicetak ulang dalam Speakable and Unspeakable in Quantum Mechanics, Cambridge University Press, 1987).</li>
 <li>Dewan, E., &amp; Beran, M. (1959), Note on stress effects due to relativistic contraction, American Journal of Physics 27, 517–518.</li>
@@ -1432,70 +1405,44 @@
 <li>Terrell, J. (1959), Invisibility of the Lorentz Contraction, Physical Review 116(4), 1041–1045.</li>
 <li>Penrose, R. (1959), The Apparent Shape of a Relativistically Moving Sphere, Proceedings of the Cambridge Philosophical Society 55(1), 137–139.</li>
 <li>Born, M. (1909), Die Theorie des starren Elektrons in der Kinematik des Relativitätsprinzips, Annalen der Physik 30, 1–56.</li>
-<li>Schutz, B. (2009), A First Course in General Relativity (2nd ed., Cambridge University Press, Bab 2).</li>
-<li>Hartle, J. B. (2003), Gravity: An Introduction to Einstein's General Relativity (Addison-Wesley, Bab 4).</li>
-<li>Griffiths, D. J. (2017), Introduction to Electrodynamics (4th ed., Bab 12).</li>
-<li>Botermann, B., Bing, D., Geppert, C., et al. (2014), Test of Time Dilation Using Stored Li+ Ions as Clocks at Relativistic Speed, Physical Review Letters 113, 120405.</li>
-<li>Schutz, B. (2009), A First Course in General Relativity (2nd ed., Cambridge University Press, Bab 3–4).</li>
+<li>Schutz, B. (2009), A First Course in General Relativity (2nd ed., Cambridge University Press).</li>
+<li>Hartle, J. B. (2003), Gravity: An Introduction to Einstein's General Relativity (Addison-Wesley).</li>
 <li>Lewis, G. N., &amp; Tolman, R. C. (1909), The Principle of Relativity, and Non-Newtonian Mechanics, Philosophical Magazine 18, 510–523.</li>
-<li>Kleppner, D., &amp; Kolenkow, R. (2013), An Introduction to Mechanics (2nd ed., Cambridge University Press, Bab 14).</li>
-<li>French, A. P. (1968), Special Relativity (W. W. Norton, Bab 6).</li>
-<li>Morin, D. (2008), Introduction to Classical Mechanics (Bab 12).</li>
 <li>Bertozzi, W. (1964), Speed and Kinetic Energy of Relativistic Electrons, American Journal of Physics 32(7), 551–555.</li>
 <li>Einstein, A. (1905), Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?, Annalen der Physik 18(13), 639–641.</li>
 <li>Okun, L. B. (1989), The Concept of Mass, Physics Today 42(6), 31–36.</li>
-<li>Taylor, E. F., &amp; Wheeler, J. A. (1992), Spacetime Physics (2nd ed., W. H. Freeman, Bab 7 &amp; 8).</li>
-<li>Taylor, E. F., &amp; Wheeler, J. A. (1992), Spacetime Physics (2nd ed., W. H. Freeman, Bab 7).</li>
-<li>Particle Data Group (2024), Review of Particle Physics, Physical Review D 110, 030001.</li>
-<li>Griffiths, D. J. (2017), Introduction to Electrodynamics (4th ed., Cambridge University Press, Bab 8).</li>
-<li>Jackson, J. D. (1999), Classical Electrodynamics (3rd ed., Wiley, Bab 6).</li>
-<li>Krane, K. S. (1988), Introductory Nuclear Physics (Wiley, Bab 3 &amp; 14).</li>
-<li>Einstein, A. (1905), Annalen der Physik 18, 639–641.</li>
-<li>Taylor, E. F., &amp; Wheeler, J. A. (1992), Spacetime Physics (2nd ed., W. H. Freeman, Bab 8).</li>
-<li>Griffiths, D. J. (2008), Introduction to Elementary Particles (2nd ed., Wiley-VCH, Bab 3).</li>
+<li>Krane, K. S. (1988), Introductory Nuclear Physics (Wiley).</li>
+<li>Griffiths, D. J. (2008), Introduction to Elementary Particles (2nd ed., Wiley-VCH).</li>
 <li>Compton, A. H. (1923), A Quantum Theory of the Scattering of X-rays by Light Elements, Physical Review 21(5), 483–502.</li>
-<li>Krane, K. S. (2012), Modern Physics (3rd ed., Wiley, Bab 3).</li>
-<li>Griffiths, D. J. (2008), Introduction to Elementary Particles (2nd ed., Bab 3).</li>
+<li>Krane, K. S. (2012), Modern Physics (3rd ed., Wiley).</li>
 <li>Chamberlain, O., Segrè, E., Wiegand, C., &amp; Ypsilantis, T. (1955), Observation of Antiprotons, Physical Review 100, 947–950.</li>
-<li>Taylor, E. F., &amp; Wheeler, J. A. (1992), Spacetime Physics (2nd ed., Bab 8).</li>
 <li>Breit, G., &amp; Wheeler, J. A. (1934), Collision of Two Light Quanta, Physical Review 46, 1087–1091.</li>
-<li>Wiedemann, H. (2015), Particle Accelerator Physics (4th ed., Springer, Bab 2).</li>
+<li>Wiedemann, H. (2015), Particle Accelerator Physics (4th ed., Springer).</li>
 <li>Conte, M., &amp; MacKay, W. W. (2008), An Introduction to the Physics of Particle Accelerators (2nd ed., World Scientific).</li>
 <li>Lee, S. Y. (2019), Accelerator Physics (4th ed., World Scientific).</li>
 <li>Brüning, O., et al. (2004), LHC Design Report Vol. 1, CERN-2004-003.</li>
-<li>Wiedemann, H. (2015), Particle Accelerator Physics (4th ed., Springer).</li>
 <li>CERN LHC Run 3 Beam Dynamics Studies (2025), arXiv:2505.03535v1.</li>
-<li>Jackson, J. D. (1999), Classical Electrodynamics (3rd ed., Wiley, Bab 14).</li>
 <li>Greisen, K. (1966), End to the Cosmic-Ray Spectrum?, Physical Review Letters 16, 748–750.</li>
 <li>Zatsepin, G. T., &amp; Kuzmin, V. A. (1966), Upper Limit of the Spectrum of Cosmic Rays, JETP Letters 4, 78–80.</li>
-<li>Rybicki, G. B., &amp; Lightman, A. P. (1979), Radiative Processes in Astrophysics (Wiley, Bab 4).</li>
 <li>Urry, C. M., &amp; Padovani, P. (1995), Unified Schemes for Radio-Loud Active Galactic Nuclei, PASP 107, 803–845.</li>
 <li>Rees, M. J. (1966), Appearance of Relativistically Expanding Radio Sources, Nature 211, 468–470.</li>
 <li>Pearson, T. J., et al. (1981), Superluminal expansion of quasar 3C273, Nature 290, 365–368.</li>
 <li>Piran, T. (2004), The physics of gamma-ray bursts, Reviews of Modern Physics 76, 1143–1210.</li>
 <li>Abbott, B. P., et al. (2017), Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A, ApJL 848, L13.</li>
 <li>Cherenkov, P. A. (1934), Visible emission of clean liquids by action of $\gamma$ radiation, Dokl. Akad. Nauk SSSR 2, 451.</li>
-<li>Jackson, J. D. (1999), Classical Electrodynamics (3rd ed., Wiley, Bab 13).</li>
 <li>Misra, P., &amp; Enge, P. (2011), Global Positioning System: Signals, Measurements, and Performance (Ganga-Jamuna Press).</li>
 <li>Will, C. M. (2014), The Confrontation between General Relativity and Experiment, Living Reviews in Relativity 17, 4.</li>
-<li>Ashby, N. (2003), Living Reviews in Relativity 6, 1.</li>
 <li>IS-GPS-200N (Navstar GPS Space Segment/Navigation User Segment Interfaces).</li>
 <li>Herrmann, S., et al. (2018), Test of the Gravitational Redshift with Galileo Satellites in an Eccentric Orbit, Physical Review Letters 121, 231102.</li>
 <li>Mansouri, R., &amp; Sexl, R. U. (1977), A test theory of special relativity, General Relativity and Gravitation 8, 497–513.</li>
-<li>Robertson, H. P. (1949), Postulate versus Observation in the Special Theory of Relativity, Reviews of Modern Physics 21, 378–382.</li>
 <li>Nagel, M., Parker, S. R., Kovalchuk, E. V., Stanwix, P. L., Hartnett, J. G., Ivanov, E. N., Peters, A., &amp; Tobar, M. E. (2015), Direct terrestrial test of Lorentz symmetry in electrodynamics to 10^-18, Nature Communications 6, 8174.</li>
+<li>Botermann, B., Bing, D., Geppert, C., et al. (2014), Test of Time Dilation Using Stored Li+ Ions as Clocks at Relativistic Speed, Physical Review Letters 113, 120405.</li>
 <li>Abdo, A. A., et al. (Fermi-LAT &amp; Fermi-GBM Collaborations) (2009), A limit on the variation of the speed of light arising from quantum gravity effects, Nature 462, 331–334.</li>
 <li>Kostelecký, V. A., &amp; Russell, N. (2011, pembaruan berkala), Data tables for Lorentz and CPT violation, Reviews of Modern Physics 83, 11–31.</li>
 <li>Colladay, D., &amp; Kostelecký, V. A. (1998), Lorentz-violating extension of the standard model, Physical Review D 58, 116002.</li>
-<li>Rindler, W. (2006), Relativity: Special, General, and Cosmological (2nd ed., Oxford University Press, Bab 3).</li>
-<li>Misner, C. W., Thorne, K. S., &amp; Wheeler, J. A. (1973), Gravitation (W. H. Freeman, Bab 6).</li>
+<li>Misner, C. W., Thorne, K. S., &amp; Wheeler, J. A. (1973), Gravitation (W. H. Freeman).</li>
 <li>Rindler, W. (1966), Kruskal Space and the Uniformly Accelerated Frame, American Journal of Physics 34, 1174–1178.</li>
-<li>Carroll, S. M. (2004), Spacetime and Geometry (Addison-Wesley, Bab 1 &amp; 9).</li>
 <li>Einstein, A. (1907), Über das Relativitätsprinzip und die aus demselben gezogenen Folgerungen, Jahrbuch der Radioaktivität und Elektronik 4, 411–462.</li>
-<li>Schutz, B. (2009), A First Course in General Relativity (2nd ed., Bab 5).</li>
 <li>Schild, A. (1960), Equivalence Principle and Red-Shift Measurements, American Journal of Physics 28, 778–780.</li>
-<li>Misner, C. W., Thorne, K. S., &amp; Wheeler, J. A. (1973), Gravitation (W. H. Freeman, Bab 7).</li>
-<li>Carroll, S. M. (2004), Spacetime and Geometry (Addison-Wesley, Bab 1–2).</li>
-<li>Hartle, J. B. (2003), Gravity: An Introduction to Einstein's General Relativity (Addison-Wesley, Bab 6–7).</li>
 </ol>
 </details>
