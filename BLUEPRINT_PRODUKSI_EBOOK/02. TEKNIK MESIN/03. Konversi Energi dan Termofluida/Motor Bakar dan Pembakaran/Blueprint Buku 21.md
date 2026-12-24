@@ -2,5137 +2,1515 @@
 
 <h2>Daftar Bab Buku 21</h2>
 
-<p><strong>Batas Cakupan:</strong> Teknologi diesel modern: sistem Common-Rail (injektor solenoid/piezo, tekanan 2.000+ bar, multiple injection); EGR (exhaust gas recirculation) — mengurangi NOx; DPF (diesel particulate filter) — filtrasi dan regenerasi; SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx; kombinasi strategi (Miller cycle); perbandingan diesel versus bensin emisi; diagnosis smoke opacity dan DPF regeneration. TIDAK membahas standar emisi lengkap (milik Buku 20 (Konversi Energi dan Termofluida)), tidak membahas desain mekanis dan manufaktur injektor Common-Rail (di luar cakupan seri ini), dan tidak membahas turbocharger (milik Buku 19 (Konversi Energi dan Termofluida))</p>
+<p><strong>Batas Cakupan:</strong> Teknologi diesel modern: sistem injeksi common-rail tekanan tinggi (pompa CP3/CP4, injektor solenoid/piezo, multi-injeksi, kontrol tekanan tertutup), resirkulasi gas buang (HP-EGR, LP-EGR, EGR cooler, fouling), sinergi siklus Miller, katalis oksidasi diesel (DOC), filter partikulat diesel (DPF, wall-flow SiC/cordierite, delta-p, regenerasi pasif/aktif, abu), reduksi katalitik selektif (SCR) berbasis AUS 32 (AdBlue/DEF) sesuai ISO 22241, sensor NOx/partikulat, diagnostik opasitas asap dan OBD-II, serta standar emisi hingga Regulation (EU) 2024/1257 (Euro 7). TIDAK membahas siklus ideal diesel dasar (Buku 13), sifat kimia bahan bakar &amp; angka setana ASTM D613 mendalam (Buku 14), suplai bensin/karburator (Buku 15), kinetika nyala &amp; pengapian busi (Buku 16), perhitungan daya/IMEP/BSFC penuh (Buku 17), atau sistem pendingin/pelumas mesin umum (Buku 18).</p>
+
+<p><strong>Rujukan Primer &amp; Standar Utama:</strong> Heywood (2018); Stone (2012); Mollenhauer &amp; Tschöke (2010); Bosch (2005); Bosch (2022); ISO 22241-1:2019; ISO 22241-3:2017; Regulation (EU) 2024/1257 (Euro 7, 2024).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Evolusi Diesel Modern dan Peta Emisi–Efisiensi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan perubahan arsitektur mesin diesel dan sistem pengendalian emisi, serta hubungan dasar antara efisiensi, NOx, dan partikulat. Pembahasan dibatasi pada peta konsep, persamaan pengantar, dan susunan sistem; rancangan komponen serta prosedur kalibrasi terperinci ditempatkan di bab atau buku lain.</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Perbandingan arsitektur diesel konvensional vs diesel modern Euro 6/7</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan jalur pembentukan torsi dan pengendalian emisi pada diesel konvensional dengan diesel modern.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dimensi hitung terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF dengan pakem BSFC mengukur konsumsi bahan bakar per satuan daya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan pergeseran dari kendali mekanis sederhana menuju sistem terpadu yang mengoordinasikan injeksi, udara, resirkulasi gas buang, dan aftertreatment.</p>
+  <h4>Poin bahasan</h4><ul><li>Pompa injeksi mekanis dan injeksi langsung dibandingkan dengan common-rail, injektor elektronik, serta beberapa peristiwa injeksi per siklus.</li><li>Pengendalian udara melalui turbocharger, intercooler, dan EGR; sensor serta ECU mengatur operasi terhadap kondisi beban dan temperatur.</li><li>Diesel modern Euro 6/7 memakai perangkat pengendali emisi yang disesuaikan dengan kendaraan dan ketentuan berlaku; label Euro bukan jaminan bahwa semua mesin memiliki susunan perangkat identik.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Common-rail adalah akumulator bahan bakar bertekanan yang memasok injektor secara elektronik. EGR adalah resirkulasi sebagian gas buang ke saluran masuk. DOC, DPF, dan SCR masing-masing mengoksidasi komponen tertentu, menahan partikulat, dan mereduksi NOx. Tekanan dinyatakan dalam bar atau Pa, temperatur dalam °C atau K, dan laju massa dalam kg/s.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daya poros empat langkah dapat dihitung dengan P = 2πNτ/60, dengan P dalam W, N dalam putaran/menit, dan τ dalam N·m. Bandingkan arsitektur pada titik operasi setara: catat torsi, konsumsi bahan bakar, temperatur gas buang, serta emisi sebelum dan sesudah pengendalian. Persamaan daya tidak menggantikan pengukuran efisiensi atau emisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N = 2.000 putaran/menit dan τ = 200 N·m, P = 2π × 2.000 × 200/60 = 41.888 W ≈ 41,9 kW. Latihan: jelaskan mengapa nilai daya yang sama belum membuktikan dua arsitektur memiliki emisi atau konsumsi bahan bakar yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak merinci desain pompa, pemetaan injektor, strategi diagnostik, atau prosedur homologasi kendaraan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan untuk bahasan trade-off pembakaran pada Subbab B dan rantai perangkat pada Subbab D (Heywood (2018); Bosch (2022)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap tekanan injeksi lebih tinggi selalu menurunkan semua emisi, atau menyamakan kategori regulasi dengan satu konfigurasi perangkat keras tertentu.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Trade-off NOx terhadap partikulat (PM/PN) pada diagram phi–T</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memakai diagram kesetaraan campuran–temperatur sebagai peta kualitatif pembentukan NOx dan partikulat pada pembakaran diesel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; kerangka kerja terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem BSFC mengukur konsumsi bahan bakar per satuan daya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem AFR stoikiometri bensin ±14,7:1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca menafsirkan mengapa perubahan kondisi lokal pembakaran dapat menggeser pembentukan NOx dan partikulat ke arah yang berbeda, tanpa memperlakukan diagram sebagai alat prediksi emisi tersertifikasi.</p>
+  <h4>Poin bahasan</h4><ul><li>φ adalah rasio kesetaraan lokal, yaitu rasio bahan bakar terhadap udara dibagi rasio stoikiometrik; campuran kaya lokal memiliki φ &gt; 1.</li><li>NOx termal cenderung meningkat pada zona bertemperatur tinggi yang mengandung oksigen, sedangkan jelaga/PM terkait zona kaya bahan bakar dan pencampuran yang tidak memadai.</li><li>PM adalah massa partikulat; PN adalah jumlah partikel menurut definisi dan metode pengukuran yang berlaku. Keduanya bukan besaran yang dapat dipertukarkan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>φ = (m<sub>f</sub>/m<sub>a</sub>)/(m<sub>f</sub>/m<sub>a</sub>)<sub>st</sub>, tanpa satuan. T menyatakan temperatur lokal, lazimnya K untuk analisis termodinamika. Diagram φ–T menunjukkan kecenderungan zona pembakaran, bukan batas universal yang berlaku untuk semua ruang bakar, bahan bakar, dan kondisi transien.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung φ dari rasio massa aktual dan stoikiometrik pada zona yang dianalisis. Tandai wilayah kaya dan miskin, lalu gunakan temperatur dan ketersediaan oksigen untuk membahas kecenderungan pembentukan. Nilai NOx, PM, dan PN aktual tetap memerlukan pengukuran atau model tervalidasi; diagram tidak menghasilkan angka emisi secara mandiri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika rasio aktual bahan bakar/udara 0,060 dan rasio stoikiometrik 0,067, φ = 0,060/0,067 ≈ 0,90, sehingga campuran rata-rata yang dihitung lebih miskin daripada stoikiometrik. Latihan: jelaskan mengapa nilai rata-rata tersebut tidak meniadakan zona kaya lokal di dalam silinder.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kinetika kimia rinci, pembentukan ukuran partikel, atau kalibrasi peta injeksi.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pemahaman tentang alasan EGR dan aftertreatment diperlukan, tanpa menyamakan pengendalian emisi mesin dengan penurunan emisi total pada semua kondisi (Heywood (2018); Stone (2012)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap NOx dan PM selalu berbanding terbalik secara tetap, atau membaca satu titik φ–T sebagai nilai emisi knalpot.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Regulasi emisi gas buang dari Euro 4 hingga Regulation (EU) 2024/1257</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyusun garis perkembangan regulasi secara konseptual dan membedakan standar kendaraan dari prosedur pengujian serta strategi teknis mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem BSFC mengukur konsumsi bahan bakar per satuan daya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF dengan pakem AFR stoikiometri bensin ±14,7:1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memberi kerangka untuk membaca peralihan dari tahap Euro 4 menuju Euro 7 tanpa mencampur batas emisi, kategori kendaraan, siklus uji, dan tanggal penerapan.</p>
+  <h4>Poin bahasan</h4><ul><li>Euro 4 sampai Euro 6 menandai tahap-tahap regulasi kendaraan Uni Eropa dengan persyaratan yang bergantung pada kategori, jenis bahan bakar, dan konteks pengujian.</li><li>Perbandingan batas emisi harus menyebut kategori kendaraan, satuan, kondisi uji, serta apakah hasil berasal dari siklus laboratorium atau pengukuran berkendara.</li><li>Regulation (EU) 2024/1257 menetapkan kerangka Euro 7; pembaca perlu merujuk teks regulasi untuk cakupan, ketentuan rinci, dan jadwal penerapan yang relevan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>NOx dapat dilaporkan sebagai massa per jarak, misalnya mg/km, sementara konsentrasi dapat dinyatakan dalam ppm. PM dinyatakan sebagai massa dan PN sebagai jumlah partikel dengan satuan serta prosedur pengukuran yang ditetapkan. Angka dari satu kategori atau prosedur tidak boleh dibandingkan langsung dengan angka kategori lain tanpa normalisasi yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membandingkan faktor emisi berbasis jarak, gunakan E = m/d, dengan E dalam mg/km bila massa m dalam mg dan jarak d dalam km. Prosedur kajian: identifikasi kelas kendaraan, polutan, satuan, metode uji, ketentuan tanggal, lalu catat batas regulasinya dari sumber hukum. Persamaan ini hanya konversi besaran, bukan batas hukum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika suatu pengukuran menghasilkan 24 mg NOx sepanjang 12 km, E = 24/12 = 2 mg/km. Latihan: sebutkan informasi regulasi tambahan yang diperlukan sebelum membandingkan hasil tersebut dengan suatu batas Euro.</p>
+  <h4>Batas Cakupan</h4><p>Bab ini bukan panduan hukum, tabel homologasi, atau penetapan kepatuhan kendaraan tertentu.</p>
+  <h4>Keterkaitan</h4><p>Pembahasan perangkat pada Subbab D menjelaskan respons teknis yang mungkin, sedangkan batas dan tafsir hukum harus diperiksa pada dokumen resmi (Regulation (EU) 2024/1257 (Euro 7, 2024)).</p>
+  <h4>Kesalahan umum</h4><p>Mengutip satu angka sebagai batas universal Euro 4–7, mengabaikan kategori kendaraan, atau menganggap Euro 7 hanya perubahan batas NOx.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Arsitektur rantai aftertreatment terintegrasi (DOC–DPF–SCR–ASC)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan fungsi dasar dan urutan umum komponen aftertreatment serta hubungan operasionalnya dengan mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; dimensi hitung terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem BSFC mengukur konsumsi bahan bakar per satuan daya diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan rantai DOC–DPF–SCR–ASC sebagai sistem berurutan yang mengubah atau menahan polutan, dengan penekanan bahwa susunan aktual dapat berbeda menurut aplikasi.</p>
+  <h4>Poin bahasan</h4><ul><li>DOC mengoksidasi hidrokarbon dan CO serta dapat mengubah komposisi gas yang masuk ke perangkat berikutnya.</li><li>DPF menangkap partikulat; regenerasi mengoksidasi jelaga yang terkumpul, dengan temperatur dan kendali operasi sebagai faktor penting.</li><li>SCR menggunakan larutan urea berair sebagai sumber amonia untuk reduksi NOx; ASC membantu mengendalikan amonia yang lolos setelah SCR.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>DOC ialah katalis oksidasi diesel, DPF ialah filter partikulat diesel, SCR ialah reduksi katalitik selektif, dan ASC ialah katalis pengendali slip amonia. Δp menyatakan beda tekanan melintasi komponen, dalam Pa atau kPa. Larutan urea bermutu untuk keperluan SCR harus memenuhi spesifikasi yang berlaku; mutu cairan tidak sama dengan efisiensi konversi NOx.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kesetimbangan molar ideal reaksi SCR standar dapat ditulis 4NO + 4NH<sub>3</sub> + O<sub>2</sub> → 4N<sub>2</sub> + 6H<sub>2</sub>O. Ini menggambarkan stoikiometri, bukan efisiensi nyata. Evaluasi sistem memerlukan suhu, Δp, dosis reduktan, dan emisi masuk-keluar pada kondisi operasi yang dicatat konsisten.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika NOx masuk 500 ppm dan keluar 100 ppm pada basis pengukuran yang sama, penurunan konsentrasi relatif = (500 − 100)/500 × 100% = 80%. Latihan: jelaskan mengapa hasil itu belum cukup untuk menyatakan kepatuhan regulasi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain katalis, kalibrasi dosis urea, prosedur servis, atau diagnosis kerusakan komponen.</p>
+  <h4>Keterkaitan</h4><p>Untuk mutu dan penanganan larutan urea, rujukan teknis yang relevan ialah standar ISO; uraian ini tidak menggantikan ketentuan produk (ISO 22241-1:2019; ISO 22241-3:2017; Mollenhauer &amp; Tschöke (2010)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua kendaraan memiliki urutan komponen identik, atau menghitung konversi emisi hanya dari persamaan reaksi ideal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Pemisahan cakupan dengan Buku 13, 14, 15, 16, 17, dan 18</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menetapkan batas editorial agar Buku 21 berfungsi sebagai pengantar sistem diesel modern, bukan pengulangan pembahasan teknis buku lain dalam seri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; kerangka kerja terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem detonasi berbeda dari penyalaan dini (pre-ignition) diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: diesel Modern: Common-Rail, EGR, dan DPF untuk dipakai pada bab berikutnya, "Studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem BSFC mengukur konsumsi bahan bakar per satuan daya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengarahkan pembaca pada materi yang tepat dan menjaga konsistensi istilah, kedalaman, serta lingkup pembahasan antarvolume.</p>
+  <h4>Poin bahasan</h4><ul><li>Buku 21 memusatkan perhatian pada evolusi arsitektur diesel modern, peta emisi–efisiensi, konteks regulasi, dan hubungan fungsional antarkomponen.</li><li>Buku 13, 14, 15, 16, 17, dan 18 diperlakukan sebagai volume terpisah; topik rinci yang menjadi ruang lingkup khusus masing-masing tidak diulang di sini.</li><li>Rujukan silang antarvolume harus menggunakan judul dan istilah resmi katalog seri, bukan dugaan berdasarkan nomor buku.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>“Pemisahan cakupan” berarti penetapan materi yang diperkenalkan, dibahas mendalam, atau hanya dirujuk. Buku 21 memperkenalkan konsep dan antarmuka sistem; spesifikasi, perhitungan desain, prosedur kerja, serta studi kasus mendalam ditempatkan pada volume yang memang membahasnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan matriks editorial tiga kolom: konsep pengantar di Buku 21, materi lanjutan yang memerlukan rujukan silang, dan materi yang tidak dibahas. Sebelum menetapkan rujukan ke Buku 13–18, cocokkan judul serta daftar isi resmi. Tidak ada persamaan tambahan yang diperlukan untuk menetapkan batas editorial ini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: uraian Buku 21 menyebut DPF sebagai bagian rantai aftertreatment, tetapi tidak menetapkan ukuran substrat atau strategi regenerasi rinci. Latihan: pilih satu konsep pengantar dalam bab ini dan rumuskan pertanyaan lanjutan yang memerlukan volume teknis khusus.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan judul, isi, atau urutan topik Buku 13–18 yang belum dicantumkan dalam data editorial.</p>
+  <h4>Keterkaitan</h4><p>Gunakan rujukan silang setelah metadata seri terverifikasi. Buku ini tetap memberi konteks untuk membaca teknologi common-rail dan pengendalian emisi tanpa mengklaim menggantikan pembahasan khusus komponen (Bosch (2005); Bosch (2022)).</p>
+  <h4>Kesalahan umum</h4><p>Membuat asumsi tak berdasar atas cakupan volume lain dari nomor bukunya, mengulang uraian teknis panjang, atau memberi rujukan silang yang tidak dapat diverifikasi melalui katalog seri.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui besaran penentu dan hubungan dasar perbandingan diesel versus bensin emisi; Mekanisme perbandingan diesel versus bensin emisi langkah demi langkah; Bukti, data, dan contoh pendukung perbandingan diesel versus bensin emisi; Batas keabsahan dan kegagalan model perbandingan diesel versus bensin emisi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Arsitektur Sistem Common-Rail Tekanan Tinggi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas susunan hidraulis, pembangkitan dan pengendalian tekanan, dinamika rail, serta batas praktis sistem common-rail diesel. Fokusnya pada prinsip rekayasa dan perhitungan dasar, bukan prosedur servis, kalibrasi pabrikan, atau diagnosis kendaraan tertentu.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar perbandingan diesel versus bensin emisi</h3></summary>
-
+  <summary><h3>A. Tata letak sirkuit tekanan rendah dan tekanan tinggi common-rail</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memetakan aliran bahan bakar dari tangki hingga injektor dan membedakan fungsi sisi tekanan rendah dari sisi tekanan tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan diesel versus bensin emisi secara tepat dalam rangkaian studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan diesel versus bensin emisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata</li>
-    <li>Pokok hubungan dasar perbandingan diesel versus bensin emisi pada subbab ini</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan diesel versus bensin emisi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (perbandingan diesel versus bensin emisi) diurai lebih dulu, sebab kekeliruan pada studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbandingan diesel versus bensin emisi diringkas oleh pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbandingan diesel versus bensin emisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan diesel versus bensin emisi dari awal sampai akhir: rumusan soal, penerapan pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking pada perbandingan diesel versus bensin emisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbandingan diesel versus bensin emisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbandingan diesel versus bensin emisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Ruang subbab berikutnya ("Mekanisme perbandingan diesel versus bensin emisi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbandingan diesel versus bensin emisi meletakkan bekal bagi seluruh rangkaian studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme perbandingan diesel versus bensin emisi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbandingan diesel versus bensin emisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbandingan diesel versus bensin emisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem AFR stoikiometri bensin ±14,7:1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menguraikan komponen utama sirkuit dan menjelaskan bagaimana pompa, rail, serta injektor bekerja sebagai satu rangkaian hidraulis.</p>
+  <h4>Poin bahasan</h4><ul><li>Sisi tekanan rendah umumnya mencakup tangki, penyaring, pompa pemasok, saluran umpan, serta jalur balik; susunan tepatnya bergantung pada desain mesin.</li><li>Sisi tekanan tinggi mencakup pompa bertekanan tinggi, pipa keluaran, rail sebagai akumulator, sensor tekanan, katup pengendali, dan injektor.</li><li>Rail membagikan bahan bakar bertekanan kepada injektor, sedangkan jalur balik membawa aliran kebocoran atau bahan bakar kendali sesuai rancangan sistem.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan p dinyatakan dalam Pa atau bar; 1 bar = 100.000 Pa. Debit volumetrik Q dinyatakan dalam m³/s. Sisi tekanan rendah memasok pompa tekanan tinggi, sedangkan sisi tekanan tinggi mengalirkan bahan bakar dari pompa menuju rail dan injektor (Bosch (2022); Mollenhauer &amp; Tschöke (2010)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daya hidraulis ideal dihitung dengan P<sub>h</sub> = ΔpQ, dengan P<sub>h</sub> dalam W, Δp dalam Pa, dan Q dalam m³/s. Untuk menelusuri rangkaian, ikuti arah aliran dari tangki, tandai setiap komponen, lalu pisahkan jalur umpan, tekanan tinggi, dan jalur balik. Rumus daya ini tidak mencakup rugi mekanis maupun efisiensi pompa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Δp = 0,5 MPa dan Q = 60 L/jam = 1,667 × 10<sup>−5</sup> m³/s, sehingga P<sub>h</sub> = 500.000 × 1,667 × 10<sup>−5</sup> ≈ 8,33 W. Latihan: Gambarkan urutan komponen dari tangki sampai injektor dan beri label pada jalur balik.</p>
+  <h4>Batas Cakupan</h4><p>Nilai tekanan suplai, jenis pompa, dan lokasi katup berbeda antarsistem; subbab ini tidak menetapkan angka operasi universal.</p>
+  <h4>Keterkaitan</h4><p>Peta sirkuit menjadi landasan untuk memahami pemisahan waktu injeksi pada subbab B dan kendali tekanan pada subbab F.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan rail dengan pompa, menganggap semua saluran bertekanan sama, atau mengabaikan jalur balik dapat menghasilkan pembacaan skema yang keliru.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme perbandingan diesel versus bensin emisi langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Pemisahan pembangkitan tekanan dari pengaturan waktu injeksi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana common-rail memisahkan pembentukan tekanan bahan bakar dari saat injektor diperintah membuka.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan diesel versus bensin emisi secara tepat dalam rangkaian studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan diesel versus bensin emisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme perbandingan diesel versus bensin emisi langkah demi langkah dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; kerangka kerja terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan diesel versus bensin emisi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — perbandingan diesel versus bensin emisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbandingan diesel versus bensin emisi diringkas oleh pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbandingan diesel versus bensin emisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan diesel versus bensin emisi dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% pada perbandingan diesel versus bensin emisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbandingan diesel versus bensin emisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbandingan diesel versus bensin emisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar perbandingan diesel versus bensin emisi") dan subbab berikutnya ("Bukti, data, dan contoh pendukung perbandingan diesel versus bensin emisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar perbandingan diesel versus bensin emisi" sebagai bekal masuk; tanpa bekal itu, perbandingan diesel versus bensin emisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung perbandingan diesel versus bensin emisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem detonasi berbeda dari penyalaan dini (pre-ignition); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbandingan diesel versus bensin emisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbandingan diesel versus bensin emisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem AFR stoikiometri bensin ±14,7:1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan dasar fleksibilitas waktu dan jumlah injeksi tanpa menyamakan putaran pompa dengan waktu pembukaan injektor.</p>
+  <h4>Poin bahasan</h4><ul><li>Pompa mengisi rail dan mendukung tekanan yang diminta sistem; rail menyimpan bahan bakar bertekanan untuk kebutuhan injeksi berikutnya.</li><li>Unit kendali memerintah injektor secara elektrik berdasarkan kondisi operasi, sementara tekanan rail dikendalikan melalui strategi hidraulis tersendiri.</li><li>Pemisahan fungsi memungkinkan beberapa peristiwa injeksi dalam satu siklus, tetapi tekanan aktual, karakteristik injektor, dan durasi perintah tetap membatasi hasil.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Waktu injeksi adalah saat pembukaan injektor relatif terhadap sudut poros engkol; tekanan rail adalah tekanan bahan bakar yang tersedia di rail. Massa injeksi m dapat diperkirakan dari laju massa sesaat ṁ melalui integral m = ∫ṁ dt, dengan m dalam kg, ṁ dalam kg/s, dan t dalam s. Hubungan ini tidak menganggap laju alir selalu konstan (Heywood (2018); Bosch (2022)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk laju massa yang dianggap konstan selama selang pendek, m ≈ ṁΔt. Prosedur konseptualnya ialah menetapkan kebutuhan bahan bakar, menentukan tekanan sasaran dalam batas sistem, lalu mengatur perintah injektor menurut strategi pembakaran dan batas emisi. Perintah elektrik bukan ukuran langsung massa injeksi tanpa karakterisasi injektor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika laju sesaat 40 mg/ms berlangsung 0,5 ms, maka m ≈ 40 × 0,5 = 20 mg. Latihan: Sebutkan dua alasan mengapa perubahan durasi perintah injektor tidak selalu menghasilkan perubahan massa yang sebanding.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan peta kalibrasi, strategi kendali mesin tertentu, atau prosedur pengubahan perangkat lunak.</p>
+  <h4>Keterkaitan</h4><p>Pemisahan kendali menjelaskan mengapa dinamika tekanan rail pada subbab C dapat memengaruhi injeksi meskipun waktu perintah telah ditetapkan.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pompa menentukan langsung awal setiap injeksi atau menganggap durasi perintah selalu sebanding dengan massa bahan bakar adalah penyederhanaan yang tidak tepat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung perbandingan diesel versus bensin emisi</h3></summary>
-
+  <summary><h3>C. Karakteristik akumulasi tekanan dan osilasi gelombang di rail</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini meninjau fungsi penyimpanan rail dan sumber variasi tekanan yang timbul ketika pompa serta injektor bekerja secara periodik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan diesel versus bensin emisi secara tepat dalam rangkaian studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan diesel versus bensin emisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung perbandingan diesel versus bensin emisi pada subbab ini</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan diesel versus bensin emisi, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: AFR stoikiometri bensin ±14,7:1. Pembaca dikenalkan pada kosakata pokoknya — perbandingan diesel versus bensin emisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan diesel versus bensin emisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan diesel versus bensin emisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata yang memuat perbandingan diesel versus bensin emisi: diketahui dan ditanyakan ditulis lebih dulu, pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking diterapkan pada perbandingan diesel versus bensin emisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan diesel versus bensin emisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan diesel versus bensin emisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme perbandingan diesel versus bensin emisi langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perbandingan diesel versus bensin emisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme perbandingan diesel versus bensin emisi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, perbandingan diesel versus bensin emisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perbandingan diesel versus bensin emisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem detonasi berbeda dari penyalaan dini (pre-ignition) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan perubahan aliran dengan respons tekanan dan mengenalkan perambatan gelombang di saluran bahan bakar.</p>
+  <h4>Poin bahasan</h4><ul><li>Volume rail memberi kapasitas akumulasi, sehingga perubahan aliran sesaat tidak serta-merta mengubah tekanan secara seragam di seluruh sistem.</li><li>Pulsa pompa, pembukaan injektor, perubahan debit, serta pantulan gelombang pada sambungan dapat memunculkan osilasi tekanan.</li><li>Redaman dipengaruhi sifat bahan bakar, geometri saluran, komponen pembatas, dan kondisi operasi; respons tidak dapat ditentukan dari volume rail saja.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>ρ adalah massa jenis dalam kg/m³, a adalah kecepatan gelombang dalam m/s, dan Δu adalah perubahan kecepatan aliran dalam m/s. Untuk pendekatan gelombang satu dimensi pada perubahan cepat, besar perubahan tekanan dapat diperkirakan dengan |Δp| ≈ ρa|Δu|. Hubungan ini merupakan pendekatan ideal, bukan model lengkap sistem (Stone (2012); Mollenhauer &amp; Tschöke (2010)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perkirakan skala gelombang dengan memasukkan ρ, a, dan Δu dalam satuan SI. Untuk analisis sistem nyata, diperlukan geometri saluran, sifat bahan bakar, kondisi batas, serta model transien yang sesuai. Bedakan tekanan rata-rata rail dari riak tekanan lokal dan sesaat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan ρ = 830 kg/m³, a = 1.400 m/s, dan |Δu| = 0,5 m/s, diperoleh |Δp| ≈ 830 × 1.400 × 0,5 = 581.000 Pa = 5,81 bar. Latihan: Jelaskan mengapa gelombang dapat dipantulkan pada perubahan luas penampang saluran.</p>
+  <h4>Batas Cakupan</h4><p>Contoh memakai asumsi ideal dan tidak memprediksi amplitudo pada rail tertentu; nilai kecepatan gelombang harus sesuai kondisi dan bahan bakar yang dianalisis.</p>
+  <h4>Keterkaitan</h4><p>Osilasi dapat memengaruhi pembacaan sensor pada subbab F dan perlu dibedakan dari perubahan tekanan rata-rata akibat kendali.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan satu pembacaan sesaat dengan tekanan rata-rata atau mengabaikan pantulan gelombang dapat menimbulkan kesimpulan keliru tentang kestabilan rail.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model perbandingan diesel versus bensin emisi</h3></summary>
-
+  <summary><h3>D. Perkembangan tingkat tekanan injeksi 1.600 hingga 2.500+ bar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memberi konteks perkembangan tekanan injeksi tinggi beserta konsekuensi rekayasa yang muncul ketika tekanan nominal meningkat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan diesel versus bensin emisi secara tepat dalam rangkaian studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan perbandingan diesel versus bensin emisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata</li>
-    <li>Pokok kegagalan model perbandingan diesel versus bensin emisi pada subbab ini</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; kerangka kerja terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan diesel versus bensin emisi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: AFR stoikiometri bensin ±14,7:1. Pembaca dikenalkan pada kosakata pokoknya — perbandingan diesel versus bensin emisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbandingan diesel versus bensin emisi diringkas oleh pakem kelompok berikut: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbandingan diesel versus bensin emisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan diesel versus bensin emisi dari awal sampai akhir: rumusan soal, penerapan pakem BSFC mengukur konsumsi bahan bakar per satuan daya pada perbandingan diesel versus bensin emisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbandingan diesel versus bensin emisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbandingan diesel versus bensin emisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung perbandingan diesel versus bensin emisi") dan subbab berikutnya ("Pertanyaan terbuka terkait perbandingan diesel versus bensin emisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung perbandingan diesel versus bensin emisi" sebagai bekal masuk; tanpa bekal itu, perbandingan diesel versus bensin emisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perbandingan diesel versus bensin emisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem detonasi berbeda dari penyalaan dini (pre-ignition); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbandingan diesel versus bensin emisi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan arti rentang tekanan 1.600 hingga lebih dari 2.500 bar sebagai perkembangan teknologi, bukan spesifikasi universal semua mesin diesel.</p>
+  <h4>Poin bahasan</h4><ul><li>Tekanan lebih tinggi dapat mendukung pengabutan dan pencampuran bahan bakar, tetapi hasil pembakaran juga ditentukan desain nosel, tekanan silinder, strategi injeksi, dan kondisi operasi.</li><li>Komponen harus menahan beban tekanan dan siklus pembebanan berulang; sambungan, bahan, toleransi, serta mutu manufaktur menjadi faktor penting.</li><li>Tekanan tinggi meningkatkan tuntutan terhadap pemantauan, kendali, dan pengelolaan kebocoran; angka maksimum sistem harus dibaca sesuai dokumentasi desainnya.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>1 bar = 0,1 MPa; dengan demikian 1.600 bar = 160 MPa dan 2.500 bar = 250 MPa. Tekanan rail adalah tekanan bahan bakar pada rail, bukan tekanan puncak di dalam silinder. Perkembangan arsitektur dan rentang operasi bergantung pada generasi sistem serta aplikasi (Bosch (2005); Bosch (2022); Heywood (2018)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gaya ideal pada luas proyeksi A dapat dihitung dengan F = pA, dengan F dalam N, p dalam Pa, dan A dalam m². Ini hanya beban tekanan pada luas yang dipilih; tegangan komponen memerlukan analisis geometri, bahan, sambungan, serta kondisi batas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada p = 2.500 bar = 250 MPa dan A = 20 mm² = 2,0 × 10<sup>−5</sup> m², F = 250.000.000 × 2,0 × 10<sup>−5</sup> = 5.000 N. Latihan: Ubah 1.600 bar menjadi MPa dan jelaskan mengapa tekanan rail bukan tekanan silinder.</p>
+  <h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan tekanan sebagai target peningkatan daya atau menyarankan modifikasi perangkat; batas aman mengikuti rancangan dan ketentuan produsen.</p>
+  <h4>Keterkaitan</h4><p>Peningkatan tekanan berkaitan langsung dengan tuntutan kerapatan, batas kebocoran internal pada subbab E, dan akurasi sensor pada subbab F.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap tekanan lebih tinggi selalu menurunkan emisi atau mengubah angka tekanan rail menjadi tekanan silinder tanpa dasar merupakan kekeliruan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait perbandingan diesel versus bensin emisi</h3></summary>
-
+  <summary><h3>E. Keunggulan dan batas kebocoran internal sistem common-rail</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas manfaat pengendalian injeksi terpusat dan menjelaskan mengapa kebocoran internal tetap menjadi batas kinerja sistem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan diesel versus bensin emisi secara tepat dalam rangkaian studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan perbandingan diesel versus bensin emisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait perbandingan diesel versus bensin emisi dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; dimensi hitung terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan diesel versus bensin emisi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: AFR stoikiometri bensin ±14,7:1. Pembaca dikenalkan pada kosakata pokoknya — perbandingan diesel versus bensin emisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbandingan diesel versus bensin emisi diringkas oleh pakem kelompok berikut: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbandingan diesel versus bensin emisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan diesel versus bensin emisi dari awal sampai akhir: rumusan soal, penerapan pakem BSFC mengukur konsumsi bahan bakar per satuan daya pada perbandingan diesel versus bensin emisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbandingan diesel versus bensin emisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbandingan diesel versus bensin emisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perbandingan diesel versus bensin emisi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam perbandingan diesel versus bensin emisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perbandingan diesel versus bensin emisi" sebagai bekal masuk; tanpa bekal itu, perbandingan diesel versus bensin emisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam perbandingan diesel versus bensin emisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbandingan diesel versus bensin emisi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami hubungan antara celah komponen presisi, aliran kebocoran, kestabilan tekanan, dan efisiensi hidraulis.</p>
+  <h4>Poin bahasan</h4><ul><li>Common-rail memungkinkan tekanan tersedia bagi beberapa peristiwa injeksi dan memberi fleksibilitas pengaturan injektor.</li><li>Celah internal pada pompa, injektor, atau katup dapat mengalirkan bahan bakar ke jalur balik; besar aliran dipengaruhi tekanan, temperatur, viskositas, serta kondisi komponen.</li><li>Kebocoran berlebihan dapat mengurangi kemampuan mempertahankan tekanan dan menambah kebutuhan aliran pompa, tetapi batas penerimaan harus merujuk spesifikasi sistem.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Kebocoran internal adalah aliran melewati celah atau lintasan internal yang tidak menjadi aliran injeksi efektif. Untuk pendekatan orifis tak termampatkan, Q ≈ C<sub>d</sub>A√(2Δp/ρ), dengan Q dalam m³/s, C<sub>d</sub> tanpa satuan, A dalam m², Δp dalam Pa, dan ρ dalam kg/m³. Aliran celah nyata dapat menyimpang dari model ini (Mollenhauer &amp; Tschöke (2010); Bosch (2022)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan persamaan orifis hanya untuk ilustrasi skala aliran; viskositas, geometri celah, aliran turbulen, dan kavitasi dapat mengubah hasil. Evaluasi teknis memerlukan prosedur uji yang ditentukan produsen, kondisi bahan bakar terkendali, dan pembandingan terhadap batas yang berlaku.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ilustratif: C<sub>d</sub> = 0,7, A = 0,001 mm² = 1 × 10<sup>−9</sup> m², Δp = 100 MPa, dan ρ = 830 kg/m³ menghasilkan Q ≈ 0,7 × 10<sup>−9</sup> × √(2 × 100.000.000/830) ≈ 3,44 × 10<sup>−7</sup> m³/s ≈ 0,0206 L/menit. Latihan: Sebutkan dua alasan hasil model orifis dapat berbeda dari uji komponen nyata.</p>
+  <h4>Batas Cakupan</h4><p>Nilai contoh bukan batas kebocoran yang diizinkan dan bukan prosedur diagnosis. Bahan bakar uji emisi atau fluida lain tidak menggantikan bahan bakar untuk menguji kebocoran common-rail; standar ISO 22241 berkenaan dengan larutan urea berair, bukan spesifikasi kebocoran solar (ISO 22241-1:2019; ISO 22241-3:2017).</p>
+  <h4>Keterkaitan</h4><p>Kebocoran menambah beban kendali tekanan dan dapat memengaruhi hubungan antara tekanan sasaran dan tekanan terukur pada subbab F.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua aliran balik sebagai kerusakan atau memakai persamaan sederhana untuk menetapkan ambang servis tanpa spesifikasi pabrikan adalah tidak tepat.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam perbandingan diesel versus bensin emisi</h3></summary>
-
+  <summary><h3>F. Integrasi rail pressure sensor dan kontrol katup metering</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan peran sensor tekanan rail dan katup metering dalam lingkar kendali tekanan bahan bakar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan diesel versus bensin emisi secara tepat dalam rangkaian studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan diesel versus bensin emisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam perbandingan diesel versus bensin emisi dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; dimensi hitung terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan diesel versus bensin emisi dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — perbandingan diesel versus bensin emisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan diesel versus bensin emisi bertumpu pada pakem kelompok ini: AFR stoikiometri bensin ±14,7:1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan diesel versus bensin emisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata diambil kasus yang memuat perbandingan diesel versus bensin emisi, lalu perbandingan diesel versus bensin emisi dikerjakan mengikuti pakem detonasi berbeda dari penyalaan dini (pre-ignition) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan diesel versus bensin emisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan diesel versus bensin emisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perbandingan diesel versus bensin emisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perbandingan diesel versus bensin emisi" sebagai bekal masuk; tanpa bekal itu, perbandingan diesel versus bensin emisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan studi kasus: perbandingan diesel versus bensin emisi pada sistem nyata dengan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan aliran informasi dari pengukuran tekanan menuju pengendalian pasokan pompa, tanpa menganggap semua sistem memakai susunan aktuator identik.</p>
+  <h4>Poin bahasan</h4><ul><li>Sensor menghasilkan sinyal yang mewakili tekanan rail; unit kendali mengolah sinyal dan membandingkannya dengan sasaran yang ditentukan strategi mesin.</li><li>Katup metering dapat mengatur jumlah bahan bakar yang masuk ke pompa tekanan tinggi pada sistem tertentu; sistem lain dapat memakai strategi pengendalian berbeda.</li><li>Respons kendali dipengaruhi dinamika pompa, volume rail, debit injeksi, kebocoran, keterlambatan sensor, serta batas aktuator.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>p<sub>set</sub> adalah tekanan sasaran dan p<sub>meas</sub> tekanan terukur; galat e = p<sub>set</sub> − p<sub>meas</sub> dinyatakan dalam Pa atau bar. Sinyal sensor harus ditafsirkan menurut karakteristik dan rentang yang ditentukan pabrikan. Integrasi sensor dan aktuator merupakan bagian kendali sistem mesin (Bosch (2022); Stone (2012)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Secara konseptual, pengendali proporsional-integral dapat ditulis u(t) = K<sub>p</sub>e(t) + K<sub>i</sub>∫e(t)dt, dengan satuan K<sub>p</sub> dan K<sub>i</sub> dipilih agar keluaran u sesuai satuan perintah aktuator. Persamaan ini menggambarkan bentuk umum kendali, bukan kalibrasi siap pakai. Implementasi harus memperhitungkan batas keluaran, dinamika, dan keselamatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: p<sub>set</sub> = 1.600 bar dan p<sub>meas</sub> = 1.550 bar, maka e = 1.600 − 1.550 = 50 bar = 5 MPa. Latihan: Jelaskan mengapa pembacaan sensor yang berosilasi tidak selalu berarti tekanan rata-rata rail berubah sebesar osilasi tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan pinout, nilai kalibrasi, prosedur pemaksaan aktuator, atau instruksi mengubah sistem kendali. Pengujian dan servis harus mengikuti dokumentasi resmi yang sesuai.</p>
+  <h4>Keterkaitan</h4><p>Pengukuran tekanan menghubungkan dinamika gelombang pada subbab C dengan respons katup dan batas kebocoran pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sinyal sensor sebagai tekanan tanpa satuan atau menganggap katup metering selalu mengendalikan tekanan secara langsung mengabaikan konteks arsitektur dan strategi kendali.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui besaran penentu dan hubungan dasar SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx; Bukti, data, dan contoh pendukung SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx; Penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata; Pertanyaan terbuka terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 3: Pompa Tekanan Tinggi (CP3/CP4) dan Suplai Bahan Bakar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan aliran bahan bakar dari sisi tekanan rendah menuju pompa common-rail serta prinsip pengukuran, penyaringan, dan pemeriksaan suplai. Pembahasan dibatasi pada fungsi dan diagnosis dasar; nilai tekanan, debit, kebersihan, dan prosedur servis harus mengikuti spesifikasi pabrikan untuk mesin yang sedang ditangani.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</h3></summary>
-
+  <summary><h3>A. Prinsip kerja pompa radial piston dan suplai bahan bakar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menelusuri konversi aliran bahan bakar bertekanan rendah menjadi suplai bertekanan tinggi yang diatur sesuai kebutuhan sistem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx secara tepat dalam rangkaian perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</li>
-    <li>Pokok hubungan dasar SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada subbab ini</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Unsur istilah yang menyusunnya (SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx diringkas oleh pakem kelompok berikut: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari awal sampai akhir: rumusan soal, penerapan pakem detonasi berbeda dari penyalaan dini (pre-ignition) pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem AFR stoikiometri bensin ±14,7:1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat menjelaskan fungsi pompa radial piston, jalur suplai, dan hubungan debit pompa dengan kebutuhan rail tanpa menganggap satu rancangan berlaku untuk semua mesin.</p>
+  <h4>Poin bahasan</h4><ul><li>Aliran dari tangki melewati pompa pengumpan, filter, saluran masuk, dan pompa tekanan tinggi.</li><li>Pada pompa radial, elemen piston bergerak berulang terhadap nok atau mekanisme penggerak; fase pengisian dan pemampatan menghasilkan aliran bertekanan tinggi.</li><li>CP3 dan CP4 berbeda dalam rancangan serta strategi kendali; identifikasi komponen dan nilai operasional mengacu pada dokumentasi pabrikan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan p adalah gaya per luas, dengan satuan Pa atau bar; 1 bar = 100 kPa. Debit volumetrik Q dinyatakan dalam m³/s atau L/h. Rail adalah akumulator dan jalur distribusi tekanan tinggi, bukan pompa. Efisiensi volumetrik η<sub>v</sub> menyatakan perbandingan debit aktual terhadap debit teoritis pada kondisi yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk estimasi debit teoritis pompa perpindahan positif, Q<sub>th</sub> = V<sub>d</sub> n, dengan V<sub>d</sub> sebagai volume perpindahan per putaran dan n sebagai putaran per satuan waktu. Debit aktual dapat diperkirakan Q<sub>akt</sub> = η<sub>v</sub> Q<sub>th</sub>. Samakan satuan sebelum menghitung; hasil dipengaruhi kebocoran internal, suhu, viskositas, dan kondisi pengisian. Telusuri skema aliran sebelum memeriksa komponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa berperpindahan 0,20 cm³/putaran berputar 1.500 putaran/menit dengan η<sub>v</sub> = 0,80. Q<sub>th</sub> = 0,20 × 1.500 = 300 cm³/menit; Q<sub>akt</sub> = 0,80 × 300 = 240 cm³/menit = 0,24 L/menit. Latihan: jelaskan mengapa debit teoritis bukan nilai pengukuran aktual.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pembongkaran internal pompa, penyetelan tekanan rail, atau prosedur kalibrasi bangku uji.</p>
+  <h4>Keterkaitan</h4><p>Prinsip aliran menjadi dasar pembahasan pengendalian metering pada subbab B dan pemeriksaan suplai pada subbab E (Bosch (2005); Mollenhauer &amp; Tschöke (2010)).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan debit teoritis dengan debit aktual, mengabaikan arah aliran, atau menyimpulkan kerusakan pompa hanya dari tekanan rail tanpa memeriksa suplai sisi rendah.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</h3></summary>
-
+  <summary><h3>B. Peran fuel metering unit (FMU / ZME) dan suction control valve</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan pengaturan jumlah bahan bakar yang masuk ke pompa dari pengaturan tekanan rail oleh keseluruhan sistem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx secara tepat dalam rangkaian perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada subbab ini</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — BSFC mengukur konsumsi bahan bakar per satuan daya. Unsur istilah yang menyusunnya (SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx bertumpu pada pakem kelompok ini: AFR stoikiometri bensin ±14,7:1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx diambil kasus yang memuat SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, lalu SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dikerjakan mengikuti pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") dan subbab berikutnya ("Penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx" sebagai bekal masuk; tanpa bekal itu, SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dengan pakem detonasi berbeda dari penyalaan dini (pre-ignition); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat menerangkan fungsi FMU atau ZME dan suction control valve (SCV), serta membaca gejala kendali sebagai petunjuk diagnosis, bukan bukti tunggal kerusakan.</p>
+  <h4>Poin bahasan</h4><ul><li>FMU/ZME pada banyak rancangan mengukur bahan bakar yang masuk ke elemen pemampat; istilah dan posisi katup berbeda menurut pemasok.</li><li>ECU mengubah perintah aktuator berdasarkan kebutuhan torsi, kondisi operasi, dan umpan balik sensor tekanan rail.</li><li>SCV biasanya mengendalikan aliran sisi isap pada rancangan tertentu; jangan menyimpulkan fungsi hanya dari nama komponen.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Perintah aktuator dapat berupa arus listrik I dalam A atau sinyal modulasi lebar pulsa (PWM). Tekanan rail p<sub>r</sub> dinyatakan dalam bar atau Pa. Set point adalah nilai sasaran kendali; nilai aktual berasal dari sensor dan perlu dibandingkan dengan kondisi operasi serta spesifikasi pabrikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dalam kendali umpan balik, galat tekanan dapat ditulis e(t) = p<sub>target</sub>(t) − p<sub>aktual</sub>(t). Persamaan ini mendefinisikan selisih, bukan strategi kalibrasi ECU. Catat kode gangguan, data beku, tekanan target dan aktual, serta perintah aktuator. Periksa konektor, suplai bahan bakar, kebocoran, dan filter sebelum menguji katup. Hindari memberi tegangan langsung tanpa prosedur pabrikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: p<sub>target</sub> = 80 MPa dan p<sub>aktual</sub> = 74 MPa. e = 80 − 74 = 6 MPa = 60 bar. Selisih ini menunjukkan tekanan aktual di bawah sasaran pada saat pembacaan, tetapi tidak menetapkan penyebabnya. Latihan: sebutkan dua pemeriksaan sisi rendah sebelum mengganti FMU.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memberikan nilai arus, frekuensi PWM, pin, atau batas tekanan universal; semuanya bergantung pada aplikasi kendaraan.</p>
+  <h4>Keterkaitan</h4><p>Pengukuran debit dan tekanan balik membantu membedakan gangguan suplai dari gangguan pengendalian katup (Bosch (2022); Heywood (2018)).</p>
+  <h4>Kesalahan umum</h4><p>Mengganti katup hanya berdasarkan satu kode gangguan, menganggap perintah ECU sama dengan gerak mekanis katup, atau menyamakan semua istilah FMU, ZME, dan SCV lintas sistem.</p>
   </details>
 
   <details>
-  <summary><h3>C. Penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Risiko kavitasi, pelumasan solar ultra-low sulfur, dan keausan CP4</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kondisi yang dapat mempercepat kerusakan pompa dan pendekatan diagnosis yang mengutamakan bukti serta spesifikasi bahan bakar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx secara tepat dalam rangkaian perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: angka oktan mengukur ketahanan bahan bakar terhadap knocking</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Unsur istilah yang menyusunnya (SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx diringkas oleh pakem kelompok berikut: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari awal sampai akhir: rumusan soal, penerapan pakem detonasi berbeda dari penyalaan dini (pre-ignition) pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") dan subbab berikutnya ("Pertanyaan terbuka terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx" sebagai bekal masuk; tanpa bekal itu, SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu menghubungkan gangguan suplai, sifat pelumas bahan bakar, dan keausan dengan risiko operasi pompa tanpa menyimpulkan bahwa satu jenis bahan bakar selalu menyebabkan kegagalan.</p>
+  <h4>Poin bahasan</h4><ul><li>Kavitasi dapat muncul ketika tekanan lokal turun cukup rendah sehingga terbentuk rongga uap; kolaps rongga dapat merusak permukaan.</li><li>Bahan bakar juga melumasi dan membantu mendinginkan bagian pompa yang dirancang bersentuhan dengan bahan bakar.</li><li>Solar ultra-low sulfur (ULS) harus memenuhi persyaratan mutu dan pelumasan yang berlaku; sulfur rendah saja tidak cukup untuk menilai kelayakan bahan bakar.</li><li>Keausan CP4 perlu dinilai bersama riwayat bahan bakar, kontaminasi, suplai, dan temuan serpihan pada sistem.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Kavitasi ialah pembentukan dan kolaps rongga uap akibat kondisi tekanan lokal. Viskositas μ dinyatakan dalam Pa·s atau mm²/s pada suhu yang ditentukan; angka hanya bermakna jika suhu dan metode uji diketahui. Pelumasan bahan bakar bukan sekadar ukuran kandungan sulfur.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk cairan dengan pendekatan tekanan hulu dan hilir, evaluasi kehilangan tekanan Δp = p<sub>hulu</sub> − p<sub>hilir</sub>. Nilai Δp saja tidak membuktikan kavitasi; bandingkan dengan kondisi operasi, suhu, rancangan, dan batas pabrikan. Periksa catatan penggantian filter, mutu bahan bakar, kebocoran sisi isap, serta kontaminasi. Jika dicurigai ada serpihan logam, ikuti prosedur pabrikan untuk mencegah penyebarannya dan menentukan cakupan pemeriksaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tekanan terukur 250 kPa di hulu dan 210 kPa di hilir. Δp = 250 − 210 = 40 kPa = 0,40 bar. Angka ini adalah kehilangan tekanan pada titik ukur, bukan ambang universal kerusakan. Latihan: jelaskan mengapa suhu harus dicatat saat membandingkan viskositas bahan bakar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan kompatibilitas bahan bakar untuk kendaraan tertentu, diagnosis kegagalan CP4 dari jarak jauh, atau prosedur pembongkaran dan dekontaminasi sistem.</p>
+  <h4>Keterkaitan</h4><p>Mutu filtrasi dan air dibahas pada subbab D; pengukuran suplai membantu menguji hipotesis gangguan aliran (Stone (2012); Bosch (2022)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sulfur rendah otomatis berarti pelumasan buruk, menyebut setiap bunyi sebagai kavitasi, atau mengabaikan kontaminasi dan kondisi filter saat menilai keausan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</h3></summary>
-
+  <summary><h3>D. Persyaratan filtrasi air dan partikel halus sub-5 mikrometer</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan tujuan pemisahan air dan partikel halus serta cara membaca klaim kinerja filter secara kritis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx secara tepat dalam rangkaian perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Pada akhir subbab, pembaca sanggup membedakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; kerangka kerja terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: detonasi berbeda dari penyalaan dini (pre-ignition). Unsur istilah yang menyusunnya (SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx yang memuat SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12 diterapkan pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat menyusun pemeriksaan filtrasi yang mempertimbangkan rating partikel, efisiensi, kapasitas, dan pemisahan air sesuai spesifikasi sistem bahan bakar.</p>
+  <h4>Poin bahasan</h4><ul><li>Filter melindungi komponen presisi, tetapi efektivitasnya bergantung pada media, luas, kondisi, pemasangan, dan beban kontaminan.</li><li>Istilah sub-5 μm menyatakan ukuran partikel sasaran, bukan jaminan bahwa seluruh partikel di bawah ukuran itu dihilangkan.</li><li>Rating nominal dan absolut tidak boleh dipertukarkan tanpa metode uji serta rasio filtrasi yang dinyatakan.</li><li>Pemisah air dan sensor air membantu mengurangi risiko, tetapi bukan pengganti drainase atau penggantian sesuai jadwal pabrikan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Mikrometer ditulis μm; 5 μm = 0,005 mm. Efisiensi filtrasi β<sub>x</sub> dapat didefinisikan sebagai rasio jumlah partikel di hulu terhadap jumlah di hilir untuk ukuran x dalam kondisi uji tertentu. Karena hasil bergantung pada metode, angka β tanpa ukuran dan metode tidak cukup untuk membandingkan filter.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Efisiensi pada ukuran x dapat dihitung η<sub>x</sub> = (1 − 1/β<sub>x</sub>) × 100%. Gunakan hanya jika β<sub>x</sub> ditentukan dengan metode yang sebanding. Periksa nomor komponen, arah pemasangan, segel, interval servis, indikator air, dan prosedur pembuangan. Jangan memilih elemen pengganti hanya berdasarkan ukuran mikrometer yang tercetak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk β<sub>5</sub> = 200, η<sub>5</sub> = (1 − 1/200) × 100% = 99,5% pada kondisi uji yang dinyatakan. Ini bukan klaim bahwa semua partikel 5 μm tertahan pada setiap kondisi. Latihan: apa informasi yang diperlukan untuk membandingkan dua klaim β<sub>5</sub>?</p>
+  <h4>Batas Cakupan</h4><p>ISO 22241 membahas agen pereduksi NO<sub>x</sub> berbasis urea, bukan spesifikasi filter solar; standar tersebut tidak digunakan untuk menetapkan rating filtrasi bahan bakar diesel.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan filter membantu mencegah salah diagnosis pompa dan melengkapi pengujian debit suplai di subbab E (Mollenhauer &amp; Tschöke (2010); ISO 22241-1:2019; ISO 22241-3:2017).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap rating 5 μm sebagai batas mutlak, memasang filter yang tidak sesuai, atau mencampur persyaratan cairan SCR dengan persyaratan bahan bakar diesel.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</h3></summary>
-
+  <summary><h3>E. Prosedur verifikasi debit suplai dan tekanan balik pompa</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyajikan kerangka pengukuran sisi tekanan rendah agar hasil diagnosis dapat diulang, dibandingkan, dan ditafsirkan sesuai data pabrikan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx secara tepat dalam rangkaian perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</li>
-    <li>Kerangka: detonasi berbeda dari penyalaan dini (pre-ignition); dimensi hitung terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Istilah penyusunnya — SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx bertumpu pada pakem kelompok ini: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx diambil kasus yang memuat SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, lalu SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dikerjakan mengikuti pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") dan subbab berikutnya ("Sintesis sementara mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx" sebagai bekal masuk; tanpa bekal itu, SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dengan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat menyiapkan pengukuran debit dan tekanan balik, menjaga keselamatan kerja, serta membedakan hasil pengukuran dari batas penerimaan kendaraan.</p>
+  <h4>Poin bahasan</h4><ul><li>Gunakan alat ukur, selang, dan adaptor dengan rentang serta kompatibilitas bahan bakar yang sesuai.</li><li>Catat suhu bahan bakar, kondisi mesin, tegangan baterai bila relevan, titik ukur, durasi, dan konfigurasi selang.</li><li>Bandingkan debit dan tekanan hanya dengan prosedur dan spesifikasi untuk kendaraan yang diuji.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Debit Q adalah volume per waktu, misalnya L/min. Tekanan balik p<sub>b</sub> diukur pada titik yang ditentukan terhadap acuan alat. Tekanan balik tidak sama dengan tekanan rail. Selang tertekuk, sambungan bocor, atau titik ukur yang salah dapat mengubah hasil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Debit rata-rata dihitung Q = V/t, dengan V volume tertampung dan t durasi pengumpulan dalam satuan yang konsisten. Prosedur umum: identifikasi jalur dari diagram servis; matikan sistem sesuai panduan; lepaskan tekanan bila disyaratkan; pasang alat pada titik uji yang ditentukan; amankan bahan bakar dari sumber panas dan penyalaan; jalankan kondisi uji yang ditentukan; catat Q dan p<sub>b</sub>; matikan sistem, pulihkan sambungan, lalu periksa kebocoran. Jangan membuka sambungan tekanan tinggi saat sistem beroperasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: volume tertampung 0,60 L selama 30 s. Q = 0,60/30 = 0,020 L/s = 1,20 L/min. Nilai ini merupakan hasil ukur contoh dan belum menunjukkan lulus atau gagal tanpa batas pabrikan. Latihan: sebutkan tiga kondisi yang perlu dicatat agar pengukuran dapat diulang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan nilai debit atau tekanan balik universal, dan tidak menggantikan prosedur servis, pengurangan tekanan, atau keselamatan khusus kendaraan.</p>
+  <h4>Keterkaitan</h4><p>Hasil uji mendukung evaluasi filter, jalur suplai, dan kendali metering, tetapi perlu ditafsirkan bersama data sensor serta kondisi operasi (Bosch (2005); Bosch (2022); Regulation (EU) 2024/1257 (Euro 7, 2024)).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan spesifikasi kendaraan lain, tidak mencatat durasi atau kondisi uji, mengabaikan kebocoran alat, dan menganggap satu hasil debit cukup untuk memastikan kerusakan pompa tekanan tinggi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx secara tepat dalam rangkaian perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; kerangka kerja terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx yang memuat SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking diterapkan pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx" sebagai bekal masuk; tanpa bekal itu, SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx untuk dipakai pada bab berikutnya, "Keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem detonasi berbeda dari penyalaan dini (pre-ignition) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui pengertian EGR (exhaust gas recirculation) — mengurangi NOx dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx; Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata; Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian EGR (exhaust gas recirculation) — mengurangi NOx dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EGR (exhaust gas recirculation) — mengurangi NOx — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian EGR (exhaust gas recirculation) — mengurangi NOx dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; dimensi hitung terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EGR (exhaust gas recirculation) — mengurangi NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — angka oktan mengukur ketahanan bahan bakar terhadap knocking. Unsur istilah yang menyusunnya (EGR (exhaust gas recirculation) — mengurangi NOx) diurai lebih dulu, sebab kekeliruan pada keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EGR (exhaust gas recirculation) — mengurangi NOx bertumpu pada pakem kelompok ini: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EGR (exhaust gas recirculation) — mengurangi NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini diambil kasus yang memuat EGR (exhaust gas recirculation) — mengurangi NOx, lalu EGR (exhaust gas recirculation) — mengurangi NOx dikerjakan mengikuti pakem AFR stoikiometri bensin ±14,7:1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EGR (exhaust gas recirculation) — mengurangi NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EGR (exhaust gas recirculation) — mengurangi NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EGR (exhaust gas recirculation) — mengurangi NOx meletakkan bekal bagi seluruh rangkaian keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini dengan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada EGR (exhaust gas recirculation) — mengurangi NOx, kekeliruan khas pembaca adalah tertukar antara EGR (exhaust gas recirculation) — mengurangi NOx dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EGR (exhaust gas recirculation) — mengurangi NOx dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx pada subbab ini</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dimensi hitung terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EGR (exhaust gas recirculation) — mengurangi NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Unsur istilah yang menyusunnya (EGR (exhaust gas recirculation) — mengurangi NOx) diurai lebih dulu, sebab kekeliruan pada keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EGR (exhaust gas recirculation) — mengurangi NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini yang memuat EGR (exhaust gas recirculation) — mengurangi NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem detonasi berbeda dari penyalaan dini (pre-ignition) diterapkan pada EGR (exhaust gas recirculation) — mengurangi NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EGR (exhaust gas recirculation) — mengurangi NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian EGR (exhaust gas recirculation) — mengurangi NOx dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian EGR (exhaust gas recirculation) — mengurangi NOx dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EGR (exhaust gas recirculation) — mengurangi NOx ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (AFR stoikiometri bensin ±14,7:1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EGR (exhaust gas recirculation) — mengurangi NOx dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; kerangka kerja terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EGR (exhaust gas recirculation) — mengurangi NOx sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Pembaca dikenalkan pada kosakata pokoknya — EGR (exhaust gas recirculation) — mengurangi NOx — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EGR (exhaust gas recirculation) — mengurangi NOx diringkas oleh pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EGR (exhaust gas recirculation) — mengurangi NOx pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EGR (exhaust gas recirculation) — mengurangi NOx dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% pada EGR (exhaust gas recirculation) — mengurangi NOx, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EGR (exhaust gas recirculation) — mengurangi NOx yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EGR (exhaust gas recirculation) — mengurangi NOx dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx") dan subbab berikutnya ("Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem detonasi berbeda dari penyalaan dini (pre-ignition); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EGR (exhaust gas recirculation) — mengurangi NOx sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada EGR (exhaust gas recirculation) — mengurangi NOx rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem BSFC mengukur konsumsi bahan bakar per satuan daya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan EGR (exhaust gas recirculation) — mengurangi NOx dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; kerangka kerja terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EGR (exhaust gas recirculation) — mengurangi NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — angka oktan mengukur ketahanan bahan bakar terhadap knocking. Pembaca dikenalkan pada kosakata pokoknya — EGR (exhaust gas recirculation) — mengurangi NOx — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EGR (exhaust gas recirculation) — mengurangi NOx bertumpu pada pakem kelompok ini: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EGR (exhaust gas recirculation) — mengurangi NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini diambil kasus yang memuat EGR (exhaust gas recirculation) — mengurangi NOx, lalu EGR (exhaust gas recirculation) — mengurangi NOx dikerjakan mengikuti pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EGR (exhaust gas recirculation) — mengurangi NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EGR (exhaust gas recirculation) — mengurangi NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini dengan pakem AFR stoikiometri bensin ±14,7:1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada EGR (exhaust gas recirculation) — mengurangi NOx, kekeliruan khas pembaca adalah tertukar antara EGR (exhaust gas recirculation) — mengurangi NOx dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan EGR (exhaust gas recirculation) — mengurangi NOx dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dimensi hitung terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EGR (exhaust gas recirculation) — mengurangi NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (EGR (exhaust gas recirculation) — mengurangi NOx) diurai lebih dulu, sebab kekeliruan pada keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EGR (exhaust gas recirculation) — mengurangi NOx bertumpu pada pakem kelompok ini: AFR stoikiometri bensin ±14,7:1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EGR (exhaust gas recirculation) — mengurangi NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini diambil kasus yang memuat EGR (exhaust gas recirculation) — mengurangi NOx, lalu EGR (exhaust gas recirculation) — mengurangi NOx dikerjakan mengikuti pakem BSFC mengukur konsumsi bahan bakar per satuan daya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EGR (exhaust gas recirculation) — mengurangi NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EGR (exhaust gas recirculation) — mengurangi NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini dengan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada EGR (exhaust gas recirculation) — mengurangi NOx, kekeliruan khas pembaca adalah tertukar antara EGR (exhaust gas recirculation) — mengurangi NOx dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan EGR (exhaust gas recirculation) — mengurangi NOx dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini</li>
-    <li>Kerangka: detonasi berbeda dari penyalaan dini (pre-ignition); dimensi hitung terkait: angka oktan mengukur ketahanan bahan bakar terhadap knocking</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EGR (exhaust gas recirculation) — mengurangi NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: detonasi berbeda dari penyalaan dini (pre-ignition). Istilah penyusunnya — EGR (exhaust gas recirculation) — mengurangi NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EGR (exhaust gas recirculation) — mengurangi NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini yang memuat EGR (exhaust gas recirculation) — mengurangi NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah diterapkan pada EGR (exhaust gas recirculation) — mengurangi NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EGR (exhaust gas recirculation) — mengurangi NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx") dan subbab berikutnya ("Sintesis sementara mengenai EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EGR (exhaust gas recirculation) — mengurangi NOx ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (AFR stoikiometri bensin ±14,7:1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan EGR (exhaust gas recirculation) — mengurangi NOx dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai EGR (exhaust gas recirculation) — mengurangi NOx dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; dimensi hitung terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EGR (exhaust gas recirculation) — mengurangi NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Pembaca dikenalkan pada kosakata pokoknya — EGR (exhaust gas recirculation) — mengurangi NOx — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EGR (exhaust gas recirculation) — mengurangi NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini yang memuat EGR (exhaust gas recirculation) — mengurangi NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12 diterapkan pada EGR (exhaust gas recirculation) — mengurangi NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EGR (exhaust gas recirculation) — mengurangi NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan EGR (exhaust gas recirculation) — mengurangi NOx dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem AFR stoikiometri bensin ±14,7:1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EGR (exhaust gas recirculation) — mengurangi NOx ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (BSFC mengukur konsumsi bahan bakar per satuan daya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<summary><h2>Bab 4: Injektor Solenoid vs Piezo dan Pola Multi-Injeksi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan prinsip aktuasi injektor solenoid dan piezo serta menjelaskan peran pilot, main, dan post-injection terhadap pembakaran dan pengendalian suhu gas buang. Pembahasan berfokus pada konsep, hubungan fisik dasar, dan contoh hitungan sederhana; kalibrasi rinci, desain perangkat keras, serta prosedur servis tidak dibahas.</p>
+
+<details>
+<summary><h3>A. Mekanisme aktuasi injektor solenoid hidraulik-elektrik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memetakan hubungan sinyal listrik, gerak katup kendali, perubahan tekanan hidraulik, dan awal aliran bahan bakar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan bahwa injektor solenoid adalah aktuator elektrohidraulik: arus pada kumparan menggerakkan armatur, sementara perbedaan tekanan bahan bakar membantu mengendalikan gerak jarum nosel.</p>
+<h4>Poin bahasan</h4><ul><li>ECU memberi arus kumparan; medan magnet menghasilkan gaya pada armatur dan katup kendali.</li><li>Perubahan posisi katup mengubah aliran dari ruang kendali, sehingga tekanan di atas jarum berubah dan jarum dapat terangkat.</li><li>Waktu tunda, durasi arus, tekanan rel, kebocoran internal, dan sifat bahan bakar memengaruhi kuantitas serta waktu injeksi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><em>p</em> adalah tekanan (Pa), Δ<em>p</em> beda tekanan (Pa), ρ densitas bahan bakar (kg/m³), <em>C</em><sub>d</sub> koefisien debit tanpa satuan, dan <em>A</em> luas bukaan efektif (m²). Laju alir ideal melalui orifis dinyatakan sebagai <em>Q</em> = <em>C</em><sub>d</sub><em>A</em>√(2Δ<em>p</em>/ρ), dengan <em>Q</em> dalam m³/s. Hubungan ini merupakan pendekatan aliran, bukan model lengkap gerak injektor.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menaksir laju alir, tentukan Δ<em>p</em> antara rel dan sisi hilir, gunakan ρ serta <em>A</em> pada kondisi yang sama, lalu terapkan persamaan orifis. Hitung volume dari <em>V</em> = <em>Q</em>Δ<em>t</em> hanya bila laju alir dianggap tetap selama interval Δ<em>t</em>. Pada injektor nyata, tekanan ruang kendali dan luas efektif berubah terhadap waktu; karena itu hasil hitungan merupakan taksiran, bukan kalibrasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika <em>C</em><sub>d</sub> = 0,70, <em>A</em> = 0,20 mm², Δ<em>p</em> = 100 MPa, dan ρ = 830 kg/m³, maka <em>Q</em> ≈ 0,70 × 2,0 × 10<sup>−7</sup> × √(2 × 10<sup>8</sup>/830) ≈ 6,87 × 10<sup>−5</sup> m³/s, atau 68,7 mm³/ms. Nilai ini hanya ilustrasi aliran ideal. Latihan: jelaskan mengapa volume injeksi aktual tidak dapat ditetapkan dari persamaan ini tanpa mengetahui riwayat gerak katup dan jarum.</p>
+<h4>Batas Cakupan</h4><p>Tidak mencakup rancangan kumparan, bentuk gelombang arus penggerak, toleransi manufaktur, atau prosedur pengujian tekanan tinggi.</p>
+<h4>Keterkaitan</h4><p>Prinsip elektrohidraulik ini menjadi pembanding bagi aktuasi piezo pada subbab B dan menentukan ketepatan waktu kejadian injeksi yang dibahas pada subbab C–E (Bosch (2005); Mollenhauer &amp; Tschöke (2010)).</p>
+<h4>Kesalahan umum</h4><p>Menyamakan arus kumparan dengan laju alir bahan bakar, atau menganggap jarum terbuka seketika saat sinyal listrik diberikan. Sistem memiliki dinamika elektromagnetik dan hidraulik yang menghasilkan jeda serta transien.</p>
 </details>
 
 <details>
-<summary><h2>Bab 5: Sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui mekanisme diagnosis smoke opacity dan DPF regeneration langkah demi langkah; Bukti, data, dan contoh pendukung diagnosis smoke opacity dan DPF regeneration; Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration; Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme diagnosis smoke opacity dan DPF regeneration langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagnosis smoke opacity — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme diagnosis smoke opacity dalam sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration</li>
-    <li>Pokok DPF regeneration langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; kerangka kerja terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagnosis smoke opacity dan DPF regeneration sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: BSFC mengukur konsumsi bahan bakar per satuan daya. Pembaca dikenalkan pada kosakata pokoknya — diagnosis smoke opacity; DPF regeneration — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagnosis smoke opacity dan DPF regeneration diringkas oleh pakem kelompok berikut: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagnosis smoke opacity dan DPF regeneration pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagnosis smoke opacity dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% pada diagnosis smoke opacity dan DPF regeneration, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagnosis smoke opacity yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagnosis smoke opacity dan DPF regeneration dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagnosis smoke opacity dan DPF regeneration meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem detonasi berbeda dari penyalaan dini (pre-ignition); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagnosis smoke opacity dan DPF regeneration sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada diagnosis smoke opacity dan DPF regeneration rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagnosis smoke opacity tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung diagnosis smoke opacity pada subbab ini</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; dimensi hitung terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagnosis smoke opacity dan DPF regeneration sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: detonasi berbeda dari penyalaan dini (pre-ignition). Istilah penyusunnya — diagnosis smoke opacity; DPF regeneration — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagnosis smoke opacity dan DPF regeneration diringkas oleh pakem kelompok berikut: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagnosis smoke opacity dan DPF regeneration pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagnosis smoke opacity dari awal sampai akhir: rumusan soal, penerapan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah pada diagnosis smoke opacity dan DPF regeneration, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagnosis smoke opacity yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagnosis smoke opacity dan DPF regeneration dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme diagnosis smoke opacity dan DPF regeneration langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme diagnosis smoke opacity dan DPF regeneration langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagnosis smoke opacity dan DPF regeneration sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration. Pada akhir subbab, pembaca sanggup membedakan diagnosis smoke opacity dari DPF regeneration dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai diagnosis smoke opacity dalam sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; kerangka kerja terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagnosis smoke opacity dan DPF regeneration dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — detonasi berbeda dari penyalaan dini (pre-ignition). Pembaca dikenalkan pada kosakata pokoknya — diagnosis smoke opacity; DPF regeneration — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagnosis smoke opacity dan DPF regeneration bertumpu pada pakem kelompok ini: AFR stoikiometri bensin ±14,7:1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagnosis smoke opacity dan DPF regeneration dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration diambil kasus yang memuat diagnosis smoke opacity, lalu diagnosis smoke opacity dan DPF regeneration dikerjakan mengikuti pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagnosis smoke opacity dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagnosis smoke opacity dan DPF regeneration harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung diagnosis smoke opacity dan DPF regeneration") dan subbab berikutnya ("Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung diagnosis smoke opacity dan DPF regeneration" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration dengan pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada diagnosis smoke opacity dan DPF regeneration, kekeliruan khas pembaca adalah tertukar antara diagnosis smoke opacity dan DPF regeneration, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration. Pada akhir subbab, pembaca sanggup membedakan diagnosis smoke opacity dari DPF regeneration dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait diagnosis smoke opacity dalam sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; kerangka kerja terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagnosis smoke opacity dan DPF regeneration sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (diagnosis smoke opacity; DPF regeneration) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagnosis smoke opacity dan DPF regeneration diringkas oleh pakem kelompok berikut: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagnosis smoke opacity dan DPF regeneration pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagnosis smoke opacity dari awal sampai akhir: rumusan soal, penerapan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah pada diagnosis smoke opacity dan DPF regeneration, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagnosis smoke opacity yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagnosis smoke opacity dan DPF regeneration dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration") dan subbab berikutnya ("Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem BSFC mengukur konsumsi bahan bakar per satuan daya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagnosis smoke opacity dan DPF regeneration sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagnosis smoke opacity dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang diagnosis smoke opacity dalam sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: detonasi berbeda dari penyalaan dini (pre-ignition); dimensi hitung terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagnosis smoke opacity dan DPF regeneration, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: detonasi berbeda dari penyalaan dini (pre-ignition). Istilah penyusunnya — diagnosis smoke opacity; DPF regeneration — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagnosis smoke opacity dan DPF regeneration.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagnosis smoke opacity dan DPF regeneration, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration yang memuat diagnosis smoke opacity: diketahui dan ditanyakan ditulis lebih dulu, pakem BSFC mengukur konsumsi bahan bakar per satuan daya diterapkan pada diagnosis smoke opacity dan DPF regeneration baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagnosis smoke opacity diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagnosis smoke opacity dan DPF regeneration, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang diagnosis smoke opacity dan DPF regeneration untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem AFR stoikiometri bensin ±14,7:1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>B. Mekanisme aktuasi tumpukan piezo dan respons buka-tutup cepat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerangkan perubahan dimensi tumpukan piezo akibat tegangan dan kaitannya dengan gerak katup pada injektor.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan aktuasi piezo dari solenoid dengan menekankan deformasi elektrome-kanis tumpukan keramik, kebutuhan penguat gerak pada sebagian rancangan, serta konsekuensi dinamiknya.</p>
+<h4>Poin bahasan</h4><ul><li>Tegangan listrik mengubah dimensi elemen piezo; elemen-elemen yang ditumpuk menghasilkan perpindahan total.</li><li>Katup kendali dan rangkaian hidraulik meneruskan perpindahan aktuator ke jarum; gerak cepat tidak menghapus keterbatasan aliran dan tekanan.</li><li>Respons dipengaruhi tegangan, muatan, suhu, beban mekanis, rangkaian penggerak, dan strategi pengendalian.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><em>d</em><sub>33</sub> adalah koefisien piezoelektrik longitudinal (m/V), <em>V</em> tegangan (V), <em>n</em> jumlah lapisan aktif, dan Δ<em>x</em> perpindahan ideal (m). Untuk pendekatan medan seragam, Δ<em>x</em> ≈ <em>n d</em><sub>33</sub><em>V</em>. Persamaan ini mengabaikan beban, histeresis, kondisi batas, dan penguatan mekanis; perpindahan aktual harus ditentukan dari karakteristik aktuator.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan persamaan ideal hanya untuk memahami skala gerak: pastikan satuan <em>d</em><sub>33</sub> diubah ke m/V, masukkan jumlah lapisan dan tegangan, lalu bandingkan perpindahan dengan kebutuhan katup. Selanjutnya, jelaskan bahwa aliran injeksi tetap ditentukan oleh pembukaan hidraulik dan Δ<em>p</em>. Respons listrik yang cepat tidak dengan sendirinya membuktikan waktu injeksi atau massa semprot tertentu.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk <em>n</em> = 100, <em>d</em><sub>33</sub> = 500 pm/V = 500 × 10<sup>−12</sup> m/V, dan <em>V</em> = 100 V, perpindahan ideal ialah Δ<em>x</em> ≈ 100 × 500 × 10<sup>−12</sup> × 100 = 5 × 10<sup>−6</sup> m = 5 μm. Ini bukan nilai langkah jarum karena hubungan mekanis dan beban belum dimasukkan. Latihan: sebutkan dua faktor yang dapat membuat perpindahan aktual berbeda dari hasil ideal.</p>
+<h4>Batas Cakupan</h4><p>Tidak membandingkan produk atau menyatakan satu teknologi selalu lebih unggul; kinerja bergantung pada rancangan, kondisi operasi, dan kalibrasi.</p>
+<h4>Keterkaitan</h4><p>Perpindahan aktuator menentukan kemampuan membentuk kejadian injeksi berulang, tetapi hasil pembakaran juga bergantung pada tekanan, semprotan, dan keadaan muatan silinder (Bosch (2022); Heywood (2018)).</p>
+<h4>Kesalahan umum</h4><p>Menganggap respons aktuator yang cepat berarti injektor dapat membuka dan menutup tanpa batas waktu atau menghasilkan massa bahan bakar yang identik pada setiap pulsa.</p>
 </details>
 
 <details>
-<summary><h2>Bab 6: Pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah; Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata; Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx; Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EGR (exhaust gas recirculation) — mengurangi NOx tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; kerangka kerja terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EGR (exhaust gas recirculation) — mengurangi NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — EGR (exhaust gas recirculation) — mengurangi NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: detonasi berbeda dari penyalaan dini (pre-ignition). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EGR (exhaust gas recirculation) — mengurangi NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx yang memuat EGR (exhaust gas recirculation) — mengurangi NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem BSFC mengukur konsumsi bahan bakar per satuan daya diterapkan pada EGR (exhaust gas recirculation) — mengurangi NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EGR (exhaust gas recirculation) — mengurangi NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EGR (exhaust gas recirculation) — mengurangi NOx meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx. Ke depan, hasilnya diteruskan ke "Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EGR (exhaust gas recirculation) — mengurangi NOx ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (detonasi berbeda dari penyalaan dini (pre-ignition)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx. Pada akhir subbab, pembaca sanggup membedakan EGR (exhaust gas recirculation) — mengurangi NOx dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EGR (exhaust gas recirculation) — mengurangi NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — angka oktan mengukur ketahanan bahan bakar terhadap knocking. Unsur istilah yang menyusunnya (EGR (exhaust gas recirculation) — mengurangi NOx) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EGR (exhaust gas recirculation) — mengurangi NOx bertumpu pada pakem kelompok ini: detonasi berbeda dari penyalaan dini (pre-ignition). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EGR (exhaust gas recirculation) — mengurangi NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx diambil kasus yang memuat EGR (exhaust gas recirculation) — mengurangi NOx, lalu EGR (exhaust gas recirculation) — mengurangi NOx dikerjakan mengikuti pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EGR (exhaust gas recirculation) — mengurangi NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EGR (exhaust gas recirculation) — mengurangi NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx dengan pakem AFR stoikiometri bensin ±14,7:1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada EGR (exhaust gas recirculation) — mengurangi NOx, kekeliruan khas pembaca adalah tertukar antara EGR (exhaust gas recirculation) — mengurangi NOx dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EGR (exhaust gas recirculation) — mengurangi NOx tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; kerangka kerja terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EGR (exhaust gas recirculation) — mengurangi NOx sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Istilah penyusunnya — EGR (exhaust gas recirculation) — mengurangi NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EGR (exhaust gas recirculation) — mengurangi NOx diringkas oleh pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EGR (exhaust gas recirculation) — mengurangi NOx pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EGR (exhaust gas recirculation) — mengurangi NOx dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% pada EGR (exhaust gas recirculation) — mengurangi NOx, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EGR (exhaust gas recirculation) — mengurangi NOx yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EGR (exhaust gas recirculation) — mengurangi NOx dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx. Ruang subbab sebelumnya ("Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EGR (exhaust gas recirculation) — mengurangi NOx sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada EGR (exhaust gas recirculation) — mengurangi NOx rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem AFR stoikiometri bensin ±14,7:1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EGR (exhaust gas recirculation) — mengurangi NOx tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EGR (exhaust gas recirculation) — mengurangi NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — EGR (exhaust gas recirculation) — mengurangi NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: detonasi berbeda dari penyalaan dini (pre-ignition). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EGR (exhaust gas recirculation) — mengurangi NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx yang memuat EGR (exhaust gas recirculation) — mengurangi NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah diterapkan pada EGR (exhaust gas recirculation) — mengurangi NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EGR (exhaust gas recirculation) — mengurangi NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx") dan subbab berikutnya ("Sintesis sementara mengenai EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem AFR stoikiometri bensin ±14,7:1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EGR (exhaust gas recirculation) — mengurangi NOx ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (detonasi berbeda dari penyalaan dini (pre-ignition)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx. Pada akhir subbab, pembaca sanggup membedakan EGR (exhaust gas recirculation) — mengurangi NOx dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai EGR (exhaust gas recirculation) — mengurangi NOx dalam pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: detonasi berbeda dari penyalaan dini (pre-ignition); dimensi hitung terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EGR (exhaust gas recirculation) — mengurangi NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — AFR stoikiometri bensin ±14,7:1. Pembaca dikenalkan pada kosakata pokoknya — EGR (exhaust gas recirculation) — mengurangi NOx — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EGR (exhaust gas recirculation) — mengurangi NOx bertumpu pada pakem kelompok ini: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EGR (exhaust gas recirculation) — mengurangi NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx diambil kasus yang memuat EGR (exhaust gas recirculation) — mengurangi NOx, lalu EGR (exhaust gas recirculation) — mengurangi NOx dikerjakan mengikuti pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EGR (exhaust gas recirculation) — mengurangi NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EGR (exhaust gas recirculation) — mengurangi NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar kombinasi strategi (Miller cycle)". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar EGR (exhaust gas recirculation) — mengurangi NOx dengan pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada EGR (exhaust gas recirculation) — mengurangi NOx, kekeliruan khas pembaca adalah tertukar antara EGR (exhaust gas recirculation) — mengurangi NOx dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<summary><h3>C. Strategi pilot injection untuk menekan kebisingan pembakaran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas bagaimana injeksi pendahuluan dapat mengubah kondisi awal pembakaran dan mengurangi laju kenaikan tekanan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan fungsi pilot injection sebagai pulsa kecil sebelum injeksi utama, serta membedakan mekanisme pengaruhnya dari sekadar pengurangan jumlah bahan bakar total.</p>
+<h4>Poin bahasan</h4><ul><li>Pilot dapat memulai reaksi dan menaikkan suhu lokal sebelum main injection.</li><li>Dengan mengubah keterlambatan penyalaan dan fraksi bahan bakar yang terbakar cepat, pilot dapat mengurangi kenaikan tekanan yang tajam dan kebisingan.</li><li>Jarak waktu, massa pilot, kondisi beban, suhu, tekanan, dan karakteristik bahan bakar menentukan hasil; pilot berlebihan dapat merugikan emisi atau efisiensi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><em>τ</em> adalah jeda waktu antara pilot dan main injection (s atau ms), <em>m</em><sub>p</sub> massa pilot (kg), dan <em>m</em><sub>t</sub> massa total injeksi (kg). Fraksi pilot didefinisikan <em>f</em><sub>p</sub> = <em>m</em><sub>p</sub>/<em>m</em><sub>t</sub>, tanpa satuan. Kebisingan pembakaran terkait antara lain dengan laju kenaikan tekanan, tetapi hubungan akustik lengkap memerlukan data mesin dan pengukuran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menghitung fraksi pilot, bagi massa pilot dengan massa total pada siklus yang sama. Untuk membandingkan strategi, pertahankan kondisi operasi dan massa total, ubah satu parameter seperti <em>τ</em>, lalu amati tekanan silinder, laju kenaikan tekanan, emisi, dan kebisingan. Jangan menyimpulkan keberhasilan dari perubahan tekanan saja karena suhu, pembentukan campuran, serta kondisi mekanis juga berpengaruh.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika massa pilot 2 mg dan massa total injeksi 50 mg, maka <em>f</em><sub>p</sub> = 2/50 = 0,04 = 4%. Angka ini menyatakan pembagian massa, bukan jaminan pengurangan kebisingan sebesar 4%. Latihan: jelaskan mengapa perubahan jeda <em>τ</em> dapat mengubah pengaruh pilot walaupun massa pilot tetap.</p>
+<h4>Batas Cakupan</h4><p>Tidak menetapkan nilai optimum universal bagi massa pilot atau jeda waktu; nilai tersebut memerlukan kalibrasi pada mesin dan titik operasi tertentu.</p>
+<h4>Keterkaitan</h4><p>Pilot menyiapkan kondisi silinder bagi main injection; strategi multi-injeksi perlu dievaluasi bersama puncak tekanan serta sasaran emisi (Heywood (2018); Stone (2012)).</p>
+<h4>Kesalahan umum</h4><p>Menganggap setiap pilot selalu menekan kebisingan atau mengabaikan kemungkinan pulsa terlalu kecil untuk memberi efek pembakaran yang bermakna.</p>
 </details>
 
 <details>
-<summary><h2>Bab 7: Pertanyaan terbuka seputar kombinasi strategi (Miller cycle)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui besaran penentu dan hubungan dasar kombinasi strategi (Miller cycle); Bukti, data, dan contoh pendukung kombinasi strategi (Miller cycle); Pertanyaan terbuka terkait kombinasi strategi (Miller cycle); Teknik pengukuran yang terkait dengan kombinasi strategi (Miller cycle). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar kombinasi strategi (Miller cycle) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar kombinasi strategi (Miller cycle)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kombinasi strategi (Miller cycle) secara tepat dalam rangkaian pertanyaan terbuka seputar kombinasi strategi (Miller cycle). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kombinasi strategi (Miller cycle) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar kombinasi strategi (Miller cycle)</li>
-    <li>Pokok hubungan dasar kombinasi strategi (Miller cycle) pada subbab ini</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; dimensi hitung terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kombinasi strategi (Miller cycle) dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Istilah penyusunnya — kombinasi strategi (Miller cycle) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar kombinasi strategi (Miller cycle). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kombinasi strategi (Miller cycle) bertumpu pada pakem kelompok ini: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kombinasi strategi (Miller cycle) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar kombinasi strategi (Miller cycle) diambil kasus yang memuat kombinasi strategi (Miller cycle), lalu kombinasi strategi (Miller cycle) dikerjakan mengikuti pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kombinasi strategi (Miller cycle) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kombinasi strategi (Miller cycle) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar kombinasi strategi (Miller cycle). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kombinasi strategi (Miller cycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kombinasi strategi (Miller cycle) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar kombinasi strategi (Miller cycle). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kombinasi strategi (Miller cycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar kombinasi strategi (Miller cycle) dengan pakem AFR stoikiometri bensin ±14,7:1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kombinasi strategi (Miller cycle), kekeliruan khas pembaca adalah tertukar antara kombinasi strategi (Miller cycle) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kombinasi strategi (Miller cycle)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kombinasi strategi (Miller cycle) secara tepat dalam rangkaian pertanyaan terbuka seputar kombinasi strategi (Miller cycle). Pada akhir subbab, pembaca sanggup membedakan kombinasi strategi (Miller cycle) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar kombinasi strategi (Miller cycle).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar kombinasi strategi (Miller cycle)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kombinasi strategi (Miller cycle) pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; dimensi hitung terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kombinasi strategi (Miller cycle), dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (kombinasi strategi (Miller cycle)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar kombinasi strategi (Miller cycle) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kombinasi strategi (Miller cycle).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kombinasi strategi (Miller cycle), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar kombinasi strategi (Miller cycle) yang memuat kombinasi strategi (Miller cycle): diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah diterapkan pada kombinasi strategi (Miller cycle) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kombinasi strategi (Miller cycle) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kombinasi strategi (Miller cycle), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar kombinasi strategi (Miller cycle) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kombinasi strategi (Miller cycle)") dan subbab berikutnya ("Pertanyaan terbuka terkait kombinasi strategi (Miller cycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kombinasi strategi (Miller cycle)" sebagai bekal masuk; tanpa bekal itu, kombinasi strategi (Miller cycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kombinasi strategi (Miller cycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem BSFC mengukur konsumsi bahan bakar per satuan daya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait kombinasi strategi (Miller cycle)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kombinasi strategi (Miller cycle) secara tepat dalam rangkaian pertanyaan terbuka seputar kombinasi strategi (Miller cycle). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kombinasi strategi (Miller cycle) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kombinasi strategi (Miller cycle) dalam pertanyaan terbuka seputar kombinasi strategi (Miller cycle)</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; kerangka kerja terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kombinasi strategi (Miller cycle) dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — kombinasi strategi (Miller cycle) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar kombinasi strategi (Miller cycle). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kombinasi strategi (Miller cycle) bertumpu pada pakem kelompok ini: BSFC mengukur konsumsi bahan bakar per satuan daya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kombinasi strategi (Miller cycle) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar kombinasi strategi (Miller cycle) diambil kasus yang memuat kombinasi strategi (Miller cycle), lalu kombinasi strategi (Miller cycle) dikerjakan mengikuti pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kombinasi strategi (Miller cycle) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kombinasi strategi (Miller cycle) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar kombinasi strategi (Miller cycle) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kombinasi strategi (Miller cycle)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kombinasi strategi (Miller cycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kombinasi strategi (Miller cycle)" sebagai bekal masuk; tanpa bekal itu, kombinasi strategi (Miller cycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kombinasi strategi (Miller cycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar kombinasi strategi (Miller cycle) dengan pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan kombinasi strategi (Miller cycle)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kombinasi strategi (Miller cycle) secara tepat dalam rangkaian pertanyaan terbuka seputar kombinasi strategi (Miller cycle). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kombinasi strategi (Miller cycle) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kombinasi strategi (Miller cycle) dalam pertanyaan terbuka seputar kombinasi strategi (Miller cycle)</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kombinasi strategi (Miller cycle) dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — detonasi berbeda dari penyalaan dini (pre-ignition). Unsur istilah yang menyusunnya (kombinasi strategi (Miller cycle)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar kombinasi strategi (Miller cycle) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kombinasi strategi (Miller cycle) bertumpu pada pakem kelompok ini: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kombinasi strategi (Miller cycle) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar kombinasi strategi (Miller cycle) diambil kasus yang memuat kombinasi strategi (Miller cycle), lalu kombinasi strategi (Miller cycle) dikerjakan mengikuti pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kombinasi strategi (Miller cycle) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kombinasi strategi (Miller cycle) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar kombinasi strategi (Miller cycle). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kombinasi strategi (Miller cycle)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kombinasi strategi (Miller cycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kombinasi strategi (Miller cycle)" sebagai bekal masuk; tanpa bekal itu, kombinasi strategi (Miller cycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kombinasi strategi (Miller cycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar kombinasi strategi (Miller cycle) dengan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kombinasi strategi (Miller cycle), kekeliruan khas pembaca adalah tertukar antara kombinasi strategi (Miller cycle) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam kombinasi strategi (Miller cycle)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kombinasi strategi (Miller cycle) secara tepat dalam rangkaian pertanyaan terbuka seputar kombinasi strategi (Miller cycle). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kombinasi strategi (Miller cycle) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kombinasi strategi (Miller cycle) dalam pertanyaan terbuka seputar kombinasi strategi (Miller cycle)</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; kerangka kerja terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kombinasi strategi (Miller cycle), dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: AFR stoikiometri bensin ±14,7:1. Pembaca dikenalkan pada kosakata pokoknya — kombinasi strategi (Miller cycle) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar kombinasi strategi (Miller cycle), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: detonasi berbeda dari penyalaan dini (pre-ignition). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kombinasi strategi (Miller cycle).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kombinasi strategi (Miller cycle), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar kombinasi strategi (Miller cycle) yang memuat kombinasi strategi (Miller cycle): diketahui dan ditanyakan ditulis lebih dulu, pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% diterapkan pada kombinasi strategi (Miller cycle) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kombinasi strategi (Miller cycle) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kombinasi strategi (Miller cycle), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar kombinasi strategi (Miller cycle). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kombinasi strategi (Miller cycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kombinasi strategi (Miller cycle)" sebagai bekal masuk; tanpa bekal itu, kombinasi strategi (Miller cycle) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar kombinasi strategi (Miller cycle) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>D. Main injection dan rate shaping terhadap puncak tekanan silinder</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan pengaruh laju pelepasan bahan bakar main injection terhadap pembentukan tekanan dan beban termal mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami bahwa penjadwalan main injection dan pembentukan laju injeksi dapat mengatur perkembangan pelepasan panas, tetapi tidak menentukan tekanan puncak secara terpisah dari kondisi silinder.</p>
+<h4>Poin bahasan</h4><ul><li>Main injection memasok porsi utama bahan bakar untuk kerja pembakaran pada siklus tersebut.</li><li><em>Rate shaping</em> mengubah laju bahan bakar terhadap waktu, misalnya melalui bentuk pulsa atau beberapa kejadian injeksi.</li><li>Tekanan puncak dipengaruhi waktu pembakaran, massa dan pencampuran bahan bakar, rasio kompresi, suhu, serta perpindahan panas.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><em>ṁ</em><sub>f</sub> adalah laju massa bahan bakar (kg/s), <em>Q</em><sub>rel</sub> energi panas yang dilepas (J), <em>V</em> volume silinder (m³), dan <em>p</em> tekanan (Pa). Untuk gas ideal dengan γ konstan dan penambahan panas sesaat pada volume tetap, Δ<em>p</em> ≈ (γ − 1)Δ<em>Q</em><sub>rel</sub>/<em>V</em>. Ini pendekatan termodinamika, bukan prediksi tekanan puncak mesin nyata.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rate shaping dianalisis dengan memetakan <em>ṁ</em><sub>f</sub> terhadap waktu poros engkol, lalu menghubungkannya secara konseptual dengan pelepasan panas dan tekanan terukur. Untuk taksiran ideal, gunakan persamaan volume tetap dengan γ tak berdimensi, Δ<em>Q</em><sub>rel</sub> dalam J, dan <em>V</em> dalam m³ sehingga Δ<em>p</em> diperoleh dalam Pa. Pengukuran siklus diperlukan untuk menilai pengaruh aktual.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk ilustrasi ideal, ambil γ = 1,35, Δ<em>Q</em><sub>rel</sub> = 100 J, dan <em>V</em> = 0,0005 m³. Maka Δ<em>p</em> ≈ 0,35 × 100/0,0005 = 70.000 Pa = 0,70 bar. Nilai ini bukan kenaikan tekanan mesin yang terukur karena pembakaran nyata berlangsung selama perubahan volume. Latihan: sebutkan dua alasan hasil aktual dapat berbeda dari model volume tetap.</p>
+<h4>Batas Cakupan</h4><p>Tidak memberikan peta kalibrasi, batas tekanan perangkat, atau instruksi untuk mengubah setelan mesin tertentu.</p>
+<h4>Keterkaitan</h4><p>Strategi main injection melanjutkan persiapan pembakaran oleh pilot dan memengaruhi temperatur gas buang yang menjadi konteks post-injection (Mollenhauer &amp; Tschöke (2010); Bosch (2022)).</p>
+<h4>Kesalahan umum</h4><p>Menyamakan laju injeksi bahan bakar dengan laju pelepasan panas atau memakai persamaan volume tetap sebagai perhitungan tekanan puncak yang presisi.</p>
 </details>
 
 <details>
-<summary><h2>Bab 8: Pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui pengertian DPF (diesel particulate filter) — filtrasi dan regenerasi dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi; Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi; Pertanyaan terbuka terkait DPF (diesel particulate filter) — filtrasi dan regenerasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian DPF (diesel particulate filter) — filtrasi dan regenerasi dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil DPF (diesel particulate filter) — filtrasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian DPF (diesel particulate filter) — filtrasi dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; kerangka kerja terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DPF (diesel particulate filter) — filtrasi dan regenerasi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (DPF (diesel particulate filter) — filtrasi; regenerasi) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DPF (diesel particulate filter) — filtrasi dan regenerasi diringkas oleh pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DPF (diesel particulate filter) — filtrasi dan regenerasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DPF (diesel particulate filter) — filtrasi dari awal sampai akhir: rumusan soal, penerapan pakem BSFC mengukur konsumsi bahan bakar per satuan daya pada DPF (diesel particulate filter) — filtrasi dan regenerasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DPF (diesel particulate filter) — filtrasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DPF (diesel particulate filter) — filtrasi dan regenerasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, DPF (diesel particulate filter) — filtrasi dan regenerasi meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem detonasi berbeda dari penyalaan dini (pre-ignition); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok DPF (diesel particulate filter) — filtrasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok kegagalan model DPF (diesel particulate filter) — filtrasi pada subbab ini</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: DPF (diesel particulate filter) — filtrasi dan regenerasi dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — DPF (diesel particulate filter) — filtrasi; regenerasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada DPF (diesel particulate filter) — filtrasi dan regenerasi bertumpu pada pakem kelompok ini: BSFC mengukur konsumsi bahan bakar per satuan daya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal DPF (diesel particulate filter) — filtrasi dan regenerasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi diambil kasus yang memuat DPF (diesel particulate filter) — filtrasi, lalu DPF (diesel particulate filter) — filtrasi dan regenerasi dikerjakan mengikuti pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data DPF (diesel particulate filter) — filtrasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga DPF (diesel particulate filter) — filtrasi dan regenerasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian DPF (diesel particulate filter) — filtrasi dan regenerasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian DPF (diesel particulate filter) — filtrasi dan regenerasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi dengan pakem AFR stoikiometri bensin ±14,7:1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Pada akhir subbab, pembaca sanggup membedakan DPF (diesel particulate filter) — filtrasi dari regenerasi dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dimensi hitung terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah DPF (diesel particulate filter) — filtrasi dan regenerasi, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — DPF (diesel particulate filter) — filtrasi; regenerasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada DPF (diesel particulate filter) — filtrasi dan regenerasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi yang memuat DPF (diesel particulate filter) — filtrasi: diketahui dan ditanyakan ditulis lebih dulu, pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking diterapkan pada DPF (diesel particulate filter) — filtrasi dan regenerasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada DPF (diesel particulate filter) — filtrasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada DPF (diesel particulate filter) — filtrasi dan regenerasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Pertanyaan terbuka terkait DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem detonasi berbeda dari penyalaan dini (pre-ignition) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada DPF (diesel particulate filter) — filtrasi dan regenerasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai DPF (diesel particulate filter) — filtrasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait DPF (diesel particulate filter) — filtrasi dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; kerangka kerja terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah DPF (diesel particulate filter) — filtrasi dan regenerasi, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (DPF (diesel particulate filter) — filtrasi; regenerasi) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada DPF (diesel particulate filter) — filtrasi dan regenerasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi yang memuat DPF (diesel particulate filter) — filtrasi: diketahui dan ditanyakan ditulis lebih dulu, pakem BSFC mengukur konsumsi bahan bakar per satuan daya diterapkan pada DPF (diesel particulate filter) — filtrasi dan regenerasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada DPF (diesel particulate filter) — filtrasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada DPF (diesel particulate filter) — filtrasi dan regenerasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok DPF (diesel particulate filter) — filtrasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: DPF (diesel particulate filter) — filtrasi dan regenerasi dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — DPF (diesel particulate filter) — filtrasi; regenerasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada DPF (diesel particulate filter) — filtrasi dan regenerasi bertumpu pada pakem kelompok ini: AFR stoikiometri bensin ±14,7:1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal DPF (diesel particulate filter) — filtrasi dan regenerasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi diambil kasus yang memuat DPF (diesel particulate filter) — filtrasi, lalu DPF (diesel particulate filter) — filtrasi dan regenerasi dikerjakan mengikuti pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data DPF (diesel particulate filter) — filtrasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga DPF (diesel particulate filter) — filtrasi dan regenerasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi dengan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Pada akhir subbab, pembaca sanggup membedakan DPF (diesel particulate filter) — filtrasi dari regenerasi dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan DPF (diesel particulate filter) — filtrasi dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dimensi hitung terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: DPF (diesel particulate filter) — filtrasi dan regenerasi dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — DPF (diesel particulate filter) — filtrasi; regenerasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada DPF (diesel particulate filter) — filtrasi dan regenerasi bertumpu pada pakem kelompok ini: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal DPF (diesel particulate filter) — filtrasi dan regenerasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi diambil kasus yang memuat DPF (diesel particulate filter) — filtrasi, lalu DPF (diesel particulate filter) — filtrasi dan regenerasi dikerjakan mengikuti pakem BSFC mengukur konsumsi bahan bakar per satuan daya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data DPF (diesel particulate filter) — filtrasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga DPF (diesel particulate filter) — filtrasi dan regenerasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi dengan pakem AFR stoikiometri bensin ±14,7:1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada DPF (diesel particulate filter) — filtrasi dan regenerasi, kekeliruan khas pembaca adalah tertukar antara DPF (diesel particulate filter) — filtrasi dan regenerasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil DPF (diesel particulate filter) — filtrasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam DPF (diesel particulate filter) — filtrasi dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dimensi hitung terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DPF (diesel particulate filter) — filtrasi dan regenerasi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — DPF (diesel particulate filter) — filtrasi; regenerasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DPF (diesel particulate filter) — filtrasi dan regenerasi diringkas oleh pakem kelompok berikut: detonasi berbeda dari penyalaan dini (pre-ignition). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DPF (diesel particulate filter) — filtrasi dan regenerasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DPF (diesel particulate filter) — filtrasi dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% pada DPF (diesel particulate filter) — filtrasi dan regenerasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DPF (diesel particulate filter) — filtrasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DPF (diesel particulate filter) — filtrasi dan regenerasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar DPF (diesel particulate filter) — filtrasi dan regenerasi untuk dipakai pada bab berikutnya, "Pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem BSFC mengukur konsumsi bahan bakar per satuan daya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>E. Post-injection untuk pemanasan gas buang dan regenerasi DPF</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan tujuan termal post-injection dan hubungannya dengan pengelolaan jelaga serta sistem pengendalian emisi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguraikan bagaimana injeksi setelah main injection dapat membantu menaikkan energi gas buang pada strategi tertentu, sekaligus menunjukkan bahwa regenerasi DPF memerlukan pengendalian sistem secara terpadu.</p>
+<h4>Poin bahasan</h4><ul><li>Waktu post-injection menentukan apakah bahan bakar berkontribusi pada pembakaran dalam silinder atau terutama memengaruhi oksidasi di saluran buang.</li><li>Pemanasan gas buang membantu mencapai kondisi regenerasi filter, tetapi memerlukan pemantauan suhu dan perlindungan komponen.</li><li>Strategi harus mempertimbangkan konsumsi bahan bakar, emisi, pengenceran oli, keadaan DPF, dan sistem pascaperlakuan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><em>ṁ</em><sub>exh</sub> adalah laju massa gas buang (kg/s), <em>c</em><sub>p</sub> kapasitas panas spesifik (J/(kg·K)), dan Δ<em>T</em> perubahan suhu (K). Perkiraan daya panas sensibel ialah <em>P</em> ≈ <em>ṁ</em><sub>exh</sub><em>c</em><sub>p</sub>Δ<em>T</em>, dalam W. Persamaan ini mengabaikan kehilangan panas, reaksi kimia, dan dinamika termal filter.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk estimasi ideal, tentukan laju massa gas buang, pilih <em>c</em><sub>p</sub> yang sesuai dengan asumsi, dan hitung kebutuhan daya panas bagi Δ<em>T</em> yang dinyatakan dalam K. Angka tersebut bukan jumlah bahan bakar post-injection: konversi memerlukan nilai kalor, efisiensi pemanfaatan panas, kondisi pembakaran, serta pemodelan saluran buang dan DPF. Regenerasi harus mengikuti kendali termal sistem yang dirancang.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika <em>ṁ</em><sub>exh</sub> = 0,05 kg/s, <em>c</em><sub>p</sub> = 1.100 J/(kg·K), dan target kenaikan ideal Δ<em>T</em> = 100 K, maka <em>P</em> ≈ 0,05 × 1.100 × 100 = 5.500 W = 5,5 kW. Ini kebutuhan panas sensibel ideal, bukan daya yang pasti tersedia dari post-injection. Latihan: sebutkan dua sumber kehilangan atau pemakaian energi yang membuat kebutuhan aktual berbeda.</p>
+<h4>Batas Cakupan</h4><p>Tidak menetapkan suhu regenerasi universal, jadwal regenerasi, atau prosedur pemaksaan regenerasi; parameter tersebut bergantung pada sistem dan ketentuan pabrikan.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menutup urutan multi-injeksi dengan menghubungkan kendali pembakaran pada silinder ke temperatur DPF dan sasaran emisi kendaraan (Bosch (2022); Regulation (EU) 2024/1257 (Euro 7, 2024)).</p>
+<h4>Kesalahan umum</h4><p>Menganggap post-injection selalu menaikkan suhu DPF secara langsung atau mengabaikan konsekuensi bahan bakar yang dapat mencapai dinding silinder dan mencemari oli.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah; Batas keabsahan dan kegagalan model EGR (exhaust gas recirculation) — mengurangi NOx; Sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx; Teknik pengukuran yang terkait dengan EGR (exhaust gas recirculation) — mengurangi NOx. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 5: Model Hidraulik Rail dan Kontrol Tekanan Tertutup</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun model ringkas perilaku tekanan rail diesel common-rail, dari kompresibilitas dan aliran injektor hingga redaman, kendali, serta diagnosis penyimpangan tekanan. Pembahasan berfokus pada model lumped-parameter dan prinsip kalibrasi; bukan prosedur servis, spesifikasi pabrikan, atau rancangan perangkat keras untuk sistem tertentu.</p>
 
   <details>
-  <summary><h3>A. Mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Persamaan kompresibilitas bahan bakar (bulk modulus) pada rail</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan hubungan perubahan volume, modulus bulk efektif, dan laju perubahan tekanan rail.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EGR (exhaust gas recirculation) — mengurangi NOx — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; kerangka kerja terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EGR (exhaust gas recirculation) — mengurangi NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: BSFC mengukur konsumsi bahan bakar per satuan daya. Pembaca dikenalkan pada kosakata pokoknya — EGR (exhaust gas recirculation) — mengurangi NOx — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EGR (exhaust gas recirculation) — mengurangi NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx yang memuat EGR (exhaust gas recirculation) — mengurangi NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem detonasi berbeda dari penyalaan dini (pre-ignition) diterapkan pada EGR (exhaust gas recirculation) — mengurangi NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EGR (exhaust gas recirculation) — mengurangi NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EGR (exhaust gas recirculation) — mengurangi NOx meletakkan bekal bagi seluruh rangkaian pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EGR (exhaust gas recirculation) — mengurangi NOx ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (angka oktan mengukur ketahanan bahan bakar terhadap knocking); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan model konservasi massa sederhana yang menghubungkan ketidakseimbangan aliran dengan dinamika tekanan di dalam rail.</p>
+  <h4>Poin bahasan</h4><ul><li>Definisi modulus bulk dan makna kompresibilitas.</li><li>Pengaruh volume rail, temperatur, kandungan gas, dan elastisitas dinding terhadap nilai efektif.</li><li>Asumsi model lumped serta batas penggunaannya.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Modulus bulk efektif K menyatakan perubahan tekanan yang diperlukan untuk menghasilkan perubahan fraksi volume: K = −V(∂p/∂V)<sub>m</sub>, dalam Pa. Untuk massa bahan bakar tetap, perubahan kecil memenuhi Δp ≈ −K ΔV/V. Simbol p adalah tekanan absolut, V volume efektif rail dalam m³, dan m massa bahan bakar. K bukan konstanta universal: temperatur, tekanan, komposisi, gelembung gas, serta kelenturan komponen dapat mengubah nilai efektif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan K konstan pada rentang kecil dan V tetap secara geometris, keseimbangan aliran memberi dp/dt ≈ (K/V)(Q<sub>masuk</sub> − Q<sub>keluar</sub>), dengan Q dalam m³/s sehingga dp/dt bersatuan Pa/s. Tetapkan batas volume kendali, hitung aliran masuk dan seluruh aliran keluar, lalu integrasikan persamaan untuk interval waktu yang dipilih. Untuk rentang tekanan atau temperatur lebar, gunakan K(p,T) hasil karakterisasi yang sesuai dan jangan menganggap model linear tetap akurat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rail 40 cm³ memiliki K efektif 1,5 GPa dan menerima ketidakseimbangan aliran bersih 0,20 cm³/s selama 1 ms. Dengan V konstan, Δp ≈ (K/V)ΔV = 1,5×10⁹ Pa × (0,20×10⁻⁶ m³/s × 0,001 s)/(40×10⁻⁶ m³) = 7.500 Pa = 0,075 bar. Latihan: hitung perubahan tekanan jika aliran bersih dan durasinya masing-masing menjadi dua kali nilai contoh.</p>
+  <h4>Batas Cakupan</h4><p>Model ini mengabaikan gelombang tekanan terdistribusi, perubahan temperatur selama transien, kebocoran, dan dinamika struktur; hasilnya merupakan pendekatan lokal, bukan nilai kalibrasi ECU.</p>
+  <h4>Keterkaitan</h4><p>K menjadi parameter penyimpan energi hidraulik bagi model nozzle pada subbab B serta model akumulator dan restrictor pada subbab D. (Heywood (2018); Stone (2012); Mollenhauer &amp; Tschöke (2010))</p>
+  <h4>Kesalahan umum</h4><p>Mencampur tekanan absolut dan tekanan ukur, mengabaikan konversi cm³ ke m³, menggunakan tanda aliran yang tidak konsisten, atau memperlakukan K sebagai nilai tetap untuk semua bahan bakar dan kondisi operasi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
+  <summary><h3>B. Dinamika laju aliran orifis melalui nozzle injektor</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan persamaan aliran orifis dan batas kuasi-tunak untuk nozzle injektor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Pada akhir subbab, pembaca sanggup membedakan EGR (exhaust gas recirculation) — mengurangi NOx dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Pokok kegagalan model EGR (exhaust gas recirculation) — mengurangi NOx pada subbab ini</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EGR (exhaust gas recirculation) — mengurangi NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: AFR stoikiometri bensin ±14,7:1. Pembaca dikenalkan pada kosakata pokoknya — EGR (exhaust gas recirculation) — mengurangi NOx — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EGR (exhaust gas recirculation) — mengurangi NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx yang memuat EGR (exhaust gas recirculation) — mengurangi NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem detonasi berbeda dari penyalaan dini (pre-ignition) diterapkan pada EGR (exhaust gas recirculation) — mengurangi NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EGR (exhaust gas recirculation) — mengurangi NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Ruang subbab sebelumnya ("Mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EGR (exhaust gas recirculation) — mengurangi NOx ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan cara memperkirakan laju aliran sesaat melalui luas efektif nozzle dari beda tekanan dan sifat bahan bakar.</p>
+  <h4>Poin bahasan</h4><ul><li>Persamaan orifis dan koefisien debit.</li><li>Perbedaan laju volumetrik dan laju massa.</li><li>Pengaruh tekanan hilir, luas efektif, dan asumsi aliran tak termampatkan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Q adalah laju volumetrik dalam m³/s, ṁ laju massa dalam kg/s, C<sub>d</sub> koefisien debit tanpa satuan, A luas aliran efektif dalam m², ρ massa jenis dalam kg/m³, dan Δp = p<sub>rail</sub> − p<sub>hilir</sub> dalam Pa. Hubungan dasar untuk orifis tak termampatkan adalah Q = C<sub>d</sub>A√(2Δp/ρ), sehingga ṁ = ρQ. Luas efektif dapat berubah terhadap pengangkatan jarum dan waktu pembukaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan Δp positif dan gunakan tekanan pada sisi hulu serta hilir orifis yang relevan. Hitung Q dari persamaan orifis, lalu ṁ = ρQ; untuk beberapa lubang identik, jumlahkan aliran masing-masing. Persamaan ini merupakan pendekatan kuasi-tunak: dinamika jarum, kavitasi, aliran dua fase, kompresibilitas, serta perubahan C<sub>d</sub> tidak terwakili secara rinci. Untuk analisis transien injeksi, gunakan luas efektif dan koefisien debit yang terukur atau model injektor tervalidasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ambil C<sub>d</sub> = 0,70, A = 0,10 mm² = 1,0×10⁻⁷ m², ρ = 830 kg/m³, dan Δp = 100 MPa. Q = 0,70×1,0×10⁻⁷×√(2×100×10⁶/830) = 3,44×10⁻⁵ m³/s; ṁ = 830×Q = 0,0285 kg/s. Latihan: tentukan perubahan ṁ jika Δp turun menjadi 64 MPa, dengan parameter lain tetap.</p>
+  <h4>Batas Cakupan</h4><p>Contoh bukan spesifikasi injektor tertentu. Persamaan tidak cukup untuk memprediksi massa injeksi aktual tanpa durasi, gerak jarum, tekanan ruang bakar, dan karakterisasi nozzle.</p>
+  <h4>Keterkaitan</h4><p>Aliran injektor menjadi bagian Q<sub>keluar</sub> pada persamaan rail subbab A dan gangguan beban bagi kendali pada subbab C. (Bosch (2005); Bosch (2022); Heywood (2018))</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan bar seolah-olah Pa, memasukkan luas dalam mm² tanpa konversi, menghitung ṁ tanpa faktor ρ, atau menganggap aliran kuasi-tunak mewakili seluruh transien injektor.</p>
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
+  <summary><h3>C. Regulasi tekanan rail menggunakan PID dan feedforward berbasis peta ECU</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memetakan kendali tekanan tertutup yang menggabungkan umpan balik PID dengan estimasi awal berbasis peta ECU.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EGR (exhaust gas recirculation) — mengurangi NOx dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dimensi hitung terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EGR (exhaust gas recirculation) — mengurangi NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Istilah penyusunnya — EGR (exhaust gas recirculation) — mengurangi NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EGR (exhaust gas recirculation) — mengurangi NOx bertumpu pada pakem kelompok ini: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EGR (exhaust gas recirculation) — mengurangi NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx diambil kasus yang memuat EGR (exhaust gas recirculation) — mengurangi NOx, lalu EGR (exhaust gas recirculation) — mengurangi NOx dikerjakan mengikuti pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EGR (exhaust gas recirculation) — mengurangi NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EGR (exhaust gas recirculation) — mengurangi NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model EGR (exhaust gas recirculation) — mengurangi NOx") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model EGR (exhaust gas recirculation) — mengurangi NOx" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx dengan pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada EGR (exhaust gas recirculation) — mengurangi NOx, kekeliruan khas pembaca adalah tertukar antara EGR (exhaust gas recirculation) — mengurangi NOx dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memperkenalkan struktur pengendali yang mengurangi galat tekanan sambil mengantisipasi kebutuhan aliran akibat perubahan kondisi operasi.</p>
+  <h4>Poin bahasan</h4><ul><li>Galat setpoint dan tekanan terukur.</li><li>Komponen proporsional, integral, dan derivatif.</li><li>Feedforward peta ECU, pembatas aktuator, dan validasi respons.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>r(t) adalah setpoint tekanan rail, y(t) tekanan terukur, dan e(t) = r(t) − y(t) galat, semuanya dalam Pa atau satuan tekanan konsisten. Bentuk PID ideal adalah u<sub>PID</sub>(t) = K<sub>p</sub>e(t) + K<sub>i</sub>∫e(t)dt + K<sub>d</sub>de(t)/dt. Feedforward u<sub>ff</sub> berasal dari peta ECU terhadap kondisi operasi seperti kecepatan dan permintaan bahan bakar; sinyal perintah total merupakan gabungan yang kemudian dibatasi sesuai aktuator. Satuan gain bergantung pada definisi sinyal u.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun model plant dan definisikan tanda e agar koreksi meningkatkan atau menurunkan tekanan sesuai kebutuhan. Bentuk u = u<sub>ff</sub> + u<sub>PID</sub>, terapkan batas perintah, dan cegah windup integral ketika aktuator jenuh, misalnya dengan conditional integration. Derivatif sebaiknya diterapkan pada sinyal terukur dengan penyaringan untuk membatasi penguatan derau. Kalibrasi gain melalui pengujian terkendali, lalu verifikasi galat tunak, overshoot, waktu pemulihan, batas tekanan, dan kestabilan pada seluruh rentang operasi yang relevan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: r = 100 MPa dan y = 98 MPa, sehingga e = 2 MPa. Untuk komponen proporsional saja dengan K<sub>p</sub> = 0,10 unit per MPa, tambahan perintah proporsional adalah 0,20 unit; nilai ini bukan kalibrasi aktuator. Latihan: hitung e dan komponen proporsional jika setpoint 120 MPa, tekanan terukur 117 MPa, dan gain tetap.</p>
+  <h4>Batas Cakupan</h4><p>Tidak ditetapkan nilai gain, peta ECU, strategi aktuator, atau ambang keselamatan universal. Semua itu bergantung pada perangkat keras, perangkat lunak, dan validasi produsen.</p>
+  <h4>Keterkaitan</h4><p>Model kompresibilitas subbab A dan aliran injektor subbab B menjelaskan dinamika yang harus dikompensasi; diagnosis subbab E menilai hasil kendali. (Bosch (2022); Mollenhauer &amp; Tschöke (2010))</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan feedforward dengan umpan balik, mengabaikan satuan gain, membiarkan integral terus menumpuk saat saturasi, atau menilai kendali hanya dari satu titik operasi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
+  <summary><h3>D. Redaman fluktuasi tekanan oleh restrictor dan volume akumulator</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerangkan bagaimana resistansi aliran dan komplians volume dapat mengurangi riak tekanan dalam model sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EGR (exhaust gas recirculation) — mengurangi NOx tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan EGR (exhaust gas recirculation) — mengurangi NOx dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dimensi hitung terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EGR (exhaust gas recirculation) — mengurangi NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — detonasi berbeda dari penyalaan dini (pre-ignition). Istilah penyusunnya — EGR (exhaust gas recirculation) — mengurangi NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EGR (exhaust gas recirculation) — mengurangi NOx bertumpu pada pakem kelompok ini: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EGR (exhaust gas recirculation) — mengurangi NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx diambil kasus yang memuat EGR (exhaust gas recirculation) — mengurangi NOx, lalu EGR (exhaust gas recirculation) — mengurangi NOx dikerjakan mengikuti pakem BSFC mengukur konsumsi bahan bakar per satuan daya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EGR (exhaust gas recirculation) — mengurangi NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EGR (exhaust gas recirculation) — mengurangi NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang EGR (exhaust gas recirculation) — mengurangi NOx" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx dengan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada EGR (exhaust gas recirculation) — mengurangi NOx, kekeliruan khas pembaca adalah tertukar antara EGR (exhaust gas recirculation) — mengurangi NOx dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan restrictor dan volume akumulator dengan respons tekanan terhadap gangguan aliran, tanpa menganggap keduanya sebagai solusi universal.</p>
+  <h4>Poin bahasan</h4><ul><li>Resistansi hidraulik dan komplians.</li><li>Konstanta waktu model orde satu.</li><li>Pertukaran antara redaman riak dan respons transien.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Untuk fluktuasi kecil di sekitar titik kerja, resistansi hidraulik linear didefinisikan R<sub>h</sub> = Δp/ΔQ dalam Pa·s/m³. Komplians hidraulik C<sub>h</sub> = dV/dp dalam m³/Pa; bagi volume cairan kaku dengan modulus bulk K, C<sub>h</sub> ≈ V/K. Pada model satu resistansi dan satu komplians, konstanta waktu τ = R<sub>h</sub>C<sub>h</sub>, dalam sekon. Akumulator gas memiliki komplians yang bergantung pada tekanan, volume gas, dan proses termal sehingga tidak identik dengan volume cairan kaku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bangun model ekuivalen kecil-sinyal dengan resistansi restrictor dan komplians volume pada lokasi yang sesuai. Untuk elemen linear orde satu, τ = R<sub>h</sub>C<sub>h</sub>; τ yang lebih besar umumnya memperlambat perubahan pada node yang dimodelkan, tetapi juga dapat memperlambat respons terhadap perintah. Aliran orifis dapat nonlinier, sehingga R<sub>h</sub> harus ditafsirkan sebagai kemiringan lokal Δp/ΔQ di titik kerja, bukan angka konstan untuk semua aliran. Evaluasi riak dan transien pada rentang operasi serta batas tekanan yang ditetapkan sistem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk R<sub>h</sub> = 2×10¹¹ Pa·s/m³ dan C<sub>h</sub> = 5×10⁻¹⁵ m³/Pa, τ = R<sub>h</sub>C<sub>h</sub> = 1,0×10⁻³ s = 1 ms. Latihan: hitung τ jika komplians menjadi tiga kali nilai contoh dan resistansi tetap.</p>
+  <h4>Batas Cakupan</h4><p>Model tidak memprediksi gelombang tekanan, resonansi saluran terdistribusi, karakteristik akumulator nyata, ataupun efek konstruksi dan pemasangan. Dimensi komponen harus mengikuti rancangan tervalidasi.</p>
+  <h4>Keterkaitan</h4><p>Komplians berasal dari gagasan K pada subbab A; pengurangan fluktuasi memengaruhi pengukuran tekanan dan penilaian kendali pada subbab C dan E. (Stone (2012); Bosch (2005); Bosch (2022))</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan resistansi orifis sebagai nilai tetap untuk semua kondisi, menyamakan komplians akumulator gas dengan V/K cairan, atau menafsirkan redaman sebagai penghapusan seluruh riak.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
+  <summary><h3>E. Diagnostik penyimpangan rail pressure (setpoint vs aktual)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyusun kerangka diagnosis berbasis tren galat setpoint dan tekanan aktual, bukan prosedur penggantian komponen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EGR (exhaust gas recirculation) — mengurangi NOx — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: angka oktan mengukur ketahanan bahan bakar terhadap knocking</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EGR (exhaust gas recirculation) — mengurangi NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — BSFC mengukur konsumsi bahan bakar per satuan daya. Istilah penyusunnya — EGR (exhaust gas recirculation) — mengurangi NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EGR (exhaust gas recirculation) — mengurangi NOx bertumpu pada pakem kelompok ini: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EGR (exhaust gas recirculation) — mengurangi NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx diambil kasus yang memuat EGR (exhaust gas recirculation) — mengurangi NOx, lalu EGR (exhaust gas recirculation) — mengurangi NOx dikerjakan mengikuti pakem AFR stoikiometri bensin ±14,7:1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EGR (exhaust gas recirculation) — mengurangi NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EGR (exhaust gas recirculation) — mengurangi NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan EGR (exhaust gas recirculation) — mengurangi NOx" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx untuk dipakai pada bab berikutnya, "Mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pendalaman: EGR (exhaust gas recirculation) — mengurangi NOx dengan pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada EGR (exhaust gas recirculation) — mengurangi NOx, kekeliruan khas pembaca adalah tertukar antara EGR (exhaust gas recirculation) — mengurangi NOx dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan cara mengenali penyimpangan tekanan secara terukur, membedakan pola transien dan menetap, serta mencatat ketidakpastian pengukuran.</p>
+  <h4>Poin bahasan</h4><ul><li>Galat tekanan, bias, dan residu waktu.</li><li>Pemeriksaan sensor, kondisi operasi, serta batasan data.</li><li>Korelasi gejala dengan aliran, kendali, dan redaman.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan setpoint r(t) dan aktual y(t) harus memakai basis dan satuan yang sama. Galat e(t) = r(t) − y(t); galat ternormalisasi dapat ditulis e<sub>r</sub> = e/r untuk r ≠ 0. Bias rata-rata pada jendela N sampel adalah ē = (1/N)Σe<sub>k</sub>. Besarnya galat harus ditafsirkan bersama ketidakpastian sensor, laju sampling, kondisi operasi, dan batas yang ditetapkan pabrikan, bukan dengan ambang universal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat r, y, waktu, kondisi operasi, dan status diagnostik dengan sinkronisasi waktu yang memadai. Hitung e pada setiap sampel dan amati bias, puncak, durasi penyimpangan, serta apakah galat muncul saat perubahan setpoint atau pada keadaan tunak. Verifikasi kewajaran sinyal dan satuannya sebelum menyimpulkan adanya gangguan sistem. Bandingkan pola dengan model rail, aliran injektor, respons pengendali, serta kemungkinan perubahan sensor; gunakan prosedur layanan resmi untuk pemeriksaan lanjutan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: setpoint 100 MPa dan aktual 96 MPa menghasilkan e = 4 MPa; galat ternormalisasi = 4/100 = 0,04 atau 4%. Angka tersebut sendiri tidak membuktikan kerusakan karena kriteria penerimaan bergantung pada sistem dan kondisi uji. Latihan: hitung galat dan galat ternormalisasi untuk setpoint 80 MPa dan aktual 82 MPa.</p>
+  <h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan ambang lulus-gagal, diagnosis komponen spesifik, atau instruksi servis bertekanan tinggi. Penilaian emisi dan kepatuhan mengikuti prosedur serta regulasi yang berlaku, bukan inferensi dari satu sinyal tekanan saja.</p>
+  <h4>Keterkaitan</h4><p>Diagnosis menguji hasil model A–D dan menghubungkan pemantauan tekanan dengan konteks sistem emisi diesel. (Bosch (2022); ISO 22241-1:2019; ISO 22241-3:2017; Regulation (EU) 2024/1257 (Euro 7, 2024))</p>
+  <h4>Kesalahan umum</h4><p>Menganggap e positif selalu menunjukkan komponen tertentu, mengabaikan keterlambatan sensor, membandingkan data yang tidak sinkron, atau menetapkan batas diagnostik tanpa rujukan pabrikan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui pengertian teknologi diesel modern: sistem Common-Rail (injektor dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung teknologi diesel modern: sistem Common-Rail (injektor; Penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata; Salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Kimia dan Termodinamika EGR untuk Pengendalian NOx</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan dasar kimia dan termodinamika resirkulasi gas buang (EGR), cara mengestimasi fraksi EGR, serta hubungan EGR dengan pembentukan NOx dan perilaku pembakaran diesel. Pembahasan dibatasi pada prinsip dan perhitungan pengantar; strategi kendali rinci, perangkat keras, dan prosedur sertifikasi emisi dibahas di bagian lain.</p>
   <details>
-  <summary><h3>A. Pengertian teknologi diesel modern: sistem Common-Rail (injektor dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Mekanisme Zeldovich termal dan kepekaan NOx terhadap temperatur puncak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan jalur pembentukan NO termal dan sensitivitas lajunya terhadap temperatur gas terbakar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknologi diesel modern: sistem Common-Rail (injektor secara tepat dalam rangkaian mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai teknologi diesel modern: sistem Common-Rail (injektor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian teknologi diesel modern: sistem Common-Rail (injektor dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; kerangka kerja terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: teknologi diesel modern: sistem Common-Rail (injektor dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — teknologi diesel modern: sistem Common-Rail (injektor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada teknologi diesel modern: sistem Common-Rail (injektor bertumpu pada pakem kelompok ini: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal teknologi diesel modern: sistem Common-Rail (injektor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor diambil kasus yang memuat teknologi diesel modern: sistem Common-Rail (injektor, lalu teknologi diesel modern: sistem Common-Rail (injektor dikerjakan mengikuti pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data teknologi diesel modern: sistem Common-Rail (injektor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga teknologi diesel modern: sistem Common-Rail (injektor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung teknologi diesel modern: sistem Common-Rail (injektor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, teknologi diesel modern: sistem Common-Rail (injektor meletakkan bekal bagi seluruh rangkaian mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung teknologi diesel modern: sistem Common-Rail (injektor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor dengan pakem detonasi berbeda dari penyalaan dini (pre-ignition); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta memahami mengapa temperatur lokal yang tinggi dan waktu tinggal gas pada temperatur tersebut meningkatkan pembentukan NO termal, serta mengapa penurunan temperatur puncak melalui EGR dapat menekan NOx.</p>
+  <h4>Poin bahasan</h4><ul><li>Mekanisme Zeldovich diperluas: O + N<sub>2</sub> ⇌ NO + N, N + O<sub>2</sub> ⇌ NO + O, dan N + OH ⇌ NO + H.</li><li>Atom O, kesetimbangan disosiasi, konsentrasi oksigen, temperatur, dan waktu tinggal memengaruhi laju pembentukan.</li><li>Temperatur puncak ruang bakar tidak seragam; nilai lokal dan riwayat temperaturnya lebih relevan daripada satu nilai rata-rata.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>NOx adalah sebutan untuk oksida nitrogen, terutama NO dan NO<sub>2</sub>. T<sub>p</sub> menyatakan temperatur lokal puncak dalam K; τ<sub>h</sub> menyatakan waktu tinggal pada zona panas dalam s. Laju reaksi bergantung pada konsentrasi spesies dan temperatur, bukan pada temperatur saja.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membandingkan sensitivitas secara kualitatif, gunakan bentuk Arrhenius k = A exp(−E<sub>a</sub>/(R T)), dengan k konstanta laju, E<sub>a</sub> dalam J/mol, R = 8,314 J/(mol·K), dan T dalam K. Hitung rasio laju pada dua temperatur dengan parameter yang sama; hasil ini hanya menunjukkan pengaruh temperatur pada satu tahap reaksi, bukan prediksi emisi mesin. Jangan memasukkan °C langsung ke penyebut eksponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan E<sub>a</sub> = 380 kJ/mol, bandingkan faktor Arrhenius pada 2200 K dan 2100 K. Rasio k<sub>2200</sub>/k<sub>2100</sub> = exp[(380000/8,314)(1/2100 − 1/2200)] ≈ 2,69. Artinya faktor laju sederhana tersebut sekitar 2,69 kali lebih besar pada 2200 K; angka ini bukan rasio NOx knalpot. Latihan: jelaskan mengapa pemendekan τ<sub>h</sub> dapat memengaruhi NOx walaupun T<sub>p</sub> tidak berubah.</p>
+  <h4>Batas Cakupan</h4><p>Subbab tidak menghitung konsentrasi NOx secara rinci dari kinetika kimia lengkap dan tidak menyamakan faktor laju reaksi dengan hasil emisi terukur.</p>
+  <h4>Keterkaitan</h4><p>Konsep temperatur menjadi landasan pembahasan kapasitas kalor dan pengenceran oksigen pada subbab B, lalu dihubungkan dengan definisi fraksi EGR pada subbab C (Heywood (2018); Stone (2012)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap seluruh gas memiliki temperatur seragam, memakai °C dalam persamaan Arrhenius, atau menyimpulkan bahwa NOx hanya ditentukan oleh temperatur puncak.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung teknologi diesel modern: sistem Common-Rail (injektor</h3></summary>
-
+  <summary><h3>B. Efek kapasitas kalor (CO2/H2O) dan pengenceran oksigen oleh gas resirkulasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan efek termal dan efek pengenceran oksigen saat gas buang dicampurkan kembali ke udara masuk.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknologi diesel modern: sistem Common-Rail (injektor secara tepat dalam rangkaian mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai teknologi diesel modern: sistem Common-Rail (injektor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung teknologi diesel modern: sistem Common-Rail (injektor pada subbab ini</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; kerangka kerja terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti teknologi diesel modern: sistem Common-Rail (injektor sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — teknologi diesel modern: sistem Common-Rail (injektor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur teknologi diesel modern: sistem Common-Rail (injektor diringkas oleh pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi teknologi diesel modern: sistem Common-Rail (injektor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus teknologi diesel modern: sistem Common-Rail (injektor dari awal sampai akhir: rumusan soal, penerapan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah pada teknologi diesel modern: sistem Common-Rail (injektor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data teknologi diesel modern: sistem Common-Rail (injektor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang teknologi diesel modern: sistem Common-Rail (injektor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Ruang subbab sebelumnya ("Pengertian teknologi diesel modern: sistem Common-Rail (injektor dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian teknologi diesel modern: sistem Common-Rail (injektor dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, teknologi diesel modern: sistem Common-Rail (injektor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem AFR stoikiometri bensin ±14,7:1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil teknologi diesel modern: sistem Common-Rail (injektor sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Peserta menjelaskan bagaimana komposisi gas EGR dapat meningkatkan kapasitas kalor campuran dan mengurangi konsentrasi oksigen, sehingga temperatur pembakaran serta kecenderungan pembentukan NOx dapat turun. Peserta juga mengenali bahwa besar efek bergantung pada komposisi, kondisi, dan fraksi campuran.</p>
+  <h4>Poin bahasan</h4><ul><li>CO<sub>2</sub> dan H<sub>2</sub>O dalam gas buang menyumbang kapasitas kalor; pengaruhnya bergantung pada temperatur dan komposisi.</li><li>Gas resirkulasi menggantikan sebagian udara segar, sehingga fraksi mol O<sub>2</sub> campuran masuk umumnya menurun.</li><li>Penurunan temperatur dan pengurangan oksigen dapat menekan NOx, tetapi dapat memperlambat oksidasi jelaga dan mengubah pembakaran.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>c<sub>p</sub> adalah kapasitas kalor spesifik pada tekanan konstan dalam J/(kg·K); x<sub>O2</sub> adalah fraksi mol oksigen; Y<sub>EGR</sub> adalah fraksi massa EGR. Untuk campuran ideal sederhana, kapasitas kalor berbasis massa dapat diperkirakan dengan c<sub>p,mix</sub> = ΣY<sub>i</sub>c<sub>p,i</sub>. Nilai pendekatan harus menggunakan kondisi temperatur yang sebanding.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk ilustrasi pencampuran fraksi mol, x<sub>O2,mix</sub> = (1 − f)x<sub>O2,udara</sub> + f x<sub>O2,EGR</sub>, dengan f fraksi mol EGR. Rumus ini tidak boleh dicampur dengan fraksi massa tanpa konversi. Evaluasi pengaruh termal secara terpisah menggunakan neraca energi dan sifat campuran; jangan menyimpulkan temperatur nyala hanya dari x<sub>O2</sub>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Campuran memiliki 20% massa EGR. Jika untuk ilustrasi c<sub>p,udara</sub> = 1,00 kJ/(kg·K) dan c<sub>p,EGR</sub> = 1,10 kJ/(kg·K), maka c<sub>p,mix</sub> = 0,80 × 1,00 + 0,20 × 1,10 = 1,02 kJ/(kg·K). Jika udara mengandung 21% mol O<sub>2</sub> dan EGR dianggap tidak mengandung O<sub>2</sub> untuk pendekatan ini, campuran 20% mol EGR memiliki x<sub>O2</sub> = 0,80 × 21% = 16,8%. Latihan: sebutkan satu alasan kedua hasil ilustrasi itu tidak cukup untuk memprediksi emisi mesin.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan tidak memasukkan variasi sifat terhadap temperatur, kelembapan udara, kebocoran, atau distribusi EGR antarsilinder.</p>
+  <h4>Keterkaitan</h4><p>Efek kapasitas kalor membantu menjelaskan mekanisme temperatur pada subbab A; komposisi dan fraksi yang dibahas di sini diperlukan dalam estimasi subbab C (Heywood (2018); Mollenhauer &amp; Tschöke (2010)).</p>
+  <h4>Kesalahan umum</h4><p>Menyebut pengenceran oksigen sebagai satu-satunya mekanisme EGR, mencampur fraksi mol dengan fraksi massa, atau menganggap EGR selalu bebas oksigen.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Definisi fraksi EGR massa dan estimasi dari sensor MAF serta MAP</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mendefinisikan fraksi EGR berbasis massa dan membahas estimasi aliran resirkulasi menggunakan pengukuran udara serta tekanan manifold.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknologi diesel modern: sistem Common-Rail (injektor secara tepat dalam rangkaian mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai teknologi diesel modern: sistem Common-Rail (injektor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; kerangka kerja terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah teknologi diesel modern: sistem Common-Rail (injektor, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — teknologi diesel modern: sistem Common-Rail (injektor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks teknologi diesel modern: sistem Common-Rail (injektor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada teknologi diesel modern: sistem Common-Rail (injektor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor yang memuat teknologi diesel modern: sistem Common-Rail (injektor: diketahui dan ditanyakan ditulis lebih dulu, pakem BSFC mengukur konsumsi bahan bakar per satuan daya diterapkan pada teknologi diesel modern: sistem Common-Rail (injektor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada teknologi diesel modern: sistem Common-Rail (injektor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada teknologi diesel modern: sistem Common-Rail (injektor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung teknologi diesel modern: sistem Common-Rail (injektor") dan subbab berikutnya ("Salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung teknologi diesel modern: sistem Common-Rail (injektor" sebagai bekal masuk; tanpa bekal itu, teknologi diesel modern: sistem Common-Rail (injektor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem AFR stoikiometri bensin ±14,7:1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada teknologi diesel modern: sistem Common-Rail (injektor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat membedakan fraksi EGR massa dari definisi berbasis volume atau mol, menghitungnya dari laju aliran yang diketahui, dan memahami keterbatasan estimasi tidak langsung dengan sensor MAF dan MAP.</p>
+  <h4>Poin bahasan</h4><ul><li>MAF mengukur laju massa udara segar, biasanya dalam g/s; bukan laju total campuran masuk.</li><li>Jika laju total gas masuk diketahui, laju EGR dapat diperoleh sebagai selisih terhadap udara segar, dengan asumsi tidak ada aliran lain yang terlewat.</li><li>MAP, temperatur, volume langkah, dan kecepatan mesin dapat mendukung estimasi massa total melalui pendekatan kerapatan gas.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi EGR massa didefinisikan sebagai Y<sub>EGR</sub> = ṁ<sub>EGR</sub>/(ṁ<sub>udara</sub> + ṁ<sub>EGR</sub>), tanpa bahan bakar dalam penyebut untuk definisi udara masuk ini. ṁ menyatakan laju massa dalam kg/s atau g/s. Definisi lain yang memasukkan bahan bakar harus dinyatakan secara eksplisit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika laju total campuran masuk ṁ<sub>total</sub> diketahui, ṁ<sub>EGR</sub> ≈ ṁ<sub>total</sub> − ṁ<sub>MAF</sub>, lalu Y<sub>EGR</sub> = ṁ<sub>EGR</sub>/ṁ<sub>total</sub>. Estimasi massa total dapat memakai m ≈ pV/(R<sub>mix</sub>T), dengan p absolut dalam Pa, V dalam m³, T dalam K, dan R<sub>mix</sub> dalam J/(kg·K). Untuk mesin empat langkah, frekuensi langkah isap per silinder adalah n/2 jika n dinyatakan dalam putaran per detik; gunakan volume langkah dan efisiensi pengisian yang sesuai. MAP saja tidak mengukur laju massa EGR.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika MAF = 40 g/s dan estimasi laju total campuran = 50 g/s, maka ṁ<sub>EGR</sub> = 50 − 40 = 10 g/s dan Y<sub>EGR</sub> = 10/50 = 0,20 = 20%. Latihan: dengan laju total 60 g/s dan MAF 45 g/s, hitung ṁ<sub>EGR</sub> serta Y<sub>EGR</sub>.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi neraca aliran rentan terhadap galat sensor, kebocoran, pulsasi aliran, perubahan temperatur, dan ketidakpastian efisiensi pengisian. Kalibrasi serta model mesin diperlukan untuk nilai operasional yang andal.</p>
+  <h4>Keterkaitan</h4><p>Fraksi EGR menjadi variabel penghubung antara pengenceran dan kapasitas kalor pada subbab B dengan pengaruh pembakaran pada subbab D (Bosch (2005); Bosch (2022)).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan tekanan MAP relatif alih-alih tekanan absolut dalam persamaan gas, menyebut MAF sebagai aliran total, atau melaporkan fraksi tanpa menyebut basis definisinya.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor</h3></summary>
-
+  <summary><h3>D. Pengaruh EGR terhadap tunda penyalaan dan kestabilan pembakaran</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini meninjau bagaimana perubahan temperatur, oksigen, dan komposisi muatan akibat EGR berkaitan dengan tunda penyalaan serta variasi siklus pembakaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknologi diesel modern: sistem Common-Rail (injektor secara tepat dalam rangkaian mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai teknologi diesel modern: sistem Common-Rail (injektor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor</li>
-    <li>Kerangka: detonasi berbeda dari penyalaan dini (pre-ignition); dimensi hitung terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah teknologi diesel modern: sistem Common-Rail (injektor, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — teknologi diesel modern: sistem Common-Rail (injektor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks teknologi diesel modern: sistem Common-Rail (injektor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada teknologi diesel modern: sistem Common-Rail (injektor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor yang memuat teknologi diesel modern: sistem Common-Rail (injektor: diketahui dan ditanyakan ditulis lebih dulu, pakem detonasi berbeda dari penyalaan dini (pre-ignition) diterapkan pada teknologi diesel modern: sistem Common-Rail (injektor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada teknologi diesel modern: sistem Common-Rail (injektor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada teknologi diesel modern: sistem Common-Rail (injektor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Ruang subbab sebelumnya ("Penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, teknologi diesel modern: sistem Common-Rail (injektor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem AFR stoikiometri bensin ±14,7:1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada teknologi diesel modern: sistem Common-Rail (injektor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat menerangkan bahwa pengaruh EGR terhadap tunda penyalaan tidak selalu tunggal atau linear, serta mengenali indikator kestabilan pembakaran dan kompromi antara pengurangan NOx dengan mutu pembakaran.</p>
+  <h4>Poin bahasan</h4><ul><li>Tunda penyalaan adalah selang antara awal injeksi bahan bakar dan awal pelepasan panas pembakaran yang terukur.</li><li>Pendinginan muatan dan penurunan konsentrasi oksigen dapat memperlambat reaksi pra-nyala; perubahan temperatur, tekanan, komposisi, dan strategi injeksi ikut menentukan hasil.</li><li>EGR berlebihan dapat meningkatkan variasi antar-siklus, pembakaran tidak sempurna, atau risiko mesin beroperasi tidak stabil.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>τ<sub>ign</sub> adalah tunda penyalaan dalam ms. CA<sub>SOI</sub> menunjukkan sudut poros engkol awal injeksi dan CA<sub>SOC</sub> awal pembakaran; selisih sudut perlu dikonversi memakai kecepatan mesin untuk memperoleh waktu. COV<sub>IMEP</sub> adalah simpangan baku IMEP dibagi nilai rata-ratanya, dinyatakan dalam persen, sebagai salah satu ukuran variasi siklus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk kecepatan N dalam putaran per menit, satu derajat poros engkol berlangsung 1/(6N) s. Maka τ<sub>ign</sub> = ΔCA/(6N) s, atau 1000ΔCA/(6N) ms. Hitung dari sudut awal injeksi hingga awal pembakaran dengan konvensi tanda yang konsisten. Nilai COV<sub>IMEP</sub> = 100σ<sub>IMEP</sub>/IMEP<sub>rata-rata</sub>%; bandingkan pada kondisi uji yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada N = 1500 putaran/menit, jika awal pembakaran terjadi 12° setelah awal injeksi, τ<sub>ign</sub> = 1000 × 12/(6 × 1500) = 1,33 ms. Pada pengukuran ilustratif, tunda meningkat dari 1,20 ms menjadi 1,50 ms setelah perubahan setelan EGR; kenaikannya adalah (1,50 − 1,20)/1,20 × 100% = 25%. Latihan: jelaskan mengapa satu pengukuran tunda tidak cukup untuk menilai kestabilan siklus.</p>
+  <h4>Batas Cakupan</h4><p>Subbab tidak menetapkan ambang COV universal atau peta kendali untuk semua mesin; batas operasional bergantung pada desain dan kondisi pengujian.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menghubungkan fraksi EGR yang dihitung pada subbab C dengan kompromi emisi dan efisiensi pada subbab E (Heywood (2018); Bosch (2022)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap EGR selalu memperpanjang tunda penyalaan dengan besaran tetap, menyamakan tunda penyalaan dengan durasi pembakaran, atau menilai kestabilan dari satu siklus saja.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor</h3></summary>
-
+  <summary><h3>E. Batas maksimum EGR terhadap kenaikan jelaga (soot) dan efisiensi termal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas batas praktis EGR ketika penurunan NOx mulai disertai peningkatan jelaga, pembakaran tidak sempurna, atau penurunan efisiensi termal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknologi diesel modern: sistem Common-Rail (injektor secara tepat dalam rangkaian mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai teknologi diesel modern: sistem Common-Rail (injektor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dimensi hitung terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: teknologi diesel modern: sistem Common-Rail (injektor dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — teknologi diesel modern: sistem Common-Rail (injektor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada teknologi diesel modern: sistem Common-Rail (injektor bertumpu pada pakem kelompok ini: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal teknologi diesel modern: sistem Common-Rail (injektor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor diambil kasus yang memuat teknologi diesel modern: sistem Common-Rail (injektor, lalu teknologi diesel modern: sistem Common-Rail (injektor dikerjakan mengikuti pakem AFR stoikiometri bensin ±14,7:1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data teknologi diesel modern: sistem Common-Rail (injektor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga teknologi diesel modern: sistem Common-Rail (injektor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor") dan subbab berikutnya ("Sintesis sementara mengenai teknologi diesel modern: sistem Common-Rail (injektor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor" sebagai bekal masuk; tanpa bekal itu, teknologi diesel modern: sistem Common-Rail (injektor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai teknologi diesel modern: sistem Common-Rail (injektor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor dengan pakem BSFC mengukur konsumsi bahan bakar per satuan daya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta memahami bahwa batas maksimum EGR bukan angka universal, melainkan hasil kalibrasi yang menyeimbangkan emisi, kestabilan, temperatur komponen, dan konsumsi bahan bakar pada kondisi operasi tertentu.</p>
+  <h4>Poin bahasan</h4><ul><li>Pengurangan oksigen dan temperatur dapat menghambat oksidasi jelaga, terutama pada zona lokal kaya bahan bakar.</li><li>Penambahan EGR dapat memengaruhi kehilangan pemompaan, waktu pembakaran, dan efisiensi; arah serta besar perubahan bergantung pada sistem.</li><li>Batas ditentukan dari peta operasi dengan pengukuran emisi dan indikator pembakaran, bukan dari satu titik uji.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Jelaga atau soot adalah partikel karbon yang terbentuk dalam pembakaran kaya bahan bakar dan dapat teroksidasi sebelum keluar dari silinder. Efisiensi termal rem η<sub>b</sub> adalah daya rem dibagi laju energi kimia bahan bakar, keduanya dalam W. Batas EGR adalah batas operasi yang memenuhi kriteria mesin dan emisi yang ditetapkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung η<sub>b</sub> = P<sub>b</sub>/(ṁ<sub>f</sub>·LHV), dengan P<sub>b</sub> dalam W, ṁ<sub>f</sub> dalam kg/s, dan LHV dalam J/kg. Pada tiap titik putaran dan beban, naikkan EGR secara terkendali sambil mencatat NOx, jelaga atau opasitas, konsumsi bahan bakar, temperatur, dan kestabilan. Tetapkan batas dari kriteria yang berlaku dan margin keselamatan; jangan mengekstrapolasi satu titik ke seluruh peta.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika daya rem 35 kW dan laju energi bahan bakar 100 kW, η<sub>b</sub> = 35/100 = 0,35 = 35%. Dalam uji ilustratif, jelaga naik dari 10 menjadi 13 mg/m³; kenaikan relatifnya = (13 − 10)/10 × 100% = 30%. Kedua angka itu menggambarkan perhitungan, bukan batas penerimaan universal. Latihan: sebutkan data tambahan yang diperlukan sebelum menetapkan EGR maksimum.</p>
+  <h4>Batas Cakupan</h4><p>Subbab tidak menentukan batas emisi, metode sertifikasi, atau angka EGR yang berlaku bagi semua mesin. Penilaian kepatuhan memerlukan prosedur dan regulasi yang relevan.</p>
+  <h4>Keterkaitan</h4><p>Keputusan batas menggabungkan mekanisme NOx subbab A, efek campuran subbab B, pengukuran fraksi subbab C, dan kestabilan pembakaran subbab D (Mollenhauer &amp; Tschöke (2010); Regulation (EU) 2024/1257 (Euro 7, 2024)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap penurunan NOx selalu berarti efisiensi membaik, menyamakan opasitas dengan seluruh metrik partikel, atau mengutip satu nilai EGR sebagai batas universal tanpa kondisi uji.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai teknologi diesel modern: sistem Common-Rail (injektor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknologi diesel modern: sistem Common-Rail (injektor secara tepat dalam rangkaian mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai teknologi diesel modern: sistem Common-Rail (injektor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai teknologi diesel modern: sistem Common-Rail (injektor dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah teknologi diesel modern: sistem Common-Rail (injektor, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (teknologi diesel modern: sistem Common-Rail (injektor) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks teknologi diesel modern: sistem Common-Rail (injektor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada teknologi diesel modern: sistem Common-Rail (injektor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor yang memuat teknologi diesel modern: sistem Common-Rail (injektor: diketahui dan ditanyakan ditulis lebih dulu, pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% diterapkan pada teknologi diesel modern: sistem Common-Rail (injektor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada teknologi diesel modern: sistem Common-Rail (injektor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada teknologi diesel modern: sistem Common-Rail (injektor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor" sebagai bekal masuk; tanpa bekal itu, teknologi diesel modern: sistem Common-Rail (injektor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik teknologi diesel modern: sistem Common-Rail (injektor untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem AFR stoikiometri bensin ±14,7:1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui mekanisme DPF (diesel particulate filter) — filtrasi dan regenerasi langkah demi langkah; Bukti, data, dan contoh pendukung DPF (diesel particulate filter) — filtrasi dan regenerasi; Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi; Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 7: Arsitektur High-Pressure EGR vs Low-Pressure EGR</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan jalur HP-EGR dan LP-EGR, lalu membandingkan respons, beda tekanan, kondensasi, serta dampaknya pada turbocharger. Pembahasan berfokus pada arsitektur, neraca aliran, dan pertimbangan kalibrasi; bukan panduan penyetelan kendaraan tertentu atau pembuktian kepatuhan emisi.</p>
 
   <details>
-  <summary><h3>A. Mekanisme DPF (diesel particulate filter) — filtrasi dan regenerasi langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Konfigurasi HP-EGR (sebelum turbin ke intake manifold)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan jalur gas buang yang diambil sebelum turbin dan dialirkan kembali ke sisi intake setelah pendinginan dan pengaturan katup.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Pada akhir subbab, pembaca sanggup membedakan DPF (diesel particulate filter) — filtrasi dari regenerasi dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme DPF (diesel particulate filter) — filtrasi dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; dimensi hitung terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DPF (diesel particulate filter) — filtrasi dan regenerasi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — DPF (diesel particulate filter) — filtrasi; regenerasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DPF (diesel particulate filter) — filtrasi dan regenerasi diringkas oleh pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DPF (diesel particulate filter) — filtrasi dan regenerasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DPF (diesel particulate filter) — filtrasi dari awal sampai akhir: rumusan soal, penerapan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah pada DPF (diesel particulate filter) — filtrasi dan regenerasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DPF (diesel particulate filter) — filtrasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DPF (diesel particulate filter) — filtrasi dan regenerasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, DPF (diesel particulate filter) — filtrasi dan regenerasi meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem detonasi berbeda dari penyalaan dini (pre-ignition); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada DPF (diesel particulate filter) — filtrasi dan regenerasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem BSFC mengukur konsumsi bahan bakar per satuan daya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan susunan HP-EGR, syarat beda tekanan untuk aliran resirkulasi, serta interaksinya dengan turbin dan kompresor.</p>
+  <h4>Poin bahasan</h4><ul><li>Jalur tipikal: manifold buang sebelum turbin → katup EGR dan pendingin (urutan dapat berbeda) → saluran masuk atau manifold intake.</li><li>Katup mengatur laju EGR; pendingin menurunkan temperatur gas, sedangkan sensor tekanan dan temperatur membantu pengendalian.</li><li>Aliran HP-EGR bergantung pada tekanan gas buang di titik pengambilan yang melebihi tekanan intake pada titik masuk, setelah memperhitungkan rugi tekanan jalur.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>ṁ<sub>EGR</sub> adalah laju massa EGR (kg/s), ṁ<sub>a</sub> laju massa udara segar (kg/s), p<sub>e</sub> tekanan pada pengambilan buang, dan p<sub>i</sub> tekanan pada titik masuk EGR. Rasio EGR berbasis massa dapat ditulis x<sub>EGR</sub> = ṁ<sub>EGR</sub>/(ṁ<sub>EGR</sub> + ṁ<sub>a</sub>). Tekanan yang dibandingkan harus merujuk titik ukur dan kondisi operasi yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dengan memetakan jalur dan titik ukur, lalu hitung Δp<sub>tersedia</sub> = p<sub>e</sub> − p<sub>i</sub>. Aliran bersih memerlukan Δp<sub>tersedia</sub> lebih besar daripada rugi tekanan jalur; nilai positif saja tidak menentukan laju tanpa geometri katup, densitas, dan kondisi aliran. Untuk estimasi awal aliran melalui orifis, ṁ ≈ C<sub>d</sub>A√(2ρΔp), dengan C<sub>d</sub> tak berdimensi, A dalam m², ρ dalam kg/m³, dan Δp dalam Pa; pendekatan ini mengasumsikan aliran tak termampatkan dan bukan pengganti model gas termampatkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika p<sub>e</sub> = 2,10 bar absolut dan p<sub>i</sub> = 1,70 bar absolut, maka Δp<sub>tersedia</sub> = 0,40 bar = 40 kPa. Ini hanya beda tekanan kotor, belum dikurangi rugi jalur. Latihan: jelaskan mengapa perubahan tekanan sebelum turbin dapat mengubah kapasitas turbin ketika katup HP-EGR dibuka.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci desain katup, peta kompresor-turbin, strategi aktuator, atau kalibrasi mesin tertentu. Nilai contoh bukan spesifikasi komponen maupun batas operasi yang direkomendasikan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pembanding bagi LP-EGR pada subbab B dan analisis beda tekanan serta respons transien pada subbab C (Heywood (2018); Mollenhauer &amp; Tschöke (2010)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap aliran HP-EGR hanya ditentukan oleh posisi katup, mengabaikan rugi tekanan, atau mencampur tekanan absolut dengan tekanan ukur relatif tanpa konversi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
+  <summary><h3>B. Konfigurasi LP-EGR (setelah DPF ke hulu kompresor)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan jalur LP-EGR yang mengambil gas setelah sistem pascaperlakuan dan memasukkannya sebelum kompresor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai DPF (diesel particulate filter) — filtrasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung DPF (diesel particulate filter) — filtrasi pada subbab ini</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; kerangka kerja terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah DPF (diesel particulate filter) — filtrasi dan regenerasi, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — DPF (diesel particulate filter) — filtrasi; regenerasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada DPF (diesel particulate filter) — filtrasi dan regenerasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi yang memuat DPF (diesel particulate filter) — filtrasi: diketahui dan ditanyakan ditulis lebih dulu, pakem detonasi berbeda dari penyalaan dini (pre-ignition) diterapkan pada DPF (diesel particulate filter) — filtrasi dan regenerasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada DPF (diesel particulate filter) — filtrasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada DPF (diesel particulate filter) — filtrasi dan regenerasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Mekanisme DPF (diesel particulate filter) — filtrasi dan regenerasi langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme DPF (diesel particulate filter) — filtrasi dan regenerasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem AFR stoikiometri bensin ±14,7:1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan susunan LP-EGR dan kebutuhan menjaga mutu serta kondisi termal gas yang melewati kompresor.</p>
+  <h4>Poin bahasan</h4><ul><li>Jalur konseptual: keluaran DPF → katup dan, bila dirancang demikian, pendingin EGR → saluran hulu kompresor.</li><li>Tekanan di sisi buang setelah DPF dan tekanan di saluran masuk kompresor menentukan beda tekanan yang tersedia; beban jelaga DPF dapat memengaruhi tekanan hilir.</li><li>Gas EGR bercampur dengan udara segar sebelum kompresor, sehingga distribusi campuran, temperatur, dan kemungkinan kondensasi perlu dipertimbangkan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>p<sub>LP,e</sub> adalah tekanan di titik pengambilan setelah DPF, sedangkan p<sub>LP,i</sub> adalah tekanan di titik masuk hulu kompresor. Δp<sub>LP</sub> = p<sub>LP,e</sub> − p<sub>LP,i</sub>. DPF berarti penyaring partikulat diesel; keberadaan DPF tidak menjadikan gas buang bebas seluruh kontaminan atau uap air.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan tekanan pada kedua ujung loop dan semua rugi jalur, lalu periksa Δp<sub>LP</sub> sepanjang titik operasi. Untuk menilai risiko embun, bandingkan temperatur permukaan atau gas pada lokasi relevan dengan temperatur titik embun campuran; diperlukan komposisi, tekanan, dan kandungan air yang memadai. Jangan menyimpulkan kondensasi hanya dari temperatur gas keluar pendingin, karena dinding saluran dapat lebih dingin dan komposisi berubah selama pencampuran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika p<sub>LP,e</sub> = 1,15 bar absolut dan p<sub>LP,i</sub> = 0,98 bar absolut, maka Δp<sub>LP</sub> = 0,17 bar = 17 kPa sebelum rugi jalur. Latihan: sebutkan tiga lokasi yang perlu dipertimbangkan untuk pemeriksaan temperatur dan kondensasi pada loop LP-EGR.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan urutan universal komponen, kadar kontaminan, ataupun temperatur aman untuk semua mesin. Validasi memerlukan data mesin, bahan, kondisi lingkungan, dan konfigurasi pascaperlakuan.</p>
+  <h4>Keterkaitan</h4><p>Konfigurasi ini menjadi masukan bagi pembahasan kondensasi pada subbab C dan keandalan turbocharger pada subbab E (Bosch (2022); Heywood (2018)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap DPF menghilangkan semua partikel dan uap, atau memakai beda tekanan yang diukur jauh dari titik sambungan tanpa mengoreksi rugi saluran.</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
+  <summary><h3>C. Perbandingan waktu respons transien, ketersediaan delta-p, dan kondensasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan konsekuensi dinamis dan termal kedua arsitektur tanpa menyatakan satu jenis selalu unggul untuk semua kondisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok DPF (diesel particulate filter) — filtrasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok kegagalan model DPF (diesel particulate filter) — filtrasi pada subbab ini</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; kerangka kerja terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: DPF (diesel particulate filter) — filtrasi dan regenerasi dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — DPF (diesel particulate filter) — filtrasi; regenerasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada DPF (diesel particulate filter) — filtrasi dan regenerasi bertumpu pada pakem kelompok ini: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal DPF (diesel particulate filter) — filtrasi dan regenerasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi diambil kasus yang memuat DPF (diesel particulate filter) — filtrasi, lalu DPF (diesel particulate filter) — filtrasi dan regenerasi dikerjakan mengikuti pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data DPF (diesel particulate filter) — filtrasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga DPF (diesel particulate filter) — filtrasi dan regenerasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi dengan pakem detonasi berbeda dari penyalaan dini (pre-ignition); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun kerangka evaluasi HP-EGR dan LP-EGR pada perubahan beban, putaran, serta temperatur operasi.</p>
+  <h4>Poin bahasan</h4><ul><li>Respons dipengaruhi volume saluran, jarak katup ke titik campur, inersia gas, aktuator, dan strategi kontrol; panjang jalur saja tidak cukup untuk menentukan keterlambatan.</li><li>HP-EGR mengambil gas sebelum turbin, sedangkan LP-EGR memanfaatkan jalur setelah pascaperlakuan; beda tekanan yang tersedia berubah mengikuti kondisi mesin dan hambatan komponen.</li><li>Kondensasi bergantung pada kandungan air, tekanan, temperatur gas dan dinding, serta pencampuran. Kondensat dapat memengaruhi korosi, endapan, dan kestabilan pengukuran.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Waktu respons adalah selang antara perubahan perintah atau kondisi operasi dengan perubahan EGR terukur pada titik yang ditetapkan. Δp berarti beda tekanan antara titik pengambilan dan titik masuk, bukan tekanan absolut. Titik embun adalah temperatur saat uap air mulai jenuh pada tekanan dan komposisi tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan arsitektur menggunakan uji transien dengan kondisi awal, perubahan beban, putaran, dan definisi waktu respons yang sama. Rekam perintah katup, ṁ<sub>EGR</sub>, tekanan, serta temperatur. Hitung Δp = p<sub>pengambilan</sub> − p<sub>masuk</sub> pada waktu yang selaras; evaluasi risiko kondensasi dengan membandingkan temperatur lokal terhadap titik embun campuran. Laporkan ketidakpastian sensor dan jangan menyamakan keterlambatan sensor dengan keterlambatan aliran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada rekaman uji, perintah berubah pada t = 1,20 s dan laju EGR mencapai 90% dari perubahan akhirnya pada t = 1,55 s. Waktu respons menurut kriteria tersebut adalah 1,55 − 1,20 = 0,35 s. Latihan: susun variabel yang harus dibuat sama saat membandingkan respons dua loop.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyediakan nilai waktu respons atau titik embun baku untuk seluruh mesin. Keduanya harus ditentukan dari pengukuran dan kondisi aktual, bukan diasumsikan dari label HP atau LP.</p>
+  <h4>Keterkaitan</h4><p>Kerangka ini mendukung pemilihan kombinasi loop pada subbab D serta penilaian risiko masuknya embun pada subbab E (Stone (2012); Mollenhauer &amp; Tschöke (2010)).</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan data dengan definisi waktu respons berbeda, mengabaikan sinkronisasi sensor, atau menyebut kondensasi pasti terjadi hanya karena gas didinginkan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
+  <summary><h3>D. Kombinasi dual-loop EGR pada peta beban dan putaran penuh</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara membaca pembagian HP-EGR dan LP-EGR pada peta operasi mesin, termasuk daerah beban dan putaran tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Pada akhir subbab, pembaca sanggup membedakan DPF (diesel particulate filter) — filtrasi dari regenerasi dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: DPF (diesel particulate filter) — filtrasi dan regenerasi dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — DPF (diesel particulate filter) — filtrasi; regenerasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada DPF (diesel particulate filter) — filtrasi dan regenerasi bertumpu pada pakem kelompok ini: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal DPF (diesel particulate filter) — filtrasi dan regenerasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi diambil kasus yang memuat DPF (diesel particulate filter) — filtrasi, lalu DPF (diesel particulate filter) — filtrasi dan regenerasi dikerjakan mengikuti pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data DPF (diesel particulate filter) — filtrasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga DPF (diesel particulate filter) — filtrasi dan regenerasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi dengan pakem AFR stoikiometri bensin ±14,7:1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada DPF (diesel particulate filter) — filtrasi dan regenerasi, kekeliruan khas pembaca adalah tertukar antara DPF (diesel particulate filter) — filtrasi dan regenerasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengarahkan penyusunan peta konseptual yang menunjukkan kapan tiap loop tersedia dan batas yang perlu diperiksa sebelum menetapkan pembagian aliran.</p>
+  <h4>Poin bahasan</h4><ul><li>Peta beban-putaran dapat dibagi menjadi zona tanpa EGR, dominan HP, dominan LP, atau kombinasi, tetapi pembagian bergantung pada tekanan, temperatur, kebutuhan udara, dan batas komponen.</li><li>Pada putaran atau beban tinggi, kebutuhan udara dan kondisi turbo dapat membatasi EGR; ketersediaan beda tekanan juga berubah dan harus dihitung pada titik operasi.</li><li>Pengendali perlu mengoordinasikan katup EGR, turbocharger, dan batas asap atau temperatur, serta menghindari lonjakan rasio EGR saat perpindahan loop.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>n adalah putaran mesin (min⁻¹), L adalah beban dengan definisi yang dinyatakan pada peta, dan ṁ<sub>EGR,total</sub> = ṁ<sub>HP</sub> + ṁ<sub>LP</sub> bila aliran kedua loop dijumlahkan pada basis massa yang konsisten. Fraksi kontribusi LP dapat dinyatakan f<sub>LP</sub> = ṁ<sub>LP</sub>/ṁ<sub>EGR,total</sub> untuk ṁ<sub>EGR,total</sub> &gt; 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bangun kisi n–L, lalu ukur aliran, tekanan, dan temperatur pada setiap titik stabil. Hitung Δp untuk tiap loop, tandai zona ketika jalur mampu memberikan aliran yang diminta, dan uji transisi antar-zona. Pastikan neraca massa memakai basis yang sama serta validasi batas turbo, temperatur, dan pascaperlakuan. Peta adalah alat perencanaan; interpolasi di antara titik uji tidak menggantikan validasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika ṁ<sub>HP</sub> = 0,012 kg/s dan ṁ<sub>LP</sub> = 0,008 kg/s, maka ṁ<sub>EGR,total</sub> = 0,020 kg/s dan f<sub>LP</sub> = 0,008/0,020 = 0,40 atau 40%. Latihan: jelaskan mengapa satu titik pada peta beban-putaran tidak cukup untuk menetapkan strategi seluruh rentang operasi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan peta kalibrasi, target emisi, batas asap, ataupun batas putaran universal. Penentuan strategi memerlukan pengujian mesin serta persyaratan aplikasi yang berlaku.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menggabungkan karakteristik A–C dan menyiapkan pemeriksaan keselamatan turbocharger serta kontaminasi LP-EGR pada subbab E (Bosch (2005); Bosch (2022)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kedua laju dapat dijumlahkan tanpa basis pengukuran yang seragam, atau menganggap putaran penuh selalu berarti kedua loop harus ditutup.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
+  <summary><h3>E. Pertimbangan keandalan turbocharger terhadap partikel dan embun LP-EGR</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menilai jalur paparan kompresor terhadap partikel dan cairan pada konfigurasi LP-EGR serta cara menyusun validasi keandalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Pada akhir subbab, pembaca sanggup membedakan DPF (diesel particulate filter) — filtrasi dari regenerasi dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dimensi hitung terkait: angka oktan mengukur ketahanan bahan bakar terhadap knocking</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: DPF (diesel particulate filter) — filtrasi dan regenerasi dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — DPF (diesel particulate filter) — filtrasi; regenerasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada DPF (diesel particulate filter) — filtrasi dan regenerasi bertumpu pada pakem kelompok ini: BSFC mengukur konsumsi bahan bakar per satuan daya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal DPF (diesel particulate filter) — filtrasi dan regenerasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi diambil kasus yang memuat DPF (diesel particulate filter) — filtrasi, lalu DPF (diesel particulate filter) — filtrasi dan regenerasi dikerjakan mengikuti pakem detonasi berbeda dari penyalaan dini (pre-ignition) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data DPF (diesel particulate filter) — filtrasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga DPF (diesel particulate filter) — filtrasi dan regenerasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Sintesis sementara mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi dengan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi mekanisme risiko yang relevan bagi kompresor dan membedakan penyaringan partikulat dari pengendalian kelembapan serta kondensat.</p>
+  <h4>Poin bahasan</h4><ul><li>LP-EGR membawa gas dari hilir sistem pascaperlakuan ke hulu kompresor; mutu gas aktual dan integritas DPF perlu dipertimbangkan, bukan diasumsikan sempurna.</li><li>Partikel atau tetesan cairan yang mencapai kompresor dapat berkontribusi pada erosi, deposit, ketidakseimbangan, atau perubahan kinerja; besar risikonya bergantung pada ukuran, konsentrasi, material, dan paparan.</li><li>Embun dapat terbentuk pada saluran atau permukaan yang lebih dingin dari titik embun. Desain drainase, material, tata letak, dan kondisi start dingin perlu ditinjau melalui pengujian.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Konsentrasi massa partikel dapat dinyatakan dalam mg/m³ dengan kondisi acuan yang dinyatakan; ppm untuk konsentrasi gas harus menyebut basisnya. DPF adalah komponen penahan partikulat, bukan jaminan nol partikel. Kondensat berarti cairan yang terbentuk dari uap, sedangkan tetesan terbawa dapat berasal dari kondensasi atau sumber lain.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun evaluasi dengan mengukur partikel atau indikator mutu gas pada lokasi yang relevan, memeriksa temperatur dinding dan gas, serta mencatat tekanan dan kondisi transien. Bandingkan temperatur lokal dengan titik embun yang dihitung dari komposisi dan tekanan terukur. Periksa juga kondisi DPF dan kemungkinan kebocoran atau jalur pintas. Uji ketahanan harus menetapkan durasi, siklus, inspeksi, dan kriteria penerimaan berdasarkan rancangan sistem; jangan menyimpulkan umur komponen dari satu pengukuran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila konsentrasi partikel terukur 4 mg/m³ pada aliran 0,025 m³/s, laju massa partikelnya adalah 4 × 0,025 = 0,10 mg/s. Latihan: buat daftar pengukuran yang membedakan paparan partikel dari paparan kondensat di inlet kompresor.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan batas partikulat aman, umur turbocharger, atau prosedur sertifikasi. Rujukan urea AUS 32 dan standar mutu larutan terkait tidak digunakan untuk menyimpulkan persyaratan partikel atau kondensat EGR.</p>
+  <h4>Keterkaitan</h4><p>Menutup alur bab dengan menghubungkan lokasi pengambilan LP-EGR pada subbab B, evaluasi kondensasi pada C, dan pembagian loop pada D (ISO 22241-1:2019; ISO 22241-3:2017; Regulation (EU) 2024/1257 (Euro 7, 2024)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap DPF menjamin gas tanpa partikel, menyamakan ppm gas dengan mg/m³ aerosol, atau mengutip standar larutan urea sebagai standar keandalan turbocharger.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai DPF (diesel particulate filter) — filtrasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai DPF (diesel particulate filter) — filtrasi dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; kerangka kerja terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah DPF (diesel particulate filter) — filtrasi dan regenerasi, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — DPF (diesel particulate filter) — filtrasi; regenerasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada DPF (diesel particulate filter) — filtrasi dan regenerasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi yang memuat DPF (diesel particulate filter) — filtrasi: diketahui dan ditanyakan ditulis lebih dulu, pakem BSFC mengukur konsumsi bahan bakar per satuan daya diterapkan pada DPF (diesel particulate filter) — filtrasi dan regenerasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada DPF (diesel particulate filter) — filtrasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada DPF (diesel particulate filter) — filtrasi dan regenerasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada DPF (diesel particulate filter) — filtrasi dan regenerasi untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah; Bukti, data, dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx; Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata; Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 8: EGR Cooler, Bypass Katup, dan Masalah Fouling</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan perpindahan kalor, fungsi bypass, pembentukan fouling, risiko korosi, dan pemeriksaan kinerja EGR cooler pada mesin diesel modern. Pembahasan dibatasi pada prinsip termal dan diagnostik dasar; nilai batas penerimaan, metode pembongkaran, serta strategi kendali khusus harus mengikuti spesifikasi pabrikan.</p>
 
   <details>
-  <summary><h3>A. Mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Transfer kalor penukar panas gas–cairan pada EGR cooler</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memusatkan perhatian pada neraca energi dan parameter yang menentukan kemampuan cooler memindahkan kalor dari gas buang ke cairan pendingin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EGR (exhaust gas recirculation) — mengurangi NOx tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; kerangka kerja terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EGR (exhaust gas recirculation) — mengurangi NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — angka oktan mengukur ketahanan bahan bakar terhadap knocking. Unsur istilah yang menyusunnya (EGR (exhaust gas recirculation) — mengurangi NOx) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EGR (exhaust gas recirculation) — mengurangi NOx bertumpu pada pakem kelompok ini: detonasi berbeda dari penyalaan dini (pre-ignition). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EGR (exhaust gas recirculation) — mengurangi NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx diambil kasus yang memuat EGR (exhaust gas recirculation) — mengurangi NOx, lalu EGR (exhaust gas recirculation) — mengurangi NOx dikerjakan mengikuti pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EGR (exhaust gas recirculation) — mengurangi NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EGR (exhaust gas recirculation) — mengurangi NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EGR (exhaust gas recirculation) — mengurangi NOx meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx dengan pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada EGR (exhaust gas recirculation) — mengurangi NOx, kekeliruan khas pembaca adalah tertukar antara EGR (exhaust gas recirculation) — mengurangi NOx dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan hubungan laju aliran, beda suhu, dan luas permukaan dengan beban termal EGR cooler, tanpa menyamakan suhu keluar gas dengan suhu cairan.</p>
+  <h4>Poin bahasan</h4><ul><li>Gas resirkulasi menyerahkan kalor melalui dinding saluran, sementara cairan pendingin membawa kalor menjauh.</li><li>Kinerja dipengaruhi laju massa, kapasitas kalor, luas permukaan, kondisi aliran, dan tahanan termal akibat deposit.</li><li>Efektivitas membandingkan penurunan suhu aktual gas dengan penurunan maksimum yang mungkin terjadi terhadap suhu masuk cairan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Q̇ adalah laju kalor dalam W; ṁ laju massa dalam kg/s; c<sub>p</sub> kapasitas kalor jenis dalam J/(kg·K); T suhu dalam °C atau K; ε efektivitas tanpa satuan. Selisih suhu memiliki nilai numerik sama dalam K dan °C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk pendekatan tunak pada sisi gas, Q̇<sub>gas</sub> = ṁ<sub>gas</sub> c<sub>p,gas</sub>(T<sub>masuk</sub> − T<sub>keluar</sub>). Efektivitas sisi gas dapat dihitung sebagai ε = (T<sub>gas,masuk</sub> − T<sub>gas,keluar</sub>)/(T<sub>gas,masuk</sub> − T<sub>cair,masuk</sub>), bila suhu cairan masuk lebih rendah dan pengukuran mewakili keadaan tunak. Catat kondisi operasi, laju aliran, dan suhu pada titik ukur yang konsisten; jangan menafsirkan persamaan ini sebagai pengganti pengukuran sisi cairan atau data pabrikan (Heywood (2018); Mollenhauer &amp; Tschöke (2010)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ṁ gas 0,020 kg/s, c<sub>p</sub> 1.100 J/(kg·K), T masuk 450 °C, dan T keluar 250 °C. Q̇ = 0,020 × 1.100 × 200 = 4.400 W. Jika cairan masuk 90 °C, ε = (450 − 250)/(450 − 90) = 0,556 atau 55,6%. Latihan: hitung Q̇ bila laju massa menjadi 0,015 kg/s dengan data suhu dan c<sub>p</sub> yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan mengabaikan kehilangan kalor ke lingkungan, perubahan c<sub>p</sub>, transien, dan distribusi aliran yang tidak merata; hasilnya merupakan estimasi, bukan kriteria kelulusan komponen.</p>
+  <h4>Keterkaitan</h4><p>Penurunan efektivitas dapat berkaitan dengan fouling pada subbab C atau aliran cairan yang tidak memadai; pemeriksaan gabungan dibahas pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan suhu cairan keluar sebagai suhu acuan maksimum tanpa memeriksa susunan aliran, mencampur laju massa dengan laju volume, atau menganggap °C sebagai satuan beda suhu dalam persamaan rasio.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
+  <summary><h3>B. Fungsi bypass EGR cooler saat pemanasan awal (cold-start)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan alasan termal penggunaan bypass selama pemanasan awal dan batas interpretasi fungsi katupnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EGR (exhaust gas recirculation) — mengurangi NOx dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx pada subbab ini</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; kerangka kerja terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EGR (exhaust gas recirculation) — mengurangi NOx sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: AFR stoikiometri bensin ±14,7:1. Pembaca dikenalkan pada kosakata pokoknya — EGR (exhaust gas recirculation) — mengurangi NOx — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EGR (exhaust gas recirculation) — mengurangi NOx diringkas oleh pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EGR (exhaust gas recirculation) — mengurangi NOx pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EGR (exhaust gas recirculation) — mengurangi NOx dari awal sampai akhir: rumusan soal, penerapan pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12 pada EGR (exhaust gas recirculation) — mengurangi NOx, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EGR (exhaust gas recirculation) — mengurangi NOx yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EGR (exhaust gas recirculation) — mengurangi NOx dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Ruang subbab sebelumnya ("Mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah") dan subbab berikutnya ("Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme EGR (exhaust gas recirculation) — mengurangi NOx langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EGR (exhaust gas recirculation) — mengurangi NOx sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada EGR (exhaust gas recirculation) — mengurangi NOx rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membedakan jalur gas yang melewati cooler dari jalur yang melaluinya, serta menjelaskan bahwa pemilihan jalur merupakan strategi kendali yang bergantung pada rancangan mesin.</p>
+  <h4>Poin bahasan</h4><ul><li>Saat mesin dingin, bypass dapat mengurangi pelepasan kalor gas EGR ke cairan pendingin dan membantu pengelolaan pemanasan sistem.</li><li>Ketika kondisi operasi berubah, katup atau aktuator dapat mengarahkan gas melalui cooler untuk membatasi suhu EGR.</li><li>Perintah kendali, posisi aktual, kebocoran internal, dan hambatan mekanis perlu dibedakan dalam diagnosis.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Cold-start adalah fase setelah mesin dihidupkan ketika komponen dan cairan pendingin belum mencapai kondisi termal operasi. Bypass adalah lintasan alternatif yang melewati permukaan pertukaran kalor utama; istilah ini tidak dengan sendirinya menyatakan bahwa EGR dimatikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membandingkan beban kalor secara sederhana, gunakan Q̇ = ṁ c<sub>p</sub>ΔT pada keadaan yang diukur. Bypass mengubah pertukaran kalor di cooler, tetapi temperatur gas aktual tetap dipengaruhi temperatur masuk, laju aliran, kebocoran, dan perpindahan kalor pada pipa. Saat pemeriksaan, amati data suhu gas, suhu cairan, status perintah katup, dan umpan balik posisi bila tersedia; bandingkan hanya dengan strategi dan batas pabrikan. Kendali EGR merupakan bagian dari kompromi emisi dan kondisi operasi mesin, bukan fungsi katup yang universal untuk semua model (Bosch (2022); Heywood (2018)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk ṁ gas 0,010 kg/s, c<sub>p</sub> 1.050 J/(kg·K), dan penurunan suhu terukur 40 K, perpindahan kalor sisi gas diperkirakan 0,010 × 1.050 × 40 = 420 W. Nilai ini tidak membuktikan bahwa bypass bekerja; perlu diketahui kondisi pembanding dan lokasi sensor. Latihan: sebutkan tiga data yang perlu dicatat untuk membedakan bypass yang diperintah terbuka dari bypass yang macet.</p>
+  <h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan suhu aktivasi, durasi pemanasan, posisi katup, atau logika ECU tertentu. Semua nilai tersebut berbeda menurut rancangan, kalibrasi, dan kondisi lingkungan.</p>
+  <h4>Keterkaitan</h4><p>Bypass yang tidak berfungsi dapat mengubah suhu gas dan beban cooler; endapan serta penyumbatan dibahas pada subbab C dan metode pengamatan kinerja pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap bypass selalu terbuka saat cold-start, menyamakan perintah ECU dengan posisi mekanis aktual, atau mendiagnosis kerusakan hanya dari satu pembacaan suhu sesaat.</p>
   </details>
 
   <details>
-  <summary><h3>C. Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Mekanisme deposisi jelaga dan kerak hidrokarbon (EGR fouling)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas bagaimana jelaga dan bahan hidrokarbon dapat membentuk deposit yang mengubah luas efektif aliran serta perpindahan kalor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EGR (exhaust gas recirculation) — mengurangi NOx tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EGR (exhaust gas recirculation) — mengurangi NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Istilah penyusunnya — EGR (exhaust gas recirculation) — mengurangi NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EGR (exhaust gas recirculation) — mengurangi NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx yang memuat EGR (exhaust gas recirculation) — mengurangi NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem detonasi berbeda dari penyalaan dini (pre-ignition) diterapkan pada EGR (exhaust gas recirculation) — mengurangi NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EGR (exhaust gas recirculation) — mengurangi NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx") dan subbab berikutnya ("Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung EGR (exhaust gas recirculation) — mengurangi NOx" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EGR (exhaust gas recirculation) — mengurangi NOx ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (BSFC mengukur konsumsi bahan bakar per satuan daya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan kondisi gas, temperatur permukaan, dan kontaminan dengan terbentuknya fouling, sekaligus membedakan deposit kering dari lapisan lengket atau kerak campuran.</p>
+  <h4>Poin bahasan</h4><ul><li>Partikel jelaga dapat tertahan pada dinding, terutama pada zona berkecepatan rendah atau permukaan yang telah memiliki lapisan awal.</li><li>Uap atau aerosol hidrokarbon dapat mengembun atau melekat, lalu menangkap jelaga dan membentuk deposit campuran.</li><li>Penampang aliran yang menyempit menaikkan hambatan, sedangkan lapisan deposit menambah tahanan perpindahan kalor.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Fouling adalah akumulasi material yang mengganggu fungsi permukaan atau saluran cooler. Δp adalah beda tekanan antara titik ukur dalam Pa atau kPa; laju aliran dan kondisi temperatur harus dicatat agar perubahan Δp dapat dibandingkan secara bermakna.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Secara kualitatif, penambahan deposit dapat mengurangi luas aliran A dan meningkatkan kecepatan lokal v untuk laju aliran yang sama, sesuai hubungan kontinuitas ṁ = ρAv. Karena rugi tekanan juga dipengaruhi geometri, densitas, laju aliran, dan sifat aliran, tidak ada satu faktor koreksi universal untuk mengubah Δp menjadi massa deposit. Catat Δp pada kondisi operasi terulang, inspeksi permukaan sesuai prosedur pabrikan, dan dokumentasikan lokasi serta bentuk deposit. Jangan mengikis atau membersihkan komponen dengan bahan yang dapat merusak permukaan atau mencemari sistem (Stone (2012); Mollenhauer &amp; Tschöke (2010)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada laju massa tetap, luas efektif saluran turun dari 4,0 cm² menjadi 3,2 cm². Rasio kecepatan rata-rata ideal menjadi v<sub>2</sub>/v<sub>1</sub> = A<sub>1</sub>/A<sub>2</sub> = 4,0/3,2 = 1,25; kecepatan naik sekitar 25%. Ini bukan prediksi langsung kenaikan Δp karena geometri dan sifat aliran turut berpengaruh. Latihan: jelaskan mengapa lapisan hidrokarbon lengket dapat mempercepat penangkapan jelaga.</p>
+  <h4>Batas Cakupan</h4><p>Tidak dibahas komposisi kimia deposit secara kuantitatif, jadwal pembersihan universal, maupun pemilihan bahan pembersih. Keputusan servis harus mengacu pada manual komponen dan aturan keselamatan.</p>
+  <h4>Keterkaitan</h4><p>Fouling dapat menjelaskan perubahan efektivitas dan penurunan tekanan yang diperiksa pada subbab E, tetapi diagnosis harus memisahkannya dari gangguan pada katup, sensor, atau jalur cairan.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua kerak adalah jelaga murni, menyimpulkan cooler tersumbat hanya dari Δp tanpa kondisi uji, atau membersihkan tanpa menilai kemungkinan kerusakan dan kontaminasi sisa.</p>
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
+  <summary><h3>D. Korosi asam kondensat sulfur dan risiko kebocoran cairan pendingin</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini meninjau terbentuknya kondensat korosif dan jalur risiko kebocoran antara sisi gas dengan sisi cairan pendingin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EGR (exhaust gas recirculation) — mengurangi NOx — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; kerangka kerja terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EGR (exhaust gas recirculation) — mengurangi NOx sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Unsur istilah yang menyusunnya (EGR (exhaust gas recirculation) — mengurangi NOx) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EGR (exhaust gas recirculation) — mengurangi NOx diringkas oleh pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EGR (exhaust gas recirculation) — mengurangi NOx pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EGR (exhaust gas recirculation) — mengurangi NOx dari awal sampai akhir: rumusan soal, penerapan pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking pada EGR (exhaust gas recirculation) — mengurangi NOx, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EGR (exhaust gas recirculation) — mengurangi NOx yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EGR (exhaust gas recirculation) — mengurangi NOx dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Ruang subbab sebelumnya ("Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan EGR (exhaust gas recirculation) — mengurangi NOx pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem BSFC mengukur konsumsi bahan bakar per satuan daya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EGR (exhaust gas recirculation) — mengurangi NOx sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada EGR (exhaust gas recirculation) — mengurangi NOx rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengenali kondisi yang dapat memicu kondensasi senyawa asam dan memahami mengapa kebocoran internal cooler perlu ditangani sebagai potensi gangguan keselamatan serta keandalan mesin.</p>
+  <h4>Poin bahasan</h4><ul><li>Produk pembakaran yang mengandung sulfur dapat berkontribusi pada senyawa asam; pembentukan kondensat bergantung pada komposisi gas, temperatur permukaan, dan kandungan air.</li><li>Permukaan dingin saat pemanasan awal atau setelah operasi tertentu dapat memungkinkan kondensasi lokal.</li><li>Korosi dan retak dapat membentuk jalur bocor; arah aliran kebocoran dipengaruhi beda tekanan pada keadaan operasi.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Kondensat adalah cairan yang terbentuk ketika uap mengembun pada permukaan yang lebih dingin. Korosi adalah degradasi material akibat interaksi dengan lingkungan. Cairan pendingin yang hilang tanpa kebocoran luar dapat menjadi petunjuk, bukan bukti tunggal kebocoran internal cooler.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Titik embun tidak memiliki satu nilai tetap untuk semua gas buang; nilainya dipengaruhi komposisi dan tekanan parsial komponen. Karena itu, penilaian korosi tidak boleh memakai suhu ambang yang diasumsikan universal. Periksa tren level cairan saat mesin dingin, residu luar, perubahan warna atau kontaminasi sesuai prosedur pabrikan, dan bukti kebocoran pada cooler. Gunakan uji tekanan hanya pada batas dan metode yang ditetapkan produsen; isolasi komponen serta tangani cairan panas dengan prosedur keselamatan. Kualitas bahan bakar dan rancangan sistem turut memengaruhi kondisi korosif (Bosch (2005); Stone (2012)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: level reservoir turun 0,20 L selama pemeriksaan, tetapi tidak terlihat rembesan luar. Kesimpulan yang benar ialah terdapat kehilangan cairan yang perlu ditelusuri; data tersebut belum cukup untuk memastikan cooler bocor karena kebocoran lain, udara terperangkap, atau kondisi pengukuran dapat memengaruhi hasil. Latihan: sebutkan dua pemeriksaan lanjutan yang aman dan sesuai spesifikasi pabrikan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan komposisi kondensat, umur pakai material, maupun prosedur perbaikan cooler. Jangan membuka sistem pendingin saat panas atau membuang cairan tanpa mengikuti aturan lingkungan setempat.</p>
+  <h4>Keterkaitan</h4><p>Korosi dan kebocoran dapat mengubah perpindahan kalor serta kondisi aliran; hasil pemeriksaan harus dibaca bersama data temperatur dan Δp pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap penurunan level cairan sebagai bukti pasti cooler bocor, mengabaikan kemungkinan kondensasi karena suhu operasi, atau melakukan uji tekanan melebihi batas komponen.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
+  <summary><h3>E. Prosedur pemeriksaan efektivitas pendinginan dan penurunan tekanan cooler</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyusun pemeriksaan dasar yang menggabungkan pengukuran suhu dan beda tekanan dengan pengendalian kondisi uji.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EGR (exhaust gas recirculation) — mengurangi NOx tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait EGR (exhaust gas recirculation) — mengurangi NOx dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dimensi hitung terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EGR (exhaust gas recirculation) — mengurangi NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: AFR stoikiometri bensin ±14,7:1. Istilah penyusunnya — EGR (exhaust gas recirculation) — mengurangi NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EGR (exhaust gas recirculation) — mengurangi NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx yang memuat EGR (exhaust gas recirculation) — mengurangi NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% diterapkan pada EGR (exhaust gas recirculation) — mengurangi NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EGR (exhaust gas recirculation) — mengurangi NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EGR (exhaust gas recirculation) — mengurangi NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai EGR (exhaust gas recirculation) — mengurangi NOx" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EGR (exhaust gas recirculation) — mengurangi NOx ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (BSFC mengukur konsumsi bahan bakar per satuan daya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membantu teknisi memperoleh data yang dapat dibandingkan untuk menilai apakah cooler memindahkan kalor dan apakah hambatan alirannya berubah dari kondisi rujukan.</p>
+  <h4>Poin bahasan</h4><ul><li>Pastikan sensor, titik ukur, sambungan tekanan, dan instrumen sesuai rentang serta prosedur pabrikan.</li><li>Catat temperatur gas masuk-keluar, temperatur cairan masuk, Δp, putaran, beban, dan status bypass pada kondisi stabil.</li><li>Bandingkan hasil hanya dengan data rujukan yang diperoleh pada kondisi sebanding; periksa kemungkinan kesalahan ukur dan gangguan selain fouling.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Δp = p<sub>masuk</sub> − p<sub>keluar</sub>, dinyatakan dalam Pa atau kPa. ε adalah efektivitas tanpa satuan. Kondisi tunak berarti besaran yang diamati relatif stabil selama interval pencatatan, bukan sekadar satu pembacaan sesaat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ε<sub>gas</sub> = (T<sub>gas,masuk</sub> − T<sub>gas,keluar</sub>)/(T<sub>gas,masuk</sub> − T<sub>cair,masuk</sub>) bila asumsi dan susunan pengukuran sesuai. Ukur Δp pada kondisi aliran yang ditetapkan; beda tekanan tanpa laju aliran dan temperatur yang diketahui tidak cukup untuk menilai sumbatan. Urutan kerja: identifikasi konfigurasi, periksa kebocoran dan kondisi instrumen, stabilkan operasi sesuai metode servis, rekam data serentak, hitung indikator, lalu bandingkan dengan spesifikasi. Jangan melewati perangkat keselamatan atau menjalankan mesin di luar prosedur servis (Bosch (2022); Mollenhauer &amp; Tschöke (2010)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: T gas masuk 420 °C, keluar 240 °C, dan T cairan masuk 90 °C. ε = (420 − 240)/(420 − 90) = 180/330 = 0,545 atau 54,5%. Jika Δp terukur 8 kPa, angka itu harus dibandingkan dengan nilai rujukan pada kondisi aliran yang sama; tanpa rujukan, status lulus atau gagal tidak dapat ditetapkan. Latihan: susun daftar variabel operasi yang perlu dicatat bersama Δp.</p>
+  <h4>Batas Cakupan</h4><p>Prosedur ini merupakan kerangka pemeriksaan, bukan pengganti alat diagnostik, batas uji tekanan, atau kriteria servis khusus kendaraan. Jangan membuat kesimpulan hanya dari angka efektivitas tunggal.</p>
+  <h4>Keterkaitan</h4><p>Interpretasi menggabungkan prinsip transfer kalor pada subbab A, kerja bypass pada subbab B, fouling pada subbab C, serta kemungkinan korosi dan kebocoran pada subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan Δp pada laju aliran berbeda, mengukur suhu sebelum kondisi stabil, mengabaikan posisi bypass, atau memakai batas penerimaan dari mesin lain.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EGR (exhaust gas recirculation) — mengurangi NOx secara tepat dalam rangkaian salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EGR (exhaust gas recirculation) — mengurangi NOx tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam EGR (exhaust gas recirculation) — mengurangi NOx dalam salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EGR (exhaust gas recirculation) — mengurangi NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (EGR (exhaust gas recirculation) — mengurangi NOx) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EGR (exhaust gas recirculation) — mengurangi NOx bertumpu pada pakem kelompok ini: AFR stoikiometri bensin ±14,7:1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EGR (exhaust gas recirculation) — mengurangi NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx diambil kasus yang memuat EGR (exhaust gas recirculation) — mengurangi NOx, lalu EGR (exhaust gas recirculation) — mengurangi NOx dikerjakan mengikuti pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EGR (exhaust gas recirculation) — mengurangi NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EGR (exhaust gas recirculation) — mengurangi NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait EGR (exhaust gas recirculation) — mengurangi NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait EGR (exhaust gas recirculation) — mengurangi NOx" sebagai bekal masuk; tanpa bekal itu, EGR (exhaust gas recirculation) — mengurangi NOx kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx untuk dipakai pada bab berikutnya, "Model teoretis untuk diagnosis smoke opacity dan DPF regeneration". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang EGR (exhaust gas recirculation) — mengurangi NOx dengan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada EGR (exhaust gas recirculation) — mengurangi NOx, kekeliruan khas pembaca adalah tertukar antara EGR (exhaust gas recirculation) — mengurangi NOx dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Model teoretis untuk diagnosis smoke opacity dan DPF regeneration</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui besaran penentu dan hubungan dasar diagnosis smoke opacity dan DPF regeneration; Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration; Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration; Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk diagnosis smoke opacity dan DPF regeneration sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 9: Siklus Miller dan Sinergi Pembakaran Diesel Rendah-Emisi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengaruh waktu penutupan katup masuk terhadap kompresi efektif, temperatur, pengisian silinder, dan pembentukan NOx pada mesin diesel. Cakupan dibatasi pada prinsip dan perhitungan awal; pemilihan komponen, kalibrasi rinci, serta pembuktian kepatuhan emisi memerlukan data mesin dan pengujian tersendiri.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
+  <summary><h3>A. Prinsip penutupan katup masuk awal/lambat pada siklus Miller diesel</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana penutupan katup masuk sebelum atau sesudah titik mati bawah mengubah massa udara terperangkap dan langkah kompresi efektif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagnosis smoke opacity tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration</li>
-    <li>Pokok hubungan dasar diagnosis smoke opacity pada subbab ini</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; dimensi hitung terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagnosis smoke opacity dan DPF regeneration sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Unsur istilah yang menyusunnya (diagnosis smoke opacity; DPF regeneration) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk diagnosis smoke opacity dan DPF regeneration umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagnosis smoke opacity dan DPF regeneration diringkas oleh pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagnosis smoke opacity dan DPF regeneration pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagnosis smoke opacity dari awal sampai akhir: rumusan soal, penerapan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah pada diagnosis smoke opacity dan DPF regeneration, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagnosis smoke opacity yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagnosis smoke opacity dan DPF regeneration dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk diagnosis smoke opacity dan DPF regeneration dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagnosis smoke opacity dan DPF regeneration meletakkan bekal bagi seluruh rangkaian model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem BSFC mengukur konsumsi bahan bakar per satuan daya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagnosis smoke opacity dan DPF regeneration sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada diagnosis smoke opacity dan DPF regeneration rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem AFR stoikiometri bensin ±14,7:1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan siklus Miller sebagai pengaturan waktu katup masuk yang membuat rasio kompresi efektif lebih rendah daripada rasio ekspansi geometris, tanpa mengubah geometri dasar silinder (Mollenhauer &amp; Tschöke, 2010; Heywood, 2018).</p>
+  <h4>Poin bahasan</h4><ul><li><strong>Penutupan awal (EIVC):</strong> katup masuk menutup sebelum titik mati bawah; pengisian berhenti lebih dini dan gerak piston berikutnya mengembangkan muatan yang terperangkap sebelum kompresi utama.</li><li><strong>Penutupan lambat (LIVC):</strong> katup tetap terbuka melewati titik mati bawah; sebagian muatan dapat terdorong kembali ke saluran masuk, sehingga massa yang tertahan untuk kompresi berkurang.</li><li>Keduanya dapat menurunkan temperatur akhir kompresi, tetapi pengaruh terhadap massa udara, kerja pemompaan, dan kebutuhan boost berbeda menurut putaran serta beban.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p><em>IVC</em> ialah penutupan katup masuk; <em>BDC</em> ialah titik mati bawah; <em>V<sub>c</sub></em> ialah volume ruang bebas; <em>V<sub>IVC</sub></em> ialah volume silinder saat IVC. Rasio geometris <em>r<sub>g</sub> = V<sub>BDC</sub>/V<sub>c</sub></em>, sedangkan rasio efektif sederhana untuk LIVC dapat dinyatakan <em>r<sub>eff</sub> = V<sub>IVC</sub>/V<sub>c</sub></em>. Untuk EIVC, nilai efektif memerlukan model keadaan muatan setelah katup menutup; rumus LIVC tidak boleh diterapkan begitu saja.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan diagram katup dan geometri engkol untuk menentukan volume pada sudut IVC. Untuk pendekatan LIVC, hitung <em>r<sub>eff</sub></em>, lalu bandingkan dengan <em>r<sub>g</sub></em>. Anggap proses kompresi ideal hanya sebagai estimasi awal; aliran balik, perpindahan panas, kebocoran, dan gerak pusar membuat hasil mesin nyata berbeda. Cantumkan sudut katup dalam derajat engkol dan kondisi putaran saat membandingkan data.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Jika <em>V<sub>c</sub> = 50 cm³</em> dan <em>V<sub>IVC</sub> = 700 cm³</em> pada penutupan lambat, <em>r<sub>eff</sub> = 700/50 = 14</em> (tak berdimensi). <strong>Jawaban:</strong> rasio efektif sederhana ialah 14:1. <strong>Latihan:</strong> Dengan <em>V<sub>c</sub> = 45 cm³</em> dan <em>V<sub>IVC</sub> = 630 cm³</em>, hitung rasio efektif dan jelaskan mengapa hasil itu belum menentukan massa udara terperangkap.</p>
+  <h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan sudut IVC universal atau menyamakan siklus Miller dengan satu profil nok tertentu. Hasil kuantitatif memerlukan peta katup, geometri, kondisi saluran, dan pengukuran tekanan silinder.</p>
+  <h4>Keterkaitan</h4><p>Rasio efektif menjadi dasar pembahasan temperatur pada subbab B; kehilangan massa akibat pengaturan katup mengantar pada kebutuhan boost di subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut rasio efektif sebagai rasio ekspansi geometris, mengabaikan arah aliran balik pada LIVC, atau menganggap EIVC dan LIVC menghasilkan pengisian identik.</p>
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
+  <summary><h3>B. Reduksi rasio kompresi efektif terhadap temperatur akhir kompresi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menghubungkan rasio kompresi efektif dengan estimasi temperatur akhir kompresi serta menerangkan batas model ideal tersebut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Pada akhir subbab, pembaca sanggup membedakan diagnosis smoke opacity dari DPF regeneration dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai diagnosis smoke opacity dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; dimensi hitung terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagnosis smoke opacity dan DPF regeneration, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: detonasi berbeda dari penyalaan dini (pre-ignition). Unsur istilah yang menyusunnya (diagnosis smoke opacity; DPF regeneration) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk diagnosis smoke opacity dan DPF regeneration umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagnosis smoke opacity dan DPF regeneration.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagnosis smoke opacity dan DPF regeneration, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk diagnosis smoke opacity dan DPF regeneration yang memuat diagnosis smoke opacity: diketahui dan ditanyakan ditulis lebih dulu, pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% diterapkan pada diagnosis smoke opacity dan DPF regeneration baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagnosis smoke opacity diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagnosis smoke opacity dan DPF regeneration, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk diagnosis smoke opacity dan DPF regeneration dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar diagnosis smoke opacity dan DPF regeneration") dan subbab berikutnya ("Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar diagnosis smoke opacity dan DPF regeneration" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada diagnosis smoke opacity dan DPF regeneration ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membangun pemahaman kuantitatif tentang kecenderungan turunnya temperatur akhir kompresi ketika rasio efektif dikurangi, tanpa menganggap perhitungan ideal sebagai pengganti pengukuran mesin (Heywood, 2018; Stone, 2012).</p>
+  <h4>Poin bahasan</h4><ul><li>Untuk kompresi isentropik gas ideal, temperatur meningkat mengikuti rasio volume dan eksponen isentropik.</li><li>Penurunan <em>r<sub>eff</sub></em> dapat menurunkan temperatur sebelum injeksi, yang berpengaruh pada keterlambatan penyalaan dan kestabilan pembakaran diesel.</li><li>Nilai aktual dipengaruhi temperatur masuk, perpindahan panas ke dinding, komposisi gas, kebocoran, serta dinamika katup dan turbocharger.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p><em>T<sub>1</sub></em> dan <em>T<sub>2</sub></em> adalah temperatur absolut sebelum dan sesudah kompresi dalam kelvin; <em>r<sub>eff</sub></em> ialah rasio volume efektif; <em>γ = c<sub>p</sub>/c<sub>v</sub></em> ialah rasio kalor jenis. Temperatur harus dinyatakan dalam K untuk persamaan ini, bukan °C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk pendekatan isentropik, <em>T<sub>2</sub> = T<sub>1</sub> × r<sub>eff</sub><sup>γ−1</sup></em>. Tetapkan kondisi awal dan asumsi <em>γ</em>, hitung dua skenario rasio, lalu bandingkan hasil sebagai estimasi. Untuk tekanan ideal, hubungan serupa ialah <em>p<sub>2</sub>/p<sub>1</sub> = r<sub>eff</sub><sup>γ</sup></em>; hubungan itu juga tidak mencakup kerugian nyata.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Ambil <em>T<sub>1</sub> = 300 K</em>, <em>γ = 1,35</em>, dan <em>r<sub>eff</sub> = 14</em>. Maka <em>T<sub>2</sub> = 300 × 14<sup>0,35</sup> ≈ 755 K</em>. Pada <em>r<sub>eff</sub> = 16</em>, <em>T<sub>2</sub> = 300 × 16<sup>0,35</sup> ≈ 791 K</em>. <strong>Jawaban:</strong> estimasi rasio 14 memberi temperatur sekitar 36 K lebih rendah. <strong>Latihan:</strong> Hitung <em>T<sub>2</sub></em> untuk <em>T<sub>1</sub> = 310 K</em>, <em>r<sub>eff</sub> = 12</em>, dan <em>γ = 1,35</em>; nyatakan asumsi yang digunakan.</p>
+  <h4>Batas Cakupan</h4><p>Model tidak memprediksi keterlambatan penyalaan, tekanan puncak, atau temperatur lokal nyala secara langsung. Perhitungan desain perlu model termodinamika yang memperhitungkan perpindahan panas dan sifat gas berubah terhadap temperatur.</p>
+  <h4>Keterkaitan</h4><p>Temperatur kompresi yang lebih rendah dapat membantu mengendalikan kondisi pembakaran, tetapi kebutuhan massa udara dan tekanannya perlu dipertimbangkan melalui boost pada subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Jangan memasukkan °C ke persamaan temperatur absolut, memakai <em>r<sub>g</sub></em> ketika yang dibutuhkan <em>r<sub>eff</sub></em>, atau menyimpulkan nilai temperatur nyata hanya dari pendekatan isentropik.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
+  <summary><h3>C. Kombinasi boost tekanan tinggi turbocharger dengan siklus Miller</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menelaah peran turbocharger dalam mengimbangi berkurangnya pengisian akibat siklus Miller, beserta batas termal dan mekanisnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagnosis smoke opacity — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait diagnosis smoke opacity dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; kerangka kerja terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagnosis smoke opacity dan DPF regeneration dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — AFR stoikiometri bensin ±14,7:1. Istilah penyusunnya — diagnosis smoke opacity; DPF regeneration — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagnosis smoke opacity dan DPF regeneration bertumpu pada pakem kelompok ini: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagnosis smoke opacity dan DPF regeneration dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk diagnosis smoke opacity dan DPF regeneration diambil kasus yang memuat diagnosis smoke opacity, lalu diagnosis smoke opacity dan DPF regeneration dikerjakan mengikuti pakem BSFC mengukur konsumsi bahan bakar per satuan daya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagnosis smoke opacity dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagnosis smoke opacity dan DPF regeneration harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration") dan subbab berikutnya ("Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan model teoretis untuk diagnosis smoke opacity dan DPF regeneration dengan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa boost dapat memulihkan massa udara terperangkap ketika waktu katup menurunkan pengisian, dan mengapa peningkatan tekanan saja tidak menjamin efisiensi atau emisi yang lebih baik (Mollenhauer &amp; Tschöke, 2010; Robert Bosch GmbH, 2022).</p>
+  <h4>Poin bahasan</h4><ul><li>Tekanan masuk yang lebih tinggi dapat meningkatkan kerapatan muatan dan membantu mempertahankan massa udara pada langkah kerja.</li><li>Turbocharger harus dicocokkan dengan debit dan rasio tekanan pada peta kompresor; efisiensi kompresor serta temperatur keluaran membatasi keuntungan.</li><li>Tekanan silinder, temperatur komponen, kerja turbin, respons transien, dan kebutuhan pendinginan udara muatan membatasi boost yang layak.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p><em>p<sub>man</sub></em> adalah tekanan absolut manifold masuk, <em>p<sub>amb</sub></em> tekanan absolut lingkungan, dan rasio tekanan kompresor <em>π<sub>c</sub> = p<sub>keluar</sub>/p<sub>masuk</sub></em>. Nyatakan apakah tekanan berupa absolut atau ukur; jangan mencampur bar absolut dengan bar ukur. <em>η<sub>c</sub></em> menyatakan efisiensi kompresor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk perkiraan temperatur keluar kompresor ideal-gas, gunakan <em>T<sub>2s</sub> = T<sub>1</sub> × π<sub>c</sub><sup>(γ−1)/γ</sup></em>, lalu <em>η<sub>c</sub> = (T<sub>2s</sub>−T<sub>1</sub>)/(T<sub>2</sub>−T<sub>1</sub>)</em>. Suhu dalam K dan tekanan rasio tak berdimensi. Tentukan titik operasi dari peta kompresor, hitung kebutuhan pendinginan, kemudian evaluasi debit dan tekanan silinder pada kondisi mesin terkait.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Dengan tekanan masuk kompresor 1,00 bar absolut dan keluar 2,00 bar absolut, <em>π<sub>c</sub> = 2,00/1,00 = 2,00</em>. <strong>Jawaban:</strong> rasio tekanan kompresor ialah 2,00, tetapi temperatur keluar nyata belum dapat ditentukan tanpa <em>T<sub>1</sub></em> dan <em>η<sub>c</sub></em>. <strong>Latihan:</strong> Diberikan <em>T<sub>1</sub> = 300 K</em>, <em>π<sub>c</sub> = 2,0</em>, <em>γ = 1,4</em>, dan <em>η<sub>c</sub> = 0,75</em>; perkirakan temperatur keluar memakai hubungan di atas.</p>
+  <h4>Batas Cakupan</h4><p>Contoh tidak menentukan boost aman, ukuran turbocharger, atau daya mesin. Penentuan itu memerlukan peta kompresor dan turbin, batas putaran, pengukuran temperatur, serta validasi ketahanan.</p>
+  <h4>Keterkaitan</h4><p>Subbab A dan B menjelaskan penurunan massa serta temperatur efektif; subbab ini membahas kompensasi pengisian. Pengaruh gas resirkulasi terhadap oksigen dan NOx dibahas pada subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan tekanan boost dengan tekanan silinder, mengabaikan kenaikan temperatur kompresi, atau menganggap intercooler menghapus seluruh kerja kompresor.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
+  <summary><h3>D. Interaksi siklus Miller dan EGR dalam menekan NOx di beban menengah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas interaksi pengaturan katup dan resirkulasi gas buang untuk mengendalikan NOx, dengan perhatian pada oksigen, temperatur, dan kestabilan pembakaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Pada akhir subbab, pembaca sanggup membedakan diagnosis smoke opacity dari DPF regeneration dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang diagnosis smoke opacity dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagnosis smoke opacity dan DPF regeneration sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: detonasi berbeda dari penyalaan dini (pre-ignition). Pembaca dikenalkan pada kosakata pokoknya — diagnosis smoke opacity; DPF regeneration — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk diagnosis smoke opacity dan DPF regeneration, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagnosis smoke opacity dan DPF regeneration diringkas oleh pakem kelompok berikut: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagnosis smoke opacity dan DPF regeneration pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagnosis smoke opacity dari awal sampai akhir: rumusan soal, penerapan pakem AFR stoikiometri bensin ±14,7:1 pada diagnosis smoke opacity dan DPF regeneration, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagnosis smoke opacity yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagnosis smoke opacity dan DPF regeneration dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagnosis smoke opacity dan DPF regeneration sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menerangkan mekanisme umum penurunan NOx pada beban menengah melalui pengurangan temperatur puncak dan pengenceran muatan, sekaligus menunjukkan bahwa hasil bergantung pada kalibrasi dan kondisi operasi.</p>
+  <h4>Poin bahasan</h4><ul><li>EGR membawa gas buang ke saluran masuk; gas tersebut mengurangi konsentrasi oksigen dan menaikkan kapasitas panas campuran, sehingga dapat menekan temperatur pembakaran dan pembentukan NOx.</li><li>Siklus Miller mengubah massa serta temperatur muatan terperangkap. Boost dapat menjaga pengisian, tetapi interaksi tekanan, fraksi EGR, dan waktu injeksi menentukan hasil akhirnya.</li><li>EGR berlebihan dapat memperlambat pembakaran, meningkatkan jelaga atau CO, dan mengurangi kestabilan; batasnya perlu ditentukan melalui pengukuran emisi serta tekanan silinder.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p><em>NOx</em> adalah kelompok oksida nitrogen; <em>x<sub>EGR</sub></em> dapat menyatakan fraksi massa EGR dalam muatan masuk, dengan definisi pengukuran yang harus dinyatakan. Konsentrasi emisi dapat dilaporkan dalam ppm, tetapi perbandingan menuntut basis dan kondisi pengukuran yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika laju massa EGR dan udara segar diketahui pada basis yang sama, fraksi massa sederhana ialah <em>x<sub>EGR</sub> = ṁ<sub>EGR</sub>/(ṁ<sub>EGR</sub> + ṁ<sub>udara</sub>)</em>. Ukur tekanan, temperatur, oksigen, dan emisi pada titik operasi stabil. Bandingkan konfigurasi dasar, Miller, EGR, dan kombinasi keduanya pada beban serta putaran yang setara; jangan menganggap penurunan NOx sebagai akibat satu variabel tanpa pengujian terkontrol.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Jika <em>ṁ<sub>EGR</sub> = 0,010 kg/s</em> dan <em>ṁ<sub>udara</sub> = 0,090 kg/s</em>, maka <em>x<sub>EGR</sub> = 0,010/(0,010 + 0,090) = 0,10</em>. <strong>Jawaban:</strong> fraksi massa EGR sederhana ialah 10%. <strong>Latihan:</strong> Untuk <em>ṁ<sub>EGR</sub> = 0,015 kg/s</em> dan <em>ṁ<sub>udara</sub> = 0,085 kg/s</em>, hitung fraksi massa EGR dan sebutkan satu variabel yang perlu dikendalikan saat membandingkan NOx.</p>
+  <h4>Batas Cakupan</h4><p>Bagian ini tidak menetapkan peta EGR, sasaran ppm, atau strategi kendali universal. Hasil emisi dipengaruhi bahan bakar, sistem pascaperlakuan, temperatur, beban, dan prosedur pengukuran.</p>
+  <h4>Keterkaitan</h4><p>Boost pada subbab C dapat membantu mempertahankan udara saat EGR digunakan; batas pengisian dan penyalaan pada kondisi dingin menjadi fokus subbab E. Persyaratan urea untuk sistem SCR dirujuk terpisah (ISO 22241-1:2019).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap setiap kenaikan EGR selalu menurunkan emisi total, menyamakan fraksi massa dengan fraksi volume tanpa asumsi, atau mengabaikan kenaikan jelaga dan kehilangan torsi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
+  <summary><h3>E. Batas efisiensi volumetrik dan penyalaan dingin pada rasio efektif rendah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan kompromi antara rasio efektif rendah, pengisian silinder, dan kemampuan penyalaan diesel ketika mesin masih dingin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Pada akhir subbab, pembaca sanggup membedakan diagnosis smoke opacity dari DPF regeneration dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan diagnosis smoke opacity dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagnosis smoke opacity dan DPF regeneration sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: detonasi berbeda dari penyalaan dini (pre-ignition). Istilah penyusunnya — diagnosis smoke opacity; DPF regeneration — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagnosis smoke opacity dan DPF regeneration diringkas oleh pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagnosis smoke opacity dan DPF regeneration pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagnosis smoke opacity dari awal sampai akhir: rumusan soal, penerapan pakem BSFC mengukur konsumsi bahan bakar per satuan daya pada diagnosis smoke opacity dan DPF regeneration, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagnosis smoke opacity yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagnosis smoke opacity dan DPF regeneration dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk diagnosis smoke opacity dan DPF regeneration dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration") dan subbab berikutnya ("Sintesis sementara mengenai diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagnosis smoke opacity dan DPF regeneration sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada diagnosis smoke opacity dan DPF regeneration rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca mengenali batas operasi yang timbul saat penutupan katup menurunkan massa udara atau temperatur kompresi, serta memisahkan efisiensi volumetrik dari mutu penyalaan.</p>
+  <h4>Poin bahasan</h4><ul><li>Efisiensi volumetrik dipengaruhi tekanan dan temperatur masuk, waktu katup, aliran balik, putaran, serta rugi tekanan di saluran dan pendingin muatan.</li><li>Pada suhu lingkungan rendah, temperatur awal kompresi yang rendah dan rasio efektif yang kecil dapat memperpanjang keterlambatan penyalaan serta menyulitkan start.</li><li>Pemanas awal, strategi injeksi, boost, dan pengaturan katup dapat membantu, tetapi harus dinilai bersama emisi, konsumsi energi, dan batas komponen.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Efisiensi volumetrik <em>η<sub>v</sub></em> didefinisikan di sini sebagai rasio massa udara segar yang terperangkap terhadap massa acuan <em>ρ<sub>ref</sub>V<sub>d</sub></em> pada kondisi referensi yang dinyatakan. <em>ρ<sub>ref</sub></em> ialah kerapatan acuan, <em>V<sub>d</sub></em> volume langkah total, dan massa dinyatakan dalam kg. Definisi praktik dapat berbeda, khususnya bila EGR dihitung sebagai bagian muatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan <em>η<sub>v</sub> = m<sub>udara</sub>/(ρ<sub>ref</sub>V<sub>d</sub>)</em>, dengan satuan konsisten sehingga hasil tak berdimensi. Ukur massa udara atau laju alir dan nyatakan kondisi referensi. Untuk diagnosis start dingin, rekam temperatur udara, temperatur dinding, kecepatan engkol, tekanan silinder, dan waktu mulai pembakaran; satu angka <em>r<sub>eff</sub></em> saja tidak cukup untuk memprediksi penyalaan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Jika massa udara terperangkap <em>0,0018 kg</em>, <em>ρ<sub>ref</sub> = 1,20 kg/m³</em>, dan <em>V<sub>d</sub> = 0,0015 m³</em>, maka <em>η<sub>v</sub> = 0,0018/(1,20 × 0,0015) = 1,00</em>. <strong>Jawaban:</strong> efisiensi volumetrik menurut definisi tersebut ialah 100%. <strong>Latihan:</strong> Dengan massa udara <em>0,0020 kg</em> dan kondisi referensi yang sama, hitung <em>η<sub>v</sub></em> dan jelaskan mengapa angka itu tidak langsung menjamin start dingin.</p>
+  <h4>Batas Cakupan</h4><p>Tidak ada ambang <em>r<sub>eff</sub></em> atau <em>η<sub>v</sub></em> yang berlaku untuk semua mesin. Batas start bergantung pada desain ruang bakar, bahan bakar, kondisi baterai, sistem pemanas, dan strategi kendali.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini melengkapi pembahasan A–D dengan batas praktis pengisian dan penyalaan. Verifikasi emisi kendaraan serta prosedur sertifikasi merupakan ranah regulasi tersendiri (Regulation (EU) 2024/1257 (Euro 7, 2024)).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut <em>η<sub>v</sub></em> sebagai fraksi bahan bakar, mengabaikan kondisi acuan kerapatan, atau menyimpulkan kemampuan start hanya dari rasio kompresi geometris maupun efektif.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian model teoretis untuk diagnosis smoke opacity dan DPF regeneration. Pada akhir subbab, pembaca sanggup membedakan diagnosis smoke opacity dari DPF regeneration dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai diagnosis smoke opacity dalam model teoretis untuk diagnosis smoke opacity dan DPF regeneration</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dimensi hitung terkait: angka oktan mengukur ketahanan bahan bakar terhadap knocking</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagnosis smoke opacity dan DPF regeneration, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Unsur istilah yang menyusunnya (diagnosis smoke opacity; DPF regeneration) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk diagnosis smoke opacity dan DPF regeneration umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagnosis smoke opacity dan DPF regeneration.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagnosis smoke opacity dan DPF regeneration, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk diagnosis smoke opacity dan DPF regeneration yang memuat diagnosis smoke opacity: diketahui dan ditanyakan ditulis lebih dulu, pakem detonasi berbeda dari penyalaan dini (pre-ignition) diterapkan pada diagnosis smoke opacity dan DPF regeneration baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagnosis smoke opacity diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagnosis smoke opacity dan DPF regeneration, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk diagnosis smoke opacity dan DPF regeneration dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan diagnosis smoke opacity dan DPF regeneration" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk diagnosis smoke opacity dan DPF regeneration untuk dipakai pada bab berikutnya, "Bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui besaran penentu dan hubungan dasar DPF (diesel particulate filter) — filtrasi dan regenerasi; Bukti, data, dan contoh pendukung DPF (diesel particulate filter) — filtrasi dan regenerasi; Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi; Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 10: Katalis Oksidasi Diesel (DOC) dan Pemetaan Temperatur</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan fungsi DOC, reaksi oksidasi, pengaruh temperatur, dan keterkaitannya dengan regenerasi DPF. Pembahasan dibatasi pada prinsip, perhitungan dasar, dan indikator diagnostik; kalibrasi rinci kendaraan serta prosedur pengujian tersertifikasi dibahas di luar cakupan.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
+  <summary><h3>A. Reaksi oksidasi CO dan hidrokarbon tak terbakar di permukaan DOC</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan konversi CO dan hidrokarbon tak terbakar pada lapisan katalis DOC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Pada akhir subbab, pembaca sanggup membedakan DPF (diesel particulate filter) — filtrasi dari regenerasi dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok hubungan dasar DPF (diesel particulate filter) — filtrasi pada subbab ini</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; kerangka kerja terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah DPF (diesel particulate filter) — filtrasi dan regenerasi, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — DPF (diesel particulate filter) — filtrasi; regenerasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: detonasi berbeda dari penyalaan dini (pre-ignition). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada DPF (diesel particulate filter) — filtrasi dan regenerasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi yang memuat DPF (diesel particulate filter) — filtrasi: diketahui dan ditanyakan ditulis lebih dulu, pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking diterapkan pada DPF (diesel particulate filter) — filtrasi dan regenerasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada DPF (diesel particulate filter) — filtrasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada DPF (diesel particulate filter) — filtrasi dan regenerasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, DPF (diesel particulate filter) — filtrasi dan regenerasi meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem AFR stoikiometri bensin ±14,7:1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada DPF (diesel particulate filter) — filtrasi dan regenerasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (detonasi berbeda dari penyalaan dini (pre-ignition)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana kontak gas buang dengan permukaan aktif DOC mempercepat oksidasi CO dan hidrokarbon (HC), serta mengapa konversinya bergantung pada temperatur, komposisi gas, dan waktu tinggal.</p>
+  <h4>Poin bahasan</h4><ul><li>Reaksi utama: 2CO + O<sub>2</sub> → 2CO<sub>2</sub> dan C<sub>x</sub>H<sub>y</sub> + (x + y/4)O<sub>2</sub> → xCO<sub>2</sub> + (y/2)H<sub>2</sub>O.</li><li>Substrat berpori dan lapisan katalis menyediakan luas permukaan; katalis mempercepat reaksi tanpa menjadi pereaksi bersih.</li><li>Konversi dipengaruhi temperatur, kadar O<sub>2</sub>, komposisi HC, aliran, serta penuaan atau kontaminasi katalis. Light-off bukan ambang universal.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>DOC adalah diesel oxidation catalyst. x dan y menyatakan jumlah atom C dan H pada HC representatif. Efisiensi konversi komponen i dapat dinyatakan η<sub>i</sub> = (C<sub>i,in</sub> − C<sub>i,out</sub>)/C<sub>i,in</sub>, dengan konsentrasi masuk dan keluar memakai basis serta satuan yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan konsentrasi sebelum dan sesudah DOC pada kondisi aliran dan temperatur yang tercatat. Laporkan η sebagai pecahan atau persen; pastikan basis basah/kering dan koreksi pengenceran konsisten. Persamaan reaksi ideal tidak menentukan laju aktual tanpa data kinetika dan kondisi operasi (Heywood, 2018; Mollenhauer &amp; Tschöke, 2010).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika CO masuk 200 ppm dan keluar 50 ppm, η<sub>CO</sub> = (200 − 50)/200 = 0,75 = 75%. Latihan: jelaskan mengapa hasil uji konversi pada temperatur berbeda tidak dapat dibandingkan tanpa mencatat kondisi aliran dan basis pengukuran.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas formulasi logam mulia, desain sel substrat, atau model kinetika terperinci.</p>
+  <h4>Keterkaitan</h4><p>Oksidasi HC dan CO menghasilkan panas yang dapat memengaruhi temperatur sistem setelah DOC, termasuk DPF.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap katalis mengonsumsi O<sub>2</sub> secara permanen atau menyebut satu temperatur light-off berlaku untuk semua DOC.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
+  <summary><h3>B. Oksidasi NO menjadi NO2 sebagai oksidator regenerasi pasif DPF</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan pembentukan NO<sub>2</sub> di DOC dan perannya dalam oksidasi jelaga pada DPF.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai DPF (diesel particulate filter) — filtrasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung DPF (diesel particulate filter) — filtrasi pada subbab ini</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; kerangka kerja terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DPF (diesel particulate filter) — filtrasi dan regenerasi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (DPF (diesel particulate filter) — filtrasi; regenerasi) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DPF (diesel particulate filter) — filtrasi dan regenerasi diringkas oleh pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DPF (diesel particulate filter) — filtrasi dan regenerasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DPF (diesel particulate filter) — filtrasi dari awal sampai akhir: rumusan soal, penerapan pakem detonasi berbeda dari penyalaan dini (pre-ignition) pada DPF (diesel particulate filter) — filtrasi dan regenerasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DPF (diesel particulate filter) — filtrasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DPF (diesel particulate filter) — filtrasi dan regenerasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami jalur NO + 1/2O<sub>2</sub> → NO<sub>2</sub>, kondisi yang mendukungnya, dan batas kontribusi NO<sub>2</sub> terhadap regenerasi pasif filter partikulat diesel.</p>
+  <h4>Poin bahasan</h4><ul><li>DOC dapat mengoksidasi sebagian NO dalam gas buang, tetapi rasio NO<sub>2</sub>/NO<sub>x</sub> yang dihasilkan berubah menurut temperatur, komposisi, aliran, dan keadaan katalis.</li><li>NO<sub>2</sub> dapat bereaksi dengan karbon jelaga di DPF, secara sederhana C + 2NO<sub>2</sub> → CO<sub>2</sub> + 2NO.</li><li>Regenerasi pasif merupakan keseimbangan antara pembentukan dan penyingkiran jelaga; tidak menjamin pembersihan filter pada setiap siklus.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>NO<sub>x</sub> lazimnya mencakup NO dan NO<sub>2</sub>. Rasio NO<sub>2</sub>/NO<sub>x</sub> menyatakan bagian NO<sub>2</sub> pada basis molar yang konsisten. Δp adalah beda tekanan melintasi DPF; nilainya juga dipengaruhi aliran gas, temperatur, dan sifat jelaga atau abu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pengukuran NO dan NO<sub>2</sub> sebelum serta sesudah DOC untuk menghitung fraksi NO<sub>2</sub> = C<sub>NO2</sub>/(C<sub>NO</sub> + C<sub>NO2</sub>). Bandingkan hanya data dengan basis konsentrasi dan kondisi pengukuran yang sama. Reaksi jelaga di atas adalah skema stoikiometrik, bukan jaminan laju regenerasi tertentu (Bosch, 2022; Mollenhauer &amp; Tschöke, 2010).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika NO = 300 ppm dan NO<sub>2</sub> = 100 ppm, fraksi NO<sub>2</sub> = 100/(300 + 100) = 0,25 = 25%. Latihan: sebutkan dua alasan fraksi tersebut saja tidak cukup untuk memprediksi laju penurunan massa jelaga di DPF.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan kimia seluruh NO<sub>x</sub>, strategi SCR, atau pemodelan regenerasi DPF.</p>
+  <h4>Keterkaitan</h4><p>Temperatur DOC dan komposisi NO<sub>x</sub> menghubungkan subbab ini dengan pemetaan temperatur serta pengendalian DPF.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan kenaikan NO<sub>2</sub> dengan regenerasi pasti, tanpa mempertimbangkan temperatur, jelaga, aliran, dan kondisi filter.</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
+  <summary><h3>C. Temperatur light-off katalis dan strategi pemanasan dari mesin</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas light-off sebagai karakteristik konversi dan cara mesin menaikkan temperatur sistem purnaperlakuan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Pada akhir subbab, pembaca sanggup membedakan DPF (diesel particulate filter) — filtrasi dari regenerasi dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok kegagalan model DPF (diesel particulate filter) — filtrasi pada subbab ini</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; dimensi hitung terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DPF (diesel particulate filter) — filtrasi dan regenerasi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — DPF (diesel particulate filter) — filtrasi; regenerasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DPF (diesel particulate filter) — filtrasi dan regenerasi diringkas oleh pakem kelompok berikut: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DPF (diesel particulate filter) — filtrasi dan regenerasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DPF (diesel particulate filter) — filtrasi dari awal sampai akhir: rumusan soal, penerapan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah pada DPF (diesel particulate filter) — filtrasi dan regenerasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DPF (diesel particulate filter) — filtrasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DPF (diesel particulate filter) — filtrasi dan regenerasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan temperatur light-off dari batas operasi tetap dan menilai secara konseptual bagaimana kondisi mesin memengaruhi pemanasan DOC setelah start dingin.</p>
+  <h4>Poin bahasan</h4><ul><li>Light-off lazim ditentukan sebagai temperatur saat konversi komponen mencapai kriteria tertentu, misalnya 50%; nilainya bergantung pada gas uji, laju alir, komponen, dan kondisi katalis.</li><li>Energi gas buang dipengaruhi beban, putaran, waktu sejak start, dan kehilangan panas pada saluran.</li><li>Strategi pemanasan dapat mengubah kalibrasi pembakaran atau waktu injeksi, tetapi harus menyeimbangkan emisi, konsumsi, kemampuan kendali, dan batas temperatur komponen.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>T<sub>DOC,in</sub> dan T<sub>DOC,out</sub> adalah temperatur gas pada sisi masuk dan keluar DOC. T<sub>50</sub> adalah temperatur saat konversi mencapai 50% pada prosedur uji tertentu, bukan angka universal untuk semua katalis atau kendaraan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat temperatur terhadap waktu bersama putaran, beban, dan konsentrasi gas. Untuk kenaikan temperatur, ΔT = T<sub>2</sub> − T<sub>1</sub>; laju rata-rata pemanasan = ΔT/Δt, dalam °C/s bila waktu dalam sekon. Jangan menganggap temperatur sensor sebagai temperatur seragam seluruh substrat (Heywood, 2018; Bosch, 2022).</p>
+  <h4>Contoh &amp; latihan</h4><p>Temperatur naik dari 120 °C menjadi 240 °C dalam 60 s. Laju rata-rata = (240 − 120)/60 = 2 °C/s. Latihan: jelaskan mengapa laju ini tidak membuktikan bahwa seluruh DOC telah mencapai T<sub>50</sub>.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memberikan peta kalibrasi, batas temperatur spesifik kendaraan, atau prosedur homologasi emisi.</p>
+  <h4>Keterkaitan</h4><p>Pemanasan DOC mendukung oksidasi CO, HC, dan NO, sekaligus memengaruhi kondisi termal DPF.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap T<sub>50</sub> sebagai sakelar aktif/mati dan mengabaikan gradien temperatur serta lokasi sensor.</p>
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
+  <summary><h3>D. Pembangkitan kalor eksotermik selama injeksi bahan bakar lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menelusuri bagaimana bahan bakar lanjutan dapat menghasilkan pelepasan kalor di DOC untuk membantu pengelolaan temperatur DPF.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Pada akhir subbab, pembaca sanggup membedakan DPF (diesel particulate filter) — filtrasi dari regenerasi dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; dimensi hitung terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DPF (diesel particulate filter) — filtrasi dan regenerasi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — DPF (diesel particulate filter) — filtrasi; regenerasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DPF (diesel particulate filter) — filtrasi dan regenerasi diringkas oleh pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DPF (diesel particulate filter) — filtrasi dan regenerasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DPF (diesel particulate filter) — filtrasi dari awal sampai akhir: rumusan soal, penerapan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah pada DPF (diesel particulate filter) — filtrasi dan regenerasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DPF (diesel particulate filter) — filtrasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DPF (diesel particulate filter) — filtrasi dan regenerasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada DPF (diesel particulate filter) — filtrasi dan regenerasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem AFR stoikiometri bensin ±14,7:1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan rantai sebab-akibat dari injeksi lanjutan, keberadaan HC di gas buang, oksidasi pada DOC, hingga kenaikan temperatur, beserta batas efisiensi proses tersebut.</p>
+  <h4>Poin bahasan</h4><ul><li>Bahan bakar yang diinjeksikan terlambat dapat meningkatkan HC pada gas buang, tetapi jumlah yang mencapai DOC bergantung pada strategi mesin dan keadaan pembakaran.</li><li>Oksidasi HC bersifat eksotermik; kenaikan temperatur nyata dipengaruhi laju aliran, kapasitas panas gas, kehilangan panas, dan derajat konversi.</li><li>Kalibrasi harus memantau batas termal, pengenceran oli, konsumsi bahan bakar, emisi, dan respons sensor; injeksi lanjutan bukan sumber panas tanpa konsekuensi.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Q adalah energi panas dalam joule, m massa dalam kilogram, c<sub>p</sub> kapasitas panas spesifik dalam J/(kg·K), dan ΔT perubahan temperatur. η<sub>ox</sub> adalah fraksi energi kimia bahan bakar yang dilepas melalui oksidasi pada DOC dalam pendekatan perhitungan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk estimasi sederhana tanpa kehilangan panas, Q = m c<sub>p</sub> ΔT. Energi kimia bahan bakar yang teroksidasi dapat diperkirakan Q<sub>kimia</sub> = m<sub>f</sub> LHV η<sub>ox</sub>, dengan LHV dalam J/kg. Kedua pendekatan tidak boleh disamakan tanpa asumsi dan neraca energi; kondisi nyata memerlukan data aliran serta kehilangan panas (Stone, 2012; Bosch, 2022).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika 0,010 kg gas memiliki c<sub>p</sub> = 1.100 J/(kg·K) dan dipanaskan 100 K, Q = 0,010 × 1.100 × 100 = 1.100 J. Latihan: sebutkan data tambahan yang diperlukan untuk memperkirakan ΔT gas dari massa bahan bakar lanjutan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci peta injeksi, perangkat lunak kendali, atau nilai kalibrasi kendaraan tertentu.</p>
+  <h4>Keterkaitan</h4><p>Pemanasan akibat oksidasi di DOC berkaitan dengan temperatur masuk DPF dan strategi regenerasinya.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan seluruh energi bahan bakar yang diinjeksikan dengan panas yang diterima gas atau substrat DOC.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
+  <summary><h3>E. Degradasi termal, keracunan sulfur, dan indikator penurunan efisiensi DOC</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum mekanisme penurunan kinerja DOC dan cara membaca indikatornya tanpa menyimpulkan kerusakan dari satu gejala saja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai DPF (diesel particulate filter) — filtrasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; kerangka kerja terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: DPF (diesel particulate filter) — filtrasi dan regenerasi dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — DPF (diesel particulate filter) — filtrasi; regenerasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada DPF (diesel particulate filter) — filtrasi dan regenerasi bertumpu pada pakem kelompok ini: BSFC mengukur konsumsi bahan bakar per satuan daya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal DPF (diesel particulate filter) — filtrasi dan regenerasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi diambil kasus yang memuat DPF (diesel particulate filter) — filtrasi, lalu DPF (diesel particulate filter) — filtrasi dan regenerasi dikerjakan mengikuti pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data DPF (diesel particulate filter) — filtrasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga DPF (diesel particulate filter) — filtrasi dan regenerasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi untuk dipakai pada bab berikutnya, "Studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi dengan pakem AFR stoikiometri bensin ±14,7:1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali pengaruh paparan temperatur berlebih, senyawa sulfur, dan penuaan terhadap aktivitas katalis, lalu menyusun pendekatan diagnosis berbasis beberapa pengukuran yang sebanding.</p>
+  <h4>Poin bahasan</h4><ul><li>Degradasi termal dapat mengubah luas permukaan atau struktur lapisan aktif; dampaknya bergantung pada intensitas dan lama paparan.</li><li>Senyawa sulfur dapat membentuk spesies yang menghambat situs katalitik; tingkat dampak dan pemulihannya bergantung pada kondisi sistem.</li><li>Indikator meliputi penurunan konversi CO, HC atau NO, perubahan respons temperatur, serta gejala sistem terkait. Sensor, kebocoran, dan perubahan aliran juga dapat meniru penurunan kinerja.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Deaktivasi adalah penurunan aktivitas katalitik dari kondisi rujukan. S dalam bahan bakar atau gas buang dapat berkontribusi pada kontaminasi; ppm menyatakan bagian per sejuta, tetapi basis massa atau volume harus disebutkan. Δp lebih langsung mengindikasikan hambatan aliran sistem daripada aktivitas kimia DOC.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan η<sub>i</sub> = (C<sub>i,in</sub> − C<sub>i,out</sub>)/C<sub>i,in</sub> terhadap data rujukan pada temperatur, aliran, dan basis pengukuran serupa. Periksa kewajaran sensor, kebocoran, dan kondisi mesin sebelum mengaitkan perubahan dengan DOC. Catat riwayat temperatur serta bahan bakar; spesifikasi bahan bakar dan emisi mengikuti dokumen yang berlaku, bukan inferensi dari satu uji (ISO 22241-1:2019; ISO 22241-3:2017; Regulation (EU) 2024/1257 (Euro 7, 2024)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Efisiensi awal 80% dan hasil uji sebanding 60%; penurunan adalah 80 − 60 = 20 poin persentase, bukan otomatis bukti tunggal keracunan sulfur. Latihan: susun dua pemeriksaan pendahuluan sebelum menyimpulkan DOC terdeaktivasi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan ambang diagnosis universal, prosedur pemulihan sulfur, atau keputusan penggantian komponen.</p>
+  <h4>Keterkaitan</h4><p>Penurunan oksidasi NO dan HC dapat mengubah regenerasi pasif serta keseimbangan temperatur DPF.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap Δp DPF sebagai ukuran langsung efisiensi kimia DOC atau mengaitkan kegagalan pada sulfur tanpa pemeriksaan pembanding.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui pengertian diagnosis smoke opacity dan DPF regeneration dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung diagnosis smoke opacity dan DPF regeneration; Penerapan diagnosis smoke opacity dan DPF regeneration pada kasus nyata; Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 11: Struktur Monolit dan Mekanisme Filtrasi DPF</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas struktur monolit filter partikulat diesel (DPF), mekanisme penangkapan partikel, aliran dan temperatur, pemilihan volume, serta fungsi washcoat katalitik. Pembahasan dibatasi pada prinsip desain dan analisis dasar; strategi regenerasi, kendali mesin, dan prosedur homologasi dibahas di bab lain.</p>
 
   <details>
-  <summary><h3>A. Pengertian diagnosis smoke opacity dan DPF regeneration dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Geometri wall-flow honeycomb dari SiC dan cordierite</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan geometri kanal berselang-seling dan perbedaan praktis substrat SiC serta cordierite.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan diagnosis smoke opacity dari DPF regeneration dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian diagnosis smoke opacity dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: detonasi berbeda dari penyalaan dini (pre-ignition); kerangka kerja terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagnosis smoke opacity dan DPF regeneration dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — AFR stoikiometri bensin ±14,7:1. Pembaca dikenalkan pada kosakata pokoknya — diagnosis smoke opacity; DPF regeneration — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagnosis smoke opacity dan DPF regeneration bertumpu pada pakem kelompok ini: BSFC mengukur konsumsi bahan bakar per satuan daya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagnosis smoke opacity dan DPF regeneration dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata diambil kasus yang memuat diagnosis smoke opacity, lalu diagnosis smoke opacity dan DPF regeneration dikerjakan mengikuti pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagnosis smoke opacity dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagnosis smoke opacity dan DPF regeneration harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagnosis smoke opacity dan DPF regeneration meletakkan bekal bagi seluruh rangkaian studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata dengan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana dinding berpori monolit wall-flow memaksa gas melewati media filter, serta menghubungkan dimensi kanal dan porositas dengan luas filtrasi, volume terbuka, dan hambatan aliran.</p>
+  <h4>Poin bahasan</h4><ul><li>Kanal honeycomb sejajar sumbu monolit; ujung kanal masuk dan keluar ditutup bergantian sehingga gas berpindah melintasi dinding berpori.</li><li>Parameter geometri meliputi kerapatan kanal, ketebalan dinding, ukuran kanal, panjang monolit, porositas, dan permeabilitas. Kerapatan kanal yang lebih tinggi dapat menambah luas dinding per volume, tetapi juga memengaruhi fraksi area terbuka dan penurunan tekanan.</li><li>Cordierite umumnya dipilih karena massa termal dan koefisien muai termalnya rendah; SiC memiliki konduktivitas termal lebih tinggi dan sering dibuat sebagai segmen yang disatukan. Pemilihan tetap bergantung pada desain, beban termal, biaya, dan ketahanan kejut termal (Mollenhauer &amp; Tschöke (2010); Bosch (2022)).</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Volume monolit V<sub>DPF</sub> dalam m³; luas frontal A<sub>f</sub> dalam m²; panjang L dalam m; ketebalan dinding t<sub>w</sub> dalam m; porositas ε tanpa satuan; dan permeabilitas k dalam m². Densitas sel biasanya dinyatakan sebagai jumlah kanal per satuan luas frontal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk monolit silindris, V<sub>DPF</sub> = πD²L/4. Hitung A<sub>f</sub> dari diameter luar, kemudian tentukan fraksi area kanal terbuka dari geometri kanal dan dinding; jangan menyamakannya dengan porositas dinding. Bandingkan rancangan pada laju alir dan kondisi gas yang sama, karena perubahan dimensi kanal, t<sub>w</sub>, dan sifat media mengubah kecepatan serta rugi tekanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: monolit berdiameter 0,20 m dan panjang 0,25 m memiliki V<sub>DPF</sub> = π(0,20 m)²(0,25 m)/4 = 0,00785 m³ = 7,85 L. Jawaban numerik tersebut adalah volume geometris, bukan volume pori. Latihan: jelaskan mengapa porositas dinding tidak sama dengan fraksi area kanal terbuka.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci proses ekstrusi, penyegelan, toleransi manufaktur, atau pengujian material; data aktual harus diperoleh dari spesifikasi pemasok.</p>
+  <h4>Keterkaitan</h4><p>Geometri menentukan luas dinding untuk filtrasi pada subbab B dan memengaruhi aliran serta temperatur pada subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua kanal terbuka di kedua ujung, menyamakan porositas dinding dengan area terbuka frontal, atau menyimpulkan bahwa satu material selalu unggul tanpa menilai kondisi operasi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
+  <summary><h3>B. Mekanisme filtrasi dalam (depth filtration) dan kue jelaga (cake filtration)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan perubahan lokasi penangkapan jelaga dari pori dinding menuju lapisan kue pada permukaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagnosis smoke opacity dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung diagnosis smoke opacity pada subbab ini</li>
-    <li>Kerangka: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagnosis smoke opacity dan DPF regeneration, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Istilah penyusunnya — diagnosis smoke opacity; DPF regeneration — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagnosis smoke opacity dan DPF regeneration.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagnosis smoke opacity dan DPF regeneration, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata yang memuat diagnosis smoke opacity: diketahui dan ditanyakan ditulis lebih dulu, pakem AFR stoikiometri bensin ±14,7:1 diterapkan pada diagnosis smoke opacity dan DPF regeneration baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagnosis smoke opacity diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagnosis smoke opacity dan DPF regeneration, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Ruang subbab sebelumnya ("Pengertian diagnosis smoke opacity dan DPF regeneration dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan diagnosis smoke opacity dan DPF regeneration pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian diagnosis smoke opacity dan DPF regeneration dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan diagnosis smoke opacity dan DPF regeneration pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem detonasi berbeda dari penyalaan dini (pre-ignition) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan filtrasi awal di dalam dinding berpori dari filtrasi setelah jelaga membentuk lapisan, serta menjelaskan konsekuensinya terhadap efisiensi dan penurunan tekanan.</p>
+  <h4>Poin bahasan</h4><ul><li>Pada tahap awal, partikel yang terbawa aliran dapat tertangkap melalui intersepsi, difusi, dan mekanisme deposisi lain di dekat permukaan maupun di dalam pori. Distribusinya dipengaruhi ukuran partikel, struktur pori, dan kondisi aliran.</li><li>Akumulasi jelaga membentuk cake pada sisi masuk dinding. Cake menjadi media filtrasi tambahan dan dapat meningkatkan efisiensi tangkap, sekaligus menambah hambatan aliran.</li><li>Abu pelumas yang tidak terbakar dapat tertahan dalam filter dan berbeda dari jelaga yang dapat dioksidasi saat regenerasi. Penumpukan abu mengurangi kapasitas efektif dan tidak dihilangkan hanya dengan regenerasi jelaga (Heywood (2018); Mollenhauer &amp; Tschöke (2010)).</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Filtrasi dalam berarti partikel tertangkap di struktur pori dinding; filtrasi cake berarti partikel tertahan pada lapisan jelaga yang terakumulasi. Δp adalah beda tekanan dalam Pa; m<sub>s</sub> adalah massa jelaga dalam kg; η<sub>f</sub> adalah efisiensi filtrasi tanpa satuan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Efisiensi tangkap berbasis konsentrasi jumlah atau massa dapat ditulis η<sub>f</sub> = 1 − C<sub>out</sub>/C<sub>in</sub>, dengan besaran konsentrasi yang sama pada sisi masuk dan keluar. Evaluasi Δp terhadap laju alir, temperatur, serta beban jelaga; perbandingan hanya sah bila kondisi pengukuran sebanding. Tidak ada satu hubungan universal Δp terhadap massa jelaga untuk semua geometri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila konsentrasi PM masuk 100 mg/m³ dan keluar 2 mg/m³, η<sub>f</sub> = 1 − 2/100 = 0,98 atau 98%. Latihan: sebutkan satu alasan mengapa Δp tidak dapat dipakai sendirian untuk menghitung massa jelaga secara universal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kinetika oksidasi jelaga, pemodelan distribusi pori, atau prosedur regenerasi secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Perubahan mekanisme filtrasi menjadi dasar penafsiran efisiensi di subbab C dan perubahan rugi tekanan saat pemilihan ukuran pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap cake selalu merugikan, menyamakan abu dengan jelaga, atau membandingkan efisiensi dari pengukuran dengan basis konsentrasi dan kondisi aliran yang berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>C. Penerapan diagnosis smoke opacity dan DPF regeneration pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Karakteristik efisiensi tangkap partikel PM dan PN di atas 99%</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan efisiensi tangkap berbasis massa PM dan jumlah PN serta menetapkan syarat interpretasi angka efisiensi tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan diagnosis smoke opacity dari DPF regeneration dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan diagnosis smoke opacity dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata</li>
-    <li>Pokok DPF regeneration pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: detonasi berbeda dari penyalaan dini (pre-ignition); kerangka kerja terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagnosis smoke opacity dan DPF regeneration dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — AFR stoikiometri bensin ±14,7:1. Istilah penyusunnya — diagnosis smoke opacity; DPF regeneration — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagnosis smoke opacity dan DPF regeneration bertumpu pada pakem kelompok ini: BSFC mengukur konsumsi bahan bakar per satuan daya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagnosis smoke opacity dan DPF regeneration dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata diambil kasus yang memuat diagnosis smoke opacity, lalu diagnosis smoke opacity dan DPF regeneration dikerjakan mengikuti pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagnosis smoke opacity dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagnosis smoke opacity dan DPF regeneration harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung diagnosis smoke opacity dan DPF regeneration") dan subbab berikutnya ("Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung diagnosis smoke opacity dan DPF regeneration" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata dengan pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada diagnosis smoke opacity dan DPF regeneration, kekeliruan khas pembaca adalah tertukar antara diagnosis smoke opacity dan DPF regeneration, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan pengukuran efisiensi filtrasi dan makna klaim di atas 99% tanpa menganggap angka tersebut berlaku untuk setiap ukuran partikel, kondisi operasi, atau keadaan filter.</p>
+  <h4>Poin bahasan</h4><ul><li>PM menyatakan massa partikulat, sedangkan PN menyatakan jumlah partikel dalam rentang ukuran dan kondisi pengukuran yang ditentukan. Efisiensi berbasis massa tidak otomatis sama dengan efisiensi berbasis jumlah.</li><li>DPF yang berfungsi baik dapat mencapai efisiensi tinggi; nilai aktual dipengaruhi kondisi awal filter, beban jelaga, ukuran partikel, laju alir, kebocoran, dan protokol pengukuran. Klaim “di atas 99%” harus disertai basis dan kondisi uji.</li><li>Nilai konsentrasi dekat batas deteksi alat dapat membuat rasio keluar/masuk sensitif terhadap ketidakpastian. Laporkan metode, rentang ukuran PN bila relevan, kondisi operasi, dan ketidakpastian (Bosch (2022); Regulation (EU) 2024/1257 (Euro 7, 2024)).</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>C<sub>in</sub> dan C<sub>out</sub> adalah konsentrasi masuk dan keluar dengan basis yang sama. η<sub>PM</sub> berbasis konsentrasi massa, sedangkan η<sub>PN</sub> berbasis konsentrasi jumlah; keduanya dinyatakan sebagai fraksi atau persen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk basis yang dipilih, η = 100 × (1 − C<sub>out</sub>/C<sub>in</sub>)%. Gunakan sampel masuk dan keluar yang representatif, koreksi pengenceran bila protokol mengharuskannya, dan catat kondisi aliran serta temperatur. Nilai efisiensi tidak menggantikan pengukuran emisi atau pembuktian kepatuhan terhadap prosedur regulasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: konsentrasi jumlah masuk 2,0 × 10<sup>7</sup> partikel/cm³ dan keluar 1,0 × 10<sup>5</sup> partikel/cm³ menghasilkan η<sub>PN</sub> = 100 × (1 − 0,005)% = 99,5%. Latihan: jelaskan mengapa nilai η<sub>PM</sub> tidak dapat langsung dipakai sebagai η<sub>PN</sub>.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan batas regulasi, metode sampling, atau kriteria sertifikasi; semuanya harus dirujuk pada prosedur dan aturan yang berlaku.</p>
+  <h4>Keterkaitan</h4><p>Efisiensi merupakan hasil gabungan geometri pada subbab A dan mekanisme filtrasi pada subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Mengutip “lebih dari 99%” tanpa menyebut PM atau PN, mengabaikan rentang ukuran, atau menganggap hasil satu titik operasi berlaku untuk seluruh siklus mesin.</p>
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
+  <summary><h3>D. Distribusi aliran dan profil temperatur radial di dalam kanal DPF</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas ketidakseragaman aliran dan temperatur yang dapat memengaruhi filtrasi serta beban termal monolit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagnosis smoke opacity — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai diagnosis smoke opacity dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: detonasi berbeda dari penyalaan dini (pre-ignition); kerangka kerja terkait: angka oktan mengukur ketahanan bahan bakar terhadap knocking</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagnosis smoke opacity dan DPF regeneration sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: AFR stoikiometri bensin ±14,7:1. Unsur istilah yang menyusunnya (diagnosis smoke opacity; DPF regeneration) diurai lebih dulu, sebab kekeliruan pada studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagnosis smoke opacity dan DPF regeneration diringkas oleh pakem kelompok berikut: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagnosis smoke opacity dan DPF regeneration pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagnosis smoke opacity dari awal sampai akhir: rumusan soal, penerapan pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12 pada diagnosis smoke opacity dan DPF regeneration, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagnosis smoke opacity yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagnosis smoke opacity dan DPF regeneration dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan diagnosis smoke opacity dan DPF regeneration pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan diagnosis smoke opacity dan DPF regeneration pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagnosis smoke opacity dan DPF regeneration sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada diagnosis smoke opacity dan DPF regeneration rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan hubungan antara kondisi masuk, distribusi laju alir di kanal, perpindahan panas, dan perbedaan temperatur radial di dalam DPF.</p>
+  <h4>Poin bahasan</h4><ul><li>Distribusi aliran dapat menjadi tidak seragam akibat bentuk pipa, sudut masuk, diffuser, geometri canning, atau hambatan lokal. Kanal yang menerima aliran lebih tinggi dapat mengalami kondisi filtrasi dan temperatur berbeda dari kanal lain.</li><li>Temperatur gas dan substrat tidak selalu sama. Perpindahan panas melalui gas, dinding kanal, monolit, dan selubung bergantung pada laju alir, sifat material, kondisi batas, serta reaksi eksotermik bila terjadi.</li><li>Gradien radial dapat menimbulkan ekspansi termal tidak seragam dan tegangan pada substrat. Pengukuran dan model harus membedakan temperatur gas dari temperatur padatan (Stone (2012); Mollenhauer &amp; Tschöke (2010)).</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>ṁ adalah laju alir massa dalam kg/s; T adalah temperatur dalam °C atau K dengan skala dinyatakan jelas; ΔT<sub>r</sub> adalah beda temperatur radial dalam K atau °C untuk beda temperatur; ρ adalah densitas gas dalam kg/m³.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kecepatan rata-rata pada area aliran A dapat diperkirakan dari u = ṁ/(ρA). Untuk perpindahan panas sensibel gas, laju energi dapat dinyatakan Q̇ = ṁc<sub>p</sub>ΔT, dengan c<sub>p</sub> dalam J/(kg·K). Gunakan geometri aktual dan kondisi batas untuk menghitung profil; persamaan rata-rata tidak memprediksi profil radial secara tersendiri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika ṁ = 0,10 kg/s, ρ = 0,50 kg/m³, dan A = 0,020 m², maka u = 0,10/(0,50 × 0,020) = 10 m/s. Latihan: sebutkan dua penyebab distribusi aliran tidak seragam di muka monolit.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyajikan simulasi CFD, batas temperatur material, atau prosedur penempatan sensor; nilai desain wajib diverifikasi dengan data produk.</p>
+  <h4>Keterkaitan</h4><p>Distribusi aliran dan temperatur memengaruhi interpretasi efisiensi subbab C serta kapasitas dan ketahanan termal pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan seragam di semua kanal, menyamakan temperatur gas dengan temperatur substrat, atau menggunakan luas total monolit sebagai area aliran terbuka tanpa koreksi geometri.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
+  <summary><h3>E. Pemilihan kapasitas volume DPF relatif terhadap kapasitas mesin</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memberi kerangka awal untuk mencocokkan volume filter dengan aliran dan kebutuhan mesin tanpa menetapkan rasio universal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagnosis smoke opacity — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait diagnosis smoke opacity dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; dimensi hitung terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagnosis smoke opacity dan DPF regeneration dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — BSFC mengukur konsumsi bahan bakar per satuan daya. Unsur istilah yang menyusunnya (diagnosis smoke opacity; DPF regeneration) diurai lebih dulu, sebab kekeliruan pada studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagnosis smoke opacity dan DPF regeneration bertumpu pada pakem kelompok ini: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagnosis smoke opacity dan DPF regeneration dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata diambil kasus yang memuat diagnosis smoke opacity, lalu diagnosis smoke opacity dan DPF regeneration dikerjakan mengikuti pakem detonasi berbeda dari penyalaan dini (pre-ignition) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagnosis smoke opacity dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagnosis smoke opacity dan DPF regeneration harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration") dan subbab berikutnya ("Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai diagnosis smoke opacity dan DPF regeneration" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata dengan pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan volume DPF dengan laju alir gas buang, kapasitas mesin, penurunan tekanan, penyimpanan jelaga, dan batas kemasan untuk penyaringan pilihan desain awal.</p>
+  <h4>Poin bahasan</h4><ul><li>Kapasitas mesin dalam liter bukan satu-satunya dasar ukuran. Laju alir massa maksimum, temperatur gas, strategi operasi, target emisi, ruang kemasan, dan batas Δp harus dipertimbangkan.</li><li>Kecepatan ruang dapat dipakai sebagai parameter pembanding awal, tetapi bukan bukti tunggal kecukupan filter. Perbandingan harus menggunakan kondisi operasi yang relevan dan definisi volume yang konsisten.</li><li>Ukuran terlalu kecil dapat meningkatkan kecepatan dan Δp serta mempercepat pembebanan jelaga; ukuran lebih besar dapat menambah massa, biaya, dan kebutuhan ruang. Validasi mencakup peta operasi, beban jelaga dan abu, serta ketahanan termal (Bosch (2005); Bosch (2022)).</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>V<sub>DPF</sub> adalah volume geometris substrat dalam m³ atau L; Q̇<sub>g</sub> adalah laju alir volumetrik gas pada kondisi aktual dalam m³/s; SV adalah space velocity dalam s⁻¹ bila didefinisikan sebagai Q̇<sub>g</sub>/V<sub>DPF</sub>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung SV = Q̇<sub>g</sub>/V<sub>DPF</sub> dengan Q̇<sub>g</sub> dan volume pada satuan konsisten. Tentukan titik operasi representatif, hitung atau ukur Δp pada kondisi bersih dan berbeban, lalu evaluasi batas termal, kapasitas jelaga, dan ruang pemasangan. Jangan menganggap satu SV target berlaku untuk semua mesin atau substrat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Q̇<sub>g</sub> = 0,20 m³/s dan V<sub>DPF</sub> = 0,010 m³ menghasilkan SV = 0,20/0,010 = 20 s⁻¹. Latihan: sebutkan tiga parameter selain kapasitas mesin yang diperlukan sebelum memilih ukuran DPF.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memberikan rasio volume terhadap kapasitas mesin sebagai aturan tetap atau menggantikan pengujian prototipe dan validasi siklus kerja.</p>
+  <h4>Keterkaitan</h4><p>Pemilihan volume memakai geometri subbab A dan harus mempertimbangkan penurunan tekanan dari subbab B serta distribusi aliran pada subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur Q̇<sub>g</sub> pada kondisi standar tetapi membandingkannya dengan kondisi aktual tanpa konversi, atau memilih volume hanya dari angka kapasitas mesin.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
+  <summary><h3>F. Peran lapisan washcoat katalitik pada CSF (catalyzed soot filter)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan fungsi washcoat katalitik pada filter dan kompromi desainnya terhadap aliran serta interaksi dengan jelaga.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagnosis smoke opacity tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang diagnosis smoke opacity dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; kerangka kerja terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagnosis smoke opacity dan DPF regeneration dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — angka oktan mengukur ketahanan bahan bakar terhadap knocking. Pembaca dikenalkan pada kosakata pokoknya — diagnosis smoke opacity; DPF regeneration — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagnosis smoke opacity dan DPF regeneration bertumpu pada pakem kelompok ini: AFR stoikiometri bensin ±14,7:1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagnosis smoke opacity dan DPF regeneration dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata diambil kasus yang memuat diagnosis smoke opacity, lalu diagnosis smoke opacity dan DPF regeneration dikerjakan mengikuti pakem detonasi berbeda dari penyalaan dini (pre-ignition) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagnosis smoke opacity dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagnosis smoke opacity dan DPF regeneration harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration") dan subbab berikutnya ("Sintesis sementara mengenai diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait diagnosis smoke opacity dan DPF regeneration" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai diagnosis smoke opacity dan DPF regeneration", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata dengan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bahwa washcoat pada CSF membawa fase katalitik pada permukaan filter, dapat memengaruhi oksidasi jelaga dan spesies gas, serta harus dipertimbangkan bersama hambatan aliran dan sifat substrat.</p>
+  <h4>Poin bahasan</h4><ul><li>Washcoat adalah lapisan material berluas permukaan tinggi yang mendukung komponen katalitik. Komposisi dan pemuatannya ditentukan oleh desain sistem; tidak setiap DPF berlapis memiliki formulasi atau aktivitas yang sama.</li><li>Katalis dapat membantu reaksi oksidasi pada kondisi yang sesuai, termasuk melalui interaksi dengan oksidan yang tersedia. Kinerja bergantung pada temperatur, komposisi gas, kondisi katalis, dan kontak jelaga-katalis.</li><li>Lapisan menambah material pada dinding dan dapat mengubah porositas efektif, permeabilitas, Δp, distribusi temperatur, serta ketahanan terhadap penuaan. Dampaknya perlu diuji pada substrat dan kondisi operasi yang dituju (Heywood (2018); Bosch (2022)).</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>CSF adalah catalyzed soot filter, yaitu filter partikulat dengan fungsi katalitik. Washcoat merupakan lapisan pembawa katalis; aktivitas katalitik tidak dinyatakan hanya oleh massa lapisan. Δp adalah beda tekanan, sedangkan temperatur reaksi dinyatakan dalam °C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan substrat berlapis dan tanpa lapisan pada laju alir, temperatur, serta kondisi pembebanan yang sama. Ukur Δp dan evaluasi konversi atau laju reaksi dengan metode uji yang ditetapkan. Jangan menyimpulkan temperatur penyalaan atau efisiensi oksidasi dari satu rumus geometri; diperlukan data kinetika dan karakterisasi katalis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila Δp filter tanpa lapisan 8,0 kPa dan setelah pelapisan 9,2 kPa pada kondisi uji identik, kenaikan absolutnya 9,2 − 8,0 = 1,2 kPa. Persentase kenaikan = 1,2/8,0 × 100% = 15%. Latihan: jelaskan mengapa kenaikan Δp saja belum membuktikan bahwa kinerja katalitik membaik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan resep washcoat, komposisi logam katalitik, atau temperatur operasi universal; hal tersebut bergantung pada rancangan dan hasil validasi.</p>
+  <h4>Keterkaitan</h4><p>Washcoat mengubah sifat dinding pada subbab A dan B serta memengaruhi Δp dan profil temperatur yang dibahas pada subbab D dan E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap katalis menghilangkan kebutuhan filtrasi, menganggap semua jelaga bersentuhan langsung dengan katalis, atau menilai CSF hanya dari temperatur tanpa pengukuran emisi dan Δp.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai diagnosis smoke opacity dan DPF regeneration</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnosis smoke opacity dan DPF regeneration secara tepat dalam rangkaian studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagnosis smoke opacity tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai diagnosis smoke opacity dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata</li>
-    <li>Pokok DPF regeneration pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; kerangka kerja terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagnosis smoke opacity dan DPF regeneration, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Istilah penyusunnya — diagnosis smoke opacity; DPF regeneration — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagnosis smoke opacity dan DPF regeneration.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagnosis smoke opacity dan DPF regeneration, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata yang memuat diagnosis smoke opacity: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah diterapkan pada diagnosis smoke opacity dan DPF regeneration baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagnosis smoke opacity diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagnosis smoke opacity dan DPF regeneration, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang diagnosis smoke opacity dan DPF regeneration" sebagai bekal masuk; tanpa bekal itu, diagnosis smoke opacity dan DPF regeneration kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: diagnosis smoke opacity dan DPF regeneration pada sistem nyata untuk dipakai pada bab berikutnya, "DPF (diesel particulate filter) — filtrasi dan regenerasi". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem BSFC mengukur konsumsi bahan bakar per satuan daya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: DPF (diesel particulate filter) — filtrasi dan regenerasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui pengertian DPF (diesel particulate filter) — filtrasi dan regenerasi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar DPF (diesel particulate filter) — filtrasi dan regenerasi; Penerapan DPF (diesel particulate filter) — filtrasi dan regenerasi pada kasus nyata; Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 12: Beban Jelaga, Penurunan Tekanan, dan Sensor Delta-P</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kaitan beban jelaga dengan penurunan tekanan pada filter partikulat diesel, pemodelan aliran melalui media berpori, dan penafsiran sinyal sensor Δp. Pembahasan dibatasi pada prinsip pemodelan, kalibrasi, koreksi pengukuran, dan risiko saluran sensor; diagnosis kendaraan tertentu tetap harus mengikuti prosedur pabrikan.</p>
 
   <details>
-  <summary><h3>A. Pengertian DPF (diesel particulate filter) — filtrasi dan regenerasi dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Hubungan beban jelaga (g/L) terhadap tekanan balik gas buang (delta-p)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa Δp umumnya meningkat saat jelaga tertahan, sekaligus mengapa hubungan tersebut bergantung pada kondisi aliran dan temperatur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian DPF (diesel particulate filter) — filtrasi dan regenerasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil DPF (diesel particulate filter) — filtrasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian DPF (diesel particulate filter) — filtrasi dalam DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; dimensi hitung terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah DPF (diesel particulate filter) — filtrasi dan regenerasi, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (DPF (diesel particulate filter) — filtrasi; regenerasi) diurai lebih dulu, sebab kekeliruan pada DPF (diesel particulate filter) — filtrasi dan regenerasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada DPF (diesel particulate filter) — filtrasi dan regenerasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang DPF (diesel particulate filter) — filtrasi dan regenerasi yang memuat DPF (diesel particulate filter) — filtrasi: diketahui dan ditanyakan ditulis lebih dulu, pakem AFR stoikiometri bensin ±14,7:1 diterapkan pada DPF (diesel particulate filter) — filtrasi dan regenerasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada DPF (diesel particulate filter) — filtrasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada DPF (diesel particulate filter) — filtrasi dan regenerasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini DPF (diesel particulate filter) — filtrasi dan regenerasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, DPF (diesel particulate filter) — filtrasi dan regenerasi meletakkan bekal bagi seluruh rangkaian DPF (diesel particulate filter) — filtrasi dan regenerasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem detonasi berbeda dari penyalaan dini (pre-ignition) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami beban jelaga sebagai besaran yang diperkirakan dan bukan pembacaan langsung sensor Δp, serta mengenali faktor yang mengubah hubungan keduanya.</p>
+  <h4>Poin bahasan</h4><ul><li>Beban jelaga dinyatakan sebagai massa jelaga tertahan dibagi volume acuan filter, lazimnya dalam g/L.</li><li>Jelaga pada dinding dan lapisan soot cake menambah hambatan aliran; pada kondisi uji yang sama, Δp biasanya naik bersama akumulasi jelaga.</li><li>Hubungan tidak universal: laju alir, temperatur, sifat gas, distribusi jelaga, abu, dan kondisi regenerasi turut berpengaruh.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Δp = p<sub>hulu</sub> − p<sub>hilir</sub>, dalam Pa atau kPa; m<sub>s</sub> adalah massa jelaga tertahan (g); V<sub>DPF</sub> adalah volume acuan filter (L); L<sub>s</sub> = m<sub>s</sub>/V<sub>DPF</sub> (g/L). Tekanan balik sistem secara keseluruhan dapat mencakup komponen selain filter.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan L<sub>s</sub> = m<sub>s</sub>/V<sub>DPF</sub> dan, pada kondisi tunak yang ditetapkan, petakan Δp terhadap L<sub>s</sub> untuk beberapa laju alir dan temperatur. Bandingkan hanya data pada kondisi sebanding; jangan menafsirkan satu nilai Δp sebagai beban jelaga tanpa mengoreksi aliran, temperatur, dan offset sensor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: filter bervolume 3,0 L menahan 18 g jelaga. L<sub>s</sub> = 18/3,0 = <strong>6,0 g/L</strong>. Nilai ini tidak dengan sendirinya menentukan Δp karena kondisi aliran dan karakteristik filter belum diberikan. Latihan: Jelaskan mengapa Δp dua filter dengan L<sub>s</sub> sama dapat berbeda.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan ambang servis, batas regenerasi, atau kurva universal Δp terhadap g/L; semuanya bergantung pada desain dan kalibrasi sistem.</p>
+  <h4>Keterkaitan</h4><p>Hubungan empiris ini menjadi dasar model pada subbab B dan kalibrasi peta mesin pada subbab C (Mollenhauer &amp; Tschöke (2010); Bosch (2022)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap Δp sebagai pengukuran langsung massa jelaga, membandingkan angka dari laju alir berbeda, atau mengabaikan abu dan penyumbatan saluran sensor.</p>
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
+  <summary><h3>B. Persamaan Darcy–Forchheimer untuk aliran melalui dinding berpori dan soot cake</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum penggunaan komponen viskos dan inersial untuk memperkirakan penurunan tekanan pada dinding filter dan lapisan jelaga.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian DPF (diesel particulate filter) — filtrasi dan regenerasi. Pada akhir subbab, pembaca sanggup membedakan DPF (diesel particulate filter) — filtrasi dari regenerasi dan memilih pendekatan yang tepat untuk masing-masing di dalam DPF (diesel particulate filter) — filtrasi dan regenerasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok hubungan dasar DPF (diesel particulate filter) — filtrasi pada subbab ini</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; kerangka kerja terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DPF (diesel particulate filter) — filtrasi dan regenerasi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — DPF (diesel particulate filter) — filtrasi; regenerasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di DPF (diesel particulate filter) — filtrasi dan regenerasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DPF (diesel particulate filter) — filtrasi dan regenerasi diringkas oleh pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DPF (diesel particulate filter) — filtrasi dan regenerasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DPF (diesel particulate filter) — filtrasi dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% pada DPF (diesel particulate filter) — filtrasi dan regenerasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DPF (diesel particulate filter) — filtrasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DPF (diesel particulate filter) — filtrasi dan regenerasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini DPF (diesel particulate filter) — filtrasi dan regenerasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian DPF (diesel particulate filter) — filtrasi dan regenerasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan DPF (diesel particulate filter) — filtrasi dan regenerasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian DPF (diesel particulate filter) — filtrasi dan regenerasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan DPF (diesel particulate filter) — filtrasi dan regenerasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada DPF (diesel particulate filter) — filtrasi dan regenerasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam DPF (diesel particulate filter) — filtrasi dan regenerasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem BSFC mengukur konsumsi bahan bakar per satuan daya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan sifat media berpori, kondisi gas, kecepatan superfisial, dan Δp dengan persamaan yang berdimensi konsisten.</p>
+  <h4>Poin bahasan</h4><ul><li>Komponen Darcy mewakili kontribusi viskos yang sebanding dengan kecepatan.</li><li>Komponen Forchheimer mewakili kontribusi inersial yang sebanding dengan kuadrat kecepatan.</li><li>Dinding keramik dan soot cake dapat dimodelkan sebagai lapisan resistansi seri dalam pendekatan satu dimensi.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Untuk lapisan i, Δp<sub>i</sub> = (μL<sub>i</sub>/k<sub>i</sub>)u + β<sub>i</sub>ρL<sub>i</sub>u². μ adalah viskositas dinamis (Pa·s), L<sub>i</sub> ketebalan (m), k<sub>i</sub> permeabilitas (m²), u kecepatan superfisial (m/s), β<sub>i</sub> koefisien inersial (m<sup>−1</sup>), dan ρ densitas gas (kg/m³). Kedua suku menghasilkan Pa.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk dua lapisan yang dilalui aliran sama, pendekatan seri memberi Δp<sub>total</sub> = Δp<sub>dinding</sub> + Δp<sub>cake</sub>. Tentukan u dari debit volumetrik dibagi luas aliran acuan yang sesuai; gunakan sifat gas pada kondisi lokal dan parameter k serta β hasil karakterisasi atau identifikasi. Model ini mengandaikan aliran representatif dan tidak menggantikan model distribusi kanal yang lebih rinci.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ilustratif satu lapisan: μ = 3,0 × 10<sup>−5</sup> Pa·s, L = 0,30 mm, k = 1,0 × 10<sup>−12</sup> m², u = 0,10 m/s, β = 1,0 × 10<sup>5</sup> m<sup>−1</sup>, ρ = 0,60 kg/m³. Suku Darcy = 900 Pa; suku Forchheimer = 180 Pa; Δp = <strong>1.080 Pa</strong>. Latihan: Sebutkan data tambahan yang dibutuhkan untuk menghitung Δp soot cake.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan ini merupakan pendekatan kontinu; parameter media harus sesuai geometri dan kondisi operasi. Contoh angka hanya ilustrasi, bukan data spesifikasi filter.</p>
+  <h4>Keterkaitan</h4><p>Model menyediakan kerangka fisik untuk memahami perubahan hambatan yang kemudian dipetakan terhadap data mesin (Heywood (2018); Mollenhauer &amp; Tschöke (2010)).</p>
+  <h4>Kesalahan umum</h4><p>Mencampur tekanan absolut dengan Δp, memakai satuan β yang tidak konsisten, atau menjumlahkan kecepatan lapisan yang berbeda alih-alih menghitung resistansi seri pada aliran yang sama.</p>
   </details>
 
   <details>
-  <summary><h3>C. Penerapan DPF (diesel particulate filter) — filtrasi dan regenerasi pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Kalibrasi model beban jelaga berbasis peta mesin dan koreksi sensor delta-p</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan alur kalibrasi yang memadukan kondisi operasi mesin, model filter, dan koreksi sinyal sensor Δp.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian DPF (diesel particulate filter) — filtrasi dan regenerasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil DPF (diesel particulate filter) — filtrasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan DPF (diesel particulate filter) — filtrasi dalam DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: detonasi berbeda dari penyalaan dini (pre-ignition); dimensi hitung terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DPF (diesel particulate filter) — filtrasi dan regenerasi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — DPF (diesel particulate filter) — filtrasi; regenerasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam DPF (diesel particulate filter) — filtrasi dan regenerasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DPF (diesel particulate filter) — filtrasi dan regenerasi diringkas oleh pakem kelompok berikut: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DPF (diesel particulate filter) — filtrasi dan regenerasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DPF (diesel particulate filter) — filtrasi dari awal sampai akhir: rumusan soal, penerapan pakem BSFC mengukur konsumsi bahan bakar per satuan daya pada DPF (diesel particulate filter) — filtrasi dan regenerasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DPF (diesel particulate filter) — filtrasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DPF (diesel particulate filter) — filtrasi dan regenerasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada DPF (diesel particulate filter) — filtrasi dan regenerasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam DPF (diesel particulate filter) — filtrasi dan regenerasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun estimasi beban jelaga yang konsisten terhadap titik operasi, serta memisahkan pengaruh sensor dari perubahan hambatan filter.</p>
+  <h4>Poin bahasan</h4><ul><li>Peta mesin menyediakan konteks aliran gas buang dan temperatur untuk membandingkan pengukuran pada kondisi yang sepadan.</li><li>Offset, rentang, histeresis, dan respons dinamis sensor perlu diperiksa sebelum data dipakai.</li><li>Model hasil kalibrasi harus diuji pada data yang tidak digunakan untuk penyetelan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Δp<sub>ukur</sub> adalah beda tekanan yang dibaca sensor; b adalah offset; S adalah faktor skala; Δp<sub>koreksi</sub> = (Δp<sub>ukur</sub> − b)/S jika model keluaran sensor berbentuk Δp<sub>ukur</sub> = SΔp<sub>sebenarnya</sub> + b. Beban jelaga hasil model tetap berupa estimasi, bukan pengukuran gravimetrik langsung.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa nol sensor pada kondisi yang ditetapkan, verifikasi respons dengan tekanan acuan, lalu catat Δp, debit atau parameter operasi yang mewakilinya, temperatur, dan keadaan regenerasi. Susun peta Δp terhadap kondisi operasi dan beban jelaga acuan. Kalibrasikan parameter model, evaluasi residu dan ketidakpastian, kemudian validasi pada siklus terpisah. Jangan mengoreksi sinyal dengan koefisien di luar rentang kalibrasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika Δp<sub>ukur</sub> = 12,0 kPa, b = 0,2 kPa, dan S = 1,05, maka Δp<sub>koreksi</sub> = (12,0 − 0,2)/1,05 = <strong>11,24 kPa</strong> (pembulatan). Latihan: Mengapa validasi pada titik operasi yang tidak dipakai saat kalibrasi diperlukan?</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan peta mesin pabrikan, konstanta universal, ataupun prosedur mengubah perangkat lunak kendali kendaraan.</p>
+  <h4>Keterkaitan</h4><p>Kalibrasi menggabungkan hubungan empiris subbab A dengan kerangka hambatan subbab B serta mempertimbangkan pengukuran pada kondisi gas yang berubah (Bosch (2005); Bosch (2022)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap koreksi offset sebagai pengganti kalibrasi penuh, mencampur satuan, mengabaikan kondisi regenerasi, atau menilai kecocokan model hanya dari data yang dipakai untuk penyetelan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
+  <summary><h3>D. Pengaruh aliran volumetrik gas buang dan koreksi temperatur terhadap pembacaan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa Δp berubah terhadap laju alir dan sifat gas, sehingga perbandingan beban filter memerlukan kondisi pengukuran yang terkendali atau koreksi model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian DPF (diesel particulate filter) — filtrasi dan regenerasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil DPF (diesel particulate filter) — filtrasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dalam DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: DPF (diesel particulate filter) — filtrasi dan regenerasi dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — DPF (diesel particulate filter) — filtrasi; regenerasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam DPF (diesel particulate filter) — filtrasi dan regenerasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada DPF (diesel particulate filter) — filtrasi dan regenerasi bertumpu pada pakem kelompok ini: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal DPF (diesel particulate filter) — filtrasi dan regenerasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi DPF (diesel particulate filter) — filtrasi dan regenerasi diambil kasus yang memuat DPF (diesel particulate filter) — filtrasi, lalu DPF (diesel particulate filter) — filtrasi dan regenerasi dikerjakan mengikuti pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data DPF (diesel particulate filter) — filtrasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga DPF (diesel particulate filter) — filtrasi dan regenerasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini DPF (diesel particulate filter) — filtrasi dan regenerasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan DPF (diesel particulate filter) — filtrasi dan regenerasi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan DPF (diesel particulate filter) — filtrasi dan regenerasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan DPF (diesel particulate filter) — filtrasi dan regenerasi dengan pakem detonasi berbeda dari penyalaan dini (pre-ignition); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada DPF (diesel particulate filter) — filtrasi dan regenerasi, kekeliruan khas pembaca adalah tertukar antara DPF (diesel particulate filter) — filtrasi dan regenerasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana debit volumetrik dan temperatur memengaruhi kecepatan, densitas, viskositas, dan interpretasi Δp.</p>
+  <h4>Poin bahasan</h4><ul><li>Kenaikan debit pada geometri tetap menaikkan kecepatan superfisial; suku viskos dan inersial merespons dengan cara berbeda.</li><li>Temperatur mengubah densitas dan viskositas gas, sehingga nilai Δp tidak dapat dinormalisasi dengan satu faktor tetap untuk semua keadaan.</li><li>Kondisi acuan dan lokasi temperatur harus dinyatakan saat menyusun peta atau membandingkan pengukuran.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Q adalah debit volumetrik (m³/s) pada kondisi aktual, A luas acuan aliran (m²), dan u = Q/A (m/s). Untuk gas ideal, ρ = p/(R<sub>s</sub>T), dengan tekanan absolut p (Pa), konstanta gas spesifik R<sub>s</sub> (J·kg<sup>−1</sup>·K<sup>−1</sup>), dan temperatur absolut T (K).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan Q aktual dan T dalam K untuk menghitung u dan ρ, lalu evaluasi persamaan Darcy–Forchheimer dengan μ pada temperatur yang sesuai. Bila alat ukur memberikan debit standar, konversikan ke kondisi aktual menggunakan definisi standar alat dan keadaan tekanan-temperatur yang dinyatakan. Bandingkan Δp hanya setelah kondisi aliran, geometri acuan, dan sifat gas ditetapkan; koreksi empiris harus berasal dari kalibrasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Q = 0,020 m³/s dan A = 0,010 m², sehingga u = Q/A = <strong>2,0 m/s</strong>. Jika p = 100.000 Pa, R<sub>s</sub> = 287 J·kg<sup>−1</sup>·K<sup>−1</sup>, dan T = 600 K, maka ρ = 100.000/(287 × 600) = <strong>0,581 kg/m³</strong> (pembulatan). Latihan: Jelaskan mengapa debit standar tidak boleh langsung dipakai sebagai Q aktual tanpa konversi.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan gas ideal di sini adalah pendekatan; komposisi gas, pulsasi, kebocoran, dan perubahan penampang dapat memerlukan perlakuan tambahan.</p>
+  <h4>Keterkaitan</h4><p>Koreksi kondisi gas membuat peta mesin dan model beban jelaga lebih dapat dibandingkan, tanpa menganggap perubahan Δp selalu berasal dari penambahan jelaga (Heywood (2018); Stone (2012)).</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan °C ke rumus yang memerlukan K, menggunakan debit standar sebagai debit aktual, atau mengoreksi densitas tetapi mengabaikan pengaruh temperatur terhadap viskositas.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
+  <summary><h3>E. Risiko tersumbatnya selang sensor delta-p oleh kondensat dan jelaga</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas gangguan pada saluran pengambilan tekanan yang dapat membuat sinyal Δp menyimpang atau lambat merespons.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian DPF (diesel particulate filter) — filtrasi dan regenerasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai DPF (diesel particulate filter) — filtrasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dalam DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; dimensi hitung terkait: angka oktan mengukur ketahanan bahan bakar terhadap knocking</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: DPF (diesel particulate filter) — filtrasi dan regenerasi dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — DPF (diesel particulate filter) — filtrasi; regenerasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam DPF (diesel particulate filter) — filtrasi dan regenerasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada DPF (diesel particulate filter) — filtrasi dan regenerasi bertumpu pada pakem kelompok ini: AFR stoikiometri bensin ±14,7:1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal DPF (diesel particulate filter) — filtrasi dan regenerasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi DPF (diesel particulate filter) — filtrasi dan regenerasi diambil kasus yang memuat DPF (diesel particulate filter) — filtrasi, lalu DPF (diesel particulate filter) — filtrasi dan regenerasi dikerjakan mengikuti pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data DPF (diesel particulate filter) — filtrasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga DPF (diesel particulate filter) — filtrasi dan regenerasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan DPF (diesel particulate filter) — filtrasi dan regenerasi dengan pakem BSFC mengukur konsumsi bahan bakar per satuan daya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali cara kondensat dan jelaga mengganggu transmisi tekanan serta memahami pentingnya pemeriksaan sesuai prosedur servis.</p>
+  <h4>Poin bahasan</h4><ul><li>Kondensat dapat terbentuk saat gas atau saluran mendingin; cairan yang tertahan dapat menutup sebagian jalur atau menimbulkan kolom tekanan.</li><li>Jelaga dan endapan dapat memperkecil penampang selang, meningkatkan keterlambatan respons, atau menyumbat saluran sepenuhnya.</li><li>Selang yang bocor, tertekuk, tertukar, atau terpasang salah dapat menghasilkan pembacaan yang tidak mewakili beda tekanan filter.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Saluran hulu dan hilir menghubungkan titik pengambilan tekanan ke port sensor. Δp adalah beda tekanan pada kedua titik tersebut. Gangguan saluran berarti tekanan yang sampai ke sensor dapat berbeda atau terlambat dibanding tekanan pada titik pengambilan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa kondisi pemasangan, retak, tekukan, kontaminasi, dan orientasi selang mengikuti petunjuk servis pabrikan. Bandingkan sinyal sensor dengan alat acuan yang sesuai dan lakukan pemeriksaan kontinuitas saluran hanya dengan metode yang diizinkan. Jangan meniupkan udara bertekanan atau memasukkan alat ke sensor maupun filter tanpa prosedur pabrikan; tindakan itu berisiko merusak komponen atau mengubah kondisi pengukuran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tekanan acuan hulu 18 kPa dan hilir 10 kPa menghasilkan Δp = 18 − 10 = <strong>8 kPa</strong>. Jika saluran hulu tersumbat, nilai yang tampil dapat tidak mewakili 8 kPa; besarnya penyimpangan tidak dapat dihitung tanpa karakteristik gangguan. Latihan: Sebutkan tiga kemungkinan penyebab sinyal Δp yang lambat berubah.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini bukan panduan pembongkaran atau pembersihan universal; desain saluran, batas tekanan, dan prosedur diagnosis berbeda menurut kendaraan.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan saluran melengkapi koreksi sensor pada subbab C dan mencegah gangguan pengukuran disalahartikan sebagai perubahan beban jelaga (Bosch (2005); Bosch (2022)).</p>
+  <h4>Kesalahan umum</h4><p>Mengganti filter berdasarkan satu pembacaan tanpa memeriksa saluran, mengabaikan kebocoran atau kondensat, dan melakukan pembersihan agresif yang tidak disetujui pabrikan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian DPF (diesel particulate filter) — filtrasi dan regenerasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil DPF (diesel particulate filter) — filtrasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan DPF (diesel particulate filter) — filtrasi dalam DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DPF (diesel particulate filter) — filtrasi dan regenerasi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — DPF (diesel particulate filter) — filtrasi; regenerasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam DPF (diesel particulate filter) — filtrasi dan regenerasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DPF (diesel particulate filter) — filtrasi dan regenerasi diringkas oleh pakem kelompok berikut: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DPF (diesel particulate filter) — filtrasi dan regenerasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DPF (diesel particulate filter) — filtrasi dari awal sampai akhir: rumusan soal, penerapan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah pada DPF (diesel particulate filter) — filtrasi dan regenerasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DPF (diesel particulate filter) — filtrasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DPF (diesel particulate filter) — filtrasi dan regenerasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam DPF (diesel particulate filter) — filtrasi dan regenerasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam DPF (diesel particulate filter) — filtrasi dan regenerasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem BSFC mengukur konsumsi bahan bakar per satuan daya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada DPF (diesel particulate filter) — filtrasi dan regenerasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam DPF (diesel particulate filter) — filtrasi dan regenerasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam DPF (diesel particulate filter) — filtrasi dan regenerasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DPF (diesel particulate filter) — filtrasi dan regenerasi secara tepat dalam rangkaian DPF (diesel particulate filter) — filtrasi dan regenerasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok DPF (diesel particulate filter) — filtrasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam DPF (diesel particulate filter) — filtrasi dalam DPF (diesel particulate filter) — filtrasi dan regenerasi</li>
-    <li>Pokok regenerasi pada subbab ini</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dimensi hitung terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DPF (diesel particulate filter) — filtrasi dan regenerasi sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (DPF (diesel particulate filter) — filtrasi; regenerasi) diurai lebih dulu, sebab kekeliruan pada DPF (diesel particulate filter) — filtrasi dan regenerasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DPF (diesel particulate filter) — filtrasi dan regenerasi diringkas oleh pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DPF (diesel particulate filter) — filtrasi dan regenerasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DPF (diesel particulate filter) — filtrasi dari awal sampai akhir: rumusan soal, penerapan pakem BSFC mengukur konsumsi bahan bakar per satuan daya pada DPF (diesel particulate filter) — filtrasi dan regenerasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DPF (diesel particulate filter) — filtrasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DPF (diesel particulate filter) — filtrasi dan regenerasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini DPF (diesel particulate filter) — filtrasi dan regenerasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan DPF (diesel particulate filter) — filtrasi dan regenerasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan DPF (diesel particulate filter) — filtrasi dan regenerasi" sebagai bekal masuk; tanpa bekal itu, DPF (diesel particulate filter) — filtrasi dan regenerasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal DPF (diesel particulate filter) — filtrasi dan regenerasi untuk dipakai pada bab berikutnya, "Teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem detonasi berbeda dari penyalaan dini (pre-ignition); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DPF (diesel particulate filter) — filtrasi dan regenerasi sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor</h2></summary>
+<summary><h2>Bab 13: Regenerasi Pasif, Aktif, dan Manajemen Termal DPF</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merancang pembahasan tentang oksidasi jelaga, pemicuan regenerasi, pengendalian temperatur, dan gejala kegagalan regenerasi DPF. Uraian dibatasi pada prinsip serta pertimbangan diagnostik umum; ambang kendali, prosedur servis, dan strategi kalibrasi tetap harus merujuk pada dokumentasi kendaraan terkait.</p>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui mekanisme teknologi diesel modern: sistem Common-Rail (injektor langkah demi langkah; Penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata; Salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor; Sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme teknologi diesel modern: sistem Common-Rail (injektor langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknologi diesel modern: sistem Common-Rail (injektor secara tepat dalam rangkaian teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil teknologi diesel modern: sistem Common-Rail (injektor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme teknologi diesel modern: sistem Common-Rail (injektor langkah demi langkah dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dimensi hitung terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti teknologi diesel modern: sistem Common-Rail (injektor sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — teknologi diesel modern: sistem Common-Rail (injektor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur teknologi diesel modern: sistem Common-Rail (injektor diringkas oleh pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi teknologi diesel modern: sistem Common-Rail (injektor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus teknologi diesel modern: sistem Common-Rail (injektor dari awal sampai akhir: rumusan soal, penerapan pakem BSFC mengukur konsumsi bahan bakar per satuan daya pada teknologi diesel modern: sistem Common-Rail (injektor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data teknologi diesel modern: sistem Common-Rail (injektor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang teknologi diesel modern: sistem Common-Rail (injektor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Ruang subbab berikutnya ("Penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, teknologi diesel modern: sistem Common-Rail (injektor meletakkan bekal bagi seluruh rangkaian teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Ke depan, hasilnya diteruskan ke "Penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil teknologi diesel modern: sistem Common-Rail (injektor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada teknologi diesel modern: sistem Common-Rail (injektor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem AFR stoikiometri bensin ±14,7:1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknologi diesel modern: sistem Common-Rail (injektor secara tepat dalam rangkaian teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai teknologi diesel modern: sistem Common-Rail (injektor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; kerangka kerja terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti teknologi diesel modern: sistem Common-Rail (injektor sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — teknologi diesel modern: sistem Common-Rail (injektor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur teknologi diesel modern: sistem Common-Rail (injektor diringkas oleh pakem kelompok berikut: AFR stoikiometri bensin ±14,7:1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi teknologi diesel modern: sistem Common-Rail (injektor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus teknologi diesel modern: sistem Common-Rail (injektor dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% pada teknologi diesel modern: sistem Common-Rail (injektor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data teknologi diesel modern: sistem Common-Rail (injektor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang teknologi diesel modern: sistem Common-Rail (injektor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Ruang subbab sebelumnya ("Mekanisme teknologi diesel modern: sistem Common-Rail (injektor langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme teknologi diesel modern: sistem Common-Rail (injektor langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, teknologi diesel modern: sistem Common-Rail (injektor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem detonasi berbeda dari penyalaan dini (pre-ignition); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil teknologi diesel modern: sistem Common-Rail (injektor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada teknologi diesel modern: sistem Common-Rail (injektor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem AFR stoikiometri bensin ±14,7:1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknologi diesel modern: sistem Common-Rail (injektor secara tepat dalam rangkaian teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Pada akhir subbab, pembaca sanggup membedakan teknologi diesel modern: sistem Common-Rail (injektor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dimensi hitung terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah teknologi diesel modern: sistem Common-Rail (injektor, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — teknologi diesel modern: sistem Common-Rail (injektor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks teknologi diesel modern: sistem Common-Rail (injektor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada teknologi diesel modern: sistem Common-Rail (injektor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor yang memuat teknologi diesel modern: sistem Common-Rail (injektor: diketahui dan ditanyakan ditulis lebih dulu, pakem AFR stoikiometri bensin ±14,7:1 diterapkan pada teknologi diesel modern: sistem Common-Rail (injektor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada teknologi diesel modern: sistem Common-Rail (injektor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada teknologi diesel modern: sistem Common-Rail (injektor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Ruang subbab sebelumnya ("Penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan teknologi diesel modern: sistem Common-Rail (injektor pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, teknologi diesel modern: sistem Common-Rail (injektor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada teknologi diesel modern: sistem Common-Rail (injektor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknologi diesel modern: sistem Common-Rail (injektor secara tepat dalam rangkaian teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Pada akhir subbab, pembaca sanggup membedakan teknologi diesel modern: sistem Common-Rail (injektor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; kerangka kerja terkait: angka oktan mengukur ketahanan bahan bakar terhadap knocking</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti teknologi diesel modern: sistem Common-Rail (injektor sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (teknologi diesel modern: sistem Common-Rail (injektor) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur teknologi diesel modern: sistem Common-Rail (injektor diringkas oleh pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi teknologi diesel modern: sistem Common-Rail (injektor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus teknologi diesel modern: sistem Common-Rail (injektor dari awal sampai akhir: rumusan soal, penerapan pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking pada teknologi diesel modern: sistem Common-Rail (injektor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data teknologi diesel modern: sistem Common-Rail (injektor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang teknologi diesel modern: sistem Common-Rail (injektor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan teknologi diesel modern: sistem Common-Rail (injektor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai teknologi diesel modern: sistem Common-Rail (injektor" sebagai bekal masuk; tanpa bekal itu, teknologi diesel modern: sistem Common-Rail (injektor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan teknologi diesel modern: sistem Common-Rail (injektor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem BSFC mengukur konsumsi bahan bakar per satuan daya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil teknologi diesel modern: sistem Common-Rail (injektor sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan teknologi diesel modern: sistem Common-Rail (injektor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknologi diesel modern: sistem Common-Rail (injektor secara tepat dalam rangkaian teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Pada akhir subbab, pembaca sanggup membedakan teknologi diesel modern: sistem Common-Rail (injektor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan teknologi diesel modern: sistem Common-Rail (injektor dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dimensi hitung terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah teknologi diesel modern: sistem Common-Rail (injektor, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — teknologi diesel modern: sistem Common-Rail (injektor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks teknologi diesel modern: sistem Common-Rail (injektor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada teknologi diesel modern: sistem Common-Rail (injektor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor yang memuat teknologi diesel modern: sistem Common-Rail (injektor: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah diterapkan pada teknologi diesel modern: sistem Common-Rail (injektor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada teknologi diesel modern: sistem Common-Rail (injektor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada teknologi diesel modern: sistem Common-Rail (injektor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang teknologi diesel modern: sistem Common-Rail (injektor" sebagai bekal masuk; tanpa bekal itu, teknologi diesel modern: sistem Common-Rail (injektor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait teknologi diesel modern: sistem Common-Rail (injektor untuk dipakai pada bab berikutnya, "Teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada teknologi diesel modern: sistem Common-Rail (injektor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (angka oktan mengukur ketahanan bahan bakar terhadap knocking); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<details>
+<summary><h3>A. Reaksi oksidasi jelaga berbasis NO<sub>2</sub> pada regenerasi pasif (250–400 °C)</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada peran NO<sub>2</sub> dalam membantu oksidasi jelaga pada temperatur yang lebih rendah daripada oksidasi langsung oleh O<sub>2</sub>.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan jalur kimia regenerasi pasif dan syarat operasinya tanpa menyamakan rentang temperatur acuan dengan jaminan regenerasi pada semua kendaraan.</p>
+<h4>Poin bahasan</h4><ul><li>NO yang terbentuk dalam gas buang dapat dioksidasi menjadi NO<sub>2</sub> pada sistem katalitik di hulu DPF; ketersediaan NO<sub>2</sub> bergantung pada temperatur, komposisi gas, dan kondisi katalis.</li><li>Reaksi keseluruhan yang disederhanakan ialah C + 2NO<sub>2</sub> → CO<sub>2</sub> + 2NO. Jalur parsial C + NO<sub>2</sub> → CO + NO juga mungkin, sehingga komposisi produk tidak selalu hanya CO<sub>2</sub>.</li><li>Regenerasi pasif berlangsung ketika kondisi operasi menyediakan temperatur dan fluks oksidator memadai selama waktu yang cukup; beban jelaga, distribusi aliran, dan kondisi DPF memengaruhi lajunya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jelaga dimodelkan secara sederhana sebagai karbon C; NO dan NO<sub>2</sub> adalah nitrogen monoksida dan nitrogen dioksida. Rentang 250–400 °C merupakan rentang pembahasan, bukan batas universal. Bedakan konsentrasi oksidator dari laju reaksi aktual (Mollenhauer &amp; Tschöke (2010); Bosch (2022)).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan persamaan stoikiometri C + 2NO<sub>2</sub> → CO<sub>2</sub> + 2NO sebagai neraca ideal, bukan model laju. Dalam analisis, catat temperatur gas, tekanan diferensial DPF, perkiraan jelaga, dan kondisi operasi; bandingkan perubahan dari waktu ke waktu pada kondisi sebanding. Jangan menyimpulkan oksidasi hanya dari temperatur sesaat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh konseptual: bila tersedia 1 mol karbon dan NO<sub>2</sub> berlebih, neraca ideal memerlukan 2 mol NO<sub>2</sub> untuk jalur menuju CO<sub>2</sub> dan menghasilkan 1 mol CO<sub>2</sub> serta 2 mol NO. Latihan: jelaskan mengapa temperatur yang masuk rentang saja belum membuktikan laju regenerasi memadai.</p>
+<h4>Batas Cakupan</h4><p>Tidak menghitung kinetika permukaan, formulasi katalis, atau kalibrasi kendaraan. Rentang temperatur tidak boleh dipakai sebagai spesifikasi servis universal.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menjadi pembanding bagi oksidasi berbasis O<sub>2</sub> pada regenerasi aktif di subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menganggap NO<sub>2</sub> selalu tersedia, mengabaikan produk CO, atau menyamakan temperatur gas dengan temperatur seragam seluruh substrat DPF.</p>
 </details>
 
 <details>
-<summary><h2>Bab 18: Teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui mekanisme SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx langkah demi langkah; Penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata; Batas keabsahan dan kegagalan model SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx; Salah tafsir yang lazim mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx secara tepat dalam rangkaian teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx langkah demi langkah dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; dimensi hitung terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: detonasi berbeda dari penyalaan dini (pre-ignition). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx yang memuat SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking diterapkan pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ruang subbab berikutnya ("Penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx meletakkan bekal bagi seluruh rangkaian teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ke depan, hasilnya diteruskan ke "Penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem AFR stoikiometri bensin ±14,7:1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (detonasi berbeda dari penyalaan dini (pre-ignition)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx secara tepat dalam rangkaian teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Pada akhir subbab, pembaca sanggup membedakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; kerangka kerja terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Pembaca dikenalkan pada kosakata pokoknya — SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx bertumpu pada pakem kelompok ini: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx diambil kasus yang memuat SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, lalu SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dikerjakan mengikuti pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ruang subbab sebelumnya ("Mekanisme SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dengan pakem detonasi berbeda dari penyalaan dini (pre-ignition); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, kekeliruan khas pembaca adalah tertukar antara SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx secara tepat dalam rangkaian teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</li>
-    <li>Pokok kegagalan model SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada subbab ini</li>
-    <li>Kerangka: BSFC mengukur konsumsi bahan bakar per satuan daya; kerangka kerja terkait: AFR stoikiometri bensin ±14,7:1</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dipahami mengikuti pakem kelompok Motor Bakar dan Pembakaran — detonasi berbeda dari penyalaan dini (pre-ignition). Istilah penyusunnya — SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx bertumpu pada pakem kelompok ini: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx diambil kasus yang memuat SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, lalu SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dikerjakan mengikuti pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ruang subbab sebelumnya ("Penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dengan pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx secara tepat dalam rangkaian teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dimensi hitung terkait: angka oktan mengukur ketahanan bahan bakar terhadap knocking</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Unsur istilah yang menyusunnya (SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx diringkas oleh pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari awal sampai akhir: rumusan soal, penerapan pakem detonasi berbeda dari penyalaan dini (pre-ignition) pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") dan subbab berikutnya ("Sejarah singkat pemahaman tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx" sebagai bekal masuk; tanpa bekal itu, SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem BSFC mengukur konsumsi bahan bakar per satuan daya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx secara tepat dalam rangkaian teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</li>
-    <li>Kerangka: detonasi berbeda dari penyalaan dini (pre-ignition); dimensi hitung terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx yang memuat SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx: diketahui dan ditanyakan ditulis lebih dulu, pakem detonasi berbeda dari penyalaan dini (pre-ignition) diterapkan pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") dan subbab berikutnya ("Sintesis sementara mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx" sebagai bekal masuk; tanpa bekal itu, SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx secara tepat dalam rangkaian teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; dimensi hitung terkait: BSFC mengukur konsumsi bahan bakar per satuan daya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: detonasi berbeda dari penyalaan dini (pre-ignition). Istilah penyusunnya — SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx diringkas oleh pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari awal sampai akhir: rumusan soal, penerapan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah pada SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx" sebagai bekal masuk; tanpa bekal itu, SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem angka oktan mengukur ketahanan bahan bakar terhadap knocking; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil SCR (selective catalytic reduction) dengan AdBlue/urea untuk NOx sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>B. Reaksi oksidasi jelaga berbasis O<sub>2</sub> pada regenerasi aktif (550–650 °C)</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada oksidasi jelaga oleh O<sub>2</sub> pada temperatur tinggi serta kebutuhan pengendalian termal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun pemahaman stoikiometri dasar regenerasi aktif dan menjelaskan mengapa temperatur tinggi harus dipantau terhadap beban jelaga serta batas komponen.</p>
+<h4>Poin bahasan</h4><ul><li>Reaksi ideal oksidasi lengkap karbon ialah C + O<sub>2</sub> → CO<sub>2</sub>; oksidasi parsial dapat menghasilkan CO, bergantung pada kondisi lokal dan ketersediaan oksigen.</li><li>Regenerasi aktif menaikkan temperatur gas buang melalui strategi kendali mesin atau sistem pascaperlakuan. Rentang 550–650 °C menjadi fokus pembahasan, bukan instruksi untuk memaksa temperatur tersebut.</li><li>Oksidasi jelaga melepaskan panas. Kenaikan temperatur lokal dapat melampaui temperatur gas masuk, khususnya bila jelaga terakumulasi tidak merata atau aliran gas tidak seragam.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>O<sub>2</sub> adalah oksigen molekuler; CO<sub>2</sub> dan CO adalah karbon dioksida dan karbon monoksida. Temperatur substrat, temperatur gas, serta temperatur keluaran merupakan besaran berbeda. Nilai yang dilaporkan sensor bergantung pada lokasi dan respons sensor (Heywood (2018); Bosch (2022)).</p>
+<h4>Rumus &amp; prosedur</h4><p>Neraca idealnya C + O<sub>2</sub> → CO<sub>2</sub>, dengan rasio mol 1:1. Perkiraan energi sensibel dapat ditulis Q = m c<sub>p</sub> ΔT, dengan Q dalam J, m dalam kg, c<sub>p</sub> dalam J/(kg·K), dan ΔT dalam K. Rumus ini tidak memasukkan kehilangan panas maupun panas reaksi; gunakan untuk estimasi termal terbatas, bukan prediksi suhu DPF.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh neraca: 1 mol C bereaksi sempurna dengan 1 mol O<sub>2</sub> menghasilkan 1 mol CO<sub>2</sub>. Latihan: sebutkan dua alasan temperatur keluaran DPF dapat berbeda dari temperatur lokal substrat selama regenerasi.</p>
+<h4>Batas Cakupan</h4><p>Tidak menetapkan batas temperatur aman untuk perangkat tertentu dan tidak menyediakan peta kendali. Nilai tersebut harus berasal dari spesifikasi pabrikan.</p>
+<h4>Keterkaitan</h4><p>Subbab C membahas cara umum sistem membangkitkan kondisi termal; subbab D membahas risiko akibat pelepasan panas berlebih.</p>
+<h4>Kesalahan umum</h4><p>Menganggap reaksi selalu menghasilkan CO<sub>2</sub> saja, atau menyimpulkan temperatur inti dari satu sensor gas tanpa mempertimbangkan lokasi pengukuran.</p>
 </details>
 
 <details>
-<summary><h2>Bab 19: Sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Diesel Modern: Common-Rail, EGR, dan DPF" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Motor Bakar dan Pembakaran). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12; kerangka kerja terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem AFR stoikiometri bensin ±14,7:1 diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem BSFC mengukur konsumsi bahan bakar per satuan daya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; kerangka kerja terkait: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: BSFC mengukur konsumsi bahan bakar per satuan daya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem BSFC mengukur konsumsi bahan bakar per satuan daya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah; kerangka kerja terkait: detonasi berbeda dari penyalaan dini (pre-ignition)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem BSFC mengukur konsumsi bahan bakar per satuan daya diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem detonasi berbeda dari penyalaan dini (pre-ignition) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (efisiensi Otto ideal 1 - 1/r^(k-1); praktiknya 25-30%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: angka oktan mengukur ketahanan bahan bakar terhadap knocking; dimensi hitung terkait: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: angka oktan mengukur ketahanan bahan bakar terhadap knocking. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem BSFC mengukur konsumsi bahan bakar per satuan daya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (angka oktan mengukur ketahanan bahan bakar terhadap knocking); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: AFR stoikiometri bensin ±14,7:1; kerangka kerja terkait: tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Motor Bakar dan Pembakaran: Diesel menyala oleh kompresi; rasio 14-22 lawan Otto 8-12. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: detonasi berbeda dari penyalaan dini (pre-ignition). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem tekanan efektif rata-rata mengaitkan kerja siklus dan volume langkah pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: diesel Modern: Common-Rail, EGR, dan DPF dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Motor Bakar dan Pembakaran. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem AFR stoikiometri bensin ±14,7:1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>C. Pemicuan regenerasi aktif melalui post-injection dan penutupan intake throttle</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada prinsip kendali yang dapat menaikkan temperatur gas buang, berikut keterbatasan dan dampak sampingnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguraikan hubungan antara post-injection, intake throttle, dan manajemen temperatur tanpa memberikan prosedur modifikasi atau kalibrasi ECU.</p>
+<h4>Poin bahasan</h4><ul><li>Post-injection adalah injeksi bahan bakar tambahan setelah injeksi utama. Sebagian energi bahan bakar dapat dilepas di silinder atau teroksidasi lebih lanjut di saluran buang, sehingga temperatur gas buang meningkat.</li><li>Penutupan intake throttle pada mesin diesel tertentu dapat mengurangi udara masuk dan membantu kendali temperatur atau kondisi aliran selama strategi regenerasi. Besar dan fungsi intervensi berbeda menurut desain sistem.</li><li>ECU memantau masukan seperti temperatur, tekanan diferensial, dan estimasi jelaga, lalu mengoordinasikan aktuator serta kondisi pembatalan. Regenerasi bukan sekadar perintah menaikkan temperatur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Post-injection berarti injeksi setelah kejadian injeksi utama pada siklus yang sama; istilah ini tidak menunjuk satu waktu atau jumlah bahan bakar yang universal. Intake throttle ialah katup pengatur aliran udara masuk pada konfigurasi yang memilikinya. Parameter kendali bersifat spesifik kendaraan (Bosch (2005); Bosch (2022)).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memahami energi masukan, gunakan Q = m<sub>f</sub>·LHV sebagai pendekatan energi kimia bahan bakar, dengan m<sub>f</sub> dalam kg, LHV dalam J/kg, dan Q dalam J. Hanya sebagian energi menjadi kenaikan entalpi gas buang; efisiensi perpindahan panas harus diketahui untuk estimasi kuantitatif. Dalam evaluasi, ikuti status regenerasi dan data diagnostik sesuai prosedur pabrikan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: post-injection dapat meningkatkan energi yang tersedia di sisi buang, tetapi tidak menjamin temperatur DPF mencapai sasaran karena kehilangan panas, beban mesin, dan strategi ECU turut berpengaruh. Latihan: jelaskan satu manfaat dan satu konsekuensi potensial dari penggunaan bahan bakar tambahan untuk pemanasan gas buang.</p>
+<h4>Batas Cakupan</h4><p>Tidak memberikan langkah memaksa regenerasi, mengubah kalibrasi, atau menonaktifkan pemantauan emisi. Diagnosis dan servis harus mengikuti petunjuk resmi kendaraan.</p>
+<h4>Keterkaitan</h4><p>Post-injection berkaitan dengan risiko pengenceran oli pada subbab D; pemicuan berulang tanpa keberhasilan berkaitan dengan indikator pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menganggap penutupan throttle selalu terjadi pada semua diesel, atau menganggap post-injection pasti membakar seluruh bahan bakar sebelum mencapai dinding silinder maupun oli.</p>
 </details>
+
+<details>
+<summary><h3>D. Manajemen risiko runaway thermal dan pengenceran oli oleh solar</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pengendalian kenaikan temperatur berlebih serta akumulasi bahan bakar di oli mesin selama regenerasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mekanisme risiko dan prinsip pemantauan agar regenerasi dibahas sebagai proses dengan batas termal dan pelumasan, bukan sekadar penghilangan jelaga (Mollenhauer &amp; Tschöke, 2010; Robert Bosch GmbH, 2005).</p>
+<h4>Poin bahasan</h4><ul><li>Runaway thermal merujuk pada kenaikan temperatur yang sulit dikendalikan ketika panas oksidasi jelaga memperkuat kenaikan temperatur lokal. Risiko dipengaruhi massa dan sebaran jelaga, aliran, oksigen, serta kondisi substrat.</li><li>Post-injection dapat menyebabkan sebagian solar lolos ke dinding silinder dan bercampur dengan oli, terutama bila regenerasi sering dimulai tetapi tidak selesai. Pengenceran dapat menurunkan viskositas dan kemampuan pelumasan.</li><li>Strategi proteksi mencakup pemantauan temperatur dan kondisi mesin, penghentian atau penundaan regenerasi sesuai logika pabrikan, serta tindak lanjut bila ada indikasi oli terdilusi atau temperatur abnormal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pengenceran oli adalah penambahan bahan bakar pada pelumas yang mengubah sifatnya; tingkat bahayanya tidak dapat ditentukan dari bau atau satu gejala saja. Temperatur lokal dapat berbeda dari pembacaan sensor. ΔT menyatakan perubahan temperatur, sedangkan μ dapat dipakai untuk viskositas dinamis dalam Pa·s.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hubungan Q = m c<sub>p</sub> ΔT berguna untuk menjelaskan bahwa massa termal lebih kecil atau masukan panas lebih besar dapat mempercepat perubahan temperatur, tetapi bukan model runaway lengkap. Pemeriksaan oli dilakukan sesuai metode, interval, dan batas pabrikan; jangan mengubah oli berdasarkan perkiraan persentase pengenceran tanpa metode ukur yang tervalidasi. Ikuti lampu peringatan dan prosedur servis.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: kendaraan yang berulang kali menghentikan siklus regenerasi perlu dievaluasi untuk status regenerasi dan kondisi oli, bukan langsung dipaksa regenerasi. Latihan: uraikan bagaimana siklus yang terputus dapat menghubungkan strategi post-injection dengan pengenceran oli.</p>
+<h4>Batas Cakupan</h4><p>Tidak menetapkan ambang temperatur kerusakan, batas persentase solar dalam oli, atau tata cara penanganan keadaan darurat untuk semua model.</p>
+<h4>Keterkaitan</h4><p>Subbab ini melengkapi pembahasan pemicuan pada C dan memberi konteks bagi gejala kegagalan berulang pada E.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan satu kenaikan temperatur dengan runaway, mengabaikan gradien temperatur, atau menganggap semua bau bahan bakar pada oli membuktikan tingkat pengenceran tertentu.</p>
+</details>
+
+<details>
+<summary><h3>E. Indikator kegagalan regenerasi pada pola berkendara jarak pendek</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada gejala yang dapat mengindikasikan regenerasi tidak tuntas dan cara membedakannya dari diagnosis pasti.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan perjalanan pendek dan kondisi operasi dingin dengan peluang regenerasi terputus, sekaligus menyusun pendekatan pemeriksaan berbasis data kendaraan.</p>
+<h4>Poin bahasan</h4><ul><li>Perjalanan singkat atau berulang kali berhenti dapat membatasi waktu pada kondisi termal yang mendukung regenerasi dan meningkatkan kemungkinan siklus tertunda atau terputus.</li><li>Indikator yang mungkin muncul meliputi pesan DPF, lampu peringatan, regenerasi yang sering diminta, konsumsi bahan bakar yang berubah, kipas beroperasi setelah perjalanan, atau respons mesin berubah. Tidak satu pun gejala tersebut membuktikan penyebab secara tunggal.</li><li>Tekanan diferensial, estimasi beban jelaga, riwayat regenerasi, kode gangguan, temperatur, dan kondisi sensor perlu dinilai bersama. Pembacaan tekanan dipengaruhi aliran gas, titik ukur, dan kondisi saluran.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Regenerasi terputus berarti siklus yang dimulai tidak mencapai penyelesaian yang dikehendaki sistem. Δp adalah beda tekanan antara sisi hulu dan hilir DPF, biasanya dinyatakan dalam Pa atau kPa. Nilainya perlu dikaitkan dengan aliran dan prosedur diagnosis; ambang tidak universal (Stone (2012); Bosch (2022)).</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat jarak dan pola operasi, peringatan panel, kode gangguan, serta parameter langsung yang tersedia melalui alat diagnostik yang sesuai. Bandingkan Δp hanya pada kondisi uji yang ditetapkan pabrikan. Jika terdapat indikasi oli terdilusi, temperatur abnormal, atau peringatan DPF, arahkan pemeriksaan ke teknisi dan hindari mengasumsikan berkendara lebih lama akan selalu menyelesaikan masalah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh konseptual: pesan DPF yang muncul setelah banyak perjalanan pendek merupakan petunjuk untuk memeriksa riwayat regenerasi dan kode gangguan, bukan bukti tunggal DPF tersumbat. Latihan: pilih tiga data diagnostik yang perlu dikorelasikan sebelum menyimpulkan kegagalan regenerasi.</p>
+<h4>Batas Cakupan</h4><p>Tidak menetapkan jarak berkendara untuk regenerasi, ambang Δp, atau prosedur pemaksaan siklus. Ikuti buku pemilik dan panduan servis resmi.</p>
+<h4>Keterkaitan</h4><p>Subbab ini mengintegrasikan mekanisme A–D dengan gejala penggunaan sehari-hari dan keputusan pemeriksaan.</p>
+<h4>Kesalahan umum</h4><p>Menganggap kipas aktif atau konsumsi meningkat sebagai bukti tunggal kerusakan DPF, serta mengabaikan sensor, kebocoran, dan pola pemakaian kendaraan.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Akumulasi Abu (Ash), Pembersihan, dan Usia Pakai DPF</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas asal, sifat, perkiraan akumulasi abu, serta pilihan perawatan dan pelumas yang memengaruhi usia pakai filter partikulat diesel (DPF). Pembahasan menekankan prinsip diagnosis dan keselamatan kerja; batas servis, prosedur, serta kriteria penggantian harus mengikuti dokumentasi kendaraan dan peralatan yang digunakan.</p>
+  <details>
+  <summary><h3>A. Sumber abu tak terbakar dari aditif pelumas sulfated ash, fosfor, dan sulfur</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menelusuri bagaimana unsur dan aditif pelumas berkontribusi pada residu anorganik yang tertahan di DPF.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan asal abu DPF dan membedakan kandungan sulfated ash pada oli dari jumlah abu yang akhirnya tertahan di filter.</p>
+  <h4>Poin bahasan</h4><ul><li>Aditif deterjen berbasis logam, seperti senyawa kalsium atau magnesium, serta aditif anti-aus tertentu dapat membentuk komponen anorganik setelah pelumas masuk ke ruang bakar.</li><li>Fosfor dan sulfur merupakan unsur dalam sebagian aditif dan dapat berkontribusi pada deposit atau memengaruhi sistem pengendalian emisi; keduanya tidak boleh disamakan begitu saja dengan massa abu DPF.</li><li>Jalur masuk pelumas mencakup konsumsi normal melalui ring piston dan pemandu katup, kebocoran, atau kondisi operasi yang meningkatkan konsumsi oli.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p><em>Sulfated ash</em> adalah hasil pengukuran residu setelah sampel oli diuapkan, dibakar, dan diperlakukan sesuai metode uji; nilainya lazim dinyatakan sebagai persen massa. Nilai tersebut merupakan indikator komposisi oli, bukan pengukuran langsung massa abu di DPF. Gunakan w<sub>SA</sub> sebagai fraksi massa sulfated ash dalam oli, m<sub>oli</sub> sebagai massa oli yang terkonsumsi, dan f<sub>ret</sub> sebagai fraksi residu yang mencapai serta tertahan di DPF.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk taksiran awal berbasis asumsi, M<sub>abu,estimasi</sub> = m<sub>oli</sub> × w<sub>SA</sub> × f<sub>ret</sub>. Satuan massa harus konsisten; w<sub>SA</sub> dan f<sub>ret</sub> tidak bersatuan. Catat konsumsi oli selama interval yang diketahui, konversikan volume menjadi massa memakai densitas oli pada kondisi rujukan, lalu nyatakan bahwa model ini penyederhanaan: komposisi abu, pembakaran, pelepasan, dan penangkapan tidak seluruhnya tercermin oleh angka sulfated ash. Untuk diagnosis, utamakan data servis, spesifikasi oli, serta pengukuran DPF yang tervalidasi. (Heywood (2018); Mollenhauer &amp; Tschöke (2010))</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ilustratif: bila 1,00 kg oli terkonsumsi, w<sub>SA</sub> = 0,008 dan asumsi f<sub>ret</sub> = 0,50, taksiran residu tertahan ialah 1,00 × 0,008 × 0,50 = 0,004 kg = 4,0 g. Angka f<sub>ret</sub> di sini hanya asumsi latihan, bukan konstanta universal. Latihan: ulangi perhitungan untuk konsumsi oli 1,50 kg dengan nilai fraksi yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Subbab tidak menetapkan angka universal untuk kontribusi fosfor, sulfur, atau logam aditif terhadap massa abu; nilai aktual bergantung pada formulasi oli, mesin, dan pola operasi.</p>
+  <h4>Keterkaitan</h4><p>Asal abu menjadi dasar pembedaannya dari jelaga pada subbab B dan estimasi kapasitas simpan pada subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap seluruh sulfated ash dalam oli pasti tertahan di DPF, atau menafsirkan kadar fosfor dan sulfur sebagai massa abu yang terukur langsung.</p>
+  </details>
+  <details>
+  <summary><h3>B. Perbedaan sifat fisik jelaga (dapat dioksidasi) vs abu (residu permanen)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan jelaga dan abu untuk menjelaskan mengapa regenerasi membakar jelaga tetapi tidak mengosongkan seluruh DPF.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghubungkan sifat bahan yang tertangkap dengan perubahan tekanan diferensial, kebutuhan regenerasi, dan kebutuhan pembersihan berkala.</p>
+  <h4>Poin bahasan</h4><ul><li>Jelaga terutama berupa partikel karbon hasil pembakaran tidak sempurna; pada kondisi oksidasi yang sesuai, massanya dapat dikurangi melalui regenerasi.</li><li>Abu terdiri atas residu anorganik yang tidak terbakar dalam regenerasi DPF normal. Abu dapat menumpuk di saluran atau ujung kanal dan mengurangi volume simpan efektif.</li><li>Keduanya menambah hambatan aliran, tetapi respons terhadap suhu, oksigen, dan prosedur perawatan berbeda; tekanan saja tidak menentukan komposisi deposit.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Δp adalah beda tekanan melintasi DPF, biasanya dinyatakan dalam kPa atau bar; laju alir gas, suhu, dan kondisi filter memengaruhi nilainya. Regenerasi adalah proses oksidasi jelaga yang dikendalikan sistem mesin. Pembersihan abu adalah tindakan servis untuk mengeluarkan residu dari filter, bukan regenerasi. Istilah “residu permanen” berarti tidak dihilangkan oleh regenerasi normal, bukan bahwa abu mustahil dikeluarkan dengan metode servis yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada satu persamaan Δp yang berlaku untuk semua DPF: hambatan bergantung pada geometri, aliran, temperatur, jelaga, abu, dan kondisi sensor. Perbandingan diagnosis harus dilakukan pada titik operasi yang sebanding dan memakai prosedur pabrikan. Sebelum menyimpulkan filter tersumbat abu, periksa selang tekanan, sensor, kebocoran gas buang, serta riwayat regenerasi. Evaluasi perubahan Δp sebelum dan sesudah regenerasi dapat membantu menilai komponen jelaga, tetapi tidak mengukur abu secara langsung. (Bosch (2022); Mollenhauer &amp; Tschöke (2010))</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh konseptual: setelah regenerasi yang berhasil, Δp dapat turun karena jelaga berkurang; bila sisa hambatan tetap tinggi pada aliran dan suhu pembanding, penyebab lain, termasuk abu atau kerusakan, perlu diperiksa. Tidak tersedia hitungan numerik yang sah tanpa data karakteristik filter dan titik uji. Latihan: jelaskan mengapa menaikkan suhu regenerasi bukan metode yang tepat untuk menghilangkan abu anorganik.</p>
+  <h4>Batas Cakupan</h4><p>Uraian tidak memberikan ambang Δp universal atau prosedur paksa regenerasi. Nilai batas serta keputusan servis harus merujuk spesifikasi kendaraan dan alat diagnosis.</p>
+  <h4>Keterkaitan</h4><p>Pembedaan jelaga dan abu menjadi prasyarat interpretasi kapasitas sisa, tekanan balik dasar, serta pemilihan metode pembersihan pada subbab C dan D.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap regenerasi menghilangkan abu, atau menyimpulkan bahwa Δp tinggi membuktikan akumulasi abu tanpa memeriksa kondisi pengukuran dan komponen terkait.</p>
+  </details>
+  <details>
+  <summary><h3>C. Estimasi sisa kapasitas simpan abu dan dampak pada kenaikan tekanan balik dasar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyusun pendekatan estimasi kapasitas abu yang tersisa dan menerangkan keterbatasan hubungan antara akumulasi abu dengan tekanan balik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membantu pembaca menilai kecenderungan usia pakai DPF tanpa menganggap perkiraan abu sebagai pengganti pengukuran atau diagnosis pabrikan.</p>
+  <h4>Poin bahasan</h4><ul><li>Kapasitas simpan abu adalah batas rancangan atau batas servis yang ditentukan untuk suatu filter; angkanya tidak seragam antarjenis DPF.</li><li>Perkiraan massa abu dapat dimulai dari riwayat konsumsi oli dan spesifikasi pelumas, tetapi ketidakpastian faktor retensi dan kondisi mesin harus dinyatakan.</li><li>Akumulasi abu dapat menurunkan volume efektif serta menaikkan hambatan dasar pada kondisi aliran sebanding; hubungan kuantitatif memerlukan karakterisasi filter.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>M<sub>kap</sub> ialah kapasitas simpan abu acuan dalam g, M<sub>abu</sub> ialah perkiraan massa abu dalam g, dan M<sub>sisa</sub> ialah kapasitas yang belum terpakai. Fraksi kapasitas tersisa dapat ditulis R = (M<sub>kap</sub> − M<sub>abu</sub>)/M<sub>kap</sub> × 100%. Rumus ini hanya bermakna bila batas kapasitas dan estimasi massa merujuk filter yang sama serta tidak menghasilkan nilai negatif yang ditafsirkan sebagai kapasitas fisik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun catatan servis, konsumsi oli, jenis oli, jarak tempuh, regenerasi, dan penggantian komponen. Estimasikan M<sub>abu</sub> dengan model yang dinyatakan beserta asumsinya; bandingkan dengan M<sub>kap</sub> yang disediakan produsen. Untuk tekanan balik, ukur Δp pada laju alir dan suhu gas yang dapat dibandingkan, kemudian bandingkan dengan spesifikasi kendaraan. Jangan mengubah Δp menjadi massa abu memakai rumus umum: kurva tekanan terhadap aliran bergantung pada rancangan kanal, distribusi deposit, temperatur, dan kondisi sensor. (Bosch (2022); Stone (2012))</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk kapasitas acuan 120 g dan estimasi isi 30 g, R = (120 − 30)/120 × 100% = 75%. Ini adalah persentase kapasitas tersisa menurut asumsi angka contoh, bukan keputusan bahwa filter aman tanpa batas. Latihan: hitung R bila kapasitas acuan 160 g dan estimasi isi 40 g.</p>
+  <h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan umur pakai dalam kilometer, kapasitas abu nominal, atau batas tekanan balik. Nilai tersebut memerlukan data spesifik kendaraan dan prosedur servis resmi.</p>
+  <h4>Keterkaitan</h4><p>Estimasi kapasitas membantu menentukan kapan pemeriksaan atau pembersihan patut dipertimbangkan; tindakan pembersihan dibahas pada subbab D, sedangkan pengendalian sumber abu dibahas pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap nilai R sebagai pengukuran langsung, memakai data kapasitas filter lain, atau membandingkan tekanan pada laju alir dan kondisi termal yang berbeda.</p>
+  </details>
+  <details>
+  <summary><h3>D. Metode pembersihan DPF di bengkel (pneumatik, termal, dan hidrolik terkendali)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum pilihan metode pembersihan DPF dan menempatkan keselamatan, validasi, serta kesesuaian filter sebagai syarat utama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengenalkan pertimbangan bengkel untuk memilih pembersihan yang sesuai kondisi filter, tanpa menggantikan prosedur produsen atau pelatihan teknisi.</p>
+  <h4>Poin bahasan</h4><ul><li>Pembersihan pneumatik memakai aliran udara terarah untuk membantu mengeluarkan deposit lepas; efektivitasnya bergantung pada konfigurasi alat, arah aliran, dan kondisi substrat.</li><li>Pembersihan termal dapat mengoksidasi residu karbon dalam peralatan terkendali, tetapi tidak membakar abu anorganik; pemanasan berlebih atau tidak merata berisiko merusak substrat.</li><li>Pembersihan hidrolik terkendali menggunakan cairan dan pembilasan dengan kompatibilitas material, pengeringan, serta pengelolaan limbah yang benar.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Substrat adalah elemen berpori keramik atau material lain yang membentuk kanal DPF. Pembersihan terkendali berarti metode, tekanan, temperatur, cairan, dan pengeringan mengikuti batas peralatan serta petunjuk pembuat filter. “Sebelum” dan “sesudah” harus merujuk pengukuran yang setara, termasuk kondisi sensor dan metode uji.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur kerja umum: konfirmasi diagnosis kendaraan; lepas filter sesuai prosedur; dokumentasikan identitas dan kondisi; inspeksi retak, leleh, deformasi, atau kontaminasi; pilih metode yang disetujui untuk filter tersebut; lakukan pembersihan dan pengeringan; lalu ukur massa, aliran, atau Δp sebelum dan sesudah memakai metode tervalidasi. Jangan menerapkan tekanan udara, temperatur, atau tekanan cairan yang tidak ditetapkan produsen alat. Gunakan ventilasi dan pengendalian debu yang sesuai, alat pelindung diri, serta perlakuan limbah menurut ketentuan setempat. Filter yang rusak struktural mungkin perlu diganti, bukan dibersihkan. (Bosch (2005); Bosch (2022))</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh keputusan: filter dengan substrat retak tidak dinyatakan layak hanya karena aliran meningkat setelah pembersihan; integritas dan kriteria servis tetap harus dipenuhi. Latihan: susun daftar pemeriksaan yang membedakan diagnosis sebelum pelepasan, inspeksi fisik, pemilihan metode, dan verifikasi hasil.</p>
+  <h4>Batas Cakupan</h4><p>Bagian ini tidak memberikan setelan tekanan, suhu, durasi, bahan kimia, atau instruksi rinci pengoperasian mesin pembersih. Ikuti petunjuk produsen filter, peralatan, serta aturan keselamatan dan limbah.</p>
+  <h4>Keterkaitan</h4><p>Hasil pemeriksaan kapasitas dan tekanan pada subbab C membantu menilai kebutuhan servis; pengurangan sumber abu melalui pilihan oli dijelaskan pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua filter dapat dicuci, mengeringkan tanpa verifikasi, mengabaikan retak atau pelelehan, dan menilai keberhasilan hanya dari perubahan tekanan tanpa prosedur pembanding.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pemilihan oli mesin rendah-SAPS (low-ash) untuk memperpanjang usia DPF</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara memilih pelumas yang sesuai sistem aftertreatment agar kontribusi residu dari konsumsi oli dapat dikendalikan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghubungkan spesifikasi oli rendah-SAPS dengan perlindungan DPF, kebutuhan pelumasan mesin, dan kepatuhan pada rekomendasi pabrikan.</p>
+  <h4>Poin bahasan</h4><ul><li>SAPS merujuk pada sulfated ash, phosphorus, dan sulfur; kategori rendah-SAPS membatasi karakteristik tertentu, tetapi batas tepatnya ditentukan spesifikasi produk dan standar yang dirujuk.</li><li>Oli yang sesuai membantu mengurangi masukan prekursor abu melalui oli yang terkonsumsi, tetapi tidak menghentikan akumulasi abu sepenuhnya.</li><li>Viskositas, persetujuan pabrikan, kelas performa, kondisi operasi, dan interval penggantian tetap harus sesuai; memilih angka sulfated ash terendah saja tidak cukup.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Low-SAPS adalah deskripsi kategori formulasi pelumas dengan pembatasan kandungan sulfated ash, fosfor, dan sulfur sesuai spesifikasi yang dinyatakan. Nilai pada lembar data teknis harus dibaca bersama metode uji, kelas performa, viskositas, dan persetujuan kendaraan. Abu rendah bukan berarti “tanpa aditif” atau jaminan DPF tidak perlu dibersihkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan: periksa buku servis untuk spesifikasi dan persetujuan oli yang diwajibkan; cocokkan kelas viskositas dan performa; verifikasi bahwa label produk menyatakan persetujuan yang relevan, bukan sekadar klaim umum; lalu ikuti interval penggantian yang ditetapkan. Catat konsumsi oli dan periksa penyebab konsumsi berlebih. Jangan mengganti oli yang dipersyaratkan dengan produk lain hanya karena angka sulfated ash lebih rendah, sebab kecocokan pelumasan dan ketahanan mesin juga penting. Sistem SCR yang memakai DEF/AdBlue memiliki persyaratan cairan tersendiri; ISO 22241-1:2019 dan ISO 22241-3:2017 berlaku untuk cairan tersebut, bukan sebagai spesifikasi oli mesin. (Heywood (2018); Regulation (EU) 2024/1257 (Euro 7, 2024))</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh pemilihan: bila buku servis mensyaratkan kelas performa dan persetujuan tertentu, pilih oli yang memenuhi keduanya sekalipun produk lain mengiklankan kandungan abu lebih rendah. Tidak ada hitungan numerik yang sah untuk memperkirakan tambahan usia DPF hanya dari label oli. Latihan: identifikasi tiga informasi yang harus dicocokkan antara buku servis dan lembar data oli.</p>
+  <h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan merek, viskositas, kelas performa, atau interval penggantian universal. Gunakan rekomendasi khusus mesin dan pasar kendaraan.</p>
+  <h4>Keterkaitan</h4><p>Oli yang tepat membantu mengendalikan salah satu sumber abu pada subbab A, sementara pemantauan kapasitas dan servis tetap diperlukan sesuai subbab C dan D.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan low-SAPS dengan bebas abu, memakai oli tanpa persetujuan yang diwajibkan, atau menganggap oli rendah-SAPS dapat memperbaiki DPF yang sudah tersumbat atau rusak.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Kimia dan Arsitektur SCR dengan AUS 32 (AdBlue/DEF)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas mutu larutan AUS 32, pembentukan amonia, reaksi pada katalis SCR, pilihan material katalis, dan pengendalian amonia tersisa. Cakupan dibatasi pada prinsip kimia dan fungsi komponen; kalibrasi kendaraan, prosedur sertifikasi, serta petunjuk perbaikan khusus pabrikan tidak dibahas.</p>
+
+  <details>
+  <summary><h3>A. Spesifikasi fluida AUS 32 sesuai ISO 22241-1:2019 (target 32,5% m/m urea)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan komposisi, satuan kadar, mutu, dan penanganan AUS 32 sebagai pereaksi sistem SCR.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan arti target kadar urea 32,5% berdasarkan massa, membedakan spesifikasi fluida dari kebutuhan mesin, dan menunjukkan mengapa kebersihan serta ketertelusuran produk penting bagi operasi SCR.</p>
+  <h4>Poin bahasan</h4><ul><li>AUS 32 adalah larutan urea bermutu otomotif dalam air murni, dengan kadar sasaran 32,5% m/m; angka tersebut menyatakan fraksi massa, bukan fraksi volume.</li><li>Mutu fluida ditentukan melalui persyaratan standar yang mencakup karakteristik komposisi dan pengotor; kontaminasi dapat mengganggu injektor, membentuk endapan, atau merusak katalis.</li><li>Penyimpanan dan pemindahan harus mencegah pencampuran dengan bahan bakar, minyak, air tidak sesuai, debu, atau wadah yang meninggalkan residu. Gunakan produk dan prosedur penanganan yang memenuhi standar terkait.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan <em>w</em><sub>urea</sub> untuk fraksi massa urea dan <em>m</em> untuk massa. Kadar 32,5% m/m berarti 32,5 g urea dalam setiap 100 g larutan, bukan 32,5 g dalam 100 mL. AUS 32 adalah nama larutan; AdBlue merupakan nama dagang yang digunakan di sejumlah pasar, sedangkan DEF adalah istilah umum yang lazim di Amerika Utara.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Fraksi massa dihitung dengan <em>w</em><sub>urea</sub> = <em>m</em><sub>urea</sub>/<em>m</em><sub>larutan</sub>; persentase massa = 100 × <em>w</em><sub>urea</sub>%. Dalam pemeriksaan mutu, ambil sampel dengan alat bersih, gunakan metode analisis yang sesuai standar, dan bandingkan hasil serta batas penerimaan dengan ISO 22241-1:2019. Jangan menyimpulkan kadar hanya dari volume atau tampilan visual. Rujukan standar untuk mutu dan penanganan: (ISO 22241-1:2019); (ISO 22241-3:2017).</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk 200 g larutan tepat pada target 32,5% m/m, massa urea = 0,325 × 200 g = 65 g; massa bagian air dan komponen larutan lainnya = 200 − 65 = 135 g. <strong>Latihan:</strong> Hitung massa urea dalam 500 g larutan pada kadar sasaran, lalu jelaskan mengapa hasilnya tidak langsung menyatakan volume urea yang harus dituang.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan prosedur pengujian laboratorium terperinci, masa simpan universal, atau batas penerimaan di luar yang dinyatakan dalam standar. Nilai spesifikasi resmi harus diperiksa pada edisi standar yang berlaku, bukan diturunkan dari contoh target.</p>
+  <h4>Keterkaitan</h4><p>Komposisi larutan menyediakan urea untuk tahap konversi menjadi NH<sub>3</sub> pada Subbab B; kualitas fluida juga memengaruhi keandalan injeksi dan kinerja katalis pada Subbab C sampai E. (Bosch (2022))</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan persen massa dengan persen volume, menganggap semua larutan urea dapat dipakai sebagai AUS 32, atau mengabaikan kebersihan wadah dan alat pengisian.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Reaksi termolisis dan hidrolisis urea menjadi amonia (NH3) di pipa pencampur</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan urutan reaksi dan kondisi pencampuran yang mengubah urea terinjeksi menjadi NH<sub>3</sub> sebelum gas mencapai katalis SCR.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menerangkan bahwa AUS 32 tidak bertindak langsung sebagai pereduksi utama pada permukaan SCR: air menguap, urea mengalami dekomposisi termal, lalu spesies antara dihidrolisis untuk menyediakan NH<sub>3</sub>.</p>
+  <h4>Poin bahasan</h4><ul><li>Injektor menyemprotkan larutan ke aliran gas buang; penguapan, ukuran tetesan, suhu, turbulensi, dan geometri pipa memengaruhi penguraian serta pemerataan pereaksi.</li><li>Termolisis urea menghasilkan NH<sub>3</sub> dan asam isosianat (HNCO); hidrolisis HNCO dengan air menghasilkan NH<sub>3</sub> dan CO<sub>2</sub>.</li><li>Pencampuran yang tidak memadai atau suhu yang tidak mendukung dapat menyebabkan distribusi NH<sub>3</sub> tidak seragam dan pembentukan endapan. Desain sistem mengupayakan penguapan dan konversi memadai tanpa menganggap satu suhu sebagai batas universal.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>NH<sub>3</sub> adalah amonia, HNCO adalah asam isosianat, dan CO<sub>2</sub> adalah karbon dioksida. Istilah termolisis menunjuk penguraian urea oleh pemanasan; hidrolisis menunjuk reaksi HNCO dengan air. Pipa pencampur atau mixer membantu menghomogenkan aliran, tetapi bukan pengganti reaksi kimia.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persamaan ideal termolisis: CO(NH<sub>2</sub>)<sub>2</sub> → NH<sub>3</sub> + HNCO. Persamaan ideal hidrolisis: HNCO + H<sub>2</sub>O → NH<sub>3</sub> + CO<sub>2</sub>. Persamaan keseluruhan: CO(NH<sub>2</sub>)<sub>2</sub> + H<sub>2</sub>O → 2NH<sub>3</sub> + CO<sub>2</sub>. Persamaan ini menyatakan stoikiometri ideal, bukan jaminan konversi seketika pada semua kondisi. Analisis desain mempertimbangkan temperatur gas, waktu tinggal, penguapan, pencampuran, dan potensi endapan. (Heywood (2018)); (Mollenhauer &amp; Tschöke (2010))</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Dari persamaan keseluruhan, 1 mol urea menghasilkan secara stoikiometris 2 mol NH<sub>3</sub>. Dengan massa molar urea ≈ 60,06 g/mol dan NH<sub>3</sub> ≈ 17,03 g/mol, 60,06 g urea berpotensi menghasilkan 34,06 g NH<sub>3</sub> pada konversi ideal. <strong>Latihan:</strong> Tentukan jumlah mol NH<sub>3</sub> teoritis dari 0,20 mol urea dan sebutkan dua faktor yang dapat membuat keluaran aktual berbeda.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan stoikiometri tidak memodelkan kinetika, kesetimbangan, penguapan tetesan, reaksi samping, atau efisiensi konversi aktual. Nilai suhu operasi dan geometri pencampur harus diperoleh dari data sistem yang ditinjau, bukan diasumsikan berlaku untuk semua mesin.</p>
+  <h4>Keterkaitan</h4><p>NH<sub>3</sub> yang terbentuk menjadi pereaksi untuk reduksi NO<sub>x</sub> di katalis SCR pada Subbab C. Ketidakseragaman NH<sub>3</sub> di hulu dapat meningkatkan NH<sub>3</sub> lolos dan beban pengendalian ASC pada Subbab E. (Bosch (2005))</p>
+  <h4>Kesalahan umum</h4><p>Menganggap urea langsung bereaksi sebagai NH<sub>3</sub>, mengabaikan HNCO sebagai spesies antara, atau menyamakan hasil stoikiometris ideal dengan laju konversi aktual.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Reaksi reduksi selektif NO dan NO2 menjadi N2 dan H2O pada katalis SCR</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas reaksi SCR dengan NH<sub>3</sub>, pengaruh komposisi NO/NO<sub>2</sub>, dan makna selektivitas dalam konversi NO<sub>x</sub>.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana NH<sub>3</sub> yang tersedia bereaksi pada situs katalis untuk mengubah oksida nitrogen menjadi nitrogen molekuler dan air, serta mengapa rasio NO terhadap NO<sub>2</sub> dan kondisi gas buang memengaruhi jalur reaksi.</p>
+  <h4>Poin bahasan</h4><ul><li>NO dan NO<sub>2</sub> merupakan komponen utama NO<sub>x</sub> yang relevan bagi reaksi SCR; katalis menyediakan permukaan aktif dan mempercepat reaksi tanpa menjadi pereaksi bersih secara stoikiometris.</li><li>Untuk dominasi NO, reaksi standar ideal adalah 4NH<sub>3</sub> + 4NO + O<sub>2</sub> → 4N<sub>2</sub> + 6H<sub>2</sub>O. Untuk campuran NO dan NO<sub>2</sub> dengan jumlah mol setara, reaksi cepat ideal adalah 2NH<sub>3</sub> + NO + NO<sub>2</sub> → 2N<sub>2</sub> + 3H<sub>2</sub>O.</li><li>Selektivitas berarti mengutamakan pembentukan N<sub>2</sub> dibanding produk nitrogen yang tidak diinginkan; kinerja juga dipengaruhi temperatur, ruang-waktu, komposisi gas, kondisi katalis, dan pasokan NH<sub>3</sub>.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>NO<sub>x</sub> adalah kelompok oksida nitrogen yang terutama mencakup NO dan NO<sub>2</sub>. Rasio NO<sub>2</sub>/NO<sub>x</sub> menyatakan fraksi NO<sub>2</sub> dalam total mol NO dan NO<sub>2</sub> pada basis yang sama. SCR berarti reduksi katalitik selektif; N<sub>2</sub> adalah produk nitrogen sasaran dan H<sub>2</sub>O adalah air.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan persamaan setara untuk memeriksa kebutuhan NH<sub>3</sub> teoritis, lalu bedakan kebutuhan stoikiometris dari dosis aktual yang dikendalikan sistem. Reaksi standar di atas menunjukkan rasio ideal 1 mol NH<sub>3</sub> per mol NO; reaksi cepat menunjukkan 2 mol NH<sub>3</sub> per 2 mol total NO dan NO<sub>2</sub>. Persamaan tidak memasukkan penyimpanan NH<sub>3</sub> pada katalis, reaksi samping, atau keterbatasan perpindahan massa. (Stone (2012)); (Bosch (2022))</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Jika umpan ideal mengandung 10 mol NO dan tersedia O<sub>2</sub> sesuai persamaan standar, kebutuhan teoritis NH<sub>3</sub> adalah 10 mol; produk teoritisnya 10 mol N<sub>2</sub> dan 15 mol H<sub>2</sub>O. <strong>Latihan:</strong> Untuk campuran 3 mol NO dan 3 mol NO<sub>2</sub>, hitung kebutuhan NH<sub>3</sub> menurut reaksi cepat, lalu jelaskan mengapa kebutuhan lapangan dapat berbeda.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan disajikan sebagai reaksi ideal setara, bukan model kinetika atau jaminan emisi keluaran tertentu. Subbab ini tidak menetapkan temperatur optimum, rasio dosis universal, ataupun batas emisi kendaraan; nilai tersebut bergantung pada formulasi katalis dan strategi kendali.</p>
+  <h4>Keterkaitan</h4><p>Komposisi NO/NO<sub>2</sub> dan temperatur membantu menentukan pemilihan katalis pada Subbab D. NH<sub>3</sub> yang tidak terpakai setelah reaksi berhubungan langsung dengan fungsi ASC pada Subbab E. (Regulation (EU) 2024/1257 (Euro 7, 2024))</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua NO<sub>x</sub> memiliki reaktivitas identik, menyamakan rasio stoikiometris dengan dosis injeksi, atau menafsirkan selektivitas sebagai konversi sempurna pada seluruh kondisi.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan katalis SCR berbasis Cu-zeolite, Fe-zeolite, dan V2O5-WO3/TiO2</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan keluarga katalis berdasarkan ciri umum, rentang penggunaan, dan pertimbangan rekayasa tanpa menganggap satu material unggul pada semua aplikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghubungkan komposisi katalis dengan kebutuhan temperatur, ketahanan, integrasi sistem, dan sasaran emisi. Perbandingan digunakan untuk memahami kompromi desain, bukan sebagai panduan pemilihan produk tanpa data uji dan kondisi operasi.</p>
+  <h4>Poin bahasan</h4><ul><li>Cu-zeolite umumnya dikenal memiliki aktivitas SCR yang baik pada kondisi temperatur relatif rendah hingga menengah dan banyak dipakai pada sistem kendaraan modern; stabilitas termal serta ketahanannya harus dinilai untuk siklus operasi yang dituju.</li><li>Fe-zeolite dapat menawarkan ketahanan temperatur tinggi yang berguna pada kondisi tertentu, tetapi karakter aktivitas dan responsnya berbeda dari Cu-zeolite. Hasil aktual bergantung pada struktur zeolit, formulasi, penuaan, dan kondisi gas.</li><li>Katalis V<sub>2</sub>O<sub>5</sub>-WO<sub>3</sub>/TiO<sub>2</sub> merupakan keluarga oksida yang banyak dibahas untuk aplikasi diesel; pemilihan mempertimbangkan jendela temperatur, durabilitas, potensi reaksi samping, ukuran, serta integrasi dengan sistem pembersihan gas buang.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Zeolit adalah material berpori kristalin yang dapat menjadi penyangga situs logam aktif seperti Cu atau Fe. V<sub>2</sub>O<sub>5</sub>, WO<sub>3</sub>, dan TiO<sub>2</sub> masing-masing adalah oksida vanadium, tungsten, dan titanium dalam formulasi katalis. Istilah aktivitas menggambarkan laju reaksi pada kondisi tertentu; durabilitas menggambarkan kemampuan mempertahankan fungsi setelah paparan operasi dan penuaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada persamaan tunggal yang cukup untuk memilih katalis. Bandingkan data konversi NO<sub>x</sub> terhadap temperatur, selektivitas N<sub>2</sub>, pembentukan NH<sub>3</sub> tersimpan atau lolos, ketahanan hidrotermal, kompatibilitas dengan komposisi gas, dan kehilangan tekanan. Pengujian harus memakai kondisi representatif serta membedakan katalis segar dari katalis yang telah menua. (Mollenhauer &amp; Tschöke (2010)); (Bosch (2022))</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Katalis X mengonversi 90 mol dari 100 mol NO<sub>x</sub> yang masuk pada kondisi uji tertentu; konversinya = (90/100) × 100% = 90%. Angka itu hanya berlaku pada kondisi uji tersebut dan tidak membuktikan X selalu lebih baik daripada katalis Y. <strong>Latihan:</strong> Susun tiga parameter tambahan yang perlu dibandingkan sebelum memilih material untuk siklus operasi dengan temperatur berubah-ubah.</p>
+  <h4>Batas Cakupan</h4><p>Rentang aktivitas dan ketahanan tidak diberi sebagai angka universal karena bergantung pada formulasi, desain monolit, penuaan, dan kondisi mesin. Hindari menyimpulkan komposisi kimia saja cukup untuk memprediksi umur atau kinerja sistem lengkap.</p>
+  <h4>Keterkaitan</h4><p>Pilihan katalis menentukan respons terhadap NH<sub>3</sub> dan NO<sub>x</sub> yang dibahas pada Subbab B dan C, serta memengaruhi beban NH<sub>3</sub> yang dapat mencapai ASC di Subbab E. (Heywood (2018))</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan satu keluarga katalis selalu terbaik, membandingkan data dari temperatur atau prosedur uji berbeda, dan mengabaikan penuaan, racun katalis, serta integrasi dengan komponen setelahnya.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Peran ammonia slip catalyst (ASC) untuk mencegah pelepasan NH3 berlebih</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan posisi dan fungsi ASC untuk mengurangi NH<sub>3</sub> yang lolos dari SCR, beserta batas pengendaliannya dan potensi reaksi samping.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menerangkan bahwa ASC merupakan komponen hilir yang membantu mengendalikan emisi amonia tidak bereaksi, sekaligus menekankan bahwa kinerjanya bergantung pada desain, temperatur, komposisi gas, dan kondisi katalis.</p>
+  <h4>Poin bahasan</h4><ul><li>NH<sub>3</sub> dapat lolos ketika dosis pereaksi melebihi kebutuhan lokal, pencampuran tidak seragam, temperatur berubah, atau kapasitas reaksi dan penyimpanan pada SCR tidak sesuai dengan kondisi aliran.</li><li>ASC ditempatkan setelah SCR atau diintegrasikan pada susunan katalitik hilir untuk mengoksidasi NH<sub>3</sub> yang tersisa, dengan sasaran membatasi pelepasan NH<sub>3</sub> ke atmosfer.</li><li>Desain ASC perlu mengendalikan selektivitas produk: oksidasi NH<sub>3</sub> tidak boleh dianggap otomatis hanya menghasilkan N<sub>2</sub>; pembentukan NO<sub>x</sub> atau produk lain perlu dinilai berdasarkan katalis dan kondisi operasi.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Ammonia slip adalah NH<sub>3</sub> yang melewati sistem pengolahan gas buang tanpa bereaksi. ASC adalah katalis pengendali slip amonia. Konversi NH<sub>3</sub> menyatakan fraksi NH<sub>3</sub> yang dihilangkan antara inlet dan outlet komponen, sedangkan selektivitas produk menyatakan proporsi produk yang terbentuk melalui jalur reaksi tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk basis molar konsisten, konversi NH<sub>3</sub> dapat dihitung sebagai <em>X</em><sub>NH3</sub> = [(<em>n</em><sub>in</sub> − <em>n</em><sub>out</sub>)/<em>n</em><sub>in</sub>] × 100%, dengan <em>n</em> sebagai laju alir molar NH<sub>3</sub>. Pengukuran inlet dan outlet perlu dibandingkan pada kondisi yang sepadan dan metode analisis tervalidasi. Nilai konversi saja belum menunjukkan selektivitas terhadap N<sub>2</sub>; ukur pula spesies nitrogen relevan. (Bosch (2005)); (ISO 22241-3:2017)</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Bila laju molar NH<sub>3</sub> masuk ASC 10 mmol/s dan keluar 2 mmol/s, konversinya = [(10 − 2)/10] × 100% = 80%. Hasil ini tidak dengan sendirinya membuktikan seluruh NH<sub>3</sub> berubah menjadi N<sub>2</sub>. <strong>Latihan:</strong> Jika aliran masuk 8 mmol/s dan keluar 1 mmol/s, hitung konversi NH<sub>3</sub> dan sebutkan satu pengukuran tambahan untuk menilai selektivitas produk.</p>
+  <h4>Batas Cakupan</h4><p>ASC bukan pengganti kendali dosis AUS 32 maupun katalis SCR. Subbab ini tidak menentukan ambang slip, formulasi katalis, atau posisi komponen yang berlaku untuk semua kendaraan; persyaratan regulasi dan strategi pabrikan harus dirujuk sesuai aplikasi. (Regulation (EU) 2024/1257 (Euro 7, 2024))</p>
+  <h4>Keterkaitan</h4><p>ASC menerima gas keluaran SCR, sehingga kinerja dan kondisi katalis hulu, mutu AUS 32, serta pencampuran di pipa berpengaruh terhadap beban NH<sub>3</sub> yang harus ditangani.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap ASC menghapus seluruh NH<sub>3</sub> pada semua kondisi, menafsirkan penurunan NH<sub>3</sub> sebagai bukti pembentukan N<sub>2</sub> tanpa mengukur produk, atau memakai ASC untuk menutupi dosis dan pencampuran SCR yang tidak tepat.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Sistem Dosing, Penyimpanan, dan Risiko Kristalisasi DEF</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan jalur penyimpanan dan penakaran DEF, perilaku larutan AUS 32 pada suhu rendah, serta faktor yang memicu deposit urea. Pembahasan dibatasi pada prinsip sistem dan pemeriksaan mutu; kalibrasi, ambang diagnostik, serta prosedur servis harus mengikuti dokumentasi kendaraan dan standar yang berlaku.</p>
+  <details>
+  <summary><h3>A. Komponen modul dosing, injektor DEF berpendingin, dan pompa membran</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menelusuri fungsi komponen dari tangki hingga injeksi ke saluran gas buang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memetakan aliran DEF dan menjelaskan bagaimana pompa, katup, sensor, serta injektor menghasilkan penakaran terkendali tanpa mencampur larutan dengan bahan bakar.</p>
+  <h4>Poin bahasan</h4><ul><li>Modul umumnya mencakup tangki, saringan, pompa, saluran, pengendali tekanan, sensor suhu dan level, serta injektor.</li><li>Pompa membran memindahkan cairan melalui perubahan volume ruang pompa; katup satu arah mengatur arah aliran.</li><li>Injektor yang didinginkan oleh cairan mesin atau rancangan termal lain membatasi paparan panas, tetapi detail pendinginan bergantung pada desain.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>DEF adalah cairan AUS 32, yakni larutan urea bermutu untuk sistem SCR. Tekanan <em>p</em> dinyatakan dalam bar atau Pa, laju massa <em>ṁ</em> dalam kg/s, dan laju volume <em>Q</em> dalam m³/s. Pompa membran bukan alat untuk mengubah konsentrasi larutan. (Bosch (2022); ISO 22241-1:2019)</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hubungan dasar debit massa dan volume ialah <em>ṁ</em> = <em>ρQ</em>, dengan <em>ρ</em> sebagai densitas dalam kg/m³. Penelusuran sistem dimulai dari spesifikasi cairan, pemeriksaan kebocoran, kondisi saringan dan konektor, lalu verifikasi tekanan serta perintah injektor memakai prosedur pabrikan; jangan membuka saluran bertekanan tanpa prosedur pelepasan tekanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika <em>ρ</em> = 1.090 kg/m³ dan <em>Q</em> = 1,0 × 10<sup>−6</sup> m³/s, maka <em>ṁ</em> = 0,00109 kg/s = 1,09 g/s. Latihan: jelaskan dua kemungkinan penyebab debit aktual lebih kecil daripada debit perintah tanpa langsung menyimpulkan bahwa pompa rusak.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan tekanan kerja, laju dosing, pin konektor, atau strategi kendali universal; nilainya khusus kendaraan dan sistem.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar untuk memahami pembekuan pada subbab B dan deposit pada subbab D. (Mollenhauer &amp; Tschöke (2010); Bosch (2005))</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua injektor identik, menguji pompa tanpa memastikan cairan dan jalur balik, atau menyamakan gejala tekanan rendah dengan kerusakan pompa sebelum memeriksa sumbatan dan kebocoran.</p>
+  </details>
+  <details>
+  <summary><h3>B. Sifat titik beku eutektik AUS 32 (-11 °C) dan strategi pemanasan tangki</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan pembekuan larutan AUS 32 dari pemulihan fungsi sistem setelah suhu naik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan titik beku eutektik sekitar −11 °C dan prinsip pengelolaan DEF beku tanpa menganggap pembekuan sebagai kerusakan permanen.</p>
+  <h4>Poin bahasan</h4><ul><li>AUS 32 mengandung sekitar 32,5% urea berdasarkan massa; komposisi eutektik berkaitan dengan titik beku minimum campuran.</li><li>Pembekuan dapat terjadi saat kendaraan berhenti dalam suhu rendah, sementara kapasitas tangki perlu mengakomodasi perubahan volume.</li><li>Pemanas tangki atau saluran membantu pencairan; kendali biasanya mengaktifkannya sesuai suhu dan strategi sistem.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Titik beku eutektik adalah suhu karakteristik komposisi campuran tertentu, bukan jaminan bahwa setiap bagian sistem langsung siap berdosing pada −11 °C. Suhu dinyatakan dalam °C, fraksi massa urea sebagai <em>w</em>, dan energi pemanasan sebagai <em>Q</em>. (ISO 22241-1:2019; Bosch (2022))</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perkiraan energi pemanasan tanpa perubahan fase ialah <em>Q</em> = <em>mc</em><sub>p</sub>Δ<em>T</em>, dengan massa <em>m</em> dalam kg, kalor jenis <em>c</em><sub>p</sub> dalam J/(kg·K), dan Δ<em>T</em> dalam K. Persamaan ini tidak mencakup kalor laten pembekuan atau kehilangan panas. Diagnosis dilakukan dengan memeriksa suhu, status pemanas, suplai listrik, dan apakah cairan telah mencair merata sesuai petunjuk pabrikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ideal: untuk 2,0 kg cairan, <em>c</em><sub>p</sub> diasumsikan 3.500 J/(kg·K), dan kenaikan suhu 10 K, energi sensibel ialah 2,0 × 3.500 × 10 = 70.000 J = 70 kJ; ini bukan energi total pencairan. Latihan: sebutkan dua alasan mengapa waktu pencairan nyata dapat lebih panjang dari perkiraan ideal.</p>
+  <h4>Batas Cakupan</h4><p>Nilai energi contoh tidak menggantikan data kalorimetri, rancangan pemanas, atau strategi operasi kendaraan tertentu.</p>
+  <h4>Keterkaitan</h4><p>Pemanasan dan pencairan yang tidak seragam dapat memengaruhi ketersediaan dosing; mutu cairan tetap perlu dijaga sebagaimana subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap DEF beku kehilangan mutu secara otomatis, menambahkan bahan antibeku, atau memanaskan tangki dengan api terbuka. Ketiganya bukan pengganti prosedur yang disetujui pabrikan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Aturan penyimpanan dan penanganan sesuai ISO 22241-3:2017</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menekankan perlindungan mutu DEF dari kontaminasi selama penyimpanan dan pemindahan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghubungkan praktik kebersihan, pemilihan wadah, dan ketertelusuran dengan persyaratan penanganan yang dirujuk dalam ISO 22241-3:2017.</p>
+  <h4>Poin bahasan</h4><ul><li>Gunakan wadah dan peralatan pemindah yang sesuai untuk DEF, bersih, tertutup, serta tidak pernah dipakai untuk cairan lain yang dapat mencemari.</li><li>Lindungi produk dari debu, air asing, bahan bakar, minyak, deterjen, dan kontak dengan logam atau material yang tidak kompatibel.</li><li>Kelola stok berdasarkan identitas produk, kondisi penyimpanan, masa simpan yang dinyatakan pemasok, dan prinsip masuk lebih dahulu digunakan lebih dahulu.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Kontaminasi ialah masuknya zat atau partikel asing yang dapat mengubah mutu atau mengganggu sistem SCR. ISO 22241-3:2017 menjadi rujukan penanganan, pengangkutan, dan penyimpanan; rincian pelaksanaan harus diperiksa pada edisi standar dan petunjuk pemasok yang berlaku. (ISO 22241-3:2017)</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus universal untuk menentukan kelayakan batch dari tampilan saja. Prosedur praktis: verifikasi label dan segel, gunakan alat khusus DEF, hindari pengembalian cairan terbuka ke wadah asal, catat tanggal penerimaan dan kondisi penyimpanan, serta karantina batch yang dicurigai terkontaminasi. Jangan menyaring atau mengencerkan produk sebagai cara memperbaiki mutu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh hitungan: stok 180 L dibagi rata ke 6 wadah kompatibel menghasilkan 180 ÷ 6 = 30 L per wadah; pembagian ini hanya perhitungan kapasitas, bukan ketentuan standar. Latihan: susun tiga langkah untuk mencegah kontaminasi ketika mengisi tangki kendaraan dari wadah servis.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan ini bukan reproduksi standar dan tidak menetapkan suhu simpan, masa simpan, atau spesifikasi material di luar dokumen resmi.</p>
+  <h4>Keterkaitan</h4><p>Penanganan bersih mempertahankan konsentrasi yang diperiksa pada subbab E serta mengurangi risiko gangguan dosing. (ISO 22241-1:2019)</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan corong bengkel bersama, membiarkan tutup terbuka, menilai mutu hanya dari warna, atau mencampur sisa dari batch berbeda tanpa verifikasi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Mekanisme pembentukan deposit kristal urea pada mixer dan ujung injektor</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan jalur fisik dan kimia yang dapat menghasilkan deposit ketika semprotan DEF tidak menguap dan bercampur secara memadai.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan pembentukan kristal dari gangguan lain dan mengidentifikasi kondisi operasi yang meningkatkan risiko deposit pada injektor serta mixer SCR.</p>
+  <h4>Poin bahasan</h4><ul><li>Tetesan besar, pembasahan permukaan dingin, distribusi semprotan buruk, atau waktu tinggal dan pencampuran yang tidak memadai dapat meninggalkan cairan di dinding.</li><li>Air menguap dari lapisan DEF; konsentrasi urea meningkat dan residu dapat mengendap atau mengalami transformasi termal.</li><li>Geometri mixer, suhu gas buang, laju alir, lokasi injektor, dan pola dosing saling memengaruhi pembentukan serta pelepasan deposit.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Deposit adalah residu padat atau lengket yang terbentuk dari proses pengeringan dan reaksi lanjutan, bukan selalu kristal urea murni. Suhu gas buang <em>T</em> dinyatakan dalam °C; kualitas atomisasi dan distribusi aliran menentukan peluang penguapan serta pencampuran. (Heywood (2018); Mollenhauer &amp; Tschöke (2010))</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk tetesan ideal, skala waktu penguapan sering dianalisis secara empiris; tidak ada satu rumus sederhana yang memprediksi deposit semua geometri. Pemeriksaan mengikuti diagnosis pabrikan: baca kode gangguan, periksa pola semprotan dengan metode aman yang disetujui, amati mixer dan ujung injektor, lalu bandingkan suhu serta kondisi operasi. Hindari menyimpulkan penyebab hanya dari adanya kristal putih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh hitungan: bila fraksi massa urea 0,325 pada 100 g larutan, massa urea awal ialah 0,325 × 100 = 32,5 g; penguapan air dapat menaikkan konsentrasi residu, tetapi angka ini tidak menentukan massa deposit akhir. Latihan: sebutkan tiga kondisi yang dapat meningkatkan pembasahan dinding mixer.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memberikan prosedur pembersihan universal, suhu ambang pembentukan deposit, atau resep modifikasi kalibrasi mesin.</p>
+  <h4>Keterkaitan</h4><p>Komponen dosing pada subbab A menentukan semprotan, sementara pencemaran atau konsentrasi salah dari subbab C dan E dapat mengubah perilaku sistem. (Bosch (2005); Bosch (2022))</p>
+  <h4>Kesalahan umum</h4><p>Menganggap seluruh deposit larut air, mengikis permukaan tanpa izin, atau menaikkan dosis secara sembarang. Deposit dapat memiliki komposisi beragam dan kerusakan mekanis dapat memperburuk pencampuran.</p>
+  </details>
+  <details>
+  <summary><h3>E. Deteksi kualitas konsentrasi DEF dengan sensor refraktometer/ultrasonik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas prinsip pengukuran konsentrasi dan batas interpretasi sensor optik maupun akustik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana refraktometer dan sensor ultrasonik dapat membantu menilai konsentrasi DEF, serta mengapa hasil harus dikaitkan dengan suhu, kalibrasi, dan kebersihan sampel.</p>
+  <h4>Poin bahasan</h4><ul><li>Refraktometer mengukur indeks bias; hasilnya dikonversi ke konsentrasi menggunakan skala atau kurva yang sesuai untuk larutan urea.</li><li>Sensor ultrasonik mengamati sifat rambat suara, seperti waktu tempuh atau kecepatan bunyi, yang berubah bersama komposisi dan suhu.</li><li>Kontaminan, gelembung, kristal, suhu di luar kompensasi, dan kalibrasi yang keliru dapat menghasilkan pembacaan menyesatkan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Konsentrasi massa dapat dinyatakan sebagai persen massa atau g/L; ppm digunakan untuk fraksi jejak bila metode dan satuan analit dinyatakan jelas. Indeks bias <em>n</em> tidak berdimensi; laju suara <em>c</em> dinyatakan dalam m/s. Sensor kendaraan dapat memberi indikasi mutu, tetapi bukan pengganti analisis laboratorium untuk semua kontaminan. (ISO 22241-1:2019; Bosch (2022))</p>
+  <h4>Rumus &amp; prosedur</h4><p>Fraksi massa urea dihitung sebagai <em>w</em> = <em>m</em><sub>urea</sub>/<em>m</em><sub>larutan</sub>; persen massa = 100<em>w</em>%. Pengukuran refraksi atau ultrasonik memerlukan kurva kalibrasi yang sesuai, kompensasi suhu, sampel homogen, dan alat bersih. Ambil sampel dengan wadah khusus, ukur pada kondisi yang ditetapkan alat, lalu bandingkan dengan rentang spesifikasi yang berlaku; jangan menafsirkan angka mentah sebagai konsentrasi tanpa kurva.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh hitungan: 32,5 g urea dalam 100 g larutan memberi <em>w</em> = 32,5/100 = 0,325, atau 32,5% massa. Latihan: jelaskan mengapa pembacaan indeks bias dari sampel dingin perlu mengikuti kompensasi suhu alat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan toleransi sensor, algoritma kendaraan, atau ambang lulus universal; rujuk spesifikasi alat, standar, dan prosedur pabrikan.</p>
+  <h4>Keterkaitan</h4><p>Hasil pengukuran membantu menilai penyimpangan yang dapat berkontribusi pada masalah dosing dan deposit, tetapi perlu dikonfirmasi bila ada kecurigaan kontaminasi. (ISO 22241-3:2017; Regulation (EU) 2024/1257 (Euro 7, 2024))</p>
+  <h4>Kesalahan umum</h4><p>Mengukur pada prisma kotor, memakai skala untuk cairan lain, mengabaikan suhu, atau menganggap satu pembacaan ultrasonik dapat mengidentifikasi semua jenis kontaminan.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Sensor NOx, Sensor Partikulat, dan Kontrol Emisi Loop Tertutup</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum prinsip pengukuran sensor NOx dan partikulat, pemanfaatan sinyalnya untuk kendali SCR, serta verifikasi emisi kendaraan. Pembahasan berfokus pada konsep, prosedur pengujian, dan batas interpretasi; kalibrasi khusus pabrikan serta seluruh persyaratan homologasi tidak dirinci.</p>
+  <details>
+  <summary><h3>A. Prinsip kerja sensor NOx elektrokimia zirconia ruang ganda</h3></summary>
+  <p><strong>Catatan:</strong> Uraikan jalur gas, pemompaan oksigen, dan pengukuran NOx pada sensor zirconia dua ruang beserta keterbatasan interpretasinya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana sel elektrokimia zirconia yang dipanaskan mengubah respons terhadap NOx menjadi sinyal listrik, serta mengapa keluaran sensor perlu dikoreksi dan ditafsirkan sesuai kondisi operasi.</p>
+  <h4>Poin bahasan</h4><ul><li>Zirconia terstabilkan yttria menghantarkan ion O²⁻ pada suhu kerja; pemanas dan pengendali suhu menjaga respons dalam rentang rancangan.</li><li>Ruang pertama menggunakan sel pompa untuk mengatur oksigen gas sampel. Ruang kedua mengondisikan sampel sehingga reaksi elektrokimia NOx menghasilkan arus pompa yang berkaitan dengan konsentrasi NOx.</li><li>Elektronika sensor mengatur potensial sel dan mengolah arus; hasil dipengaruhi suhu, tekanan, aliran, komposisi gas, penuaan, serta strategi kalibrasi.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>NOx menyatakan terutama NO dan NO₂; keluaran lazim disajikan sebagai fraksi mol, misalnya ppm. Arus pompa I<sub>p</sub> dinyatakan dalam A. Hubungan I<sub>p</sub> dengan konsentrasi bukan konstanta universal: geometri ruang, suhu, rangkaian, dan kalibrasi menentukan fungsi pemetaan. Sinyal mentah tidak otomatis sama dengan konsentrasi NOx yang telah dikompensasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan hukum Faraday sebagai kerangka neraca muatan: n = Q/(zF), dengan n jumlah mol spesies yang bereaksi, Q = ∫I dt muatan dalam C, z jumlah elektron per mol reaksi, dan F ≈ 96 485 C/mol. Persamaan ini tidak langsung mengubah arus sensor menjadi ppm tanpa model reaksi, laju alir, dan kalibrasi. Prosedur karakterisasi: stabilkan suhu sensor; berikan gas acuan bersertifikat pada aliran terkendali; catat keluaran, tekanan, suhu, dan waktu stabil; ulangi pada beberapa kadar NOx dan oksigen; lalu bandingkan kurva dengan spesifikasi sensor. (Bosch (2022); Heywood (2018))</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika muatan terukur 0,193 C dan reaksi acuan melibatkan z = 2, maka n = 0,193/(2 × 96 485) ≈ 1,00 × 10<sup>−6</sup> mol. Nilai itu hanya jumlah setara muatan pada reaksi acuan, bukan kadar NOx gas tanpa data aliran dan kalibrasi. Latihan: jelaskan mengapa perubahan oksigen gas buang dapat memengaruhi sinyal ruang pertama walaupun kadar NOx tetap.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan rangkaian penggerak, suhu kerja, atau kurva kalibrasi tertentu karena nilainya berbeda menurut desain dan pemasok. Jangan menyimpulkan kegagalan katalis hanya dari satu pembacaan sensor tanpa pemeriksaan rangkaian, suhu, dan kondisi gas.</p>
+  <h4>Keterkaitan</h4><p>Prinsip pengondisian gas menjadi dasar pembahasan sensitivitas silang NH₃ pada subbab B; sinyal NOx terkalibrasi kemudian dapat digunakan sebagai umpan balik SCR pada subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan arus pompa dengan ppm secara langsung, mengabaikan pemanasan dan waktu stabilisasi, atau menganggap sensor NOx mengukur NO₂ saja. Pembacaan juga dapat bias akibat kebocoran, kontaminasi, variasi aliran, dan penuaan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pengukuran sensitivitas silang (cross-sensitivity) sensor NOx terhadap NH3</h3></summary>
+  <p><strong>Catatan:</strong> Tetapkan cara kuantitatif membedakan respons sensor terhadap NOx dan NH₃ dalam pengujian gas terkendali.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun metode pengujian untuk mengukur pengaruh NH₃ terhadap pembacaan sensor NOx, khususnya pada gas buang setelah SCR, tanpa menganggap respons tersebut identik pada semua jenis sensor.</p>
+  <h4>Poin bahasan</h4><ul><li>NH₃ yang lolos dari SCR dapat menimbulkan respons silang pada sebagian sensor karena reaksi elektrokimia atau mekanisme pengondisian gas.</li><li>Uji blanko dan campuran NOx–NH₃ harus memakai suhu, tekanan, aliran, oksigen, kelembapan, serta matriks gas yang terkendali.</li><li>Laporkan respons silang sebagai perubahan keluaran terhadap konsentrasi NH₃, beserta kondisi uji, ketidakpastian, dan rentang linear yang diamati.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>C<sub>N</sub> dan C<sub>A</sub> adalah konsentrasi NOx dan NH₃ dalam ppm; y adalah pembacaan sensor dalam satuan ppm-ekuivalen sesuai kalibrasi. Koefisien silang lokal S<sub>A</sub> = Δy/ΔC<sub>A</sub> memiliki satuan ppm-ekuivalen per ppm NH₃. Nilai ini merupakan karakteristik pengujian pada kondisi tertentu, bukan konstanta universal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur y<sub>0</sub> pada gas dasar dengan C<sub>A</sub> = 0 dan kadar NOx tetap. Naikkan NH₃ bertahap, catat y pada keadaan stabil, lalu hitung S<sub>A</sub> = (y<sub>2</sub> − y<sub>1</sub>)/(C<sub>A,2</sub> − C<sub>A,1</sub>) untuk rentang lokal. Lakukan pula uji NOx tanpa NH₃ sebagai pembanding. Gunakan gas standar, jalur sampel tahan NH₃, pemantauan suhu dan aliran, serta prosedur keselamatan; periksa adsorpsi pada selang dan waktu pemulihan. Laporkan replikasi dan ketidakpastian, bukan hanya satu titik. (Bosch (2022); Mollenhauer &amp; Tschöke (2010))</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada C<sub>A</sub> yang berubah dari 0 menjadi 20 ppm, pembacaan berubah dari 100 menjadi 112 ppm-ekuivalen. Maka S<sub>A</sub> = (112 − 100)/(20 − 0) = 0,60 ppm-ekuivalen per ppm NH₃. Ini kemiringan lokal hasil uji, bukan faktor koreksi yang berlaku untuk semua kondisi. Latihan: sebutkan variabel gas yang harus dijaga tetap agar perubahan y dapat dikaitkan dengan NH₃.</p>
+  <h4>Batas Cakupan</h4><p>Metode ini tidak menetapkan konsentrasi uji atau batas penerimaan universal. Batas harus mengikuti spesifikasi sensor, tujuan pengujian, dan prosedur laboratorium yang berlaku. Koreksi perangkat lunak memerlukan validasi tambahan pada campuran gas representatif.</p>
+  <h4>Keterkaitan</h4><p>Hasilnya membantu menafsirkan pembacaan sensor hilir SCR pada subbab D. Pengendali dapat salah mengestimasi NOx bila respons NH₃ tidak dibedakan dari NOx aktual.</p>
+  <h4>Kesalahan umum</h4><p>Menguji NH₃ tanpa mengendalikan NOx dan oksigen, mengabaikan waktu adsorpsi, atau melaporkan koefisien tanpa kondisi uji. Menganggap pembacaan tinggi selalu berarti NOx tinggi juga dapat menyesatkan saat slip NH₃ terjadi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Prinsip kerja sensor partikulat resistif (soot sensor) untuk OBD</h3></summary>
+  <p><strong>Catatan:</strong> Terangkan perubahan resistansi akibat jelaga, siklus regenerasi elemen, dan pemakaian sinyal untuk diagnosis OBD.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana sensor resistif mendeteksi akumulasi jelaga pada elemen elektroda dan bagaimana perubahan tersebut dapat mendukung pemantauan kondisi sistem filtrasi partikulat.</p>
+  <h4>Poin bahasan</h4><ul><li>Elemen sensor memiliki elektroda terpisah; deposit jelaga konduktif yang menjembatani celah mengubah konduktansi dan resistansi listrik.</li><li>Rangkaian mengukur respons pada tegangan atau arus yang ditetapkan, lalu menggunakan ambang dan riwayat waktu untuk menentukan akumulasi atau kebutuhan regenerasi elemen.</li><li>Pemanasan terkendali membakar deposit dan memulihkan kondisi awal; siklus ini memungkinkan pemantauan berulang, tetapi rentan terhadap residu abu dan kontaminasi.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>R adalah resistansi dalam Ω dan G = 1/R adalah konduktansi dalam S. Sensor mendeteksi deposit pada elemen lokal; keluarannya bukan pengukuran langsung massa partikulat seluruh aliran buang. OBD adalah diagnosis di kendaraan yang memantau fungsi sistem terkait emisi dan mendeteksi kondisi di luar kriteria rancangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk pendekatan rangkaian sederhana, R = V/I, dengan V dalam V dan I dalam A. Pada elemen nyata, respons dapat nonlinier dan dipengaruhi suhu, geometri deposit, serta rangkaian pengondisi sinyal. Prosedur evaluasi meliputi pemeriksaan catu dan konektor, pengukuran respons elemen bersih, paparan atau simulasi deposit sesuai metode pemasok, pengamatan perubahan sinyal, lalu verifikasi pemulihan setelah regenerasi. Validasi OBD memerlukan pengujian kondisi normal dan gangguan yang ditetapkan prosedur resmi; jangan menghubungkan nilai resistansi tertentu dengan massa jelaga tanpa kurva kalibrasi. (Bosch (2022); Mollenhauer &amp; Tschöke (2010))</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rangkaian memberi V = 5,0 V dan mengukur I = 0,50 mA. Maka R = 5,0/0,00050 = 10 000 Ω = 10 kΩ, dan G = 0,00010 S. Perhitungan ini menggambarkan parameter listrik, bukan massa jelaga. Latihan: jelaskan mengapa residu yang tertinggal setelah pemanasan dapat menggeser respons elemen dari kondisi bersih.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci algoritme ambang OBD, ambang diagnosis, atau rancangan pemanas tertentu. Kalibrasi, lokasi pemasangan, dan strategi pemulihan bergantung pada sistem kendaraan dan spesifikasi pemasok.</p>
+  <h4>Keterkaitan</h4><p>Sinyal sensor membantu menilai fungsi pemantauan partikulat dan melengkapi diagnosis DPF. Data ini berbeda dari konsentrasi partikulat yang diukur dengan instrumen emisi laboratorium atau pengukuran di jalan.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sensor membaca massa jelaga total secara langsung, mengabaikan kondisi elemen dan kabel, atau menyamakan respons sesaat dengan ambang gangguan. Regenerasi yang tidak tuntas dan abu dapat mengubah kondisi dasar.</p>
+  </details>
+  <details>
+  <summary><h3>D. Kontrol dosing SCR berbasis model penyimpanan amonia dan umpan balik NOx</h3></summary>
+  <p><strong>Catatan:</strong> Jelaskan hubungan antara penyimpanan NH₃ pada katalis, perintah dosing urea, dan koreksi berbasis sensor NOx.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menggambarkan arsitektur kendali yang mengestimasi NH₃ tersimpan pada katalis SCR, menghitung kebutuhan reduktan, dan mengoreksi perintah dosing menggunakan umpan balik sensor.</p>
+  <h4>Poin bahasan</h4><ul><li>Model penyimpanan memperkirakan NH₃ yang teradsorpsi dari dosing, reaksi, desorpsi, dan kondisi termal katalis.</li><li>Perintah urea memperhitungkan aliran gas, kadar NOx masuk, suhu, konversi urea menjadi NH₃, serta sasaran konversi dan batas slip NH₃.</li><li>Sensor NOx hulu dan hilir memberi informasi beban serta hasil konversi; logika kendali menyelaraskan model dengan pengukuran sambil membatasi respons terhadap gangguan dan keterlambatan transport.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>m<sub>NH₃,stored</sub> menyatakan massa NH₃ tersimpan dalam g; u<sub>urea</sub> adalah laju dosing larutan, dengan satuan yang ditentukan sistem; C<sub>in</sub> dan C<sub>out</sub> adalah konsentrasi NOx hulu dan hilir. Keadaan penyimpanan bergantung pada suhu dan riwayat operasi. Larutan AUS 32 mengandung 32,5% massa urea dalam air sesuai spesifikasi yang relevan; jumlah yang didosing tidak sama dengan NH₃ yang langsung tersedia di katalis. (ISO 22241-1:2019; ISO 22241-3:2017)</p>
+  <h4>Rumus &amp; prosedur</h4><p>Neraca keadaan konseptual dapat ditulis d m<sub>NH₃,stored</sub>/dt = ṁ<sub>ads</sub> − ṁ<sub>react</sub> − ṁ<sub>des</sub>, dengan setiap laju dalam g/s. Ini neraca massa, bukan model kinetika lengkap; laju harus diidentifikasi dan divalidasi untuk katalis yang diuji. Prosedur pengembangan: karakterisasi sensor, identifikasi respons katalis pada beberapa suhu dan aliran, estimasi keadaan penyimpanan, uji transien dosing, lalu verifikasi umpan balik terhadap NOx hilir dan slip NH₃ menggunakan instrumen acuan. (Bosch (2022); Heywood (2018))</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: selama 10 s, model memperkirakan adsorpsi 0,80 g/s, reaksi 0,50 g/s, dan desorpsi 0,10 g/s. Perubahan massa tersimpan = (0,80 − 0,50 − 0,10) × 10 = 2,0 g. Nilai ini hanya hasil neraca contoh; parameter nyata harus berasal dari kalibrasi. Latihan: jelaskan respons yang mungkin diperlukan saat suhu katalis turun dan model memperkirakan kapasitas penyimpanan meningkat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memberikan peta dosing, parameter kontrol, atau ambang slip universal. Algoritme produksi harus mempertimbangkan keselamatan, batas emisi, variasi bahan bakar, penuaan, ketidakpastian sensor, dan perlindungan perangkat keras.</p>
+  <h4>Keterkaitan</h4><p>Subbab A dan B menjelaskan mutu sinyal NOx serta gangguan NH₃; subbab E membahas verifikasi kendaraan. Mutu model penyimpanan diuji terutama pada perubahan beban dan suhu, bukan hanya keadaan tunak.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan pembacaan sensor hilir sebagai satu-satunya dasar dosing, mengabaikan keterlambatan gas, atau menganggap seluruh urea langsung menjadi NH₃. Model penyimpanan yang tidak dikoreksi dapat menumpuk galat dan memicu underdosing atau overdosing.</p>
+  </details>
+  <details>
+  <summary><h3>E. Verifikasi kepatuhan emisi dalam pemakaian nyata (RDE/ISC)</h3></summary>
+  <p><strong>Catatan:</strong> Susun kerangka verifikasi emisi kendaraan pada kondisi jalan dan pemeriksaan dalam layanan, dengan membedakan pengukuran, evaluasi, dan keputusan kepatuhan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memetakan tahapan untuk menilai emisi kendaraan dalam pemakaian nyata serta menjelaskan peran peralatan portabel, pencatatan kondisi operasi, dan ketentuan regulasi yang berlaku.</p>
+  <h4>Poin bahasan</h4><ul><li>RDE menilai emisi pada perjalanan jalan dengan perangkat pengukuran portabel; rute, kondisi lingkungan, massa kendaraan, dan keadaan operasi harus terdokumentasi.</li><li>ISC merujuk pemeriksaan kesesuaian kendaraan dalam layanan menurut kerangka yang berlaku; cakupan, prosedur, dan kriteria tidak boleh diasumsikan sama untuk semua kategori kendaraan.</li><li>Validitas data memerlukan pemeriksaan kebocoran, kalibrasi alat, sinkronisasi waktu, kualitas bahan bakar, serta pencatatan temperatur dan strategi regenerasi DPF.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>RDE adalah pengujian emisi berkendara nyata; ISC adalah pemeriksaan kesesuaian dalam layanan. PEMS mengukur komponen emisi dan parameter gas buang selama perjalanan. Hasil konsentrasi atau laju emisi harus ditafsirkan menurut metode pengolahan, batas hukum, faktor yang diizinkan, dan kategori kendaraan yang sesuai. Regulation (EU) 2024/1257 (Euro 7, 2024) menetapkan kerangka regulasi Euro 7; prosedur rinci harus dirujuk pada ketentuan pelaksana yang berlaku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk neraca emisi, massa selama interval dapat dihitung dari laju massa: m = ∫ṁ dt, dengan m dalam g, ṁ dalam g/s, dan t dalam s. Konversi konsentrasi menjadi laju massa memerlukan aliran gas buang dan koreksi basis yang sesuai; rumus tidak menggantikan metode regulasi. Rencana verifikasi: tentukan kendaraan dan ketentuan berlaku; periksa kalibrasi PEMS; pasang serta uji kebocoran; rekam perjalanan dan parameter operasi; tandai regenerasi dan anomali; validasi mutu data; lalu evaluasi menurut prosedur resmi. (Regulation (EU) 2024/1257 (Euro 7, 2024); Bosch (2022))</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika laju emisi konstan 0,020 g/s selama 300 s, massa interval adalah m = 0,020 × 300 = 6,0 g. Perhitungan ilustratif ini belum menjadi hasil kepatuhan karena tidak mencakup seluruh perjalanan, koreksi, atau kriteria regulasi. Latihan: sebutkan tiga catatan operasi yang membantu menafsirkan lonjakan emisi selama perjalanan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan batas emisi, faktor kesesuaian, komposisi rute, atau prosedur kelulusan numerik. Nilai dan tata cara harus diperiksa pada teks regulasi serta dokumen teknis resmi yang berlaku untuk kendaraan dan tanggal pengujian.</p>
+  <h4>Keterkaitan</h4><p>Data jalan menguji kinerja terpadu sensor, kendali SCR, DPF, dan strategi regenerasi. Hasil laboratorium tetap berguna untuk diagnosis, tetapi tidak menggantikan verifikasi pemakaian nyata yang diwajibkan.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan kepatuhan dari satu titik pembacaan, mengabaikan mutu aliran atau kalibrasi PEMS, dan membandingkan hasil dengan batas yang salah kategori. Penghilangan segmen perjalanan tanpa dasar prosedural juga dapat membuat evaluasi tidak sah.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Diagnostik Opasitas Asap, OBD-II, dan Mode Kerusakan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyusun cara membaca opasitas, warna asap, DTC, dan data operasi untuk mengarahkan diagnosis diesel secara sistematis. Nilai ambang, prosedur uji, serta arti DTC tetap harus dicocokkan dengan regulasi dan dokumentasi kendaraan yang diuji; bab ini bukan pengganti prosedur pabrikan.</p>
+
+  <details>
+  <summary><h3>A. Prinsip pengukuran opasitas asap (koefisien k, m-1) pada pengujian diesel</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan pengukuran atenuasi cahaya oleh asap diesel dan penafsiran koefisien serapan cahaya tanpa menyamakan hasilnya dengan kadar massa partikulat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memahami prinsip opasimeter, satuan koefisien opasitas, dan faktor prosedural yang memengaruhi hasil uji. Pembaca diarahkan untuk membedakan pembacaan instrumen dari diagnosis sumber kerusakan.</p>
+  <h4>Poin bahasan</h4><ul><li>Opasimeter mengukur pengurangan intensitas cahaya saat berkas melewati kolom gas buang.</li><li>Nilai k dipengaruhi panjang lintasan optik, kondisi alat, suhu, dan kestabilan aliran sampel.</li><li>Uji percepatan bebas harus mengikuti prosedur resmi, termasuk kondisi pemanasan mesin dan keselamatan area kerja.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Koefisien serapan cahaya k dinyatakan dalam m<sup>−1</sup>. Untuk lintasan optik efektif L dalam m, I<sub>0</sub> adalah intensitas cahaya awal dan I intensitas setelah melewati asap. Opasitas fraksional N menyatakan bagian cahaya yang terhalang; N bukan persentase massa jelaga. Hubungan optik ideal mengasumsikan atenuasi eksponensial sepanjang lintasan (Heywood (2018); Stone (2012)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hubungan Beer–Lambert: I/I<sub>0</sub> = e<sup>−kL</sup>, sehingga k = −ln(I/I<sub>0</sub>)/L. Jika N = 1 − I/I<sub>0</sub>, maka k = −ln(1 − N)/L. Verifikasi nol dan kalibrasi alat, pastikan probe dan saluran bersih, lalu jalankan urutan uji yang disyaratkan. Catat nilai, kondisi mesin, dan identitas alat; jangan membandingkan hasil dari panjang lintasan berbeda tanpa koreksi yang sah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lintasan L = 0,43 m dan transmisi cahaya I/I<sub>0</sub> = 0,50. k = −ln(0,50)/0,43 = 1,61 m<sup>−1</sup> (pembulatan). Latihan: hitung k jika transmisi 0,70 pada lintasan 0,40 m, lalu jelaskan mengapa hasil tersebut tidak langsung menyatakan massa jelaga.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan ambang lulus universal dan tidak mengonversi k menjadi g/km atau massa partikulat. Ambang dan siklus uji bergantung pada aturan yang berlaku serta spesifikasi kendaraan.</p>
+  <h4>Keterkaitan</h4><p>Hasil opasitas menjadi petunjuk awal untuk dibandingkan dengan warna asap, DTC, dan data tekanan udara serta DPF pada subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan opasitas dengan massa jelaga, mengabaikan panjang lintasan, memakai alat tanpa pemeriksaan, atau menarik kesimpulan dari satu pembacaan yang tidak stabil.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Korelasi asap hitam, asap putih, dan asap biru dengan kerusakan subsistem</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan warna asap sebagai petunjuk awal yang harus dikonfirmasi dengan kondisi mesin, pemeriksaan fisik, dan data diagnostik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membangun hubungan yang masuk akal antara gejala visual dan subsistem diesel, tanpa menganggap warna asap sebagai bukti tunggal. Diagnosis dimulai dengan mencatat kapan gejala muncul: saat start dingin, akselerasi, beban tinggi, deselerasi, atau regenerasi DPF.</p>
+  <h4>Poin bahasan</h4><ul><li>Asap hitam menunjukkan pembentukan jelaga berlebih atau oksidasi jelaga yang tidak memadai.</li><li>Asap putih dapat berupa kondensasi sementara, bahan bakar tak terbakar, atau uap pendingin; konteks suhu dan durasi penting.</li><li>Asap biru biasanya mengarah pada pembakaran oli, tetapi kabut oli dari sistem ventilasi atau turbo juga perlu diperiksa.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>“Hitam”, “putih”, dan “biru” adalah deskripsi visual, bukan pengukuran kimia. Jelaga terbentuk ketika pencampuran atau ketersediaan oksigen tidak memadai; tetesan bahan bakar dan oli dapat mengubah penampakan gas buang. EGR, injeksi, turbo, ventilasi karter, pendingin, serta DPF dapat saling memengaruhi (Mollenhauer &amp; Tschöke (2010); Bosch (2022)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus warna-ke-komponen yang berlaku umum. Catat suhu mesin, beban, putaran, durasi gejala, dan bau atau residu yang terlihat. Untuk asap hitam, periksa filter udara, kebocoran boost, kendali injeksi, dan EGR. Untuk putih, bedakan uap kondensasi yang cepat hilang dari asap menetap; periksa pemanasan, injeksi, dan kehilangan cairan pendingin. Untuk biru, periksa konsumsi oli, ventilasi karter, turbo, serta kemungkinan oli masuk ke saluran masuk atau buang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh diagnostik: asap hitam saat akselerasi disertai tekanan boost aktual di bawah target dan DTC terkait aliran udara lebih konsisten dengan masalah suplai udara daripada kesimpulan langsung bahwa injektor rusak. Latihan: susun tiga pemeriksaan pembeda untuk asap putih saat start dingin yang hilang setelah mesin hangat.</p>
+  <h4>Batas Cakupan</h4><p>Warna asap tidak mengidentifikasi komponen secara pasti. Uji kompresi, pemeriksaan sistem pendingin, pengukuran tekanan, atau pemeriksaan injektor hanya dilakukan dengan metode dan batas aman pabrikan.</p>
+  <h4>Keterkaitan</h4><p>Gejala visual membantu memprioritaskan pembacaan DTC serta parameter live data dan freeze-frame pada subbab C dan E.</p>
+  <h4>Kesalahan umum</h4><p>Mengganti turbo atau injektor hanya berdasarkan warna asap, mengabaikan kondisi start dingin, dan menganggap setiap asap putih sebagai cairan pendingin yang terbakar.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Kode gangguan OBD (DTC) utama untuk rail pressure, EGR, DPF, dan SCR</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan kelompok DTC yang lazim dijumpai dan menekankan bahwa deskripsi kode harus diverifikasi terhadap kendaraan serta alat pemindai yang digunakan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menggunakan DTC sebagai titik awal pengujian terarah, bukan sebagai perintah otomatis untuk mengganti komponen. Kode dapat menunjukkan kondisi terdeteksi, sirkuit, rentang, atau performa sistem; penyebab akar masalah bisa berada di konektor, kebocoran, sensor, aktuator, maupun perangkat lunak.</p>
+  <h4>Poin bahasan</h4><ul><li>Tekanan rail: P0087 (terlalu rendah), P0088 (terlalu tinggi), dan P0089 (performa kendali regulator, dengan arti spesifik bergantung aplikasi).</li><li>EGR: P0401 menunjukkan aliran terdeteksi kurang dan P0402 aliran berlebih pada pemantauan yang relevan.</li><li>DPF: P2002 berkaitan dengan efisiensi filter, P2463 dengan akumulasi jelaga, dan P2452 dengan rangkaian sensor tekanan diferensial pada banyak aplikasi.</li><li>SCR: P20EE berkaitan dengan efisiensi katalis SCR di bawah ambang; P204F dan P20E8 dapat menunjuk performa sistem atau tekanan reduktan, sesuai definisi pabrikan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>DTC adalah kode diagnostik yang disimpan modul ketika syarat pemantauan terpenuhi. Status pending, confirmed, permanent, dan readiness memiliki arti berbeda. Kode generik tidak selalu memuat kondisi pengaktifan, strategi pemantauan, atau langkah perbaikan spesifik kendaraan (Bosch (2005); Bosch (2022)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada persamaan universal untuk menerjemahkan DTC menjadi komponen rusak. Sebelum menghapus kode, simpan semua DTC, status, freeze-frame, dan data pendamping. Verifikasi suplai listrik, konektor, kebocoran, serta kewajaran sensor; kemudian ikuti diagram dan tes pabrikan. Pada SCR, penanganan dan mutu AdBlue harus sesuai spesifikasi ISO 22241-1:2019 dan prosedur pengisian ISO 22241-3:2017.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: P2463 bersama tekanan diferensial tinggi belum cukup untuk memerintahkan penggantian DPF; periksa selang sensor, offset pembacaan, riwayat regenerasi, dan batas jelaga pabrikan. Latihan: untuk P0087, tuliskan dua kemungkinan gangguan suplai bahan bakar dan satu pemeriksaan awal yang aman.</p>
+  <h4>Batas Cakupan</h4><p>Daftar kode bersifat contoh, bukan cakupan lengkap. Arti rinci, kondisi set, dan strategi proteksi berbeda menurut tahun model, pasar, kalibrasi, serta pabrikan.</p>
+  <h4>Keterkaitan</h4><p>Kode harus dipadukan dengan warna asap, pengukuran opasitas, inspeksi boost, dan data langsung agar urutan diagnosis tidak melompat ke penggantian komponen.</p>
+  <h4>Kesalahan umum</h4><p>Menghapus DTC sebelum mencatat freeze-frame, menyamakan kode dengan komponen rusak, atau memaksa regenerasi DPF tanpa memeriksa prasyarat dan batas keselamatan.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Diagnostik kebocoran pipa udara tekan (boost leak) yang memicu asap dan DPF penuh</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menelusuri bagaimana kebocoran sisi udara tekan dapat mengurangi massa udara masuk, meningkatkan jelaga, dan mempercepat pemuatan DPF.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memberi alur pemeriksaan yang membedakan kebocoran saluran boost dari gangguan turbo, sensor, EGR, atau pembatasan gas buang. Pemeriksaan harus memakai batas tekanan dan metode yang disetujui pabrikan agar tidak merusak komponen atau menimbulkan bahaya (Robert Bosch GmbH, 2005; Robert Bosch GmbH, 2022).</p>
+  <h4>Poin bahasan</h4><ul><li>Kebocoran dapat terjadi pada selang, sambungan, intercooler, atau pipa yang retak dan sering lebih nyata saat beban meningkat.</li><li>Tekanan aktual yang tertinggal dari target, suara desis, bekas oli tipis di sambungan, dan asap hitam dapat mendukung dugaan, tetapi tidak membuktikannya sendiri.</li><li>Udara berlebih yang hilang mengganggu rasio udara-bahan bakar; jelaga yang meningkat menambah beban regenerasi DPF.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Boost adalah tekanan udara di sisi masuk setelah kompresor; sensor dapat melaporkan tekanan absolut atau tekanan relatif terhadap atmosfer. Tekanan diferensial DPF adalah beda tekanan sebelum dan sesudah filter. Bandingkan parameter hanya setelah memastikan jenis sensor, satuan, dan kondisi operasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tekanan relatif dapat dihitung sebagai p<sub>boost</sub> = p<sub>manifold,abs</sub> − p<sub>barometrik</sub>, jika keduanya merupakan tekanan absolut dalam satuan yang sama. Lakukan inspeksi visual pada mesin mati, periksa penguncian sambungan dan kerusakan, lalu gunakan uji kebocoran sesuai prosedur pabrikan. Jangan memberi tekanan melebihi batas komponen. Pada uji jalan terkontrol, bandingkan boost target dan aktual, MAF, posisi EGR, serta tekanan diferensial DPF; gunakan freeze-frame untuk menilai kapan selisih muncul.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tekanan manifold absolut 220 kPa dan tekanan barometrik 100 kPa menghasilkan boost relatif 120 kPa, atau 1,20 bar. Jika saat kondisi pembanding target lebih tinggi daripada aktual, selidiki kebocoran dan kendali turbo sebelum menyimpulkan turbo rusak. Latihan: jelaskan bagaimana kebocoran yang menetap dapat berkontribusi pada kenaikan jelaga dan regenerasi lebih sering.</p>
+  <h4>Batas Cakupan</h4><p>Besarnya tekanan uji dan nilai boost yang benar tidak universal. Hindari melepas pipa saat sistem panas atau bertekanan; ikuti petunjuk keselamatan dan spesifikasi kendaraan.</p>
+  <h4>Keterkaitan</h4><p>Temuan kebocoran perlu dicocokkan dengan asap pada subbab B, DTC pada subbab C, dan kondisi pencatatan live data pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap bekas oli tipis selalu berarti kebocoran besar, mengganti turbo tanpa uji, membandingkan tekanan absolut dengan relatif, atau melakukan uji bertekanan tanpa pembatas.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Pohon keputusan isolasi gangguan berbasis data langsung (live data freeze-frame)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merancang urutan keputusan berbasis bukti untuk menghubungkan gejala, kondisi saat DTC tersimpan, dan respons sistem ketika gangguan direproduksi secara aman.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengurangi diagnosis coba-coba dengan mengutamakan data yang relevan, validasi sensor, dan pemeriksaan paling sederhana sebelum pengujian lanjutan. Freeze-frame menjelaskan konteks saat pemantauan mendeteksi gangguan; live data menunjukkan perilaku saat ini dan tidak selalu mereproduksi kejadian terdahulu (Robert Bosch GmbH, 2005; Robert Bosch GmbH, 2022).</p>
+  <h4>Poin bahasan</h4><ul><li>Simpan kode, status, freeze-frame, jarak sejak penghapusan kode, dan readiness sebelum mengubah keadaan sistem.</li><li>Catat putaran, beban, suhu, tekanan atmosfer, boost target/aktual, MAF, rail pressure, EGR, tekanan diferensial DPF, dan status regenerasi bila tersedia.</li><li>Pisahkan pemeriksaan kualitas data sensor dari pengujian komponen yang dikendalikan modul.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Live data adalah parameter yang diperbarui saat alat diagnostik berkomunikasi dengan modul. Freeze-frame adalah rekaman kondisi tertentu saat DTC disetel. Δ berarti selisih antara nilai aktual dan target; tanda, satuan, dan definisi target perlu diperiksa sebelum membandingkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pohon keputusan: pertama, apakah gejala aktif? Jika tidak, pertahankan bukti dan periksa konektor, kebocoran, serta riwayat perbaikan; jangan memaksa reproduksi berbahaya. Jika ya, cocokkan freeze-frame dengan kondisi sekarang. Selanjutnya, bila tekanan rail aktual tidak mengikuti target, periksa pasokan dan kendali sesuai prosedur pabrikan; bila boost aktual rendah, periksa kebocoran, sensor, dan kendali turbo; bila aliran EGR atau MAF tidak wajar, uji rangkaian serta jalur EGR. Jika tekanan diferensial DPF tidak masuk akal, periksa selang dan sensor sebelum menilai filter. Untuk DTC SCR, periksa data sistem reduktan dan prasyarat pemantauan. Setelah temuan diverifikasi, lakukan perbaikan lalu uji ulang dan konfirmasi pemantauan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: freeze-frame P0087 terjadi saat beban tinggi; live data di stasioner menunjukkan tekanan rail normal. Ini tidak meniadakan gangguan intermiten, sehingga kondisi beban dan catatan pembanding perlu dicari sesuai prosedur pabrikan. Latihan: buat urutan keputusan untuk asap hitam, boost aktual rendah, dan P2463 tanpa menghapus kode terlebih dahulu.</p>
+  <h4>Batas Cakupan</h4><p>Parameter yang tersedia dan laju pembaruannya bergantung pada modul serta alat. Uji jalan hanya dilakukan bila aman dan sah; jangan menonaktifkan sistem emisi atau mengabaikan mode proteksi kendaraan.</p>
+  <h4>Keterkaitan</h4><p>Pohon keputusan menggabungkan hasil opasitas, korelasi warna asap, DTC, dan pemeriksaan kebocoran menjadi alur isolasi yang dapat ditelusuri.</p>
+  <h4>Kesalahan umum</h4><p>Menghapus bukti sebelum menyimpan data, membandingkan nilai pada kondisi operasi berbeda, memperlakukan satu parameter sebagai kepastian, atau mengabaikan status sensor dan satuannya.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 19: Perbandingan Emisi Diesel Modern vs Bensin GDI dan Hibrida</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan emisi, efisiensi, dan konsekuensi sistem kendali emisi diesel modern, bensin injeksi langsung (GDI), serta powertrain hibrida pada kondisi penggunaan yang relevan. Pembahasan bersifat konseptual dan metodologis; hasil kendaraan tertentu harus ditafsirkan berdasarkan siklus uji, kondisi operasi, kalibrasi, dan ketentuan hukum yang berlaku.</p>
+
+<details>
+<summary><h3>A. Perbandingan CO2 siklus nyata, NOx, PM/PN, dan efisiensi termal rem</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menata perbandingan emisi dan efisiensi dengan menegaskan pengaruh siklus, beban, suhu, dan batas sistem pengukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan kecenderungan emisi diesel, GDI, dan hibrida tanpa menganggap satu teknologi selalu unggul. Pembaca menghubungkan konsumsi bahan bakar dan CO<sub>2</sub> dengan efisiensi, lalu menilai NOx serta massa dan jumlah partikel (PM/PN) dalam konteks operasi dan aftertreatment. Perbandingan harus menyatakan apakah nilai merupakan hasil siklus laboratorium, pengukuran jalan, atau estimasi, serta apakah mencakup kendaraan utuh atau mesin saja (Heywood (2018); Stone (2012)).</p>
+<h4>Poin bahasan</h4><ul><li>Diesel umumnya bekerja dengan rasio kompresi dan efisiensi termal rem tinggi, tetapi pembentukan NOx dipengaruhi suhu pembakaran, ketersediaan oksigen, beban, dan strategi EGR.</li><li>GDI dapat menghasilkan campuran lokal kaya dan partikel, terutama pada kondisi tertentu; katalis tiga-arah memerlukan kondisi operasi yang sesuai untuk mengendalikan polutan gas.</li><li>Hibrida dapat menurunkan konsumsi bahan bakar melalui pemulihan energi dan pemindahan titik operasi, tetapi hasil CO<sub>2</sub> bergantung pada siklus, muatan baterai, dan strategi kendali. Nilai emisi nyata tidak boleh dibandingkan tanpa kondisi uji yang sepadan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>CO<sub>2</sub> dinyatakan dalam g/km atau g/kWh sesuai batas pengukuran; NOx dalam mg/km, mg/kWh, atau ppm dengan dasar pelaporan yang dinyatakan; PM sebagai massa dan PN sebagai jumlah partikel per jarak atau energi kerja. Efisiensi termal rem η<sub>b</sub> adalah daya rem berguna dibagi laju masukan energi bahan bakar. Siklus nyata merujuk pada operasi aktual atau prosedur jalan yang ditetapkan, bukan satu kondisi tunak.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan η<sub>b</sub> = P<sub>b</sub>/(ṁ<sub>f</sub>·LHV), dengan P<sub>b</sub> dalam W, ṁ<sub>f</sub> dalam kg/s, dan LHV dalam J/kg, sehingga η<sub>b</sub> tak berdimensi. Untuk perbandingan konsumsi dan CO<sub>2</sub>, tetapkan bahan bakar, jarak, muatan, suhu awal, lintasan, serta keadaan muatan baterai; laporkan satuan, metode, dan ketidakpastian. Jangan mengubah ppm menjadi massa tanpa data aliran gas, keadaan referensi, dan konversi yang sesuai (Heywood (2018); Bosch (2022)).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh hitungan: mesin menghasilkan P<sub>b</sub> = 30 kW, memakai bahan bakar 2,0 g/s, dan LHV = 42 MJ/kg. Maka laju energi bahan bakar = 0,002 kg/s × 42.000 kJ/kg = 84 kW, sehingga η<sub>b</sub> = 30/84 = 0,357 ≈ 35,7%. Latihan: jelaskan mengapa angka CO<sub>2</sub> dua kendaraan dari siklus berbeda tidak cukup untuk menyimpulkan keunggulan powertrain.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyajikan peringkat universal atau angka emisi kendaraan tanpa data uji yang dapat ditelusuri. Pengaruh variasi bahan bakar, kondisi atmosfer, penuaan, dan ketidakpastian alat hanya dibahas sebagai faktor interpretasi, bukan model prediksi lengkap.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar untuk pembahasan filter partikel pada subbab B, suhu aftertreatment hibrida pada C, serta pemantauan dan daya tahan pada D. Pembaca memakai kerangka pembandingan yang sama saat menilai biaya sistem pada E.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan PM dengan PN; menganggap efisiensi rem sebagai efisiensi seluruh kendaraan; membandingkan g/km dengan mg/kWh tanpa konversi yang sah; mengabaikan energi listrik dan perubahan muatan baterai; serta menyimpulkan emisi jalan dari satu titik operasi mesin.</p>
+</details>
+
+<details>
+<summary><h3>B. Kesamaan dan perbedaan DPF pada diesel vs GPF pada bensin GDI</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membandingkan fungsi, regenerasi, dan batas operasional DPF serta GPF sebagai perangkat penangkap partikel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan prinsip filtrasi partikel pada diesel dan GDI serta memperlihatkan mengapa kesamaan struktur tidak berarti kesamaan kondisi kerja. DPF diesel lazim menerima jelaga dari pembakaran kompresi dan dapat memerlukan pengelolaan regenerasi yang terencana. GPF menangani partikel dari mesin bensin injeksi langsung; suhu gas buang dan strategi mesin-katalis memengaruhi oksidasi jelaga serta integrasi fungsi katalitik (Mollenhauer &amp; Tschöke (2010); Bosch (2022)).</p>
+<h4>Poin bahasan</h4><ul><li>Keduanya menggunakan substrat berpori dan saluran berselang-seling untuk menangkap partikel, dengan perubahan tekanan yang dapat dipakai sebagai salah satu petunjuk beban filter.</li><li>DPF memerlukan perhatian pada akumulasi jelaga, abu yang tidak terbakar, regenerasi aktif atau pasif, dan batas suhu material. Regenerasi menaikkan suhu dan dapat memengaruhi konsumsi bahan bakar.</li><li>GPF dapat berpasangan dengan katalis dan bekerja pada profil suhu berbeda. Efektivitasnya dipengaruhi komposisi partikel, beban mesin, strategi injeksi, serta kondisi katalis, sehingga tidak tepat menyalin jadwal regenerasi DPF secara langsung.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>DPF adalah filter partikulat diesel; GPF adalah filter partikulat bensin. Jelaga merupakan fraksi karbon yang dapat dioksidasi, sedangkan abu terutama berasal dari komponen aditif pelumas dan tidak dihilangkan melalui regenerasi jelaga. Δp adalah beda tekanan melintasi filter, dinyatakan dalam Pa atau kPa; nilainya harus ditafsirkan bersama aliran gas, suhu, dan karakteristik filter.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk neraca massa sederhana, perubahan massa jelaga tersimpan selama interval sama dengan massa partikel masuk dikurangi massa yang tertangkap keluar dan massa yang teroksidasi. Ini merupakan neraca, bukan rumus kalibrasi kendaraan. Evaluasi filter dilakukan dengan mencatat Δp, laju aliran, suhu masuk-keluar, kondisi operasi, serta riwayat regenerasi; gunakan prosedur pabrikan untuk diagnosis dan jangan menyimpulkan penyumbatan dari Δp saja (Mollenhauer &amp; Tschöke (2010); Bosch (2022)).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh hitungan: selama satu interval 10 menit, jelaga masuk 1,20 g, jelaga keluar 0,12 g, dan oksidasi menghilangkan 0,48 g. Kenaikan simpanan = 1,20 − 0,12 − 0,48 = 0,60 g. Latihan: sebutkan tiga alasan Δp yang sama pada dua kondisi operasi belum tentu menunjukkan massa jelaga yang sama.</p>
+<h4>Batas Cakupan</h4><p>Tidak menetapkan suhu regenerasi, ambang Δp, atau interval servis universal. Angka tersebut bergantung pada desain filter, mesin, sensor, bahan, dan kalibrasi. Pembongkaran atau pembersihan harus mengikuti prosedur keselamatan dan petunjuk servis yang berlaku.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan pembedaan PM/PN dari A, sekaligus menyiapkan bahasan pemanasan pada C dan kebutuhan pemantauan kondisi filter pada D. Akumulasi abu serta regenerasi juga menjadi masukan biaya pemeliharaan pada E.</p>
+<h4>Kesalahan umum</h4><p>Menganggap regenerasi menghilangkan abu; menyamakan DPF dan GPF karena sama-sama filter; menilai kondisi hanya dari satu pembacaan Δp; serta menganggap penangkapan partikel berarti seluruh partikel hilang tanpa residu atau pengaruh penuaan.</p>
+</details>
+
+<details>
+<summary><h3>C. Tantangan pemanasan aftertreatment pada powertrain diesel hibrida (stop-start)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan dampak penghentian mesin dan perubahan beban hibrida terhadap suhu serta kesiapan sistem aftertreatment.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan konflik antara penghematan energi hibrida dan kebutuhan menjaga komponen pengendali emisi pada rentang suhu kerja yang sesuai. Mesin yang sering berhenti dapat mengurangi aliran panas ke DOC, SCR, dan DPF; saat mesin menyala kembali, beban dan suhu berubah cepat. Strategi kendali perlu menyeimbangkan konsumsi bahan bakar, kenyamanan, daya, ketahanan komponen, dan kendali emisi tanpa mengasumsikan bahwa satu strategi berlaku untuk semua arsitektur (Bosch (2022); Heywood (2018)).</p>
+<h4>Poin bahasan</h4><ul><li>Stop-start dan operasi beban rendah dapat memperlambat pemanasan atau mempercepat pendinginan katalis, khususnya pada perjalanan singkat dan suhu lingkungan rendah.</li><li>SCR memerlukan kondisi termal dan aliran reaktan yang memadai; pengelolaan larutan urea berair serta penghindaran kristalisasi harus mempertimbangkan desain dan petunjuk pabrikan (ISO 22241-1:2019; ISO 22241-3:2017).</li><li>Opsi integrasi mencakup pengelolaan titik operasi mesin, pemanasan terarah, isolasi termal, dan penjadwalan start-stop. Setiap opsi memiliki konsekuensi energi, emisi, biaya, dan daya tahan yang harus dinilai bersama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Aftertreatment adalah perangkat hilir mesin untuk mengubah atau menangkap polutan. Suhu komponen dinyatakan dalam °C; η<sub>th</sub> mewakili efisiensi termal yang didefinisikan dalam konteks pengukuran. Istilah light-off menunjuk kondisi ketika aktivitas katalitik mencapai tingkat yang ditentukan untuk suatu prosedur, bukan satu suhu universal. Stop-start berarti mesin pembakaran dihentikan dan dinyalakan kembali sesuai strategi kendaraan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk pendekatan awal pemanasan komponen, neraca energi dapat ditulis m·c<sub>p</sub>·ΔT = Q bersih, dengan m dalam kg, c<sub>p</sub> dalam J/(kg·K), ΔT dalam K, dan Q dalam J. Ini mengabaikan kehilangan panas dan gradien suhu, sehingga bukan model lengkap kendaraan. Penilaian harus merekam suhu komponen terhadap waktu, status mesin, daya hibrida, aliran gas buang, serta fase emisi; bandingkan strategi pada lintasan, suhu awal, dan muatan baterai yang setara.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh hitungan: komponen bermassa 4,0 kg dengan c<sub>p</sub> = 800 J/(kg·K) naik 100 K. Energi tersimpan ideal = 4,0 × 800 × 100 = 320.000 J = 320 kJ, sebelum memperhitungkan kehilangan panas. Latihan: jelaskan mengapa energi pemanasan ini tidak dapat langsung diterjemahkan menjadi konsumsi bahan bakar tanpa efisiensi dan batas sistem.</p>
+<h4>Batas Cakupan</h4><p>Tidak menetapkan suhu ambang light-off, strategi perangkat lunak, atau batas emisi berdasarkan asumsi umum. Nilai rancangan dan prosedur diagnosis harus diperoleh dari data teknis kendaraan dan ketentuan yang sesuai.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan bahasan efisiensi dan emisi pada A serta kondisi filter pada B. Dampak start-stop terhadap suhu, regenerasi, sensor, dan kendali menjadi pertimbangan daya tahan pada D dan ongkos operasi pada E.</p>
+<h4>Kesalahan umum</h4><p>Menganggap mesin mati selalu menurunkan emisi total; menggunakan satu suhu katalis sebagai ukuran keseluruhan kesiapan sistem; mengabaikan suhu awal dan panjang perjalanan; serta memperlakukan pemanasan sebagai energi tanpa kehilangan panas atau dampak strategi kendali.</p>
+</details>
+
+<details>
+<summary><h3>D. Persyaratan daya tahan dan on-board monitoring (OBM) pada Regulation (EU) 2024/1257</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memperkenalkan kerangka regulasi Euro 7 untuk daya tahan emisi dan pemantauan dalam kendaraan, dengan penekanan pada pembacaan teks hukum yang cermat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membantu pembaca memahami bahwa pemenuhan emisi tidak hanya diuji pada kendaraan baru, tetapi berkaitan pula dengan kinerja sepanjang masa pakai yang ditetapkan, pemantauan kerusakan, dan kewajiban informasi. Regulation (EU) 2024/1257 menjadi rujukan utama; ketentuan rinci, kategori kendaraan, tanggal penerapan, metode, dan tindakan pelaksana harus diperiksa pada naskah hukum resmi beserta perubahan dan aturan turunannya. Subbab ini tidak menggantikan penilaian kepatuhan hukum (Regulation (EU) 2024/1257 (Euro 7, 2024)).</p>
+<h4>Poin bahasan</h4><ul><li>Bedakan demonstrasi daya tahan emisi, ambang pemantauan, prosedur verifikasi, serta tanggung jawab pelaku yang disebut dalam regulasi. Hindari menganggap satu jarak tempuh atau masa berlaku berlaku seragam bagi semua kategori.</li><li>OBM berkaitan dengan pemantauan kondisi emisi dan deteksi gangguan melalui sistem kendaraan; pembahasan teknis perlu memisahkan sensor, algoritme, pencatatan, peringatan, serta akses data sesuai persyaratan yang berlaku.</li><li>Hubungkan degradasi sensor, katalis, filter, dan sistem reaktan dengan strategi diagnosis. Rekam versi kalibrasi, kondisi uji, riwayat perbaikan, dan dasar penerimaan agar hasil dapat diaudit.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Daya tahan emisi adalah kemampuan sistem mempertahankan kinerja pengendalian emisi selama periode atau jarak yang ditetapkan ketentuan yang berlaku. OBM berarti on-board monitoring, yakni pemantauan emisi atau kondisi terkait di dalam kendaraan sebagaimana ditentukan kerangka regulasi. OBD (diagnosis on-board) dan OBM tidak boleh diperlakukan sebagai istilah identik tanpa memeriksa definisi serta kewajiban hukumnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tidak ada satu rumus kepatuhan universal. Susun matriks persyaratan dari pasal dan lampiran yang berlaku: kategori kendaraan, tanggal, polutan atau parameter, kondisi pengujian, ambang, prosedur daya tahan, pemantauan, dan dokumentasi. Kemudian cocokkan setiap butir dengan bukti uji dan konfigurasi kendaraan. Catat sumber versi hukum; jangan mengubah ketentuan kualitatif menjadi angka atau ambang yang tidak tercantum (Regulation (EU) 2024/1257 (Euro 7, 2024)).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh hitungan: bila suatu program internal menguji kendaraan pada 0 km dan 80.000 km, selisih jarak uji adalah 80.000 − 0 = 80.000 km. Angka ini hanya deskripsi program contoh, bukan pernyataan ambang atau masa daya tahan Euro 7. Latihan: buat daftar kolom matriks yang diperlukan sebelum menentukan apakah bukti uji memenuhi satu ketentuan regulasi.</p>
+<h4>Batas Cakupan</h4><p>Tidak menafsirkan secara mengikat pasal hukum, menyatakan tanggal penerapan tertentu, atau mengutip nilai ambang yang tidak diverifikasi terhadap teks resmi terkini. Cakupan kendaraan dan detail penerapan perlu ditentukan melalui pembacaan regulasi serta aturan pelaksana yang relevan.</p>
+<h4>Keterkaitan</h4><p>Mengaitkan faktor penuaan dari B dan tantangan suhu pada C dengan pengujian daya tahan serta pemantauan. Kebutuhan sensor, pencatatan, diagnosis, dan penggantian komponen menjadi masukan analisis biaya pada E.</p>
+<h4>Kesalahan umum</h4><p>Mengutip ringkasan sekunder sebagai pengganti teks hukum; mencampur OBM dan OBD; menganggap semua kategori mempunyai jadwal identik; mengabaikan aturan pelaksana; serta menyebut angka contoh internal sebagai persyaratan resmi.</p>
+</details>
+
+<details>
+<summary><h3>E. Pertimbangan biaya total kepemilikan dan pemeliharaan sistem emisi modern</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membangun kerangka biaya siklus kepemilikan yang memasukkan bahan bakar, energi, servis, komponen emisi, dan risiko penggunaan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan biaya diesel, GDI, dan hibrida secara transparan, bukan hanya dari harga beli atau konsumsi bahan bakar. Analisis memisahkan biaya rutin, penggantian atau perbaikan, cairan dan bahan habis pakai, waktu henti, serta nilai sisa. Biaya aktual bergantung pada jarak tempuh, pola perjalanan, harga energi, garansi, kualitas perawatan, dan kondisi operasi; hasil harus disajikan sebagai skenario, bukan kepastian bagi setiap pemilik (Bosch (2022); Stone (2012)).</p>
+<h4>Poin bahasan</h4><ul><li>Masukkan konsumsi bahan bakar dan energi listrik berdasarkan jarak serta siklus penggunaan yang representatif; bagi hibrida, nyatakan asumsi pengisian dan proporsi perjalanan listrik.</li><li>Nilai komponen seperti DPF/GPF, sensor, katalis, sistem SCR, pompa dan injektor reaktan, serta biaya diagnosis. Bedakan servis terjadwal, perbaikan tak terjadwal, dan penggantian akibat batas usia atau kerusakan.</li><li>Bandingkan beberapa skenario jarak tahunan, masa kepemilikan, harga energi, dan tingkat kejadian servis. Sajikan rentang dan analisis sensitivitas; jangan menyamakan biaya emisi dengan biaya bahan bakar saja.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Total biaya kepemilikan (TCO) adalah biaya yang dihitung dalam batas dan periode tertentu. C<sub>0</sub> adalah biaya awal, C<sub>i</sub> biaya operasi atau servis pada periode i, r tingkat diskonto per periode, dan N jumlah periode. TCO dapat dinyatakan dalam mata uang untuk periode kepemilikan atau per kilometer, dengan asumsi yang dinyatakan secara eksplisit.</p>
+<h4>Rumus &amp; prosedur</h4><p>Nilai kini sederhana TCO = C<sub>0</sub> + Σ<sub>i=1</sub><sup>N</sup> C<sub>i</sub>/(1+r)<sup>i</sup> − V<sub>sisa</sub>/(1+r)<sup>N</sup>, dengan seluruh biaya dan nilai sisa dalam mata uang yang sama. Untuk biaya per jarak, bagi total biaya yang tidak didiskontokan dengan jarak total jika tujuan perbandingan memang memakai dasar tersebut. Tetapkan batas sistem, periode, harga energi, pajak bila relevan, serta cara menangani garansi dan ketidakpastian; hindari menghitung biaya yang sama dua kali.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh hitungan: biaya awal 1.000 unit mata uang, servis tahun pertama 200, r = 0,05, dan nilai sisa pada akhir tahun 100. TCO nilai kini satu tahun = 1.000 + 200/1,05 − 100/1,05 = 1.095,24 unit. Latihan: hitung ulang jika biaya servis naik menjadi 300 unit dan jelaskan perubahan hasil tanpa mengubah asumsi lain.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyatakan sistem tertentu pasti lebih murah atau menetapkan tarif servis dan harga komponen universal. Dampak pajak, pembiayaan, asuransi, harga jual kembali, serta kebijakan lokal hanya dimasukkan bila data tersedia dan batas analisis dinyatakan.</p>
+<h4>Keterkaitan</h4><p>Menggabungkan emisi dan efisiensi dari A, kebutuhan filter dari B, pemanasan serta pola stop-start dari C, dan pemantauan daya tahan dari D. Hasilnya menjadi kerangka keputusan yang dapat disesuaikan dengan profil pemilik atau armada.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan kendaraan dengan jarak dan masa kepemilikan berbeda; mengabaikan biaya penggantian dan waktu henti; mencampur harga nominal lintas tahun; memakai konsumsi siklus yang tidak mencerminkan penggunaan; serta menyajikan satu angka TCO tanpa sensitivitas dan batas sistem.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 20: Sintesis Arsitektur Diesel Modern dan Peta Rujukan Lanjutan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum hubungan antara pembakaran, pengendalian emisi, mutu rekayasa, dan pemeliharaan pada sistem diesel modern. Uraiannya merupakan peta konseptual untuk produksi buku, bukan petunjuk kalibrasi khusus kendaraan atau pengganti dokumen homologasi dan servis pabrikan.</p>
+
+  <details>
+  <summary><h3>A. Integrasi end-to-end common-rail, dual-loop EGR, DOC, DPF, dan SCR</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memetakan aliran udara, bahan bakar, gas buang, dan kendali emisi sebagai satu sistem terpadu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan rantai fungsi dari injeksi bahan bakar sampai pengolahan gas buang, serta menunjukkan bahwa perubahan pada satu subsistem dapat menggeser emisi, temperatur, konsumsi, dan ketahanan komponen lain.</p>
+  <h4>Poin bahasan</h4><ul><li>Common-rail mengatur tekanan dan waktu injeksi; mutu pembakaran juga dipengaruhi udara masuk, beban, temperatur, dan strategi kendali.</li><li>Dual-loop EGR mengalirkan kembali gas buang melalui jalur tekanan tinggi dan tekanan rendah; pembagian aliran bergantung pada rancangan mesin dan kondisi operasi.</li><li>DOC mengoksidasi komponen tertentu, DPF menangkap partikel dan memerlukan regenerasi, sedangkan SCR menggunakan larutan urea berair untuk membantu reduksi NO<sub>x</sub>.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>DOC adalah katalis oksidasi diesel; DPF adalah filter partikulat diesel; SCR adalah reduksi katalitik selektif; EGR adalah resirkulasi gas buang. Tekanan dinyatakan dalam bar atau Pa, temperatur dalam °C atau K, dan laju massa dalam kg/s. Δp menyatakan beda tekanan, sedangkan η menyatakan efisiensi dengan batas definisi yang harus disebutkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Neraca massa keadaan tunak dapat ditulis Σṁ<sub>masuk</sub> = Σṁ<sub>keluar</sub>. Efisiensi penyisihan untuk besaran yang sama di hulu dan hilir dapat dihitung η = (1 − C<sub>hilir</sub>/C<sub>hulu</sub>) × 100%, dengan konsentrasi memakai satuan dan basis pengukuran yang konsisten. Uraikan aliran, sensor, aktuator, kondisi operasi, lalu tandai keterkaitan termal dan kendali tanpa menetapkan peta kalibrasi universal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika konsentrasi partikulat terukur turun dari 100 mg/m³ menjadi 20 mg/m³ pada basis pengukuran yang sama, η = (1 − 20/100) × 100% = 80%. Latihan: jelaskan dua dampak potensial perubahan laju EGR terhadap kondisi kerja DPF dan SCR.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memberikan setelan injektor, ambang regenerasi, peta kendali, atau prosedur modifikasi emisi. Nilai operasional harus berasal dari dokumentasi mesin, pengujian tervalidasi, dan ketentuan yang berlaku.</p>
+  <h4>Keterkaitan</h4><p>Menjadi penghubung antara pembahasan komponen pada bab sebelumnya dan audit mutu, standar, serta pemeliharaan pada subbab berikutnya. Uraian sistem diesel dan pembakaran dapat ditelusuri lebih lanjut (Heywood (2018); Stone (2012); Mollenhauer &amp; Tschöke (2010); Bosch (2005); Bosch (2022)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap satu perangkat menentukan seluruh emisi, menyamakan efisiensi komponen dengan kepatuhan kendaraan, atau membahas DPF tanpa mempertimbangkan temperatur, jelaga, abu, dan strategi regenerasi.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Daftar periksa audit mutu dan kalibrasi subsistem sebelum produksi buku</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memberi daftar kendali editorial-teknis untuk memeriksa konsistensi data, istilah, satuan, dan batas klaim sebelum naskah diproduksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menetapkan pemeriksaan yang dapat diulang agar materi tentang subsistem dan kalibrasi disajikan akurat, tertelusur, dan tidak mengubah nilai ilustratif menjadi rekomendasi servis.</p>
+  <h4>Poin bahasan</h4><ul><li>Verifikasi nama subsistem, arah aliran, lokasi sensor, dan hubungan antarvariabel terhadap sumber teknis yang dapat ditelusuri.</li><li>Pastikan setiap angka memiliki satuan, kondisi uji, basis basah atau kering bila relevan, serta statusnya sebagai contoh, hasil ukur, atau nilai spesifikasi.</li><li>Audit pernyataan kalibrasi: identifikasi tujuan, rentang operasi, batas validitas, metode verifikasi, dan kebutuhan persetujuan pakar atau pabrikan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Audit mutu adalah pemeriksaan sistematis atas akurasi, konsistensi, keterlacakan, dan keterbacaan. Kalibrasi menghubungkan indikasi instrumen dengan acuan terukur; kalibrasi bukan sinonim penyetelan mesin. Catat simbol, satuan SI, kondisi pengukuran, ketidakpastian bila tersedia, dan sumber setiap nilai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk pemeriksaan selisih terhadap acuan, e = x<sub>ukur</sub> − x<sub>acuan</sub>, dengan kedua nilai bersatuan sama. Prosedur editorial: daftar klaim kuantitatif; cocokkan sumber dan konteks; hitung ulang; periksa konversi; minta telaah teknis; rekam revisi; lalu lakukan pemeriksaan akhir HTML dan rujukan. Jangan menyatakan toleransi universal tanpa dasar spesifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sensor menunjukkan 102 kPa, sedangkan acuan 100 kPa. Selisihnya e = 102 − 100 = +2 kPa. Latihan: susun tiga butir audit untuk tabel yang mencampur tekanan dalam bar dan kPa.</p>
+  <h4>Batas Cakupan</h4><p>Daftar ini menilai kesiapan isi buku, bukan sertifikasi alat, prosedur kalibrasi laboratorium, maupun validasi perangkat lunak kendali. Nilai batas harus dirujuk pada dokumen yang sesuai.</p>
+  <h4>Keterkaitan</h4><p>Gunakan hasil audit untuk menyelaraskan notasi subbab A, ketepatan ringkasan standar pada subbab C, dan peringatan batas keilmuan pada subbab D. Kerangka telaah sistem dan komponen dapat ditopang oleh (Bosch (2022); Mollenhauer &amp; Tschöke (2010)).</p>
+  <h4>Kesalahan umum</h4><p>Menghapus kondisi uji saat menyalin angka, mencampur tekanan absolut dan tekanan ukur, membulatkan sebelum perhitungan selesai, atau memperlakukan satu hasil pengukuran sebagai bukti umum.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Ringkasan standar teknis wajib (ISO 22241, Euro 6/7, Bosch, Mollenhauer)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengarahkan pembaca pada fungsi rujukan standar dan sumber teknis tanpa menggantikan pembacaan dokumen resminya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan standar mutu fluida, kerangka regulasi emisi, dan referensi rekayasa agar klaim buku dapat ditempatkan pada jenis sumber yang tepat dan tidak menyamakan panduan teknis dengan hukum.</p>
+  <h4>Poin bahasan</h4><ul><li>ISO 22241-1:2019 membahas persyaratan mutu larutan urea berair untuk sistem SCR; ISO 22241-3:2017 membahas penanganan, transportasi, dan penyimpanan.</li><li>Euro 6 dan Euro 7 merupakan kerangka regulasi kendaraan dengan ruang lingkup, tanggal penerapan, kategori kendaraan, serta ketentuan yang perlu dibaca dari teks hukum terkait.</li><li>Buku Bosch dan Mollenhauer &amp; Tschöke merupakan rujukan teknis, bukan pengganti standar, regulasi, atau data servis khusus kendaraan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Standar menetapkan persyaratan atau metode pada ruang lingkup tertentu; regulasi menetapkan kewajiban hukum bagi pihak dan kendaraan yang dicakup. AdBlue adalah nama dagang yang lazim dipakai untuk larutan urea berair tertentu, bukan istilah untuk semua cairan SCR. Periksa edisi dan yurisdiksi sebelum mengutip.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada satu rumus universal yang merangkum kepatuhan Euro. Prosedur rujukan: identifikasi yurisdiksi dan kategori kendaraan; cari teks resmi serta tanggal berlaku; pastikan edisi ISO yang dikutip; cocokkan klaim dengan klausul dan batas ruang lingkup; lalu cantumkan sumber secara konsisten. Jangan menyimpulkan kepatuhan dari nilai laboratorium tunggal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika naskah menyatakan larutan memiliki konsentrasi massa urea 32,5% dan sampel bermassa 2,00 kg, massa urea yang dinyatakan ialah 0,325 × 2,00 = 0,650 kg. Latihan: tentukan jenis sumber yang perlu diperiksa untuk klaim tentang penyimpanan fluida SCR dan klaim tentang batas emisi kendaraan.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan ini bukan interpretasi hukum, sertifikat mutu, atau daftar lengkap persyaratan dan pengecualian. Untuk keputusan kepatuhan, gunakan teks resmi terkini, dokumen homologasi, serta panduan otoritas terkait.</p>
+  <h4>Keterkaitan</h4><p>Rujukan primer yang tersedia untuk bab ini meliputi (ISO 22241-1:2019; ISO 22241-3:2017; Regulation (EU) 2024/1257 (Euro 7, 2024)). Untuk latar rekayasa dan sistem, gunakan (Heywood (2018); Stone (2012); Mollenhauer &amp; Tschöke (2010); Bosch (2005); Bosch (2022)).</p>
+  <h4>Kesalahan umum</h4><p>Menyebut ISO sebagai regulasi emisi, mengutip Euro 7 tanpa menjelaskan kategori dan tanggal penerapan, atau menganggap uraian buku teknik sebagai bukti pemenuhan persyaratan hukum.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Batas keilmuan dan transisi ke buku kontrol elektronik dan diagnostik lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membatasi klaim buku pada prinsip sistem dan menyiapkan pembaca untuk kajian kontrol elektronik serta diagnosis yang lebih mendalam.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan perbedaan antara pemahaman arsitektur, diagnosis berbasis bukti, dan intervensi kalibrasi, serta menunjukkan topik lanjutan yang memerlukan data, alat, dan kompetensi khusus.</p>
+  <h4>Poin bahasan</h4><ul><li>ECU mengolah masukan sensor dan strategi kendali untuk mengatur aktuator; perilaku aktual dipengaruhi perangkat keras, perangkat lunak, kondisi operasi, dan batas perlindungan.</li><li>Kode gangguan menunjukkan kondisi yang terdeteksi, tetapi tidak selalu mengidentifikasi akar penyebab. Diagnosis memerlukan pemeriksaan gejala, data, rangkaian, kebocoran, dan riwayat servis.</li><li>Kalibrasi, pemrograman ulang, dan penghapusan sistem pengendali emisi bukan bagian dari panduan konseptual ini; perubahan dapat berdampak pada keselamatan, kepatuhan, dan daya tahan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>ECU adalah unit kendali elektronik; DTC adalah kode gangguan diagnostik; OBD adalah sistem diagnosis terpasang. Sinyal dapat berupa analog, digital, frekuensi, atau komunikasi jaringan. Besaran sensor harus dikaitkan dengan kondisi ukur dan rentang yang ditetapkan dokumentasi kendaraan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk sinyal yang dibandingkan dengan nilai acuan, e(t) = r(t) − y(t), dengan r sebagai nilai acuan dan y sebagai nilai terukur pada waktu t. Rumus ini menyatakan galat, bukan algoritma diagnosis. Alur aman: dokumentasikan gejala; baca data dengan alat yang sesuai; bandingkan terhadap dokumentasi; lakukan uji yang diizinkan; simpulkan dengan bukti dan ketidakpastian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: nilai acuan tekanan 150 kPa dan hasil ukur 144 kPa memberi e = 150 − 144 = 6 kPa. Latihan: jelaskan mengapa satu DTC tekanan tidak cukup untuk memastikan bahwa sensornya rusak.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memuat peta ECU, metode menonaktifkan pemantauan emisi, instruksi pemrograman ulang, atau prosedur pembukaan sistem bertekanan. Diagnosis dan perbaikan harus mengikuti petunjuk pabrikan serta ketentuan keselamatan.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menjadi pintu ke buku kontrol elektronik dan diagnostik lanjutan, dengan fondasi sistem dari (Bosch (2022); Bosch (2005)) dan konteks mesin dari (Heywood (2018); Stone (2012)).</p>
+  <h4>Kesalahan umum</h4><p>Mengganti komponen hanya berdasarkan kode, mengabaikan suplai listrik dan konektor, menyamakan nilai sensor dengan nilai proses tanpa konteks, atau mengubah perangkat lunak tanpa validasi dan otorisasi.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Glosarium ringkas dan panduan pemeliharaan preventif armada diesel modern</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyatukan istilah inti dengan prinsip pemeliharaan berbasis jadwal, kondisi operasi, dan dokumentasi armada.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyediakan definisi ringkas untuk mengurangi ambiguitas serta kerangka pemeliharaan preventif yang membantu armada menjaga keandalan tanpa menggantikan jadwal servis pabrikan.</p>
+  <h4>Poin bahasan</h4><ul><li>Glosarium: common-rail ialah sistem injeksi dengan akumulator tekanan bersama; EGR ialah resirkulasi gas buang; DOC ialah katalis oksidasi; DPF ialah filter partikulat; SCR ialah reduksi katalitik selektif.</li><li>Catat jarak tempuh atau jam operasi, beban, konsumsi fluida, peringatan panel, pekerjaan servis, dan kondisi penggunaan yang dapat memengaruhi regenerasi DPF.</li><li>Periksa fluida dan komponen sesuai interval serta spesifikasi pabrikan; gunakan larutan SCR yang memenuhi persyaratan mutu dan cegah kontaminasi saat penanganan.</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Regenerasi adalah proses menaikkan kondisi filter untuk mengoksidasi jelaga; abu tidak sama dengan jelaga dan umumnya tidak terbakar pada regenerasi. Preventif berarti tindakan terencana untuk mengurangi risiko gangguan. Interval dapat dinyatakan dalam km, jam operasi, atau waktu kalender sesuai kebijakan servis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rasio konsumsi bahan bakar dapat dihitung sebagai V/s, dengan V dalam liter dan s dalam km; untuk menyatakannya dalam L/100 km gunakan 100V/s × 100? Bentuk yang benar adalah 100V/s L/100 km, jika V dalam L dan s dalam km. Catat kondisi rute dan beban agar perbandingan bermakna. Terapkan inspeksi, pencatatan, tindak lanjut anomali, dan penjadwalan menurut buku servis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kendaraan memakai 48 L untuk menempuh 600 km; konsumsi = 100 × 48/600 = 8 L/100 km. Latihan: buat tiga kolom tambahan pada catatan armada agar perubahan konsumsi dapat ditafsirkan bersama kondisi operasi.</p>
+  <h4>Batas Cakupan</h4><p>Interval, jenis oli, prosedur regenerasi, dan tindakan saat lampu peringatan menyala berbeda menurut model. Jangan memaksa regenerasi atau mengabaikan peringatan tanpa mengikuti petunjuk pabrikan dan prosedur keselamatan.</p>
+  <h4>Keterkaitan</h4><p>Glosarium merangkum istilah subbab A, sedangkan pencatatan kondisi dan penggunaan fluida berkaitan dengan mutu serta penanganan yang dirujuk dalam (ISO 22241-1:2019; ISO 22241-3:2017). Latar pemeliharaan dan sistem tersedia dalam (Mollenhauer &amp; Tschöke (2010); Bosch (2022)).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap regenerasi menghilangkan abu, mencampur catatan km dan jam tanpa pemisahan, menilai konsumsi tanpa mempertimbangkan beban, atau mengisi fluida SCR dari wadah yang berisiko terkontaminasi.</p>
+  </details>
+</details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ol>
+  <li>Heywood, J. B. (2018). <em>Internal Combustion Engine Fundamentals</em> (2nd ed.). McGraw-Hill Education. ISBN 978-1-260-11610-6.</li>
+  <li>Stone, R. (2012). <em>Introduction to Internal Combustion Engines</em> (4th ed.). Palgrave Macmillan.</li>
+  <li>Mollenhauer, K., &amp; Tschöke, H. (Eds.). (2010). <em>Handbook of Diesel Engines</em> (1st ed.). Springer. ISBN 978-3-540-89082-9.</li>
+  <li>Robert Bosch GmbH. (2005). <em>Diesel-Engine Management</em> (5th ed., rev. ed.). John Wiley &amp; Sons. ISBN 978-0-470-02689-2.</li>
+  <li>Robert Bosch GmbH. (2022). <em>Bosch Automotive Handbook</em> (11th ed.). John Wiley &amp; Sons.</li>
+  <li>ISO. (2019). <em>ISO 22241-1:2019 — Diesel engines — NOx reduction agent AUS 32 — Part 1: Quality requirements</em>. International Organization for Standardization.</li>
+  <li>ISO. (2017). <em>ISO 22241-3:2017 — Diesel engines — NOx reduction agent AUS 32 — Part 3: Handling, transportation and storage</em>. International Organization for Standardization.</li>
+  <li>European Parliament &amp; Council. (2024). <em>Regulation (EU) 2024/1257 of 24 April 2024 on type-approval of motor vehicles and engines (Euro 7)</em>. https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32024R1257</li>
+</ol>
