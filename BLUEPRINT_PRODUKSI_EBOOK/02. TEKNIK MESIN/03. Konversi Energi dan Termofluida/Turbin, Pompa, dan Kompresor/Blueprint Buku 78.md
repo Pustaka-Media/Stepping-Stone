@@ -1421,13 +1421,13 @@
   <p>Pembaca mampu menetapkan metrik tolok ukur sederhana untuk membandingkan efisiensi antar-lini pabrik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Energi spesifik $SEC = \frac{E_{\text{listrik}}}{V_{\text{air}}} = \frac{P_{\text{in}}}{Q}$ (kWh/$\text{m}^3$).</li><li>Langkah analisis utama: catat meteran kWh dan meteran volume air selama satu bulan penuh.</li><li>Titik kendali dan verifikasi: bandingkan nilai aktual terhadap target ideal ($SEC_{\text{ideal}} = \frac{g H}{3{,}6\times 10^6 \eta_{\text{target}}}$).</li></ul>
+  <ul><li>Landasan konsep dan notasi: Energi spesifik $SEC = \frac{E_{\text{listrik}}}{V_{\text{air}}} = \frac{P_{\text{in}}}{Q}$ (kWh/$\text{m}^3$).</li><li>Langkah analisis utama: catat meteran kWh dan meteran volume air selama satu bulan penuh.</li><li>Titik kendali dan verifikasi: bandingkan nilai aktual terhadap target ideal ($SEC_{\text{ideal}} = \frac{\rho g H}{3{,}6\times 10^6\,\eta_{\text{target}}}$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Energi spesifik $SEC = \frac{E_{\text{listrik}}}{V_{\text{air}}} = \frac{P_{\text{in}}}{Q}$ (kWh/$\text{m}^3$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Catat meteran kWh dan meteran volume air selama satu bulan penuh; 2. Bagi kWh dengan total $\text{m}^3$ air yang dipompa; 3. Bandingkan nilai aktual terhadap target ideal ($SEC_{\text{ideal}} = \frac{g H}{3{,}6\times 10^6 \eta_{\text{target}}}$).</p>
+  <p>1. Catat meteran kWh dan meteran volume air selama satu bulan penuh; 2. Bagi kWh dengan total $\text{m}^3$ air yang dipompa; 3. Bandingkan nilai aktual terhadap target ideal ($SEC_{\text{ideal}} = \frac{\rho g H}{3{,}6\times 10^6\,\eta_{\text{target}}}$).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Stasiun pompa mengonsumsi $12.000$ kWh untuk memompa $40.000\ \text{m}^3$ air. Hitung energi spesifiknya dan bandingkan jika target efisien $0{,}22$ kWh/$\text{m}^3$. <em>Kunci singkat:</em> $SEC=0{,}30$ kWh/$\text{m}^3$ ($36\%$ lebih boros dari target; ada peluang penghematan nyata).</p>
@@ -1667,7 +1667,7 @@
   <p>Tidak membahas arsitektur cloud SCADA MQTT skala perusahaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Evaluasi kondisi sensor dan drift sinyal 4–20 mA</em>, subbab ini menjadi fondasi langsung untuk <em>Pengukuran getaran RMS selon ISO 10816 / 20816</em>. <em>Sumber:</em> Karassik, I. J., et al. (2008). <em>Pump Handbook</em> (4th ed., McGraw-Hill).</p>
+  <p>Melanjutkan pembahasan <em>Evaluasi kondisi sensor dan drift sinyal 4–20 mA</em>, subbab ini menjadi fondasi langsung untuk <em>Pengukuran getaran RMS sesuai ISO 10816 / 20816</em>. <em>Sumber:</em> Karassik, I. J., et al. (2008). <em>Pump Handbook</em> (4th ed., McGraw-Hill).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya menyimpan data sesaat tanpa fitur tren historis untuk analisis kegagalan.</p>
@@ -1679,10 +1679,10 @@
 <details>
 <summary><h2>Bab 11: Pemantauan getaran dan diagnostik sistem pompa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas Pemantauan getaran dan diagnostik sistem pompa melalui rangkaian materi: Pengukuran getaran RMS selon ISO 10816 / 20816, Identifikasi ketidakseimbangan, misalignment, dan kelonggaran, Deteksi frekuensi lolos bilah (BPF) dan resonansi pipa, Deteksi awal kavitasi dan aliran rendah dari spektrum, Penentuan ambang alarm, trip, dan jadwal CBM.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Pemantauan getaran dan diagnostik sistem pompa melalui rangkaian materi: Pengukuran getaran RMS sesuai ISO 10816 / 20816, Identifikasi ketidakseimbangan, misalignment, dan kelonggaran, Deteksi frekuensi lolos bilah (BPF) dan resonansi pipa, Deteksi awal kavitasi dan aliran rendah dari spektrum, Penentuan ambang alarm, trip, dan jadwal CBM.</p>
 
   <details>
-  <summary><h3>A. Pengukuran getaran RMS selon ISO 10816 / 20816</h3></summary>
+  <summary><h3>A. Pengukuran getaran RMS sesuai ISO 10816 / 20816</h3></summary>
 
   <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengklasifikasikan keparahan getaran sistem pompa berdasarkan daya dan jenis pondasi.</p>
   <p><strong>Brief:</strong></p>
@@ -1738,7 +1738,7 @@
   <p>Tidak mencakup perancangan sistem pemantauan getaran online permanen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengukuran getaran RMS selon ISO 10816 / 20816</em>, subbab ini menjadi fondasi langsung untuk <em>Deteksi frekuensi lolos bilah (BPF) dan resonansi pipa</em>. <em>Sumber:</em> ISO 10816 / ISO 20816 (<em>Mechanical vibration — Evaluation of machine vibration</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pengukuran getaran RMS sesuai ISO 10816 / 20816</em>, subbab ini menjadi fondasi langsung untuk <em>Deteksi frekuensi lolos bilah (BPF) dan resonansi pipa</em>. <em>Sumber:</em> ISO 10816 / ISO 20816 (<em>Mechanical vibration — Evaluation of machine vibration</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengirim impeller ke bengkel balancing padahal getaran berasal dari baut pondasi longgar (soft foot).</p>
