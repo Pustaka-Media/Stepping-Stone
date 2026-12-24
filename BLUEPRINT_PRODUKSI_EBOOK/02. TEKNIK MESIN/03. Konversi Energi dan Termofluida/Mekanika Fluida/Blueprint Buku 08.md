@@ -36,7 +36,7 @@
   <h4>Poin bahasan</h4><p>Asal rugi energi mekanik menjadi energi dalam akibat viskositas; pemisahan rugi mayor dan minor; posisi pompa dan turbin dalam neraca head; konsistensi dimensi seluruh suku dalam meter.</p>
   <h4>Definisi &amp; notasi</h4><p>Head total H = p/(ρg) + αV²/(2g) + z [m]; kehilangan head total h_L = h_f + h_m [m]; ρ massa jenis fluida [kg/m³]; g = 9,81 m/s².</p>
   <h4>Rumus &amp; prosedur</h4><p>p₁/(ρg) + α₁V₁²/(2g) + z₁ + h_p = p₂/(ρg) + α₂V₂²/(2g) + z₂ + h_t + h_L. Hitung beda tekanan atau head pompa dari selisih energi total ditambah h_L.</p>
-  <h4>Contoh &amp; latihan</h4><p>Air 20 °C (ρ = 998 kg/m³) mengalir horizontal pada V₁ = V₂ = 2,0 m/s dengan h_L = 4,5 m dan tanpa pompa/turbin; Δp = ρg·h_L = 998 × 9,81 × 4,5 = 44.061,7 Pa ≈ 44,1 kPa. Latihan: hitung Δp jika h_L = 6,2 m dan z₂ − z₁ = 3,0 m (jawaban: 103,8 kPa).</p>
+  <h4>Contoh &amp; latihan</h4><p>Air 20 °C (ρ = 998 kg/m³) mengalir horizontal pada V₁ = V₂ = 2,0 m/s dengan h_L = 4,5 m dan tanpa pompa/turbin; Δp = ρg·h_L = 998 × 9,81 × 4,5 = 44.056,7 Pa ≈ 44,1 kPa. Latihan: hitung Δp jika h_L = 6,2 m dan z₂ − z₁ = 3,0 m (jawaban: 90,1 kPa).</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk aliran tunak, tak termampatkan, dan seragam pada penampang masuk-keluar tanpa perpindahan kalor signifikan ke perubahan densitas.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: hukum kekekalan massa dan Bernoulli ideal (Buku 03–04). Lanjut ke 1B (pemisahan rugi mayor dan minor). Rujukan: White &amp; Xue (2021), Bab 6, §6.1.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan kehilangan head h_L dengan perubahan elevasi semata atau melupakan faktor koreksi energi kinetik α pada aliran laminar.</p>
@@ -49,7 +49,7 @@
   <h4>Poin bahasan</h4><p>Rugi mayor proporsional terhadap rasio L/D sepanjang pipa lurus; rugi minor terlokalisasi di katup, belokan, percabangan, dan transisi penampang; kriteria dominasi pipa pendek vs pipa panjang.</p>
   <h4>Definisi &amp; notasi</h4><p>h_f kehilangan head mayor [m]; h_m kehilangan head minor [m]; L panjang pipa [m]; D diameter dalam [m]; K_L koefisien rugi lokal [-].</p>
   <h4>Rumus &amp; prosedur</h4><p>h_L = h_f + h_m = (f·L/D + ΣK_L)·V²/(2g). Evaluasi rasio (ΣK_L)/(f·L/D) untuk menilai apakah rugi minor dapat diabaikan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada pipa D = 0,10 m dengan f = 0,020 dan ΣK_L = 4,0: rasio rugi minor terhadap mayor saat L = 10 m adalah 4,0 / (0,020 × 100) = 2,0 (rugi minor 2× lebih besar). Saat L = 200 m, rasionya 4,0 / 40 = 0,10. Latihan: tentukan panjang L agar rugi minor sama dengan rugi mayor jika ΣK_L = 6,0 dan f = 0,024 (jawaban: 25,0 m).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pipa D = 0,10 m dengan f = 0,020 dan ΣK_L = 4,0: rasio rugi minor terhadap mayor saat L = 10 m adalah 4,0 / (0,020 × 100) = 2,0 (rugi minor 2× lebih besar). Saat L = 200 m, rasionya 4,0 / 40 = 0,10. Latihan: tentukan panjang L agar rugi minor sama dengan rugi mayor pada pipa D = 0,10 m jika ΣK_L = 6,0 dan f = 0,024 (jawaban: 25,0 m).</p>
   <h4>Batas Cakupan</h4><p>Asumsi superposisi linear tidak memasukkan interferensi hidrodinamik antar-fitting yang dipasang sangat berdekatan (&lt; 5D).</p>
   <h4>Keterkaitan</h4><p>Terhubung ke 1A (neraca energi) dan menjadi dasar Bab 2 (Darcy–Weisbach) serta Bab 7 (rugi minor). Rujukan: White &amp; Xue (2021), Bab 6, §6.1 dan §6.9; Crane Co. TP-410 (2022), Bab 1–2.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan rugi minor pada instalasi ruang pompa atau manifold pendek hanya karena namanya 'minor'.</p>
@@ -90,7 +90,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah konversi baku: ubah seluruh input ke SI dasar (m, s, kg, Pa) sebelum substitusi ke Darcy–Weisbach dan Colebrook–White; sajikan hasil akhir dengan 3–4 angka penting.</p>
   <h4>Contoh &amp; latihan</h4><p>Air 60 °C (ρ = 983 kg/m³) mengalami Δp = 150 kPa; head ekivalen h = 150.000 / (983 × 9,81) = 15,56 m kolom air 60 °C (bukan 15,29 m jika memakai ρ = 1.000). Latihan: konversikan debit 72 m³/jam ke m³/s dan hitung V pada D = 0,15 m (jawaban: 0,020 m³/s; 1,13 m/s).</p>
   <h4>Batas Cakupan</h4><p>Nilai sifat air bergantung suhu; tabel standar 20 °C tidak boleh diterapkan langsung untuk sistem air panas atau pendingin kriogenik.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 1A. Digunakan pada seluruh perhitungan Bab 2–18. Rujukan: White &amp; Xue (2021), Bab 6, §1.4 dan Lampiran A.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 1A. Digunakan pada seluruh perhitungan Bab 2–18. Rujukan: White &amp; Xue (2021), Bab 1, §1.4 dan Lampiran A.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan massa jenis air 1.000 kg/m³ untuk konversi Δp ↔ h pada fluida minyak atau air bertemperatur tinggi.</p>
   </details>
   <details>
@@ -230,7 +230,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi Re dan Δp pada suhu operasi minimum (viskositas maksimum) untuk sizing pompa dan pada suhu maksimum untuk cek turbulensi.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika minyak pelumas mendingin sehingga μ naik dari 0,05 Pa·s menjadi 0,20 Pa·s (4× lipat) pada Q tetap dan tetap laminar, maka Δp naik tepat 4× lipat. Latihan: bila Δp desain pada 40 °C adalah 120 kPa, berapakah Δp start-up pada 15 °C jika μ naik 3,5× (jawaban: 420 kPa).</p>
   <h4>Batas Cakupan</h4><p>Profil parabolik akan terdistorsi menjadi lebih rata bila ada gradien suhu radial kuat akibat dinding pipa yang dipanaskan atau didinginkan.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 3B. Berhubungan dengan pertimbangan start-up sistem pada Bab 15. Rujukan: White &amp; Xue (2021), Bab 6, §1.7 dan §6.4.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 3B. Berhubungan dengan pertimbangan start-up sistem pada Bab 15. Rujukan: White &amp; Xue (2021), Bab 1, §1.7 dan §6.4.</p>
   <h4>Kesalahan umum</h4><p>Mendesain pompa minyak hidraulik hanya berdasarkan viskositas suhu kerja stabil tanpa memeriksa kondisi start-up dingin.</p>
   </details>
   <details>
@@ -243,7 +243,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika 2.300 ≤ Re_D ≤ 4.000: hitung h_f pada batas bawah (laminar) dan batas atas (Colebrook/Moody), lalu desain pompa memakai nilai konservatif yang lebih besar.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk pipa mulus pada Re_D = 3.000: f_lam = 64/3.000 = 0,0213, sedangkan f_turb (ε/D = 0) ≈ 0,0435 — selisih lebih dari 2× lipat. Latihan: hitung rasio h_f turbulen terhadap laminar pada Re_D = 2.500 dengan ε/D = 0,001 (jawaban: ≈ 1,83×).</p>
   <h4>Batas Cakupan</h4><p>Tidak ada korelasi tunggal yang menjamin nilai f presisi di dalam pita transisi 2.300–4.000 untuk instalasi industri umum.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 3B. Membuka jembatan ke Bab 4 (Colebrook–White dan Diagram Moody). Rujukan: White &amp; Xue (2021), Bab 6, §6.5; Moody (1944), hlm. 671–684, hlm. 671–684.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 3B. Membuka jembatan ke Bab 4 (Colebrook–White dan Diagram Moody). Rujukan: White &amp; Xue (2021), Bab 6, §6.5; Moody (1944), hlm. 671–684.</p>
   <h4>Kesalahan umum</h4><p>Memaksa memakai rumus f = 64/Re pada Re = 3.200 sehingga kehilangan head pompa kurang hitung hingga separuhnya.</p>
   </details>
 </details>
@@ -261,7 +261,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Halus hidraulik jika ε⁺ = ε·u*/ν &lt; 5; transisi jika 5 ≤ ε⁺ ≤ 70; kasar penuh jika ε⁺ &gt; 70.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk air (ν = 1,0×10⁻⁶ m²/s) di pipa baja komersial (ε = 0,045 mm), jika τ_w = 10 Pa dan ρ = 1.000 kg/m³, maka u* = 0,10 m/s dan ε⁺ = 4,5×10⁻⁵ × 0,10 / 10⁻⁶ = 4,5 (masih halus hidraulik). Jika V naik 2× sehingga τ_w = 40 Pa, u* = 0,20 m/s dan ε⁺ = 9,0 (masuk zona transisi). Latihan: hitung ε⁺ untuk pipa PVC (ε = 0,0015 mm) pada u* = 0,20 m/s (jawaban: 0,30, halus).</p>
   <h4>Batas Cakupan</h4><p>Nilai ε tabel mengasumsikan pipa baru bersih; pipa tua berkarat atau berkerak dapat memiliki ε 5–20× lebih besar.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 1C dan 3E. Dasar fisik persamaan Colebrook–White pada 4B. Rujukan: Colebrook (1939), hlm. 133–156, hlm. 133–156; White &amp; Xue (2021), Bab 6, §6.5.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 1C dan 3E. Dasar fisik persamaan Colebrook–White pada 4B. Rujukan: Colebrook (1939), hlm. 133–156; White &amp; Xue (2021), Bab 6, §6.5.</p>
   <h4>Kesalahan umum</h4><p>Mengira pipa baja komersial baru selalu bersifat 'kasar penuh' pada kecepatan aliran rendah.</p>
   </details>
   <details>
@@ -287,7 +287,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Hitung Re_D dan ε/D; 2) Tarik garis vertikal dari Re_D ke kurva ε/D (interpolasi logaritmik bila di antara dua kurva); 3) Baca f mendatar ke sumbu kiri.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada Re_D = 2×10⁵ dan ε/D = 0,0004, grafik Moody menunjuk tepat di sekitar f = 0,0183. Bila kurva 0,0004 berada di antara 0,0002 dan 0,0005, interpolasi tidak boleh tepat di tengah linier. Latihan: periksa apakah Re_D = 10⁶ dan ε/D = 0,002 sudah di zona kasar penuh (jawaban: ya, f ≈ 0,0236).</p>
   <h4>Batas Cakupan</h4><p>Pembacaan grafik manual umumnya hanya memiliki presisi 2–3 angka penting (±5%), kalah dari iterasi numerik.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 4B. Dihubungkan dengan aproksimasi eksplisit pada Bab 5. Rujukan: Moody (1944), hlm. 671–684, hlm. 671–684; White &amp; Xue (2021), Bab 6, §6.5.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 4B. Dihubungkan dengan aproksimasi eksplisit pada Bab 5. Rujukan: Moody (1944), hlm. 671–684; White &amp; Xue (2021), Bab 6, §6.5.</p>
   <h4>Kesalahan umum</h4><p>Melakukan interpolasi linier kasar di atas skala sumbu logaritmik sehingga menghasilkan galat 10–15%.</p>
   </details>
   <details>
@@ -383,7 +383,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Aturan propagasi linier: jika Δf/f = ±7%, maka Δh_f/h_f ≈ ±7% pada Q, L, dan D tetap.</p>
   <h4>Contoh &amp; latihan</h4><p>Bila h_f dihitung 12,4829 m dari Colebrook–White, penyajian jujur rekayasa adalah 12,5 m ± 0,9 m (karena ketidakpastian ε dan rumus). Latihan: jika D juga memiliki toleransi ±1%, estimasi ketidakpastian h_f akibat D saja (jawaban: ±5% karena h_f ∝ D⁻⁵).</p>
   <h4>Batas Cakupan</h4><p>Analisis galat tidak menggantikan pengukuran uji tekan (hydrotest) dan verifikasi aliran pada instalasi kritis.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 5A–5D. Dikembangkan penuh pada Bab 16. Rujukan: Colebrook (1939), hlm. 133–156, hlm. 133–156; White &amp; Xue (2021), Bab 6, §6.5.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 5A–5D. Dikembangkan penuh pada Bab 16. Rujukan: Colebrook (1939), hlm. 133–156; White &amp; Xue (2021), Bab 6, §6.5.</p>
   <h4>Kesalahan umum</h4><p>Menghabiskan waktu memperbaiki desimal kelima pada f sementara nilai kekasaran ε hanya ditebak secara kasar.</p>
   </details>
 </details>
@@ -440,7 +440,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jangan mengekstrapolasi Moody di atas ε/D = 0,05; gunakan kurva rugi gesek uji langsung dari pabrikan (dinyatakan dalam Pa/m atau m/100 m).</p>
   <h4>Contoh &amp; latihan</h4><p>Selang fleksibel bergelombang untuk pengurasan sering memiliki rugi tekan 3× lebih besar dibanding pipa PVC mulus berdiameter nominal sama. Latihan: mengapa rumus Colebrook tidak lagi fisis jika ε/D = 0,20? (jawaban: tonjolan mendominasi penampang sehingga menimbulkan drag bentuk lokal berulang, bukan semata kekasaran dinding tipis).</p>
   <h4>Batas Cakupan</h4><p>Batas atas kurva diagram Moody standar berhenti pada ε/D = 0,05.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 4C–4D. Menghubungkan efek kekasaran lokal dengan Bab 7 (rugi minor). Rujukan: Moody (1944), hlm. 671–684, hlm. 671–684.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 4C–4D. Menghubungkan efek kekasaran lokal dengan Bab 7 (rugi minor). Rujukan: Moody (1944), hlm. 671–684.</p>
   <h4>Kesalahan umum</h4><p>Membaca garis atas diagram Moody untuk selang bergelombang lalu kaget saat debit lapangan jauh di bawah desain.</p>
   </details>
   <details>
@@ -860,7 +860,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk fluida power-law laminar: f = 64 / Re_MR, dengan Re_MR = ρV^(2−n)Dⁿ / [K·8^(n−1)·((3n+1)/(4n))ⁿ].</p>
   <h4>Contoh &amp; latihan</h4><p>Cek konsistensi saat n = 1 dan K = μ: ((3+1)/4)^1 = 1 dan 8^0 = 1, sehingga Re_MR kembali persis menjadi ρVD/μ. Latihan: sebutkan contoh dua fluida pseudoplastik industri yang tidak bisa dihitung dengan μ tunggal (jawaban: lumpur pengeboran/drilling mud, cat emulsi, saus kental, atau bubur kertas).</p>
   <h4>Batas Cakupan</h4><p>Topik perpipaan fluida non-Newtonian mendalam (turbulen &amp; transisi polimer) memerlukan panduan reologi khusus di luar cakupan inti buku ini.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 3B. Membatasi klaim bab agar tetap fokus pada fluida Newtonian. Rujukan: White &amp; Xue (2021), Bab 6, §1.7.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 3B. Membatasi klaim bab agar tetap fokus pada fluida Newtonian. Rujukan: White &amp; Xue (2021), Bab 1, §1.7.</p>
   <h4>Kesalahan umum</h4><p>Memakai viskositas tunggal pada kecepatan geser acak untuk mendesain pompa lumpur kental.</p>
   </details>
   <details>
@@ -891,7 +891,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Mulai dari muka air reservoir (EGL = HGL = z_res); turunkan seketika pada fitting sebesar h_m; turunkan miring sepanjang pipa dengan kemiringan fV²/(2gD); naikkan vertikal pada pompa sebesar h_p.</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah reservoir elevasi 20 m terhubung ke pipa horizontal pada elevasi 5 m. Jika kecepatan air V = 2,0 m/s (V²/2g = 0,204 m), K_in = 0,5 (h_m = 0,102 m), dan rugi gesek hingga titik X adalah 3,0 m, maka di titik X: EGL = 20 − 0,102 − 3,0 = 16,90 m, HGL = 16,90 − 0,204 = 16,69 m, dan tekanan terukur = 16,69 − 5,0 = 11,69 m kolom air (≈ 114,5 kPa). Latihan: berapa HGL di titik Y yang berjarak 50 m lebih jauh bila S_f = 0,04 m/m? (jawaban: 14,69 m).</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan profil aliran seragam (α = 1,0); pada aliran laminar tinggi kecepatan digambar dengan αV²/(2g).</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 1A dan 9A. Digunakan untuk analisis titik operasi Bab 14 dan kavitasi Bab 17. Rujukan: White &amp; Xue (2021), Bab 6, §3.7 dan §6.10.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 1A dan 9A. Digunakan untuk analisis titik operasi Bab 14 dan kavitasi Bab 17. Rujukan: White &amp; Xue (2021), Bab 3, §3.7 dan §6.10.</p>
   <h4>Kesalahan umum</h4><p>Menggambar HGL naik searah aliran tanpa adanya pompa atau kompresor.</p>
   </details>
   <details>
@@ -904,7 +904,7 @@
   <h4>Rumus &amp; prosedur</h4><p>EGL selalu menurun sejauh h_m. HGL bergerak naik jika (V₁² − V₂²)/(2g) &gt; h_m pada ekspansi penampang.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada diffuser kerucut 8° dari D₁ = 0,05 m (V₁ = 4,0 m/s) ke D₂ = 0,10 m (V₂ = 1,0 m/s) dengan h_m = 0,069 m: perubahan EGL = −0,069 m, sedangkan perubahan HGL = (16 − 1)/19,62 − 0,069 = +0,696 m (tekanan statik naik!). Latihan: hitung perubahan HGL pada ekspansi tiba-tiba dengan data sama (h_m = 0,459 m) (jawaban: +0,306 m).</p>
   <h4>Batas Cakupan</h4><p>Perubahan diameter drastis tanpa diffuser hanya memulihkan sebagian kecil energi kinetik menjadi tekanan.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 7E, 8D, dan 13A. Rujukan: White &amp; Xue (2021), Bab 6, §3.7 dan §6.9.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 7E, 8D, dan 13A. Rujukan: White &amp; Xue (2021), Bab 3, §3.7 dan §6.9.</p>
   <h4>Kesalahan umum</h4><p>Mengira kenaikan HGL pada diffuser melanggar hukum kedua termodinamika (padahal EGL tetap turun).</p>
   </details>
   <details>
@@ -930,7 +930,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung Q dari beda elevasi z₁ − z₂ dan total hambatan; lalu cek head tekanan di puncak: p_crest/(ρg) = z₁ − h_L(hulu→puncak) − V²/(2g) − z_crest.</p>
   <h4>Contoh &amp; latihan</h4><p>Siphon melewati tanggul 4 m di atas tangki hulu dengan rugi hulu→puncak = 1,8 m dan V²/2g = 0,4 m menghasilkan head tekanan puncak −6,2 m (aman untuk air dingin pada permukaan laut bila pipa kedap udara). Latihan: apa yang terjadi bila ada kebocoran kecil udara pada sambungan di puncak siphon? (jawaban: udara tersedot masuk karena vakum, menghentikan siphon).</p>
   <h4>Batas Cakupan</h4><p>Siphon tidak bekerja stabil dalam jangka panjang bila air mengandung banyak gas terlarut tanpa sistem vakum berkala.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 13C. Rujukan: White &amp; Xue (2021), Bab 6, §3.7.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 13C. Rujukan: White &amp; Xue (2021), Bab 3, §3.7.</p>
   <h4>Kesalahan umum</h4><p>Mengira ketinggian maksimum siphon air mencapai 10,3 m tanpa mengurangi rugi gesek, tinggi kecepatan, dan tekanan uap.</p>
   </details>
   <details>
@@ -961,7 +961,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi H_sys pada 5–6 titik debit dari Q = 0 hingga 1,3×Q_desain untuk memplot kurva sistem yang akurat.</p>
   <h4>Contoh &amp; latihan</h4><p>Sistem transfer air dengan H_stat = 15,0 m dan K_sys = 5.000 s²/m⁵ memberi kurva: Q = 0 → 15,0 m; Q = 0,02 → 17,0 m; Q = 0,04 → 23,0 m; Q = 0,06 → 33,0 m. Latihan: hitung H_sys pada Q = 0,05 m³/s (jawaban: 27,5 m).</p>
   <h4>Batas Cakupan</h4><p>Jika tangki hulu dan hilir keduanya terbuka ke atmosfer pada elevasi sama, H_stat = 0 dan kurva berangkat dari titik asal (0, 0).</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 9A dan 13E. Digunakan untuk menentukan titik operasi di 14B. Rujukan: White &amp; Xue (2021), Bab 6, §11.2.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 9A dan 13E. Digunakan untuk menentukan titik operasi di 14B. Rujukan: White &amp; Xue (2021), Bab 11, §11.2.</p>
   <h4>Kesalahan umum</h4><p>Mengira seluruh head pompa akan menjadi nol saat debit dikecilkan ke nol (mengabaikan head statik).</p>
   </details>
   <details>
@@ -974,7 +974,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selesaikan H₀ − a·Q² = H_stat + K_sys·Q² → Q_op = √[ (H₀ − H_stat) / (a + K_sys) ].</p>
   <h4>Contoh &amp; latihan</h4><p>Pompa dengan H_p = 40 − 8.000·Q² dihubungkan ke sistem H_sys = 15 + 5.000·Q². Titik operasi: Q_op = √[(40 − 15)/(8.000 + 5.000)] = √(25/13.000) = 0,0439 m³/s, dengan H_op = 15 + 5.000(0,0439)² = 24,6 m. Latihan: bila katup sebagian ditutup sehingga K_sys naik menjadi 12.000, hitung Q_op dan H_op baru (jawaban: 0,0354 m³/s; 30,0 m).</p>
   <h4>Batas Cakupan</h4><p>Untuk akurasi penuh di luar rentang kerja tengah, gunakan polinomial pabrikan orde 2 atau 3 serta perbarui f pada setiap debit.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 14A. Menjadi dasar analisis efisiensi energi di 14D dan Bab 15. Rujukan: White &amp; Xue (2021), Bab 6, §11.2.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 14A. Menjadi dasar analisis efisiensi energi di 14D dan Bab 15. Rujukan: White &amp; Xue (2021), Bab 11, §11.2.</p>
   <h4>Kesalahan umum</h4><p>Membeli pompa hanya dari satu angka 'head maksimum' dan 'debit maksimum' di brosur (keduanya tidak pernah terjadi bersamaan).</p>
   </details>
   <details>
@@ -987,7 +987,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung h_L,hisap secara ketat termasuk K_in, siku, strainer, dan katup hisap. Syarat aman: NPSHA ≥ NPSHR + 0,5 hingga 1,5 m.</p>
   <h4>Contoh &amp; latihan</h4><p>Pompa menyedot air 20 °C (p_v/ρg = 0,24 m; p_atm/ρg = 10,33 m) dengan muka air 2,0 m di bawah pompa (z_s = −2,0 m) dan rugi pipa hisap h_L,s = 1,8 m. Maka NPSHA = 10,33 − 2,0 − 1,8 − 0,24 = 6,29 m. Jika NPSHR pompa adalah 4,0 m, sistem aman (margin 2,29 m). Latihan: hitung NPSHA jika air bersuhu 60 °C (p_v/ρg = 2,03 m) (jawaban: 4,50 m, margin menipis!).</p>
   <h4>Batas Cakupan</h4><p>Jangan memasang katup throttling di sisi hisap pompa untuk mengatur debit karena akan langsung menggerus NPSHA.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 13C dan 14B. Rujukan: White &amp; Xue (2021), Bab 6, §11.2.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 13C dan 14B. Rujukan: White &amp; Xue (2021), Bab 11, §11.2.</p>
   <h4>Kesalahan umum</h4><p>Melupakan rugi tekanan strainer kotor di pipa hisap saat memverifikasi NPSHA.</p>
   </details>
   <details>
@@ -1000,7 +1000,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pada sistem gesekan dominan (H_stat = 0), menurunkan debit ke 70% via VFD menurunkan daya ideal menjadi (0,7)³ = 34,3%! Pada sistem ber-head statik tinggi, penghematan lebih kecil.</p>
   <h4>Contoh &amp; latihan</h4><p>Sistem tanpa head statik butuh Q = 0,04 m³/s dengan H = 20 m (daya hidraulik 7,83 kW). Jika debit diturunkan ke 0,03 m³/s (75%) dengan VFD, head sistem turun ke 20 × 0,75² = 11,25 m dan daya hidraulik turun menjadi 3,30 kW (hemat 58%). Jika memakai throttling, kurva pompa justru naik di atas 20 m! Latihan: hitung perbandingan daya VFD saat debit turun ke 80% pada sistem gesekan murni (jawaban: 51,2% dari daya semula).</p>
   <h4>Batas Cakupan</h4><p>VFD memiliki rugi internal inverter ~3–5% dan efisiensi motor turun sedikit pada kecepatan sangat rendah.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 14B dan 2D. Berhubungan langsung dengan evaluasi biaya siklus hidup Bab 15. Rujukan: White &amp; Xue (2021), Bab 6, §11.3.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 14B dan 2D. Berhubungan langsung dengan evaluasi biaya siklus hidup Bab 15. Rujukan: White &amp; Xue (2021), Bab 11, §11.3.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan asumsi penghematan kubik N³ pada sistem yang didominasi head statik elevasi tinggi.</p>
   </details>
   <details>
@@ -1013,7 +1013,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Plot kurva gabungan 2 pompa, potongkan dengan kurva sistem H_sys, dan perhatikan bahwa 2 pompa paralel tidak pernah tepat menggandakan debit jika ada rugi gesek pipa.</p>
   <h4>Contoh &amp; latihan</h4><p>Bila dua pompa paralel identik dipasang pada sistem gesekan murni yang curam, debit total hanya naik sekitar 20–40% (bukan 100%), karena rugi gesek naik kuadratik menahan laju alir. Latihan: mengapa pompa seri lebih tepat untuk pipa transmisi gunung yang sangat panjang? (jawaban: karena sistem membutuhkan head tinggi pada debit moderat).</p>
   <h4>Batas Cakupan</h4><p>Selalu periksa titik operasi saat hanya satu pompa yang menyala (risiko run-out/kavitasi akibat debit melonjak melampaui BEP).</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 14A–14B. Rujukan: White &amp; Xue (2021), Bab 6, §11.2.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 14A–14B. Rujukan: White &amp; Xue (2021), Bab 11, §11.2.</p>
   <h4>Kesalahan umum</h4><p>Mengira dua pompa paralel identik akan otomatis menghasilkan debit 2× lipat pada jaringan pipa eksisting.</p>
   </details>
 </details>
@@ -1241,7 +1241,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan pohon keputusan 5 langkah: (1) verifikasi fluida Newtonian &amp; tak termampatkan; (2) ambil ID &amp; sifat pada suhu kerja; (3) cek Re_D; (4) hitung rugi mayor + minor; (5) verifikasi kurva sistem, NPSHA, dan LCC.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk studi awal pipa air industri 300 m, alur 5 langkah ini memungkinkan estimasi cepat h_L, ukuran D, dan daya pompa dalam kurang dari 15 menit menggunakan spreadsheet. Latihan: susun ulang langkah 1–5 jika ternyata fluida adalah udara berkecepatan tinggi dengan Ma = 0,45 (jawaban: asumsi tak termampatkan gugur; alihkan ke model aliran kompresibel Fanno di Buku 11).</p>
   <h4>Batas Cakupan</h4><p>Bagan keputusan ini hanya berlaku untuk aliran fasa tunggal tunak.</p>
-  <h4>Keterkaitan</h4><p>Merangkum seluruh Bab 1–17. Rujukan: White &amp; Xue (2021), Bab 6, Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh Bab 1–17. Rujukan: White &amp; Xue (2021), Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Melompat langsung ke rumus Haaland atau Hazen–Williams sebelum memverifikasi rezim Re dan kompresibilitas fluida.</p>
   </details>
   <details>
@@ -1254,7 +1254,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi syarat input: bila fluida bukan air → hindari Hazen–Williams; bila Re &lt; 2.300 → wajib Hagen–Poiseuille; bila butuh akurasi tertinggi turbulen → iterasi Colebrook–White.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada tugas perancangan cepat di lapangan tanpa komputer, Blasius berguna untuk pipa PVC baru Re ≤ 10⁵, sementara von Kármán berguna untuk pipa baja tua kasar penuh; pada desain resmi, gunakan Colebrook–White. Latihan: rumus mana yang tetap akurat untuk minyak pada Re = 800? (jawaban: Hagen–Poiseuille f = 64/Re).</p>
   <h4>Batas Cakupan</h4><p>Tidak ada satu rumus tunggal yang valid akurat pada semua rezim dari laminar, transisi, hingga kasar penuh sekaligus.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: Bab 3–6 dan 11D. Rujukan: White &amp; Xue (2021), Bab 6, §6.5; Moody (1944), hlm. 671–684, hlm. 671–684.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: Bab 3–6 dan 11D. Rujukan: White &amp; Xue (2021), Bab 6, §6.5; Moody (1944), hlm. 671–684.</p>
   <h4>Kesalahan umum</h4><p>Menyimpan satu rumus Swamee–Jain di spreadsheet tanpa blok logika IF untuk aliran laminar.</p>
   </details>
   <details>
@@ -1267,7 +1267,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika waktu penutupan katup t_close ≤ 2L/a, lonjakan tekanan mendekati nilai penuh Joukowsky Δp_max = ρ·a·V₀.</p>
   <h4>Contoh &amp; latihan</h4><p>Penutupan katup mendadak pada pipa baja air L = 500 m, V₀ = 2,0 m/s, a = 1.000 m/s (t_c = 1,0 s) menghasilkan lonjakan tekanan Joukowsky Δp = 998 × 1.000 × 2,0 ≈ 2,0 MPa (20 bar!), jauh melampaui tekanan operasi tunak. Latihan: hitung t_c untuk pipa sepanjang 1.500 m dengan a = 1.000 m/s (jawaban: 3,0 s).</p>
   <h4>Batas Cakupan</h4><p>Buku ini hanya mengenalkan kriteria kewaspadaan t_c; desain peredam surge tank/air chamber memerlukan pemodelan metode karakteristik (MOC).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan batas cakupan Buku 08 ke dinamika transien pipa. Rujukan: White &amp; Xue (2021), Bab 6, Bab 6 dan §9.1.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan batas cakupan Buku 08 ke dinamika transien pipa. Rujukan: White &amp; Xue (2021), Bab 6 dan §9.1.</p>
   <h4>Kesalahan umum</h4><p>Mendesain rating tekanan pipa transmisi panjang hanya dari tekanan operasi tunak tanpa mengecek skenario water hammer.</p>
   </details>
   <details>
@@ -1280,7 +1280,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan selalu hasil simulasi CFD satu siku standar terhadap nilai K_L Crane TP-410 sebagai validasi awal sebelum mensimulasikan geometri kustom.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika geometri katup custom tidak tercantum di Crane TP-410, simulasi CFD RANS memberikan perkiraan K_L dengan ketidakpastian tipikal ±10–20% bila mesh lapisan batas sudah baik. Latihan: mengapa hasil CFD dengan satu lapisan sel kasar di dinding gagal menangkap separasi diffuser? (jawaban: karena tidak mampu menyelesaikan gradien kecepatan dan tegangan geser lapisan batas).</p>
   <h4>Batas Cakupan</h4><p>Pemodelan CFD penuh tidak dibahas dalam buku ini; pelajari prasyarat lapisan batas di Buku 09 terlebih dahulu.</p>
-  <h4>Keterkaitan</h4><p>Jembatan ke Buku 09 (Lapisan Batas dan Drag) serta cabang simulasi CFD. Rujukan: White &amp; Xue (2021), Bab 6, Bab 6–7.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke Buku 09 (Lapisan Batas dan Drag) serta cabang simulasi CFD. Rujukan: White &amp; Xue (2021), Bab 6–7.</p>
   <h4>Kesalahan umum</h4><p>Menjalankan CFD tanpa memeriksa nilai y⁺ dan kekasaran dinding lalu menerima angka Δp mentah-mentah.</p>
   </details>
   <details>
@@ -1293,7 +1293,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan konsep tegangan geser dinding τ_w, bilangan Reynolds, dan pemisahan aliran dari Buku 08 sebagai pijakan utama memahami lapisan batas eksternal pada Buku 09.</p>
   <h4>Contoh &amp; latihan</h4><p>Konsep sublapisan viskos yang dipelajari pada kekasaran pipa Bab 4A langsung muncul kembali saat menganalisis koefisien drag gesek pelat datar C_f pada Buku 09. Latihan: identifikasi satu besaran tak berdimensi baru yang menjadi kunci di Buku 10 (aliran saluran terbuka) menggantikan dominasi Re (jawaban: bilangan Froude Fr).</p>
   <h4>Batas Cakupan</h4><p>Masing-masing buku lanjutan memiliki himpunan asumsi dan hukum empiris tersendiri yang tidak boleh dicampuradukkan.</p>
-  <h4>Keterkaitan</h4><p>Penutup Buku 08 dan penghubung resmi ke Buku 09–11 dalam rumpun Mekanika Fluida. Rujukan: White &amp; Xue (2021), Bab 6, Bab 6, 7, 9, dan 10.</p>
+  <h4>Keterkaitan</h4><p>Penutup Buku 08 dan penghubung resmi ke Buku 09–11 dalam rumpun Mekanika Fluida. Rujukan: White &amp; Xue (2021), Bab 6, 7, 9, dan 10.</p>
   <h4>Kesalahan umum</h4><p>Membawa rumus Darcy–Weisbach dengan D konstan ke saluran terbuka yang luas penampangnya berubah terhadap kedalaman air.</p>
   </details>
 </details>
