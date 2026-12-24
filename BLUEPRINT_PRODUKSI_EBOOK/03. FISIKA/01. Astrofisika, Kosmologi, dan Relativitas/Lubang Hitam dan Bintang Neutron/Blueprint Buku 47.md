@@ -451,7 +451,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menggunakan aproksimasi Keplerian murni sebagai kerangka acuan sebelum koreksi post-Newtonian Bab 6–7.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi titik awal penentuan massa Sgr A* dan jarak R_0 di Bab 5. Sumber: Ghez2008; Gillessen2017; S2_WikiRef.</p>
+  <p>Menjadi titik awal penentuan massa Sgr A* dan jarak R_0 di Bab 5. Sumber: Ghez2008; Gillessen2017; ESO_MPE_S2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira orbit S2 hampir melingkar seperti planet Tata Surya; eksentrisitas 0,885 lebih lonjong daripada sebagian besar asteroid sabuk utama.</p>
   </details>
@@ -650,7 +650,7 @@
   <p>Pembaca mampu menghitung kerapatan massa rata-rata ρ_avg di dalam bola berjejari r_p = 118,28 AU.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Volume bola berjejari r_p = 118,28 AU (~2,32×10³⁹ m³)</li>
+    <li>Volume bola berjejari r_p = 118,28 AU (~2,32×10⁴⁰ m³)</li>
     <li>Kerapatan massa minimum tersembunyi ρ_min = 3M/(4π r_p³)</li>
     <li>Nilai ρ_min melampaui ~3,6×10¹⁵ M_⊙ pc⁻³</li>
     <li>Ketidakstabilan gugus bintang gelap terhadap tabrakan dan evaporasi (<10⁸ tahun)</li>
@@ -660,7 +660,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ubah r_p ke parsec (1 pc = 206.265 AU), hitung volume bola dalam pc³, lalu bagi M dalam M_⊙ dengan volume tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Dengan r_p = 118,28 AU = 5,734×10⁻⁴ pc, volume bola ialah (4/3)π r_p³ = 7,90×10⁻¹⁰ pc³. Membagi M = 4,154×10⁶ M_⊙ memberi ρ_min = 5,26×10¹⁵ M_⊙ pc⁻³ (~3,6×10⁻³ kg m⁻³ — jutaan kali lebih padat dari gugus globular terpadat!). <strong>Latihan:</strong> Hitung kerapatan massa minimum ρ_min (dalam M_⊙ pc⁻³) apabila bintang baru S4714 berhasil diamati memiliki r_p = 12,6 AU di sekitar Sgr A*.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan r_p = 118,28 AU = 5,734×10⁻⁴ pc, volume bola ialah (4/3)π r_p³ = 7,90×10⁻¹⁰ pc³. Membagi M = 4,154×10⁶ M_⊙ memberi ρ_min = 5,26×10¹⁵ M_⊙ pc⁻³ (~3,6×10⁻⁴ kg m⁻³ — jutaan kali lebih padat dari gugus globular terpadat!). <strong>Latihan:</strong> Hitung kerapatan massa minimum ρ_min (dalam M_⊙ pc⁻³) apabila bintang baru S4714 berhasil diamati memiliki r_p = 12,6 AU di sekitar Sgr A*.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kandidat objek eksotis teoretis seperti boson stars secara mendalam.</p>
   <h4>Keterkaitan</h4>
@@ -702,7 +702,7 @@
   <p>Pembaca mampu memeriksa signifikansi selisih statistik antara hasil tim UCLA (Keck) dan tim MPE (VLT/GRAVITY).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>UCLA/Keck (Do et al. 2019): M = (3,964 ± 0,047)×10⁶ M_⊙, R_0 = 7,946 ± 0,050 kpc</li>
+    <li>UCLA/Keck (Do et al. 2019, fit utama): M = (3,975 ± 0,058)×10⁶ M_⊙, R_0 = 7,971 ± 0,059 kpc</li>
     <li>MPE/GRAVITY (2019): M = (4,154 ± 0,014)×10⁶ M_⊙, R_0 = 8,178 ± 0,025 kpc</li>
     <li>Selisih kecil R_0 (~0,23 kpc) dan M (~0,19×10⁶ M_⊙) yang sejalan dalam rasio M/R_0</li>
     <li>Peran rasio θ_g = GM/(c² R_0) yang hampir identik pada kedua tim</li>
@@ -712,7 +712,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung nilai θ_g dalam μas dari kedua pasangan (M, R_0) untuk menguji konsistensi prediksi bayangan EHT.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Untuk Keck (3,964×10⁶ M_⊙, 7,946 kpc): θ_g = 4,925 μas. Untuk GRAVITY (4,154×10⁶ M_⊙, 8,178 kpc): θ_g = 5,014 μas. Selisihnya hanya 0,089 μas (~1,8%!) meski nilai M dan R_0 masing-masing berbeda ~4,6% dan ~2,8%. <strong>Latihan:</strong> Hitung persentase selisih M/R_0 antara Keck (Do et al. 2019) dan GRAVITY (2019) dan bandingkan terhadap selisih M saja.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk Keck (3,975×10⁶ M_⊙, 7,971 kpc): θ_g = 4,923 μas. Untuk GRAVITY (4,154×10⁶ M_⊙, 8,178 kpc): θ_g = 5,014 μas. Selisihnya hanya 0,089 μas (~1,8%!) meski nilai M dan R_0 masing-masing berbeda ~4,6% dan ~2,8%. <strong>Latihan:</strong> Hitung persentase selisih M/R_0 antara Keck (Do et al. 2019) dan GRAVITY (2019) dan bandingkan terhadap selisih M saja.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sejarah persaingan pribadi kedua tim; fokus pada sifat fisika data.</p>
   <h4>Keterkaitan</h4>
@@ -1631,7 +1631,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalibrasi distribusi α dari ribuan simulasi GRMHD yang disaring pada resolusi EHT, lalu propagasikan ketidakpastian d_obs, α, dan jarak D secara kuadrat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Dengan d_obs = 42,0 μas, D = 16,8 Mpc, dan α = 11,0 ± 0,5 (galat 4,5%), diperoleh M_BH = 6,14×10⁹ M_⊙. Jika d_obs memiliki galat 7,1% dan D memiliki galat 4,8%, maka galat total kuadrat adalah √(7,1² + 4,5² + 4,8²) = 9,7%, menghasilkan rentang ±0,6×10⁹ M_⊙ (sejalan dengan laporan EHT 6,5 ± 0,7×10⁹ M_⊙). <strong>Latihan:</strong> Hitung nilai M_BH dan ketidakpastian absolut jika α = 11,3 ± 0,4 sementara d_obs = 42 ± 3 μas dan D = 16,8 ± 0,8 Mpc.</p>
+  <p><strong>Contoh terhitung:</strong> Dengan d_obs = 42,0 μas, D = 16,8 Mpc, dan α = 11,0 ± 0,5 (galat 4,5%), diperoleh M_BH = 6,50×10⁹ M_⊙. Jika d_obs memiliki galat 7,1% dan D memiliki galat 4,8%, maka galat total kuadrat adalah √(7,1² + 4,5² + 4,8²) = 9,7%, menghasilkan rentang ±0,6×10⁹ M_⊙ (sejalan dengan laporan EHT 6,5 ± 0,7×10⁹ M_⊙). <strong>Latihan:</strong> Hitung nilai M_BH dan ketidakpastian absolut jika α = 11,3 ± 0,4 sementara d_obs = 42 ± 3 μas dan D = 16,8 ± 0,8 Mpc.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menjabarkan kode radiative transfer (ipole/BHOSS) secara teknis.</p>
   <h4>Keterkaitan</h4>
@@ -1657,7 +1657,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ubah rapat fluks dari Jansky ke W m⁻² Hz⁻¹, hitung sudut padat Ω dalam steradian, lalu evaluasi T_b untuk menguji apakah mekanisme radiasi wajib non-termal/sinkrotron.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Untuk S_ν = 0,60 Jy (6×10⁻²⁷ W m⁻² Hz⁻¹), ν = 230 GHz, dan d = 42 μas (Ω = 3,26×10⁻²⁰ sr), diperoleh T_b ≈ 1,56×10¹⁰ K, konsisten dengan elektron relativistik (k_B T_e ~ beberapa MeV) dalam plasma bermagnet. <strong>Latihan:</strong> Hitung suhu kecerahan T_b jika fluks kompak naik menjadi 1,0 Jy pada diameter cincin tetap 42 μas.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk S_ν = 0,60 Jy (6×10⁻²⁷ W m⁻² Hz⁻¹), ν = 230 GHz, dan d = 42 μas (Ω = 3,26×10⁻²⁰ sr), diperoleh T_b ≈ 1,14×10¹⁰ K, konsisten dengan elektron relativistik (k_B T_e ~ beberapa MeV) dalam plasma bermagnet. <strong>Latihan:</strong> Hitung suhu kecerahan T_b jika fluks kompak naik menjadi 1,0 Jy pada diameter cincin tetap 42 μas.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kalkulasi spektrum synchrotron self-absorption pita lebar dari radio hingga sinar-X.</p>
   <h4>Keterkaitan</h4>
@@ -1849,7 +1849,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung t_g dan P_ISCO dari massa M_BH, lalu bagi durasi pengamatan sintesis (~10 jam) dengan P_ISCO untuk menilai apakah asumsi sumber statis terpenuhi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Untuk Sgr A* (M = 4,154×10⁶ M_⊙), t_g = 20,5 s sehingga P_ISCO = 92,34 × 20,5 s = 1893 s ≈ 31,5 menit. Selama satu malam pengamatan EHT (~10 jam), plasma di dekat horizon menyelesaikan ~19 orbit penuh, berbeda ekstrem dengan M87* (P_ISCO = 34,2 hari) yang tampak beku. <strong>Latihan:</strong> Hitung rasio durasi 10 jam pengamatan terhadap P_ISCO untuk lubang hitam bermassa 10⁷ M_⊙ dan 10⁸ M_⊙.</p>
+  <p><strong>Contoh terhitung:</strong> Merujuk hasil Bab 1.C (Sgr A*: t_g = 20,5 s, P_ISCO = 31,5 menit), selama satu scan tunggal EHT berdurasi 10 menit plasma di ISCO telah berotasi Δφ = 360° × (10/31,5) = 114°, dan selama satu malam sintesis 10 jam menyelesaikan ~19,0 orbit penuh; ini menyebabkan pengaburan waktu berat dibandingkan M87* (Δφ ≈ 0,07° per scan). <strong>Latihan:</strong> Hitung rasio durasi 10 jam pengamatan terhadap P_ISCO untuk lubang hitam bermassa 10⁷ M_⊙ dan 10⁸ M_⊙.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan fisika rekoneksi magnetik pemicu flare inframerah Sgr A*.</p>
   <h4>Keterkaitan</h4>
@@ -2036,7 +2036,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung selisih absolut kedua estimasi, bagi dengan akar jumlah kuadrat kedua ketidakpastian total, lalu telusuri perbedaan definisi model (misal titik nol koordinat) jika z > 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Bandingkan massa Sgr A* dari Do et al. 2019 Keck (3,975 ± 0,058 × 10⁶ M_⊙) terhadap GRAVITY 2019 (4,154 ± 0,014 × 10⁶ M_⊙): selisih ΔM = 0,179 × 10⁶ M_⊙ dan σ_gab = √(0,058² + 0,014²) = 0,060 × 10⁶ M_⊙, menghasilkan z = 0,179/0,060 = 2,98σ. <strong>Latihan:</strong> Hitung nilai z-score antara pengukuran jarak R₀ Keck 2019 (7,946 ± 0,050 kpc) dan GRAVITY 2019 (8,178 ± 0,026 kpc), lalu sarankan satu sumber sistematik penyebab selisih tersebut.</p>
+  <p><strong>Contoh terhitung:</strong> Bandingkan massa Sgr A* dari Do et al. 2019 Keck (3,975 ± 0,058 × 10⁶ M_⊙) terhadap GRAVITY 2019 (4,154 ± 0,014 × 10⁶ M_⊙): selisih ΔM = 0,179 × 10⁶ M_⊙ dan σ_gab = √(0,058² + 0,014²) = 0,060 × 10⁶ M_⊙, menghasilkan z = 0,179/0,05967 = 3,00σ. <strong>Latihan:</strong> Hitung nilai z-score antara pengukuran jarak R₀ Keck 2019 (7,946 ± 0,050 kpc) dan GRAVITY 2019 (8,178 ± 0,026 kpc), lalu sarankan satu sumber sistematik penyebab selisih tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup teori keputusan Bayesian faktor Bayes B_12 secara mendalam.</p>
   <h4>Keterkaitan</h4>
@@ -2062,7 +2062,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Transformasikan seluruh stempel waktu ke TDB (Barycentric Dynamical Time), petakan posisi bintang S terhadap jangkar maser radio SiO, lalu verifikasi bahwa pergeseran relatif pusat Sgr A* konsisten dengan gerak semu Matahari mengelilingi pusat galaksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Untuk jarak periastron S2 sekitar r_p = 118,28 AU ≈ 1,77×10¹³ m, waktu tempuh cahaya melintasi sumbu semi-mayor a = 1025,5 AU adalah a/c = 1025,5 × 499 s ≈ 5,12×10⁵ s ≈ 5,92 hari (delay Rømer harus dikoreksi dalam pencocokan fase orbit 16 tahun). <strong>Latihan:</strong> Hitung keterlambatan waktu Rømer maksimum jika inklinasi orbit S2 mendekati i ≈ 134,6° (faktor proyeksi sin i = 0,712) dan a = 1025,5 AU.</p>
+  <p><strong>Contoh terhitung:</strong> Merujuk angka Rømer delay orbit S2 pada Bab 6.D (~5,9 hari pada skala sumbu semi-mayor), masalah penyelarasan bingkai jangka panjang tampak pada gerak sejati semu Sgr A* sepanjang bidang galaksi (μ_l ≈ −6,379 mas/thn). Selama 27 tahun kampanye Keck/VLT (1992–2019), pusat koordinat Sgr A* bergeser sebesar 27 × 6,379 = 172,2 mas (0,172″) terhadap kerangka quasar latar belakang — lebih besar daripada seluruh sumbu semi-mayor orbit S2 (0,125″). <strong>Latihan:</strong> Hitung keterlambatan waktu Rømer maksimum jika inklinasi orbit S2 mendekati i ≈ 134,6° (faktor proyeksi sin i = 0,712) dan a = 1025,5 AU.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menjabarkan kerangka referensi internasional ICRF3 untuk seluruh katalog quasar langit.</p>
   <h4>Keterkaitan</h4>
@@ -2497,7 +2497,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan medan Einstein ataupun kalkulus tensor di sini (diserahkan penuh kepada Buku 48–50).</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup secara utuh Buku 47 dan seluruh rumpun Lubang Hitam dan Bintang Neutron (Buku 41–47) sekaligus membuka transisi mulus ke Buku 48. Sumber penutup: EHT2019_I; EHT2022_I; GRAVITY2020; Will2014. Sumber: EHT2019_I; EHT2022_I; GRAVITY2020; Will2014.</p>
+  <p>Menutup secara utuh Buku 47 dan seluruh rumpun Lubang Hitam dan Bintang Neutron (Buku 41–47) sekaligus membuka transisi mulus ke Buku 48. Sumber: EHT2019_I; EHT2022_I; GRAVITY2020; Will2014.</p>
   <h4>Kesalahan umum</h4>
   <p>Melompat ke kalkulasi tensor abstrak tanpa mengingat motivasi empirisnya; angka-angka Sgr A* dan M87* di Buku 47 adalah jangkar fisis terbaik bagi teori ruang-waktu.</p>
   </details>
@@ -2507,7 +2507,7 @@
 <summary><h2>Daftar Pustaka Kunci</h2></summary>
 <p><strong>Catatan:</strong> Seluruh sumber di bawah ini ditautkan secara langsung dengan kode sitasi pada Brief subbab terkait (pemetaan satu-ke-satu).</p>
 <ol>
-  <li><strong>EHT2019_I</strong> — Event Horizon Telescope Collaboration (Akiyama, K., et al.). (2019). First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole. The Astrophysical Journal Letters, 875(1), L1. https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole</li>
+  <li><strong>EHT2019_I</strong> — Event Horizon Telescope Collaboration (Akiyama, K., et al.). (2019). First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole. The Astrophysical Journal Letters, 875(1), L1. https://doi.org/10.3847/2041-8213/ab0ec7</li>
   <li><strong>GRAVITY2020</strong> — GRAVITY Collaboration (Abuter, R., et al.). (2020). Detection of the Schwarzschild precession in the orbit of the star S2 near the Galactic centre massive black hole. Astronomy & Astrophysics, 636, L5. https://doi.org/10.1051/0004-6361/202037813</li>
   <li><strong>Genzel2010</strong> — Genzel, R., Eisenhauer, F., & Gillessen, S. (2010). The Galactic center massive black hole and nuclear star cluster. Reviews of Modern Physics, 82(4), 3121–3195. https://doi.org/10.1103/RevModPhys.82.3121</li>
   <li><strong>EHT2022_I</strong> — Event Horizon Telescope Collaboration (Akiyama, K., et al.). (2022). First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way. The Astrophysical Journal Letters, 930(2), L12. https://doi.org/10.3847/2041-8213/ac6674</li>
@@ -2521,7 +2521,7 @@
   <li><strong>Gillessen2017</strong> — Gillessen, S., Plewa, P. M., Eisenhauer, F., et al. (2017). An update on monitoring stellar orbits in the Galactic center. The Astrophysical Journal, 837(1), 30. https://doi.org/10.3847/1538-4357/aa5c41</li>
   <li><strong>GRAVITY2019</strong> — GRAVITY Collaboration (Abuter, R., et al.). (2019). A geometric distance measurement to the Galactic center black hole with 0.3% uncertainty. Astronomy & Astrophysics, 625, L10. https://doi.org/10.1051/0004-6361/201935656</li>
   <li><strong>Thompson2017</strong> — Thompson, A. R., Moran, J. M., & Swenson, G. W. (2017). Interferometry and Synthesis in Radio Astronomy (3rd ed.). Springer.</li>
-  <li><strong>S2_WikiRef</strong> — ESO & MPE Galactic Center Group. (2020). S2 star orbital monitoring and pericentre passage summary (ref. GRAVITY 2018/2020). https://en.wikipedia.org/wiki/S2_(star)</li>
+  <li><strong>ESO_MPE_S2</strong> — ESO & MPE Galactic Center Group. (2020). S2 star orbital monitoring and pericentre passage summary (ref. GRAVITY 2018/2020). https://www.eso.org/public/news/eso1825/</li>
   <li><strong>Will2014</strong> — Will, C. M. (2014). The confrontation between general relativity and experiment. Living Reviews in Relativity, 17, 4. https://doi.org/10.12942/lrr-2014-4</li>
   <li><strong>EHT2022_VI</strong> — Event Horizon Telescope Collaboration (Akiyama, K., et al.). (2022). First Sagittarius A* Event Horizon Telescope Results. VI. Testing the Black Hole Metric. The Astrophysical Journal Letters, 930(2), L17. https://doi.org/10.3847/2041-8213/ac6756</li>
   <li><strong>Chael2016</strong> — Chael, A. A., Johnson, M. D., Narayan, R., et al. (2016). High-resolution linear polarimetric imaging for the Event Horizon Telescope. The Astrophysical Journal, 829(1), 11. https://doi.org/10.3847/0004-637X/829/1/11</li>
