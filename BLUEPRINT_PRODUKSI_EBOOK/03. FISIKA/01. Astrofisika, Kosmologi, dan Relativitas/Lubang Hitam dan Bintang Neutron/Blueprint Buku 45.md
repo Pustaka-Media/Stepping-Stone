@@ -134,7 +134,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membedakan radius $r_{\text{ISCO}}$ bagi gas yang searah (prograde) maupun berlawanan (retrograde) dengan spin lubang hitam.</p>
   <h4>Poin bahasan</h4><p>Keberadaan $r_{\text{ISCO}} = 6\,r_g$ untuk Schwarzschild; pergeseran ke $1\,r_g$ untuk prograde ekstrem ($a_* \to 1$) dan ke $9\,r_g$ untuk retrograde ekstrem ($a_* \to -1$); implikasi bagi frekuensi orbit flare.</p>
-  <h4>Definisi &amp; notasi</h4><p>Potensial efektif partikel bermassa di bidang ekuator Kerr; periode orbit koordinat $T = 2\pi (r^{3/2}/r_g^{1/2} + a_*) t_g$. Sumber: Bardeen, Press &amp; Teukolsky (1972), ApJ 178:347.</p>
+  <h4>Definisi &amp; notasi</h4><p>Potensial efektif partikel bermassa di bidang ekuator Kerr; periode orbit koordinat $T = 2\pi \left[\left(\frac{r}{r_g}\right)^{3/2} + a_*\right] t_g$. Sumber: Bardeen, Press &amp; Teukolsky (1972), ApJ 178:347.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus periode orbit ekuator Kerr untuk menghitung durasi satu putaran titik panas pada $r = 6\,r_g$ bagi Sgr A* ($t_g = 21{,}17\text{ s}$) saat $a_* = 0$ vs $a_* = 0{,}9$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada $a_* = 0$ dan $r = 6\,r_g$, $T = 2\pi (6^{3/2})(21{,}17\text{ s}) \approx 1954\text{ s} \approx 32{,}6\text{ menit}$. Untuk $a_* = +0{,}9$ pada radius sama, $T \approx 34{,}6\text{ menit}$. Latihan: hitung $T$ untuk orbit prograde pada $r = 3\,r_g$ dengan $a_* = 0{,}9$ ($\approx 13{,}5\text{ menit}$).</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk partikel uji di bidang ekuator tanpa gaya tekan magnetohidrodinamika.</p>
@@ -583,7 +583,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Jendela Dekorasi Polarisasi dan Waktu Integrasi Piringan</h3></summary>
+  <summary><h3>E. Waktu Integrasi Sintesis Rotasi Bumi vs Skala Variabilitas Sumber</h3></summary>
 
   <p><strong>Catatan:</strong> Menghubungkan skala waktu gravitasi $t_g$ dengan syarat sumber harus 'statis' selama rotasi Bumi.</p>
   <p><strong>Brief:</strong></p>
@@ -610,7 +610,7 @@
   <p><strong>Catatan:</strong> Memodelkan bagaimana gas terionisasi di antara Bumi dan pusat Galaksi mengaburkan citra Sgr A*.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membedakan efek hamburan difraktif ($\propto \lambda^2$) dari substruktur refraktif pada citra radio Sgr A*.</p>
-  <h4>Poin bahasan</h4><p>Plasma turbulen pada garis pandang sepanjang $\sim 27\,000$ tahun cahaya; pengaburan Gaussian anisostropik $\theta_{\text{scatt}} \propto \lambda^2$ yang menyamarkan bayangan pada $\lambda \gtrsim 3\text{ mm}$; riak refraktif pada baseline panjang di $1{,}3\text{ mm}$.</p>
+  <h4>Poin bahasan</h4><p>Plasma turbulen pada garis pandang sepanjang $\sim 27\,000$ tahun cahaya; pengaburan Gaussian anisotropik $\theta_{\text{scatt}} \propto \lambda^2$ yang menyamarkan bayangan pada $\lambda \gtrsim 3\text{ mm}$; riak refraktif pada baseline panjang di $1{,}3\text{ mm}$.</p>
   <h4>Definisi &amp; notasi</h4><p>Kernel hamburan elips ($\text{FWHM}_{\text{maj}} \approx 1{,}38\,(\lambda/\text{cm})^2\text{ mas}$, $\text{FWHM}_{\text{min}} \approx 0{,}70\,(\lambda/\text{cm})^2\text{ mas}$). Sumber: Johnson et al. (2018), ApJ 865:104; EHT Collaboration (2022), ApJL 930:L14.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi ukuran pengaburan $\text{FWHM}_{\text{maj}}$ pada $\lambda = 7\text{ mm}$ ($43\text{ GHz}$), $3{,}5\text{ mm}$ ($86\text{ GHz}$), dan $1{,}3\text{ mm}$ ($230\text{ GHz}$) untuk melihat ambang terbukanya bayangan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\lambda = 7\text{ mm}$ ($0{,}7\text{ cm}$), $\theta_{\text{maj}} \approx 676\ \mu\text{as}$ (jauh melampaui bayangan $52\ \mu\text{as}$); pada $3{,}5\text{ mm}$, $169\ \mu\text{as}$; pada $1{,}3\text{ mm}$ ($0{,}13\text{ cm}$), turun ke $\sim 23\ \mu\text{as}$ sehingga cincin bisa diurai! Latihan: hitung $\theta_{\text{maj}}$ pada $345\text{ GHz}$ ($0{,}87\text{ mm}$, hasil $\approx 10{,}4\ \mu\text{as}$).</p>
@@ -829,7 +829,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Interpretasi Warna dan Skala Kecerahan (Temperature Kecerahan $T_b$)</h3></summary>
+  <summary><h3>E. Interpretasi Warna dan Skala Kecerahan (Suhu Kecerahan $T_b$)</h3></summary>
 
   <p><strong>Catatan:</strong> Menerjemahkan palet oranye-kuning ikonik citra EHT menjadi besaran fisis suhu kecerahan radio.</p>
   <p><strong>Brief:</strong></p>
@@ -901,7 +901,7 @@
   <p><strong>Catatan:</strong> Menunjukkan jembatan fisika dari keluaran fluida ion GRMHD ke citra foton yang dilihat EHT.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan fungsi parameter $R_{\text{high}}$ dalam menentukan apakah pancaran berasal dari piringan ekuator atau dinding jet.</p>
-  <h4>Poin bahasan</h4><p>Simulasi GRMHD ideal umumnya melacak temperatur total/ion; relasi fenomonologis Mościbrodzka et al. (2016) $T_p/T_e = R_{\text{high}} \frac{\beta^2}{1+\beta^2} + R_{\text{low}} \frac{1}{1+\beta^2}$; metode <em>backward ray-tracing</em> (<code>ipole</code>/<code>grtrans</code>) mengintegrasikan persamaan perpindahan radiasi sinkrotron sepanjang geodesik Kerr.</p>
+  <h4>Poin bahasan</h4><p>Simulasi GRMHD ideal umumnya melacak temperatur total/ion; relasi fenomenologis Mościbrodzka et al. (2016) $T_p/T_e = R_{\text{high}} \frac{\beta^2}{1+\beta^2} + R_{\text{low}} \frac{1}{1+\beta^2}$; metode <em>backward ray-tracing</em> (<code>ipole</code>/<code>grtrans</code>) mengintegrasikan persamaan perpindahan radiasi sinkrotron sepanjang geodesik Kerr.</p>
   <h4>Definisi &amp; notasi</h4><p>Parameter rasio suhu $R_{\text{high}}$ (biasanya diuji $1, 10, 40, 160$) dan koefisien emisi/absorpsi $(j_\nu, \alpha_\nu)$. Sumber: Mościbrodzka et al. (2016), A&amp;A 586:A38; EHT Collaboration (2022), ApJL 930:L16.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi $T_p/T_e$ untuk $R_{\text{low}} = 1$ dan $R_{\text{high}} = 40$ pada dua zona: corong jet bermagnet ($\beta = 0{,}1$) vs badan piringan ekuator ($\beta = 10$).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: di corong jet ($\beta = 0{,}1$), $T_p/T_e \approx 40(0{,}0099) + 0{,}99 \approx 1{,}39$ (elektron panas terang!). Di piringan ($\beta = 10$), $T_p/T_e \approx 40(0{,}99) + 0{,}01 \approx 39{,}6$ (elektron dingin redup). Latihan: bagaimana menaikkan $R_{\text{high}}$ mengubah lokasi utama emisi radio pada citra?</p>
@@ -1038,7 +1038,7 @@
   <h4>Poin bahasan</h4><p>Model EHT Paper V menyingkirkan $i = 90^\circ$ dan mengunggulkan $i \lesssim 50^\circ$ (puncak konsistensi $\sim 10^\circ\text{–}30^\circ$) karena cincin terlalu simetris; arah orbit <em>flare</em> GRAVITY (2018b, 2023) yang tampak hampir bundar searah jarum jam; bukti tidak adanya penyerapan Doppler ekstrem yang diharapkan bila dilihat dari tepi.</p>
   <h4>Definisi &amp; notasi</h4><p>Sudut inklinasi $i$ antara sumbu spin/piringan dan garis pandang ($0^\circ$ = tepat menghadap Bumi). Sumber: EHT Collaboration (2022), ApJL 930:L16; GRAVITY Collaboration (2018b), A&amp;A 618:L10.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan rasio kecerahan Doppler untuk $\beta = 0{,}5$, $\alpha = 0{,}5$ pada $i = 30^\circ$ ($\sin i = 0{,}5$) vs $i = 85^\circ$ ($\sin i = 0{,}996$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $i = 30^\circ$, rasio kecerahan hanya $(1{,}25/0{,}75)^{3{,}5} \approx 5{,}98$, sedangkan pada $i = 85^\circ$ melonjak ke $(1{,}498/0{,}502)^{3{,}5} \approx 46{,}3$ — menciptakan bulan sabit sangat tajam yang tidak cocok dengan cincin simetris Sgr A*. Latihan: mengapa kemiringan rendah ($i \approx 30^\circ$) juga menghambat pengukuran spin lewat bentuk huruf-D bayangan (Bab 2.D)?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: merujuk dasar perbandingan $\beta = 0{,}5$, $i = 30^\circ$ pada Bab 2.E ($\approx 5{,}98$), jika kemiringan ditingkatkan ke $i = 85^\circ$ rasionya melonjak ke $(1{,}498/0{,}502)^{3{,}5} \approx 45{,}9$ (dan bahkan untuk aliran lebih lambat $\beta = 0{,}4$ tetap mencapai $(1{,}398/0{,}602)^{3{,}5} \approx 19{,}2$ pada $i = 85^\circ$ dibanding $4{,}13$ pada $i = 30^\circ$) — menciptakan bulan sabit sangat tajam yang tidak cocok dengan cincin simetris Sgr A*. Latihan: mengapa kemiringan rendah ($i \approx 30^\circ$) juga menghambat pengukuran spin lewat bentuk huruf-D bayangan (Bab 2.D)?</p>
   <h4>Batas Cakupan</h4><p>Inklinasi $i$ ini merujuk pada piringan dalam dekat horizon, bukan bidang piringan bintang-S atau bidang Galaksi.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan secara langsung mengapa Sgr A* tidak sejajar dengan bidang rotasi Bima Sakti ($i_{\text{Gal}} = 90^\circ$).</p>
   <h4>Kesalahan umum</h4><p>Menganggap sumbu spin Sgr A* pasti tegak lurus terhadap bidang cakram bintang Bima Sakti.</p>
@@ -1157,7 +1157,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Keterlambatan Puncak Sub-mm dan Pendinginan Adiabatik Plasmoïd</h3></summary>
+  <summary><h3>D. Keterlambatan Puncak Sub-mm dan Pendinginan Adiabatik Plasmoid</h3></summary>
 
   <p><strong>Catatan:</strong> Menjelaskan mengapa puncak emisi radio datang puluhan menit setelah puncak inframerah dan sinar-X.</p>
   <p><strong>Brief:</strong></p>
@@ -1284,7 +1284,7 @@
   <h4>Poin bahasan</h4><p>Jika gas dengan laju $\dot{M}$ menghantam permukaan padat keras pada kesetimbangan termal, seluruh energi kinetiknya ($\sim 0{,}1\,\dot{M}c^2$) harus terpancar kembali sebagai radiasi benda hitam! Untuk $T_{\text{eff}} \sim 6000\text{ K}$ (puncak di inframerah), seharusnya Sgr A* ribuan kali lebih terang di $2{,}2\ \mu\text{m}$ daripada data nyata.</p>
   <h4>Definisi &amp; notasi</h4><p>Luminositas termal $L_{\text{surf}} = 4\pi R^2 \sigma_{\text{SB}} T^4$ dan batas $L_{\text{NIR}}$. Sumber: Broderick &amp; Narayan (2006), ApJL 638:L21; EHT Collaboration (2022), ApJL 930:L17.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung suhu efektif benda hitam $T$ untuk sumber beradius $R = 3\,r_g = 1{,}90 \times 10^{10}\text{ m}$ yang memancarkan $L = 0{,}1 \dot{M} c^2$ dengan $\dot{M} = 10^{-8}\,M_\odot/\text{thn}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: $L \approx 5{,}7 \times 10^{37}\text{ erg/s} = 5{,}7 \times 10^{30}\text{ W}$, sehingga $T = [L / (4\pi R^2 \sigma_{\text{SB}})]^{1/4} \approx 3850\text{ K}$! Radiasi ini memuncak kuat tepat di inframerah-dekat dan terdeteksi jauh melampaui fluks tenang Sgr A* ($m_K \sim 17$). Latihan: mengapa lubang hitam dengan horizon peristiwa lolos dari batas ini (energi ditelan tanpa dipancarkan kembali)?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $L \approx 5{,}7 \times 10^{37}\text{ erg/s} = 5{,}7 \times 10^{30}\text{ W}$, sehingga $T = [L / (4\pi R^2 \sigma_{\text{SB}})]^{1/4} \approx 12\,170\text{ K}$ ($\approx 1{,}2 \times 10^4\text{ K}$)! Radiasi benda hitam ini memuncak di ultraviolet jauh ($\lambda_{\text{puncak}} \approx 238\text{ nm}$), namun ekor Rayleigh–Jeans-nya tetap sangat terang di inframerah-dekat (pita $K$ $2{,}2\ \mu\text{m}$) dan jauh melampaui fluks tenang Sgr A* ($m_K \sim 17$). Latihan: mengapa lubang hitam dengan horizon peristiwa lolos dari batas ini (energi ditelan tanpa dipancarkan kembali)?</p>
   <h4>Batas Cakupan</h4><p>Asumsi utama: permukaan berada dalam kesetimbangan termal penuh dan tidak menyembunyikan panas di balik <em>time dilation</em> ekstrem tanpa batas.</p>
   <h4>Keterkaitan</h4><p>Menjadi pilar kedua setelah depresi pusat (Bab 10.C) dalam membuktikan keberadaan horizon.</p>
   <h4>Kesalahan umum</h4><p>Mengira batas ketiadaan permukaan termal otomatis menyingkirkan objek yang mampu memantulkan atau menyerap total tanpa panas.</p>
@@ -1548,5 +1548,10 @@
   <li>Synge, J. L. (1966). The escape of photons from gravitationally intense stars. <em>MNRAS</em>, 131, 463–466.</li>
   <li>Tchekhovskoy, A., Narayan, R. &amp; McKinney, J. C. (2011). Efficient generation of jets from magnetically arrested accretion on a rapidly spinning black hole. <em>MNRAS</em>, 418, L79–L83.</li>
   <li>Wielgus, M. et al. (2022). Orbital motion near Sagittarius A*: Constraints from polarimetric ALMA observations. <em>A&amp;A</em>, 665, L6.</li>
+  <li>Bower, G. C. et al. (2018). ALMA polarimetry of Sgr A*: Probing the accretion flow from the event horizon to the Bondi radius. <em>ApJ</em>, 868, 101.</li>
+  <li>Gillessen, S. et al. (2017). An update on monitoring stellar orbits in the Galactic Center. <em>ApJ</em>, 837, 30.</li>
+  <li>GRAVITY+ Collaboration (2022). The GRAVITY+ project: Towards fainter, wider, sharper interferometry. <em>A&amp;A</em>, 665, A75.</li>
+  <li>Psaltis, D. et al. (2020). Gravitational test beyond the first post-Newtonian order with the shadow of the M87 black hole. <em>PRL</em>, 125, 141104.</li>
+  <li>Schödel, R. et al. (2002). A star in a 15.2-year orbit around the supermassive black hole at the centre of the Milky Way. <em>Nature</em>, 419, 694–696.</li>
   <li>Yuan, F. &amp; Narayan, R. (2014). Hot accretion flows around black holes. <em>ARA&amp;A</em>, 52, 529–588.</li>
 </ol>
