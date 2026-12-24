@@ -54,7 +54,7 @@
   <h4>Poin bahasan</h4><p>Kelompokkan langkah menurut kematangan, kebutuhan investasi, kesiapan rantai pasokan, dan pengurangan emisi yang diharapkan.</p>
   <h4>Definisi &amp; notasi</h4><p>Peta jalan teknologi ialah urutan tonggak pengembangan yang menghubungkan sasaran, waktu, dan prasyarat teknis (Heywood, 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Laju kemajuan tahunan majemuk g = (X_akhir dibagi X_awal) pangkat (1/n) dikurangi 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika konsumsi turun dari 6,0 menjadi 4,8 L/100 km selama 5 tahun, g sekitar minus 4,2 persen/tahun; Latihan: hitung untuk 7,0 menjadi 5,6 L/100 km.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika konsumsi turun dari 6,0 menjadi 4,8 L/100 km selama 5 tahun, g sekitar minus 4,4 persen/tahun; Latihan: hitung untuk 7,0 menjadi 5,6 L/100 km.</p>
   <h4>Batas Cakupan</h4><p>Peta jalan berfokus pada kendaraan, tidak mencakup rancangan pembangkit uap Buku 25 atau GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Urutan penerapan harus disesuaikan dengan kapasitas energi dan infrastruktur pada Bab 1E.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap tanggal sasaran teknologi seragam untuk semua wilayah dan segmen kendaraan.</p>
@@ -180,7 +180,7 @@
   <h4>Tujuan</h4><p>Mahasiswa menilai manfaat pengelompokan silinder terhadap energi pulsa dan respons turbo.</p>
   <h4>Poin bahasan</h4><p>Pengelompokan mengikuti urutan pembakaran serta jarak waktu pulsa, bukan sekadar pembagian jumlah silinder.</p>
   <h4>Definisi &amp; notasi</h4><p>Pemisahan pulsa adalah pengaliran gas dari kelompok silinder berbeda melalui voluta turbin terpisah (Heywood, 2018).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk mesin empat langkah, interval pulsa per silinder Δt = 120/n rpm; gunakan kesetaraan fase untuk memilih kelompok.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk mesin empat langkah, interval pulsa per silinder Δt = 120/(z·n) detik (dengan z = jumlah silinder, n dalam rpm); gunakan kesetaraan fase untuk memilih kelompok.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada 3000 rpm, satu putaran berlangsung 0,020 s dan interval 120 derajat adalah 0,00667 s; Latihan: hitung interval pada 2400 rpm.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan mencakup saluran buang mesin, bukan jaringan uap Buku 25 atau siklus GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Pemisahan pulsa dapat mempercepat turbin, sementara pemilihan kompresor tetap mengacu pada peta aliran.</p>
@@ -276,7 +276,7 @@
   <h4>Tujuan</h4><p>Mahasiswa menghitung durasi katup dan menafsirkan perubahan massa udara terperangkap.</p>
   <h4>Poin bahasan</h4><p>Fase dan tinggi angkat memengaruhi tumpang tindih, efisiensi volumetrik, serta beban pompa.</p>
   <h4>Definisi &amp; notasi</h4><p>Tumpang tindih katup adalah sudut poros engkol ketika katup masuk dan buang terbuka bersamaan (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Durasi katup dalam derajat poros engkol D = θbuka + θtutup, bila sudut dinyatakan relatif terhadap titik mati.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Durasi katup dalam derajat poros engkol D = θbuka + 180° + θtutup, bila sudut dinyatakan relatif terhadap titik mati.</p>
   <h4>Contoh &amp; latihan</h4><p>Katup masuk membuka 10 derajat sebelum titik mati atas dan menutup 40 derajat setelah titik mati bawah, sehingga D = 230 derajat; Latihan: hitung durasi untuk 5 dan 35 derajat.</p>
   <h4>Batas Cakupan</h4><p>Mencakup aktuasi katup mesin, bukan turbin uap Buku 25 atau peralatan GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>VVT/VVL dapat mengubah rasio kompresi efektif dan mendukung strategi Miller atau Atkinson.</p>
@@ -474,7 +474,7 @@
   <h4>Poin bahasan</h4><p>Pengendalian penyalaan, pemanasan katalis, dan strategi beban tetap diperlukan selama mesin hidup-mati.</p>
   <h4>Definisi &amp; notasi</h4><p>Transien adalah perubahan kondisi operasi terhadap waktu yang memengaruhi pembakaran dan temperatur sistem aftertreatment (Heywood, 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Neraca energi katalis: mcat ccat dT/dt = Qgas − Qreaksi − Qhilang, dengan seluruh laju energi dalam W.</p>
-  <h4>Contoh &amp; latihan</h4><p>Katalis bermassa 2 kg dengan kapasitas panas 800 J/(kg·K) menerima 1600 W bersih selama 10 s; Latihan: hitung kenaikan suhu ideal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Katalis bermassa 2 kg dengan kapasitas panas 800 J/(kg·K) menerima 1600 W bersih selama 10 s menghasilkan Q = 16 000 J sehingga kenaikan suhu ideal ΔT = 16 000/(2 × 800) = 10 K; Latihan: hitung kenaikan suhu ideal jika daya bersih menjadi 2400 W selama 10 s.</p>
   <h4>Batas Cakupan</h4><p>Analisis dibatasi pada aftertreatment mesin EREV dan tidak merancang pembangkit uap atau GTCC.</p>
   <h4>Keterkaitan</h4><p>Kebutuhan pemanasan katalis berkaitan dengan emisi cold-start pada pengujian RDE.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyimpulkan bahwa beban stabil meniadakan emisi penyalaan dan kebutuhan pemantauan katalis.</p>
@@ -486,8 +486,8 @@
   <h4>Tujuan</h4><p>Mengestimasi kapasitas mesin-generator dari kebutuhan energi dan pola perjalanan kendaraan.</p>
   <h4>Poin bahasan</h4><p>Ukuran mesin dipengaruhi daya rata-rata, durasi operasi, kemampuan baterai, massa kendaraan, dan kebutuhan pengisian.</p>
   <h4>Definisi &amp; notasi</h4><p>Pengecilan ukuran adalah pengurangan kapasitas mesin dengan tetap memenuhi kebutuhan energi dan daya sistem (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pgen paling besar ≥ Etrip/(ηsistem tgen), dengan energi Etrip dalam kWh dan waktu generator tgen dalam jam.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk Etrip = 12 kWh, ηsistem = 0,90, dan tgen = 1,5 jam, Pgen paling besar ≥ 8,89 kW; Latihan: hitung kebutuhan daya pada 1 jam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pgen minimum ≥ Etrip/(ηsistem tgen), dengan energi Etrip dalam kWh dan waktu generator tgen dalam jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk Etrip = 12 kWh, ηsistem = 0,90, dan tgen = 1,5 jam, Pgen minimum ≥ 8,89 kW; Latihan: hitung kebutuhan daya pada 1 jam.</p>
   <h4>Batas Cakupan</h4><p>Estimasi tidak mencakup desain boiler Buku 25, turbin uap, maupun konfigurasi GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Kapasitas generator menentukan beban termal yang harus ditangani sistem pendinginan terpadu.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memilih mesin hanya dari daya rata-rata tanpa memeriksa pengisian baterai dan durasi perjalanan.</p>
@@ -513,7 +513,7 @@
   <h4>Poin bahasan</h4><p>Efisiensi keseluruhan merupakan hasil kali efisiensi setiap tahap konversi yang dilalui energi.</p>
   <h4>Definisi &amp; notasi</h4><p>Kehilangan konversi adalah bagian energi masuk yang berubah menjadi panas atau bentuk energi tidak termanfaatkan (Heywood, 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>ηtotal = ηmesin ηgenerator ηbaterai ηmotor ηinverter, dengan setiap efisiensi dinyatakan sebagai pecahan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk efisiensi 0,38; 0,92; 0,95; 0,90; dan 0,97, ηtotal = 0,291; Latihan: hitung bahan bakar bagi keluaran roda 10 kWh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk efisiensi 0,38; 0,92; 0,95; 0,90; dan 0,97, ηtotal = 0,290; Latihan: hitung bahan bakar bagi keluaran roda 10 kWh.</p>
   <h4>Batas Cakupan</h4><p>Analisis berhenti pada rantai traksi EREV dan tidak membahas pembangkit uap Buku 25 atau GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Efisiensi rantai membantu menentukan konsumsi bahan bakar dan kapasitas generator.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menjumlahkan efisiensi tiap komponen, bukan mengalikannya sepanjang rantai energi.</p>
@@ -531,7 +531,7 @@
   <h4>Poin bahasan</h4><p>Acuan umum mg/km mencakup CO, NOx, hidrokarbon, dan massa partikel; PN dinyatakan sebagai jumlah per kilometer.</p>
   <h4>Definisi &amp; notasi</h4><p>Batas emisi adalah nilai maksimum polutan yang diizinkan untuk kategori kendaraan dan prosedur uji tertentu (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Emisi jarak-spesifik = massa polutan terukur / jarak uji; untuk PN, gunakan jumlah partikel / jarak uji.</p>
-  <h4>Contoh &amp; latihan</h4><p>Acuan umum bensin CO 1000 mg/km dan diesel 500 mg/km; NOx masing-masing 60 dan 80 mg/km; Latihan: hitung emisi 0,12 g NOx sepanjang 2 km.</p>
+  <h4>Contoh &amp; latihan</h4><p>Acuan umum bensin CO 1000 mg/km dan diesel 500 mg/km; NOx masing-masing 60 dan 80 mg/km. Contoh: jika kendaraan uji melepaskan 0,18 g CO selama 1,5 km, emisi jarak-spesifiknya = 180 mg/1,5 km = 120 mg/km; Latihan: hitung emisi NOx jarak-spesifik (mg/km) untuk pelepasan 0,12 g NOx sepanjang 2 km.</p>
   <h4>Batas Cakupan</h4><p>Nilai partikulat dan hidrokarbon bergantung tahap serta kategori; periksa regulasi kendaraan, bukan standar pembangkit Buku 25 atau Buku 26.</p>
   <h4>Keterkaitan</h4><p>Batas regulasi menjadi dasar interpretasi hasil WLTP, RDE, dan pengukuran PEMS.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menerapkan satu batas Euro 6 untuk semua bahan bakar, kelas kendaraan, dan tahap regulasi.</p>
@@ -601,7 +601,7 @@
   <h4>Poin bahasan</h4><p>Keausan dipengaruhi gaya pengereman, massa kendaraan, material gesek, tekanan ban, dan permukaan jalan.</p>
   <h4>Definisi &amp; notasi</h4><p>Emisi non-gas buang ialah partikel yang timbul tanpa pembakaran bahan bakar di mesin (Heywood, 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Faktor emisi massa dihitung sebagai EF = m_partikel dibagi jarak tempuh, dengan satuan mg/km.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika rem menghasilkan 12 mg partikel selama 3 km, EF = 4 mg/km.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika rem menghasilkan 12 mg partikel selama 3 km, EF = 4 mg/km; Latihan: hitung faktor emisi (EF) bila kampas rem menghasilkan 18 mg partikel selama 4,5 km.</p>
   <h4>Batas Cakupan</h4><p>Fokusnya partikel rem dan ban, bukan desain pembangkit uap Buku 25 atau sistem GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Hasil pengukuran menjadi masukan untuk pemilihan material rem, ban, dan strategi pengereman regeneratif.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap kendaraan listrik tidak menghasilkan partikel karena tidak membakar bahan bakar.</p>
@@ -614,7 +614,7 @@
   <h4>Poin bahasan</h4><p>Udara lebih renggang di ketinggian mengubah massa oksigen masuk dan dapat mengubah respons sistem kendali.</p>
   <h4>Definisi &amp; notasi</h4><p>Ketinggian uji adalah elevasi lokasi pengujian yang menentukan tekanan atmosfer dan kerapatan udara (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kerapatan ideal dihitung dengan ρ = p dibagi RT, memakai tekanan p, konstanta gas R, dan suhu mutlak T.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada p = 80 000 Pa, R = 287 J/(kg·K), dan T = 280 K, ρ sekitar 0,995 kg/m³.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada p = 80 000 Pa, R = 287 J/(kg·K), dan T = 280 K, ρ sekitar 0,995 kg/m³; Latihan: hitung kerapatan udara (ρ) pada p = 85 000 Pa dan T = 270 K dengan R = 287 J/(kg·K).</p>
   <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada kondisi uji kendaraan, bukan siklus termodinamika pembangkit uap Buku 25 atau GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Kompensasi kendali mesin terhadap udara ambien berkaitan dengan kalibrasi sensor dan strategi aftertreatment.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membandingkan hasil uji dari elevasi berbeda tanpa mencatat tekanan dan suhu.</p>
@@ -627,7 +627,7 @@
   <h4>Poin bahasan</h4><p>Pengukuran jumlah partikel memerlukan pengondisian sampel, pengenceran terkendali, dan alat penghitung yang sesuai.</p>
   <h4>Definisi &amp; notasi</h4><p>PN10 adalah jumlah partikel terukur yang diameter mobilitasnya paling kecil 10 nm (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Konsentrasi jumlah dihitung sebagai C_N = N dibagi V, dengan N partikel dan V volume sampel dalam m³.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebanyak 2 000 partikel dalam 0,001 m³ menghasilkan C_N = 2 000 000 partikel/m³.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebanyak 2 000 partikel dalam 0,001 m³ menghasilkan C_N = 2 000 000 partikel/m³; Latihan: hitung konsentrasi jumlah partikel C_N bila terukur 3 500 partikel dalam volume sampel 0,002 m³.</p>
   <h4>Batas Cakupan</h4><p>Cakupan hanya pengukuran partikel kendaraan, bukan pembangkit uap Buku 25 atau GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Pengendalian PN10 berkaitan dengan pembakaran, injeksi bahan bakar, dan efektivitas filter partikulat.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan konsentrasi jumlah partikel dengan massa partikulat.</p>
@@ -640,7 +640,7 @@
   <h4>Poin bahasan</h4><p>Sistem menggabungkan sinyal sensor, status operasi, validasi data, dan pencatatan kejadian.</p>
   <h4>Definisi &amp; notasi</h4><p>OBM adalah pemantauan onboard atas indikator emisi atau kinerja pengendalian emisi selama operasi (Heywood, 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rata-rata bergerak dihitung sebagai x̄ = jumlah x_i dibagi n untuk n sampel valid berturut-turut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pembacaan 18, 20, dan 22 mg/s memberi rata-rata 20 mg/s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pembacaan 18, 20, dan 22 mg/s memberi rata-rata 20 mg/s; Latihan: hitung rata-rata laju emisi dari pembacaan 14, 16, 18, dan 20 mg/s.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada pemantauan kendaraan, bukan pembangkit uap Buku 25 atau instalasi GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Data OBM dapat mendukung diagnosis, perawatan berbasis kondisi, dan evaluasi durabilitas komponen.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menafsirkan satu lonjakan sensor sebagai bukti pasti kegagalan emisi.</p>
@@ -653,7 +653,7 @@
   <h4>Poin bahasan</h4><p>Suhu tinggi, kontaminan, getaran, dan siklus termal dapat menurunkan aktivitas katalis serta keandalan sensor.</p>
   <h4>Definisi &amp; notasi</h4><p>Durabilitas adalah kemampuan sistem mempertahankan fungsi dan kinerja selama periode penggunaan yang ditetapkan (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Laju degradasi relatif dihitung sebagai D = (η_awal dikurangi η_akhir) dibagi t, dengan satuan per tahun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Efisiensi turun dari 0,92 menjadi 0,86 dalam 4 tahun, sehingga D = 0,015 per tahun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Efisiensi turun dari 0,92 menjadi 0,86 dalam 4 tahun, sehingga D = 0,015 per tahun; Latihan: hitung laju degradasi tahunan D jika efisiensi turun dari 0,95 menjadi 0,85 dalam 5 tahun.</p>
   <h4>Batas Cakupan</h4><p>Analisis mencakup kendali emisi kendaraan, bukan ketel uap Buku 25 atau siklus GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Uji penuaan memperkuat rancangan katalis, strategi diagnosis onboard, dan jadwal inspeksi kendaraan.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memakai efisiensi awal sebagai gambaran kinerja sepanjang umur komponen.</p>
@@ -671,7 +671,7 @@
   <h4>Poin bahasan</h4><p>Konversi simultan memerlukan keseimbangan oksigen dan spesies pereduksi di permukaan katalis.</p>
   <h4>Definisi &amp; notasi</h4><p>TWC adalah katalis yang menggabungkan oksidasi CO dan hidrokarbon dengan reduksi oksida nitrogen (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Reaksi contoh ialah 2CO + 2NO → 2CO₂ + N₂.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk 0,020 mol NO, reaksi stoikiometri memerlukan 0,020 mol CO dan menghasilkan 0,010 mol N₂.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk 0,020 mol NO, reaksi stoikiometri memerlukan 0,020 mol CO dan menghasilkan 0,010 mol N₂; Latihan: hitung kebutuhan mol CO dan keluaran mol N₂ untuk mereduksi 0,050 mol NO.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada aftertreatment bensin, bukan pembangkit uap Buku 25 atau GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Reaksi katalis terkait erat dengan kendali lambda dan suhu gas buang.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap oksidasi maksimum CO selalu selaras dengan reduksi maksimum NOx.</p>
@@ -684,7 +684,7 @@
   <h4>Poin bahasan</h4><p>Pengendali mesin menyesuaikan injeksi berdasarkan sinyal sensor oksigen dan sasaran campuran stoikiometri.</p>
   <h4>Definisi &amp; notasi</h4><p>Lambda adalah rasio udara-bahan bakar aktual terhadap rasio stoikiometri (Heywood, 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Lambda = AFR_aktual dibagi AFR_stoikiometri.</p>
-  <h4>Contoh &amp; latihan</h4><p>AFR aktual 14,7 dan stoikiometri 14,7 memberi lambda = 1,00.</p>
+  <h4>Contoh &amp; latihan</h4><p>AFR aktual 14,7 dan stoikiometri 14,7 memberi lambda = 1,00; Latihan: hitung nilai λ jika AFR aktual 15,2 dengan AFR stoikiometri 14,7.</p>
   <h4>Batas Cakupan</h4><p>Cakupan hanya pengendalian campuran mesin bensin, bukan pembangkit uap Buku 25 atau GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Kendali lambda menentukan kondisi kimia yang mendukung kerja TWC.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut lambda satu sebagai rasio massa udara-bahan bakar yang selalu sama untuk semua bahan bakar.</p>
@@ -697,7 +697,7 @@
   <h4>Poin bahasan</h4><p>Pemuatan jelaga menaikkan hambatan aliran, sedangkan regenerasi mengoksidasi jelaga yang tertahan.</p>
   <h4>Definisi &amp; notasi</h4><p>GPF adalah filter berpori pada saluran gas buang mesin bensin untuk menahan partikulat (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Efisiensi penangkapan η = 1 dikurangi C_keluar dibagi C_masuk.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika konsentrasi masuk 100 mg/m³ dan keluar 20 mg/m³, efisiensi penangkapan adalah 0,80.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika konsentrasi masuk 100 mg/m³ dan keluar 20 mg/m³, efisiensi penangkapan adalah 0,80; Latihan: hitung efisiensi penangkapan GPF jika konsentrasi masuk 120 mg/m³ dan keluar 18 mg/m³.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada GPF kendaraan bensin, bukan pembangkit uap Buku 25 atau sistem GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>GPF melengkapi pembakaran rendah partikel dan memengaruhi kalibrasi tekanan serta suhu gas buang.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap regenerasi berlangsung tanpa syarat suhu dan oksigen yang memadai.</p>
@@ -710,7 +710,7 @@
   <h4>Poin bahasan</h4><p>Strategi pemanasan dini mengurangi waktu sebelum katalis mencapai aktivitas efektif, tetapi menambah beban listrik.</p>
   <h4>Definisi &amp; notasi</h4><p>Katalis berpemanas listrik memakai elemen resistif untuk menaikkan suhu substrat atau aliran gas (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Energi pemanasan ideal dihitung sebagai Q = mcΔT.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk m = 0,80 kg, c = 500 J/(kg·K), dan ΔT = 200 K, Q = 80 000 J.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk m = 0,80 kg, c = 500 J/(kg·K), dan ΔT = 200 K, Q = 80 000 J; Latihan: hitung energi kalor Q untuk memanaskan katalis 1,20 kg dengan c = 500 J/(kg·K) sebesar ΔT = 150 K.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan pada pemanas katalis kendaraan, bukan pembangkit uap Buku 25 atau GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Kebutuhan daya pemanas terkait kapasitas baterai, strategi start dingin, dan kendali emisi.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengabaikan rugi panas sehingga energi nyata dianggap sama dengan nilai ideal.</p>
@@ -723,7 +723,7 @@
   <h4>Poin bahasan</h4><p>Belerang dapat berasal dari bahan bakar, sedangkan fosfor dapat masuk melalui konsumsi pelumas.</p>
   <h4>Definisi &amp; notasi</h4><p>Keracunan katalis adalah penurunan aktivitas akibat kontaminan yang menghambat situs atau fungsi material aktif (Heywood, 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Retensi aktivitas R = η_terpapar dibagi η_acuan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Aktivitas turun dari 0,90 menjadi 0,72, sehingga retensi aktivitas R = 0,80.</p>
+  <h4>Contoh &amp; latihan</h4><p>Aktivitas turun dari 0,90 menjadi 0,72, sehingga retensi aktivitas R = 0,80; Latihan: hitung retensi aktivitas R jika aktivitas turun dari 0,95 menjadi 0,76.</p>
   <h4>Batas Cakupan</h4><p>Cakupan pada katalis bensin kendaraan, bukan pembangkit uap Buku 25 atau GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Pemilihan bahan bakar dan pelumas rendah kontaminan mendukung durabilitas TWC.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap pemanasan katalis dapat menghilangkan seluruh keracunan kimia.</p>
@@ -736,7 +736,7 @@
   <h4>Poin bahasan</h4><p>Sensor hulu mengendalikan campuran, sedangkan sensor hilir membantu menilai respons katalis.</p>
   <h4>Definisi &amp; notasi</h4><p>Diagnosis sensor oksigen ganda membandingkan sinyal sebelum dan sesudah katalis (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rasio amplitudo diagnostik A = amplitudo hilir dibagi amplitudo hulu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Amplitudo hulu 0,80 V dan hilir 0,20 V menghasilkan A = 0,25.</p>
+  <h4>Contoh &amp; latihan</h4><p>Amplitudo hulu 0,80 V dan hilir 0,20 V menghasilkan A = 0,25; Latihan: hitung rasio amplitudo A jika amplitudo hulu 0,75 V dan hilir 0,15 V.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada diagnosis TWC kendaraan bensin, bukan pembangkit uap Buku 25 atau GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Diagnosis ini melengkapi kendali lambda dan pemeriksaan kapasitas penyimpanan oksigen katalis.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyimpulkan katalis rusak dari satu pembacaan tanpa memeriksa suhu dan kondisi operasi.</p>
@@ -862,7 +862,7 @@
   <h4>Tujuan</h4><p>Menguji perubahan massa dan dimensi spesimen setelah paparan bahan bakar.</p>
   <h4>Poin bahasan</h4><p>Uji rendam terkontrol perlu mencatat suhu, durasi, jenis bahan, dan perubahan sifat.</p>
   <h4>Definisi &amp; notasi</h4><p>Kompatibilitas material adalah kemampuan komponen mempertahankan fungsi saat kontak dengan bahan bakar (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perubahan massa persen = 100 (makhir − maw al) / maw al.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perubahan massa persen = 100 (makhir − m_awal) / m_awal.</p>
   <h4>Contoh &amp; latihan</h4><p>Spesimen naik dari 10,0 g menjadi 10,4 g, berarti perubahan 4 persen; Latihan: hitung untuk massa akhir 10,2 g.</p>
   <h4>Batas Cakupan</h4><p>Cakupan terbatas pada material sistem bahan bakar kendaraan, bukan korosi instalasi pembangkit.</p>
   <h4>Keterkaitan</h4><p>Hasil kompatibilitas membantu menentukan pilihan seal, selang, injektor, dan interval pemeliharaan.</p>
@@ -1003,7 +1003,7 @@
   <h4>Poin bahasan</h4><p>Bahas efektivitas penukar panas, kondensasi, rugi tekanan, fouling, dan keseimbangan termal antarsirkuit.</p>
   <h4>Definisi &amp; notasi</h4><p>Charge air cooler adalah penukar panas yang mendinginkan udara bertekanan sebelum udara memasuki silinder (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung efektivitas ε = (T_panas_masuk − T_panas_keluar)/(T_panas_masuk − T_dingin_masuk).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk suhu udara masuk 150 °C, keluar 60 °C, dan pendingin masuk 30 °C, ε = 0,75; Latihan: hitung ε jika udara keluar 75 °C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sisi pendingin EGR, aliran gas buang 0,040 kg/s dengan cp = 1,10 kJ/(kg·K) didinginkan dari 380 °C menjadi 140 °C sehingga beban kalor pendingin cair Q = 0,040 × 1,10 × 240 = 10,56 kW; Latihan: hitung beban kalor radiator tambahan jika laju gas EGR naik menjadi 0,055 kg/s dengan penurunan suhu yang sama.</p>
   <h4>Batas Cakupan</h4><p>Cakupan dibatasi pada pendinginan aliran EGR dan udara masuk mesin, bukan sistem pendingin pembangkit.</p>
   <h4>Keterkaitan</h4><p>Temperatur keluaran pendingin menentukan beban radiator dan strategi split cooling.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap efektivitas tinggi selalu menguntungkan tanpa memeriksa kondensasi dan penurunan tekanan.</p>
@@ -1027,7 +1027,7 @@
 <summary><h2>Bab 15: Kompromi NVH, Daya Tahan, dan Biaya</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membahas kompromi nvh, daya tahan, dan biaya dalam rekayasa konversi energi dan termofluida.</p>
   <details>
-  <summary><h3>A. Getaran mesin 3-silinderdownsized</h3></summary>
+  <summary><h3>A. Getaran mesin 3-silinder downsized</h3></summary>
   <p><strong>Catatan:</strong> Getaran tiga silinder dibahas sebagai kompromi NVH pada mesin downsizing, bukan analisis pembangkit uap atau GTCC (Heywood, 2018).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis sumber getaran puntir dan gaya bebas untuk memilih penyeimbang serta dudukan mesin.</p>
@@ -1257,7 +1257,7 @@
   <h4>Poin bahasan</h4><p>Gunakan torsi dan kapasitas untuk BMEP, daya dan laju bahan bakar untuk BSFC, lalu integrasikan siklus.</p>
   <h4>Definisi &amp; notasi</h4><p>BMEP adalah tekanan rata-rata ekuivalen yang menghasilkan kerja rem per siklus mesin (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk mesin empat langkah, BMEP = 4πT dibagi Vd; BSFC = 3600 ṁf dibagi Pb.</p>
-  <h4>Contoh &amp; latihan</h4><p>Torsi 150 newton meter dan Vd 0,001 liter dalam meter kubik menghasilkan BMEP sekitar 1,88 megapascal; Latihan: hitung untuk 120 newton meter dan 0,0015 meter kubik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Torsi 150 newton meter dan Vd 1,0 liter (0,001 meter kubik) menghasilkan BMEP sekitar 1,88 megapascal; Latihan: hitung untuk 120 newton meter dan 0,0015 meter kubik.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan berfokus pada powertrain kendaraan, tanpa pembangkit uap Buku 25 atau GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Konsumsi WLTP menjadi masukan estimasi CO2 Bab 17B dan perbandingan baseline Bab 18A.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memasukkan kapasitas dalam liter tanpa mengubahnya menjadi meter kubik.</p>
@@ -1280,7 +1280,7 @@
   <p><strong>Catatan:</strong> Cold-start meningkatkan emisi sebelum katalis mencapai suhu efektif dan menuntut evaluasi massa maupun jumlah partikel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur kontribusi fase awal operasi terhadap emisi siklus kendaraan.</p>
-  <h4>Poin bahasan</h4><p>Catat suhu awal, waktu pemanasan, laju emisi, NOx, serta jumlah partikel berdiameter paling besar 10 nanometer.</p>
+  <h4>Poin bahasan</h4><p>Catat suhu awal, waktu pemanasan, laju emisi, NOx, serta jumlah partikel berdiameter mobilitas mulai dari 10 nanometer ke atas.</p>
   <h4>Definisi &amp; notasi</h4><p>PN10 menyatakan jumlah partikel pada rentang pengukuran yang mencakup partikel berukuran 10 nanometer (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Massa emisi siklus = integral laju massa emisi terhadap waktu.</p>
   <h4>Contoh &amp; latihan</h4><p>Laju NOx konstan 2 miligram per detik selama 30 detik menghasilkan 60 miligram; Latihan: hitung untuk 1,5 miligram per detik selama 40 detik.</p>
@@ -1320,4 +1320,7 @@
 <ol>
   <li>Heywood, J. B. (2018). <em>Internal Combustion Engine Fundamentals</em> (2nd ed.). McGraw-Hill Education. ISBN 978-1-260-11610-6.</li>
   <li>Çengel, Y. A., Boles, M. A., &amp; Kanoğlu, M. (2019). <em>Thermodynamics: An Engineering Approach</em> (9th ed., SI Units). McGraw-Hill Education. ISBN 978-981-315-787-3.</li>
+  <li>Nag, P. K. (2017). <em>Power Plant Engineering</em> (4th ed.). McGraw-Hill Education India. ISBN 978-93-392-0404-4.</li>
+  <li>European Commission. (2017). <em>Commission Regulation (EU) 2017/1151 supplementing Regulation (EC) No 715/2007 on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6)</em>. Official Journal of the European Union.</li>
+  <li>European Parliament and Council. (2024). <em>Regulation (EU) 2024/1257 on type-approval of motor vehicles and engines with respect to their emissions and battery durability (Euro 7)</em>. Official Journal of the European Union.</li>
 </ol>
