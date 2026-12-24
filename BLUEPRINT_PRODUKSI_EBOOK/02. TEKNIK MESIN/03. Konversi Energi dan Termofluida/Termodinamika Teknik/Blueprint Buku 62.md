@@ -1977,7 +1977,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah desain awal: (1) hitung $P_x = \sqrt{P_1 P_2}$; (2) hitung kerja satu tingkat dari $P_1$ ke $P_x$; (3) kalikan $2$ untuk mendapatkan kerja total minimum; (4) bandingkan penghematan terhadap kompresi satu tingkat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Udara dimampatkan politropik ($n = 1{,}3$) dari $100$ kPa, $300$ K ke $900$ kPa. Tanpa intercooling: $w = 246{,}39$ kJ/kg. Dengan intercooling optimal ($P_x = \sqrt{100 \times 900} = 300$ kPa): $w_{\text{total}} = 2 \times 107{,}70 = 215{,}40$ kJ/kg (hemat $31{,}06$ kJ/kg atau $12{,}8\%$). Latihan: Generalisasikan rumus tekanan optimal untuk kompresi $N$ tingkat.</p>
+  <p>Contoh: Udara dimampatkan politropik ($n = 1{,}3$) dari $100$ kPa, $300$ K ke $900$ kPa. Tanpa intercooling: $w = 246{,}39$ kJ/kg. Dengan intercooling optimal ($P_x = \sqrt{100 \times 900} = 300$ kPa): $w_{\text{total}} = 2 \times 107{,}66 = 215{,}32$ kJ/kg (hemat $31{,}07$ kJ/kg atau $12{,}6\%$). Latihan: Generalisasikan rumus tekanan optimal untuk kompresi $N$ tingkat.</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi pressure drop intercooler nol dan pendinginan sempurna kembali ke $T_1$.</p>
   <h4>Keterkaitan</h4>
