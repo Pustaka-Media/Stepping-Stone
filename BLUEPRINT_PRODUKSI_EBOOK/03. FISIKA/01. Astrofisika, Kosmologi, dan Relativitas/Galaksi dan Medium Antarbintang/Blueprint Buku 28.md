@@ -240,7 +240,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus umum: $N_{\text{HI}} = 1{,}823\times 10^{18}\text{ cm}^{-2} \int T_s \tau(v)\,dv$. Untuk awan isotermal: $N_{\text{HI}} = 1{,}823\times 10^{18} \int \frac{\tau(v) T_B(v)}{1 - e^{-\tau(v)}}\,dv$. Limit optis tipis: $N_{\text{HI,OT}} = 1{,}823\times 10^{18} \int T_B(v)\,dv$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk profil emisi kotak $T_B = 100\text{ K}$ selebar $\Delta v = 10\text{ km s}^{-1}$, aproksimasi optis tipis memberi $N_{\text{HI,OT}} = 1.823e+21\text{ cm}^{-2}$. Jika absorpsi menunjukkan $\tau = 1{,}5$, koreksi isotermal menaikkan kolom menjadi $N_{\text{HI,ISO}} = 3.520e+21\text{ cm}^{-2}$ (faktor 1,93×). Latihan: Hitung faktor koreksi $r = \tau / (1 - e^{-\tau})$ untuk $\tau = 0{,}5$ dan $\tau = 2{,}0$.</p>
+  <p>Contoh: Untuk profil emisi kotak $T_B = 100\text{ K}$ selebar $\Delta v = 10\text{ km s}^{-1}$, aproksimasi optis tipis memberi $N_{\text{HI,OT}} = 1,823\times 10^{21}\text{ cm}^{-2}$. Jika absorpsi menunjukkan $\tau = 1{,}5$, koreksi isotermal menaikkan kolom menjadi $N_{\text{HI,ISO}} = 3,520\times 10^{21}\text{ cm}^{-2}$ (faktor 1,93×). Latihan: Hitung faktor koreksi $r = \tau / (1 - e^{-\tau})$ untuk $\tau = 0{,}5$ dan $\tau = 2{,}0$.</p>
   <h4>Batas Cakupan</h4>
   <p>Mengabaikan campuran banyak fasa sepanjang garis pandang yang sama; analisis multi-komponen dibahas ringkas pada Subbab 2D.</p>
   <h4>Keterkaitan</h4>
@@ -827,7 +827,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) hitung $\sigma_v$ satu dimensi dari profil garis, (2) ukur jari-jari efektif $R$, (3) hitung $M_{\text{vir}}$, (4) bandingkan $\alpha_{\text{vir}} = M_{\text{vir}} / M_{\text{gas}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk GMC $R = 10\text{ pc}$ dan $\sigma_v = 3{,}16\text{ km s}^{-1}$, diperoleh $M_{\text{vir}} = 5 \times 10 \times 3{,}16^2 / 4{,}30091\times 10^{-3} \approx 116,087\,M_\odot$. Jika massa gas terukur $M_{\text{gas}} = 10^5\,M_\odot$, maka $\alpha_{\text{vir}} = 1.16$ (mendekati kesetimbangan virial!). Latihan: Bagaimana nilai $\alpha_{\text{vir}}$ berubah jika profil kerapatan awan adalah $\rho \propto r^{-2}$?</p>
+  <p>Contoh: Untuk GMC $R = 10\text{ pc}$ dan $\sigma_v = 3{,}16\text{ km s}^{-1}$, diperoleh $M_{\text{vir}} = 5 \times 10 \times 3{,}16^2 / 4{,}30091\times 10^{-3} \approx 116.087\,M_\odot$. Jika massa gas terukur $M_{\text{gas}} = 10^5\,M_\odot$, maka $\alpha_{\text{vir}} = 1.16$ (mendekati kesetimbangan virial!). Latihan: Bagaimana nilai $\alpha_{\text{vir}}$ berubah jika profil kerapatan awan adalah $\rho \propto r^{-2}$?</p>
   <h4>Batas Cakupan</h4>
   <p>Energi medan magnet $\mathcal{M}$ dan fluks kritis dibahas terperinci di Bab 15E.</p>
   <h4>Keterkaitan</h4>
@@ -1500,7 +1500,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah diagnostik: gunakan rasio `[S II]` 6716/6731 untuk mengestimasi $n_e$ awal, masukkan ke rumus `[O III]` untuk menyelesaikan $T_e$, lalu lakukan iterasi satu–dua kali hingga konvergen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada batas kerapatan rendah ($n_e \to 100\ \mathrm{cm}^{-3}$), rasio `[O III]` $(4959+5007)/4363 = 200$ memberi $T_e = 3{,}29\times 10^4 / \ln(200/7{,}90) = 10{,}180\ \mathrm{K}$. Jika rasio turun menjadi $80$, suhu elektron meningkat menjadi $14{,}210\ \mathrm{K}$ (khas pada daerah H II bermetalisitas rendah). Latihan: Jelaskan mengapa pada $n_e = 10\ \mathrm{cm}^{-3}$ rasio `[S II] 6716/6731` mendekati batas asimtotik $\approx 1{,}45$ dan kehilangan resolusi kerapatan.</p>
+  <p>Contoh: Pada batas kerapatan rendah ($n_e \to 100\ \mathrm{cm}^{-3}$), rasio `[O III]` $(4959+5007)/4363 = 200$ memberi $T_e = 3{,}29\times 10^4 / \ln(200/7{,}90) = 10.180\ \mathrm{K}$. Jika rasio turun menjadi $80$, suhu elektron meningkat menjadi $14.210\ \mathrm{K}$ (khas pada daerah H II bermetalisitas rendah). Latihan: Jelaskan mengapa pada $n_e = 10\ \mathrm{cm}^{-3}$ rasio `[S II] 6716/6731` mendekati batas asimtotik $\approx 1{,}45$ dan kehilangan resolusi kerapatan.</p>
   <h4>Batas Cakupan</h4>
   <p>Evaluasi ketidaksesuaian kelimpahan (*Abundance Discrepancy Factor*) antara garis rekombinasi logam dan garis eksitasi tumbukan dirujuk pada studi lanjutan.</p>
   <h4>Keterkaitan</h4>
@@ -1920,7 +1920,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah evaluasi: hitung $v_A$ dari data kerapatan dan medan magnet (Bab 15), tentukan $\mathcal{M}_A = \sigma_v / v_A$, lalu identifikasi rezim sub-Alfvénik ($\mathcal{M}_A < 1$) atau super-Alfvénik ($\mathcal{M}_A > 1$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di dalam awan molekul dengan $n(\mathrm{H}_2) = 100\ \mathrm{cm}^{-3}$ ($\mu=2{,}33$) dan $B = 20\ \mu\mathrm{G}$, kecepatan Alfvén adalah $v_A = 2.86\ \mathrm{km\ s}^{-1}$. Di WNM ($n=1\ \mathrm{cm}^{-3}$, $\mu=1{,}4$, $B=6\ \mu\mathrm{G}$), diperoleh $v_A = 11.06\ \mathrm{km\ s}^{-1}$. Latihan: Tentukan nilai $\mathcal{M}_A$ di GMC tersebut bila dispersi kecepatan turbulennya $\sigma_v = 2{,}5\ \mathrm{km\ s}^{-1}$.</p>
+  <p>Contoh: Di dalam awan molekul dengan $n(\mathrm{H}_2) = 100\ \mathrm{cm}^{-3}$ ($\mu_{\mathrm{H}_2}=2{,}8$ per molekul $\mathrm{H}_2$ termasuk helium; setara $\mu \approx 2{,}33$ per partikel bebas total) dan $B = 20\ \mu\mathrm{G}$, kecepatan Alfvén adalah $v_A = 2{,}61\ \mathrm{km\ s}^{-1}$. Di WNM ($n=1\ \mathrm{cm}^{-3}$, $\mu=1{,}4$, $B=6\ \mu\mathrm{G}$), diperoleh $v_A = 11{,}06\ \mathrm{km\ s}^{-1}$. Latihan: Tentukan nilai $\mathcal{M}_A$ di GMC tersebut bila dispersi kecepatan turbulennya $\sigma_v = 2{,}5\ \mathrm{km\ s}^{-1}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Teori sambung ulang magnetik turbulen (*turbulent magnetic reconnection*) diuraikan ringkas hanya pada konteks aplikasinya.</p>
   <h4>Keterkaitan</h4>
