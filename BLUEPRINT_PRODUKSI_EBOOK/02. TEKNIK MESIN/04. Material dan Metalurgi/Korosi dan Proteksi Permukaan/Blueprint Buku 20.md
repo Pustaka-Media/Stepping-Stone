@@ -119,7 +119,7 @@
   <h4>Poin bahasan</h4><p>Selain bertindak sebagai anoda korban, seng di atmosfer membentuk lapisan produk korosi awal seng hidroksida yang kemudian bereaksi dengan CO₂ udara membentuk patina seng karbonat basa yang padat dan tidak mudah larut. Patina inilah yang menurunkan laju korosi seng menjadi sangat lambat (~0,5–5 μm/tahun tergantung korosivitas atmosfer) (ISO, 2022, 1461).</p>
   <h4>Definisi &amp; notasi</h4><p>Patina seng karbonat basa; laju korosi atmosferik seng (μm/tahun).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Estimasi umur pakai lapisan seng: t_umur ≈ tebal lapisan (μm) / laju korosi atmosferik (μm/tahun). 2. Gunakan laju tinggi untuk area pesisir/industri SO₂.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lapisan HDG setebal 85 μm di atmosfer pedesaan bersih (laju korosi ~1 μm/tahun) dapat bertahan lebih dari 50–70 tahun sebelum perawatan pertama; di pesisir berat (~5 μm/tahun) umurnya menjadi sekitar 15–17 tahun. Latihan: Hitung estimasi umur lapisan seng 65 μm di atmosfer perkotaan dengan laju korosi 2,5 μm/tahun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Lapisan HDG setebal 85 μm di atmosfer pedesaan bersih (laju korosi ~1 μm/tahun) secara teoretis bertahan ~85 tahun (dengan margin konservatif 50–70 tahun di praktik lapangan); di pesisir berat (~5 μm/tahun) umurnya menjadi sekitar 15–17 tahun. Latihan: Hitung estimasi umur lapisan seng 65 μm di atmosfer perkotaan dengan laju korosi 2,5 μm/tahun.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan detail korosivitas atmosfer ISO 9223.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan alasan umur panjang komponen galvanis celup panas Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Mengira seng yang berubah warna dari mengilap menjadi abu-abu kusam berarti lapisan sengnya sudah rusak.</p>
@@ -178,7 +178,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan seluruh sisa cat, spatter las, dan terak las dihilangkan sebelum dikirim ke pabrik HDG (asam pickling tidak dapat mengangkat cat atau terak las). 2. Periksa lubang ventilasi dan drainase.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika terdapat sedikit noda cat minyak atau terak las yang tertinggal pada balok baja, seng cair tidak akan menempel di area tersebut sehingga menimbulkan bintik telanjang (bare spot). Latihan: Sebutkan fungsi utama tahap fluxing sesaat sebelum baja dicelupkan ke seng cair.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pengelolaan limbah asam bekas (spent pickle liquor).</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan prinsip adhesi dan persiapan permukaan Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan prinsip adhesi dan persiapan permukaan Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mengirim rangka baja berbekas spidol minyak atau cat primer bengkel ke pabrik HDG dengan anggapan bak panas akan membakarnya bersih.</p>
   </details>
   <details>
@@ -229,7 +229,7 @@
   <h4>Definisi &amp; notasi</h4><p>Renovation area limit (≤ 0,5% total &amp; ≤ 10 cm²/titik); tebal tambalan minimum 100 μm mean.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur luas setiap titik cacat dan jumlahkan persentasenya terhadap luas total. 2. Jika melebihi 0,5% atau 10 cm²/titik, komponen wajib di-strip dan dicelup ulang. 3. Pastikan tebal perbaikan mencapai ≥ 100 μm.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah balok baja berluas total 4 m² (40.000 cm²) memiliki batas maksimum total area perbaikan 0,5% × 40.000 = 200 cm² dengan ukuran tiap titik tidak boleh lebih dari 10 cm². Latihan: Sebutkan metode perbaikan yang diizinkan ISO 1461:2022 pada area bekas pengelasan di lapangan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas formulasi kimia cat zinc-rich epoksi (dibahas di Buku 21).</p>
+  <h4>Batas Cakupan</h4><p>Subbab 3E fokus pada kriteria penerimaan inspeksi pabrik (≤ 0,5% &amp; ≤ 10 cm²/titik); prosedur perbaikan kerusakan mekanis di lapangan dibahas pada Bab 15C, sedangkan formula cat di Buku 21.</p>
   <h4>Keterkaitan</h4><p>Menyambungkan cacat pelapisan Bab 12 dengan standar inspeksi penerimaan.</p>
   <h4>Kesalahan umum</h4><p>Menambal area telanjang selebar 300 cm² memakai semprotan cat seng kaleng tipis 20 μm lalu meloloskan inspeksi.</p>
   </details>
@@ -299,7 +299,7 @@
   <h4>Definisi &amp; notasi</h4><p>Sistem duplex (HDG + cat organik); saponifikasi cat alkyd; faktor sinergi ~1,5–2,3.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hindari cat berbasis alkyd/minyak langsung di atas seng. 2. Gunakan sweep blasting ringan tanpa mengikis seng lalu aplikasikan primer epoksi sesuai ISO 12944.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jembatan baja pesisir yang memakai sistem duplex (HDG + cat epoksi/PU) dapat memperpanjang interval perawatan cat ulang dari 15 tahun menjadi 30–40 tahun. Latihan: Mengapa pengecatan langsung di atas permukaan HDG baru yang sangat mengilap sering gagal melekat?</p>
-  <h4>Batas Cakupan</h4><p>Rincian formula dan aplikasi sistem cat tiga lapis dibahas penuh pada Buku 21.</p>
+  <h4>Batas Cakupan</h4><p>Subbab 4E fokus pada persiapan permukaan HDG pasca-celup sebelum dicat; evaluasi sinergi umur pakai duplex dibahas pada Bab 18B dan detail cat pada Buku 21.</p>
   <h4>Keterkaitan</h4><p>Menjembatani Buku 20 langsung menuju Buku 21.</p>
   <h4>Kesalahan umum</h4><p>Mengoleskan cat minyak alkyd langsung ke pagar galvanis baru tanpa primer khusus.</p>
   </details>
@@ -318,7 +318,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan benda kerja terhubung ke kutub negatif (katoda). 2. Jaga kestabilan rapat arus (A/dm²), suhu bak, pH, dan agitasi larutan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada electroplating seng untuk baut baja, baut berada di keranjang putar (barrel) katoda sedangkan batang seng murni berada di sisi anoda. Latihan: Apa yang terjadi jika kabel kutub anoda dan katoda tertukar secara tidak sengaja?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penurunan termodinamika potensial Nernst secara mendalam (milik Buku 14).</p>
-  <h4>Keterkaitan</h4><p>Membuka klaster electroplating (Bab 5–8).</p>
+  <h4>Keterkaitan</h4><p>Membuka klaster electroplating (Bab 5–7).</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan benda kerja ke sumber arus bolak-balik (AC) alih-alih arus searah (DC).</p>
   </details>
   <details>
@@ -344,7 +344,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Bulatkan seluruh sudut luar tajam dan hindari lubang buntu terlalu dalam. 2. Gunakan anoda bantu atau perisai arus (robber/thief) untuk meratakan ketebalan pada komponen rumit.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pelapisan silinder hidrolik bagian dalam, anoda panjang khusus dimasukkan tepat ke tengah sumbu lubang agar lapisan krom merata di sepanjang dinding dalam. Latihan: Mengapa pelapisan krom keras menuntut jarak anoda dan desain rak (jig) yang jauh lebih presisi dibanding pelapisan seng barrel?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas simulasi distribusi potensial listrik 3D bak plating.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan Bab 5B dengan cacat poor coverage pada Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan Bab 5B dengan cacat poor coverage pada Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan tegangan/arus terlalu tinggi demi mempercepat produksi (malah memperparah penebalan tepi dan burning deposit).</p>
   </details>
   <details>
@@ -439,7 +439,7 @@
   <h4>Definisi &amp; notasi</h4><p>Bleeding rust; kegagalan lapisan katodik; porositas mikro.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa ketebalan minimum nikel bawah sesuai kategori layanan. 2. Jangan memakai ampas/amplas kasar yang menggores menembus lapisan krom 0,3 μm.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pelek sepeda motor berlapis krom tipis yang terkena cipratan air garam pesisir mulai berbintik karat dari celah retak mikro dalam satu musim hujan. Latihan: Mengapa satu lubang jarum di lapisan nikel–krom jauh lebih merusak daripada satu lubang jarum di lapisan seng?</p>
-  <h4>Batas Cakupan</h4><p>Rincian cacat blistering dan poor coverage diuraikan terpadu pada Bab 12.</p>
+  <h4>Batas Cakupan</h4><p>Rincian cacat blistering dan poor coverage diuraikan terpadu pada Bab 11.</p>
   <h4>Keterkaitan</h4><p>Menyambungkan Bab 1B dengan Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Menggosok karat bintik pada lapisan krom dekoratif menggunakan wol baja kasar.</p>
   </details>
@@ -510,7 +510,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan fungsi dominan komponen. 2. Periksa sifat anodik/katodik terhadap substrat. 3. Pastikan kompatibilitas lingkungan dan ketebalan target.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada satu rakitan panel listrik mobil, rangka baut memakai Zn, batang aktuator memakai Cr keras, kontak konektor memakai Sn, dan penutup katup bahan bakar memakai Ni. Latihan: Tentukan logam plating terbaik untuk (a) mur rangka kursi kantor, (b) batang piston hidrolik, dan (c) kaki terminal komponen PCB.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas plating logam mulia seperti emas dan perak untuk kontak sinyal nano-ampere.</p>
-  <h4>Keterkaitan</h4><p>Menutup klaster electroplating (Bab 5–8) dan membuka pembahasan anodizing aluminium (Bab 9).</p>
+  <h4>Keterkaitan</h4><p>Menutup klaster electroplating (Bab 5–8) dan membuka pembahasan anodizing aluminium (Bab 8).</p>
   <h4>Kesalahan umum</h4><p>Memilih satu jenis plating yang sama untuk semua fungsi tanpa membedakan proteksi korban, keausan, dan kontak listrik.</p>
   </details>
 </details>
@@ -528,7 +528,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Ingat bahwa anodizing memperbesar dimensi luar hanya sekitar setengah dari total ketebalan oksida (mis. anodizing 20 μm menaikkan diameter ~20 μm total atau +10 μm per sisi). 2. Lindungi area lubang baut presisi dengan masking.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bingkai aluminium ponsel dan kusen jendela modern memiliki lapisan oksida keras terintegrasi yang tidak terkelupas walaupun tergores ringan oleh kunci atau pasir. Latihan: Jelaskan perbedaan posisi kutub listrik benda kerja antara electroplating seng dan anodizing aluminium.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas proses pewarnaan elektrolitik kompleks arsitektural.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan peta metode Bab 1C dengan rincian Tipe II dan Tipe III Subbab 9B.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan peta metode Bab 1C dengan rincian Tipe II dan Tipe III Subbab 8B.</p>
   <h4>Kesalahan umum</h4><p>Mengira anodizing adalah lapisan cat metalik yang bisa dikelupas memakai thinner.</p>
   </details>
   <details>
@@ -541,7 +541,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih Tipe II untuk proteksi korosi atmosfer dan warna dekoratif. 2. Pilih Tipe III untuk komponen gesek/aus mekanis ringan–sedang.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Rangka jendela gedung bertingkat memakai Tipe II tebal ~15–20 μm, sedangkan badan katup pneumatik aluminium dan blok rem sepeda motor memakai Tipe III hard coat ~40 μm. Latihan: Sebutkan perbedaan utama kondisi temperatur bak antara anodizing Tipe II dan Tipe III.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas anodizing asam kromat Tipe I dirgantara secara detail.</p>
-  <h4>Keterkaitan</h4><p>Menjadi acuan langsung bagi pemilihan paduan dan pewarnaan Subbab 9C–9D.</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan langsung bagi pemilihan paduan dan pewarnaan Subbab 8C–8D.</p>
   <h4>Kesalahan umum</h4><p>Memakai anodizing Tipe II tipis 5 μm pada silinder pneumatik bergesekan tinggi dengan harapan tahan aus seperti hard coat.</p>
   </details>
   <details>
@@ -554,7 +554,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih paduan seri 6061/6063/5052 untuk hasil warna anodizing paling bersih dan seragam. 2. Hindari mencampur dua seri paduan berbeda dalam satu rakitan yang ingin berwarna identik.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kusen jendela aluminium diekstrusi seri 6063 menghasilkan warna perak alami (clear anodize) sangat merata, sedangkan coran tutupan mesin tinggi silikon akan tampak belang abu-abu tua. Latihan: Mengapa pelat aluminium seri 6061 dan seri 7075 yang dianodizing bersamaan dapat menghasilkan nuansa warna alami yang berbeda?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas formulasi kimia pewarna organik tahan sinar UV.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan struktur pori Subbab 9A dengan tahap sealing Subbab 9D.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan struktur pori Subbab 8A dengan tahap sealing Subbab 8D.</p>
   <h4>Kesalahan umum</h4><p>Mengirim aluminium tuang ber-silikon tinggi dengan permintaan hasil anodizing perak cemerlang seperti seri 6063.</p>
   </details>
   <details>
@@ -567,7 +567,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan kualitas air sealing bebas silika, fosfat, dan klorida tinggi. 2. Uji kualitas sealing dengan tes penyerapan pewarna (dye stain test) atau uji impedansi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Gelas tumbler aluminium berwarna merah yang belum di-seal baik akan meninggalkan bekas sidik jari berminyak dan cepat luntur saat dicuci sabun. Latihan: Apa akibatnya terhadap ketahanan korosi jika tahap sealing terlewatkan pada kusen jendela anodizing?</p>
   <h4>Batas Cakupan</h4><p>Catatan khusus: hard anodizing Tipe III sering kali dibiarkan tidak di-seal (atau di-seal ringan) bila ketahanan aus maksimum lebih diutamakan daripada korosi.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi urutan proses anodizing dari Bab 9A–9C.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi urutan proses anodizing dari Bab 8A–8C.</p>
   <h4>Kesalahan umum</h4><p>Mengira lapisan anodizing sudah selesai melindungi begitu keluar dari bak elektrolit asam sulfat tanpa proses sealing.</p>
   </details>
   <details>
@@ -790,7 +790,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan tahap desmutting tuntas sebelum masuk bak asam sulfat. 2. Gunakan agitasi udara dan pengatur suhu bak stabil (±1–2 °C). 3. Kelompokkan lot berdasarkan seri paduan yang sama.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Panel 6061 yang disambung las memakai kawat pengisi 4043 (tinggi silikon) menampilkan garis abu-abu gelap di sepanjang jalur las setelah dianodizing alami. Latihan: Bagaimana solusi pemilihan kawat pengisi las aluminium jika penampilan anodizing seragam diinginkan pada rangka 6061?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik pengelasan TIG aluminium secara detail.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan Bab 9C–9D dengan penyelesaian cacat visual.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan Bab 8C–8D dengan penyelesaian cacat visual.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan tahap desmutting setelah etsa soda kaustik pada paduan seri 2000 atau 6000.</p>
   </details>
 </details>
@@ -930,7 +930,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan satu fungsi primer yang wajib dipenuhi. 2. Periksa fungsi sekunder (mis. estetika atau tahan aus). 3. Pilih lapisan terpadu yang paling ekonomis.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Terminal baterai mobil mengutamakan konduktivitas dan tahan oksida (Sn/Ag), bukan kekerasan permukaan seperti batang hidrolik (hard chrome). Latihan: Sebutkan satu proses pelapisan yang mengutamakan sekaligus tahan aus dan tahan korosi seragam di dalam lubang kecil.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pelapisan optik cermin ruang angkasa.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat matriks seleksi Bab 12A.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat matriks seleksi Bab 17A.</p>
   <h4>Kesalahan umum</h4><p>Memilih hard chrome semata-mata untuk menghentikan karat baut di udara laut tanpa mempertimbangkan retak mikronya.</p>
   </details>
 </details>
@@ -1018,7 +1018,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. TFM ≈ tebal rata-rata lapisan seng (μm) / laju korosi lingkungan (μm/tahun). 2. Gunakan batas aman 5% karat merah pada permukaan sebagai pemicu jadwal perawatan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tiang baja dengan HDG 85 μm di kawasan industri agresif ber-laju 4 μm/tahun diperkirakan mencapai TFM sekitar 21 tahun. Latihan: Hitung perkiraan TFM untuk pagar galvanis 60 μm di pedesaan (1 μm/tahun) dibandingkan di dekat pantai (5 μm/tahun).</p>
   <h4>Batas Cakupan</h4><p>Nilai laju korosi bersifat estimasi tipikal; korosivitas eksak lokasi mengacu uji kupon atau ISO 9223.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan Bab 2B dengan evaluasi ekonomi Subbab 16B.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan Bab 2B dengan evaluasi ekonomi Subbab 15B.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan satu angka umur tetap &#x27;50 tahun&#x27; untuk baja galvanis tanpa memeriksa apakah terpasang di gunung atau di tepi laut.</p>
   </details>
   <details>
@@ -1057,7 +1057,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Bilas debu kasar dengan air dulu sebelum mengelap agar pasir tidak menggores permukaan. 2. Gunakan sabun netral dan keringkan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mencuci kusen jendela anodizing di gedung perkotaan setiap 6 bulan dengan air sabun netral menghilangkan endapan polutan asam dan mempertahankan warna perak tetap seragam puluhan tahun. Latihan: Mengapa kain penggosok dapur kasar dapat merusak permanen kilap keran kamar mandi berlapis krom dekoratif?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas produk pemoles kimia khusus mobil.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan Bab 6E dan Bab 9E.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan Bab 6E dan Bab 8E.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan cairan pembersih keramik berklorida/asam kuat pada keran krom dan kusen aluminium.</p>
   </details>
   <details>
@@ -1127,7 +1127,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan seri paduan 6063 ekstrusi untuk keseragaman warna. 2. Pastikan seluruh komponen terlindung dari percikan semen basah saat konstruksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Banyak gedung bertingkat di kota pesisir memasang pita pelindung plastik sementara di kusen anodized selama pengecoran dinding agar adukan semen tidak melubangi lapisan Al₂O₃. Latihan: Bandingkan satu kelebihan anodizing Tipe II terhadap cat bubuk (powder coating) pada fasad luar gedung yang terpapar UV kuat.</p>
   <h4>Batas Cakupan</h4><p>Cat bubuk organik dibahas lebih jauh pada konteks pelapis organik (Buku 21).</p>
-  <h4>Keterkaitan</h4><p>Menerapkan Bab 9B–9E.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 8B–8E.</p>
   <h4>Kesalahan umum</h4><p>Memakai anodizing interior tipis 5 μm untuk fasad luar gedung di tepi pantai.</p>
   </details>
   <details>
@@ -1140,7 +1140,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Cek kelas kekuatan baut pada spesifikasi proyek. 2. Hindari electroplating tanpa baking untuk baut ≥ 10.9.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Produsen otomotif global mewajibkan lapisan zinc-flake dengan topcoat pengatur gesekan pada baut suspensi agar torsi pengencangan seragam dan bebas patah hidrogen. Latihan: Mengapa kontrol koefisien gesek ulir juga penting pada pelapisan baut struktural?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas standar torsi pengencangan baut EN 14399.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan Bab 5E dan Bab 14D.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan Bab 5E dan Bab 12A/12D.</p>
   <h4>Kesalahan umum</h4><p>Membeli baut kelas 12.9 hitam lalu mengirimnya ke bengkel electroplating biasa tanpa instruksi baking.</p>
   </details>
 </details>
@@ -1171,7 +1171,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung perubahan diameter lubang (D_akhir = D_awal − 2t) atau poros (d_akhir = d_awal + 2t). 2. Beri batas jelas di gambar teknik dan tentukan area masking.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah poros berdiameter 20,00 mm yang dilapisi hard chrome setebal 50 μm (0,05 mm) per sisi akan membesar menjadi 20,10 mm sebelum digerinda akhir. Latihan: Hitung diameter dalam lubang 30,00 mm setelah menerima lapisan electroless nickel seragam setebal 25 μm.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas standar GD&amp;T lengkap ASME Y14.5.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan Bab 4C dan Bab 9A ke gambar kerja manufaktur.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan Bab 4C dan Bab 8A ke gambar kerja manufaktur.</p>
   <h4>Kesalahan umum</h4><p>Menentukan ukuran akhir presisi tanpa mencantumkan apakah ukuran tersebut diukur sebelum atau sesudah proses plating.</p>
   </details>
   <details>
@@ -1280,7 +1280,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Amati pola kegagalan secara visual. 2. Ukur ketebalan sisa di area yang masih utuh. 3. Telusuri kembali catatan proses (pretreatment, arus, baking).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Apabila baut kelas 12.9 baru terpasang semalam lalu putus getas rapi tanpa karat, jawaban langsung mengarah ke pertanyaan (4): penggetasan hidrogen akibat electroplating tanpa baking. Latihan: Gunakan lima pertanyaan ini untuk mendiagnosis lapisan krom dekoratif yang melepuh di area lekukan.</p>
   <h4>Batas Cakupan</h4><p>Investigasi metalurgi mendalam tetap merujuk Buku 52.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan Bab 11 dengan verifikasi mutu Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan Bab 11 dengan verifikasi mutu Bab 17E.</p>
   <h4>Kesalahan umum</h4><p>Langsung mengganti pemasok pelapisan tanpa memverifikasi apakah masalah berasal dari desain celah atau salah pilih lingkungan.</p>
   </details>
   <details>
