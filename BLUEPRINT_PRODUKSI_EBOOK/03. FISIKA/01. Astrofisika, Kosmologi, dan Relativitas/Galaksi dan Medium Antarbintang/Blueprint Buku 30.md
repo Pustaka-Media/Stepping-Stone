@@ -1,2287 +1,1376 @@
-<h1>Blueprint Buku 30 — Gugus Galaksi dan Jaring Kosmos</h1>
-<p><strong>Bidang:</strong> 03. FISIKA &nbsp;|&nbsp; <strong>Cabang:</strong> Astrofisika, Kosmologi, dan Relativitas &nbsp;|&nbsp; <strong>Rumpun:</strong> Galaksi dan Medium Antarbintang &nbsp;|&nbsp; <strong>Nomor Buku:</strong> 30 &nbsp;|&nbsp; <strong>Bahasa:</strong> Indonesia Baku</p>
-<p><strong>Sasaran Pembaca &amp; Level:</strong> Mahasiswa tingkat akhir S1 fisika/astronomi, pascasarjana S2, dan peneliti muda astrofisika ekstragalaksi serta kosmologi observasional yang telah menguasai mekanika klasik, termodinamika fluida, elektrodinamika radiasi, dan pengantar kosmologi Friedmann.</p>
-<p><strong>Batas Cakupan:</strong> Blueprint ini membahas fisika gugus galaksi dan struktur skala besar alam semesta—mencakup dinamika virial galaksi anggota, emisi sinar-X termal medium intragugus (ICM), efek Sunyaev–Zel'dovich (tSZ dan kSZ), lensa gravitasi kuat dan lemah skala gugus, profil halo materi gelap NFW, umpan balik inti pendingin serta penggabungan gugus, evolusi lingkungan galaksi, katalog multi-panjang gelombang, pertumbuhan linear dan osilasi akustik baryon (BAO), keruntuhan sferis serta fungsi massa halo, arsitektur jaring kosmos (simpul, filamen, lembaran, dan void), supergugus lokal Laniakea–Shapley–Dipole Repeller, kecepatan pekuliar, simulasi N-benda kosmologis, hingga pengujian parameter kosmologi (Ω_m, σ_8, S_8, neutrino, dan energi gelap). Buku ini <strong>tidak</strong> membahas klasifikasi morfologi atau evolusi internal galaksi individu (milik Buku 25–27), fisika medium antarbintang galaksi (Buku 28), sisa supernova dan nebula planeter (Buku 29), mekanisme fisik mesin inti galaksi aktif/quasar (Buku 31), studi kasus kurva rotasi spiral (Buku 32), kandidat partikel materi gelap secara rinci (Buku 38), maupun derivasi tensor relativitas umum lengkap (Buku 48 dan 53).</p>
+<h1>Gugus Galaksi dan Jaring Kosmos</h1>
+
 <h2>Daftar Bab Buku 30</h2>
-<p><strong>Ringkasan Struktur:</strong> 18 bab, 92 subbab.</p>
+
+<p><strong>Identitas Buku:</strong> Bidang 03 (Fisika) &mdash; Cabang Astrofisika, Kosmologi, dan Relativitas &mdash; Rumpun Galaksi dan Medium Antarbintang &mdash; Buku 30. Edisi terstruktur berbasis riset primer dan standar astrofisika gugus serta kosmologi observasional modern.</p>
+
+<p><strong>Batas Cakupan:</strong> Gugus galaksi: massa, X-ray hot gas, lensing; superkluster dan filamen; voids; struktur skala besar; sungai besar Shapley; anisotropi lokal (Great Attractor pengantar); Simulasi N-body (bidang 01 MATEMATIKA); implikasi kosmologi. TIDAK membahas detail relativitas umum (milik Buku 48 (Astrofisika, Kosmologi, dan Relativitas) dan Buku 53 (Astrofisika, Kosmologi, dan Relativitas)), tidak membahas dark matter kandidat (milik Buku 38 (Astrofisika, Kosmologi, dan Relativitas)).</p>
+
 <ol>
-  <li><strong>Bab 1: Taksonomi Gugus Galaksi dan Kedudukan dalam Jaring Kosmos</strong> (5 subbab)</li>
-  <li><strong>Bab 2: Dinamika Galaksi Anggota dan Estimasi Massa Virial</strong> (5 subbab)</li>
-  <li><strong>Bab 3: Medium Intragugus (ICM) dan Emisi Sinar-X Termal</strong> (5 subbab)</li>
-  <li><strong>Bab 4: Efek Sunyaev–Zel'dovich Termal dan Kinetik</strong> (5 subbab)</li>
-  <li><strong>Bab 5: Lensa Gravitasi Skala Gugus dan Kalibrasi Massa</strong> (5 subbab)</li>
-  <li><strong>Bab 6: Halo Materi Gelap dan Profil Kerapatan Universal</strong> (5 subbab)</li>
-  <li><strong>Bab 7: Inti Pendingin, Rongga Energi, dan Guncangan Penggabungan</strong> (6 subbab)</li>
-  <li><strong>Bab 8: Ekosistem Galaksi di dalam Gugus dan Cahaya Intragugus</strong> (5 subbab)</li>
-  <li><strong>Bab 9: Katalog Gugus Multi-Panjang Gelombang dan Fungsi Seleksi</strong> (5 subbab)</li>
-  <li><strong>Bab 10: Pertumbuhan Linear Struktur dan Spektrum Daya Materi</strong> (5 subbab)</li>
-  <li><strong>Bab 11: Keruntuhan Sferis dan Fungsi Massa Halo</strong> (5 subbab)</li>
-  <li><strong>Bab 12: Osilasi Akustik Baryon (BAO) sebagai Penggaris Standar</strong> (5 subbab)</li>
-  <li><strong>Bab 13: Topologi Jaring Kosmos: Simpul, Filamen, Lembaran, dan Void</strong> (5 subbab)</li>
-  <li><strong>Bab 14: Supergugus Lokal: Laniakea, Shapley, dan Dipole Repeller</strong> (5 subbab)</li>
-  <li><strong>Bab 15: Kecepatan Pekuliar, Distorsi Ruang Redshift, dan Aliran Kosmik</strong> (5 subbab)</li>
-  <li><strong>Bab 16: Simulasi N-Benda Kosmologis dan Pertumbuhan Hierarkis</strong> (5 subbab)</li>
-  <li><strong>Bab 17: Simulasi Hidrodinamika dan Pengujian Parameter Kosmologi</strong> (6 subbab)</li>
-  <li><strong>Bab 18: Studi Kasus Sintesis: Coma, Bullet Cluster, dan Laniakea–Shapley</strong> (5 subbab)</li>
+  <li>Bab 1: Pengantar Gugus Galaksi dan Arsitektur Skala Besar (5 subbab)</li>
+  <li>Bab 2: Katalog dan Klasifikasi Gugus Galaksi (6 subbab)</li>
+  <li>Bab 3: Populasi Galaksi dalam Gugus dan Efek Morfologi–Kerapatan (5 subbab)</li>
+  <li>Bab 4: Dinamika Gugus, Dispersi Kecepatan, dan Massa Virial (5 subbab)</li>
+  <li>Bab 5: Medium Intragugus (ICM) dan Emisi Sinar-X Bremsstrahlung Termal (5 subbab)</li>
+  <li>Bab 6: Profil Kerapatan ICM, Model Beta Isotermal, dan Laju Pendinginan (5 subbab)</li>
+  <li>Bab 7: Efek Sunyaev–Zel'dovich Termal (tSZ) dan Kinematik (kSZ) (5 subbab)</li>
+  <li>Bab 8: Pengukuran Massa Hidrostatik, Profil NFW, dan Bias Massa Hidrostatik (6 subbab)</li>
+  <li>Bab 9: Lensa Gravitasi Kuat dan Lemah pada Skala Gugus (5 subbab)</li>
+  <li>Bab 10: Gugus Berinteraksi, Kejutan Merger, dan Gugus Peluru (1E 0657-558) (5 subbab)</li>
+  <li>Bab 11: Tekanan Ram dan Evolusi Galaksi di Lingkungan Gugus (5 subbab)</li>
+  <li>Bab 12: Jaring Kosmos: Noda, Filamen, Dinding, dan Kekosongan (5 subbab)</li>
+  <li>Bab 13: Metode Identifikasi Struktur Skala Besar dan Analisis Kekosongan (6 subbab)</li>
+  <li>Bab 14: Superkluster, Dinding Galaksi, dan Konsentrasi Shapley (5 subbab)</li>
+  <li>Bab 15: Anisotropi Lokal, Aliran Peculiar, Great Attractor, dan Cekungan Laniakea (5 subbab)</li>
+  <li>Bab 16: Pengantar Simulasi N-Body Kosmologi (5 subbab)</li>
+  <li>Bab 17: Fungsi Massa Halo dan Hubungan Skala Gugus (5 subbab)</li>
+  <li>Bab 18: Gugus Galaksi sebagai Probe Kosmologi dan Survei Mutakhir (5 subbab)</li>
 </ol>
 
 <details>
-<summary><h2>Bab 1: Taksonomi Gugus Galaksi dan Kedudukan dalam Jaring Kosmos</h2></summary>
-<p><strong>Catatan:</strong> Bab pembuka memetakan perbedaan kelompok, gugus kaya, dan supergugus, merangkum skema klasifikasi Abell dan Bautz–Morgan, serta menetapkan batas fisis buku ini di dalam rumpun Galaksi dan Medium Antarbintang.</p>
-
+<summary><h2>Bab 1: Pengantar Gugus Galaksi dan Arsitektur Skala Besar</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka menempatkan gugus galaksi sebagai node terpadat yang terikat gravitasi di dalam hierarki struktur skala besar alam semesta, menetapkan konvensi satuan kosmologis, dan memisahkan objek pengamatan gugus dari kajian relativitas umum maupun kandidat partikel materi gelap.</p>
   <details>
-  <summary><h3>A. Hierarki Massa: Kelompok, Gugus Miskin, dan Gugus Kaya</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan rezim massa, jumlah anggota, dan energi ikat gravitasi antar-sistem galaksi.</p>
+  <summary><h3>A. Hierarki Struktur: Dari Grup Galaksi ke Gugus dan Superkluster</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan skala massa, radius, dan status ikatan gravitasi antara grup miskin, gugus kaya, dan superkluster.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengklasifikasikan sistem galaksi ke dalam kelompok lokal, gugus miskin, atau gugus kaya menggunakan metrik massa total M_200, dispersi kecepatan garis pandang σ_v, dan kekayaan optik N_gal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Rentang massa kelompok (10^12,5–10^13,8 M_☉) terhadap gugus kaya (10^14–10^15,5 M_☉); rasio komponen baryon (bintang galaksi ~2%, plasma ICM ~12%) terhadap materi gelap (~86%); perbandingan waktu lintas dinamika t_cross terhadap umur Hubble t_H.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>M_200 menyatakan massa di dalam bola beradius R_200 tempat kerapatan rata-rata sama dengan 200 ρ_crit(z), dengan satuan kg (SI) atau massa matahari M_☉ (1 M_☉ = 1,9884 × 10^30 kg). Kekayaan Abell N_R menghitung galaksi dengan magnitudo m_3 hingga m_3 + 2 di dalam radius Abell R_A = 1,5 h^-1 Mpc.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung waktu lintas sistem t_cross ≈ R_200 / σ_v dalam detik dan konversikan ke gigatahun (1 Gyr = 3,1557 × 10^16 s). Bandingkan t_cross dengan t_H(z=0) ≈ 14,0 Gyr (H_0 = 70 km s^-1 Mpc^-1). Sistem tervirialisasi bila t_cross ≪ t_H dan memiliki rasio kerapatan melampaui ambang keruntuhan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk Gugus Coma (Abell 1656), ambil R_200 = 2,3 Mpc = 7,10 × 10^22 m dan σ_v = 1000 km s^-1 = 1,00 × 10^6 m s^-1; diperoleh t_cross ≈ 7,10 × 10^16 s ≈ 2,25 Gyr (~0,16 t_H), konsisten dengan inti yang sudah terelaksasi. Latihan: hitung t_cross untuk kelompok bermassa kecil dengan R_200 = 0,4 Mpc dan σ_v = 180 km s^-1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya menetapkan taksonomi fisis gugus sebagai node jaring kosmos; evolusi internal morfologi galaksi individu diserahkan ke Buku 25–27, dan struktur medium antarbintang di dalam galaksi dibahas di Buku 28.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pijakan skala panjang dan massa bagi seluruh estimasi virial (Bab 2), emisi sinar-X (Bab 3), dan fungsi massa halo (Bab 11).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan gugus galaksi dengan supergugus hanya karena jumlah galaksinya besar, padahal supergugus umumnya belum terikat secara virial.</p>
-  <p><strong>Sumber:</strong> Abell, G. O. (1958). The Distribution of Rich Clusters of Galaxies. <em>ApJS</em>, 3, 211–288; Kravtsov, A. V. &amp; Borgani, S. (2012). Formation of Galaxy Clusters. <em>ARAA</em>, 50, 353–409.</p>
+  <h4>Tujuan</h4><p>Membedakan secara kuantitatif grup galaksi, gugus galaksi, dan superkluster berdasarkan massa total, radius virial, serta jumlah galaksi anggota.</p>
+  <h4>Poin bahasan</h4><p>Rentang skala Grup Lokal (~10¹²–10¹³ M☉, R ~ 1 Mpc); gugus miskin (Virgo) hingga gugus kaya (Coma, ~10¹⁴–10¹⁵ M☉, R₂₀₀ ~ 1–3 Mpc); superkluster tidak selalu terikat gravitasi dan masih ikut mengembang secara parsial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Massa matahari M☉ = 1,9885 × 10³⁰ kg; megaparsek 1 Mpc = 3,0857 × 10²² m; parameter Hubble tanpa dimensi h = H₀ / (100 km s⁻¹ Mpc⁻¹); radius overdensitas R₂₀₀ tempat kerapatan rerata sama dengan 200 kali kerapatan kritis ρ_c(z).</p>
+  <h4>Rumus &amp; prosedur</h4><p>ρ_c(z) = 3 H(z)² / (8π G); M₂₀₀ = (4/3)π R₂₀₀³ · 200 ρ_c(z). Prosedur klasifikasi awal: ukur redshift rata-rata z_cl, konversi sudut tampak θ ke radius proyeksi R = D_A(z) θ, lalu bandingkan M₂₀₀ dan waktu lintas t_cross = R / σ_v terhadap usia alam semesta t_H.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada z = 0 dengan H₀ = 70 km s⁻¹ Mpc⁻¹ (h = 0,7), ρ_c,0 ≈ 9,20 × 10⁻²⁷ kg m⁻³ ≈ 1,36 × 10¹¹ M☉ Mpc⁻³. Gugus dengan R₂₀₀ = 2,0 Mpc memiliki M₂₀₀ ≈ (4/3)π(8)(200)(1,36 × 10¹¹) ≈ 9,1 × 10¹⁴ M☉. Latihan: hitung R₂₀₀ untuk gugus lokal bermassa 3,0 × 10¹⁴ M☉ pada nilai h = 0,674.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metrik Friedmann–Lemaître–Robertson–Walker (FLRW) maupun penurunan persamaan Einstein (milik Buku 48 dan Buku 53). Nilai H₀ dipakai sebagai parameter referensi observasional. Sumber: Abell (1958), ApJS 3, 211 (katalog dan definisi gugus kaya, http://haroldcorwin.net/abell/); Kravtsov &amp; Borgani (2012), Annu. Rev. Astron. Astrophys. 50, 353.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pijakan skala fisik bagi Bab 2 (taksonomi gugus) dan Bab 14 (superkluster serta batas ikatan gravitasi).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap seluruh superkluster merupakan sistem yang telah mengalami virialisasi penuh seperti gugus Coma.</p>
   </details>
-
   <details>
-  <summary><h3>B. Katalog Optik Klasik Abell dan Klasifikasi Bautz–Morgan</h3></summary>
-  <p><strong>Catatan:</strong> Menelaah kriteria seleksi historis berbasis pelat fotografi serta struktur morfologi global gugus.</p>
+  <summary><h3>B. Anggaran Massa–Energi di Dalam Gugus Galaksi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memetakan pembagian fraksi massa barionik (bintang dan gas ICM panas) versus komponen massa tak kasat mata pada skala Mpc.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan kriteria kekayaan, jarak, dan lintang galaksi Abell (1958) serta membaca kelas Bautz–Morgan (I hingga III) untuk mendiagnosis derajat dominasi galaksi pusat paling terang (BCG).</p>
-  <h4>Poin bahasan</h4>
-  <p>Sampel 2712 gugus kaya pada pelat Palomar Observatory Sky Survey; kelas kekayaan Abell 0 sampai 5; kelas jarak 1 sampai 6; definisi radius R_A; skema morfologi Bautz–Morgan berdasarkan kontras magnitudo antara BCG dan galaksi anggota terang berikutnya.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Radius sudut Abell θ_A ≈ 1,72′ / z (untuk h = 1). Kelas kekayaan R_A^Abell memetakan hitungan galaksi: kelas 0 (30–49), kelas 1 (50–79), kelas 2 (80–129), kelas 3 (130–199), kelas 4 (200–299), kelas 5 (≥300).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memperkirakan z fotometrik sederhana Abell dari magnitudo semu galaksi paling terang ke-10 (m_10), evaluasi hubungan log_10(cz) ≈ 0,2 m_10 + C terkalibrasi, lalu hitung radius sudut θ_A = R_A / D_A(z) dalam radian sebelum mengubahnya ke menit busur (1 rad = 3437,75′).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada z = 0,023 (Coma), radius fisik R_A = 1,5 h^-1 Mpc (h = 0,7 → 2,14 Mpc) bersesuaian dengan jarak sudut D_A ≈ 96 Mpc sehingga θ_A ≈ 0,0223 rad ≈ 76,6′. Latihan: tentukan θ_A gugus kaya pada z = 0,15 dengan D_A = 540 Mpc.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas algoritma modern berbasis deret warna merah (*red-sequence*) seperti redMaPPer atau koreksi proyeksi optik modern yang akan dirinci pada Bab 9.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi definisi taksonomi di Subbab 1A dan menjadi latar historis sebelum beralih ke dinamika virial Coma di Bab 2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap katalog Abell bebas bias proyeksi; superposisi dua kelompok kecil di garis pandang sering terhitung sebagai satu gugus kaya.</p>
-  <p><strong>Sumber:</strong> Abell, G. O. (1958). The Distribution of Rich Clusters of Galaxies. <em>ApJS</em>, 3, 211–288; Bautz, L. P. &amp; Morgan, W. W. (1970). On the Classification of the Forms of Clusters of Galaxies. <em>ApJ</em>, 162, L149–L153.</p>
+  <h4>Tujuan</h4><p>Menguraikan kontribusi relatif bintang galaksi, medium intragugus (ICM) panas, dan komponen materi gelap terhadap massa total gugus kaya.</p>
+  <h4>Poin bahasan</h4><p>Fraksi bintang f_* ≈ 1–3%; fraksi gas panas ICM f_gas ≈ 10–14%; fraksi total barion f_b ≈ f_gas + f_* mendekati nilai kosmologis Ω_b/Ω_m ≈ 0,157; dominasi komponen massa gravitasi tak berpancar (~83–86%).</p>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi gas f_gas = M_gas(r ≤ R) / M_tot(&lt;R); fraksi bintang f_* = M_*(&lt;R) / M_tot(&lt;R); rasio massa terhadap cahaya M/L dalam satuan M☉/L☉; parameter deplesi barion Y_b = f_b / (Ω_b/Ω_m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>M_tot = M_DM + M_gas + M_*; f_b = (M_gas + M_*) / M_tot. Prosedur audit anggaran: integrasikan profil kecerahan permukaan optik/inframerah-dekat untuk M_*, deproyeksikan profil sinar-X untuk M_gas, lalu bandingkan jumlah keduanya terhadap M_tot dari kinematika atau lensa lemah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gugus Coma, estimasi massa gas panas M_gas ≈ 2,5 × 10¹⁴ M☉ sedangkan massa bintang total M_* ≈ 0,5 × 10¹⁴ M☉ (Hughes 1989; Bovy). Jika M_tot ≈ 1,8 × 10¹⁵ M☉, maka f_gas ≈ 13,9% dan f_* ≈ 2,8%, menghasilkan rasio M_tot/M_b ≈ 6,0. Latihan: hitung rasio M_gas/M_* dan periksa apakah gugus tersebut kaya gas.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kandidat partikel materi gelap seperti WIMP, aksion, atau neutrino steril (milik Buku 38). Komponen gelap diperlakukan murni sebagai sumber potensial gravitasi. Sumber: Bovy, Dynamics and Astrophysics of Galaxies, Bab 6.1 (https://galaxiesbook.org/chapters/I-05.-Masses-of-Spherical-Stellar-Systems_1-Dark-matter-in-the-Coma-cluster.html); Vikhlinin et al. (2006), ApJ 640, 691.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Bab 4 (massa virial Zwicky) dan Bab 5–6 (pengukuran M_gas melalui emisi sinar-X).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan massa barionik gugus dengan massa bintang semata sehingga melebih-lebihkan rasio massa gelap terhadap barion.</p>
   </details>
-
   <details>
-  <summary><h3>C. Arsitektur Tiga Fasa Materi dalam Gugus Terikat</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan anggaran massa-energi gugus antara materi gelap dingin, plasma panas ICM, dan populasi bintang.</p>
+  <summary><h3>C. Skala Waktu Karakteristik: Waktu Lintas, Relaksasi, dan Pendinginan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan skala waktu dinamis dan termal yang menentukan apakah sebuah gugus sudah relaks atau masih dalam fase pembentukan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung fraksi massa baryon f_b = (M_gas + M_★) / M_tot dan mengevaluasi perbandingannya terhadap fraksi baryon kosmik Ω_b / Ω_m.</p>
-  <h4>Poin bahasan</h4>
-  <p>Distribusi radial tiga komponen utama; mengapa gas intragugus menyimpan 5–8 kali lebih banyak baryon daripada bintang di dalam galaksi; profil kerapatan permukaan proyeksi; konsep *baryon depletion factor* Y_b.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>M_tot = M_DM + M_gas + M_★, dengan M_gas menyatakan massa plasma ICM (satuan kg atau M_☉) dan M_★ massa bintang galaksi anggota serta cahaya intragugus (ICL). Fraksi gas f_gas = M_gas / M_tot.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung f_b = f_gas + f_★ dan bandingkan dengan rasio kosmik Planck Ω_b / Ω_m ≈ 0,157. Tentukan faktor deplesi baryon Y_b = f_b / (Ω_b / Ω_m) untuk menilai apakah umpan balik AGN mengusir sebagian gas keluar dari R_500.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah gugus di R_500 memiliki M_500 = 8,0 × 10^14 M_☉, M_gas = 9,6 × 10^13 M_☉, dan M_★ = 1,4 × 10^13 M_☉, maka f_gas = 0,120, f_★ = 0,0175, f_b = 0,1375, dan Y_b ≈ 0,88. Latihan: hitung ulang Y_b jika kelompok galaksi hanya mempertahankan f_gas = 0,06.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menguraikan mekanisme pendinginan radiatif gas (Bab 3 dan Bab 7) maupun sifat partikel penyusun materi gelap (diserahkan ke Buku 38).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan anggaran massa global dengan metode pengukuran terpisah: dinamika (Bab 2), sinar-X (Bab 3), SZ (Bab 4), dan lensa gravitasi (Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira massa gugus didominasi cahaya bintang galaksi anggota; kesalahan klasik ini menghasilkan estimasi massa yang terlalu rendah lebih dari satu orde besaran.</p>
-  <p><strong>Sumber:</strong> Planck Collaboration (2020). Planck 2018 Results. VI. Cosmological Parameters. <em>A&amp;A</em>, 641, A6; Kravtsov, A. V. &amp; Borgani, S. (2012). <em>ARAA</em>, 50, 353–409.</p>
+  <h4>Tujuan</h4><p>Menghitung dan membandingkan waktu lintas t_cross, waktu relaksasi dua benda t_relax, dan waktu pendinginan radiatif ICM t_cool.</p>
+  <h4>Poin bahasan</h4><p>Waktu lintas t_cross ~ 1–2 Gyr; ketidakmampuan relaksasi dua benda antar-galaksi (t_relax ≫ t_H); relaksasi kekerasan (violent relaxation) selama merger; pendinginan cepat di inti padat gugus (t_cool &lt; t_H).</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu lintas t_cross = R / σ_v; usia Hubble t_H = H₀⁻¹ ≈ 13,9–14,5 Gyr; jumlah galaksi efektif N; logaritma Coulomb ln Λ ≈ ln(N/2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>t_cross ≈ 0,98 Gyr · (R / 1 Mpc) · (σ_v / 1000 km s⁻¹)⁻¹; t_relax ≈ [N / (8 ln N)] · t_cross. Prosedur diagnostik keadaan dinamis: bandingkan t_cross dengan t_H untuk menilai ketercampuran fase orbital.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk gugus kaya dengan R = 2 Mpc, σ_v = 1000 km s⁻¹, dan N = 500 galaksi, diperoleh t_cross ≈ 1,96 Gyr (sekitar 1/7 usia alam semesta), sehingga galaksi dapat melintasi gugus beberapa kali. Namun t_relax ≈ [500 / (8 × 6,21)] × 1,96 Gyr ≈ 19,7 Gyr &gt; t_H. Latihan: hitung t_relax untuk grup miskin N = 20, R = 0,5 Mpc, σ_v = 250 km s⁻¹.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan Fokker–Planck untuk relaksasi dinamis bintang di dalam galaksi tunggal (milik Buku 26). Sumber: Binney &amp; Tremaine (2008), Galactic Dynamics, edisi ke-2, Bab 4; Sarazin (1988), X-ray Emission from Clusters of Galaxies (https://ned.ipac.caltech.edu/level5/March02/Sarazin/book.pdf).</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan validitas teorema virial di Bab 4 serta fenomena cool-core di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan perkiraan waktu relaksasi dua benda untuk menyimpulkan bahwa inti gugus kaya sudah tertermalisasi lewat tumbukan langsung antar-galaksi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Survei Modern Gugus: Dari eROSITA eRASS1 hingga Planck PSZ2</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan lanskap observasi kontemporer lintas pita energi sinar-X, milimeter, dan optik.</p>
+  <summary><h3>D. Sistem Koordinat Proyeksi, Redshift, dan Efek Jari Tuhan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana distorsi ruang redshift mengubah tampilan gugus galaksi dari bola di ruang nyata menjadi jarum memanjang di sepanjang garis pandang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan keunggulan komplementer seleksi sinar-X (eROSITA), efek SZ (Planck/SPT), dan optik dalam memetakan gugus hingga redshift z ≈ 1,3.</p>
-  <h4>Poin bahasan</h4>
-  <p>Katalog separuh langit eRASS1 (pita lunak 0,3–2,3 keV); katalog seluruh langit Planck PSZ2; sensitivitas massa terhadap redshift masing-masing metode; peran survei spektroskopi sebagai penentu jarak z.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>L_X menyatakan luminositas sinar-X terintegrasi (W atau erg s^-1, 1 erg s^-1 = 10^-7 W); Y_SZ parameter Compton terintegrasi (sr atau Mpc^2); z redshift spektroskopi atau fotometrik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi fluks teramati F_X = L_X / (4 π D_L^2(z)) terhadap ambang batas deteksi instrumen untuk menunjukkan penurunan sensitivitas sinar-X pada z tinggi akibat peredupan kosmologis (1+z)^-4, lalu bandingkan dengan sinyal tSZ yang hampir independen dari redshift.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk gugus dengan L_X = 5,0 × 10^37 W pada D_L = 1,5 Gpc = 4,63 × 10^25 m, fluks bolometrik F_X = 5,0×10^37 / (4π × (4,63×10^25)^2) ≈ 1,86 × 10^-15 W m^-2. Latihan: hitung ulang F_X jika D_L berlipat dua menjadi 3,0 Gpc.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rincian fungsi seleksi, kontaminasi proyeksi, dan pemodelan kelengkapan survei ditunda ke Bab 9.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberikan konteks data nyata bagi pembahasan studi kasus eRASS1 dan PSZ2 di Bab 17 serta Bab 18.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan daftar gugus sinar-X paling terang secara otomatis mewakili sampel massa lengkap; efek Malmquist bias menggelembungkan rata-rata luminositas pada z jauh.</p>
-  <p><strong>Sumber:</strong> Ghirardini, V., Bulbul, E., Artis, E., et al. (2024). The SRG/eROSITA All-Sky Survey: Cosmology Constraints from Cluster Abundances in the Western Galactic Hemisphere. <em>A&amp;A</em> (eRASS1); Planck Collaboration (2016). <em>A&amp;A</em>, 594, A27.</p>
+  <h4>Tujuan</h4><p>Memisahkan kontribusi ekspansi Hubble dari kecepatan peculiar galaksi di dalam gugus untuk menjelaskan distorsi Finger-of-God dan Kaiser.</p>
+  <h4>Poin bahasan</h4><p>Redshift total z_obs ≈ z_cl + (1 + z_cl)(v_pec,∥ / c); perpanjangan radial pada skala kecil (Finger-of-God); pemipihan tangensial pada skala besar akibat jatuh masuk koheren (efek Kaiser).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan garis pandang v_∥ = c z; dispersi kecepatan proyeksi σ_los; parameter β_K = Ω_m(z)^0,55 / b untuk faktor Kaiser; faktor bias galaksi b.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Δr_∥ ≈ σ_los / H(z) untuk panjang semu Finger-of-God dalam ruang redshift. Prosedur dekontaminasi anggota gugus: plot diagram fase proyeksi (R, v_los − v_cl) dan terapkan pemotongan 3σ_los iteratif atau metode kaustik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gugus dengan σ_los = 1000 km s⁻¹ pada z = 0 (H₀ = 70 km s⁻¹ Mpc⁻¹) tampak memanjang Δr_∥ ≈ 1000/70 ≈ 14,3 Mpc ke arah garis pandang meskipun radius fisik R₂₀₀ hanya ~2 Mpc. Latihan: hitung panjang semu untuk grup dengan σ_los = 350 km s⁻¹ pada H₀ = 67,4 km s⁻¹ Mpc⁻¹.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan teori perturbasi non-linier ruang redshift penuh maupun fitting BAO multipol (cakupan kosmologi lanjutan). Sumber: Kaiser (1987), MNRAS 227, 1; Cautun et al. (2015), MNRAS 450, 1110 (analisis ruang redshift pada jaring kosmos, https://arxiv.org/html/1501.01306v1).</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat pembacaan peta survei redshift di Bab 12 (jaring kosmos) dan Bab 15 (aliran peculiar lokal).</p>
+  <h4>Kesalahan umum</h4><p>Menafsirkan struktur memanjang radial sepanjang garis pandang di peta redshift sebagai filamen kosmis sejati.</p>
   </details>
-
   <details>
-  <summary><h3>E. Peta Batas Cakupan Buku dan Keterkaitan Lintas Rumpun</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan koordinasi materi dengan buku tetangga dalam cabang Astrofisika, Kosmologi, dan Relativitas.</p>
+  <summary><h3>E. Jendela Observasi Multi-Panjang Gelombang pada Gugus Galaksi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memetakan komponen fisik gugus ke instrumen dan pita elektromagnetik yang paling sensitif mendeteksinya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memetakan prasyarat konseptual dari buku 25–29 serta memisahkan materi yang khusus milik buku 30 dari buku 31, 32, 38, 48, dan 53.</p>
-  <h4>Poin bahasan</h4>
-  <p>Alur skala fisik dari galaksi individu (25–27) ke medium antarbintang (28–29), lalu gugus dan jaring kosmos (30); batasan terhadap fisika mesin AGN/quasar (31) dan kurva rotasi spiral (32); pemisahan dari model partikel materi gelap (38) serta formalisme relativitas umum tensorial (48, 53).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Skala ko-bergerak (*comoving*) r_c = (1 + z) r_phys (satuan Mpc atau h^-1 Mpc), dengan h = H_0 / (100 km s^-1 Mpc^-1). Pemetaan batas cakupan menggunakan skala jarak fisik 0,1 Mpc hingga >300 Mpc.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan matriks skala-fenomena: (1) identifikasi skala panjang tipikal objek; (2) periksa apakah gaya dominan bersifat hidrodinamika galaksi lokal, gravitasi halo gugus, atau ekspansi kosmik; (3) rujuk buku pasangan bila fenomena melampaui batas buku 30.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Saat menganalisis umpan balik rongga sinar-X di pusat Gugus Perseus, buku 30 hanya menggunakan daya mekanis jet AGN L_mech sebagai sumber panas ICM; derivasi akresi piringan dan kolimasi jet relativistik dirujuk ke Buku 31. Latihan: petakan tiga fenomena pada Bullet Cluster yang masing-masing merujuk ke Buku 30, 38, dan 48.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan ringkasan teori kosmologi Friedmann penuh; hanya memuat batas antar-bab untuk mencegah tumpang tindih lintas dokumen.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi kompas pembaca dari Bab 1 sampai Bab 18 serta memastikan integrasi rapi dengan buku 25–32.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampuradukkan istilah skala fisik dan skala ko-bergerak saat membandingkan ukuran filamen pada z = 0 versus z = 2.</p>
-  <p><strong>Sumber:</strong> Kravtsov, A. V. &amp; Borgani, S. (2012). Formation of Galaxy Clusters. <em>ARAA</em>, 50, 353–409; Springel, V., et al. (2005). Simulations of the Formation, Evolution and Clustering of Galaxies and Quasars. <em>Nature</em>, 435, 629–636.</p>
+  <h4>Tujuan</h4><p>Mengaitkan setiap komponen utama gugus (bintang, gas ICM panas, elektron relativistik, dan potensial gravitasi) dengan jendela observasi dan instrumen pengamat yang sesuai.</p>
+  <h4>Poin bahasan</h4><p>Optik/NIR untuk bintang galaksi dan lensa gravitasi lemah; sinar-X (0,5–10 keV) untuk bremsstrahlung ICM; gelombang milimeter/sub-mm untuk efek Sunyaev–Zel'dovich; radio meteran untuk halo dan relik radio sinkrotron.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecerahan permukaan sinar-X S_X ∝ ∫ n_e² Λ(T) dl; parameter Compton-y ∝ ∫ n_e T_e dl; kerapatan fluks radio S_ν ∝ ν⁻ᵅ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perbandingan ketergantungan kerapatan: S_X ∝ n_e² sedangkan y_SZ ∝ n_e T_e, sehingga SZ tidak mengalami peredupan permukaan kosmologis (1+z)⁻⁴. Prosedur sinergi observasi: pasangkan katalog optik (mis. SDSS/DES), sinar-X (Chandra, XMM-Newton, eROSITA), dan SZ (Planck, SPT, ACT).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada z = 1,0, faktor peredupan kecerahan permukaan sinar-X adalah (1+1)⁻⁴ = 1/16, sedangkan amplitudo ΔT/T efek SZ termal tetap konstan untuk gugus bermassa dan bertemperatur sama. Latihan: bandingkan faktor peredupan sinar-X antara z = 0,2 dan z = 1,5.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fisika instrumen detektor CCD, bolometer TES, atau sintesis apertur interferometri radio secara teknis. Sumber: Sarazin (1988), X-ray Emission from Clusters of Galaxies (https://ned.ipac.caltech.edu/level5/March02/Sarazin/book.pdf); Tyson/Planck Collaboration; Kravtsov &amp; Borgani (2012), ARA&amp;A 50, 353.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan peta instrumen untuk Bab 5 (sinar-X), Bab 7 (SZ), Bab 9 (lensa optik), dan Bab 18 (survei kosmologi).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sensitivitas deteksi gugus sinar-X pada z &gt; 1 setara dengan efek SZ tanpa memperhitungkan peredupan (1+z)⁻⁴.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Dinamika Galaksi Anggota dan Estimasi Massa Virial</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menurunkan dan menguji estimasi massa dinamis gugus menggunakan teorema virial skalar dan persamaan Jeans bola, bertolak dari temuan historis Zwicky (1933) pada Gugus Coma hingga koreksi keanggotaan modern.</p>
-
+<summary><h2>Bab 2: Katalog dan Klasifikasi Gugus Galaksi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas sejarah dan standar taksonomi gugus galaksi dari survei pelat fotografi klasik (Abell, Zwicky) hingga skema morfologi-kandungan (Bautz–Morgan, Rood–Sastry) dan katalog modern berbasis sinar-X serta efek SZ.</p>
   <details>
-  <summary><h3>A. Teorema Virial Skalar dan Aplikasi Klasik Zwicky pada Gugus Coma</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan hubungan antara energi kinetik rata-rata dan energi potensial gravitasi bagi sistem terikat.</p>
+  <summary><h3>A. Katalog Abell (1958) dan Perluasan Langit Selatan (ACO 1989)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan definisi operasional radius Abell, kelas kekayaan, kelas jarak, serta keterbatasan seleksi proyeksi optik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan persamaan virial 2⟨K⟩ + ⟨U⟩ = 0 dalam satuan SI dan menggunakannya untuk menghitung massa dinamis Gugus Coma dari dispersi kecepatan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi momen inersia skalar I = Σ m_i r_i^2; derivasi turunan kedua waktu d^2I/dt^2; asumsi kesetimbangan stasioner ⟨d^2I/dt^2⟩ = 0; temuan awal Fritz Zwicky (1933) tentang defisit massa tampak di Coma; revisi rasio massa-terhadap-cahaya modern.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>K energi kinetik total (J), U energi potensial gravitasi (J), σ_los dispersi kecepatan garis pandang (m s^-1), R_G radius gravitasi tiga dimensi (m), G = 6,6743 × 10^-11 m^3 kg^-1 s^-2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dari 2⟨K⟩ + ⟨U⟩ = 0 dengan ⟨K⟩ = (3/2) M σ_los^2 (isotropi kecepatan: ⟨v^2⟩ = 3 σ_los^2) dan ⟨U⟩ = −G M^2 / R_G, peroleh M_vir = 3 R_G σ_los^2 / G. Konversikan satuan ke M_☉ dengan membagi 1,9884 × 10^30 kg.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk Coma dengan σ_los = 1,00 × 10^6 m s^-1 dan R_G = 1,5 Mpc = 4,63 × 10^22 m: M_vir = 3 × (4,63×10^22) × (1,00×10^6)^2 / (6,6743×10^-11) ≈ 2,08 × 10^45 kg ≈ 1,05 × 10^15 M_☉. Latihan: hitung ulang M_vir jika σ_los diukur sebesar 850 km s^-1 akibat pembersihan galaksi latar depan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengoreksi keberadaan tekanan permukaan batas luar (suku permukaan 3 P V) yang dibahas pada Subbab 2D dan tidak membahas teori partikel materi gelap (Buku 38).</p>
-  <h4>Keterkaitan</h4>
-  <p>Berangkat dari definisi t_cross di Bab 1A dan menjadi tolok ukur independen untuk dibandingkan dengan massa hidrostatik sinar-X di Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan σ_los^2 tanpa faktor 3 untuk sistem tiga dimensi yang isotropik, sehingga meremehkan massa virial sebesar faktor tiga.</p>
-  <p><strong>Sumber:</strong> Zwicky, F. (1933). Die Rotverschiebung von extragalaktischen Nebeln. <em>Helvetica Physica Acta</em>, 6, 110–127; Bovy, J. (2024). <em>Dynamics and Astrophysics of Galaxies</em>, Chapter 6.1 (galaxiesbook.org).</p>
+  <h4>Tujuan</h4><p>Menghitung radius Abell R_A dan mengklasifikasikan suatu gugus menurut skema kekayaan (R) serta kelas jarak (D) pada katalog Abell dan ACO.</p>
+  <h4>Poin bahasan</h4><p>Abell utara (1–2712) dan selatan/ACO (2713–4076, plus S1–S1174); kriteria magnitudo m₃ hingga m₃+2; pembagian kelas kekayaan R = 0 hingga R = 5; efek proyeksi latar belakang (interloper).</p>
+  <h4>Definisi &amp; notasi</h4><p>Radius Abell R_A = 1,5 h⁻¹ Mpc (≈ 1,72′/z); m₃ adalah magnitudo galaksi paling terang ketiga; m₁₀ adalah magnitudo galaksi paling terang kesepuluh sebagai indikator jarak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>θ_A ≈ 1,72′ / z (aproksimasi jarak kecil); kelas jarak D ditentukan dari rentang m₁₀ (mis. D=1 untuk m₁₀ 13,3–14,0). Prosedur klasifikasi: hitung jumlah galaksi N_R dengan magnitudo m ∈ [m₃, m₃+2] di dalam lingkaran sudut θ_A, kurangi hitungan latar belakang lokal, lalu petakan N_R ke kelas R.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gugus Coma (Abell 1656) berada pada z ≈ 0,0231, sehingga θ_A ≈ 1,72′/0,0231 ≈ 74,5′ (~1,24°). Dengan jumlah galaksi anggota terang N_R ≈ 106, Coma masuk kelas kekayaan R = 2 (80–129 galaksi). Latihan: hitung θ_A dan R untuk gugus z = 0,055 dengan N_R = 54 setelah koreksi latar.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kriteria katalog optik klasik; tidak membahas algoritma pencari gugus fotometrik modern berbasis redMaPPer secara matematis rinci. Sumber: Abell (1958), ApJS 3, 211; Abell, Corwin, &amp; Olowin (1989), ApJS 70, 1; dokumentasi http://haroldcorwin.net/abell/.</p>
+  <h4>Keterkaitan</h4><p>Dasar penamaan objek standar (A1656, A0426, A2029, A3558) di seluruh sisa buku ini.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan seluruh galaksi di dalam θ_A ke hitungan N_R tanpa mengurangkan kerapatan latar belakang di luar gugus.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penentuan Keanggotaan Gugus dan Pembersihan Interloper</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan galaksi terikat secara gravitasi dari galaksi latar depan dan latar belakang dalam ruang redshift.</p>
+  <summary><h3>B. Katalog Zwicky dan Skema Kompaktisitas (Compact, Medium-Compact, Open)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan batas definisi kontur isoplet Zwicky terhadap radius tetap Abell.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan metode pemangkasan 3σ iteratif dan teknik *shifting gapper* untuk mengestimasi dispersi kecepatan σ_los yang bersih dari kontaminasi interloper.</p>
-  <h4>Poin bahasan</h4>
-  <p>Histogram kecepatan radial c(z − z_cl)/(1+z_cl); efek kontaminasi garis pandang pada varians kecepatan; metode pemotongan 3σ Yahil–Vidal; teknik *caustic* dalam diagram ruang fase (R_proj, |Δv|); sensitivitas terhadap substruktur merger.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan relatif kerangka rehat gugus v_rest = c (z_i − z_cl) / (1 + z_cl) (m s^-1 atau km s^-1), dengan c = 2,99792 × 10^8 m s^-1 dan z_cl redshift median anggota gugus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah prosedur: (1) hitung v_rest seluruh kandidat dalam radius proyeksi R_max; (2) tentukan estimator kekar *biweight* untuk pusat C_BI dan skala S_BI; (3) buang objek dengan |v_rest| > 3 S_BI; (4) ulangi hingga konvergen tanpa objek terbuang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah gugus pada z_cl = 0,050 mengandung 2 interloper pada z = 0,065 (v_rest ≈ +4283 km s^-1) di antara 50 anggota dengan S_BI = 780 km s^-1, ambang 3 S_BI = 2340 km s^-1 menyingkirkan kedua interloper sebelum menghitung M_vir. Latihan: hitung v_rest galaksi dengan z_i = 0,108 terhadap gugus pada z_cl = 0,100.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas distorsi ruang redshift skala besar (efek Kaiser) yang merupakan topik Bab 15.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyediakan σ_los bersih bagi persamaan virial Subbab 2A dan analisis Jeans Subbab 2C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung deviasi standar biasa tanpa pemangkasan *outlier* atau estimator *biweight* pada sampel kecil (<30 galaksi), yang rentan menggelembungkan M_vir hingga 2×.</p>
-  <p><strong>Sumber:</strong> Beers, T. C., Flynn, K., &amp; Gebhardt, K. (1990). Measures of Location and Scale for Velocities in Clusters of Galaxies. <em>AJ</em>, 100, 32–46; Binney, J. &amp; Tremaine, S. (2008). <em>Galactic Dynamics</em> (2nd ed.), Princeton University Press.</p>
+  <h4>Tujuan</h4><p>Membedakan gugus Zwicky bertipe Compact, Medium-Compact, dan Open berdasarkan derajat pemusatan populasi galaksi di dalam kontur isoplet.</p>
+  <h4>Poin bahasan</h4><p>Catalogue of Galaxies and of Clusters of Galaxies (CGCG); kontur isoplet tempat kerapatan galaksi dua kali kerapatan latar belakang; perbandingan ukuran absolut terhadap R_A; kelebihan untuk gugus dekat dan miskin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Compact (≥ 10 galaksi tampak saling berdekatan dalam satu diameter galaksi rata-rata di daerah terpadat); Medium-Compact (jarak 1–2 diameter); Open (&gt; 2 diameter).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Definisi batas kontur: Σ_cl(R_Z) = 2 Σ_bg. Prosedur perbandingan: ukur jarak angular maksimum d_max antar 10 galaksi terterang di inti relatif terhadap diameter sudut rata-rata galaksi anggota ⟨D_gal⟩.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gugus kaya seperti Abell 1656 (Coma) tergolong Zwicky Compact karena inti galaksi E/S0 sangat rapat, sedangkan Virgo yang lebih renggang dan kaya spiral diklasifikasikan sebagai Medium-Compact hingga Open. Latihan: evaluasi mengapa radius isoplet Zwicky bergantung pada sensitivitas batas pelat survei.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas katalog morfologi galaksi individu Zwicky maupun klasifikasi Hubble (milik Buku 25). Sumber: Keel, Galaxies and the Universe — Cluster Properties Comparison (https://pages.astronomy.ua.edu/keel/galaxies/clusters.html); Zwicky et al. (1961–1968), CGCG.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Abell (1958) dan terhubung ke indikator keadaan relaksasi di Bab 3 dan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan radius kontur Zwicky dengan radius virial R₂₀₀ tanpa koreksi kedalaman survei dan redshift.</p>
   </details>
-
   <details>
-  <summary><h3>C. Persamaan Jeans Bola dan Degenerasi Massa–Anisotropi</h3></summary>
-  <p><strong>Catatan:</strong> Mengatasi keterbatasan teorema virial global dengan menurunkan profil massa M(<r) dari kinematika radial.</p>
+  <summary><h3>C. Klasifikasi Bautz–Morgan (Tipe I hingga III)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan kontras luminositas antara galaksi paling terang (BCG/cD) dan galaksi paling terang kedua/ketiga sebagai indikator evolusi dinamis gugus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis persamaan Jeans bola, menjelaskan peran parameter anisotropi orbit β(r), dan mengidentifikasi degenerasi antara M(<r) dan β(r).</p>
-  <h4>Poin bahasan</h4>
-  <p>Derivasi persamaan Jeans dari persamaan Boltzmann tanpa tumbukan; parameter anisotropi orbit β = 1 − σ_t^2 / (2 σ_r^2); kasus orbit isotropik (β=0), radial (β→1), dan tangensial (β→−∞); proyeksi Abel ke profil σ_los(R_proj).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>ν(r) kerapatan jumlah galaksi pelacak (m^-3), σ_r(r) dispersi kecepatan radial (m s^-1), σ_t(r) dispersi tangensial total (m s^-1), Φ(r) potensial gravitasi (m^2 s^-2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan Jeans bola: d(ν σ_r^2)/dr + (2 β / r) ν σ_r^2 = −ν dΦ/dr = −ν G M(<r) / r^2. Selesaikan untuk M(<r) = −(r σ_r^2 / G) [d ln ν / d ln r + d ln σ_r^2 / d ln r + 2 β].</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada r = 1,0 Mpc = 3,086 × 10^22 m, jika σ_r = 900 km s^-1, d ln ν/d ln r = −2,4, dan d ln σ_r^2/d ln r = −0,3, maka untuk β = 0 diperoleh M(<1 Mpc) = (3,086×10^22 × 8,1×10^11 / 6,6743×10^-11) × 2,7 ≈ 1,01 × 10^45 kg ≈ 5,08 × 10^14 M_☉; jika β = +0,5, faktor kurung naik menjadi 1,7 sehingga M turun ~37%. Latihan: hitung persen perubahan M(<1 Mpc) untuk β = −0,5.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas bentuk halo non-sferis atau triaxialitas penuh; profil kerapatan NFW sebagai model M(<r) diulas secara terpisah di Bab 6.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan data spektroskopi galaksi (Subbab 2B) dengan kalibrasi massa bebas-asumsi gas melalui lensa gravitasi (Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap dispersi garis pandang σ_los(R) dapat langsung disubstitusikan sebagai σ_r(r) tanpa deproyeksi Abel.</p>
-  <p><strong>Sumber:</strong> Binney, J. &amp; Tremaine, S. (2008). <em>Galactic Dynamics</em> (2nd ed.), Ch. 4.2, Princeton University Press; Mamon, G. A. &amp; Łokas, E. L. (2005). Dark Matter in Elliptical Galaxies. <em>MNRAS</em>, 363, 705–722.</p>
+  <h4>Tujuan</h4><p>Mengklasifikasikan gugus ke dalam tipe Bautz–Morgan I, I–II, II, II–III, atau III berdasarkan dominasi galaksi cD pusat.</p>
+  <h4>Poin bahasan</h4><p>Tipe I didominasi satu galaksi cD raksasa (contoh: A2199, A2029); Tipe II peralihan (Coma A1656); Tipe II–III (Perseus A0426); Tipe III tanpa galaksi dominan tunggal (Virgo, A2065); korelasi dengan usia dinamis dan riwayat merger.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih magnitudo kontras Δm_12 = m₂ − m₁ antara galaksi terterang pertama dan kedua; galaksi cD (central dominant) dengan selubung bintang difus luas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan empiris Sandage–Hardy: Δm_12 ≳ 1,0 mag lazim pada Tipe I, Δm_12 ~ 0,4–0,9 mag pada Tipe II, dan Δm_12 ≲ 0,3 mag pada Tipe III. Prosedur: identifikasi kandidat BCG, verifikasi redshift keanggotaan untuk menyingkirkan galaksi latar depan, lalu hitung Δm_12.</p>
+  <h4>Contoh &amp; latihan</h4><p>Abell 2029 bertipe Bautz–Morgan I karena memiliki galaksi cD IC 1101 yang jauh melampaui kecerahan galaksi tetangganya; sebaliknya Virgo dan A2065 bertipe III dengan banyak galaksi terang setara. Latihan: klasifikasikan gugus dengan m₁ = 14,1 dan m₂ = 15,3 (terverifikasi z_cl sama).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan secara rinci profil fotometrik Sérsic selubung galaksi cD (milik Buku 25). Sumber: Bautz &amp; Morgan (1970), ApJ 162, L149; ringkasan NED Level 5 (http://ned.ipac.caltech.edu/level5/March01/Bautz/Bautz.html).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan morfologi optik dengan status cool-core sinar-X di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengklasifikasikan gugus sebagai BM I hanya karena ada galaksi spiral terang latar depan yang kebetulan berproyeksi di tengah gugus.</p>
   </details>
-
   <details>
-  <summary><h3>D. Koreksi Suku Permukaan dan Batas Keabsahan Virialisasi</h3></summary>
-  <p><strong>Catatan:</strong> Mengevaluasi galat sistematis akibat akresi kontinu materi di sekitar batas R_200.</p>
+  <summary><h3>D. Klasifikasi Rood–Sastry (cD, B, L, C, F, I)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memetakan distribusi spasial dua dimensi sepuluh galaksi paling terang di inti gugus sebagai petunjuk geometri relaksasi dan sumbu filamen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menambahkan suku tekanan permukaan S_P = 3 P V pada teorema virial dan menghitung besarnya bias massa ketika gugus masih mengakresi filamen.</p>
-  <h4>Poin bahasan</h4>
-  <p>Suku permukaan 3 P_0 V = 4 π R^3 ρ_gal(R) σ_r^2(R) dalam teorema virial tensor; perbedaan antara massa teramati dalam bola berpotongan R_v dan massa virial sejati; kriteria relaksasi dinamis berbasis fraksi substruktur; estimasi *turnaround radius* R_ta ≈ 3,5 R_200.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>S_P suku koreksi permukaan (J); f_sub fraksi massa dalam subgugus; t_relax waktu relaksasi dua-benda atau pencampuran fase (*phase mixing*).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bentuk koreksi: 2⟨K⟩ + ⟨U⟩ = 3 P_0 V, sehingga M_vir,corr = M_vir,naif − (3 P_0 V R_G) / (G M_vir,naif) ≈ M_vir,naif [1 − C_S(R)], dengan faktor koreksi tipikal C_S ≈ 0,15–0,20 pada radius R_200.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bila estimasi virial naif pada R_200 memberi M_vir,naif = 1,00 × 10^15 M_☉ dan tekanan batas aliran masuk menyumbang C_S = 0,18, maka massa terkoreksi adalah M_vir,corr ≈ 8,2 × 10^14 M_☉. Latihan: evaluasi kapan C_S dapat diabaikan berdasarkan kemiringan profil kerapatan d ln ν/d ln r.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis tumbukan besar dua gugus yang melanggar kesetimbangan total tidak dituntaskan di sini melainkan di Bab 7E (studi Bullet Cluster).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan perbandingan terhadap bias tekanan non-termal pada kesetimbangan hidrostatik ICM di Bab 3E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan suku permukaan sehingga menaksir terlalu tinggi massa gugus yang sedang tumbuh cepat pada redshift z > 0,5.</p>
-  <p><strong>Sumber:</strong> The, L. S. &amp; White, S. D. M. (1986). The Mass of the Coma Cluster. <em>AJ</em>, 92, 1248–1253; Carlberg, R. G., Yee, H. K. C., &amp; Ellingson, E. (1997). The Average Mass and Light Profiles of Galaxy Clusters. <em>ApJ</em>, 478, 462–475.</p>
+  <h4>Tujuan</h4><p>Membedakan keenam kelas Rood–Sastry (cD, B, L, C, F, I) dan menafsirkan hubungannya dengan sumbu merger serta tingkat keteraturan gugus.</p>
+  <h4>Poin bahasan</h4><p>cD (satu dominan); B (binary, dua raksasa berpasangan seperti Coma); L (linear, jajaran memanjang mengikuti filamen); C (core, inti simetris kompak); F (flat, pipih); I (irregular, tidak teratur dan belum relaks).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio eliptisitas proyeksi ε = 1 − b/a dari 10 anggota terterang; separasi pasangan biner d_12 antara dua BCG.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur klasifikasi RS: plot posisi 10 galaksi terterang dalam lingkaran radius ~0,25 R_A, periksa dominasi satu galaksi (cD) atau pasangan (B), lalu ukur kesegarisan atau konsentrasi inti (L/F/C/I).</p>
+  <h4>Contoh &amp; latihan</h4><p>Abell 1656 (Coma) kerap dikelompokkan sebagai tipe B karena didominasi pasangan eliptis raksasa NGC 4874 dan NGC 4889, menandakan jejak merger dua subgugus besar. Latihan: tentukan kelas RS yang paling mungkin bagi gugus muda dengan 10 galaksi terang tersebar acak tanpa puncak sentral.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada distribusi proyeksi 2D sepuluh galaksi terterang; tidak menggantikan analisis substruktur 3D berbasis uji Dressler–Shectman. Sumber: Rood &amp; Sastry (1971), PASP 83, 313; perbandingan sifat gugus Keel (https://pages.astronomy.ua.edu/keel/galaxies/clusters.html).</p>
+  <h4>Keterkaitan</h4><p>Menjadi petunjuk visual awal merger di Bab 10 dan orientasi filamen di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa semua gugus bertipe L selalu berbentuk seperti cerutu 3D alih-alih kemungkinan lembar yang terlihat dari samping.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik Caustic untuk Mengukur Massa di Luar Radius Virial</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan kecepatan lepas galaksi untuk menelusuri profil massa hingga 3–5 Mpc tanpa asumsi kesetimbangan virial.</p>
+  <summary><h3>E. Katalog Sinar-X (ROSAT, XMM, eROSITA) dan Efek Bias Seleksi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa survei sinar-X jauh lebih kebal terhadap proyeksi optik latar belakang namun sangat sensitif terhadap puncak kecerahan inti.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan hubungan antara amplitudo *caustic* A(R) pada ruang fase proyeksi dan profil potensial gravitasi Φ(R) di pinggiran gugus.</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi permukaan *caustic* (*trumpet shape*) dalam diagram (R_proj, v_los); sifat invarian terhadap asumsi virialisasi; faktor pengisian F_β; perbandingan profil massa *caustic* dengan lensa gravitasi lemah pada skala R > R_200.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>A(R) setengah-lebar amplitudo *caustic* kecepatan pada radius proyeksi R (m s^-1); v_esc(r) = √(−2Φ(r)) kecepatan lepas lokal; F_β faktor anisotropi kecepatan (tipikal 0,5–0,7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan estimator massa Diaferio–Geller: M(<R) = (F_β / G) ∫_0^R A^2(r) dr. Pastikan A(r) dalam m s^-1, r dalam m, dan hasil akhir dalam kg sebelum dibagi M_☉.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Misal amplitudo konstan rata-rata A = 1,4 × 10^6 m s^-1 sepanjang ΔR = 1,0 Mpc = 3,086 × 10^22 m dengan F_β = 0,65: kontribusi kulit tersebut ΔM ≈ (0,65 / 6,6743×10^-11) × (1,96×10^12) × (3,086×10^22) ≈ 5,89 × 10^44 kg ≈ 2,96 × 10^14 M_☉. Latihan: bandingkan galat statistik metode caustic ketika N_gal turun dari 300 menjadi 50.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas simulasi N-benda untuk kalibrasi nilai F_β; detail tersebut diteruskan ke Bab 16.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjembatani pengukuran massa dinamis gugus dalam Bab 2 ke wilayah transisi filamen dan supergugus di Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menarik batas *caustic* secara manual pada sampel yang terlalu jarang sehingga amplitudo A(R) terlalu sensitif terhadap satu dua galaksi lapangan.</p>
-  <p><strong>Sumber:</strong> Diaferio, A. &amp; Geller, M. J. (1997). Infall Regions of Galaxy Clusters. <em>ApJ</em>, 481, 633–643; Diaferio, A. (1999). Mass Estimation in the Outer Regions of Galaxy Clusters. <em>MNRAS</em>, 309, 610–622.</p>
+  <h4>Tujuan</h4><p>Menjelaskan keunggulan katalog sinar-X (seperti MCXC, eRASS) dibanding optik serta mengidentifikasi bias seleksi cool-core dan bias Malmquist.</p>
+  <h4>Poin bahasan</h4><p>Emisi S_X ∝ n_e² meminimalkan kontaminasi proyeksi; bias Malmquist favoring gugus berluminositas tinggi pada z tinggi; bias cool-core yang menaikkan deteksi gugus berinti dingin padat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas fluks deteksi F_X,lim; luminositas sinar-X L_X = 4π D_L² F_X; volume survei maksimum V_max(L_X) untuk koreksi kelengkapan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>D_L,max = √(L_X / (4π F_X,lim)). Prosedur koreksi fungsi luminositas: bobotkan setiap gugus terdeteksi dengan 1 / V_max(L_X) agar estimasi kerapatan ruang Φ(L_X) tidak bias.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika dua gugus memiliki massa total sama namun gugus cool-core memiliki luminositas L_X dua kali lipat lebih tinggi, maka jarak deteksi maksimumnya naik faktor √2 ≈ 1,41 dan volume deteksinya naik faktor (√2)³ ≈ 2,83 kali. Latihan: hitung kenaikan volume deteksi V_max bila L_X naik 4 kali lipat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas spesifikasi kalibrasi optik cermin Wolter-I pada teleskop sinar-X. Sumber: Piffaretti et al. (2011), A&amp;A 534, A109 (MCXC); Bulbul et al. (2024), A&amp;A 685, A106 (eRASS1); Sarazin (1988) (https://ned.ipac.caltech.edu/level5/March02/Sarazin/book.pdf).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dasar sampel gugus tak-bias untuk analisis fungsi massa halo di Bab 17–18.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan fraksi gugus cool-core dari katalog terbatas-fluks sinar-X langsung dengan katalog berbasis massa tanpa koreksi bias V_max.</p>
+  </details>
+  <details>
+  <summary><h3>F. Katalog SZ Modern (Planck, SPT, ACT) dan Seleksi Berbasis Massa</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan mengapa survei gelombang milimeter mampu membangun katalog gugus ber-redshift tinggi yang mendekati batas seleksi massa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan fungsi seleksi katalog SZ terhadap optik dan sinar-X, terutama pada z &gt; 0,5.</p>
+  <h4>Poin bahasan</h4><p>Kemandirian peredupan permukaan pada parameter Compton-y terintegrasi Y_SZ; hubungan ketat Y_SZ–M₅₀₀; melengkapi survei sinar-X dan optik untuk menemukan gugus sangat masif di z = 0,8–1,5.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter Compton-y terintegrasi Y_500 = ∫₀^R₅₀₀ y dΩ; Y_SZ D_A² sebanding dengan energi termal total gas intragugus ∫ P_e dV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>D_A² Y_500 ∝ M_gas T_e ∝ M_tot^(5/3) E(z)^(2/3). Prosedur seleksi silang: cocokkan kandidat puncak negatif &lt; 217 GHz dengan citra optik/NIR untuk konfirmasi redshift fotometrik atau spektroskopik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada z = 1,0, gugus masif SPT-CL atau ACT dapat terdeteksi tajam melalui sinyal SZ ~150 GHz meskipun kecerahan permukaan sinar-X sudah meredup 16 kali lipat. Latihan: jelaskan secara fisik mengapa dispersi internal Y_500–M₅₀₀ lebih kecil dibanding L_X–M₅₀₀.</p>
+  <h4>Batas Cakupan</h4><p>Fisika hamburan Compton balik efek tSZ dan kSZ dibahas lengkap di Bab 7; subbab ini fokus pada fungsi seleksi katalog. Sumber: Planck Collaboration XXVII (2016), A&amp;A 594, A27; Bleem et al. (2015), ApJS 216, 27; Tanimura et al. (https://www.researchgate.net/publication/396748096_The_thermal_and_kinematic_Sunyaev-Zeldovich_effect_in_galaxy_clusters_and_filaments_using_multifrequency_temperature_maps_of_the_cosmic_microwave_background_Abell_399--Abell_401_cluster_pair_case_stud).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2 dengan Bab 7 (efek SZ) dan Bab 18 (kendala σ₈–Ω_m).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap katalog SZ bebas sama sekali dari kontaminasi sumber titik radio/inframerah-jauh di dalam balok teleskop.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Medium Intragugus (ICM) dan Emisi Sinar-X Termal</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membedah fisika plasma panas bertemperatur 10^7–10^8 K yang memenuhi sumur potensial gugus, mulai dari mekanisme radiasi bremsstrahlung termal hingga penentuan massa gas dan massa total hidrostatik.</p>
-
-  <details>
-  <summary><h3>A. Pemanasan Virial dan Termodinamika Plasma ICM</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa gas pengisi gugus bersuhu jutaan hingga puluhan juta kelvin dan terionisasi penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung suhu virial T_vir plasma ICM dari dispersi kecepatan gugus σ_v dan berat molekul rata-rata μ.</p>
-  <h4>Poin bahasan</h4>
-  <p>Konversi energi potensial gravitasi ke energi termal melalui guncangan akresi; kesetimbangan ionisasi tumbukan pada T ≈ 1–12 keV; berat molekul rata-rata μ ≈ 0,59–0,61 untuk plasma kaya hidrogen–helium terionisasi penuh; perbandingan jalur bebas rata-rata Coulomb λ_mfp terhadap R_200.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>k_B = 1,380649 × 10^-23 J K^-1, m_p = 1,67262 × 10^-27 kg, μ berat molekul rata-rata tak berdimensi, n_e dan n_p kerapatan bilangan elektron dan proton (m^-3), 1 keV / k_B = 1,16045 × 10^7 K.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Samakan energi termal per partikel (3/2) k_B T_vir dengan energi kinetik rata-rata (3/2) μ m_p σ_v^2 sehingga k_B T_vir ≈ μ m_p σ_v^2. Evaluasi pula parameter rasio energi β_spec = (μ m_p σ_v^2) / (k_B T_X).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk Gugus Coma (σ_v = 1,00 × 10^6 m s^-1, μ = 0,60): k_B T_vir = 0,60 × 1,6726×10^-27 × 10^12 = 1,004 × 10^-15 J ≈ 6,27 keV (≈7,3 × 10^7 K), dekat dengan suhu sinar-X teramati ~8 keV. Latihan: hitung k_B T_vir dalam keV bagi kelompok dengan σ_v = 350 km s^-1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas plasma multitemperatur di zona inti pendingin maupun ketidakseimbangan elektron–ion pasca-kejut merger (Bab 7).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memanfaatkan σ_v dari Bab 2 dan menetapkan kerangka suhu ICM yang diperlukan untuk menghitung bremsstrahlung di Subbab 3B dan efek SZ di Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan μ = 1 (gas hidrogen atomik netral) alih-alih μ ≈ 0,60 (plasma terionisasi penuh), sehingga menaksir suhu virial terlalu tinggi sekitar 67%.</p>
-  <p><strong>Sumber:</strong> Sarazin, C. L. (1988). <em>X-Ray Emission from Clusters of Galaxies</em>. Cambridge University Press; Böhringer, H. &amp; Werner, N. (2010). X-Ray Spectroscopy of Galaxy Clusters. <em>A&amp;ARv</em>, 18, 127–196.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme Emisi Bremsstrahlung Termal dan Fungsi Pendinginan</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung daya radiasi kontinu bebas–bebas dari tumbukan elektron–ion pada pita sinar-X.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung emisivitas bremsstrahlung volumetrik ε_ff dan waktu pendinginan radiatif t_cool plasma ICM dari data n_e dan T.</p>
-  <h4>Poin bahasan</h4>
-  <p>Ketergantungan ε_ff ∝ n_e n_i Z^2 T^(1/2) dan pemotongan eksponensial exp(−hν/k_B T); faktor Gaunt g_ff(T, ν); dominasi pendinginan garis ion logam (O, Fe, Si) di bawah 2 keV dibanding bremsstrahlung kontinu di atas 3 keV.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>ε_ff emisivitas bolometrik (W m^-3); Λ(T, Z) fungsi pendinginan (W m^3); n_e kerapatan elektron (m^-3); n_H kerapatan hidrogen (m^-3); n_tot ≈ 1,92 n_e untuk plasma kosmik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus emisivitas bolometrik SI: ε_ff ≈ 1,42 × 10^-40 Z^2 g_ff n_e n_i √T (W m^-3) dengan T dalam K dan n dalam m^-3. Waktu pendinginan isobarik t_cool = (5/2) n_tot k_B T / (n_e n_H Λ(T)).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada T = 8,0 × 10^7 K (~6,9 keV), g_ff ≈ 1,2, Z^2 n_i ≈ 1,18 n_e, dan n_e = 3,0 × 10^3 m^-3 (3×10^-3 cm^-3): ε_ff ≈ 1,42×10^-40 × 1,2 × 1,18 × (3,0×10^3)^2 × 8944 ≈ 1,62 × 10^-29 W m^-3. Latihan: hitung t_cool bila kerapatan inti naik sepuluh kali lipat menjadi n_e = 3,0 × 10^4 m^-3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Derivasi mekanika kuantum penuh faktor Gaunt tidak diulang; fokus berada pada aplikasi astrofisika plasma gugus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menentukan profil kecerahan permukaan sinar-X (Subbab 3C) dan menjadi pemicu krisis inti pendingin (Bab 7A).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa ketergantungan pada kuadrat kerapatan (n_e^2) membuat wilayah inti mendominasi fluks sinar-X teramati meskipun hanya memuat fraksi kecil volume gugus.</p>
-  <p><strong>Sumber:</strong> Rybicki, G. B. &amp; Lightman, A. P. (1979). <em>Radiative Processes in Astrophysics</em>, Ch. 5, Wiley; Sarazin, C. L. (1988). <em>X-Ray Emission from Clusters of Galaxies</em>, Cambridge University Press.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Model Isotermal Beta dan Profil Kecerahan Permukaan</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan profil kerapatan gas 3D dari proyeksi kecerahan permukaan sinar-X 2D.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mencocokkan profil kecerahan permukaan S_X(R) menggunakan model β Cavalieri–Fusco-Femiano dan mengekstraksi parameter inti r_c, n_0, serta β.</p>
-  <h4>Poin bahasan</h4>
-  <p>Asumsi kesetimbangan hidrostatik isotermal gas dan profil King galaksi; integrasi proyeksi Abel sepanjang garis pandang; nilai tipikal β ≈ 0,6–0,7; keterbatasan model β tunggal di inti dingin dan pinggiran luar (r > R_500).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>S_X(R) kecerahan permukaan (W m^-2 sr^-1); n_e(r) kerapatan bilangan elektron (m^-3); r_c jari-jari inti (m atau kpc); β rasio energi kinetik spesifik galaksi terhadap energi termal gas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Profil kerapatan gas: n_e(r) = n_0 [1 + (r/r_c)^2]^(−3β/2). Integrasi garis pandang menghasilkan kecerahan permukaan analitik S_X(R) = S_0 [1 + (R/r_c)^2]^(−3β + 1/2).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk gugus dengan β = 2/3 dan r_c = 250 kpc, eksponen kecerahan permukaan menjadi −3(2/3) + 1/2 = −1,5; maka pada R = 2 r_c = 500 kpc, S_X turun menjadi S_0 × 5^(−1,5) ≈ 0,089 S_0. Latihan: tentukan rasio S_X(3 r_c)/S_0 untuk β = 0,75.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Model ganda-β (Vikhlinin et al. 2006) hanya diperkenalkan secara ringkas untuk mengatasi kelebihan emisi di inti pendingin (Bab 7).</p>
-  <h4>Keterkaitan</h4>
-  <p>Profil n_e(r) hasil pencocokan di sini langsung dimasukkan ke persamaan kesetimbangan hidrostatik Subbab 3E dan integral Compton-y Bab 4A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan eksponen profil kecerahan 2D (−3β + 1/2) dengan eksponen profil kerapatan 3D (−3β/2), sehingga salah menurunkan massa gas.</p>
-  <p><strong>Sumber:</strong> Cavaliere, A. &amp; Fusco-Femiano, R. (1976). X-Rays from Hot Plasma in Clusters of Galaxies. <em>A&amp;A</em>, 49, 137–144; Vikhlinin, A., et al. (2006). Chandra Sample of Nearby Relaxed Galaxy Clusters. <em>ApJ</em>, 640, 691–709.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Spektroskopi Sinar-X: Suhu, Metalisitas Besi, dan Pengayaan ICM</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan garis emisi ion berat pada spektrum CCD/kalorimeter sinar-X untuk melacak sejarah kimia gugus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menafsirkan kompleks garis Fe-Kα (~6,7 keV kerangka rehat) dan kelimpahan relatif elemen α/Fe guna menyimpulkan kontribusi supernova tipe Ia dan tipe II.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bentuk kontinu teredam vs kompleks garis Fe XXV (6,7 keV) dan Fe XXVI (6,97 keV); pengukuran metalisitas seragam Z ≈ 0,3 Z_☉ di pinggiran gugus; gradien metalisitas puncak di sekitar BCG; implikasi pengayaan dini sebelum gugus terbentuk.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Z_Fe kelimpahan besi relatif terhadap standar matahari (Z_☉); EW lebar ekivalen garis emisi (eV atau keV); resolusi spektral E / ΔE.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dari pergeseran energi pusat garis teramati E_obs, ukur redshift sinar-X z_X = (E_rest / E_obs) − 1. Kelimpahan besi ditentukan dari nisbah intensitas terintegrasi garis Fe-Kα terhadap kontinu termal pada suhu T hasil kecocokan model APEC.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika kompleks Fe-Kα (E_rest = 6,70 keV) teramati pada E_obs = 5,15 keV, maka z_X = (6,70 / 5,15) − 1 ≈ 0,301. Latihan: hitung E_obs untuk garis Fe XXVI (6,97 keV) pada gugus yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulang fisika nukleosintesis bintang dan sisa supernova secara rinci (diserahkan ke Buku 29).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberikan nilai Z yang dibutuhkan fungsi pendinginan Λ(T, Z) di Subbab 3B dan bukti historis *ram-pressure stripping* di Bab 8B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh besi di ICM berasal dari supernova tipe Ia terbaru di BCG, padahal metalisitas ~0,3 Z_☉ di radius besar menuntut pengayaan dini pada z > 2.</p>
-  <p><strong>Sumber:</strong> Böhringer, H. &amp; Werner, N. (2010). X-Ray Spectroscopy of Galaxy Clusters. <em>A&amp;ARv</em>, 18, 127–196; Werner, N., et al. (2013). A Uniform Metal Distribution in the Intergalactic Medium of the Perseus Cluster. <em>Nature</em>, 502, 656–658.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Kesetimbangan Hidrostatik dan Bias Massa Hidrostatik</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan massa total M_HE(<r) dari profil suhu dan kerapatan gas serta membedah sumber bias tekanan non-termal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung massa total hidrostatik dari d ln n_g/d ln r dan d ln T/d ln r, lalu mendefinisikan parameter bias massa hidrostatik (1 − b).</p>
-  <h4>Poin bahasan</h4>
-  <p>Persamaan Euler kesetimbangan hidrostatik bola dP_th/dr = −ρ_g G M(<r)/r^2; kontribusi tekanan non-termal (turbulensi, medan magnet, sinar kosmik) sebesar 10–25%; kalibrasi silang (1 − b) terhadap lensa gravitasi lemah; dampak bias b terhadap ketegangan S_8 kosmologis.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>P_th = n_tot k_B T tekanan termal (Pa); ρ_g = μ m_p n_tot kerapatan massa gas (kg m^-3); M_HE(<r) massa hidrostatik (kg atau M_☉); bias b ≡ 1 − M_HE / M_true.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan massa hidrostatik: M_HE(<r) = −(k_B T(r) r) / (G μ m_p) × [d ln ρ_g / d ln r + d ln T / d ln r]. Jika profil gas isotermal dan mengikuti model β, d ln ρ_g/d ln r = −3β (r/r_c)^2 / [1 + (r/r_c)^2].</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada r = 1,0 Mpc = 3,086 × 10^22 m, k_B T = 6,0 keV = 9,613 × 10^-16 J, μ = 0,60, d ln ρ_g/d ln r = −2,0, dan d ln T/d ln r = −0,3: M_HE = (9,613×10^-16 × 3,086×10^22 × 2,3) / (6,6743×10^-11 × 0,60 × 1,6726×10^-27) ≈ 1,02 × 10^45 kg ≈ 5,13 × 10^14 M_☉. Latihan: jika turbulensi menyumbang 20% tekanan total (b = 0,20), hitung M_true.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Detail kalibrasi b melalui rekonstruksi peta konvergensi lensa lemah dibahas penuh di Bab 5E, sedangkan implikasi S_8 diselesaikan di Bab 17C.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan kuantitatif utama antara observasi sinar-X (Bab 3), efek SZ (Bab 4), dan lensa gravitasi (Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan persamaan hidrostatik secara membabi buta pada gugus yang sedang bertumbukan hebat seperti Bullet Cluster sehingga mengabaikan komponen tekanan ram dan percepatan fluida.</p>
-  <p><strong>Sumber:</strong> Vikhlinin, A., et al. (2006). <em>ApJ</em>, 640, 691–709; Kravtsov, A. V. &amp; Borgani, S. (2012). <em>ARAA</em>, 50, 353–409.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 4: Efek Sunyaev–Zel'dovich Termal dan Kinetik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas hamburan Compton balik foton radiasi latar belakang gelombang mikro kosmik (CMB) oleh elektron panas dan elektron bergerak cepat di dalam ICM, beserta sifat bebas-redshift yang menjadikannya pemburu gugus ber-redshift tinggi.</p>
-
-  <details>
-  <summary><h3>A. Mekanika Hamburan Compton Balik dan Parameter Compton-y</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan besarnya distorsi energi foton CMB saat melintasi plasma panas gugus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung parameter Compton-y dari integral garis pandang tekanan elektron P_e dan menentukan kedalaman optik Thomson τ_e gugus.</p>
-  <h4>Poin bahasan</h4>
-  <p>Mekanisme transfer energi rata-rata Δν/ν ≈ 4 k_B T_e / (m_e c^2) dalam batas non-relativistik; sifat linier terhadap kerapatan elektron (berbeda dari n_e^2 sinar-X); integrasi sepanjang garis pandang dl; nilai tipikal y ≈ 10^-4 pada gugus kaya.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>σ_T = 6,65246 × 10^-29 m^2 penampang Thomson, m_e c^2 = 510,999 keV = 8,1871 × 10^-14 J, P_e = n_e k_B T_e tekanan elektron (Pa), y parameter Compton tak berdimensi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Definisi y = ∫ (k_B T_e / (m_e c^2)) n_e σ_T dl = (σ_T / (m_e c^2)) ∫ P_e dl. Untuk estimasi cepat bola homogen berdiameter L: y ≈ (k_B T_e / (m_e c^2)) τ_e, dengan τ_e = σ_T n_e L.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk inti gugus berdiameter L = 1,0 Mpc = 3,086 × 10^22 m, n_e = 2,0 × 10^3 m^-3, dan k_B T_e = 8,0 keV: τ_e = 6,652×10^-29 × 2,0×10^3 × 3,086×10^22 ≈ 4,11 × 10^-3; maka y ≈ (8,0 / 511,0) × 4,11×10^-3 ≈ 6,43 × 10^-5. Latihan: hitung ulang y jika suhu plasma turun ke 2,5 keV pada kerapatan yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Koreksi relativistik orde tinggi (rSZ) hanya diuraikan pada Subbab 4C.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggunakan profil n_e(r) dan T_e(r) dari Bab 3 untuk memprediksi sinyal milimeter yang diamati Planck/SPT/ACT.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira amplitudo y bergantung pada kuadrat kerapatan elektron seperti fluks sinar-X, padahal ketergantungannya linear terhadap tekanan elektron terintegrasi.</p>
-  <p><strong>Sumber:</strong> Sunyaev, R. A. &amp; Zel'dovich, Ya. B. (1972). The Observations of Relic Radiation as a Test of the Nature of X-Ray Radiation from the Clusters of Galaxies. <em>Comments Astrophys. Space Phys.</em>, 4, 173–178; Birkinshaw, M. (1999). <em>Physics Reports</em>, 310, 97–195.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Tanda Spektral tSZ dan Titik Nul 217 GHz</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung pergeseran suhu kecerahan CMB ΔT/T_CMB sebagai fungsi frekuensi observasi ν.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi fungsi spektral f(x) pada pita frekuensi 90, 150, 217, dan 353 GHz serta menjelaskan sifat invariansi redshift kecerahan permukaan tSZ.</p>
-  <h4>Poin bahasan</h4>
-  <p>Frekuensi tak berdimensi x = hν / (k_B T_CMB); bentuk penurunan intensitas di bawah 217 GHz dan peningkatan di atas 217 GHz; bukti bahwa rasio ΔT/T_CMB tidak mengalami peredupan kosmologis (1+z)^-4; strategi deteksi multi-frekuensi pemisahan latar depan debu/radio.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>T_CMB = 2,7255 K, h = 6,62607 × 10^-34 J s, x = ν / (56,79 GHz), f(x) = x coth(x/2) − 4 (dalam batas Rayleigh–Jeans x ≪ 1, f(x) → −2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan ΔT_tSZ / T_CMB = y [x (e^x + 1)/(e^x − 1) − 4]. Tentukan frekuensi nul dengan menyelesaikan x coth(x/2) = 4 secara numerik (solusi x_0 ≈ 3,830 → ν_0 ≈ 217,5 GHz).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada ν = 150 GHz (x = 150 / 56,79 = 2,641), x coth(1,321) − 4 ≈ 2,641 × 1,153 − 4 ≈ −0,955. Bila y = 1,0 × 10^-4, maka ΔT_tSZ ≈ −260 μK (sinyal dingin). Latihan: hitung ΔT_tSZ pada ν = 353 GHz untuk nilai y yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menguraikan algoritma *Internal Linear Combination* (ILC) pemisahan komponen CMB secara penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan bagaimana survei milimeter pada Bab 9C memanfaatkan pasangan pita 150 GHz (negatif) dan 220 GHz (nul) untuk membedakan gugus dari sumber titik radio.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap titik nul tepat pada 217 GHz untuk semua gugus; pada gugus sangat panas (k_B T_e > 10 keV), koreksi relativistik menggeser titik nul ke atas 225 GHz.</p>
-  <p><strong>Sumber:</strong> Carlstrom, J. E., Holder, G. P., &amp; Reese, E. D. (2002). Cosmology with the Sunyaev-Zel'dovich Effect. <em>ARAA</em>, 40, 643–680; Planck Collaboration (2016). <em>A&amp;A</em>, 594, A27.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Efek SZ Kinetik (kSZ) dan Pengukuran Kecepatan Radial Gugus</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan pergeseran Doppler kolektif elektron untuk menelusuri gerakan pekuliar gugus dan gas terionisasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung amplitudo suhu kSZ dari kedalaman optik τ_e dan kecepatan radial v_r serta memisahkan sinyalnya dari tSZ di sekitar 217 GHz.</p>
-  <h4>Poin bahasan</h4>
-  <p>Mekanisme hamburan Doppler akibat gerak curah plasma gugus terhadap kerangka CMB; spektrum identik dengan fluktuasi CMB primer; rasio amplitudo kSZ/tSZ; penggunaan kSZ dalam deteksi gas filamen WHIM dan aliran gelap (*bulk flow*).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>v_r kecepatan radial gugus relatif terhadap kerangka rehat CMB (positif menjauh, m s^-1); τ_e kedalaman optik Thomson.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Formula dasar: ΔT_kSZ / T_CMB = −τ_e (v_r / c). Tanda negatif berarti gugus yang bergerak menjauh (v_r > 0) tampak lebih dingin daripada latar CMB.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk gugus dengan τ_e = 5,0 × 10^-3 dan kecepatan pekuliar menjauh v_r = +600 km s^-1 = 6,0 × 10^5 m s^-1: ΔT_kSZ / T_CMB = −5,0×10^-3 × (6,0×10^5 / 2,998×10^8) ≈ −1,00 × 10^-5, yakni ΔT_kSZ ≈ −27,3 μK. Latihan: bandingkan besar |ΔT_kSZ| dengan |ΔT_tSZ| pada 150 GHz bila k_B T_e = 7 keV.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Efek kSZ dari era reionisasi dini berada di luar cakupan buku 30.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan sinyal milimeter gugus ke studi kecepatan pekuliar dan aliran kosmik skala besar pada Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira sinyal kSZ dapat diukur dari satu gugus pada satu frekuensi tunggal; gangguan CMB primer pada skala derajat sama menuntut penumpukan statistik (*stacking*) atau pengukuran di 217 GHz.</p>
-  <p><strong>Sumber:</strong> Sunyaev, R. A. &amp; Zel'dovich, Ya. B. (1980). The Velocity of Clusters of Galaxies Relative to the Microwave Background. <em>MNRAS</em>, 190, 413–420; Hand, N., et al. (2012). Evidence of Galaxy Cluster Motions with the Kinematic Sunyaev-Zel'dovich Effect. <em>PRL</em>, 109, 041101.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Fluks Terintegrasi Y_SZ dan Hubungan Skala Massa (Y_SZ–M)</h3></summary>
-  <p><strong>Catatan:</strong> Menjadikan integral Compton-y sebagai proksi massa ber-sebaran (*scatter*) rendah untuk kosmologi gugus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan hubungan skala diri sendiri (*self-similar*) Y_SZ ∝ E(z)^(2/3) M_500^(5/3) dan mengevaluasi konversi antara Y_500 sudut (arcmin^2) dan intrinsik (Mpc^2).</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi Y_SZ = ∫ y dΩ; hubungan intrinsik Y_SZ D_A^2 = (σ_T / m_e c^2) ∫ P_e dV; eksponen *self-similar* 5/3; penyimpangan akibat umpan balik non-gravitasi pada kelompok kecil; sebaran log-normal σ_lnY ≈ 0,10–0,15.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>E(z) = H(z) / H_0 faktor evolusi Hubble; D_A(z) jarak diameter sudut (m atau Mpc); Y_500 integral Compton di dalam bola R_500.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dari virial T_e ∝ M^(2/3) E(z)^(2/3) dan M_gas = f_gas M, peroleh Y_int = Y_500 D_A^2 ∝ f_gas M_500^(5/3) E(z)^(2/3). Ubah satuan sudut sr ke arcmin^2 dengan mengalikan (180 × 60 / π)^2 ≈ 1,1818 × 10^7.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah gugus memiliki M_500 = 5,0 × 10^14 M_☉ pada z = 0,2 dengan Y_int = 4,5 × 10^-5 Mpc^2 dan D_A = 680 Mpc, maka Y_500 = 4,5×10^-5 / 680^2 ≈ 9,73 × 10^-11 sr ≈ 1,15 × 10^-3 arcmin^2. Latihan: prediksi kenaikan Y_int bila M_500 naik menjadi 1,0 × 10^15 M_☉ pada z yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas fitting Bayesian bersama fungsi seleksi survei (diserahkan ke Bab 9C dan 17B).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori SZ (Bab 4A–B) dengan kalibrasi massa mutlak melalui lensa gravitasi lemah (Bab 5E).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan faktor evolusi E(z)^(2/3) saat membandingkan relasi Y_SZ–M antara sampel lokal (z ≈ 0,1) dan sampel jauh (z ≈ 1,0).</p>
-  <p><strong>Sumber:</strong> Planck Collaboration (2016). Planck 2015 Results. XXIV. Cosmology from Sunyaev-Zeldovich Cluster Counts. <em>A&amp;A</em>, 594, A24; Arnaud, M., et al. (2010). The Universal Galaxy Cluster Pressure Profile. <em>A&amp;A</em>, 517, A92.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Katalog Planck PSZ2, SPT, dan ACT serta Sinergi Sinar-X</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis kombinasi observasi SZ dan sinar-X untuk menguji profil entropi dan jarak diameter sudut kosmik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung jarak diameter sudut D_A(z) secara independen dari tangga jarak optik menggunakan rasio S_X / (ΔT_tSZ)^2.</p>
-  <h4>Poin bahasan</h4>
-  <p>Perbandingan resolusi sudut Planck (~5–10′) versus SPT/ACT (~1′); katalog PSZ2 (1653 kandidat); metode penentuan D_A berbasis kombinasi efek SZ dan sinar-X; peran parameter Y_X = M_gas × k_B T_X sebagai kembaran sinar-X dari Y_SZ.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Y_X = M_gas T_X (M_☉ keV); Λ_ee konstanta pendinginan bremsstrahlung pita sinar-X (W m^3); S_X0 kecerahan permukaan pusat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Eliminasi kerapatan pusat n_e0 dari S_X0 ∝ n_e0^2 Λ_ee r_c dan ΔT_0 ∝ n_e0 T_e r_c; dengan r_c = θ_c D_A diperoleh D_A ∝ (ΔT_0)^2 Λ_ee / (S_X0 T_e^2 θ_c) dalam asumsi simetri bola.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apabila ΔT_0 memiliki galat kalibrasi 5% dan T_e galat 4%, perambatan galat kuadratik pada D_A menghasilkan σ(D_A)/D_A ≈ √[(2×5%)^2 + (2×4%)^2] ≈ 12,8% per gugus tunggal (turun seiring 1/√N untuk sampel N gugus). Latihan: hitung galat D_A untuk sampel 25 gugus tanpa galat sistematis bersama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas secara mendalam tegangan konstanta Hubble H_0 lokal vs CMB.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempersiapkan perbandingan langsung katalog Planck PSZ2 dengan eROSITA eRASS1 pada Bab 9 dan Bab 18D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan asumsi geometri bola: gugus memanjang sepanjang garis pandang menghasilkan nilai D_A yang terbias lebih besar dari sebenarnya.</p>
-  <p><strong>Sumber:</strong> Planck Collaboration (2016). Planck 2015 Results. XXVII. The Second Planck Catalogue of Sunyaev-Zeldovich Sources. <em>A&amp;A</em>, 594, A27; Bonamente, M., et al. (2006). Determination of the Cosmic Distance Scale from SZ Effect and Chandra X-Ray Data. <em>ApJ</em>, 647, 25–54.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 5: Lensa Gravitasi Skala Gugus dan Kalibrasi Massa</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyajikan lensa gravitasi kuat dan lemah sebagai satu-satunya timbangan massa gugus yang bebas dari asumsi kesetimbangan hidrostatik maupun virialisasi, serta menurunkan kerangka kalibrasi bias massa (1 − b).</p>
-
-  <details>
-  <summary><h3>A. Persamaan Lensa, Defleksi Cahaya, dan Kerapatan Permukaan Kritis</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan pembelokan cahaya oleh potensial gravitasi gugus dalam pendekatan lensa tipis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung sudut defleksi Einstein α̂, kerapatan permukaan kritis Σ_cr, dan parameter konvergensi κ untuk gugus galaksi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pendekatan lensa tipis dalam medan lemah (Φ/c^2 ≪ 1); sudut defleksi massa titik α̂ = 4GM/(c^2 ξ); definisi jarak diameter sudut D_d, D_s, dan D_ds; konvergensi κ = Σ / Σ_cr sebagai pembeda rezim kuat dan lemah.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Σ(θ) kerapatan massa permukaan proyeksi (kg m^-2); Σ_cr = c^2 D_s / (4 π G D_d D_ds) (kg m^-2); β posisi sudut sumber sejati; θ posisi sudut citra.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan lensa: β = θ − α(θ), dengan sudut defleksi tereduksi α(θ) = (D_ds / D_s) α̂(θ). Rezim lensa kuat terjadi ketika κ ≳ 1 di pusat gugus.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk lensa pada z_d = 0,30 (D_d = 920 Mpc), sumber z_s = 1,50 (D_s = 1750 Mpc, D_ds = 1150 Mpc): Σ_cr = (2,998×10^8)^2 × (1750×3,086×10^22) / [4π × 6,6743×10^-11 × (920×3,086×10^22) × (1150×3,086×10^22)] ≈ 2,67 kg m^-2 (≈ 1,28 × 10^15 M_☉ Mpc^-2). Latihan: hitung Σ_cr jika z_s naik ke 3,0.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Derivasi geodetik null penuh dari metrik Schwarzschild dan Kerr diserahkan ke Buku 48 (Relativitas Umum).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar fisis bagi pembentukan busur raksasa (Subbab 5B) dan distorsi bentuk elips lensa lemah (Subbab 5C).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengurangkan jarak D_ds = D_s − D_d secara langsung pada alam semesta mengembang; perhitungan wajib memakai jarak diameter sudut kosmologis yang benar.</p>
-  <p><strong>Sumber:</strong> Bartelmann, M. &amp; Schneider, P. (2001). Weak Gravitational Lensing. <em>Physics Reports</em>, 340, 291–472; Kneib, J.-P. &amp; Natarajan, P. (2011). Cluster Lenses. <em>A&amp;ARv</em>, 19, 47.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Lensa Gravitasi Kuat: Jari-Jari Einstein dan Busur Raksasa</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan citra ganda dan busur tangensial terdistorsi ekstrem untuk memetakan inti terdalam gugus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung jari-jari Einstein θ_E bagi model bola isotermal singular (SIS) dan menaksir massa terlingkup M(<R_E) langsung dari radius busur raksasa.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kurva kritis di bidang lensa dan kaustik di bidang sumber; busur raksasa tangensial dan radial; model SIS (ρ ∝ r^-2) vs NFW; peran spektroskopi redshift citra ganda dalam memecahkan degenerasi skala massa; studi contoh Abell 1689 dan MACS J0416.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>θ_E jari-jari Einstein (rad atau arcsec); R_E = D_d θ_E radius Einstein fisik (m atau kpc); M(<R_E) = π R_E^2 Σ_cr massa di dalam silinder proyeksi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk lensa sferis dengan massa terlingkup M(<R_E): θ_E = √[4 G M(<R_E) D_ds / (c^2 D_d D_s)]. Untuk model SIS dengan dispersi kecepatan σ_v: θ_E = 4π (σ_v / c)^2 (D_ds / D_s).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk gugus dengan σ_v = 1100 km s^-1 dan D_ds / D_s = 0,66: θ_E = 4π × (1,1×10^6 / 2,998×10^8)^2 × 0,66 ≈ 1,12 × 10^-4 rad ≈ 23,0″. Massa terlingkup dalam R_E = 920 Mpc × 1,12×10^-4 ≈ 103 kpc adalah M(<R_E) ≈ 4,2 × 10^13 M_☉. Latihan: hitung ulang θ_E jika σ_v = 800 km s^-1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teknik pemodelan lensa *free-form* dan rekonstruksi mikro-lensa kaustik bintang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberikan jangkar massa berpresisi tinggi di daerah pusat (r < 200 kpc) untuk disambungkan dengan profil lensa lemah luar (Subbab 5C).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap massa lensa kuat M(<R_E) langsung merupakan massa virial M_200, padahal R_E hanya mencakup kurang dari 10% jari-jari virial gugus.</p>
-  <p><strong>Sumber:</strong> Kneib, J.-P. &amp; Natarajan, P. (2011). Cluster Lenses. <em>A&amp;ARv</em>, 19, 47; Coe, D., et al. (2012). CLASH: Precise New Constraints on the Mass Profile of the Galaxy Cluster Abell 2261. <em>ApJ</em>, 757, 22.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Lensa Gravitasi Lemah: Geser Tangensial dan Pemetaan Konvergensi</h3></summary>
-  <p><strong>Catatan:</strong> Mengekstraksi sinyal pergeseran bentuk statistik dari ribuan galaksi latar belakang hingga melampaui R_200.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung geser tangensial γ_t(R) dari kerapatan permukaan berlebih ΔΣ(R) dan menjelaskan prinsip inversi Kaiser–Squires.</p>
-  <h4>Poin bahasan</h4>
-  <p>Tensor Jacobian lensa A; definisi geser tereduksi g = γ / (1 − κ); perbedaan rata-rata kerapatan dalam disk Σ̄(<R) terhadap lokal Σ(R); pengukuran statistik bentuk elips galaksi (ε = ε_s + g); rekonstruksi peta κ dua dimensi Kaiser–Squires.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>γ geser kompleks (γ_1, γ_2); γ_t komponen tangensial; ΔΣ(R) = Σ̄(<R) − Σ(R) kerapatan permukaan berlebih (kg m^-2 atau M_☉ pc^-2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan hubungan fundamental ΔΣ(R) = γ_t(R) Σ_cr. Dalam ruang Fourier, rekonstruksi Kaiser–Squires memetakan geser ke konvergensi melalui κ̃(k) = [(k_1^2 − k_2^2)/(k_1^2 + k_2^2)] γ̃_1(k) + [2 k_1 k_2 / (k_1^2 + k_2^2)] γ̃_2(k).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika pada R = 1,0 Mpc diukur γ_t = 0,045 dan Σ_cr = 2,67 kg m^-2 (~1280 M_☉ pc^-2), maka ΔΣ(1 Mpc) = 0,045 × 1280 ≈ 57,6 M_☉ pc^-2. Latihan: evaluasi berapa banyak galaksi latar belakang N yang dibutuhkan agar SNR ≥ 5 bila derau bentuk intrinsik σ_ε = 0,30 dan γ_t = 0,02.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Sistematika bentuk galaksi akibat PSF instrumen dan *intrinsic alignment* hanya disebutkan sebagai batas galat (Subbab 5D).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memungkinkan pemetaan langsung distribusi materi gelap dua dimensi tanpa bergantung pada gas panas, seperti pada studi Bullet Cluster (Bab 7E).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan faktor (1 − κ) dalam geser tereduksi g = γ/(1−κ) saat menganalisis daerah dekat inti (R < 0,5 Mpc), yang menimbulkan bias massa hingga 15%.</p>
-  <p><strong>Sumber:</strong> Kaiser, N. &amp; Squires, G. (1993). Mapping the Dark Matter with Weak Gravitational Lensing. <em>ApJ</em>, 404, 441–450; Bartelmann, M. &amp; Schneider, P. (2001). <em>Physics Reports</em>, 340, 291–472.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Degenerasi Lembar Massa dan Sistematika Pengukuran Lensa</h3></summary>
-  <p><strong>Catatan:</strong> Mengidentifikasi batas fundamental akurasi lensa lemah akibat struktur proyeksi sepanjang garis pandang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan invariansi geser tereduksi di bawah transformasi lembar massa (*mass-sheet degeneracy*) dan mengkuantifikasi galat utama dari redshift fotometrik.</p>
-  <h4>Poin bahasan</h4>
-  <p>Transformasi κ → λ κ + (1 − λ); bagaimana penambahan lapisan massa homogen tak memengaruhi bentuk citra tetapi mengubah magnifikasi; efek proyeksi LSS (*large-scale structure noise*); bias kalibrasi bentuk multiplikatif dan kontaminasi galaksi anggota gugus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>λ faktor skala transformasi lembar massa; μ = [(1−κ)^2 − |γ|^2]^-1 faktor magnifikasi; σ_z galat redshift fotometrik latar belakang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusikan κ′ = λκ + (1−λ) dan γ′ = λγ ke dalam g′ = γ′/(1−κ′): diperoleh g′ = λγ / [1 − λκ − 1 + λ] = γ/(1−κ) = g. Galat jarak relatif Σ_cr merambat langsung menjadi galat ΔΣ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika galaksi anggota gugus tanpa sadar menyumbang 10% dari katalog latar belakang (tercatat dengan γ_t = 0), maka sinyal rata-rata ΔΣ tertekan turun sekitar 10%, sehingga massa halo M_200 dapat terbias rendah ~12–15%. Latihan: jelaskan mengapa pengukuran magnifikasi *number counts* dapat mematahkan degenerasi lembar massa.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas teknik interferometri radio *weak lensing* masa depan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberikan batas galat sistematis yang wajib disertakan dalam kalibrasi bias massa hidrostatik (Subbab 5E).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur galaksi merah anggota gugus ke dalam sampel latar belakang karena kegagalan pemisahan warna pada fotometri 2 pita.</p>
-  <p><strong>Sumber:</strong> Schneider, P. &amp; Seitz, C. (1995). Steps Towards Nonlinear Cluster Inversion. <em>A&amp;A</em>, 294, 411–431; Applegate, D. E., et al. (2014). Weighing the Giants III. <em>MNRAS</em>, 439, 48–72.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Kalibrasi Silang Bias Massa Hidrostatik (1 − b)</h3></summary>
-  <p><strong>Catatan:</strong> Menyelaraskan skala massa sinar-X/SZ dengan lensa gravitasi lemah bagi survei kosmologi presisi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan faktor bias massa rata-rata ⟨1 − b⟩ = ⟨M_HE / M_WL⟩ serta menganalisis pengaruhnya pada penentuan Ω_m dan σ_8.</p>
-  <h4>Poin bahasan</h4>
-  <p>Perbandingan proyeksi *Weighing the Giants*, *CCCP*, dan *LoCuSS*; konsensus nilai (1 − b) ≈ 0,72–0,85; kontribusi tekanan non-termal dari simulasi hidrodinamika; peran kalibrasi lensa lemah dalam menjembatani hasil Planck CMB vs Planck SZ.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>M_WL massa lensa lemah (M_☉); M_HE massa hidrostatik (M_☉); (1 − b) rasio kalibrasi massa tak berdimensi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi logaritmik ⟨ln(M_HE / M_WL)⟩ pada sampel gugus bertampalan dan konversikan ke bias linier dengan koreksi varians sebaran intrinsik σ_int^2: ⟨1 − b⟩ = exp(μ_ln + σ_int^2 / 2).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apabila analisis 40 gugus memberikan M_HE / M_WL = 0,80 ± 0,04, maka massa sejati gugus dengan M_SZ,Planck = 6,0 × 10^14 M_☉ sesungguhnya mendekati M_true ≈ 6,0×10^14 / 0,80 = 7,5 × 10^14 M_☉. Latihan: taksir pergeseran ke arah lebih besar atau kecil jumlah gugus teoritis bila b naik dari 0,20 ke 0,30.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Diskusi lengkap dampaknya terhadap ketegangan S_8 dipisahkan ke Bab 17C.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengunci seluruh metode pengukuran massa (Bab 2–5) ke dalam satu skala massa terkalibrasi bagi fungsi massa halo (Bab 11) dan survei (Bab 9).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap bias (1 − b) bernilai konstan tunggal untuk semua massa dan semua redshift tanpa memperhitungkan ketergantungan evolusi dinamis gugus.</p>
-  <p><strong>Sumber:</strong> von der Linden, A., et al. (2014). Robust Weak-Lensing Mass Calibration of Planck Galaxy Clusters. <em>MNRAS</em>, 443, 1973–1978; Hoekstra, H., et al. (2015). The Canadian Cluster Comparison Project. <em>MNRAS</em>, 449, 685–714.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 6: Halo Materi Gelap dan Profil Kerapatan Universal</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memformalkan struktur ruang fase halo materi gelap dingin tempat gugus galaksi bersemayam, dimulai dari profil universal Navarro–Frenk–White (1997) hingga korelasi konsentrasi–massa dan populasi subhalo.</p>
-
-  <details>
-  <summary><h3>A. Definisi Radius Virial, Overdensity Δ_c, dan Massa Halo</h3></summary>
-  <p><strong>Catatan:</strong> Menyeragamkan konvensi radius dan massa halo di antara literatur observasi dan simulasi N-benda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung R_200c, R_500c, dan R_vir(z) dari massa halo M_Δ dan kerapatan kritis kosmik ρ_crit(z).</p>
-  <h4>Poin bahasan</h4>
-  <p>Kerapatan kritis ρ_crit(z) = 3 H^2(z) / (8πG); perbedaan definisi Δ_c (relatif ρ_crit) versus Δ_m (relatif ρ_m); aproksimasi Bryan–Norman Δ_vir(Ω_m(z)); perbandingan fisik skala R_500 (≈0,65 R_200) tempat observasi sinar-X dan SZ paling presisi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>ρ_crit(z) kerapatan kritis (kg m^-3); Δ_c bilangan overdensity tak berdimensi (misalnya 200 atau 500); M_Δ massa total di dalam bola R_Δ.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan M_Δ = (4/3) π R_Δ^3 Δ_c ρ_crit(z), sehingga R_Δ = [3 M_Δ / (4π Δ_c ρ_crit(z))]^(1/3). Untuk Ω_m = 0,3, Ω_Λ = 0,7, dan H_0 = 70 km s^-1 Mpc^-1: ρ_crit(0) ≈ 9,20 × 10^-27 kg m^-3.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk M_200c = 1,0 × 10^15 M_☉ = 1,988 × 10^45 kg pada z = 0: R_200c = [3×1,988×10^45 / (4π × 200 × 9,20×10^-27)]^(1/3) ≈ 6,36 × 10^22 m ≈ 2,06 Mpc. Latihan: hitung R_200c untuk massa yang sama pada z = 1,0 di mana H(1) ≈ 1,76 H_0.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas variasi konvensi penemu halo (*Friends-of-Friends* b = 0,2) yang dipelajari pada Bab 16D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyeragamkan definisi M_500 dan M_200 yang dipakai di seluruh Bab 1–5 dan Bab 9–11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan langsung M_200m (relatif kerapatan materi) dengan M_200c (relatif kerapatan kritis) tanpa konversi, padahal keduanya dapat berselisih ~30–40% pada z = 0.</p>
-  <p><strong>Sumber:</strong> Bryan, G. L. &amp; Norman, M. L. (1998). Statistical Properties of X-Ray Clusters: Analytic and Numerical Comparisons. <em>ApJ</em>, 495, 80–99; Kravtsov, A. V. &amp; Borgani, S. (2012). <em>ARAA</em>, 50, 353–409.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Profil Kerapatan Navarro–Frenk–White (NFW) 1997</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan profil kerapatan universal halo CDM, massa terlingkup M(<r), dan potensial gravitasi Φ(r).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kerapatan ρ(r), massa terlingkup M(<r), serta kecepatan sirkular maksimum dari parameter r_s dan konsentrasi c.</p>
-  <h4>Poin bahasan</h4>
-  <p>Temuan simulasi Navarro, Frenk, &amp; White (1997); kemiringan asimtotik r^-1 di pusat dan r^-3 di luar; radius skala r_s tempat kemiringan logaritmik sama dengan −2; parameter konsentrasi c_Δ = R_Δ / r_s; karakter universalitas lintas lima orde besaran massa.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>ρ_0 kerapatan karakteristik (kg m^-3); r_s jari-jari skala (m atau kpc); c = R_200 / r_s konsentrasi; fungsi f(x) = ln(1+x) − x/(1+x).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Profil NFW: ρ(r) = ρ_0 / [(r/r_s)(1 + r/r_s)^2]. Integrasi sferis menghasilkan M(<r) = 4π ρ_0 r_s^3 [ln(1 + r/r_s) − (r/r_s)/(1 + r/r_s)]. Evaluasi pada r = R_200 mengikat ρ_0 terhadap Δ_c dan c.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bagi gugus M_200 = 1,0 × 10^15 M_☉, R_200 = 2,06 Mpc, dan konsentrasi c = 4,0: r_s = 0,515 Mpc; f(4) = ln(5) − 4/5 ≈ 0,8094. Fraksi massa di dalam r_s (x=1) adalah f(1)/f(4) = (ln 2 − 0,5)/0,8094 ≈ 0,239 (~2,4×10^14 M_☉). Latihan: hitung fraksi massa di dalam R_500 ≈ 0,65 R_200.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Masalah *cusp–core* pada galaksi katai berkecepatan rendah bukan fokus gugus kaya, meski dicatat sebagai keterbatasan model CDM murni.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyediakan profil analitik massa untuk pemodelan lensa gravitasi (Bab 5) dan perbandingan terhadap profil Einasto (Subbab 6D).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira massa total NFW terhingga saat diintegrasikan hingga r → ∞; integral ln(1+x) divergen secara logaritmik sehingga wajib dipotong pada R_Δ.</p>
-  <p><strong>Sumber:</strong> Navarro, J. F., Frenk, C. S., &amp; White, S. D. M. (1997). A Universal Density Profile from Hierarchical Clustering. <em>ApJ</em>, 490, 493–508.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Hubungan Konsentrasi–Massa c(M, z) dan Sejarah Akresi</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa halo gugus raksasa lebih kurang terkonsentrasi dibanding halo galaksi individu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memprediksi nilai c_200(M, z) dari relasi skala hukum pangkat dan mengaitkannya dengan epoch pembentukan z_form halo.</p>
-  <h4>Poin bahasan</h4>
-  <p>Tren turun c terhadap M (gugus c ≈ 3–5 vs galaksi c ≈ 10–14); hubungan antara kerapatan pusat halo dan kerapatan alam semesta saat pembentukan awal; evolusi konsentrasi terhadap redshift; sebaran log-normal σ_logc ≈ 0,11–0,15.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>z_form redshift ketika separuh massa akhir halo terkumpul; α, β koefisien hukum pangkat relasi c(M,z) terkalibrasi simulasi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan relasi empiris standar Duffy et al. (2008) atau Diemer–Kravtsov: c_200 ≈ A (M_200 / M_pivot)^B (1 + z)^C. Untuk sampel gugus lokal, nilai tipikal A ≈ 5,71, M_pivot = 2×10^12 h^-1 M_☉, B ≈ −0,084, C ≈ −0,47.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk gugus M_200 = 10^15 h^-1 M_☉ pada z = 0: c_200 ≈ 5,71 × (500)^(−0,084) ≈ 5,71 × 0,593 ≈ 3,39. Pada z = 1, nilai ini menyusut menjadi 3,39 × 2^(−0,47) ≈ 2,45. Latihan: hitung rasio konsentrasi halo galaksi 10^12 M_☉ terhadap halo gugus 10^15 M_☉.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menguraikan koreksi *baryonic contraction* di inti BCG secara penuh (diserahkan ke simulasi hidrodinamika Bab 17A).</p>
-  <h4>Keterkaitan</h4>
-  <p>Membantu mengurangi degenerasi parameter (M_200, c_200) pada fitting profil lensa lemah Bab 5C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan nilai konsentrasi tinggi (c ≈ 10) milik Bima Sakti ke gugus galaksi kaya saat membuat model lensa.</p>
-  <p><strong>Sumber:</strong> Duffy, A. R., Schaye, J., Kay, S. T., &amp; Dalla Vecchia, C. (2008). Dark Matter Halo Concentrations in the Wilkinson Microwave Anisotropy Probe Year 5 Cosmology. <em>MNRAS</em>, 390, L64–L68; Navarro, J. F., et al. (1997). <em>ApJ</em>, 490, 493–508.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Profil Einasto dan Triaxialitas Bentuk Halo Gugus</h3></summary>
-  <p><strong>Catatan:</strong> Menyempurnakan deskripsi profil kerapatan radial dan meninggalkan asumsi simetri bola ideal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis persamaan profil Einasto tiga-parameter dan menilai bias orientasi akibat triaxialitas halo pada estimasi massa proyeksi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kelebihan profil Einasto terhadap NFW pada simulasi resolusi tinggi (kemiringan logaritmik berubah kontinu); sumbu utama a ≥ b ≥ c pada halo elipsoidal; bentuk *prolate* akibat akresi sepanjang filamen; bias lensa ketika sumbu panjang mengarah ke pengamat.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>α_E parameter bentuk Einasto (tipikal 0,17–0,25 pada gugus); r_-2 radius tempat d ln ρ / d ln r = −2; T = (a^2 − b^2)/(a^2 − c^2) parameter triaxialitas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Profil Einasto: ln[ρ(r) / ρ_-2] = −(2 / α_E) [(r / r_-2)^α_E − 1]. Periksa batas α_E = 0,20 terhadap kemiringan d ln ρ/d ln r = −2 (r/r_-2)^α_E.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika α_E = 0,20 dan r = 0,1 r_-2, kemiringan lokal profil Einasto adalah −2 × (0,1)^0,20 ≈ −1,26 (lebih landai dari −2 tetapi tidak sekaku r^-1 di pusat). Pada r = 10 r_-2, kemiringan menjadi −2 × 10^0,20 ≈ −3,17. Latihan: evaluasi kemiringan Einasto pada r = 0,5 r_-2 dan r = 2 r_-2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas inversi deproyeksi triaxial penuh secara simultan sinar-X + SZ + lensa.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan sumber sebaran intrinsik dalam relasi lensa lemah (Bab 5E) dan mengantisipasi geometri akresi filamen (Bab 13).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap asumsi simetri bola selalu menghasilkan galat acak yang simetris; gugus terpilih lewat sinyal kuat (*strong lensing/SZ*) cenderung bias memilih halo *prolate* yang menghadap garis pandang.</p>
-  <p><strong>Sumber:</strong> Merritt, D., et al. (2006). Empirical Models for Dark Matter Halos. I. Nonparametric Construction of Density Profiles. <em>AJ</em>, 132, 2685–2700; Jing, Y. P. &amp; Suto, Y. (2002). Triaxial Modeling of Halo Density Profiles. <em>ApJ</em>, 574, 538–553.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Populasi Subhalo, Pengupasan Pasang Surut, dan Gesekan Dinamis</h3></summary>
-  <p><strong>Catatan:</strong> Menelusuri nasib halo-halo galaksi kecil setelah terperangkap masuk ke dalam gugus induk.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung waktu gesekan dinamis Chandrasekhar t_df dan radius pasang surut r_t bagi subhalo galaksi yang mengorbit gugus.</p>
-  <h4>Poin bahasan</h4>
-  <p>Fungsi massa subhalo dn/dm ∝ m^-1,9; mekanisme *tidal stripping* di sekitar pericenter orbit; gesekan dinamis yang menarik galaksi paling masif ke pusat membentuk BCG; bukti observasi *galaxy–galaxy lensing* di dalam gugus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>t_df waktu gesekan dinamis (s atau Gyr); ln Λ logaritma Coulomb gravitasi (tipikal 3–6); r_t radius potong pasang surut (m); v_circ kecepatan sirkular induk.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan waktu gesekan dinamis Chandrasekhar: t_df ≈ (1,17 / ln Λ) × (M_host / M_sat) × (R / v_circ). Radius pasang surut Jacobi sederhana: r_t ≈ R [M_sat / (3 M_host(<R))]^(1/3).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk galaksi masif M_sat = 2,0 × 10^12 M_☉ mengorbit gugus M_host = 5,0 × 10^14 M_☉ pada R = 0,5 Mpc dengan v_circ = 1000 km s^-1 dan ln Λ = 4: t_df ≈ (1,17/4) × 250 × 0,489 Gyr ≈ 35,7 Gyr (melebihi t_H!). Hanya di radius kecil (R < 0,15 Mpc) atau satelit sangat masif ia sempat jatuh ke pusat. Latihan: hitung t_df jika subgugus bermassa 5,0 × 10^13 M_☉ masuk pada R = 0,8 Mpc.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Transformasi morfologi bintang dan gas akibat *ram-pressure stripping* tidak dibahas di sini melainkan di Bab 8B.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan asal-usul pertumbuhan BCG (Bab 8D) dan pelacakan *merger tree* di dalam simulasi N-benda (Bab 16E).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan pengurangan massa M_sat secara terus-menerus oleh *tidal stripping*, yang memperpanjang waktu gesekan dinamis aktual secara drastis.</p>
-  <p><strong>Sumber:</strong> Chandrasekhar, S. (1943). Dynamical Friction. I. General Considerations. <em>ApJ</em>, 97, 255–262; Gao, L., et al. (2004). The Subhalo Populations of ΛCDM Dark Haloes. <em>MNRAS</em>, 355, 819–834.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 7: Inti Pendingin, Rongga Energi, dan Guncangan Penggabungan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membedah fenomena non-kesetimbangan utama di ICM: masalah inti pendingin (*cool-core*), pemanasan mekanis oleh rongga radio AGN, *cold fronts* akibat osilasi gas, guncangan merger, serta pemisahan gas dari materi gelap pada Bullet Cluster.</p>
-
-  <details>
-  <summary><h3>A. Masalah Inti Pendingin (*Cooling Flow Problem*) dan Profil Entropi</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa gas pusat gugus yang memancar kuat gagal mendingin secara katastrofik menjadi bintang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung entropi ICM K(r) = k_B T n_e^(−2/3) dan membedakan gugus *cool-core* (CC) dari *non-cool-core* (NCC) menggunakan ambang K_0.</p>
-  <h4>Poin bahasan</h4>
-  <p>Klasifikasi gugus CC (K_0 < 30 keV cm^2, t_cool < 1 Gyr) vs NCC (K_0 > 50 keV cm^2); batas atas laju deposisi massa Ṁ_cool klasik vs bukti spektral XMM-RGS tentang tidak adanya gas di bawah T_vir/3; kriteria stabilitas termal t_cool / t_ff ≈ 10.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>K(r) indeks entropi astrofisika (keV cm^2 atau J m^2); t_ff = √(2r/g) waktu jatuh bebas lokal (s atau Gyr); Ṁ_cool = (2/5) (μ m_p L_cool) / (k_B T) laju pendinginan klasik (kg s^-1 atau M_☉ yr^-1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi K(r) = k_B T(r) [n_e(r)]^(−2/3). Konversi satuan: 1 cm^-3 = 10^6 m^-3. Bandingkan laju kehilangan radiasi inti L_cool dengan laju pembentukan bintang SFR terukur di BCG.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika di inti gugus terukur k_B T = 3,0 keV dan n_e = 0,04 cm^-3 (4×10^4 m^-3), maka K_0 = 3,0 × (0,04)^(−2/3) ≈ 25,6 keV cm^2 (tergolong *cool-core*). Jika L_cool = 1,0 × 10^38 W, laju pendinginan klasik mencapai ~200 M_☉ yr^-1, padahal pengamatan inframerah BCG biasanya hanya melihat ~1–10 M_☉ yr^-1. Latihan: hitung K_0 untuk gugus NCC dengan k_B T = 8 keV dan n_e = 0,004 cm^-3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas kimia debu molekuler dingin di filamen BCG secara mendalam (merujuk Buku 28).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi motivasi langsung perlunya sumber pemanasan mekanis jet AGN (Subbab 7B) dan model umpan balik simulasi hidrodinamika (Bab 17A).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira profil suhu gugus CC naik menuju pusat; kenyataannya suhu justru turun sepertiga hingga separuh di pusat sementara kerapatan elektron melonjak tajam.</p>
-  <p><strong>Sumber:</strong> Fabian, A. C. (1994). Cooling Flows in Clusters of Galaxies. <em>ARAA</em>, 32, 277–318; Cavagnolo, K. W., et al. (2009). Entropy Profiles in the ACCEPT Archive. <em>ApJS</em>, 182, 12–32.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Rongga Sinar-X dan Daya Mekanis Umpan Balik AGN</h3></summary>
-  <p><strong>Catatan:</strong> Mengkuantifikasi energi gelembung plasma radio yang dipompa oleh lubang hitam supermasif BCG ke ICM.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung energi entalpi rongga sinar-X E_cav = 4 P V dan mengestimasi daya mekanis rata-rata L_cav = E_cav / t_buoy terhadap luminositas pendinginan L_cool.</p>
-  <h4>Poin bahasan</h4>
-  <p>Morfologi defisit kecerahan permukaan sinar-X yang berimpit dengan lobus radio (Perseus, Hydra A, M87); komponen entalpi γ/(γ−1) P V dengan γ = 4/3 (plasma relativistik) → 4 P V; estimasi usia rongga melalui waktu apung *buoyancy* vs waktu bunyi; siklus *self-regulated feedback*.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>P = n_tot k_B T tekanan termal ICM sekitar rongga (Pa); V volume gelembung elipsoidal (m^3); t_buoy = R √(S C_D / (2 g V)) waktu apung (s); L_cav daya mekanis (W).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung E_cav = 4 P V (untuk γ = 4/3) atau 2,5 P V (bila γ = 5/3). Tentukan t_buoy ≈ R / v_term dan bandingkan L_cav = E_cav / t_buoy terhadap L_cool.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk rongga beradius r_b = 10 kpc = 3,086 × 10^20 m (V = 1,23 × 10^62 m^3) dalam ICM bertekanan P = 1,5 × 10^-11 Pa pada jarak R = 30 kpc: E_cav = 4 × 1,5×10^-11 × 1,23×10^62 ≈ 7,38 × 10^51 J. Bila t_buoy = 40 Myr = 1,26 × 10^15 s, maka L_cav ≈ 5,85 × 10^36 W (~5,85×10^43 erg s^-1). Latihan: hitung rasio L_cav/L_cool bila L_cool = 4×10^36 W.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fisika mikro akresi Bondi/Eddington, medan magnet piringan, dan peluncuran jet relativistik di dekat horizon peristiwa diserahkan sepenuhnya ke Buku 31 (AGN dan Quasar).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan data sinar-X (Bab 3) dengan penekanan pendinginan di inti (Subbab 7A) serta mekanisme *quenching* galaksi di gugus.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan γ = 5/3 (gas non-relativistik) untuk menghitung entalpi gelembung radio relativistik, sehingga meremehkan energi injeksi sebesar ~37,5%.</p>
-  <p><strong>Sumber:</strong> McNamara, B. R. &amp; Nulsen, P. E. J. (2007). Heating Hot Atmospheres with Active Galactic Nuclei. <em>ARAA</em>, 45, 117–175; Fabian, A. C. (2012). Observational Evidence of Active Galactic Nuclei Feedback. <em>ARAA</em>, 50, 455–489.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Ujung Dingin (*Cold Fronts*) dan Osilasi *Sloshing* Gas</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan lompatan kerapatan kontak kontinu tekanan dari gelombang kejut merger.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan *cold front* dan *shock front* berdasarkan arah lompatan suhu, kerapatan, dan entropi pada profil radial sinar-X.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sifat fisik *cold front* (lompatan tajam kecerahan permukaan dengan gas lebih padat sekaligus lebih dingin di sisi dalam); tekanan termal yang kontinu melintasi tepi kontak; mekanisme *sloshing* inti akibat lewatnya subgugus tanpa tumbukan kepala; pembentukan spiral raksasa (seperti Abell 2029 dan Perseus).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>T_in, T_out suhu di sisi dalam dan luar tepi kontak; n_in, n_out kerapatan elektron; rasio tekanan P_in / P_out ≈ 1 (sekitar tepi *sloshing*).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji sifat tepi dari data spektroskopi: bila n_in > n_out dan T_in < T_out sehingga n_in T_in ≈ n_out T_out, tepi tersebut adalah *cold front*. Bila T_in > T_out dan P_in > P_out, tepi tersebut adalah *shock front*.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika di sisi dalam sebuah tepi tajam terukur n_in = 0,012 cm^-3 dan k_B T_in = 3,5 keV, sementara di sisi luar n_out = 0,006 cm^-3 dan k_B T_out = 7,0 keV, maka rasio tekanan P_in / P_out = (0,012×3,5)/(0,006×7,0) = 1,00 — memastikan tepi adalah *cold front*. Latihan: hitung rasio tekanan jika sisi dalam justru bersuhu 10,5 keV.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ketidakstabilan Kelvin–Helmholtz sepanjang permukaan kontak hanya dibahas secara kualitatif sebagai batas ketajaman tepi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi prasyarat observasi sebelum membedah guncangan supersonik merger pada Subbab 7D dan 7E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menginterpretasikan semua tepi tajam kecerahan sinar-X pada citra Chandra sebagai gelombang kejut merger tanpa memverifikasi suhu kedua sisi.</p>
-  <p><strong>Sumber:</strong> Markevitch, M. &amp; Vikhlinin, A. (2007). Shocks and Cold Fronts in Galaxy Clusters. <em>Physics Reports</em>, 443, 1–53.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Gelombang Kejut Penggabungan dan Relik Radio Busur</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis konversi energi kinetik tabrakan gugus menjadi pemanasan plasma dan percepatan sinar kosmik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan bilangan Mach ℳ gelombang kejut merger dari lompatan suhu T_2 / T_1 atau kerapatan ρ_2 / ρ_1 memakai relasi Rankine–Hugoniot.</p>
-  <h4>Poin bahasan</h4>
-  <p>Nilai tipikal Mach merger gugus ℳ ≈ 1,5–3,0; hubungan antara gelombang kejut merger dan relik radio terpolarisasi di pinggiran gugus (*diffusive shock acceleration*); perbedaan relik radio (pinggir, terpolarisasi) terhadap halo radio (pusat, turbulensi); pemanasan tak-setimbang elektron–ion.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>ℳ = v_s / c_s bilangan Mach, γ = 5/3 indeks adiabatik gas monoatomik, c_s = √(γ k_B T / (μ m_p)) laju bunyi adiabatik ICM (m s^-1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Relasi Rankine–Hugoniot untuk γ = 5/3: ρ_2 / ρ_1 = 4 ℳ^2 / (ℳ^2 + 3) dan T_2 / T_1 = (5 ℳ^2 − 1)(ℳ^2 + 3) / (16 ℳ^2). Kecepatan kejut v_s = ℳ c_s,1.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada kejut dengan rasio kompresi kerapatan terukur ρ_2 / ρ_1 = 2,60, selesaikan 4ℳ^2 = 2,60(ℳ^2+3) → 1,40 ℳ^2 = 7,80 → ℳ ≈ 2,36. Jika suhu pra-kejut k_B T_1 = 6,0 keV (c_s,1 ≈ 1260 km s^-1), maka v_s ≈ 2970 km s^-1. Latihan: hitung rasio lompatan suhu T_2 / T_1 pada bilangan Mach ℳ = 2,36.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan mekanisme mikro fisika plasma *diffusive shock acceleration* partikel sinar kosmik secara penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyediakan rumus langsung untuk menganalisis kejut busur pada *Bullet Cluster* (Subbab 7E).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bilangan Mach merger gugus setinggi ledakan supernova (ℳ ≫ 10); gas ICM sudah sangat panas sehingga laju tumbukan 2000–4000 km s^-1 menghasilkan kejut lemah hingga sedang.</p>
-  <p><strong>Sumber:</strong> Markevitch, M. &amp; Vikhlinin, A. (2007). <em>Physics Reports</em>, 443, 1–53; van Weeren, R. J., et al. (2019). Diffuse Radio Emission from Galaxy Clusters. <em>Space Sci. Rev.</em>, 215, 16.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Pemisahan Baryon dan Materi Gelap pada Bullet Cluster (1E0657-558)</h3></summary>
-  <p><strong>Catatan:</strong> Menelaah bukti empiris geometris paling lugas bagi keberadaan materi gelap tak bertumbukan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung batas atas penampang hamburan-diri materi gelap σ_DM/m dari pergeseran spasial antara puncak peta lensa lemah κ dan puncak sinar-X Chandra.</p>
-  <h4>Poin bahasan</h4>
-  <p>Geometri tumbukan subgugus 'peluru' berkecepatan ~4500 km s^-1 pada z = 0,296 (Clowe et al. 2006); mengapa gas ICM melambat oleh tekanan ram sedangkan galaksi dan materi gelap melintas hampir tanpa hambatan; signifikansi statistik 8σ pemisahan pusat massa; implikasi terhadap teori gravitasi termodifikasi (MOND).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>σ_DM/m penampang hamburan spesifik materi gelap (m^2 kg^-1 atau cm^2 g^-1); Σ_DM kerapatan massa permukaan (kg m^-2); d_offset jarak proyeksi puncak massa dan puncak gas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat kedalaman optik hamburan τ_DM = (σ_DM/m) Σ_DM ≪ 1 agar subgugus tidak mengalami perlambatan yang sebanding dengan gas. Gunakan batas empiris τ_DM < 1 untuk menurunkan batas atas σ_DM/m < Σ_DM^-1.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apabila pada *Bullet Cluster* kerapatan permukaan materi gelap proyeksi melintasi pusat subgugus mencapai Σ_DM ≈ 0,3 g cm^-2 (3,0 kg m^-2) dan halo tidak menunjukkan pelambatan signifikan, maka batas orde pertama memberikan σ_DM/m ≲ 1 cm^2 g^-1 (batas gabungan ketat mencapai < 0,7–1,25 cm^2 g^-1). Latihan: hitung waktu tempuh yang dibutuhkan kejut busur berkecepatan 4500 km s^-1 untuk bergeser 700 kpc dari titik tumbukan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Diskusi model kandidat partikel materi gelap (*self-interacting*, WIMP, aksion) diserahkan ke Buku 38.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi studi pengantar sebelum pendalaman kuantitatif komparatif di Bab 18B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap pemisahan gas dari materi gelap dapat dijelaskan oleh *bias* lensa lokal semata; tanpa massa gelap berpusat di galaksi, teori gravitasi berbasis baryon murni harus menempatkan puncak konvergensi tepat pada gas ICM.</p>
-  <p><strong>Sumber:</strong> Clowe, D., et al. (2006). A Direct Empirical Proof of the Existence of Dark Matter. <em>ApJ</em>, 648, L109–L113 (astro-ph/0608407); Markevitch, M., et al. (2004). <em>ApJ</em>, 606, 819–824.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Medan Magnet Intragugus dan Halo Radio Raksasa Pusat</h3></summary>
-  <p><strong>Catatan:</strong> Melengkapi fenomena non-termal ICM dengan mengulas peran medan magnet lemah ber-μG dan emisi sinkrotron difus berskala megaparsek.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung parameter plasma β_pl = P_th / P_B pada ICM dan menjelaskan perbedaan fisis antara halo radio pusat dan relik radio pinggiran.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pengukuran rotasi Faraday (RM) pada sumber radio latar belakang yang menunjukkan kekuatan medan magnet tipikal B ≈ 1–10 μG (hingga puluhan μG di inti *cool-core*); asal-usul elektron relativistik melalui percepatan ulang turbulensi pasca-merger; rasio tekanan magnetik terhadap termal (β_pl ≫ 1); morfologi halo radio raksasa (~1 Mpc) yang membungkus inti Coma dan Bullet Cluster.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>B kuat medan magnet ICM (T atau μG, 1 μG = 10^-10 T); μ_0 = 4π × 10^-7 H m^-1 permeabilitas vakum; P_B = B^2 / (2 μ_0) tekanan magnetik (Pa); RM = 0,81 ∫ n_e B_∥ dl (rad m^-2, dengan n_e cm^-3, B_∥ μG, dl pc).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung β_pl = P_th / P_B = (2 μ_0 n_tot k_B T) / B^2. Evaluasi nilai RM dari perkiraan ketebalan L, kerapatan elektron n_e, dan komponen medan magnet paralel rata-rata B_∥.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk ICM dengan n_e = 2,0 × 10^3 m^-3, k_B T = 7,0 keV (P_th ≈ 4,30 × 10^-12 Pa), dan B = 3,0 μG = 3,0 × 10^-10 T: P_B = (9×10^-20) / (8π×10^-7) ≈ 3,58 × 10^-14 Pa, sehingga β_pl ≈ 120 (medan magnet lemah secara dinamis global, tetapi penting bagi konduksi termal dan percepatan partikel). Latihan: hitung RM tipikal untuk lintasan L = 500 kpc dengan medan magnet koheren B_∥ = 2 μG dan n_e = 10^-3 cm^-3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan teori dinamo magnetohidrodinamika (MHD) antarbintang maupun polarisasi debu Galaksi (diserahkan ke Buku 28).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi pembahasan relik radio busur di Subbab 7D dan memberikan latar komponen tekanan non-termal pada bias massa hidrostatik (Bab 3E).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap medan magnet intragugus cukup kuat untuk menopang kesetimbangan hidrostatik global gugus; nilai β_pl ≈ 50–200 menegaskan tekanan termal jauh lebih dominan pada skala R_500.</p>
-  <p><strong>Sumber:</strong> Carilli, C. L. &amp; Taylor, G. B. (2002). Cluster Magnetic Fields. <em>ARAA</em>, 40, 319–348; van Weeren, R. J., et al. (2019). Diffuse Radio Emission from Galaxy Clusters. <em>Space Sci. Rev.</em>, 215, 16.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 8: Ekosistem Galaksi di dalam Gugus dan Cahaya Intragugus</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan bagaimana lingkungan kerapatan ekstrem di dalam gugus membentuk kembali morfologi, kandungan gas, dan laju pembentukan bintang galaksi anggotanya dari waktu ke waktu.</p>
-
+<summary><h2>Bab 3: Populasi Galaksi dalam Gugus dan Efek Morfologi–Kerapatan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah bagaimana lingkungan padat gugus membentuk komposisi morfologi galaksi, menekan laju pembentukan bintang (quenching), dan meninggalkan jejak cahaya intragugus difus.</p>
   <details>
   <summary><h3>A. Relasi Morfologi–Kerapatan Dressler (1980)</h3></summary>
-  <p><strong>Catatan:</strong> Mendokumentasikan transisi populasi galaksi dari spiral di lapangan menuju eliptik dan lentikular (S0) di inti gugus.</p>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan korelasi empiris kuat antara kerapatan permukaan lokal galaksi dan proporsi tipe eliptis, lentikular, serta spiral.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membaca relasi fraksi morfologi terhadap kerapatan permukaan proyeksi lokal Σ_10 dan membedakan faktor bawaan (*nature*) dari lingkungan (*nurture*).</p>
-  <h4>Poin bahasan</h4>
-  <p>Temuan Alan Dressler (1980) pada 55 gugus kaya; kenaikan logaritmik fraksi E+S0 dari ~15% di lapangan menjadi ~80–90% di inti gugus; peran *pre-processing* di kelompok galaksi sebelum jatuh ke gugus utama; efek Butcher–Oemler pada kenaikan fraksi galaksi biru di z > 0,3.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Σ_10 = 10 / (π R_10^2) kerapatan proyeksi lokal dari 10 tetangga terdekat (Mpc^-2); f_E, f_S0, f_Sp fraksi morfologi masing-masing.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan radius proyeksi R_10 menuju galaksi terang ke-10 di sekitar galaksi target dalam katalog anggota bersih (Bab 2B), hitung Σ_10, lalu plot fraksi masing-masing kelas morfologi pada bin log_10(Σ_10).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika galaksi ke-10 berada pada R_10 = 0,25 Mpc, maka Σ_10 = 10 / (π × 0,0625) ≈ 50,9 galaksi Mpc^-2 (lingkungan inti padat yang didominasi E+S0). Bandingkan dengan lapangan di mana R_10 = 2,5 Mpc (Σ_10 ≈ 0,51 Mpc^-2). Latihan: hitung R_10 yang bersesuaian dengan Σ_10 = 5,0 Mpc^-2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Definisi detail sistem klasifikasi Hubble/de Vaucouleurs tidak diulang karena menjadi cakupan Buku 25.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi bukti empiris utama yang memicu mekanisme fisik pengupasan gas pada Subbab 8B dan 8C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan relasi morfologi–kerapatan hanya disebabkan jarak ke pusat gugus tanpa memperhitungkan kerapatan subgugus lokal di wilayah pinggiran.</p>
-  <p><strong>Sumber:</strong> Dressler, A. (1980). Galaxy Morphology in Rich Clusters: Implications for the Formation and Evolution of Galaxies. <em>ApJ</em>, 236, 351–365; Butcher, H. &amp; Oemler, A. (1984). <em>ApJ</em>, 285, 426–438.</p>
+  <h4>Tujuan</h4><p>Menganalisis grafik fraksi morfologi (E, S0, S+Irr) terhadap logaritma kerapatan proyeksi lokal galaksi Σ₁₀ dan membandingkan gugus kaya vs lapangan.</p>
+  <h4>Poin bahasan</h4><p>Di lapangan/luar gugus: spiral mendominasi (~60–70%); di inti gugus kaya seperti Coma: rasio E:S0:S mendekati 3:4:2 atau bahkan didominasi E+S0 (~80%); di gugus tidak teratur seperti Virgo proporsi spiral masih besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kerapatan proyeksi lokal Σ₁₀ = 10 / (π R₁₀²), dengan R₁₀ adalah radius lingkaran yang memuat 10 galaksi tetangga terdekat di atas batas magnitudo absolut M_V.</p>
+  <h4>Rumus &amp; prosedur</h4><p>f_i(Σ) = N_i(Σ) / N_tot(Σ) dengan ∑ f_i = 1. Prosedur perhitungan: pilih sampel terbatas-volume (M_V &lt; −20,4), ukur R₁₀ untuk tiap galaksi, hitung Σ₁₀, lalu kelompokkan bin untuk mengekstrak kurva fraksi E, S0, dan S.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Σ₁₀ ≈ 1 Mpc⁻² (lingkungan lapangan), f_S ≈ 0,60 dan f_E ≈ 0,10. Pada Σ₁₀ ≈ 100 Mpc⁻² (inti gugus kaya), f_S turun tajam ke &lt; 0,15 sedangkan f_E+S0 naik melampaui 0,80. Latihan: hitung Σ₁₀ jika 10 galaksi tetangga termuat dalam R₁₀ = 0,25 Mpc.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas definisi rinci subkelas Hubble (E0–E7, Sa–Sd, SB) karena telah tuntas di Buku 25. Sumber: Dressler (1980), ApJ 236, 351; perbandingan populasi gugus Keel (https://pages.astronomy.ua.edu/keel/galaxies/clusters.html).</p>
+  <h4>Keterkaitan</h4><p>Menjadi bukti observasional yang dijelaskan secara mekanistik di Bab 11 (tekanan ram dan pelecehan pasang surut).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa korelasi morfologi–kerapatan otomatis membuktikan transformasi lingkungan ('nurture') tanpa menguji efek pembentukan awal ('nature').</p>
   </details>
-
   <details>
-  <summary><h3>B. Pengupasan Tekanan Ram (*Ram-Pressure Stripping*) Gunn–Gott</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan syarat fisis terlepasnya gas dingin cakram spiral saat bergerak supersonik menerobos ICM.</p>
+  <summary><h3>B. Efek Butcher–Oemler dan Evolusi Fraksi Galaksi Biru terhadap Redshift</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan fraksi galaksi biru pembentuk bintang di dalam gugus pada z ~ 0,2–0,8 terhadap gugus lokal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung radius pengupasan gas H I pada cakram spiral menggunakan kriteria tekanan ram Gunn–Gott (1972).</p>
-  <h4>Poin bahasan</h4>
-  <p>Tekanan ram P_ram = ρ_ICM v_rel^2 melawan gaya pulih gravitasi per satuan luas cakram; pembentukan galaksi ubur-ubur (*jellyfish galaxies*) seperti ESO 137-001; perbandingan efisiensi pengupasan di inti gugus vs pinggiran; preservasi sementara bintang saat gas terlempar.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>ρ_ICM kerapatan massa plasma intragugus (kg m^-3); v_rel kecepatan gerak galaksi relatif terhadap ICM (m s^-1); Σ_★ dan Σ_gas kerapatan massa permukaan bintang dan gas cakram (kg m^-2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria pengupasan Gunn–Gott: gas terkupas bila ρ_ICM v_rel^2 > 2 π G Σ_★(R) Σ_gas(R). Evaluasi radius kritis R_strip tempat kedua sisi setara.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil ρ_ICM = 1,0 × 10^-24 kg m^-3 (n_e ≈ 5×10^-4 cm^-3), v_rel = 1,5 × 10^6 m s^-1 → P_ram = 2,25 × 10^-12 Pa. Di pinggiran cakram dengan Σ_★ = 0,06 kg m^-2 (~30 M_☉ pc^-2) dan Σ_gas = 0,01 kg m^-2 (~5 M_☉ pc^-2), gaya pulih 2πG Σ_★ Σ_gas ≈ 2,5 × 10^-13 Pa ≪ P_ram, sehingga gas langsung terkupas bersih. Latihan: hitung kecepatan minimum v_rel agar gas pada inti cakram (Σ_★ = 0,4 kg m^-2, Σ_gas = 0,04 kg m^-2) ikut terlepas.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas simulasi pembentukan bintang lokal di dalam ekor gas terlepas secara rinci.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan sifat kerapatan gas ICM (Bab 3C) dengan penurunan populasi spiral di gugus kaya (Subbab 8A).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap pengupasan tekanan ram hanya menggeser bintang ikut serta bersama gas; bintang bersifat tanpa tumbukan sehingga cakram bintang awalnya tetap utuh.</p>
-  <p><strong>Sumber:</strong> Gunn, J. E. &amp; Gott, J. R. (1972). On the Infall of Matter into Clusters of Galaxies and Some Effects on Their Evolution. <em>ApJ</em>, 176, 1–19; Poggianti, B. M., et al. (2017). GASP I. <em>ApJ</em>, 844, 48.</p>
+  <h4>Tujuan</h4><p>Menghitung fraksi galaksi biru Butcher–Oemler f_B dan menafsirkan kenaikan f_B seiring bertambahnya redshift.</p>
+  <h4>Poin bahasan</h4><p>Definisi operasional f_B (galaksi ≥ 0,2 mag lebih biru dalam B−V dibanding deret merah E/S0); kenaikan f_B dari &lt; 0,05 di z ~ 0 menuju 0,2–0,3 di z ~ 0,5; kaitan dengan laju akresi galaksi lapangan ke gugus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Deret merah (red sequence) pada diagram warna–magnitudo; radius proyeksi R₃₀ tempat 30% populasi gugus termuat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kriteria biru Butcher–Oemler: Δ(B−V) ≤ −0,20 mag relatif terhadap garis regresi deret merah gugus pada magnitudo yang sama. Prosedur: lakukan koreksi-k warna, potong sampel dalam R₃₀ dan M_V &lt; −20, lalu hitung proporsi galaksi biru setelah koreksi latar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika dari 80 galaksi anggota gugus pada z = 0,4 di dalam R₃₀ terdapat 18 galaksi dengan (B−V) lebih biru ≥ 0,20 mag dari deret merah, maka f_B = 18/80 = 0,225 (22,5%). Latihan: bandingkan f_B terhadap gugus lokal dengan 3 galaksi biru dari 95 anggota.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan spektrum evolusi populasi bintang (SPS) secara rinci (milik Buku 27). Sumber: Butcher &amp; Oemler (1984), ApJ 285, 426; Margoniner et al. (2001), ApJ 548, L143.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sifat populasi optik Bab 3 dengan proses quenching lingkungan di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung f_B tanpa koreksi-k sehingga galaksi muda dan tua pada redshift berbeda dibandingkan pada pita warna diam yang keliru.</p>
   </details>
-
   <details>
-  <summary><h3>C. Strangulasi Gas dan Pelecehan Gravitasi (*Galaxy Harassment*)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan jalur pemadaman pembentukan bintang jangka panjang bagi galaksi yang tidak melintas langsung di inti padat.</p>
+  <summary><h3>C. Deret Merah Ketat (Red Sequence) dan Kesenjangan Warna Gugus</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kemiringan dan sebaran deret merah sebagai jam evolusi sekaligus alat deteksi gugus fotometrik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan skala waktu pemadaman cepat (*ram-pressure stripping*, ~0,1–0,5 Gyr) dari *strangulation/starvation* (~2–4 Gyr) serta efek akumulatif *galaxy harassment*.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pengupasan halo gas panas tipis galaksi (*strangulation*) yang menghentikan pasokan bahan bakar baru; interaksi pasang surut kecepatan tinggi berulang (*harassment*) yang memanaskan cakram spiral menjadi eliptik kerdil atau S0; tanda kimia peninggian metalisitas bintang sebelum *quenching*.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>t_depl = M_gas / SFR waktu deplesi gas; τ_quench waktu tunda pemadaman pembentukan bintang (Gyr); Δv kecepatan papasan antar-galaksi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi impuls kecepatan pasang surut dalam pendekatan impuls: Δv_⊥ ≈ (2 G M_p b_i) / (v_rel b^2) untuk setiap papasan berparameter dampak b, lalu jumlahkan kuadrat impuls sepanjang lintasan orbit gugus.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk galaksi spiral bermassa gas dingin M_gas = 5,0 × 10^9 M_☉ dan SFR = 2,0 M_☉ yr^-1, apabila pasokan gas halo terhenti seketika oleh *strangulation*, maka cadangan gas habis dalam t_depl ≈ 2,5 Gyr — sebanding dengan skala waktu t_cross gugus. Latihan: bandingkan dampak energi ΔE ~ (Δv_⊥)^2 apabila v_rel naik dua kali lipat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Evolusi *quenching* global populasi galaksi lapangan lintas zaman diserahkan ke Buku 27.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi mekanisme *ram-pressure stripping* di Subbab 8B untuk menjelaskan asal-usul lengkap S0 di gugus.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap *galaxy–galaxy major merger* sering terjadi di dalam gugus kaya; dispersi kecepatan tinggi (σ_v > 800 km s^-1) justru membuat penampang penggabungan gravitasi menjadi sangat kecil.</p>
-  <p><strong>Sumber:</strong> Larson, R. B., Tinsley, B. M., &amp; Caldwell, C. N. (1980). The Evolution of Disk Galaxies and the Origin of S0 Galaxies. <em>ApJ</em>, 237, 692–707; Moore, B., et al. (1996). Galaxy Harassment and the Evolution of Clusters of Galaxies. <em>Nature</em>, 379, 613–616.</p>
+  <h4>Tujuan</h4><p>Menjelaskan asal fisis kemiringan relasi warna–magnitudo (relasi massa–metalitas) dan sempitnya sebaran deret merah pada gugus kaya.</p>
+  <h4>Poin bahasan</h4><p>Galaksi eliptis lebih terang tampak lebih merah karena metalitas lebih tinggi; sebaran intrinsik σ(U−V) kecil menandakan pembentukan bintang serentak dan tua; aplikasi sebagai penanda fotometrik redshift gugus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kemiringan deret merah m_rs = d(warna)/d(M); sebaran warna intrinsik σ_int setelah mengurangkan galat fotometrik σ_phot.</p>
+  <h4>Rumus &amp; prosedur</h4><p>σ_int² = σ_obs² − σ_phot². Prosedur pengukuran: lakukan regresi linier tangguh (biweight/RANSAC) pada diagram warna–magnitudo galaksi anggota, lalu evaluasi residual untuk menghitung σ_int.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gugus Coma, sebaran warna deret merah yang diamati σ_obs ≈ 0,045 mag dengan galat fotometrik σ_phot ≈ 0,020 mag, menghasilkan sebaran intrinsik σ_int = √(0,045² − 0,020²) ≈ 0,040 mag. Latihan: tafsirkan apa yang terjadi pada σ_int jika populasi eliptis gugus terbentuk dalam semburan baru z &lt; 0,5.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan rinci mengenai Cloud Biru dan Green Valley di lapangan umum berada di Buku 25 dan Buku 27. Sumber: Bower, Lucey, &amp; Ellis (1992), MNRAS 254, 601; Gladders &amp; Yee (2000), AJ 120, 2148.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar teknik pencarian gugus optik modern (Red-Sequence Cluster Survey) yang melengkapi Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Menafsirkan kemiringan deret merah murni sebagai perbedaan umur bintang semata tanpa memperhitungkan degenerasi umur–metalitas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Galaksi Pusat Paling Terang (BCG) dan Kanibalisme Galaksi</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis pertumbuhan galaksi eliptik paling masif di alam semesta pada titik minimum potensial gugus.</p>
+  <summary><h3>D. Galaksi Paling Terang Gugus (BCG/cD) dan Pertumbuhan Kanibalisme</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan perhatian pada fisika dinamis di pusat potensial gugus: gesekan dinamis, merger kering, dan pertumbuhan BCG.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung karakteristik profil cahaya diperluas tipe cD dan mengaitkan pertumbuhan massa BCG dengan penggabungan kering (*dry mergers*) serta gesekan dinamis.</p>
-  <h4>Poin bahasan</h4>
-  <p>Posisi khusus BCG di pusat potensial sinar-X/lensa (pergeseran offset BCG–pusat X sebagai indikator merger gugus); pertumbuhan massa bintang 2–3× sejak z ≈ 1 terutama lewat akresi galaksi pasif kecil; hubungan korelasi massa bintang BCG terhadap M_200 gugus (M_BCG ∝ M_200^α, α ≈ 0,3–0,4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>M_BCG massa bintang BCG (M_☉); R_off jarak proyeksi BCG terhadap puncak emisi sinar-X (kpc); n_Sersic indeks Sérsic (>4 pada cD).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan relasi skala empiris M_BCG ≈ M_0 (M_200 / 10^14 M_☉)^α dengan α ≈ 0,35. Nilai R_off / R_500 > 0,05 sering dipakai sebagai kriteria gugus tidak terelaksasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apabila dua gugus memiliki massa M_200 masing-masing 2,0 × 10^14 M_☉ dan 1,6 × 10^15 M_☉ (rasio 8×), maka dengan α = 0,35, massa BCG hanya meningkat sebesar 8^0,35 ≈ 2,07× (bukan 8×). Latihan: hitung rasio pertumbuhan M_BCG antara z = 1 dan z = 0 jika massa gugus bertambah tiga kali lipat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mekanisme umpan balik lubang hitam pusat BCG terhadap ICM sudah dirinci di Bab 7B.</p>
-  <h4>Keterkaitan</h4>
-  <p>Berakar langsung dari gesekan dinamis subhalo di Bab 6E dan menjadi batas dalam bagi cahaya intragugus di Subbab 8E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh bintang baru BCG terbentuk dari *cooling flow* gas intragugus; pengukuran spektral membuktikan dominasi populasi bintang tua berumur >10 Gyr.</p>
-  <p><strong>Sumber:</strong> De Lucia, G. &amp; Blaizot, J. (2007). The Hierarchical Formation of the Brightest Cluster Galaxies. <em>MNRAS</em>, 375, 2–14; Kravtsov, A. V., Vikhlinin, A., &amp; Meshcheryakov, A. (2018). <em>Astronomy Letters</em>, 44, 8–34.</p>
+  <h4>Tujuan</h4><p>Menjelaskan mekanisme tenggelamnya galaksi masif ke inti gugus melalui gesekan dinamis Chandrasekhar dan implikasinya bagi pertumbuhan BCG.</p>
+  <h4>Poin bahasan</h4><p>Gaya gesek dinamis sebanding dengan M_gal²; akumulasi merger minor kering (gas-poor) sejak z ~ 1; peran umpan balik AGN jet radio dari BCG mencegah pendinginan katastrofik ICM.</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu gesekan dinamis t_df; kepadatan massa latar ρ; logaritma Coulomb ln Λ; luminositas radio jet P_cav.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perkiraan orde waktu tenggelam: t_df ≈ (1,17 / ln Λ) · (r_i² v_c) / (G M_gal). Prosedur analisis: bandingkan t_df galaksi ber-massa berbeda pada radius awal r_i yang sama untuk menunjukkan segregasi massa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah galaksi masif 10¹² M☉ pada r_i = 0,5 Mpc di dalam potensial gugus v_c = 1000 km s⁻¹ memiliki t_df jauh lebih pendek dibanding galaksi kerdil 10¹⁰ M☉ (rasio faktor 100), sehingga galaksi masif cepat mengendap ke pusat membentuk/memperbesar BCG. Latihan: hitung rasio t_df antara M_1 = 5 × 10¹¹ M☉ dan M_2 = 10¹¹ M☉.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan integral Chandrasekhar penuh untuk ruang kecepatan Maxwellian (milik Buku 26). Sumber: Binney &amp; Tremaine (2008), Galactic Dynamics, Bab 8; Lauer et al. (2007), ApJ 662, 808.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan klasifikasi BM I di Bab 2 dengan umpan balik AGN inti dingin di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap BCG hanyalah ekor ekstrem dari fungsi luminositas Schechter tanpa jalur pertumbuhan khusus di pusat potensial.</p>
   </details>
-
   <details>
-  <summary><h3>E. Cahaya Intragugus (ICL) sebagai Pelacak Sejarah Penggabungan</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan selubung bintang tak terikat yang redup untuk memetakan potensial materi gelap gugus.</p>
+  <summary><h3>E. Cahaya Intragugus (ICL) sebagai Fosil Pasang Surut</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan komponen bintang difus tak terikat pada galaksi individu yang mengambang di potensial global gugus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung fraksi cahaya intragugus f_ICL dan mengevaluasi kemiripan kontur isofot ICL terhadap peta konvergensi lensa gravitasi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bintang-bintang yatim yang terlepas dari galaksi satelit melalui *tidal stripping*; kecerahan permukaan sangat rendah (μ_V > 26,5 mag arcsec^-2); kontribusi 10–30% total cahaya bintang gugus; peran observasi citra dalam (JWST, Euclid, Roman) menjadikan ICL sebagai penelusur distribusi materi gelap bebas-gas.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>f_ICL = L_ICL / (L_BCG + L_gal + L_ICL); μ kecerahan permukaan (mag arcsec^-2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pemisahan komponen optik: lakukan masking galaksi satelit, lalu cocokkan profil cahaya radial ganda (Sérsic inti BCG + komponen eksponensial/Sérsic landai ICL) atau gunakan ambang kecerahan permukaan tetap μ_V > 26,5 mag arcsec^-2.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apabila pada suatu gugus terukur L_ICL = 1,8 × 10^12 L_☉, L_BCG = 1,2 × 10^12 L_☉, dan total luminositas galaksi anggota lain L_gal = 9,0 × 10^12 L_☉, maka f_ICL = 1,8 / 12,0 = 0,15 (15%). Latihan: evaluasi bias f_ICL jika *sky subtraction* berlebih sebesar 0,5 mag arcsec^-2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teknik reduksi citra astronomi optik untuk penghapusan hamburan cahaya PSF bintang terang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup siklus pembahasan komponen dalam-gugus sebelum berpindah ke survei statistik populasi gugus pada Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamaratakan batas pemisahan BCG–ICL di semua redshift tanpa mengoreksi peredupan kecerahan permukaan kosmologis (1 + z)^4.</p>
-  <p><strong>Sumber:</strong> Mihos, J. C., et al. (2005). Diffuse Light in the Virgo Cluster. <em>ApJ</em>, 631, L41–L44; Montes, M. &amp; Trujillo, I. (2019). Intracluster Light: A Luminous Tracer for Dark Matter in Clusters of Galaxies. <em>MNRAS</em>, 482, 2838–2851.</p>
+  <h4>Tujuan</h4><p>Mengukur fraksi cahaya intragugus f_ICL dan menafsirkan asal-usulnya dari pengupasan pasang surut serta merger galaksi anggota.</p>
+  <h4>Poin bahasan</h4><p>Kecerahan permukaan sangat redup (μ_V &gt; 26,5 mag arcsec⁻²); menyumbang 10–40% dari total cahaya bintang gugus; korelasi distribusi ICL dengan peta kontur lensa gravitasi lemah materi gelap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi cahaya intragugus f_ICL = L_ICL / (L_ICL + L_BCG + L_sat); ambang kecerahan permukaan pemisah μ_cut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Integrasi fotometrik: L_ICL = ∬_{μ &gt; μ_cut} I(x, y) dx dy. Prosedur pemodelan: kurangkan seluruh galaksi satelit (masking), dekomposisi profil cahaya BCG dengan dua fungsi Sérsic atau lebih, lalu isolasi komponen ekses luar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gugus kaya lokal seperti Virgo dan Coma, komponen ICL berkontribusi sekitar 10–25% luminositas optik total gugus, bahkan dapat mencapai ~40% pada gugus fosil atau gugus relaks lanjut. Latihan: uraikan mengapa penentuan μ_cut yang terlalu terang dapat memicu bias atas pada f_ICL.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemrosesan citra langit dalam maupun pengurangan cahaya zodiak JWST/HST secara teknis. Sumber: Mihos et al. (2005), ApJ 631, L41; Montes &amp; Trujillo (2019), MNRAS 482, 2838.</p>
+  <h4>Keterkaitan</h4><p>Mengikat Bab 3 dengan pemetaan massa gelap tak langsung di Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan seluruh halo bintang BCG dengan ICL tanpa memperhatikan transisi gradien warna dan kecepatan dispersinya.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Katalog Gugus Multi-Panjang Gelombang dan Fungsi Seleksi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerjemahkan fisika gugus individu menjadi sampel statistik seluruh langit yang terkendali biasnya—kunci mutlak sebelum menarik parameter kosmologi dari cacah gugus.</p>
-
+<summary><h2>Bab 4: Dinamika Gugus, Dispersi Kecepatan, dan Massa Virial</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan penerapan teorema virial klasik yang digunakan Fritz Zwicky pada tahun 1933 pada gugus Coma, estimator massa terproyeksi modern, dan kendala asumsi kesetimbangan serta anisotropi orbit.</p>
   <details>
-  <summary><h3>A. Algoritma Seleksi Optik: *Red-Sequence* dan redMaPPer</h3></summary>
-  <p><strong>Catatan:</strong> Mencari gugus dari kepadatan berlebih galaksi eliptik merah dalam ruang warna–posisi tiga dimensi.</p>
+  <summary><h3>A. Teorema Virial Skalar dan Bukti Historis Zwicky (1933)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedah perhitungan legendaris Zwicky atas gugus Coma beserta pembaruan modern atas parameter jarak dan gas ICM.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kekayaan probabilistik λ redMaPPer dan mengidentifikasi sumber utama kontaminasi proyeksi optik.</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip pita deret merah (*red sequence*) yang seragam pada populasi galaksi tua gugus; penentuan redshift fotometrik akurat σ_z / (1+z) ≈ 0,01; algoritma *matched filter* redMaPPer pada survei SDSS/DES; kelemahan utama berupa efek proyeksi filamen sejajar garis pandang.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>λ = Σ p_mem,i kekayaan probabilistik (jumlah probabilitas keanggotaan di atas batas luminositas 0,2 L_★); p_mem,i probabilitas galaksi i menjadi anggota gugus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung probabilitas keanggotaan masing-masing galaksi p_mem,i menggunakan bobot spasial (filter NFW terproyeksi), filter warna Gaussian di sekitar model *red-sequence* c(z), dan fungsi luminositas Schechter; lalu jumlahkan dalam radius potong R_λ = 1,0 (λ/100)^0,2 h^-1 Mpc.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah wilayah memiliki 120 galaksi kandidat di sekitar R_λ dengan rata-rata probabilitas keanggotaan 0,65 akibat latar belakang moderat, maka λ ≈ 78. Pada kalibrasi DES, λ ≈ 78 bersesuaian dengan massa rata-rata M_200m ~ 5–6 × 10^14 M_☉. Latihan: bandingkan dampak proyeksi 20 galaksi filamen bermuatan p_mem = 0,5 pada λ dan estimasi massa.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas arsitektur pembelajaran mesin (*deep learning*) deteksi gugus optik generasi baru.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi metode komplementer bagi seleksi sinar-X (Subbab 9B) dan seleksi SZ (Subbab 9C) dalam katalog gabungan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap gugus hasil seleksi optik selalu merupakan sistem tervirialisasi tunggal; sistem terproyeksi ganda menaikkan *bias* sinyal lensa lemah (*optical selection bias*).</p>
-  <p><strong>Sumber:</strong> Rykoff, E. S., et al. (2014). redMaPPer. I. Algorithm and SDSS DR8 Catalog. <em>ApJ</em>, 785, 104; Gladders, M. D. &amp; Yee, H. K. C. (2000). A New Method For Galaxy Cluster Detection. <em>AJ</em>, 120, 2148–2162.</p>
+  <h4>Tujuan</h4><p>Menurunkan estimator massa virial M_vir dari teorema virial skalar dan mengulang perhitungan Zwicky (1933) untuk gugus Coma dengan konstanta Hubble modern.</p>
+  <h4>Poin bahasan</h4><p>Persamaan 2K + U = 0 dalam kesetimbangan gravitasi; konversi dispersi kecepatan satu dimensi ke tiga dimensi ⟨v²⟩ = 3σ_los²; koreksi hasil Zwicky dari M/L ~ 500 akibat skala H₀ lama (558 km s⁻¹ Mpc⁻¹) ke nilai modern.</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi kinetik total K = (1/2) M ⟨v²⟩; energi potensial gravitasi U = −α G M² / R_eff; radius harmonik/virial R_v; faktor geometri α ≈ 0,5–1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>2K + U = 0 ⇒ M_vir ≈ 3 σ_los² R_v / G (dengan asumsi isotropi orbit dan kesetimbangan). Prosedur: ukur z dan v_los puluhan hingga ratusan galaksi anggota, hitung σ_los, ukur R_v dari posisi proyeksi, lalu hitung M_vir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan σ_los ≈ 1000 km s⁻¹ = 10⁶ m s⁻¹ dan R_v ≈ 1,5 Mpc ≈ 4,63 × 10²² m, M_vir ≈ 3(10¹²)(4,63 × 10²²) / (6,674 × 10⁻¹¹) ≈ 2,08 × 10⁴⁵ kg ≈ 1,05 × 10¹⁵ M☉. Bandingkan dengan massa bintang semata (~5 × 10¹³ M☉). Latihan: hitung perubahan M_vir jika σ_los dikoreksi turun 15% akibat penghapusan interloper.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas modifikasi gravitasi seperti MOND maupun teori gravitasi alternatif (di luar cakupan utama buku ini). Sumber: Zwicky (1933), Helvetica Physica Acta 6, 110; Bovy, Dynamics and Astrophysics of Galaxies, Bab 6.1 (https://galaxiesbook.org/chapters/I-05.-Masses-of-Spherical-Stellar-Systems_1-Dark-matter-in-the-Coma-cluster.html).</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembanding independen bagi massa sinar-X (Bab 8) dan lensa gravitasi (Bab 9).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rasio M/L ~ 500 dari Zwicky (1933) tanpa mengoreksi kesalahan skala H₀ tahun 1933 dan tanpa memasukkan massa gas ICM panas.</p>
   </details>
-
   <details>
-  <summary><h3>B. Seleksi Sinar-X: ROSAT hingga eROSITA eRASS1</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan emisi plasma ICM sebagai filter alamiah melawan proyeksi palsu galaksi.</p>
+  <summary><h3>B. Estimator Dispersi Kecepatan Biweight dan Pengukuran Radius Harmonik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengajarkan metode statistik tangguh untuk menghitung σ_los ketika sampel anggota kecil atau terkontaminasi outlier.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung fungsi seleksi probabilitas deteksi P(det | M, z) survei sinar-X dan menjelaskan perbedaan kemurnian katalog eRASS1 dibanding survei optik.</p>
-  <h4>Poin bahasan</h4>
-  <p>Keunggulan utama sinar-X (ketergantungan n_e^2 menjamin deteksi hanya pada sumur potensial sejati); survei separuh langit eRASS1 pita 0,3–2,3 keV (12.247 gugus terkonfirmasi dalam sampel kosmologi); parameter *extent likelihood* untuk memisahkan gugus diperluas dari sumber titik AGN; batas deteksi redshift.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>L_ext *extent likelihood*; f_lim batas fluks deteksi instrumen (W m^-2); A_eff luas efektif teleskop (cm^2 atau m^2); C_count jumlah foton bersih.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jumlah foton teramati dalam waktu eksposur t_exp: N_ph = t_exp × A_eff × F_X / ⟨E_ph⟩. Probabilitas deteksi P(det | M, z) diperoleh melalui konvolusi relasi L_X–M (bersebaran log-normal) terhadap fungsi kelengkapan simulasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk eROSITA (t_exp ≈ 200 s di rata-rata langit, A_eff ≈ 1300 cm^2 pada 1 keV), sumber dengan F_X = 5,0 × 10^-14 erg s^-1 cm^-2 (5×10^-17 W m^-2) dan ⟨E_ph⟩ = 1,0 keV = 1,602×10^-9 erg menghasilkan N_ph ≈ 200 × 1300 × (5×10^-14) / (1,602×10^-9) ≈ 8,1 foton (memerlukan wilayah ekuatorial/kutub yang jauh lebih dalam untuk klasifikasi *extended*). Latihan: hitung N_ph di kutub ekliptika dengan t_exp = 2000 s.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rincian desain instrumen cermin Wolter-I dan detektor pnCCD di luar cakupan buku 30.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyediakan struktur fungsi seleksi bagi hasil kosmologi eRASS1 di Bab 17B dan perbandingan PSZ2 di Bab 18D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan kontaminasi AGN kuat di pusat gugus (*cool-core*) yang dapat menyamarkan sumber diperluas menjadi sumber titik sehingga lolos dari katalog gugus.</p>
-  <p><strong>Sumber:</strong> Bulbul, E., et al. (2024). The SRG/eROSITA All-Sky Survey: The First Catalog of Galaxy Clusters and Groups in the Western Galactic Hemisphere. <em>A&amp;A</em>; Ghirardini, V., et al. (2024). eRASS1 Cosmology.</p>
+  <h4>Tujuan</h4><p>Memilih dan menerapkan estimator skala biweight Tukey dibanding deviasi baku sampel biasa untuk menentukan σ_los gugus galaksi.</p>
+  <h4>Poin bahasan</h4><p>Kelemahan simpangan baku klasik terhadap interloper; definisi radius harmonik rata-rata R_H; koreksi proyeksi π/2 antara radius proyeksi dan radius tiga dimensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Estimator lokasi biweight C_BI dan skala biweight S_BI (Beers, Flynn, &amp; Gebhardt 1990); median deviasi absolut MAD; radius harmonik R_H.</p>
+  <h4>Rumus &amp; prosedur</h4><p>R_v = (π/2) R_H dengan R_H⁻¹ = [2 / (N(N−1))] ∑_{i&lt;j} R_{ij}⁻¹. Untuk sampel besar simetris, S_BI mendekati σ_los Gaussian namun kebal terhadap outlier jauh. Prosedur: terapkan clipping 3σ atau teknik shifting gapper sebelum menghitung S_BI.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gugus berisi 25 galaksi anggota, satu galaksi latar belakang pada Δv = +4500 km s⁻¹ dapat menggandakan deviasi baku biasa dari 750 menjadi &gt; 1100 km s⁻¹, sementara S_BI tetap stabil di sekitar ~770 km s⁻¹. Latihan: tuliskan urutan langkah penghitungan R_H dari pasangan posisi 2D lima galaksi anggota.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan analitik fungsi pengaruh estimator statistik tangguh secara matematis mendalam. Sumber: Beers, Flynn, &amp; Gebhardt (1990), AJ 100, 32; Girardi et al. (1998), ApJ 505, 74.</p>
+  <h4>Keterkaitan</h4><p>Menentukan ketelitian massa virial pada Subbab A dan kalibrasi relasi M–σ_v di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan galaksi pasangan sangat dekat (R_ij → 0) ke rumus R_H tanpa batas minimum, yang membuat R_v runtuh mendekati nol.</p>
   </details>
-
   <details>
-  <summary><h3>C. Seleksi Efek SZ: Filter Spasial–Spektral Multi-Frekuensi</h3></summary>
-  <p><strong>Catatan:</strong> Menemukan gugus paling masif di alam semesta hampir tanpa bias redshift dengan pemindaian milimeter.</p>
+  <summary><h3>C. Persamaan Jeans Sferis dan Degenerasi Massa–Anisotropi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan bagaimana profil dispersi kecepatan radial tidak cukup secara tunggal memisahkan profil massa dari anisotropi orbit β.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep *Matched Multi-Filter* (MMF) untuk memisahkan sinyal tSZ gugus dari CMB primer dan sumber debu ekstragalaksi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip *matched filtering* pada ruang harmonik bola (kombinasi bobot frekuensi f(x) dan profil tekanan universal GNFW); batas massa hampir datar terhadap redshift (M_500 ≳ 3×10^14 M_☉ pada SPT/ACT hingga z ≈ 1,5); rasio sinyal terhadap derau (SNR) sebagai observabel utama.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>ξ = SNR deteksi filter SZ; M_500,SZ estimasi massa proksi; θ_500 ukuran sudut inti tekanan gugus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Filter optimal di ruang Fourier: Ψ(k, ν) ∝ [N^-1(k, ν) τ(k, ν)] / ∫ τ^T N^-1 τ d^2k, di mana N(k, ν) adalah matriks kovarians derau (CMB + instrumen + sumber titik) dan τ(k, ν) profil spasial-spektral tSZ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apabila batas katalog menuntut ξ ≥ 4,5, sementara sebaran derau instrumen memberikan σ_ξ = 1, maka gugus dengan nilai sejati μ_ξ = 3,5 tetap memiliki peluang terdeteksi ~15,9% (efek *Eddington bias* yang menggelembungkan estimasi massa rata-rata di dekat ambang potong). Latihan: hitung peluang deteksi jika μ_ξ = 5,0.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas metode *foreground cleaning* peta CMB global secara terperinci.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi pembahasan efek SZ di Bab 4 dan melandasi fungsi seleksi Planck PSZ2 di Bab 18D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap batas massa survei SZ persis konstan pada setiap ukuran sudut; gugus sangat dekat (θ_500 ≫ berkas) atau sangat jauh (terkompresi oleh berkas Planck ~10′) mengalami penurunan SNR.</p>
-  <p><strong>Sumber:</strong> Melin, J.-B., Bartlett, J. G., &amp; Delabrouille, J. (2006). Catalog Extraction in SZ Cluster Surveys: A Matched Filter Approach. <em>A&amp;A</em>, 459, 341–352; Planck Collaboration (2016). <em>A&amp;A</em>, 594, A27.</p>
+  <h4>Tujuan</h4><p>Menjelaskan parameter anisotropi kecepatan β(r) serta keterbatasannya pada pengukuran massa dinamis gugus galaksi.</p>
+  <h4>Poin bahasan</h4><p>Persamaan Jeans sferis stasioner; definisi β = 1 − (σ_θ² + σ_φ²)/(2σ_r²); orbit radial (β &gt; 0), isotropik (β = 0), tangensial (β &lt; 0); degenerasi massa–anisotropi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kerapatan jumlah galaksi pelacak ν(r); dispersi kecepatan radial σ_r(r) dan tangensial σ_t(r); profil massa tertutup M(&lt;r).</p>
+  <h4>Rumus &amp; prosedur</h4><p>d(ν σ_r²)/dr + (2β/r) ν σ_r² = −ν G M(&lt;r) / r². Prosedur analisis: gabungkan profil σ_los(R) dengan skewness/kurtosis profil kecepatan garis pandang (momen Gauss–Hermite h₄) untuk memecahkan degenerasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tepi gugus (r ~ R₂₀₀), galaksi yang baru jatuh masuk cenderung memiliki orbit radial (β ≈ 0,4–0,6), sedangkan populasi eliptis tua di inti mendekati orbit isotropik (β ≈ 0). Mengasumsikan β = 0 di tepi menghasilkan bias sistematis pada M(&lt;r). Latihan: uji tanda suku (2β/r) ν σ_r² untuk β = 0,5 dan β = −0,5.</p>
+  <h4>Batas Cakupan</h4><p>Penurunan lengkap persamaan Jeans dari persamaan Boltzmann tanpa tumbukan merupakan cakupan Buku 26. Sumber: Binney &amp; Tremaine (2008), Galactic Dynamics, Bab 4.8; Biviano et al. (2013), A&amp;A 558, A1.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan ketidakpastian dinamis yang dipadankan dengan profil massa lensa lemah di Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan orbit galaksi seluruh gugus bersifat isotropik di luar radius inti tanpa menguji parameter β(r).</p>
   </details>
-
   <details>
-  <summary><h3>D. Kontaminasi, Kemurnian, dan Kelengkapan Sampel</h3></summary>
-  <p><strong>Catatan:</strong> Mengukur integritas katalog statistik menggunakan metrik terstandar terhadap simulasi *mock*.</p>
+  <summary><h3>D. Suku Tekanan Permukaan dalam Teorema Virial Terpotong</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengoreksi overestimasi massa virial akibat mengabaikan aliran massa masuk pada batas radius observasi b.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kemurnian (*purity*), kelengkapan (*completeness*), serta koreksi *Malmquist* dan *Eddington bias* pada sampel terbatas-fluks.</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi kemurnian TP/(TP+FP) dan kelengkapan TP/(TP+FN); efek *Malmquist bias* (sampel terbatas fluks memilih objek paling terang dari sebaran intrinsik); efek *Eddington bias* akibat kemiringan curam fungsi massa halo (lebih banyak halo kecil naik melewati ambang daripada halo besar turun); validasi lewat simulasi *lightcone*.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>P_cat kemurnian katalog; C_cat kelengkapan katalog; Δln L bias *Malmquist*; γ kemiringan lokal fungsi massa d ln n / d ln M.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aproksimasi koreksi *Malmquist bias* untuk fungsi massa dengan kemiringan lokal γ dan sebaran observabel σ_lnO: Δ⟨ln O | M⟩ ≈ −γ σ_lnO^2 (untuk sampel terbatas ambang fluks). Pastikan tanda bias dipahami: γ < 0 menggeser observabel ke atas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk gugus di ujung masif dengan γ = −4 dan sebaran intrinsik σ_lnL = 0,25, *Eddington/Malmquist bias* menggeser rata-rata luminositas objek terpilih ke atas sebesar Δ⟨ln L⟩ ≈ −(−4)(0,0625) = +0,25 (faktor exp(0,25) ≈ 1,28 atau +28% terlalu terang). Latihan: hitung besar bias jika σ_lnO diturunkan menjadi 0,10 dengan memakai proksi Y_SZ.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas metode inferensi MCMC/Nested Sampling penuh (diringkas pada Bab 17B).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi gerbang kontrol kualitas wajib bagi perhitungan cacah gugus kosmologis dN/dM dz di Bab 11 dan Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan *Eddington bias* pada ambang potong massa rendah saat membandingkan data jumlah gugus terhadap prediksi teori.</p>
-  <p><strong>Sumber:</strong> Mantz, A., et al. (2010). The Observed Growth of Massive Galaxy Clusters. <em>MNRAS</em>, 406, 1759–1772; Allen, S. W., Evrard, A. E., &amp; Mantz, A. B. (2011). Cosmological Parameters from Observations of Galaxy Clusters. <em>ARAA</em>, 49, 409–470.</p>
+  <h4>Tujuan</h4><p>Menjelaskan fungsi suku tekanan permukaan 3P(b)V pada teorema virial terpotong agar massa gugus di dalam R₂₀₀ tidak ditaksir terlalu tinggi.</p>
+  <h4>Poin bahasan</h4><p>Gugus bukan sistem terisolasi di tak hingga; suku koreksi 3P_V ≈ (0,15–0,25) × 2K pada b = R₂₀₀; koreksi massa virial terkoreksi M_corr = M_vir − C_surf.</p>
+  <h4>Definisi &amp; notasi</h4><p>Radius pengamatan b; tekanan permukaan dinamis galaksi P(b); parameter koreksi fraksional C_surf/M_vir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>2K + U − 3P(b)V = 0 ⇒ M_corr(&lt;b) = M_vir(&lt;b) [1 − 4π b³ ρ_g(b) σ_r²(b) / ∫ 4π r² ρ_g(r) σ²(r) dr]. Prosedur: gunakan profil NFW untuk memprediksi fraksi koreksi permukaan pada b/r_s tertentu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk profil massa NFW dengan konsentrasi c = 4, memotong teorema virial di b = R₂₀₀ tanpa suku tekanan permukaan mengakibatkan overestimasi massa sekitar 15–20%. Latihan: hitung M_corr jika M_vir mentah = 8,0 × 10¹⁴ M☉ dan koreksi permukaan C_surf/M_vir = 0,18.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan analitik akresi sekunder sferis Bertschinger (1985). Sumber: The &amp; White (1986), AJ 92, 1248; Girardi et al. (1998), ApJ 505, 74.</p>
+  <h4>Keterkaitan</h4><p>Menyambung langsung ke bias hidrostatik di Bab 8 dan definisi batas halo R₂₀₀ di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan rumus M_vir = 3σ² R_v / G secara mentah pada data yang terpotong di R₅₀₀ lalu membandingkannya langsung dengan M₅₀₀ sinar-X.</p>
   </details>
-
   <details>
-  <summary><h3>E. Penelusuran Redshift Spektroskopi dan Fotometrik</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan kepastian jarak tiga dimensi setiap kandidat gugus dalam katalog survei luas.</p>
+  <summary><h3>E. Metode Kaustik untuk Menentukan Massa hingga Radius Jatuh Masuk</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan metode non-parametrik profil kecepatan lolos di luar R₂₀₀ yang tidak menuntut asumsi kesetimbangan virial.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan ketelitian serta biaya pengamatan antara redshift fotometrik multi-pita dan konfirmasi spektroskopi multi-objek.</p>
-  <h4>Poin bahasan</h4>
-  <p>Batas galat fotometrik σ_z / (1+z) ≈ 0,01–0,03 (cukup untuk kosmologi cacah tetapi tidak cukup untuk dinamika virial); metode *4000 Å break* pada galaksi eliptik merah; konfirmasi spektroskopi (SDSS, DESI, 4MOST) untuk mematahkan superposisi dua gugus berbeda redshift; efek *catastrophic outliers*.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Δz = (z_phot − z_spec)/(1+z_spec) galat ternormalisasi; η fraksi *outlier* dengan |Δz| > 0,15.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi akurasi sampel melalui deviasi standar *normalized median absolute deviation*: σ_NMAD = 1,48 × median(|Δz − median(Δz)|).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika pada z = 0,50 sebuah katalog memiliki σ_NMAD = 0,02, maka ketidakpastian jarak komoving Δr_c ≈ (c/H(0,5)) × σ_NMAD × (1+z) ≈ 3300 × 0,02 × 1,5 ≈ 99 Mpc — terlalu lebar untuk mengukur kecepatan pekuliar atau keanggotaan virial, tetapi masih memadai untuk bin cacah Δz = 0,1. Latihan: hitung Δr_c yang bersesuaian dengan galat spektroskopi σ_z = 0,0002.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Teknik pengurangan spektrum CCD spektrograf di luar cakupan buku 30.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan data katalog (Bab 9) dengan pemetaan struktur tiga dimensi filamen dan void pada Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membangun peta struktur filamen 3D menggunakan redshift fotometrik sehingga struktur pipih berubah memanjang secara semu sepanjang garis pandang.</p>
-  <p><strong>Sumber:</strong> Rykoff, E. S., et al. (2016). The RedMaPPer Galaxy Cluster Catalog From DES Science Verification Data. <em>ApJS</em>, 224, 1; DESI Collaboration (2024). Survey Validation Data Release.</p>
+  <h4>Tujuan</h4><p>Memahami prinsip batas kaustik pada diagram fase proyeksi (R, v_los) untuk mengekstrak profil massa M(&lt;r) pada daerah non-virial (1–3 R₂₀₀).</p>
+  <h4>Poin bahasan</h4><p>Bentuk terompet kurva kecepatan lolos v_esc(R) pada diagram (R, Δv); hubungan amplitudo kaustik A(R) dengan potensial gravitasi Φ(r); keunggulan bebas asumsi kesetimbangan hidrostatik maupun virial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Amplitudo kaustik A(R) = max|v_los − v_cl| sebagai setengah lebar terompet kerapatan fase; faktor kalibrasi anisotropi F_β ≈ 0,5–0,7.</p>
+  <h4>Rumus &amp; prosedur</h4><p>G M(&lt;r) = (F_β / 2) ∫₀^r A²(R) dR. Prosedur: estimasi kerapatan fase f_q(R, v) memakai kernel adaptif, tentukan isokontur optimal κ yang meminimalkan variasi ⟨v_esc²⟩, lalu integrasikan A²(R).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tepi gugus r = 3 Mpc (di luar R₂₀₀), amplitudo kaustik A(R) meluruh lembut dari ~1800 km s⁻¹ di pusat menuju ~600 km s⁻¹ di luar, memungkinkan penentuan profil massa hingga zona turnaround. Latihan: evaluasi mengapa metode kaustik memerlukan ratusan redshift galaksi per gugus.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas algoritma pemrograman kernel adaptif 2D secara baris per baris. Sumber: Diaferio &amp; Geller (1997), ApJ 481, 633; Diaferio (1999), MNRAS 309, 610.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan penting antara inti virial Bab 4 dan filamen di sekitar gugus Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan metode kaustik pada gugus miskin yang hanya memiliki &lt; 20 redshift anggota.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Pertumbuhan Linear Struktur dan Spektrum Daya Materi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini berpindah dari gugus individual ke teori perturbasi kosmologi yang melahirkan seluruh struktur skala besar, merumuskan pertumbuhan kontras kerapatan δ, spektrum daya P(k), dan normalisasi σ_8/S_8.</p>
-
+<summary><h2>Bab 5: Medium Intragugus (ICM) dan Emisi Sinar-X Bremsstrahlung Termal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan fisika plasma panas yang mengisi ruang antar-galaksi di dalam gugus, mekanisme radiasi bremsstrahlung termal, serta pengayaan logam berat dari supernova.</p>
   <details>
-  <summary><h3>A. Instabilitas Jeans dalam Alam Semesta Mengembang</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan persamaan diferensial pertumbuhan kontras kerapatan materi tanpa tekanan di atas latar Friedmann.</p>
+  <summary><h3>A. Temperatur Virial dan Sifat Dasar Plasma ICM</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa gas intragugus bersuhu puluhan juta Kelvin (1–15 keV) dan terionisasi sempurna.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan persamaan δ̈ + 2 H δ̇ − 4π G ρ̄_m δ = 0 dan menjelaskan perbedaan pertumbuhan pangkat pada semesta mengembang dibanding pertumbuhan eksponensial statis.</p>
-  <h4>Poin bahasan</h4>
-  <p>Variabel kontras kerapatan δ(x, t) = [ρ(x, t) − ρ̄]/ρ̄; sistem kontinuitas–Euler–Poisson dalam koordinat komoving; suku redaman Hubble 2Hδ̇; solusi tumbuh D_+(t) ∝ a(t) pada era dominasi materi (Einstein–de Sitter) vs pembekuan pertumbuhan pada era energi gelap.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>δ kontras kerapatan tak berdimensi; a(t) = (1+z)^-1 faktor skala; H = ȧ/a parameter Hubble (s^-1); ρ̄_m(t) kerapatan materi latar (kg m^-3).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mode di bawah panjang Jeans (λ ≪ λ_J), abaikan suku tekanan: δ̈ + 2 H δ̇ − (3/2) Ω_m(a) H^2 δ = 0. Substitusikan a(t) ∝ t^(2/3) (Ω_m = 1) untuk memverifikasi solusi tumbuh δ_+ ∝ t^(2/3) ∝ a.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah fluktuasi materi gelap memiliki amplitudo awal δ_i = 1,0 × 10^-3 pada rekombinasi (z = 1100) dalam semesta Einstein–de Sitter murni, maka pada z = 0 fluktuasi linear akan bertumbuh menjadi δ_0 = δ_i × (1 + 1100) ≈ 1,10 (sudah memasuki rezim non-linear!). Latihan: evaluasi reduksi faktor pertumbuhan bila energi gelap mulai mendominasi sejak z ≈ 0,3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Derivasi perturbasi metrik relativistik untuk skala melampaui horizon Hubble (k < aH/c) tidak dibahas (merujuk Buku 48/53).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pondasi matematis bagi fungsi pertumbuhan linear (Subbab 10B) dan keruntuhan sferis (Bab 11A).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap perturbasi baryon dapat tumbuh bebas sejak era awal; sebelum rekombinasi tekanan radiasi menekan pertumbuhan baryon sementara materi gelap sudah mulai meruntuh.</p>
-  <p><strong>Sumber:</strong> Peebles, P. J. E. (1980). <em>The Large-Scale Structure of the Universe</em>, Princeton University Press; Mo, H., van den Bosch, F., &amp; White, S. (2010). <em>Galaxy Formation and Evolution</em>, Ch. 4, Cambridge University Press.</p>
+  <h4>Tujuan</h4><p>Menaksir temperatur virial T_X gas intragugus dari dispersi kecepatan galaksi σ_los atau massa gugus M₅₀₀.</p>
+  <h4>Poin bahasan</h4><p>Pemanasan kejutan akresi selama kolaps gravitasi; kerapatan elektron n_e ≈ 10⁻⁴–10⁻² cm⁻³; berat molekul rata-rata μ ≈ 0,60; kesetimbangan energi kinetik per partikel antara galaksi dan gas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Temperatur dalam satuan energi k_B T (1 keV = 1,1605 × 10⁷ K); berat molekul rata-rata μ ≈ 0,60; parameter rasio energi spesifik β_spec = μ m_p σ_los² / (k_B T).</p>
+  <h4>Rumus &amp; prosedur</h4><p>k_B T ≈ μ m_p σ_los² / β_spec. Untuk β_spec ≈ 1, k_B T ≈ 6,2 keV · (σ_los / 1000 km s⁻¹)². Prosedur: ukur σ_los optik atau fitting spektrum sinar-X untuk k_B T, lalu hitung β_spec guna menilai kesetimbangan termal–dinamis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gugus Coma memiliki σ_los ≈ 1010 km s⁻¹ dan temperatur ICM rata-rata k_B T ≈ 8,2 keV (≈ 9,5 × 10⁷ K), memberikan β_spec ≈ (0,60 × 1,673 × 10⁻²⁷ × 1,02 × 10¹²) / (8,2 × 1,602 × 10⁻¹⁶) ≈ 0,78. Latihan: taksir k_B T untuk gugus Virgo (σ_los ≈ 700 km s⁻¹) dengan β_spec = 1,0.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas plasma non-termal berenergi sangat tinggi (sinar kosmik) maupun mekanisme percepatan Fermi. Sumber: Sarazin (1988), X-ray Emission from Clusters of Galaxies, Bab 2–3 (https://ned.ipac.caltech.edu/level5/March02/Sarazin/book.pdf).</p>
+  <h4>Keterkaitan</h4><p>Menetapkan parameter T_X dasar untuk Bab 6 (profil beta) dan Bab 7 (efek SZ).</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan massa per partikel plasma sama dengan massa proton m_p tanpa faktor berat molekul rata-rata μ ≈ 0,60 untuk gas terionisasi penuh.</p>
   </details>
-
   <details>
-  <summary><h3>B. Faktor Pertumbuhan Linear D(z) dan Laju Pertumbuhan f(z)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung redaman pertumbuhan struktur akibat percepatan ekspansi oleh energi gelap.</p>
+  <summary><h3>B. Emisivitas Bremsstrahlung Termal (Free-Free) Relativistik Ringan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memformulasikan spektrum kontinum sinar-X ICM dan ketergantungannya pada n_e, n_i, serta T.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung faktor pertumbuhan linear ternormalisasi D(z) serta aproksimasi Linder f(z) ≈ Ω_m(z)^γ dalam kosmologi ΛCDM.</p>
-  <h4>Poin bahasan</h4>
-  <p>Solusi integral Heath untuk D(a); definisi laju pertumbuhan logaritmik f ≡ d ln D / d ln a; indeks pertumbuhan γ ≈ 0,55 untuk relativitas umum standar; bagaimana pengujian f(z) dapat membedakan energi gelap dari teori gravitasi termodifikasi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>D(z) faktor pertumbuhan linear (D(0) = 1); f(z) laju pertumbuhan tak berdimensi; Ω_m(z) = Ω_m0 (1+z)^3 / E^2(z); γ indeks pertumbuhan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Integral faktor pertumbuhan: D(a) ∝ H(a) ∫_0^a da′ / [a′ H(a′)]^3. Untuk estimasi cepat ΛCDM datar: f(z) ≈ [Ω_m(z)]^0,55.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada kosmologi datar dengan Ω_m0 = 0,30 dan Ω_Λ0 = 0,70, pada z = 0 diperoleh f(0) ≈ (0,30)^0,55 ≈ 0,516. Bandingkan dengan z = 1,0 di mana E^2(1) = 0,30×8 + 0,70 = 3,10 dan Ω_m(1) = 2,40/3,10 ≈ 0,774, sehingga f(1) ≈ (0,774)^0,55 ≈ 0,868. Latihan: hitung nilai f(0,5) dan jelaskan mengapa energi gelap melemahkan pertumbuhan lokal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas parameterisasi teori gravitasi f(R) atau Horndeski secara mendalam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Nilai f(z) langsung muncul dalam koefisien distorsi ruang redshift Kaiser (Bab 15B) dan laju pembentukan gugus (Bab 11).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan f(z) = 1 (nilai Einstein–de Sitter) pada alam semesta lokal yang sudah didominasi energi gelap.</p>
-  <p><strong>Sumber:</strong> Linder, E. V. (2005). Cosmic Growth History and Expansion History. <em>Phys. Rev. D</em>, 72, 043529; Carroll, S. M., Press, W. H., &amp; Turner, E. L. (1992). <em>ARAA</em>, 30, 499–542.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan menghitung emisivitas bremsstrahlung termal ε_ν^ff dan menentukan temperatur elektron k_B T dari kemiringan eksponensial spektrum.</p>
+  <h4>Poin bahasan</h4><p>Interaksi Coulomb elektron–ion; ketergantungan ε_ν ∝ n_e n_i Z² T⁻¹/² exp(−hν/k_B T); faktor Gaunt g_ff; penentuan T dari posisi cutoff energi tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Emisivitas spektral ε_ν^ff (erg cm⁻³ s⁻¹ Hz⁻¹ atau W m⁻³ Hz⁻¹); faktor Gaunt terintegrasi termal g_ff(ν, T); energi foton E = hν.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ε_ν^ff = 6,8 × 10⁻³⁸ Z² n_e n_i T⁻¹/² g_ff(ν, T) exp(−hν / k_B T) [erg cm⁻³ s⁻¹ Hz⁻¹]; terintegrasi frekuensi: ε^ff ∝ n_e² T¹/². Prosedur: fit spektrum sinar-X ke model APEC/MEKAL untuk memisahkan kontinum eksponensial dari garis emisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada plasma murni H/He dengan k_B T = 5 keV (T = 5,8 × 10⁷ K) dan n_e = 10⁻³ cm⁻³, emisivitas bolometriknya berorde ~3 × 10⁻²⁷ erg cm⁻³ s⁻¹. Jika volume inti ~1 Mpc³ (~2,94 × 10⁷³ cm³), luminositas inti ≈ 8,8 × 10⁴⁶ erg s⁻¹ (dalam batas profil seragam; nilai nyata lebih kecil karena n_e menurun). Latihan: hitung rasio fluks pada E = 10 keV terhadap E = 2 keV untuk k_B T = 4 keV (abaikan perubahan g_ff).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan penampang lintang Bethe–Heitler maupun efek elektron–elektron bremsstrahlung ultra-relativistik. Sumber: Rybicki &amp; Lightman (1979), Radiative Processes in Astrophysics, Bab 5; Sarazin (1988) (https://ned.ipac.caltech.edu/level5/March02/Sarazin/book.pdf).</p>
+  <h4>Keterkaitan</h4><p>Dasar fisis pengukuran L_X dan peta temperatur sinar-X di Bab 6 dan Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan aproksimasi Wien/Rayleigh–Jeans optik untuk spektrum bremsstrahlung tipis-optik ICM.</p>
   </details>
-
   <details>
-  <summary><h3>C. Spektrum Daya Materi P(k) dan Fungsi Transfer T(k)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan bentuk kurva puncak P(k) pada skala k_eq yang mengkodekan kesetaraan materi–radiasi.</p>
+  <summary><h3>C. Garis Emisi Fe-Kα (6,7 keV) dan Pengukuran Redshift Sinar-X</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan emisi garis ion besi terionisasi tinggi (Fe XXV/XXVI) sebagai termometer sekaligus pengukur redshift dan metalitas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung bilangan gelombang kesetaraan materi–radiasi k_eq dan menghubungkan spektrum daya awal P_prim(k) ∝ k^{n_s} dengan P(k) saat ini.</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi transformasi Fourier medan kontras kerapatan δ̃(k); spektrum daya P(k) sebagai varians mode per volume; skala horizon pada z_eq (~3400); mekanisme efek Mészáros yang menekan mode kecil (k > k_eq) saat dominasi radiasi; indeks spektral n_s ≈ 0,965.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>k bilangan gelombang komoving (h Mpc^-1 atau Mpc^-1); P(k) spektrum daya materi ((h^-1 Mpc)^3); T(k) fungsi transfer (T(k→0) = 1); n_s indeks spektral primordial.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar: P(k, z) = A_s k^{n_s} T^2(k) D^2(z). Titik balik spektrum k_eq ≈ a_eq H(a_eq) / c ≈ 0,073 Ω_m h^2 Mpc^-1 (atau 0,010–0,015 h Mpc^-1).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk parameter Planck (Ω_m h^2 = 0,143, h = 0,674): k_eq ≈ 0,073 × 0,143 ≈ 0,0104 Mpc^-1 ≈ 0,0155 h Mpc^-1, bersesuaian dengan panjang gelombang puncak λ_eq = 2π / k_eq ≈ 600 Mpc. Latihan: bagaimana posisi puncak k_eq bergeser jika Ω_m dinaikkan dari 0,30 menjadi 0,40 pada h tetap?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rincian derivasi boltzmannian fungsi transfer Eisenstein–Hu dengan goyangan BAO dipisahkan ke Bab 12.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi masukan langsung untuk menghitung varians massa σ(M) di Subbab 10D dan kondisi awal simulasi N-benda di Bab 16A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur satuan k dalam Mpc^-1 dan h Mpc^-1 sehingga posisi puncak spektrum daya keliru sebesar faktor h ≈ 0,7.</p>
-  <p><strong>Sumber:</strong> Eisenstein, D. J. &amp; Hu, W. (1998). Baryonic Features in the Matter Transfer Function. <em>ApJ</em>, 496, 605–614; Planck Collaboration (2020). <em>A&amp;A</em>, 641, A6.</p>
+  <h4>Tujuan</h4><p>Menggunakan kompleks garis Fe-K (6,7 keV Fe XXV, 6,9 keV Fe XXVI) dan Fe-L (~1 keV) untuk mengukur kelimpahan logam Z_Fe serta redshift gugus z_X.</p>
+  <h4>Poin bahasan</h4><p>Energi diam garis Fe XXV (6,70 keV) dan Fe XXVI (6,97 keV); kelimpahan besi ICM khas ~0,3 Z☉; penggunaan redshift sinar-X ketika pasangan optik masih redup pada z &gt; 1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lebar ekivalen garis EW (eV); kelimpahan relatif besi Z/Z☉ berdasarkan tabel Anders–Grevesse atau Asplund; energi pengamatan E_obs = E_rest / (1 + z).</p>
+  <h4>Rumus &amp; prosedur</h4><p>z_X = (E_rest / E_obs) − 1. Prosedur pengukuran: lakukan fitting spektrum APEC dengan parameter bebas (k_B T, Z, z, normalisasi) dan isolasi puncak residu di sekitar 6,7/(1+z) keV.</p>
+  <h4>Contoh &amp; latihan</h4><p>Apabila puncak kompleks garis Fe XXV diamati pada E_obs = 4,47 keV dalam spektrum XMM-Newton, maka z_X = (6,70 / 4,47) − 1 ≈ 0,499 (z ≈ 0,50). Latihan: tentukan energi pengamatan garis Fe XXV dan Fe XXVI untuk gugus pada z = 0,85.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan perpindahan radiatif resonansi (resonant scattering) garis Fe secara terperinci. Sumber: Mushotzky et al. (1996), ApJ 466, 686; RAA Review of Cluster X-ray Physics (https://www.raa-journal.org/issues/all/2012/v12n8/IRev/202203/P020220325493266384405.pdf).</p>
+  <h4>Keterkaitan</h4><p>Menyediakan pengukuran Z_Fe untuk Subbab D dan konfirmasi z bagi katalog sinar-X Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Menentukan redshift dari garis tunggal lemah tanpa memverifikasi rasio k_B T yang cocok terhadap pita Fe-L vs Fe-K.</p>
   </details>
-
   <details>
-  <summary><h3>D. Varians Fluktuasi Massa σ(R), Normalisasi σ_8, dan Parameter S_8</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan spektrum daya materi dengan amplitudo keruntuhan halo skala gugus.</p>
+  <summary><h3>D. Kelimpahan Logam Seragam dan Pengayaan oleh Supernova Ia vs CC</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa ICM di luar inti gugus kaya akan besi dengan kelimpahan seragam ~0,3 Z☉ sejak z ~ 1.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung varians massa terhalus σ^2(R) menggunakan filter *top-hat* bola dan mendefinisikan parameter S_8 = σ_8 √(Ω_m / 0,3).</p>
-  <h4>Poin bahasan</h4>
-  <p>Alasan historis pemilihan radius 8 h^-1 Mpc (tempat varians jumlah galaksi optik mendekati satu); keterkaitan skala R = 8 h^-1 Mpc terhadap massa gugus kaya (~2×10^14 M_☉); mengapa cacah gugus sensitif terhadap kombinasi σ_8 Ω_m^α (α ≈ 0,4–0,5); asal-usul parameter S_8.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>W(kR) = 3 [sin(kR) − kR cos(kR)] / (kR)^3 fungsi jendela *top-hat* di ruang Fourier; σ_8 = σ(R = 8 h^-1 Mpc); S_8 ≡ σ_8 (Ω_m / 0,3)^0,5.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Integral varians: σ^2(R, z) = (1 / 2π^2) ∫_0^∞ k^2 P(k, z) W^2(kR) dk. Hubungan massa-radius pada semesta homogen: M = (4/3) π R^3 ρ̄_m0.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Hitung massa rata-rata dalam bola R = 8 h^-1 Mpc untuk Ω_m = 0,30 (ρ̄_m0 = 0,30 × 2,775×10^11 h^2 M_☉ Mpc^-3 ≈ 8,325×10^10 h^2 M_☉ Mpc^-3): M = (4/3)π (8)^3 × 8,325×10^10 h^-1 M_☉ ≈ 1,79 × 10^14 h^-1 M_☉ (~2,55×10^14 M_☉ untuk h = 0,7). Latihan: hitung S_8 bila Ω_m = 0,29 dan σ_8 = 0,80.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Evaluasi ketegangan S_8 antara survei gugus eRASS1 dan Planck CMB disajikan secara tuntas pada Bab 17C.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi argumen utama fungsi massa halo Press–Schechter dan Tinker pada Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira σ_8 bernilai tetap di semua redshift; tanpa penyebutan eksplisit z = 0, σ_8(z) = σ_8(0) D(z) menyusut ke masa lalu.</p>
-  <p><strong>Sumber:</strong> Planck Collaboration (2020). <em>A&amp;A</em>, 641, A6; Ghirardini, V., et al. (2024). eRASS1 Cosmology Constraints.</p>
+  <h4>Tujuan</h4><p>Membedakan kontribusi supernova Tipe Ia (penghasil utama Fe) dari supernova keruntuhan inti CC (penghasil unsur-α seperti O, Mg, Si) dalam mengayakan ICM.</p>
+  <h4>Poin bahasan</h4><p>Pengayaan dini pada z &gt; 2 oleh angin galaksi; rasio [α/Fe] ≈ matahari di seluruh ICM; gradien metalitas tajam di inti gugus cool-core; keseragaman Z ≈ 0,3 Z☉ di tepi gugus (0,3–1 R₂₀₀).</p>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi logam massa Z_i = M_i / M_gas; rasio kelimpahan relatif terhadap matahari [X/Fe] = log₁₀(X/Fe) − log₁₀(X/Fe)☉.</p>
+  <h4>Rumus &amp; prosedur</h4><p>M_Fe = Z_Fe,ICM · M_gas. Prosedur alokasi sumber: selesaikan sistem persamaan linier dua komponen (yield SN Ia + yield SN CC) untuk memulihkan rasio jumlah ledakan N_Ia / N_CC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gugus bermassa M_gas = 10¹⁴ M☉ dengan kelimpahan besi rata-rata 0,3 Z☉ (fraksi massa Fe matahari ≈ 1,3 × 10⁻³), total massa besi terlarut dalam ICM mencapai ~3,9 × 10¹⁰ M☉ — sebanding dengan puluhan miliar kali ledakan SN Ia (masing-masing ~0,7 M☉ Fe). Latihan: taksir jumlah ledakan SN Ia yang dibutuhkan bila seluruh Fe ICM diproduksi SN Ia.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fisika nukleosintesis ledakan bintang maupun evolusi kimia galaksi individu (milik Buku 27). Sumber: Werner et al. (2013), Nature 502, 656; Mernier et al. (2018), Space Sci. Rev. 214, 129.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan emisi sinar-X ICM dengan sejarah pembentukan bintang galaksi anggota Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan bahwa logam di tepi gugus berasal dari pengupasan tekanan ram lokal baru-baru ini, padahal data menunjukkan pengayaan seragam sebelum virialisasi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Fungsi Korelasi Dua-Titik ξ(r) dan Bias Galaksi Skala Besar</h3></summary>
-  <p><strong>Catatan:</strong> Mengukur pengelompokan spasial galaksi dan gugus di ruang nyata serta kaitannya dengan medan materi gelap.</p>
+  <summary><h3>E. Kecerahan Permukaan Sinar-X, Faktor Geometri, dan Koreksi Absorpsi Galaktik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengajarkan alur reduksi fluks sinar-X teramati menuju profil emisivitas intrinsik dengan koreksi serapan hidrogen netral Bima Sakti.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung fungsi korelasi dua-titik ξ(r) menggunakan estimator Landy–Szalay dan membedakan bias linier gugus kaya dari bias galaksi normal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Hubungan transformasi Fourier antara ξ(r) dan P(k); estimator katalog acak Landy–Szalay (DD − 2DR + RR)/RR; hukum pangkat empiris ξ(r) ≈ (r / r_0)^−1,8 pada skala kecil; mengapa gugus galaksi lebih terklaster kuat (r_0 ≈ 20–25 h^-1 Mpc) dibanding galaksi spiral (r_0 ≈ 5 h^-1 Mpc).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>ξ(r) fungsi korelasi dua-titik tak berdimensi; b_g bias galaksi/gugus linier (ξ_obj = b^2 ξ_m); r_0 panjang korelasi (h^-1 Mpc).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan Fourier: ξ(r) = (1 / 2π^2) ∫_0^∞ k^2 P(k) [sin(kr)/(kr)] dk. Estimator data: ξ̂(r) = [DD(r) − 2 DR(r) + RR(r)] / RR(r) (pasangan ternormalisasi).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika pada r = 10 h^-1 Mpc panjang korelasi materi memberikan ξ_m ≈ 0,15, sedangkan gugus kaya teramati dengan ξ_cl ≈ 3,75 (r_0 ≈ 21 h^-1 Mpc), maka bias linear gugus adalah b_cl = √(3,75 / 0,15) = 5,0. Latihan: hitung ulang rasio ξ_cl / ξ_gal jika b_gal = 1,2 dan b_cl = 4,8.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pengukuran puncak BAO spesifik pada r ≈ 100 h^-1 Mpc dibahas penuh pada Bab 12.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori statistik spektrum daya (Bab 10) dengan pengelompokan halo masif (Bab 11E) dan survei jaring kosmos (Bab 13).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan estimator pasangan sederhana DD/RR − 1 pada survei bergelombang tepi kompleks yang rentan memunculkan bias varians batas.</p>
-  <p><strong>Sumber:</strong> Landy, S. D. &amp; Szalay, A. S. (1993). Bias and Variance of Angular Correlation Functions. <em>ApJ</em>, 412, 64–71; Bahcall, N. A. &amp; Soneira, R. M. (1983). The Spatial Correlation Function of Rich Clusters of Galaxies. <em>ApJ</em>, 270, 20–38.</p>
+  <h4>Tujuan</h4><p>Menghitung koreksi absorpsi fotoelektrik kolom hidrogen Galaktik N_H dan menghubungkan fluks S_X dengan integral emisivitas sepanjang garis pandang.</p>
+  <h4>Poin bahasan</h4><p>Proyeksi Abel kecerahan permukaan S_X(R) = (1 / (4π(1+z)⁴)) ∫ ε dl; serapan fotoelektrik σ_ph(E) ∝ E⁻³ paling kuat pada E &lt; 1 keV; kalibrasi peta N_H dari survei radio HI 21 cm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kerapatan kolom hidrogen N_H (cm⁻²); kedalaman optik τ(E) = N_H σ_ph(E); luminositas bolometrik L_X,bol vs pita terbatas (0,5–2,0 keV atau 2–10 keV).</p>
+  <h4>Rumus &amp; prosedur</h4><p>F_obs(E) = F_int(E) exp(−N_H σ_ph(E)). Prosedur: tarik nilai N_H dari survei HI4PI/LAB pada koordinat gugus, terapkan komponen model TBabs sebelum APEC saat fitting spektrum, lalu hitung L_X pada pita energi diam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk gugus di lintang Galaktik tinggi (N_H = 2 × 10²⁰ cm⁻²), serapan pada E = 2 keV sangat kecil (&lt; 2%), tetapi pada lintang rendah (N_H = 5 × 10²¹ cm⁻²) serapan di 0,5–1 keV memotong sebagian besar fluks lunak. Latihan: jelaskan mengapa pemilihan pita 0,5–2,0 keV sering dipakai untuk deteksi gugus meskipun pita 2–10 keV lebih bersih dari absorpsi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas reduksi latar belakang partikel proton lunak pada detektor XMM-Newton/Chandra secara instrumental. Sumber: Morrison &amp; McCammon (1983), ApJ 270, 119; Sarazin (1988) (https://ned.ipac.caltech.edu/level5/March02/Sarazin/book.pdf).</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat langsung pemodelan profil kerapatan radial di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan nilai L_X pita diam tanpa menyebutkan rentang energi pasti (mis. 0,5–2 keV vs bolometrik), membuat perbandingan lintas literatur keliru.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Keruntuhan Sferis dan Fungsi Massa Halo</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menghubungkan statistik Gaussian linear pada alam semesta dini dengan prediksi analitik jumlah gugus galaksi per satuan volume per massa dn/dM dz—landasan langsung bagi kosmologi cacah gugus.</p>
-
+<summary><h2>Bab 6: Profil Kerapatan ICM, Model Beta Isotermal, dan Laju Pendinginan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memodelkan distribusi spasial gas panas ICM dari inti hingga tepi gugus, memperkenalkan dikotomi cool-core vs non-cool-core, serta merangkum peran umpan balik AGN dalam memecahkan masalah aliran pendinginan klasik.</p>
   <details>
-  <summary><h3>A. Model Keruntuhan Sferis dan Ambang Kritis δ_c ≈ 1,686</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan nilai ambang kontras kerapatan linear saat bola materi gelap mencapai virialisasi penuh.</p>
+  <summary><h3>A. Model Beta Isotermal Cavaliere–Fusco-Femiano (1976)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menurunkan bentuk standar profil kerapatan elektron gas dan kecerahan permukaan sinar-X terproyeksi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung parameter overdensity virial Δ_vir = 18π^2 ≈ 178 dan ambang kontras linear kritis δ_c = 1,686 untuk semesta Einstein–de Sitter.</p>
-  <h4>Poin bahasan</h4>
-  <p>Solusi parametrik sikloid untuk kulit bola terisolasi berenergi negatif; epoch *turnaround* (θ = π, δ_lin = 1,062, Δ_ta = 5,55); syarat virialisasi R_vir = R_ta / 2 (θ = 2π); asal-usul angka keramat δ_c = (3/5)(3π/2)^(2/3) ≈ 1,686 dan Δ_vir = 18π^2 ≈ 178.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>θ sudut pengembangan sikloid (rad); R_ta radius maksimum *turnaround*; δ_c(z) ambang keruntuhan linear kritis.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi persamaan parametrik: R(θ) = A(1 − cos θ), t(θ) = B(θ − sin θ). Ekspansi Taylor pada θ ≪ 1 memberi evolusi linear δ_lin(θ) = (3/5)(3/4)^(2/3) (θ − sin θ)^(2/3). Substitusikan θ = 2π untuk memperoleh δ_c ≈ 1,686.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah wilayah awal berdiameter massa gugus M = 10^15 M_☉ memiliki kontras linear δ_lin = 1,0 pada z = 0,5, maka sebelum mencapai z = 0 (bila tumbuh ∝ 1+z sehingga δ = 1,5), ia belum tervirialisasi penuh; namun inti dalamnya yang memiliki δ_lin > 1,124 sudah runtuh lebih dahulu. Latihan: verifikasi numerik (3/5)(3π/2)^(2/3) hingga 4 angka signifikan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Koreksi lemah δ_c akibat energi gelap (δ_c ≈ 1,674 pada Ω_m = 0,3) dan keruntuhan elipsoidal dirinci pada Subbab 11C.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi ambang potong probabilitas langsung bagi formalisme Press–Schechter pada Subbab 11B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap δ_c = 1,686 adalah kerapatan fisik nyata gugus yang sudah jadi; nilai sebenarnya adalah ekstrapolasi linear sementara kerapatan fisik gugus telah melonjak menjadi ~178–200 kali kerapatan latar.</p>
-  <p><strong>Sumber:</strong> Gunn, J. E. &amp; Gott, J. R. (1972). <em>ApJ</em>, 176, 1–19; Mo, H., van den Bosch, F., &amp; White, S. (2010). <em>Galaxy Formation and Evolution</em>, Ch. 5.1, Cambridge University Press.</p>
+  <h4>Tujuan</h4><p>Menurunkan S_X(R) dari profil kerapatan n_e(r) model β isotermal dan menentukan parameter inti (n₀, r_c, β) melalui fitting observasi.</p>
+  <h4>Poin bahasan</h4><p>Profil sferis n_e(r) = n₀ [1 + (r/r_c)²]⁻³ᵝ/²; proyeksi analitik S_X(R) = S₀ [1 + (R/r_c)²]^(1/2 − 3β); makna fisik β = μ m_p σ_r² / (k_B T) ≈ 2/3.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kerapatan elektron pusat n₀; radius inti r_c; eksponen lereng luar β (umumnya 0,6–0,75 untuk gugus kaya); kecerahan permukaan pusat S₀.</p>
+  <h4>Rumus &amp; prosedur</h4><p>S_X(R) = S₀ [1 + (R/r_c)²]^(1/2 − 3β). Integrasi massa gas: M_gas(r ≤ R) = 4π μ_e m_p n₀ ∫₀^R r² [1 + (r/r_c)²]⁻³ᵝ/² dr. Prosedur: fit S_X(R) radial menggunakan model β tunggal (atau β ganda bila ada ekses inti dingin).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk β = 2/3, eksponen S_X(R) menjadi 1/2 − 2 = −3/2, sehingga S_X(R) = S₀ [1 + (R/r_c)²]⁻³/², dan pada r ≫ r_c kerapatan elektron meluruh sebagai n_e(r) ∝ r⁻². Latihan: tentukan kemiringan log S_X vs log R pada R = 5 r_c bila β = 0,70.</p>
+  <h4>Batas Cakupan</h4><p>Model β tunggal gagal menangkap ekses puncak cool-core di r kurang dari 0,1 R₅₀₀ dan peluruhan lebih curam di luar R₅₀₀ (disempurnakan oleh model Vikhlinin 2006 di Subbab B). Sumber: Cavaliere &amp; Fusco-Femiano (1976), A&amp;A 49, 137; Sarazin (1988) (https://ned.ipac.caltech.edu/level5/March02/Sarazin/book.pdf).</p>
+  <h4>Keterkaitan</h4><p>Menjadi tulang punggung penentuan massa gas di Bab 8 dan sinyal profil SZ di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Memaksa β = 2/3 secara kaku pada gugus merger atau cool-core sehingga menghasilkan massa gas terintegrasi yang melenceng.</p>
   </details>
-
   <details>
-  <summary><h3>B. Formalisme Press–Schechter (1974) dan Masalah Faktor 2</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan bentuk analitik pertama fungsi massa halo dari statistik medan acak Gaussian.</p>
+  <summary><h3>B. Model Kerapatan Vikhlinin (2006) dan Perilaku Gas di Tepi Gugus</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan parameterisasi modern yang akurat dari r ~ 0,01 R₅₀₀ hingga melampaui R₅₀₀.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan persamaan Press–Schechter dn/dM dan menjelaskan eksponen pemotongan massa tinggi exp(−ν^2/2).</p>
-  <h4>Poin bahasan</h4>
-  <p>Distribusi Gaussian fluktuasi linear terhalus δ_R; fraksi massa yang melampaui ambang δ_c; penyertaan faktor *fudge* 2 oleh Press &amp; Schechter (1974) dan pembenarannya melalui teori *extended Press–Schechter* (eksursi *random walk* Bond et al. 1991); definisi tinggi puncak ν = δ_c / σ(M, z).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>dn/dM kerapatan bilangan halo per satuan volume per satuan massa (Mpc^-3 M_☉^-1); ν ≡ δ_c / σ(M, z) parameter tinggi puncak tak berdimensi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Fungsi massa Press–Schechter: dn/dM = √(2/π) (ρ̄_m0 / M) (δ_c / σ^2) |dσ/dM| exp[−δ_c^2 / (2 σ^2)]. Dalam bentuk tak berdimensi: f_PS(ν) = √(2/π) ν exp(−ν^2 / 2).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk gugus sangat masif dengan ν = 3,0 (M ≈ 10^15 M_☉ pada z = 0), faktor eksponensial bernilai exp(−4,5) ≈ 0,0111; jika σ_8 dinaikkan hanya 5% (sehingga ν turun menjadi 2,86), eksponensial naik menjadi exp(−4,09) ≈ 0,0167 — lonjakan +50% jumlah gugus raksasa! Latihan: hitung perubahan relatif exp(−ν^2/2) ketika ν turun dari 2,0 ke 1,9.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan kalkulus stokastik *random walk* barrier bergerak Sheth–Tormen secara lengkap.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan secara analitik mengapa gugus kaya menjadi penguji paling sensitif terhadap nilai σ_8 (Bab 10D dan 17B).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa Press–Schechter meremehkan jumlah halo paling masif dan melebih-lebihkan jumlah halo bermassa sedang sebesar ~20–30% dibanding simulasi N-benda.</p>
-  <p><strong>Sumber:</strong> Press, W. H. &amp; Schechter, P. (1974). Formation of Galaxies and Clusters of Galaxies by Self-Similar Gravitational Condensation. <em>ApJ</em>, 187, 425–438; Bond, J. R., et al. (1991). <em>ApJ</em>, 379, 440–460.</p>
+  <h4>Tujuan</h4><p>Menjelaskan perbaikan fisik model Vikhlinin (2006) dibanding model β tunggal, terutama di inti dingin dan lereng curam tepi gugus.</p>
+  <h4>Poin bahasan</h4><p>Puncak cusp inti ber-eksponen α; perubahan lereng luar dikontrol parameter ε dan r_s; fenomena pengelompokan gas (clumping) pada r &gt; R₅₀₀ yang menaikkan n_e² terukur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor clumping gas C(r) = ⟨n_e²⟩ / ⟨n_e⟩² ≥ 1; parameter kemiringan inti α, lereng menengah β, dan patahan luar ε.</p>
+  <h4>Rumus &amp; prosedur</h4><p>n_p n_e = n₀² [(r/r_c)⁻ᵅ / (1+r²/r_c²)^(3β−α/2)] · [1 / (1+rᵞ/r_sᵞ)^(ε/γ)]. Prosedur: fit secara serentak profil kecerahan permukaan Chandra/XMM bersama deproyeksi spektral k_B T(r).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tepi gugus (r ~ R₂₀₀), faktor clumping C ≈ 1,3–2 menyebabkan densitas gas terukur dari S_X ∝ ⟨n_e²⟩¹/² berpotensi terlalu tinggi sebesar √C ≈ 14–40% jika tidak dikoreksi. Latihan: hitung galat overestimasi n_e jika C = 1,96.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi hidrodinamika detail pembentuk gumpalan gas di filamen luar (cakupan Bab 16). Sumber: Vikhlinin et al. (2006), ApJ 640, 691; RAA Review (https://www.raa-journal.org/issues/all/2012/v12n8/IRev/202203/P020220325493266384405.pdf).</p>
+  <h4>Keterkaitan</h4><p>Menyediakan profil n_e(r) berpresisi tinggi untuk penentuan M_HE di Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan gas di tepi luar (r &gt; R₅₀₀) sepenuhnya halus (C = 1) sehingga memperoleh fraksi gas semu f_gas &gt; Ω_b/Ω_m.</p>
   </details>
-
   <details>
-  <summary><h3>C. Keruntuhan Elipsoidal dan Fungsi Massa Sheth–Tormen</h3></summary>
-  <p><strong>Catatan:</strong> Memperbaiki model keruntuhan sferis dengan memasukkan gaya pasang surut asimetris (geser elipsoidal).</p>
+  <summary><h3>C. Profil Entropi ICM dan Dikotomi Cool-Core vs Non-Cool-Core</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mendefinisikan kuantitas entropi astrofisika K(r) sebagai pencatat riwayat pemanasan dan pendinginan gas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan faktor koreksi elipsoidal Sheth–Tormen (1999) dan menjelaskan ketergantungan ambang keruntuhan pada massa halo.</p>
-  <h4>Poin bahasan</h4>
-  <p>Mengapa halo kecil mengalami gaya pasang surut kuat sehingga ambang keruntuhan efektif lebih tinggi dari 1,686; tiga parameter universal Sheth–Tormen (A = 0,3222, a = 0,707, p = 0,3); kesesuaian jauh lebih baik terhadap simulasi N-benda dibanding Press–Schechter.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>f_ST(ν) fungsi multiplisitas halo Sheth–Tormen; a, p, A parameter koreksi elipsoidal tak berdimensi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi f_ST(ν) = A √(2a/π) [1 + (a ν^2)^(−p)] ν exp(−a ν^2 / 2). Verifikasi bahwa batas a = 1, p = 0, A = 0,5 mereduksi f_ST kembali ke f_PS.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada ujung masif ν = 3,0, faktor eksponensial Sheth–Tormen menjadi exp(−0,707 × 4,5) = exp(−3,18) ≈ 0,0415, jauh lebih besar daripada Press–Schechter (0,0111), konsisten dengan kelimpahan gugus kaya teramati. Latihan: evaluasi nisbah f_ST / f_PS pada ν = 1,0.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan kalibrasi numerik presisi tinggi Tinker et al. (2008) yang dirinci pada Subbab 11D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan konseptual menuju dinamika keruntuhan asimetris lembaran–filamen–simpul (aproksimasi Zel'dovich) di Bab 13A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan fungsi Sheth–Tormen dengan definisi massa M_200c padahal kalibrasi aslinya ditetapkan untuk definisi halo *Friends-of-Friends* atau Δ_vir.</p>
-  <p><strong>Sumber:</strong> Sheth, R. K. &amp; Tormen, G. (1999). Large-Scale Bias and the Peak Background Split. <em>MNRAS</em>, 308, 119–126; Sheth, R. K., Mo, H. J., &amp; Tormen, G. (2001). <em>MNRAS</em>, 323, 1–12.</p>
+  <h4>Tujuan</h4><p>Menghitung entropi astrofisika K(r) = k_B T / n_e²/³ dan mengklasifikasikan gugus ke dalam cool-core (CC) atau non-cool-core (NCC).</p>
+  <h4>Poin bahasan</h4><p>Profil self-similar dasar K(r) ∝ r^1,1 akibat akresi gravitasi; lantai entropi inti K₀ &lt; 30 keV cm² untuk gugus CC vs K₀ &gt; 100 keV cm² untuk NCC; korelasi kuat dengan waktu pendinginan inti dan status merger.</p>
+  <h4>Definisi &amp; notasi</h4><p>Entropi astrofisika K = k_B T · n_e⁻²/³ (keV cm²); lantai entropi pusat K₀; ekses entropi akibat pemanasan non-gravitasi (AGN/SN).</p>
+  <h4>Rumus &amp; prosedur</h4><p>K(r) = K₀ + K₁₀₀ (r / 100 kpc)^α_K. Prosedur klasifikasi: ukur K pada r = 0,02 R₅₀₀ atau fit nilai K₀; bandingkan dengan ambang empiris CC (&lt; 30 keV cm²) dan NCC (&gt; 100 keV cm²).</p>
+  <h4>Contoh &amp; latihan</h4><p>Gugus Perseus (A0426) memiliki k_B T_core ≈ 3,0 keV dan n_e,core ≈ 0,05 cm⁻³, memberikan K_core ≈ 3,0 / (0,05)²/³ ≈ 22 keV cm² (jelas tipe CC). Sebaliknya, Coma (A1656) memiliki K₀ &gt; 300 keV cm² (NCC). Latihan: klasifikasikan gugus dengan k_B T = 4,0 keV dan n_e = 0,004 cm⁻³ di inti.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan hukum termodinamika fluida ideal maupun persamaan Rankine–Hugoniot kejut akresi. Sumber: Cavagnolo et al. (2009), ApJS 182, 12; Pratt et al. (2010), A&amp;A 511, A85.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sifat inti sinar-X dengan rongga radio AGN (Subbab E) dan status relaksasi Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menukar tanda eksponen entropi astrofisika K dengan entropi termodinamika klasik S ∝ ln K.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kalibrasi Simulasi Tinker (2008) dan Universalitas Fungsi Massa</h3></summary>
-  <p><strong>Catatan:</strong> Mencapai ketelitian <5% bagi prediksi cacah gugus kosmologi modern menggunakan simulasi N-benda besar.</p>
+  <summary><h3>D. Masalah Aliran Pendinginan (Cooling Flow Problem)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan paradoks klasik antara tingginya laju pendinginan radiatif prediksi di inti gugus dan minimnya gas dingin yang benar-benar teramati.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung fungsi multiplisitas Tinker f(σ) untuk berbagai ambang overdensity Δ_m dan mengevaluasi sumber non-universalitas pada z tinggi serta pengaruh baryon.</p>
-  <h4>Poin bahasan</h4>
-  <p>Parameterisasi Tinker et al. (2008) untuk Δ_m ∈ [200, 3200]; ketergantungan ringan parameter A, a, b, c terhadap redshift (pelanggaran universalitas ~5–10%); efek umpan balik AGN yang menurunkan massa halo sebesar 5–15% pada skala gugus kecil dibanding simulasi materi gelap murni.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>f_Tinker(σ) = A [(σ/b)^−a + 1] exp(−c / σ^2); Δ_m overdensity terhadap kerapatan materi rata-rata ρ̄_m(z).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan dn/dM = f_Tinker(σ) (ρ̄_m0 / M) |d ln σ^-1 / dM|. Untuk Δ_m = 200 pada z = 0: A = 0,186, a = 1,47, b = 2,57, c = 1,19.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk gugus dengan σ(M) = 0,70 pada z = 0 (Δ_m = 200): (0,70/2,57)^−1,47 ≈ 6,79; exp(−1,19 / 0,49) = exp(−2,429) ≈ 0,0881; maka f_Tinker ≈ 0,186 × 7,79 × 0,0881 ≈ 0,128. Latihan: hitung ulang f_Tinker jika σ = 0,50 (halo lebih masif).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Detail emulasi fungsi massa kosmologis modern (seperti *Mira-Titan* atau *Aemulus*) hanya disebut sebagai perluasan kontemporer.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi mesin teori standar yang dipakai dalam analisis cacah gugus eRASS1 dan Planck PSZ2 di Bab 17B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan konversi definisi Δ_c versus Δ_m ketika memanggil pustaka Python (seperti `colossus` atau `hmf`) untuk fungsi massa Tinker 2008.</p>
-  <p><strong>Sumber:</strong> Tinker, J., et al. (2008). Toward a Halo Mass Function for Precision Cosmology: The Limits of Universality. <em>ApJ</em>, 688, 709–728; Bocquet, S., et al. (2016). <em>MNRAS</em>, 456, 2361–2371.</p>
+  <h4>Tujuan</h4><p>Menghitung waktu pendinginan t_cool dan laju aliran pendinginan teoritis Ṁ_cool, lalu menjelaskan diskrepansi sebesar satu hingga dua orde besaran terhadap observasi.</p>
+  <h4>Poin bahasan</h4><p>Di pusat CC, t_cool &lt; 1 Gyr ≪ t_H; prediksi klasik Ṁ_cool ~ 100–1000 M☉/tahun; observasi spektrum resolusi tinggi (XMM-RGS) tidak menemukan emisi gas &lt; 1/3 T_vir dalam jumlah sepadan; pembentukan bintang BCG jauh lebih lambat dari prediksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu pendinginan isobarik t_cool = (5/2) (n_e + n_i) k_B T / [n_e n_i Λ(T)]; radius pendinginan r_cool tempat t_cool = 7,7 Gyr (atau usia gugus).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ṁ_cool = (2/5) (μ m_p / k_B T) · L_cool(&lt;r_cool). Prosedur: hitung t_cool(r), cari r_cool tempat t_cool = t_H, ukur L_cool, dan bandingkan Ṁ_cool dengan laju pembentukan bintang SFR teramati pada BCG.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika inti cool-core memiliki L_cool = 10⁴⁵ erg s⁻¹ dan k_B T = 4 keV, maka Ṁ_cool ≈ (2/5)(0,6 × 1,67 × 10⁻²⁴ / 6,4 × 10⁻⁹) × 10⁴⁵ ≈ 6,3 × 10²⁸ g s⁻¹ ≈ 1000 M☉/tahun. Namun SFR aktual pada BCG umumnya hanya ~10–50 M☉/tahun. Latihan: hitung t_cool pada n_e = 0,03 cm⁻³, T = 3 keV, dengan Λ(T) = 2 × 10⁻²³ erg cm³ s⁻¹.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kimia molekuler CO gas dingin maupun pembentukan bintang di dalam BCG secara rinci. Sumber: Fabian (1994), ARA&amp;A 32, 277; Peterson &amp; Fabian (2006), Phys. Rep. 427, 1.</p>
+  <h4>Keterkaitan</h4><p>Menjadi motivasi fisis bagi pembahasan mekanisme pemanasan AGN di Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap ketiadaan cooling flow besar berarti gas di inti CC tidak dingin sama sekali; nyatanya profil T(r) tetap turun 2–3 kali lipat menuju pusat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Bias Halo Berbasis *Peak–Background Split* dan Pengelompokan Gugus</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa gugus galaksi masif memiliki amplitudo pengelompokan jauh lebih tinggi daripada rata-rata materi.</p>
+  <summary><h3>E. Umpan Balik AGN, Rongga Sinar-X, dan Keseimbangan Termal Inti</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana jet radio dari lubang hitam supermasif di BCG mengukir rongga pada ICM dan mengompensasi kehilangan energi radiatif.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung bias linier Eulerian b(M, z) dari rumus Mo–White (1996) dan mengaitkannya dengan fungsi korelasi gugus di Bab 10E.</p>
-  <h4>Poin bahasan</h4>
-  <p>Intuisi fisis *peak–background split* (puncak gelombang pendek menumpang di atas lembah/bukit gelombang panjang); bias Lagrangian b_L = (ν^2 − 1)/δ_c; transformasi ke bias Eulerian b_E = 1 + b_L; fakta bahwa gugus sangat masif pada z > 1 memiliki bias sangat besar (b_E > 6).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>b_L bias Lagrangian; b_E = 1 + b_L bias Eulerian teramati; ν = δ_c / σ(M, z).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Formula Mo–White (Press–Schechter): b_E(M, z) = 1 + (ν^2 − 1) / δ_c. Evaluasi untuk nilai ν = 1 (halo khas M_*) → b_E = 1 (tidak terbias) dan ν ≫ 1 → b_E ∝ ν^2.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk gugus kaya pada z = 0 dengan ν = 3,0 dan δ_c = 1,686: b_E = 1 + (9 − 1)/1,686 ≈ 5,74. Artinya, fungsi korelasi dua-titik gugus ini sebesar b_E^2 ≈ 33 kali lebih kuat daripada korelasi materi gelap murni! Latihan: hitung massa halo yang bersesuaian dengan anti-bias (b_E < 1, yakni ν < 1).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Suku bias non-linear orde dua (b_2) dan bias pasang surut (*tidal bias*) berada di luar fokus buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup penjelasan fisis rasio r_0 gugus vs galaksi di Bab 10E dan mempersiapkan analisis *cluster clustering* di Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira b_E bernilai konstan sepanjang waktu; pada massa tetap M, kenaikan ν terhadap redshift menyebabkan bias halo melonjak tajam ke masa lalu.</p>
-  <p><strong>Sumber:</strong> Mo, H. J. &amp; White, S. D. M. (1996). An Analytic Model for the Spatial Clustering of Dark Matter Haloes. <em>MNRAS</em>, 282, 347–361; Tinker, J. L., et al. (2010). The Large-Scale Bias of Dark Matter Halos. <em>ApJ</em>, 724, 878–886.</p>
+  <h4>Tujuan</h4><p>Menghitung energi mekanis rongga sinar-X (bubble/cavity) E_cav = 4PV dan membandingkan daya jet P_cav dengan luminositas pendinginan L_cool.</p>
+  <h4>Poin bahasan</h4><p>Pengamatan rongga gelap sinar-X yang terisi plasma radio relativistik (Perseus, Hydra A, M87); proses pemanasan lewat kerja ekspansi PdV, gelombang suara/kejut lemah, dan pencampuran; siklus pengatur diri (self-regulated feedback).</p>
+  <h4>Definisi &amp; notasi</h4><p>Volume rongga V; tekanan ICM lokal P = (n_e + n_i) k_B T; entalpi rongga H = γ/(γ−1) PV = 4PV untuk gas relativistik (γ = 4/3); waktu apung t_buoy.</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_cav = 4PV / t_buoy, dengan t_buoy ≈ R √(S C_D / (2gV)). Prosedur verifikasi keseimbangan: ukur ukuran elipsoid rongga pada citra Chandra, hitung P lokal dari spektrum ICM, estimasi t_buoy, lalu plot P_cav vs L_cool.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah rongga sinar-X berdiameter 20 kpc (V ≈ 4,2 × 10⁶⁸ cm³) pada tekanan P = 10⁻¹⁰ erg cm⁻³ menyimpan entalpi E_cav = 4PV ≈ 1,7 × 10⁵⁹ erg. Bila usia apung t_buoy ≈ 3 × 10⁷ tahun (≈ 9,5 × 10¹⁴ s), maka daya P_cav ≈ 1,8 × 10⁴⁴ erg s⁻¹, sepadan dengan L_cool gugus menengah. Latihan: bandingkan E_cav jika isi rongga berupa gas monoatomik non-relativistik (γ = 5/3, faktor 2,5 PV).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme peluncuran jet Blandford–Znajek di dekat horizon lubang hitam (cakupan relativitas/astrofisika energi tinggi). Sumber: McNamara &amp; Nulsen (2007), ARA&amp;A 45, 117; Fabian et al. (2006), MNRAS 366, 417.</p>
+  <h4>Keterkaitan</h4><p>Menutup siklus fisika gas ICM di Bab 6 dan mempersiapkan pembahasan kesetimbangan hidrostatik di Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menghitung kerja ekspansi PV tanpa memasukkan energi termal internal gas relativistik (3PV) di dalam rongga radio.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Osilasi Akustik Baryon (BAO) sebagai Penggaris Standar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas jejak fosil gelombang bunyi plasma foton–baryon pra-rekombinasi pada distribusi skala besar galaksi dan gugus, serta penggunaannya sebagai penggaris standar geometris pengukur energi gelap.</p>
-
+<summary><h2>Bab 7: Efek Sunyaev–Zel'dovich Termal (tSZ) dan Kinematik (kSZ)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas distorsi spektral radiasi latar belakang gelombang mikro kosmik (CMB) akibat hamburan Compton balik oleh elektron panas dan elektron bergerak massal di dalam ICM.</p>
   <details>
-  <summary><h3>A. Fisika Plasma Foton–Baryon dan Horizon Bunyi r_d</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung jarak tempuh maksimum gelombang tekanan di alam semesta dini sebelum baryon terlepas dari foton.</p>
+  <summary><h3>A. Hamburan Compton Balik dan Distorsi Spektral tSZ</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana foton CMB berenergi rendah mengalami kenaikan energi rata-rata saat melintasi plasma panas ICM.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung laju bunyi plasma c_s(z) dan mendefinisikan skala horizon bunyi komoving r_d pada *drag epoch* z_d.</p>
-  <h4>Poin bahasan</h4>
-  <p>Interaksi hamburan Thomson kuat antara elektron bebas, proton, dan foton sebelum z ≈ 1100; fungsi pembebanan baryon R_b = 3 ρ_b / (4 ρ_γ); perbedaan tipis antara rekombinasi foton z_* ≈ 1090 dan pelepasan kinematis baryon z_d ≈ 1060; nilai terukur r_d ≈ 147 Mpc (≈ 100 h^-1 Mpc).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>c_s(z) laju bunyi plasma (m s^-1); r_d = r_s(z_d) horizon bunyi pada epoch drag (Mpc); R_b rasio kerapatan momentum baryon-foton.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan c_s(z) = c / √[3(1 + R_b(z))] dan r_d = ∫_{z_d}^∞ [c_s(z) / H(z)] dz. Pada Ω_b h^2 → 0, R_b → 0 sehingga c_s → c/√3.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada z = 1100 dengan parameter Planck (Ω_b h^2 = 0,0224, Ω_γ h^2 = 2,47×10^-5), R_b = (3/4)(0,0224 / (2,47×10^-5 × 1101)) ≈ 0,618, sehingga c_s ≈ c / √(3 × 1,618) ≈ 0,454 c (sekitar 21% lebih lambat daripada batas gas foton murni c/√3 ≈ 0,577 c). Latihan: hitung perubahan persentase c_s jika z = 3000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Derivasi penuh hirarki Boltzmann–Einstein terkopel untuk amplitudo puncak akustik CMB diserahkan ke buku kosmologi khusus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menetapkan skala panjang komoving r_d yang muncul kembali sebagai puncak korelasi dua-titik di Subbab 12B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan z_* (rekombinasi) dengan z_d (drag epoch); karena rasio jumlah foton terhadap baryon sangat besar (~10^9), baryon tetap terseret foton sedikit lebih lama setelah foton sendiri lepas.</p>
-  <p><strong>Sumber:</strong> Eisenstein, D. J. &amp; Hu, W. (1998). <em>ApJ</em>, 496, 605–614; Planck Collaboration (2020). <em>A&amp;A</em>, 641, A6.</p>
+  <h4>Tujuan</h4><p>Menjelaskan pergeseran spektrum benda hitam CMB oleh elektron termal ICM dan menghitung ΔT/T efek tSZ sebagai fungsi frekuensi tak berdimensi x = hν / (k_B T_CMB).</p>
+  <h4>Poin bahasan</h4><p>Mekanisme hamburan Thomson–Compton balik; pengurangan intensitas pada ν &lt; 217 GHz dan peningkatan pada ν &gt; 217 GHz; frekuensi nol (null frequency) tepat di ~217 GHz.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter Compton-y: y = ∫ (σ_T k_B T_e / (m_e c²)) n_e dl; frekuensi tak berdimensi x = hν / (k_B T_CMB) ≈ ν / (56,79 GHz); fungsi spektral f(x) = x coth(x/2) − 4.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ΔT_tSZ / T_CMB = y · [x coth(x/2) − 4] (batas non-relativistik). Prosedur: hitung x dari frekuensi pengamatan ν, evaluasi f(x), lalu kalikan dengan y dari profil tekanan gas P_e(r).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada batas Rayleigh–Jeans (x ≪ 1), f(x) → −2 sehingga ΔT/T ≈ −2y. Untuk gugus kaya dengan y = 10⁻⁴, defisit temperatur mencapai ΔT ≈ −2(10⁻⁴)(2,7255 K) ≈ −545 μK. Pada ν = 217 GHz (x ≈ 3,83), f(x) ≈ 0. Latihan: hitung f(x) dan ΔT untuk y = 5 × 10⁻⁵ pada ν = 150 GHz (x ≈ 2,64).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan kinetika Kompaneets secara penuh; koreksi relativistik tSZ untuk T_e &gt; 10 keV hanya dibahas sebagai pengantar pada Subbab B. Sumber: Sunyaev &amp; Zel'dovich (1972), Comments Astrophys. Space Phys. 4, 173; studi kasus tSZ/kSZ A399–A401 (https://www.researchgate.net/publication/396748096_The_thermal_and_kinematic_Sunyaev-Zeldovich_effect_in_galaxy_clusters_and_filaments_using_multifrequency_temperature_maps_of_the_cosmic_microwave_background_Abell_399--Abell_401_cluster_pair_case_stud).</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar observasional katalog SZ di Bab 2 dan pemetaan tekanan ICM di Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengira tanda perubahan temperatur tSZ selalu negatif di seluruh pita frekuensi gelombang milimeter.</p>
   </details>
-
   <details>
-  <summary><h3>B. Deteksi Puncak BAO dalam Fungsi Korelasi Dua-Titik</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis sinyal berlebih ~100 h^-1 Mpc yang ditemukan Eisenstein et al. (2005) pada survei SDSS LRG.</p>
+  <summary><h3>B. Koreksi Relativistik tSZ pada Gugus Sangat Panas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan pergeseran frekuensi nol tSZ akibat kecepatan elektron mendekati kecepatan cahaya pada gugus merger panas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan asal fisis kulit bola berlebih di sekitar puncak kerapatan awal dan membaca posisi puncak BAO pada ξ(r) serta riak harmonik di P(k).</p>
-  <h4>Poin bahasan</h4>
-  <p>Analogi penjalaran riak bola baryon saat foton bebas mendadak berhenti mendorong; mengapa kulit materi gelap dan baryon membentuk puncak kecil ξ(r) tepat pada r ≈ 100–105 h^-1 Mpc; temuan historis 46.748 *Luminous Red Galaxies* (Eisenstein et al. 2005) dengan akurasi jarak 4%; peluasan modern oleh BOSS, eBOSS, dan DESI.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>ξ(r) fungsi korelasi dua-titik; Δk = 2π / r_d jarak antar-puncak riak harmonik di ruang Fourier.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Konversi riak ruang Fourier: P(k) = P_smooth(k) [1 + A sin(k r_d) exp(−k^2 Σ_NL^2 / 2)], di mana Σ_NL ≈ 6–10 h^-1 Mpc menyatakan pelebaran non-linear akibat gerak pekuliar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika r_d = 100 h^-1 Mpc, maka jarak antar-puncak osilasi akustik di spektrum daya P(k) adalah Δk = 2π / 100 ≈ 0,0628 h Mpc^-1. Puncak terlihat jelas pada k ≈ 0,06–0,25 h Mpc^-1 sebelum diredam oleh gerakan acak non-linear. Latihan: evaluasi peredaman exp(−k^2 Σ_NL^2/2) pada k = 0,20 h Mpc^-1 untuk Σ_NL = 8 h^-1 Mpc.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menguraikan algoritma rekonstruksi Lagrangian untuk mempertajam puncak BAO secara komputasional.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan spektrum daya materi (Bab 10C) ke pengukuran jarak kosmologis (Subbab 12C).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira puncak BAO berarti sebagian besar galaksi di alam semesta terikat membentuk cincin raksasa terisolasi; sinyal ini hanyalah kelebihan probabilitas statistik sangat lemah (~1% di atas distribusi acak) pada pasangan galaksi.</p>
-  <p><strong>Sumber:</strong> Eisenstein, D. J., et al. (2005). Detection of the Baryon Acoustic Peak in the Large-Scale Correlation Function of SDSS Luminous Red Galaxies. <em>ApJ</em>, 633, 560–574.</p>
+  <h4>Tujuan</h4><p>Memahami mengapa aproksimasi non-relativistik meleset pada k_B T_e &gt; 8–10 keV dan bagaimana pergeseran titik nol mengindikasikan temperatur elektron.</p>
+  <h4>Poin bahasan</h4><p>Pada T_e = 10–15 keV, kecepatan termal elektron v/c ~ 0,2–0,25; pergeseran titik nol dari 217 GHz naik menuju ~225–230 GHz; peluang mengukur T_e independen dari sinar-X.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter relativistik θ_e = k_B T_e / (m_e c²); fungsi koreksi δ_rel(x, θ_e).</p>
+  <h4>Rumus &amp; prosedur</h4><p>ΔT_tSZ / T_CMB = y [f(x) + δ_rel(x, θ_e)]. Prosedur: lakukan pengamatan multi-frekuensi presisi di sekitar 90, 150, 220, 280, dan 350 GHz untuk memisahkan ketergantungan spektral f(x) dari δ_rel(x, θ_e).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gugus ekstrem seperti El Gordo atau Bullet Cluster (k_B T_e ~ 14 keV, θ_e ≈ 0,027), mengabaikan koreksi relativistik menyebabkan galat penentuan parameter y sekitar 5–10% pada frekuensi 150–350 GHz. Latihan: hitung nilai θ_e untuk plasma bersuhu k_B T_e = 5 keV dan 15 keV.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan koefisien ekspansi asimtotik Itoh et al. (1998) orde tinggi. Sumber: Itoh, Kohyama, &amp; Nozawa (1998), ApJ 502, 7; Birkinshaw (1999), Phys. Rep. 310, 97.</p>
+  <h4>Keterkaitan</h4><p>Menyambung dengan kasus gugus berinteraksi panas di Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan rumus ΔT/T = −2y langsung pada pita 150 GHz untuk gugus sangat panas tanpa memperhitungkan nilai x dan koreksi relativistik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Skala Dilasi Jarak D_V(z) dan Pengukuran Transversal–Radial</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan BAO sebagai penggaris standar untuk memetakan riwayat ekspansi H(z) dan jarak D_M(z).</p>
+  <summary><h3>C. Efek Sunyaev–Zel'dovich Kinematik (kSZ) dan Kecepatan Peculiar Gugus</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengulas pergeseran Doppler foton CMB akibat gerak bulk gugus galaksi terhadap kerangka diam CMB.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung skala dilasi efektif D_V(z) dari D_M(z) dan H(z) serta menurunkan hubungan sudut Δθ dan rentang redshift Δz terhadap r_d.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pemisahan penggaris BAO menjadi komponen transversal (Δθ = r_d / D_M(z)) dan radial (Δz = r_d H(z) / c); definisi skala jarak sferis efektif D_V(z) untuk survei ber-SNR moderat; pengujian rasio jarak terhadap z = 1089 guna membuktikan percepatan ekspansi energi gelap secara geometris.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>D_M(z) = (1+z) D_A(z) jarak komoving transversal (Mpc); H(z) laju ekspansi Hubble (km s^-1 Mpc^-1); D_V(z) skala dilasi efektif (Mpc).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Formula dasar: D_V(z) = [c z D_M^2(z) / H(z)]^(1/3). Parameter terukur dari survei adalah rasio tak berdimensi D_M/r_d, D_H/r_d (dengan D_H = c/H), dan D_V/r_d.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada sampel SDSS Eisenstein et al. (2005) di z = 0,35, ambil D_M = 1380 Mpc dan H = 82 km s^-1 Mpc^-1 (D_H = 3656 Mpc): maka D_V = [3656 × 0,35 × (1380)^2]^(1/3) ≈ [2,437×10^9]^(1/3) ≈ 1346 Mpc. Dengan r_d ≈ 147 Mpc, rasio D_V / r_d ≈ 9,16. Latihan: hitung sudut proyeksi transversal Δθ (derajat) bagi r_d = 147 Mpc pada z = 0,35.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas kombinasi global SN Ia + BAO + CMB penuh untuk parameter w_0–w_a (diringkas di Bab 17E).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi penentuan jarak diameter sudut berbasis SZ+sinar-X (Bab 4E) dengan presisi geometris skala >100 Mpc.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap BAO mengukur konstanta Hubble H_0 secara mutlak tanpa kalibrasi awal r_d dari CMB atau nukleosintesis Big Bang (BBN).</p>
-  <p><strong>Sumber:</strong> Eisenstein, D. J., et al. (2005). <em>ApJ</em>, 633, 560–574; Alam, S., et al. (2021). Completed SDSS-IV Extended Baryon Oscillation Spectroscopic Survey (eBOSS). <em>Phys. Rev. D</em>, 103, 083533.</p>
+  <h4>Tujuan</h4><p>Membedakan ciri spektral efek kSZ terhadap tSZ serta menghitung amplitudo ΔT_kSZ untuk kecepatan peculiar garis pandang tertentu.</p>
+  <h4>Poin bahasan</h4><p>Bentuk spektrum kSZ identik dengan fluktuasi temperatur CMB primer (tidak bergantung frekuensi); arah tanda bergantung pada gerak gugus mendekat atau menjauh; alat langsung mengukur aliran peculiar pada skala ratusan Mpc.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kedalaman optik Thomson τ_e = ∫ σ_T n_e dl; kecepatan peculiar garis pandang v_pec,∥ (positif menjauh).</p>
+  <h4>Rumus &amp; prosedur</h4><p>ΔT_kSZ / T_CMB = −τ_e · (v_pec,∥ / c). Prosedur pemisahan: gunakan peta multi-frekuensi (mis. tepat di 217 GHz tempat tSZ ≈ 0) atau teknik Internal Linear Combination (ILC) untuk mengisolasi komponen tak bergantung frekuensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gugus kaya dengan τ_e = 0,01 yang bergerak menjauh pada v_pec,∥ = +300 km s⁻¹ (v/c = 10⁻³) menghasilkan ΔT_kSZ / T_CMB = −10⁻⁵, yakni ΔT_kSZ ≈ −27,3 μK — kira-kira satu orde lebih kecil dibanding puncak tSZ. Latihan: hitung rasio |ΔT_kSZ / ΔT_tSZ| di batas Rayleigh–Jeans untuk k_B T_e = 5 keV dan v_pec,∥ = 500 km s⁻¹.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas klaim kontroversial 'dark flow' secara spekulatif; hanya mengulas prinsip fisis kSZ sebagai pengukur v_pec. Sumber: Sunyaev &amp; Zel'dovich (1980), MNRAS 190, 413; studi pasangan Abell 399–401 (https://www.researchgate.net/publication/396748096_The_thermal_and_kinematic_Sunyaev-Zeldovich_effect_in_galaxy_clusters_and_filaments_using_multifrequency_temperature_maps_of_the_cosmic_microwave_background_Abell_399--Abell_401_cluster_pair_case_stud).</p>
+  <h4>Keterkaitan</h4><p>Berkaitan langsung dengan pemetaan aliran peculiar lokal dan Great Attractor di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim sinyal kSZ dapat diukur dari satu frekuensi di luar 217 GHz tanpa menghilangkan kontribusi CMB primer dan tSZ.</p>
   </details>
-
   <details>
-  <summary><h3>D. Efek Alcock–Paczynski pada Penggaris Kosmik</h3></summary>
-  <p><strong>Catatan:</strong> Mendeteksi kesalahan asumsi kosmologi latar melalui distorsi bentuk bola skala BAO.</p>
+  <summary><h3>D. Profil Tekanan Universal Arnaud (2010) dan Parameter Y₅₀₀</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan model profil tekanan elektron universal (UPP) berbasis parameterisasi GNFW untuk mengkalibrasi massa dari peta SZ.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung rasio parameter Alcock–Paczynski F_AP(z) dan menjelaskan bagaimana ketidakcocokan H(z) dan D_M(z) merusak isotropi puncak BAO.</p>
-  <h4>Poin bahasan</h4>
-  <p>Mengapa bola komoving tampak pepat atau lonjong saat sudut dan redshift dikonversi memakai parameter kosmologi fidusial yang keliru; keunggulan BAO karena skala sferisnya tidak bergantung pada bentuk intrinsik galaksi; pemisahan efek AP geometris dari distorsi ruang redshift dinamis (RSD).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>α_⊥ = (D_M/r_d) / (D_M/r_d)_fid, α_∥ = (D_H/r_d) / (D_H/r_d)_fid; rasio Alcock–Paczynski F_AP(z) = D_M(z) H(z) / c.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji isotropi: jika model kosmologi fidusial tepat, maka α_⊥ = α_∥ = 1 sehingga rasio α_⊥ / α_∥ = 1. Penyimpangan mengukur F_AP / F_AP,fid = α_⊥ / α_∥.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apabila pada z = 0,8 seorang analis memakai model fidusial Einstein–de Sitter (Ω_m = 1, tanpa energi gelap) alih-alih ΛCDM datar, nilai F_AP berubah ~12% sehingga lingkaran BAO terdistorsi menjadi elips yang langsung menggagalkan kecocokan α_⊥ = α_∥. Latihan: hitung F_AP(z=0,5) untuk D_M = 1900 Mpc dan H = 90 km s^-1 Mpc^-1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rincian dekomposisi multipol korelasi (monopol ξ_0 dan kuadrupol ξ_2) untuk memisahkan RSD disajikan di Bab 15B.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan langsung ke distorsi ruang redshift dan uji parameter energi gelap Bab 15 serta Bab 17E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan semua eliptisitas kontur ξ(r_⊥, r_∥) di skala 100 Mpc berasal dari efek Alcock–Paczynski semata tanpa memodelkan efek Kaiser dari kecepatan pekuliar.</p>
-  <p><strong>Sumber:</strong> Alcock, C. &amp; Paczynski, B. (1979). An Evolution Free Test for Non-Zero Cosmological Constant. <em>Nature</em>, 281, 358–359; Padmanabhan, N. &amp; White, M. (2008). <em>Phys. Rev. D</em>, 77, 123540.</p>
+  <h4>Tujuan</h4><p>Menerapkan profil tekanan elektron universal Arnaud (2010) untuk menghubungkan Y₅₀₀ dengan massa total M₅₀₀.</p>
+  <h4>Poin bahasan</h4><p>Bentuk Generalized NFW (GNFW) dari Nagai et al. (2007); kemiringan tekanan seragam pada 0,2–0,8 R₅₀₀; variasi terbesar di inti akibat cool-core vs non-cool-core.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan karakteristik P₅₀₀; radius terukur x_r = r / R₅₀₀; parameter bentuk GNFW (c₅₀₀, γ, α, β).</p>
+  <h4>Rumus &amp; prosedur</h4><p>p(x_r) = P₀ / [(c₅₀₀ x_r)^γ · (1 + (c₅₀₀ x_r)^α)^((β−γ)/α)]. Prosedur kalibrasi: integrasikan P_e(r) secara silindris untuk memperoleh Y_cyl, lalu cocokkan ke parameter Y₅₀₀ dari katalog SZ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sampel REXCESS (Arnaud et al. 2010), parameter universal terbaik adalah [P₀, c₅₀₀, γ, α, β] = [8,403 h₇₀⁻³/², 1,177, 0,3081, 1,0510, 5,4905]. Dengan profil ini, rasio Y_sph(5R₅₀₀)/Y_sph(R₅₀₀) ≈ 1,79. Latihan: evaluasi mengapa dispersi tekanan di r ~ 0,5 R₅₀₀ paling kecil dibanding r ~ 0,05 R₅₀₀.</p>
+  <h4>Batas Cakupan</h4><p>Profil Arnaud dikalibrasi pada gugus masif lokal (z &lt; 0,2); penerapannya pada z &gt; 1 atau grup kecil memerlukan pengujian evolusi non-self-similar. Sumber: Arnaud et al. (2010), A&amp;A 517, A92; Nagai, Kravtsov, &amp; Vikhlinin (2007), ApJ 668, 1.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani pengukuran tSZ di Bab 7 dengan bias massa hidrostatik di Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan profil GNFW yang dikalibrasi dengan massa hidrostatik sinar-X seolah-olah bebas dari bias massa (1 − b).</p>
   </details>
-
   <details>
-  <summary><h3>E. BAO sebagai Pelacak Gugus, Void, dan Hutan Lyman-α</h3></summary>
-  <p><strong>Catatan:</strong> Memperluas jangkauan penggaris standar dari galaksi merah lokal hingga z ≈ 2,5.</p>
+  <summary><h3>E. Sinergi Sinar-X + SZ: Pengukuran Jarak Diameter Sudut Independen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bagaimana gabungan S_X ∝ n_e² dan y ∝ n_e T_e memungkinkan penentuan jarak D_A tanpa tangga jarak kosmik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan ketelitian serta jangkauan redshift pengukur BAO berbasis gugus galaksi, *voids*, dan penyerapan hutan Lyman-α quasar.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pengukuran BAO memakai gugus galaksi (bias tinggi b ≈ 3–5 menguatkan amplitudo ξ(r) meski cacah lebih sedikit); BAO dalam distribusi *cosmic voids* (skala >30 Mpc); pengamatan BAO oleh DESI menggunakan hutan Ly-α pada z ≈ 2,3; konsistensi riwayat ekspansi melintasi 11 miliar tahun.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>b_eff bias efektif pelacak; V_eff volume survei efektif (Gpc^3 h^-3) yang menyeimbangkan kepadatan n dan amplitudo P(k).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi volume efektif Tegmark: V_eff ≈ ∫ [n(r) P(k_BAO) / (1 + n(r) P(k_BAO))]^2 d^3r. Pelacak optimal ketika n P(k_BAO) ≳ 1.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika suatu katalog gugus memiliki kepadatan ruang n = 2 × 10^-5 h^3 Mpc^-3 dan amplitudo daya gugus P_cl(k_BAO) = 5 × 10^4 h^-3 Mpc^3, maka n P = 1,0 sehingga efisiensi rasio kuadrat bernilai (1/2)^2 = 0,25 (masih sangat kompetitif untuk mendeteksi BAO!). Latihan: hitung ulang rasio efisiensi jika n naik empat kali lipat menjadi 8×10^-5 h^3 Mpc^-3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Teknik spektroskopi quasar dan reduksi hutan Lyman-α tidak dibahas (merujuk Buku 31).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori penggaris standar (Bab 12) ke topologi jaring kosmos (simpul–filamen–void) di Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira ketiadaan banyak gugus otomatis menggagalkan deteksi BAO; bias halo yang besar justru memperbesar rasio sinyal-terhadap-derau tembakan (*shot noise*) di angka nP ≈ 1.</p>
-  <p><strong>Sumber:</strong> Estrada, J., Sefusatti, E., &amp; Frieman, J. A. (2009). A Measurement of the Baryon Acoustic Oscillation Scale in the SDSS MaxBCG Cluster Catalog. <em>ApJ</em>, 692, 265–272; DESI Collaboration (2024). DESI 2024 VI: Cosmological Constraints from BAO.</p>
+  <h4>Tujuan</h4><p>Menurunkan ekspresi jarak diameter sudut D_A dari kombinasi kecerahan permukaan sinar-X dan parameter Compton-y beserta sumber galat sistematisnya.</p>
+  <h4>Poin bahasan</h4><p>Eliminasi kerapatan elektron n_e pusat melalui rasio y² / S_X; estimasi mandiri konstanta Hubble H₀ dari sampel gugus; sensitivitas terhadap geometri non-sferis (prolat/oblat) dan clumping.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak diameter sudut D_A(z); panjang lintasan efektif L_eff = 2 R_eff; fungsi pendinginan bolometrik/pita Λ(T_e).</p>
+  <h4>Rumus &amp; prosedur</h4><p>S_X ∝ n_e² Λ(T_e) D_A θ_c dan y ∝ n_e T_e D_A θ_c ⇒ D_A ∝ [y² Λ(T_e)] / [S_X T_e² θ_c]. Prosedur: fit parameter bentuk β dan θ_c secara simultan ke peta sinar-X dan SZ, lalu pecahkan D_A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada studi Bonamente et al. (2006) terhadap 38 gugus, kombinasi Chandra dan OVRO/BIMA memberikan H₀ ≈ 76,9⁺³˙⁹₋₃˙₄ (stat) km s⁻¹ Mpc⁻¹, dengan ketidakpastian sistematis dominan dari eliptisitas 3D gugus tunggal (~15–20%). Latihan: tunjukkan bagaimana pengamatan gugus berbentuk cerutu memanjang sepanjang garis pandang membias nilai D_A yang diperoleh.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas tangga jarak Cepheid/SN Ia secara terpisah (milik Buku 33). Sumber: Bonamente et al. (2006), ApJ 647, 25; Silk &amp; White (1978), ApJ 226, L103.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 5, Bab 6, dan Bab 7 sebagai uji silang kosmologi di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan metode S_X–SZ hanya pada satu gugus tunggal untuk menyimpulkan H₀ tanpa merata-ratakan efek proyeksi geometri triaksial.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Topologi Jaring Kosmos: Simpul, Filamen, Lembaran, dan Void</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan secara matematis dan fisis bagaimana gravitasi anisotropik mengukir materi alam semesta menjadi arsitektur jaring kosmos (simpul gugus, filamen panjang, lembaran tipis, dan void raksasa), beserta nasib baryon hangat-panas di dalam filamen.</p>
-
+<summary><h2>Bab 8: Pengukuran Massa Hidrostatik, Profil NFW, dan Bias Massa Hidrostatik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan penurunan massa gravitasi total dari profil kerapatan dan temperatur gas ICM, pemodelan halo materi gelap menggunakan profil NFW, serta sumber sistematis bias massa hidrostatik (1 − b).</p>
   <details>
-  <summary><h3>A. Aproksimasi Zel'dovich dan Tensor Deformasi Pasang Surut</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan mengapa keruntuhan gravitasi sejati menghasilkan *pancakes*, filamen, dan simpul, bukan bola seragam.</p>
+  <summary><h3>A. Persamaan Kesetimbangan Hidrostatik Sferis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menurunkan rumus massa total M_HE(&lt;r) yang menjadi standar utama pengukuran massa gugus sinar-X.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan persamaan evolusi kerapatan lokal dari pemetaan Lagrangian ke Eulerian dan mengklasifikasikan lingkungan kosmik memakai tanda nilai eigen tensor Hessian ψ_ij.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pemetaan x(q, t) = q − D(t) ∇_q Ψ(q); nilai eigen λ_1 ≥ λ_2 ≥ λ_3 dari tensor deformasi potensial kecepatan; kriteria keruntuhan berurutan: 1 sumbu (lembaran/*pancake*), 2 sumbu (filamen), 3 sumbu (simpul/gugus), 0 sumbu (*void*); keterbatasan *shell crossing*.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>q koordinat Lagrangian awal; x koordinat Eulerian; λ_1, λ_2, λ_3 nilai eigen tensor deformasi T_ij = ∂^2 Φ_0 / (∂q_i ∂q_j).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan determinan Jacobian Zel'dovich: 1 + δ(q, t) = {[1 − D(t) λ_1][1 − D(t) λ_2][1 − D(t) λ_3]}^-1. Keruntuhan kaustik terjadi pertama kali sepanjang sumbu nilai eigen terbesar ketika D(t) λ_1 = 1.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah elemen fluida awal memiliki λ_1 = 1,2, λ_2 = 0,4, dan λ_3 = −0,2 pada D = 0,5, maka 1 + δ = [(1−0,6)(1−0,2)(1+0,1)]^-1 = (0,4 × 0,8 × 1,1)^-1 ≈ 2,84 (δ ≈ 1,84). Saat D mencapai 1/1,2 ≈ 0,833, sumbu pertama runtuh membentuk lembaran (*pancake*). Latihan: klasifikasikan lingkungan dengan (λ_1, λ_2, λ_3) = (0,9, 0,6, −0,3) dan (−0,2, −0,4, −0,7).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ekstensi teori perturbasi Lagrangian orde dua (2LPT) hanya dibahas sebatas inisialisasi simulasi di Bab 16A.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar klasifikasi morfologi topologi T-web (Subbab 13B) dan dinamika aliran menuju gugus pada Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap struktur jaring kosmos hanya berasal dari variasi awal yang berbentuk benang; jaring kosmos lahir secara alamiah dari medan acak Gaussian isotropik akibat amplifikasi anisotropik gravitasi.</p>
-  <p><strong>Sumber:</strong> Zel'dovich, Ya. B. (1970). Gravitational Instability: An Approximate Theory for Large Density Perturbations. <em>A&amp;A</em>, 5, 84–89; Bond, J. R., Kofman, L., &amp; Pogosyan, D. (1996). How Filaments Are Woven Into the Cosmic Web. <em>Nature</em>, 380, 603–606.</p>
+  <h4>Tujuan</h4><p>Menurunkan ekspresi M_HE(&lt;r) dari gradien tekanan termal ICM dan menghitung massa tertutup pada radius R₅₀₀ dari kemiringan logaritmik n_e dan T.</p>
+  <h4>Poin bahasan</h4><p>Keseimbangan gaya gravitasi dan gradien tekanan termal dP/dr = −ρ_gas g; peran dominant gradien d ln ρ_gas / d ln r dibanding d ln T / d ln r pada gugus isotermal; sensitivitas tinggi terhadap pengukuran profil T(r).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan termal total P = (ρ_gas / μ m_p) k_B T; kemiringan logaritmik kerapatan dan temperatur.</p>
+  <h4>Rumus &amp; prosedur</h4><p>M_HE(&lt;r) = −[k_B T(r) r / (G μ m_p)] · [d ln ρ_gas / d ln r + d ln T / d ln r]. Prosedur: deproyeksikan profil T(r) dan n_e(r), haluskan gradien radial dengan model parametrik (Vikhlinin 2006), lalu evaluasi M_HE pada Δ = 500 atau 200.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gugus isotermal (d ln T/d ln r = 0) dengan k_B T = 6 keV dan model β = 2/3 di r = 1 Mpc ≫ r_c (sehingga d ln ρ/d ln r ≈ −2), M_HE(&lt;1 Mpc) ≈ 2 × (6 × 1,602 × 10⁻¹⁶ × 3,086 × 10²²) / (6,674 × 10⁻¹¹ × 0,6 × 1,673 × 10⁻²⁷) ≈ 8,85 × 10⁴⁴ kg ≈ 4,45 × 10¹⁴ M☉. Latihan: hitung kenaikan atau penurunan M_HE bila d ln T/d ln r = −0,3 di radius tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan simetri bola dan tiadanya tekanan non-termal (turbulensi, medan magnet, sinar kosmik) — relaksasi asumsi ini dibahas di Subbab D. Sumber: Sarazin (1988) (https://ned.ipac.caltech.edu/level5/March02/Sarazin/book.pdf); Vikhlinin et al. (2006), ApJ 640, 691.</p>
+  <h4>Keterkaitan</h4><p>Dasar perbandingan langsung terhadap massa lensa gravitasi di Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan gradien temperatur yang diambil langsung dari data ber-noise tanpa smoothing parametrik, menyebabkan fluktuasi massa non-fisik (bahkan bernilai negatif).</p>
   </details>
-
   <details>
-  <summary><h3>B. Klasifikasi Lingkungan T-Web, V-Web, dan Skala Volume Kosmos</h3></summary>
-  <p><strong>Catatan:</strong> Mengkuantifikasi pembagian fraksi volume dan fraksi massa alam semesta ke dalam empat elemen jaring kosmos.</p>
+  <summary><h3>B. Profil Halo Navarro–Frenk–White (NFW) dan Relasi Konsentrasi–Massa</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengenalkan profil kerapatan halo universal yang ditemukan dalam simulasi N-body materi gelap dingin (CDM).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan metode klasifikasi T-web (tensor pasang surut potensial) dari V-web (tensor geser kecepatan) serta membandingkan fraksi volume terhadap fraksi massa masing-masing elemen.</p>
-  <h4>Poin bahasan</h4>
-  <p>Perbandingan fraksi volume tipikal di z = 0: *voids* (~75–77% volume, <10% massa), lembaran (~15–18% volume, ~25% massa), filamen (~6–8% volume, ~40–50% massa), simpul gugus (<1% volume, ~15–20% massa); resolusi ambang λ_th; keterkaitan dengan *cosmic web* di simulasi Millennium dan Illustris.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>λ_th ambang nilai eigen tak berdimensi (biasanya λ_th ≈ 0–0,2 pada T-web atau 0,44 pada V-web); Σ_ij tensor geser kecepatan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan penghalusan Gaussian (radius R_s ≈ 1–4 h^-1 Mpc) pada medan kerapatan δ atau kecepatan v, hitung tensor T_ij atau Σ_ij di setiap sel grid, lalu hitung berapa banyak nilai eigen yang melampaui λ_th: 0 (void), 1 (lembaran), 2 (filamen), 3 (simpul).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada satu sel simulasi yang memiliki 5% massa total tetapi hanya menempati 0,2% volume kotak, overdensity lokal rata-rata mencapai 1 + δ = 0,05 / 0,002 = 25 (khas filamen padat menuju simpul gugus). Latihan: hitung overdensity rata-rata *void* jika ia menyimpan 8% massa dalam 76% volume.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Algoritma geometris berbasis *Morse theory* (DisPerSE) hanya dicantumkan sebagai alat alternatif identifikasi tulang punggung filamen.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyediakan klasifikasi spasial bagi penelusuran filamen baryon (Subbab 13C) dan *voids* (Subbab 13D).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira simpul gugus menyimpan mayoritas massa alam semesta karena tampak paling terang pada peta galaksi; sebagian besar massa sesungguhnya terdistribusi di sepanjang filamen penghubung.</p>
-  <p><strong>Sumber:</strong> Hahn, O., et al. (2007). Properties of Dark Matter Haloes in Clusters, Filaments, Sheets and Voids. <em>MNRAS</em>, 375, 489–499; Cautun, M., et al. (2014). Evolution of the Cosmic Web. <em>MNRAS</em>, 441, 2923–2949.</p>
+  <h4>Tujuan</h4><p>Menjelaskan parameter skala (r_s, ρ_s) dan konsentrasi c_Δ pada profil NFW serta membedakannya dari profil isotermal singular (SIS).</p>
+  <h4>Poin bahasan</h4><p>Perilaku asimtotik r⁻¹ di inti dan r⁻³ di luar; definisi parameter konsentrasi c₂₀₀ = R₂₀₀ / r_s; kecenderungan gugus sangat masif memiliki konsentrasi lebih rendah (c₂₀₀ ~ 3–5) dibanding galaksi (c₂₀₀ ~ 10–15).</p>
+  <h4>Definisi &amp; notasi</h4><p>Radius skala r_s tempat kemiringan logaritmik d ln ρ / d ln r = −2; kerapatan karakteristik δ_c; konsentrasi c₂₀₀ = R₂₀₀ / r_s.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ρ_NFW(r) = ρ_s / [(r/r_s)(1 + r/r_s)²]. Massa tertutup: M_NFW(&lt;r) = 4π ρ_s r_s³ [ln(1 + r/r_s) − (r/r_s)/(1 + r/r_s)]. Prosedur: fit M_HE(&lt;r) atau profil shear lensa lemah ke dua parameter bebas (M₂₀₀, c₂₀₀).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah gugus dengan M₂₀₀ = 10¹⁵ M☉ dan c₂₀₀ = 4 pada R₂₀₀ = 2,0 Mpc memiliki radius skala r_s = 0,50 Mpc. Pada r = 0,25 Mpc (r/r_s = 0,5), kemiringan kerapatan masih lebih landai dari −2, sedangkan pada r = 2,0 Mpc (4 r_s) mendekati −2,6. Latihan: evaluasi fungsi f(x) = ln(1+x) − x/(1+x) untuk x = 1 dan x = 4.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas isu cusp–core pada galaksi kerdil (milik Buku 26 dan Buku 38). Sumber: Navarro, Frenk, &amp; White (1997), ApJ 490, 493; review bias massa hidrostatik (https://arxiv.org/html/1401.7657v2).</p>
+  <h4>Keterkaitan</h4><p>Menjadi model massa standar pada analisis lensa gravitasi Bab 9 dan simulasi N-body Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menentukan massa total halo NFW dengan mengintegrasikan r → ∞ karena integral logaritmik NFW divergen.</p>
   </details>
-
   <details>
-  <summary><h3>C. Filamen Kosmik, WHIM, dan Masalah Baryon Hilang</h3></summary>
-  <p><strong>Catatan:</strong> Melacak gas hangat-panas yang menghubungkan gugus galaksi sebagai penyimpan sebagian besar baryon alam semesta lokal.</p>
+  <summary><h3>C. Radius Overdensitas (R₂₅₀₀, R₅₀₀, R₂₀₀, R_vir) dan Konversi Massa</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memandu konversi konsisten antar-definisi massa yang berbeda di antara survei sinar-X, SZ, dan simulasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kedalaman optik penyerapan/emisi serta sifat termodinamika *Warm-Hot Intergalactic Medium* (WHIM) pada rentang suhu 10^5–10^7 K.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kesenjangan antara jumlah baryon teramati di galaksi/ICM (~10–20%) dengan prediksi CMB/BBN Ω_b h^2 ≈ 0,0224; peran kejut akresi filamen memanaskan gas menjadi WHIM (T = 10^5–10^7 K, δ ≈ 10–100); deteksi observasi jembatan filamen (seperti Abell 399–401) melalui penumpukan (*stacking*) efek tSZ, sinar-X lunak eROSITA, dan *Fast Radio Burst* (FRB) *dispersion measure*.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>DM = ∫ n_e dl ukuran dispersi FRB (pc cm^-3); δ_WHIM kontras kerapatan baryon filamen; T_WHIM suhu plasma (K).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi kontribusi filamen sepanjang L terhadap DM: DM_fil ≈ n_e L. Gunakan suhu pasca-kejut akresi v_infall untuk mengecek bahwa T_WHIM ≈ (3/16) (μ m_p / k_B) v_infall^2.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk filamen penghubung antar-gugus sepanjang L = 10 Mpc = 1,0 × 10^7 pc dengan kerapatan elektron tipis n_e = 5,0 × 10^-6 cm^-3 (5,0 m^-3), kontribusi dispersi FRB adalah DM_fil = 5,0×10^-6 × 10^7 = 50 pc cm^-3. Pada kecepatan jatuh masuk v_infall = 400 km s^-1, suhu kejut mencapai T ≈ 2,2 × 10^6 K (≈0,19 keV, pita sinar-X sangat lunak/EUV). Latihan: hitung DM_fil jika gas lebih padat dengan n_e = 2×10^-5 cm^-3 sepanjang 3 Mpc.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menguraikan fisika pemancaran sumber *Fast Radio Burst* (FRB) itu sendiri.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan efek SZ (Bab 4) dan sinar-X lunak eROSITA (Bab 9B) pada skala di luar gugus terikat.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencari filamen WHIM memakai teleskop sinar-X keras (>2 keV); emisi utamanya berada di pita UV ekstrem dan sinar-X lunak (<0,5 keV) sehingga mudah tertutup serapan debu Galaksi.</p>
-  <p><strong>Sumber:</strong> Cen, R. &amp; Ostriker, J. P. (1999). Where Are the Baryons? <em>ApJ</em>, 514, 1–6; de Graaff, A., et al. (2019). Probing the Missing Baryons with the Sunyaev-Zel'dovich Effect from Filaments. <em>A&amp;A</em>, 624, A48.</p>
+  <h4>Tujuan</h4><p>Mengonversi massa gugus antar-definisi overdensitas (misalnya M₅₀₀ ke M₂₀₀) menggunakan profil NFW dan relasi konsentrasi–massa.</p>
+  <h4>Poin bahasan</h4><p>R₂₅₀₀ (~0,45 R₅₀₀) domain inti Chandra; R₅₀₀ (~0,65 R₂₀₀) standar sinar-X &amp; SZ; R₂₀₀ batas aproximasi virial standar simulasi; perbedaan rujukan ρ_c(z) vs ρ_m(z).</p>
+  <h4>Definisi &amp; notasi</h4><p>Overdensitas Δ relatif terhadap kerapatan kritis ρ_c(z): M_Δ = (4/3)π R_Δ³ Δ ρ_c(z).</p>
+  <h4>Rumus &amp; prosedur</h4><p>M₅₀₀ / M₂₀₀ = f(R₅₀₀/r_s) / f(c₂₀₀) dengan syarat (R₅₀₀/R₂₀₀)³ = (200/500) · (M₅₀₀/M₂₀₀). Prosedur: tentukan c₂₀₀, selesaikan persamaan implisit untuk R₅₀₀/r_s (Hu &amp; Kravtsov 2003), lalu hitung rasio massa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk halo NFW khas gugus masif dengan c₂₀₀ = 4, nilai rasio konversi khas adalah M₅₀₀ ≈ 0,72 M₂₀₀ dan M₂₅₀₀ ≈ 0,30 M₂₀₀. Jadi gugus dengan M₂₀₀ = 10¹⁵ M☉ memiliki M₅₀₀ ≈ 7,2 × 10¹⁴ M☉. Latihan: periksa apakah rasio M₅₀₀/M₂₀₀ membesar atau mengecil bila konsentrasi c₂₀₀ meningkat dari 4 ke 8.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas definisi batas splashback radius R_sp secara matematis mendalam (pengantar saja di Bab 17). Sumber: Hu &amp; Kravtsov (2003), ApJ 584, 702; Kravtsov &amp; Borgani (2012), ARA&amp;A 50, 353.</p>
+  <h4>Keterkaitan</h4><p>Menjamin perbandingan akurat saat menyandingkan M_HE, M_WL, dan fungsi massa halo di Bab 17–18.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan M₅₀₀ hasil katalog Planck langsung dengan M₂₀₀_m dari simulasi tanpa konversi definisi overdensitas dan rujukan ρ_c vs ρ_m.</p>
   </details>
-
   <details>
-  <summary><h3>D. Ruang Hampa Kosmik (*Cosmic Voids*): Profil dan Deteksi</h3></summary>
-  <p><strong>Catatan:</strong> Mempelajari wilayah paling kosong di alam semesta yang mendominasi tiga perempat volume kosmos.</p>
+  <summary><h3>D. Bias Massa Hidrostatik (1 − b) dan Tekanan Non-Termal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedah mengapa massa sinar-X M_HE cenderung lebih rendah 5–20% (atau lebih) daripada massa sejati dalam simulasi hidrodinamika.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep teselasi Voronoi (ZOBOV/VOBOV) untuk mengidentifikasi *voids* serta menghitung profil kerapatan radial *underdense* δ_v(r).</p>
-  <h4>Poin bahasan</h4>
-  <p>Ciri *void* khas (diameter 20–100 Mpc, kontras kerapatan pusat δ ≈ −0,8 hingga −0,95); algoritma *watershed* berbasis teselasi Voronoi (Neyrinck 2008) bebas asumsi bola; ekspansi lebih cepat ruang hampa terhadap latar Hubble (*super-Hubble flow*); sensitivitas *void* terhadap sifat energi gelap dan massa neutrino.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>R_v jari-jari efektif bola ekuivalen V_void = (4/3) π R_v^3; δ_v = (n_v / n̄) − 1 kontras kerapatan galaksi di dalam *void*.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan profil universal Hamaus–Sutter–Wandelt (HSW): δ_v(r) = δ_c [1 − (r / r_s)^α] / [1 + (r / R_v)^β], dengan δ_c < 0 di pusat (tipikal −0,85) dan tanggul kompensasi positif (*compensation wall*) di sekitar r ≈ R_v.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah *void* dengan volume 1,13 × 10^5 Mpc^3 memiliki jari-jari efektif R_v = [3 × 1,13×10^5 / (4π)]^(1/3) ≈ 30,0 Mpc. Jika kerapatan galaksi rata-rata di dalamnya hanya 12% dari rata-rata kosmik, maka δ_v = 0,12 − 1 = −0,88. Latihan: evaluasi kecepatan ekspansi keluar batas tepi *void* dalam pendekatan linear v_out ≈ (1/3) H f |δ_v| R_v untuk f = 0,52.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas studi evolusi kimiawi internal galaksi kerdil terisolasi di dalam *void*.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pelengkap langsung bagi pembahasan *Dipole Repeller* sebagai ruang hampa raksasa lokal pada Bab 14D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira *cosmic void* benar-benar vakum mutlak tanpa satu pun galaksi atau materi gelap; *void* tetap memiliki filamen tipis (*tendrils*) dan galaksi kerdil redup berkerapatan sangat rendah.</p>
-  <p><strong>Sumber:</strong> Neyrinck, M. C. (2008). ZOBOV: A Parameter-Free Void-Finding Algorithm. <em>MNRAS</em>, 386, 2101–2109; Hamaus, N., Sutter, P. M., &amp; Wandelt, B. D. (2014). Universal Density Profile for Cosmic Voids. <em>PRL</em>, 112, 251302.</p>
+  <h4>Tujuan</h4><p>Mengkuantifikasi bias massa hidrostatik b = 1 − M_HE / M_true dan mengidentifikasi kontribusi turbulensi, aliran massal (bulk motion), serta medan magnet.</p>
+  <h4>Poin bahasan</h4><p>Persamaan hidrostatik yang menyertakan suku tekanan non-termal P_nt; temuan simulasi menunjukkan bias 5–20% di R₅₀₀; implikasi besar bias (1 − b) pada ketegangan parameter kosmologi σ₈ antara gugus Planck dan CMB primer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor bias hidrostatik (1 − b) ≡ M_HE / M_true; fraksi tekanan non-termal α_nt(r) = P_nt / (P_th + P_nt).</p>
+  <h4>Rumus &amp; prosedur</h4><p>M_true = M_HE + M_nt = −[r / (G ρ_gas)] [dP_th/dr + dP_nt/dr]. Prosedur kalibrasi: bandingkan massa M_HE dari Chandra/XMM terhadap massa lensa lemah tak-bias M_WL pada sampel gugus yang sama untuk mengukur nilai empiris (1 − b).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika pada suatu gugus massa sejati M_true = 8,0 × 10¹⁴ M☉ sementara M_HE terukur 6,4 × 10¹⁴ M☉, maka 1 − b = 0,80 (bias b = 0,20 atau 20%). Untuk mendamaikan jumlah gugus SZ Planck dengan kosmologi CMB primer Planck diperlukan 1 − b ≈ 0,62–0,80. Latihan: jika M_HE = 5,0 × 10¹⁴ M☉ dan b = 0,15, hitung M_true yang dikoreksi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan magnetohidrodinamika (MHD) turbulensi plasma detail. Sumber: Lau et al. (2009), ApJ 705, 1129; studi bias massa hidrostatik &amp; lensa lemah (https://arxiv.org/html/1401.7657v2).</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan diskrepansi sistematis terbesar pada penentuan σ₈ di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap bias massa hidrostatik bernilai tetap di seluruh radius dan tidak bergantung pada status merger gugus.</p>
   </details>
-
   <details>
-  <summary><h3>E. Penyelarasan Bentuk Galaksi dan Momentum Sudut pada Filamen</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana torsi pasang surut jaring kosmos mengatur orientasi putaran galaksi dan sumbu panjang gugus.</p>
+  <summary><h3>E. Pengukuran Fraksi Gas f_gas(&lt;r) dan Uji Kosmologi Allen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengulas penggunaan gugus relaks paling masif sebagai standar lilin-barion untuk mengukur Ω_m dan geometri alam semesta.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan penyelarasan sejajar (galaksi cakram bermassa rendah) dari penyelarasan tegak lurus (galaksi eliptik masif/BCG) terhadap arah tulang punggung filamen.</p>
-  <h4>Poin bahasan</h4>
-  <p>Teori *Tidal Torque Theory* (TTT) untuk perolehan momentum sudut awal galaksi; hasil simulasi dan survei SDSS/GAMA tentang orientasi spin galaksi; kecenderungan sumbu utama gugus kaya menunjuk langsung ke filamen penghubung terbesar; implikasi *intrinsic alignment* sebagai gangguan utama survei lensa lemah kosmik.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>θ sudut antara sumbu spin/sumbu mayor galaksi dengan vektor arah filamen lokal; ⟨|cos θ|⟩ statistik penyelarasan (nilai acak isotropik = 0,50).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi statistik rata-rata ⟨cos^2 θ⟩ atau ⟨|cos θ|⟩ terhadap hipotesis nol isotropik (⟨|cos θ|⟩ = 0,5, ⟨cos^2 θ⟩ = 1/3). Jika ⟨|cos θ|⟩ > 0,5 maka dominan sejajar; jika < 0,5 maka dominan tegak lurus.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apabila pada sampel 1000 galaksi eliptik masif di sepanjang filamen diperoleh ⟨|cos θ|⟩ = 0,44 dengan simpangan baku sampel σ = 0,289/√1000 ≈ 0,009, maka selisih dari acak mencapai (0,50 − 0,44)/0,009 ≈ 6,7σ (menandakan kecenderungan tegak lurus/akresi sepanjang filamen). Latihan: evaluasi signifikansi apabila sampel hanya berisi 100 galaksi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas pemodelan koreksi *intrinsic alignment* skala kosmik penuh pada survei *cosmic shear*.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan asal-usul triaxialitas halo prolate gugus yang telah diulas pada Bab 6D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh galaksi memiliki orientasi sumbu putar yang seragam sejajar filamen; populasi galaksi bermassa besar justru cenderung memutar tegak lurus akibat penggabungan di sepanjang filamen.</p>
-  <p><strong>Sumber:</strong> Codis, S., et al. (2012). Connecting the Cosmic Web to the Spin of Dark Haloes. <em>MNRAS</em>, 427, 3320–3336; Joachimi, B., et al. (2015). Galaxy Alignments: An Overview. <em>Space Sci. Rev.</em>, 193, 1–65.</p>
+  <h4>Tujuan</h4><p>Menjelaskan mengapa rasio f_gas di dalam R₂₅₀₀ gugus relaks hampir konstan terhadap redshift dan bagaimana hal itu mengikat Ω_m.</p>
+  <h4>Poin bahasan</h4><p>Gugus kaya menyimpan sampel barion yang representatif terhadap semesta; ketergantungan f_gas,obs ∝ D_A^(3/2); kendala bersama Ω_m = (Ω_b / f_gas) × faktor deplesi γ_d.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor deplesi barion Y_d(r) = f_b(&lt;r) / (Ω_b/Ω_m) ≈ 0,85–0,90; fraksi gas yang teramati f_gas(z).</p>
+  <h4>Rumus &amp; prosedur</h4><p>f_gas(z) = K_cal · A(z) · [Y_d Ω_b / Ω_m] · [D_A^ref(z) / D_A(z)]^(3/2). Prosedur: pilih hanya gugus yang paling relaks (berinti dingin, tanpa substruktur sinar-X besar) agar bias hidrostatik sekecil dan sestabil mungkin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan Ω_b ≈ 0,049, f_gas(&lt;R₂₅₀₀) ≈ 0,125, dan f_*/f_gas ≈ 0,15 (total f_b ≈ 0,144), diperoleh Ω_m ≈ Y_d (0,049 / 0,144) ≈ 0,29–0,31 (untuk Y_d ≈ 0,88). Latihan: hitung perubahan taksiran Ω_m bila M_HE mengalami bias 15% terlalu rendah (sehingga f_gas teramati 15% terlalu tinggi).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan lengkap parameter ekspansi energi gelap w(z) di luar kendala Ω_m–w konstan. Sumber: Allen et al. (2008), MNRAS 383, 879; Mantz et al. (2014), MNRAS 440, 2077.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke uji kosmologi gabungan gugus di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur f_gas di radius sangat kecil (&lt; 0,1 R₅₀₀) tempat pendinginan bintang dan umpan balik AGN mengacaukan rasio barion.</p>
+  </details>
+  <details>
+  <summary><h3>F. Dekomposisi Pengukuran Massa Multi-Metode (Dinamis, Hidrostatik, Lensa)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan kekuatan, jangkauan radius, dan sumber bias sistematis ketiga metode penentuan massa utama gugus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan secara sistematis rentang radius valid, asumsi fisik, serta potensi bias sistematis antara M_vir/kaustik, M_HE, dan M_WL.</p>
+  <h4>Poin bahasan</h4><p>Dinamis optik peka pada interloper &amp; anisotropi β; hidrostatik sinar-X presisi tinggi di inti namun bias 5–20% oleh tekanan non-termal; lensa lemah tak bergantung status dinamis gas namun peka pada struktur proyeksi sepanjang garis pandang (LSS noise).</p>
+  <h4>Definisi &amp; notasi</h4><p>Presisi relatif (galat statistik) vs akurasi (bias sistematis); efek triaxialitas prolat sepanjang garis pandang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Matriks perbandingan bias: M_HE / M_WL ≈ 1 − b. Prosedur rekonsiliasi: ukur massa gabungan pada gugus referensi (seperti sampel CLASH, LoCuSS, atau CCCP) dengan memadukan data radial tumpang tindih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sampel gugus relaks, rasio M_HE/M_WL lazim berada di kisaran 0,80–0,95, sedangkan pada gugus yang baru mengalami merger dapat merosot hingga ~0,65–0,75. Latihan: pilih metode pengukuran massa paling tepat untuk gugus ber-redshift z = 1,2 yang baru bertabrakan.</p>
+  <h4>Batas Cakupan</h4><p>Detail teknis formalisme konvergensi dan shear lensa gravitasi dipisahkan ke Bab 9. Sumber: Hoekstra et al. (2015), MNRAS 449, 685; Pratt et al. (2019), Space Sci. Rev. 215, 25.</p>
+  <h4>Keterkaitan</h4><p>Menjadi ringkasan penutup metode massa hidrostatik sebelum masuk ke lensa gravitasi Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Memilih metode massa berdasarkan galat statistik terkecil tanpa mempertimbangkan bias sistematis inheren metode tersebut.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Supergugus Lokal: Laniakea, Shapley, dan Dipole Repeller</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memetakan geografi tiga dimensi alam semesta di sekitar Bima Sakti hingga jarak ~300 Mpc, menunjukkan bagaimana definisi dinamis *basin of attraction* merombak pemahaman tentang rumah kosmik kita.</p>
-
+<summary><h2>Bab 9: Lensa Gravitasi Kuat dan Lemah pada Skala Gugus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memaparkan fenomena pembelokan cahaya oleh potensial gravitasi gugus secara fenomenologis/observasional sebagai alat pemetaan massa tak-bias tanpa mengasumsikan kesetimbangan gas maupun galaksi.</p>
   <details>
-  <summary><h3>A. Supergugus Laniakea dan Definisi Cekungan Tarikan (*Basin of Attraction*)</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan batas dinamis supergugus yang ditemukan Tully et al. (2014) menggunakan medan kecepatan pekuliar.</p>
+  <summary><h3>A. Aproksimasi Lensa Tipis dan Persamaan Lensa Fenomenologis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengenalkan geometri jarak dan kerapatan permukaan kritis Σ_cr pada skala gugus galaksi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan definisi supergugus berbasis ambang kerapatan statis dari definisi dinamis *watershed* garis alir kecepatan (*streamlines*).</p>
-  <h4>Poin bahasan</h4>
-  <p>Katalog *Cosmicflows-2* (8.161 entri hingga z ≤ 0,1); ukuran Laniakea (~12.000 km s^-1 atau diameter ~160 Mpc) dan massa total ~1×10^17 M_☉ (memuat ~10^5 galaksi); batas luar Laniakea terhadap tetangganya Supergugus Perseus–Pisces; posisi pinggiran Kelompok Lokal dan Gugus Virgo di dalam Laniakea.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>v_pec kecepatan pekuliar radial (km s^-1); ∇ · v_pec divergensi medan kecepatan (negatif = penarik/konvergensi, positif = penolak/divergensi).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan metode filter Wiener pada data kecepatan pekuliar untuk merekonstruksi medan kecepatan 3D v(x), lalu lacak lintasan garis alir dx/dτ = v(x); semua titik yang garis alirnya berakhir di simpul penarik lokal yang sama membentuk satu supergugus.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dengan diameter fisik D ≈ 160 Mpc (R ≈ 80 Mpc) dan massa terlingkup M ≈ 1,0 × 10^17 M_☉, rasio massa terhadap kerapatan latar kritis pada volume tersebut memberikan overdensity rata-rata δ ≈ 0,4–0,8 — jauh di bawah ambang virialisasi Δ_vir ≈ 178. Latihan: hitung waktu tempuh kasar galaksi berkecepatan pekuliar 500 km s^-1 untuk menyeberangi radius 80 Mpc.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengklaim Laniakea sebagai objek terikat permanen; percepatan ekspansi energi gelap justru akan merenggangkan komponen-komponennya di masa depan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi bukti aplikasi langsung rekonstruksi kecepatan pekuliar (Bab 15A) dan menautkan struktur lokal dengan penarik lebih besar (Subbab 14B dan 14C).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira Laniakea akan runtuh menjadi satu gugus tunggal raksasa di masa depan; karena didominasi energi gelap pada skala >100 Mpc, sebagian besar wilayah luarnya tetap saling menjauh.</p>
-  <p><strong>Sumber:</strong> Tully, R. B., Courtois, H., Hoffman, Y., &amp; Pomarède, D. (2014). The Laniakea Supercluster of Galaxies. <em>Nature</em>, 513, 71–73.</p>
+  <h4>Tujuan</h4><p>Menghitung kerapatan permukaan massa kritis Σ_cr dan membedakan rezim lensa kuat (κ ≳ 1) dari lensa lemah (κ ≪ 1).</p>
+  <h4>Poin bahasan</h4><p>Jarak diameter sudut pengamat–lensa (D_d), pengamat–sumber (D_s), lensa–sumber (D_ds); definisi konvergensi tak berdimensi κ = Σ / Σ_cr; tidak bergantung pada sifat gas atau jenis materi gelap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan lensa β = θ − α(θ); kerapatan permukaan kritis Σ_cr = [c² / (4π G)] · [D_s / (D_d D_ds)]; sudut Einstein θ_E.</p>
+  <h4>Rumus &amp; prosedur</h4><p>θ_E = √[(4 G M / c²) · (D_ds / (D_d D_s))]. Prosedur: gunakan redshift lensa z_d dan sumber z_s untuk menghitung rasio jarak D_ds/D_s serta Σ_cr, lalu petakan κ = Σ/Σ_cr.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk gugus lensa pada z_d = 0,3 dan galaksi sumber pada z_s = 1,0 (Σ_cr ≈ 2,5 × 10⁹ M☉ kpc⁻² ≈ 0,52 g cm⁻²), gugus bermassa M(&lt;200 kpc) ≈ 1,5 × 10¹⁴ M☉ menghasilkan radius Einstein sekitar ~20–30 detik busur. Latihan: jelaskan secara kualitatif mengapa Σ_cr minimum terjadi ketika lensa kira-kira berada di tengah jarak antara pengamat dan sumber.</p>
+  <h4>Batas Cakupan</h4><p>TIDAK menurunkan pembelokan cahaya dari metrik Schwarzschild maupun persamaan geodesik relativitas umum penuh (milik Buku 48 dan Buku 53). Sumber: Narayan &amp; Bartelmann (1996), Lectures on Gravitational Lensing (arXiv:astro-ph/9606001); Bartelmann &amp; Schneider (2001), Phys. Rep. 340, 291.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar konseptual pemetaan massa Bullet Cluster di Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan jarak D_d + D_ds = D_s secara linear pada skala kosmologis padahal hubungan jarak diameter sudut non-aditif pada ruang melengkung/mengembang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penarik Agung (*Great Attractor*) dan Zona Pengelakan (*Zone of Avoidance*)</h3></summary>
-  <p><strong>Catatan:</strong> Menelaah tarikan gravitasi sentral di dalam Laniakea di balik tirai debu bidang Bima Sakti.</p>
+  <summary><h3>B. Lensa Kuat: Busur Raksasa (Giant Arcs) dan Citra Jamak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan pembentukan busur tangensial dan citra ganda di sekitar inti terpadat gugus galaksi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mengapa pengamatan optik gagal mendeteksi pusat *Great Attractor* dan bagaimana survei radio H I serta sinar-X mengungkap Gugus Norma (Abell 3627).</p>
-  <h4>Poin bahasan</h4>
-  <p>Anomali aliran kecepatan galaksi ~600 km s^-1 ke arah konstelasi Hydra–Centaurus/Norma; ekstinsi debu Bima Sakti di lintang galaksi |b| < 10° (*Zone of Avoidance*); penemuan gugus masif Norma (Abell 3627, jarak ~68 Mpc) dan Supergugus Vela di belakang bidang galaksi; pemisahan kontribusi tarikan *Great Attractor* vs Shapley.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>A_V ekstinsi optik (mag); b lintang galaksi (derajat); cz kecepatan resesi (km s^-1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan hubungan aproksimasi aliran gravitasi linear v_pec ≈ (H_0 f / 3) δ̄ R untuk memperkirakan kontribusi kecepatan pekuliar Bima Sakti yang dibangkitkan overdensity bola beradius R pada jarak d.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah konsentrasi massa menyumbang kelebihan massa ΔM ≈ 5 × 10^15 M_☉ pada jarak d = 65 Mpc, hitung percepatan gravitasi saat ini g = G ΔM / d^2 ≈ 1,65 × 10^-13 m s^-2; selama waktu Hubble t_H ≈ 4,4 × 10^17 s, faktor f ≈ 0,52 menghasilkan kecepatan pekuliar orde ratusan km s^-1 (sekitar 200–400 km s^-1, menuntut sumber tambahan seperti Shapley dan Dipole Repeller untuk menjelaskan vektor CMB ~627 km s^-1). Latihan: bandingkan redaman debu optik pita V dibanding pita radio 21 cm di bidang galaksi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fisika serapan debu antarbintang Milky Way secara detail dirujuk kembali ke Buku 26 dan 28.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi mata rantai historis yang memicu pencarian penarik lebih jauh (Konsentrasi Shapley, Subbab 14C).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh gerak 627 km s^-1 Kelompok Lokal terhadap CMB ditarik murni oleh satu objek bernama *Great Attractor* saja.</p>
-  <p><strong>Sumber:</strong> Lynden-Bell, D., et al. (1988). Spectroscopy and Photometry of Elliptical Galaxies. V. Galaxy Streaming toward the New Supergalactic Center. <em>ApJ</em>, 326, 19–49; Kraan-Korteweg, R. C., et al. (1996). <em>Nature</em>, 379, 519–521.</p>
+  <h4>Tujuan</h4><p>Menjelaskan syarat terbentuknya busur raksasa (giant arcs) di sepanjang kurva kritis tangensial serta menghitung massa tertutup di dalam radius Einstein.</p>
+  <h4>Poin bahasan</h4><p>Kurva kritis pada bidang citra dan kaustik pada bidang sumber; busur raksasa tangensial (rasio panjang/lebar ≳ 10); magnifikasi flux μ = [(1−κ)² − γ²]⁻¹ sebagai teleskop kosmik untuk mempelajari galaksi z &gt; 6.</p>
+  <h4>Definisi &amp; notasi</h4><p>Determinan matriks Jacobian lensa A(θ): det A = (1−κ)² − γ²; magnifikasi μ = 1 / |det A|; kurva kritis tempat det A = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aproksimasi massa di dalam θ_E: M(&lt;θ_E) ≈ π (D_d θ_E)² Σ_cr. Prosedur pemodelan: identifikasi himpunan citra jamak yang memiliki warna/spektrum sama, ukur z_s spektroskopik, lalu cocokkan model potensial parametrik (Lenstool/GLAFIC).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sebuah busur raksasa pada gugus z_d = 0,4 (D_d ≈ 1100 Mpc) membentuk lingkaran berjari-jari θ_E = 30″ (≈ 160 kpc) dengan Σ_cr ≈ 2,2 × 10¹⁵ M☉ Mpc⁻², maka M(&lt;160 kpc) ≈ π (0,16)² (2,2 × 10¹⁵) ≈ 1,77 × 10¹⁴ M☉. Latihan: tafsirkan apa yang terjadi pada jumlah citra bila galaksi sumber melintasi kurva kaustik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rekonstruksi sumber galaksi latar belakang resolusi tinggi JWST (milik Buku 27). Sumber: Kneib &amp; Natarajan (2011), A&amp;ARv 19, 47; Postman et al. (2012), ApJS 199, 25 (CLASH).</p>
+  <h4>Keterkaitan</h4><p>Menyediakan konstrain massa inti presisi tinggi untuk dipadukan dengan lensa lemah (Subbab C).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap busur raksasa merupakan galaksi berbentuk sabit fisik, padahal ia citra terdistorsi ekstrem dari galaksi normal di latar belakang.</p>
   </details>
-
   <details>
-  <summary><h3>C. Konsentrasi Shapley (*Shapley Supercluster*): Sungai Besar Aliran Lokal</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan supergugus paling masif di alam semesta dekat (z ≈ 0,048) yang terletak di belakang *Great Attractor*.</p>
+  <summary><h3>C. Lensa Lemah: Shear Tangensial γ_t dan Estimasi Profil Massa</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan cara mengukur distorsi eliptisitas kecil (~1–10%) pada ribuan galaksi latar belakang di luar inti gugus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung massa total dan kontribusi tarikan gravitasi Konsentrasi Shapley terhadap vektor *bulk flow* lokal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Lokasi pada jarak ~200 Mpc (cz ≈ 14.000–15.000 km s^-1) di arah konstelasi Centaurus; terdiri dari puluhan gugus kaya Abell (termasuk inti sangat masif Abell 3558, 3562, 3528); estimasi massa >10^16 M_☉ (sekitar 4× lebih masif daripada *Great Attractor*); perdebatan seberapa jauh Shapley menyumbang dipol CMB lokal.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>d_Sh jarak ke pusat Shapley (~200 Mpc); M_Sh massa total (~10^16 M_☉); v_bulk kecepatan aliran curah kolektif.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan nisbah gaya tarik gravitasi dua penarik sejajar: F_Sh / F_GA = (M_Sh / M_GA) × (d_GA / d_Sh)^2.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika M_Sh = 1,5 × 10^16 M_☉ pada d_Sh = 200 Mpc dan M_GA = 4 × 10^15 M_☉ pada d_GA = 65 Mpc, maka rasio gaya tarik F_Sh / F_GA = (1,5×10^16 / 4×10^15) × (65 / 200)^2 ≈ 3,75 × 0,106 ≈ 0,40 (sekitar 40% kekuatan *Great Attractor* di lokasi kita, namun berpengaruh dominan pada wilayah di antara keduanya). Latihan: evaluasi jarak tempat gaya tarik keduanya tepat seimbang.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas evolusi rinci masing-masing gugus anggota di dalam inti Shapley.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan pasangan tarik–dorong ekstrem bersama *Dipole Repeller* pada Subbab 14D dan sintesis Bab 18C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan batas Konsentrasi Shapley dengan batas Laniakea; keduanya berada pada jarak dan cekungan alir berbeda meski sejajar dekat garis pandang.</p>
-  <p><strong>Sumber:</strong> Scaramella, R., et al. (1989). A Marked Concentration of Galaxy Clusters: Is This the Origin of Large-Scale Motions? <em>Nature</em>, 338, 562–564; Raychaudhury, S. (1989). <em>Nature</em>, 342, 251–255.</p>
+  <h4>Tujuan</h4><p>Menjelaskan teknik perataan statistik eliptisitas galaksi latar belakang untuk memulihkan profil shear tangensial g_t(R) dan massa M₂₀₀.</p>
+  <h4>Poin bahasan</h4><p>Noise bentuk intrinsik galaksi (σ_e ≈ 0,25–0,30) jauh lebih besar dari sinyal shear; perataan azimuthal pada cincin radial menekan noise sebagai 1/√N; konsep shear tereduksi g = γ / (1 − κ).</p>
+  <h4>Definisi &amp; notasi</h4><p>Eliptisitas kompleks ε = ε₁ + iε₂; shear tangensial γ_t = −(γ₁ cos 2φ + γ₂ sin 2φ); shear silang γ_× (uji sistematis harus nol).</p>
+  <h4>Rumus &amp; prosedur</h4><p>⟨ε_t(R)⟩ ≈ g_t(R) = γ_t(R) / [1 − κ(R)]; untuk profil massa sferis: γ_t(R) Σ_cr = ΔΣ(R) = Σ̄(&lt;R) − Σ(R). Prosedur: pilih galaksi latar (z_s &gt; z_d + Δz), koreksi PSF teleskop, hitung ⟨ε_t⟩ dan ⟨ε_×⟩ dalam bin radial, lalu fit ke profil NFW.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada suatu bin radial berisi N = 900 galaksi latar belakang dengan σ_e = 0,28, ketidakpastian statistik shear adalah σ_g ≈ 0,28 / √900 ≈ 0,0093, cukup presisi untuk mendeteksi sinyal g_t ≈ 0,05–0,10 di sekitar 0,5–1,0 Mpc. Latihan: hitung N galaksi latar yang dibutuhkan untuk mencapai σ_g = 0,005.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas algoritma koreksi Point Spread Function (PSF) atmosfer secara komputasional. Sumber: Clowe et al. (2004), ApJ 604, 596 (https://www.researchgate.net/publication/249229638_Weak-Lensing_Mass_Reconstruction_of_the_Interacting_Cluster_1E_0657-558_Direct_Evidence_for_the_Existence_of_Dark_Matter); Bartelmann &amp; Schneider (2001).</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung untuk memetakan massa total pada Bullet Cluster (Bab 10) dan kalibrasi bias massa (Bab 8).</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan galaksi anggota gugus atau latar depan ke dalam sampel lensa lemah, yang mengencerkan sinyal shear ke arah nol (dilution bias).</p>
   </details>
-
   <details>
-  <summary><h3>D. Dipole Repeller dan Dinamika Dorong–Tarik Kosmik</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan penemuan ruang hampa raksasa di arah berlawanan dari Shapley yang ikut 'mendorong' Kelompok Lokal.</p>
+  <summary><h3>D. Rekonstruksi Peta Konvergensi 2D (Kaiser–Squires) dan Degenerasi Lembar Massa</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana bidang shear yang diamati diubah menjadi peta distribusi massa terproyeksi dua dimensi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memformulasikan mengapa kekurangan massa (δ < 0) dalam teori perturbasi linear sama dominannya dengan kelebihan massa (δ > 0) dalam membangkitkan vektor dipol CMB.</p>
-  <h4>Poin bahasan</h4>
-  <p>Penemuan Hoffman, Pomarède, Tully, &amp; Courtois (2017) berdasarkan data *Cosmicflows-2*; lokasi *Dipole Repeller* pada jarak ~16.000 ± 4.500 km s^-1 (~220 Mpc) berlawanan arah dengan Shapley; keselarasan garis lurus antara vektor aliran *bulk*, dipol CMB, dan poros Repeller–Shapley; keterkaitan dengan *cosmic void* yang miskin galaksi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>v_CMB kecepatan Kelompok Lokal terhadap CMB (627 ± 22 km s^-1); α_align sudut keselarasan antara vektor kecepatan dan arah sumber dorong/tarik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan persamaan linear gravitasi ∇ · v = −H_0 f δ: wilayah *underdense* (δ < 0) bertindak sebagai sumber divergensi positif (penolak aliran lokal efektif) sama persis besarnya dengan *overdense* (δ > 0) yang bertindak sebagai penarik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah *void* raksasa beradius R = 70 Mpc pada jarak d = 220 Mpc memiliki defisit kerapatan rata-rata δ = −0,35, maka massa 'hilang' efektifnya adalah |ΔM| = 0,35 × (4/3)π(70)^3 × ρ̄_m0 ≈ 1,9 × 10^16 M_☉ — setara besar dengan kelebihan massa Konsentrasi Shapley! Latihan: jelaskan secara geometris mengapa superposisi tarikan Shapley dan dorongan *Dipole Repeller* memperkuat gerak sejajar dipol CMB.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengklaim adanya gaya tolak baru di luar gravitasi Newtonian/ΛCDM; efek 'mendorong' murni merupakan defisit tarikan gravitasi dibanding latar homogen.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori *cosmic voids* (Bab 13D) dengan penjelasan penuh gerak Kelompok Lokal di Bab 15E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengartikan kata *repeller* secara harfiah sebagai antigravitasi atau energi gelap lokal; konsep ini sepenuhnya konsisten dengan gravitasi atraktif standar pada medan perturbasi.</p>
-  <p><strong>Sumber:</strong> Hoffman, Y., Pomarède, D., Tully, R. B., &amp; Courtois, H. M. (2017). The Dipole Repeller. <em>Nature Astronomy</em>, 1, 0036 (arXiv:1702.02483).</p>
+  <h4>Tujuan</h4><p>Memahami prinsip inversi Kaiser–Squires untuk memulihkan κ(θ) dari γ(θ) serta makna fisik degenerasi lembar massa (mass-sheet degeneracy).</p>
+  <h4>Poin bahasan</h4><p>Hubungan Fourier antara κ̂(k) dan γ̂(k); invariansi shear tereduksi g(θ) di bawah transformasi κ → λκ + (1−λ); cara memutus degenerasi dengan informasi magnifikasi (number counts) atau lensa kuat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Transformasi lembar massa κ' = λκ + (1 − λ); peta mode-E (sinyal gravitasi sejati) dan mode-B (uji sistematis/PSF).</p>
+  <h4>Rumus &amp; prosedur</h4><p>κ̂(k) = [(k₁² − k₂²)/(k₁²+k₂²)] γ̂₁(k) + [2k₁k₂/(k₁²+k₂²)] γ̂₂(k). Prosedur: buat grid shear tereduksi, jalankan FFT inversi Kaiser–Squires iteratif, lalu verifikasi peta mode-B konsisten dengan nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Transformasi lembar massa seragam dengan λ = 0,9 menambahkan lembaran konstan 1 − λ = 0,1 ke seluruh peta κ tanpa mengubah satupun eliptisitas g_t yang diamati pada galaksi latar. Latihan: tunjukkan secara aljabar bahwa g' = λγ / [1 − (λκ + 1 − λ)] = g.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rekonstruksi Bayesian non-linier beresolusi tinggi dengan prior entropi maksimum. Sumber: Kaiser &amp; Squires (1993), ApJ 404, 441; Schneider &amp; Seitz (1995), A&amp;A 294, 411.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan cara pembuatan kontur massa hijau pada peta terkenal Bullet Cluster di Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menafsirkan puncak pada peta mode-B sebagai gumpalan materi gelap, padahal sinyal gravitasi murni hanya menghasilkan mode-E.</p>
   </details>
-
   <details>
-  <summary><h3>E. Skala Homogenitas Kosmik dan Prinsip Kosmologi</h3></summary>
-  <p><strong>Catatan:</strong> Menguji batas skala panjang ketika distribusi galaksi dan gugus akhirnya melebur menjadi seragam.</p>
+  <summary><h3>E. Gabungan Lensa Kuat + Lemah dan Proyeksi Struktur Skala Besar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan kelebihan menggabungkan kedua rezim lensa serta keterbatasan akibat materi di sepanjang garis pandang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan skala struktur lokal (~100–250 Mpc) dari skala homogenitas statistik (≳ 100–150 h^-1 Mpc) untuk menguji konsistensi Prinsip Kosmologi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Keberadaan supergugus dan dinding raksasa (*Sloan Great Wall*, *BOSS Great Wall*); mengapa struktur filamentaris terbesar tidak otomatis melanggar Prinsip Kosmologi selama amplitudo kontras kerapatan rata-rata dalam bola besar menyusut mendekati nol; dimensi fraktal D_2(r) yang konvergen menuju 3.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>D_2(r) dimensi korelasi fraktal; R_H skala homogenitas (batas ketika D_2(r) → 3 dalam toleransi 1%, yakni D_2 ≥ 2,97).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dari jumlah tetangga rata-rata dalam bola N(<r) ∝ r^{D_2}, hitung dimensi korelasi lokal D_2(r) = d ln N(<r) / d ln r. Di skala kecil (r < 10 Mpc), D_2 ≈ 1,2–1,8 (berklaster kuat); pada skala besar, D_2 harus mendekati 3.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada survei SDSS/WiggleZ, pada r = 70 h^-1 Mpc nilai D_2 biasanya mencapai ~2,93–2,97 (selisih ≤1% dari distribusi homogen sempurna 3,0). Sebaliknya, pada r = 10 h^-1 Mpc, D_2 ≈ 1,9. Latihan: evaluasi implikasi jika ditemukan struktur raksasa tak terulang pada skala 500 Mpc dibanding varians kosmik ΛCDM.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas pengujian statistik alternatif seperti isotropi sinar-X atau kuasar *radio dipole* secara penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi penutup geografis skala lokal sebelum beralih ke dinamika statistik aliran kosmik pada Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan ukuran ujung-ke-ujung satu filamen kebetulan (misalnya 400 Mpc) dengan pelanggaran homogenitas; metrik yang sah wajib mengukur rata-rata kerapatan di dalam bola volume tiga dimensi.</p>
-  <p><strong>Sumber:</strong> Scrimgeour, M. I., et al. (2012). The WiggleZ Dark Energy Survey: The Transition to Large-Scale Cosmic Homogeneity. <em>MNRAS</em>, 425, 116–134; Yadav, J. K., et al. (2010). <em>MNRAS</em>, 405, 2009–2015.</p>
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana analisis lensa kuat–lemah gabungan mempersempit ketidakpastian parameter (M₂₀₀, c₂₀₀) sekaligus mengenali sumber noise proyeksi LSS.</p>
+  <h4>Poin bahasan</h4><p>Lensa kuat mengikat r &lt; 0,2 Mpc; lensa lemah mengikat 0,3–3 Mpc; noise akibat filamen dan halo lain sepanjang garis pandang menyumbang ~10–15% scatter pada M_WL individu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Noise proyeksi LSS (uncorrelated large-scale structure); korelasi elliptisitas intrinsik (IA).</p>
+  <h4>Rumus &amp; prosedur</h4><p>χ²_tot = χ²_SL + χ²_WL + χ²_mag. Prosedur: lakukan fitting simultan profil NFW atau profil bebas-bentuk (free-form) dan masukkan matriks kovariansi LSS dari simulasi N-body ke dalam galat parameter.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gugus yang dilihat tepat searah sumbu panjangnya (prolat) atau memiliki gugus latar kecil di belakangnya dapat memiliki M_WL 15–30% lebih besar daripada massa sferis 3D sebenarnya; oleh karena itu kalibrasi bias (1 − b) wajib memakai rata-rata sampel besar (&gt; 30–50 gugus). Latihan: sebutkan dua uji statistik untuk mendeteksi kontaminasi galaksi latar depan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan kosmic shear seluruh langit (LSST/Euclid) di luar fokus gugus individu. Sumber: Hoekstra (2003), MNRAS 339, 1155; Umetsu et al. (2014), ApJ 795, 163.</p>
+  <h4>Keterkaitan</h4><p>Menyambung langsung ke studi kasus gugus merger Bab 10 dan kalibrasi skala massa Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung bias massa hidrostatik seluruh alam semesta hanya dari satu atau dua gugus lensa lemah.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Kecepatan Pekuliar, Distorsi Ruang Redshift, dan Aliran Kosmik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas gerakan menyimpang galaksi di atas ekspansi Hubble sebagai penelusur langsung medan gravitasi total (baryon + materi gelap) dan laju pertumbuhan struktur fσ_8.</p>
-
+<summary><h2>Bab 10: Gugus Berinteraksi, Kejutan Merger, dan Gugus Peluru (1E 0657-558)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas tabrakan antargugus paling energetik di alam semesta, fisika gelombang kejut dan tepi dingin (cold fronts), serta pemisahan spasial antara gas ICM dan potensial gravitasi pada Bullet Cluster.</p>
   <details>
-  <summary><h3>A. Pengukuran Jarak Bebas-Redshift dan Katalog Cosmicflows</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan kecepatan resesi Hubble dari kecepatan pekuliar galaksi menggunakan indikator jarak empiris.</p>
+  <summary><h3>A. Energetika Merger Antargugus dan Gelombang Kejut Busur (Bow Shock)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menghitung energi kinetik yang dilepaskan saat dua gugus bermassa ~10¹⁴–10¹⁵ M☉ bertabrakan dengan kecepatan ribuan km s⁻¹.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kecepatan pekuliar v_pec beserta ketidakpastiannya yang tumbuh linier terhadap jarak menggunakan relasi Tully–Fisher, Fundamental Plane, dan SN Ia.</p>
-  <h4>Poin bahasan</h4>
-  <p>Persamaan pemisahan v_obs = H_0 d + v_pec (batas non-relativistik); enam indikator jarak utama pada seri *Cosmicflows* (Cepheid, TRGB, SBF, SN Ia, Tully–Fisher, Fundamental Plane); sifat galat jarak relatif σ_d / d ≈ 5–20% yang menyebabkan galat σ_vpec ≈ H_0 σ_d membesar drastis di atas 100 Mpc; koreksi bias Malmquist.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>v_obs ≈ cz kecepatan resesi teramati (km s^-1); d jarak fisik bebas-redshift (Mpc); σ_d/d galat jarak fraksional.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan v_pec = cz_mod − H_0 d, dengan ketidakpastian σ(v_pec) = H_0 d × (σ_d / d). Untuk jarak jauh (z > 0,05), gunakan koreksi kosmologis cz_mod = cz [1 + 0,5(1−q_0)z − (1/6)(1−q_0−3q_0^2+j_0)z^2].</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk galaksi spiral pada d = 50 Mpc dengan indikator Tully–Fisher (σ_d / d = 0,20) dan H_0 = 70 km s^-1 Mpc^-1, galat kecepatan pekuliar mencapai σ(v_pec) = 70 × 50 × 0,20 = 700 km s^-1 — sudah sebanding dengan v_pec sendiri! Sebaliknya, SN Ia (σ_d / d = 0,05) hanya memiliki galat 175 km s^-1. Latihan: hitung jarak maksimum agar galat SN Ia tetap di bawah 300 km s^-1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kalibrasi detail nol-poin bintang variabel Cepheid dan puncak cahaya SN Ia bukan fokus buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyediakan data kecepatan pekuliar mentah yang melandasi peta Laniakea dan *Dipole Repeller* (Bab 14).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap v_pec dapat diukur akurat untuk satu galaksi tunggal pada jarak 200 Mpc dengan relasi Tully–Fisher; pada jarak itu sinyal hanya dapat diperoleh melalui rata-rata statistik ribuan objek.</p>
-  <p><strong>Sumber:</strong> Tully, R. B., et al. (2013). Cosmicflows-2: The Data. <em>AJ</em>, 146, 86; Tully, R. B., et al. (2023). Cosmicflows-4. <em>ApJ</em>, 944, 94.</p>
+  <h4>Tujuan</h4><p>Menghitung energi kinetik merger dan bilangan Mach M gelombang kejut menggunakan persamaan lompatan Rankine–Hugoniot pada gas ICM.</p>
+  <h4>Poin bahasan</h4><p>Energi merger ~10⁶³–10⁶⁴ erg; kecepatan tumbukan v_coll ~ 2000–4500 km s⁻¹; gelombang kejut busur berbilangan Mach rendah–menengah (M ~ 1,5–3,5); percepatan elektron relativistik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bilangan Mach M = v_shock / c_s; kecepatan suara ICM c_s = √(γ k_B T / (μ m_p)); rasio kompresi kerapatan r_c = ρ₂ / ρ₁.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kondisi Rankine–Hugoniot untuk γ = 5/3: r_c = 4 M² / (M² + 3) dan T₂/T₁ = [2γ M² − (γ−1)][(γ−1) M² + 2] / [(γ+1)² M²]. Prosedur: ukur lompatan kecerahan permukaan sinar-X (n₂/n₁) dan temperatur (T₂/T₁) di depan dan belakang tepi kejut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Bullet Cluster (1E 0657-558), gelombang kejut busur menunjukkan bilangan Mach M ≈ 3,0. Dengan γ = 5/3, rasio kompresi kerapatan adalah r_c = 4(9)/(9+3) = 3,0, dan rasio lompatan temperatur T₂/T₁ = [(10/3)(9) − 2/3][(2/3)(9) + 2] / [(64/9)(9)] = (88/3)(8)/64 = 11/3 ≈ 3,67. Latihan: hitung kecepatan kejut v_shock jika c_s pra-kejut pada T₁ = 9 keV adalah ~1500 km s⁻¹.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan kejut MHD relativistik atau mekanisme percepatan Fermi orde pertama secara terperinci. Sumber: Markevitch &amp; Vikhlinin (2007), Phys. Rep. 443, 1; Sarazin (2002), ASSL 272, 1.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan alat analisis hidrodinamika untuk Bullet Cluster (Subbab C) dan halo/relik radio (Subbab D).</p>
+  <h4>Kesalahan umum</h4><p>Mengira gelombang kejut gugus memiliki bilangan Mach sangat tinggi (M &gt; 100) seperti sisa supernova di medium antarbintang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Distorsi Ruang Redshift Linear: Efek Kaiser</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan pergeseran posisi semu galaksi sepanjang garis pandang untuk mengukur laju pertumbuhan struktur.</p>
+  <summary><h3>B. Tepi Dingin (Cold Fronts) dan Sloshing Gas di Inti Gugus</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan tepi dingin—kontak batas antara gas padat dingin dan gas renggang panas—dari gelombang kejut.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan faktor peningkatan amplitudo spektrum daya ruang redshift Kaiser P^s(k, μ) = (1 + β μ^2)^2 P^r(k) dan memisahkan parameter fσ_8.</p>
-  <h4>Poin bahasan</h4>
-  <p>Mekanisme kompresi semu (*squashing*) gugus/filamen sepanjang garis pandang akibat aliran jatuh masuk gravitasi; definisi parameter distorsi β = f / b; kombinasi tak-terbias fσ_8(z) yang independen dari bias galaksi linear b; dekomposisi multipol monopol (P_0), kuadrupol (P_2), dan heksadekapul (P_4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>μ = k_∥ / k kosinus sudut antara vektor gelombang k dan garis pandang; β = f(z) / b parameter Kaiser; fσ_8(z) laju pertumbuhan ternormalisasi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Formula Kaiser (1987): P^s(k, μ) = b^2 (1 + β μ^2)^2 P_m(k). Integrasikan terhadap μ ∈ [0,1] untuk memperoleh rasio monopol P_0^s / P_0^r = 1 + (2/3)β + (1/5)β^2.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apabila pada z = 0,5 laju pertumbuhan f = 0,76 dan bias galaksi LRG adalah b = 1,90, maka β = 0,76 / 1,90 = 0,40. Rasio penguatan monopol akibat efek Kaiser adalah 1 + (2/3)(0,40) + (1/5)(0,16) ≈ 1,299 (+30% lebih kuat dibanding ruang nyata!). Latihan: hitung rasio penguatan sepanjang garis pandang (μ = 1) versus transversal (μ = 0).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan koreksi efek *wide-angle* bagi survei dekat seluruh langit.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan f(z) dari Bab 10B dengan uji gravitasi modifikasi dan parameter kosmologi di Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap distorsi ruang redshift hanyalah derau yang harus dibuang; dalam kosmologi modern, sinyal anisotropi ini justru menjadi penguji pertumbuhan struktur paling presisi.</p>
-  <p><strong>Sumber:</strong> Kaiser, N. (1987). Clustering in Real Space and in Redshift Space. <em>MNRAS</em>, 227, 1–21; Hamilton, A. J. S. (1998). Linear Redshift Distortions: A Review.</p>
+  <h4>Tujuan</h4><p>Membedakan secara observasional antara gelombang kejut (shock front) dan tepi dingin (cold front) menggunakan profil lompatan kerapatan, temperatur, dan tekanan.</p>
+  <h4>Poin bahasan</h4><p>Pada shock: gas lebih padat bersuhu lebih panas; pada cold front: gas lebih padat bersuhu lebih dingin dan tekanan hampir kontinu lintas batas; fitur spiral sloshing akibat gangguan merger minor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio tekanan lintas batas P₂/P₁ ≈ 1 (cold front) vs P₂/P₁ &gt; 1 (shock front); kecepatan gerakan inti dingin dari tekanan stagnasi P₀/P₁.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk aliran subsonik (M ≤ 1): P₀ / P₁ = (1 + (γ−1)/2 · M²)^(γ/(γ−1)). Prosedur diagnostik: ekstrak profil radial S_X(r) dan k_B T(r) melintasi diskontinuitas tajam pada citra Chandra; periksa tanda ΔT terhadap Δρ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika pada sebuah batas tajam di gugus gas bagian dalam lebih padat 3 kali lipat namun bersuhu 2 kali lipat lebih dingin, maka rasio tekanan P_in/P_out = (3)(1/2) = 1,5 (mendekati keseimbangan dengan kontribusi tekanan ram), mengidentifikasi fitur tersebut sebagai cold front, bukan shock. Latihan: tentukan jenis diskontinuitas jika gas dalam lebih padat 2,5 kali dan lebih panas 2,7 kali lipat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi ketidakstabilan Kelvin–Helmholtz dan penekanan viskositas/medan magnet secara numerik. Sumber: Markevitch et al. (2000), ApJ 541, 542; Markevitch &amp; Vikhlinin (2007), Phys. Rep. 443, 1.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi diagnosis keadaan dinamis inti gugus di Bab 6 dan Subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Mengidentifikasi setiap tepi tajam kecerahan permukaan pada citra sinar-X sebagai gelombang kejut tanpa memeriksa lompatan temperatur di kedua sisinya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Efek Non-Linear *Fingers of God* (FoG)</h3></summary>
-  <p><strong>Catatan:</strong> Membedah peregangan vertikal gugus kaya di peta redshift akibat dispersi kecepatan virial.</p>
+  <summary><h3>C. Bullet Cluster (1E 0657-558): Pemisahan Gas ICM dan Massa Gravitasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedah studi kasus paling ikonik yang menunjukkan bukti langsung keberadaan komponen materi tak bertumbukan di skala gugus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung panjang semu struktur *Fingers of God* Δr_FoG dari dispersi kecepatan σ_v dan menyertakan faktor peredaman Lorentzian/Gaussian dalam P^s(k, μ).</p>
-  <h4>Poin bahasan</h4>
-  <p>Mengapa gugus galaksi sferis tampak seperti jari panjang menunjuk ke pengamat pada diagram kerucut survei redshift (seperti Coma); perbedaan tanda anisotropi antara FoG (meregang, skala kecil k > 0,1 h Mpc^-1) dan Kaiser (memampat, skala besar k < 0,1 h Mpc^-1); model peredaman Lorentzian [1 + (k μ σ_v / H)^2]^-1.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Δr_FoG panjang proyeksi semu sepanjang garis pandang (Mpc); σ_p dispersi kecepatan pasangan skala kecil (km s^-1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Panjang fisik semu gugus dalam ruang redshift: Δr_FoG ≈ 2 σ_v / H_0 (mencakup ±1σ). Model spektrum daya hibrida: P^s(k, μ) = P_Kaiser(k, μ) × D_FoG(k μ σ_p).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk Gugus Coma dengan σ_v = 1000 km s^-1 dan H_0 = 70 km s^-1 Mpc^-1, diameter semu *Finger of God* mencapai Δr_FoG ≈ 2000 / 70 ≈ 28,6 Mpc (dibanding diameter virial aslinya ~4,6 Mpc — lebih dari 6× memanjang!). Latihan: hitung nilai faktor redaman Lorentzian pada k = 0,2 h Mpc^-1, μ = 1, dan σ_p = 400 km s^-1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas teknik *halo occupation distribution* (HOD) untuk memodelkan gerak satelit internal penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan akibat langsung dispersi kecepatan Bab 2A pada pemetaan tiga dimensi survei galaksi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira pemanjangan *Fingers of God* menunjukkan adanya filamen fisik nyata yang selalu kebetulan mengarah ke Bumi.</p>
-  <p><strong>Sumber:</strong> Jackson, J. C. (1972). A Critique of Rees's Theory of Primordial Gravitational Radiation. <em>MNRAS</em>, 156, 1P–5P; Scoccimarro, R. (2004). Redshift-Space Distortions, Pairwise Velocities, and Nonlinearities. <em>Phys. Rev. D</em>, 70, 083007.</p>
+  <h4>Tujuan</h4><p>Menjelaskan hasil observasi gabungan Chandra (sinar-X) dan lensa lemah pada Bullet Cluster serta menafsirkan signifikansi statistik offset spasial antara puncak gas dan puncak massa.</p>
+  <h4>Poin bahasan</h4><p>Subgugus 'peluru' menembus gugus utama hampir tepat pada bidang langit; gas ICM mengalami perlambatan akibat gaya ram hidrodinamika dan tertinggal di tengah; galaksi dan puncak massa lensa lemah terus melaju bersama hampir tanpa perlambatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak offset proyeksi Δx antara puncak S_X dan puncak konvergensi κ; signifikansi statistik 8σ (Clowe et al. 2006); batas penampang lintang tumbukan diri σ/m.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Batas atas penampang lintang interaksi diri materi gelap (sederhana): kedalaman optik hamburan τ_DM = (σ_DM/m) Σ_DM &lt; 1. Prosedur pembuktian: bandingkan lokasi centroid puncak emisi sinar-X Chandra terhadap kontur konvergensi κ lensa lemah pada sistem koordinat yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Clowe et al. (2004, 2006) membuktikan pemisahan antara puncak massa lensa lemah dan puncak gas sinar-X pada Bullet Cluster dengan signifikansi tinggi (8σ untuk subgugus maupun gugus utama terhadap model gravitasi murni barionik), dan memberikan batas kasar σ/m ≲ 1 cm² g⁻¹. Latihan: uraikan mengapa pengamatan 'Bullet Cluster' tidak cukup sendirian bila dilihat tepat sepanjang sumbu tabrakan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kandidat partikel materi gelap maupun model teoretis mikrosopik σ/m (milik Buku 38). Sumber: Clowe et al. (2004), ApJ 604, 596 (https://www.researchgate.net/publication/249229638_Weak-Lensing_Mass_Reconstruction_of_the_Interacting_Cluster_1E_0657-558_Direct_Evidence_for_the_Existence_of_Dark_Matter); Clowe et al. (2006), ApJ 648, L109.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan konsep emisi sinar-X (Bab 5) dan lensa lemah (Bab 9) dalam satu kasus bukti empiris.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa puncak gas sinar-X mencerminkan lokasi potensial gravitasi terkuat pada gugus yang sedang bertabrakan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Aliran Curah (*Bulk Flow*) Skala Besar dan Uji Varians Kosmik</h3></summary>
-  <p><strong>Catatan:</strong> Mengukur kecepatan gerak rata-rata seluruh bola galaksi beradius 50–250 Mpc terhadap kerangka CMB.</p>
+  <summary><h3>D. Halo Radio, Relik Radio, dan Akselerasi Partikel dalam Merger</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan emisi sinkrotron skala Mpc yang hanya muncul pada gugus berinteraksi dinamis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung prediksi kecepatan rms *bulk flow* σ_bulk(R) dalam model ΛCDM dari spektrum daya materi P(k).</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi vektor aliran curah v_bulk(R) di dalam bola radius R; perdebatan historis apakah aliran curah teramati pada R > 100 h^-1 Mpc konsisten dengan prediksi ΛCDM (~200–300 km s^-1) atau menunjukkan kelebihan (*dark flow* / anomali Cosmicflows-4); perbandingan dengan pengukuran kSZ (Bab 4C).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>v_bulk(R) vektor kecepatan rata-rata volume (km s^-1); σ_bulk(R) akar varians teoritis 3D dalam bola R.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Integral varians teoritis: σ_bulk^2(R) = [H_0^2 f^2(0) / (2π^2)] ∫_0^∞ P(k) W^2(kR) dk (faktor k^2 saling menghilangkan dengan faktor k^-2 dari hubungan kecepatan–kerapatan linear!).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Karena tidak ada faktor k^2 di dalam integral σ_bulk^2(R), *bulk flow* sangat sensitif terhadap mode gelombang paling panjang (k < 0,03 h Mpc^-1). Nilai prediksi ΛCDM tipikal pada R = 50 h^-1 Mpc adalah σ_bulk ≈ 290 km s^-1, lalu melandai menjadi ~160 km s^-1 pada R = 150 h^-1 Mpc. Latihan: evaluasi distribusi probabilitas Maxwell–Boltzmann untuk mengukur apakah pengamatan 400 km s^-1 pada R = 150 h^-1 Mpc termasuk ekstrem (>2σ).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas metode pengukuran aliran gelap via kluster kSZ dengan kontroversi kalibrasi Planck terdahulu.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan spektrum daya materi (Bab 10C) dengan pengamatan aliran lokal Laniakea–Shapley (Bab 14).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan satu angka skalar |v_bulk| langsung terhadap 1σ tanpa memperhitungkan bahwa modulus vektor 3D mengikuti distribusi Maxwellian, bukan Gaussian satu dimensi.</p>
-  <p><strong>Sumber:</strong> Watkins, R., Feldman, H. A., &amp; Hudson, M. J. (2009). Consistently Large Cosmic Flows on Scales of 100 h^-1 Mpc. <em>MNRAS</em>, 392, 743–756; Peery, S., Watkins, R., &amp; Feldman, H. A. (2018). <em>MNRAS</em>, 481, 1368–1379.</p>
+  <h4>Tujuan</h4><p>Membedakan halo radio raksasa (terletak di pusat, tak terpolarisasi) dari relik radio (terletak di tepi, memanjang, terpolarisasi kuat) berdasarkan morfologi dan asal-usul fisiknya.</p>
+  <h4>Poin bahasan</h4><p>Relik radio menelusuri gelombang kejut merger di tepi gugus (polarisasi linear 20–50%); halo radio mengisi pusat ICM akibat re-akselerasi turbulensi; sifat spektrum curam (α ≈ 1,1–1,5).</p>
+  <h4>Definisi &amp; notasi</h4><p>Indeks spektral radio α dengan S_ν ∝ ν⁻ᵅ; kekuatan medan magnet ICM B ~ 0,5–5 μG; rotasi Faraday (RM).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Frekuensi kritis sinkrotron ν_c ≈ 4,2 MHz · (B/μG) · (γ/10⁴)². Prosedur identifikasi: tumpang tindihkan peta interferometri radio frekuensi rendah (LOFAR, GMRT, MeerKAT) pada peta sinar-X untuk menguji korespondensi tepi kejut atau inti turbulen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gugus 'Sausage' (CIZA J2242.8+5301) memperlihatkan relik radio berbentuk busur sepanjang ~2 Mpc di tepi utara dengan polarisasi tinggi hingga ~50%, menandakan medan magnet terkompresi rapi di belakang gelombang kejut. Latihan: uraikan mengapa relik radio sulit dideteksi pada frekuensi radio tinggi (&gt; 5 GHz).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teori transport difusi sinar kosmik secara matematis penuh. Sumber: van Weeren et al. (2019), Space Sci. Rev. 215, 16; Brunetti &amp; Jones (2014), IJMPD 23, 1430007.</p>
+  <h4>Keterkaitan</h4><p>Menyambung fisika kejut merger Subbab A dengan jendela observasi multi-panjang gelombang Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sumber radio sinkrotron difus pada gugus berasal dari emisi jet satu galaksi aktif (AGN) tunggal tanpa memeriksa ketiadaan pasangan optik dan gradien indeks spektral.</p>
   </details>
-
   <details>
-  <summary><h3>E. Dipol CMB Kinematik dan Konvergensi Gravitasi Lokal</h3></summary>
-  <p><strong>Catatan:</strong> Menutup persoalan asal-usul gerak Bima Sakti sebesar 627 km s^-1 terhadap radiasi latar kosmik.</p>
+  <summary><h3>E. Uji Substruktur 3D (Dressler–Shectman) dan Penentuan Usia Merger</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengajarkan metode statistik optik untuk mendeteksi subgugus yang sedang bergabung menggunakan posisi dan kecepatan galaksi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kecepatan v_CMB dari amplitudo dipol suhu ΔT_dip = 3,36 mK dan menguraikan transformasi dari kerangka heliosentris ke Kelompok Lokal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pergeseran Doppler spektrum CMB orde pertama ΔT / T = (v/c) cos θ; gerak Bumi terhadap Matahari, Matahari terhadap Bima Sakti, dan Bima Sakti terhadap Kelompok Lokal; vektor konvergensi Kelompok Lokal (627 ± 22 km s^-1 menuju l = 276°, b = 30°); perselisihan terbaru dipol kuasar/radio (*Elis &amp; Baldwin test*) terhadap dipol CMB.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>ΔT_dip amplitudo dipol suhu CMB (3,362 mK); T_CMB = 2,7255 K; l, b koordinat galaksi arah puncak dipol.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi kecepatan relatif terhadap CMB: v = c (ΔT_dip / T_CMB). Untuk amplitudo heliosentris 3,362 mK, v_☉ ≈ 370 km s^-1 menuju (l = 264°, b = 48°). Tambahkan secara vektor gerak Matahari mengorbit pusat Bima Sakti (~230 km s^-1) dan Bima Sakti menuju Andromeda untuk memperoleh v_LG.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Substitusikan ΔT_dip = 3,362 × 10^-3 K dan T_CMB = 2,7255 K: v_☉ = 2,998×10^5 × (3,362×10^-3 / 2,7255) ≈ 369,8 km s^-1. Latihan: hitung besar kecepatan minimum yang diperlukan untuk menghasilkan dipol kuadrupol orde kedua (v/c)^2 ≈ 10^-6 K.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan anomali isotropi global CMB kuadrupol/oktupol berada di luar cakupan buku 30.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi penutup dinamis bagi peta struktur lokal Laniakea–Shapley–Dipole Repeller (Bab 14) sebelum beralih ke simulasi numerik di Bab 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira dipol CMB 3,36 mK merupakan fluktuasi suhu intrinsik alam semesta dini; amplitudonya ~100× lebih besar daripada anisotropi primer (~30 μK) dan terutama berasal dari efek Doppler gerak lokal kita.</p>
-  <p><strong>Sumber:</strong> Planck Collaboration (2020). Planck 2018 Results. I. Overview and the Cosmological Legacy of Planck. <em>A&amp;A</em>, 641, A1; Kogut, A., et al. (1993). Dipole Anisotropy in the COBE DMR First-Year Sky Maps. <em>ApJ</em>, 419, 1–6.</p>
+  <h4>Tujuan</h4><p>Menerapkan uji δ Dressler–Shectman (DS) untuk mendeteksi substruktur kinematik 3D di dalam sebuah gugus galaksi.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan N_nn = 10 tetangga terdekat di langit; deviasi kecepatan rata-rata dan dispersi lokal terhadap nilai global gugus; uji signifikansi Monte Carlo dengan pengacakan kecepatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Statistik lokal δ_i untuk tiap galaksi; statistik global Δ = ∑ δ_i; nilai-p Monte Carlo (p &lt; 0,01 menandakan substruktur signifikan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>δ_i² = [(N_nn + 1) / σ_global²] · [(v̄_local − v̄_global)² + (σ_local − σ_global)²]. Prosedur: hitung δ_i untuk semua galaksi anggota, jumlahkan menjadi Δ_obs, ulangi pengacakan kecepatan 1000 kali untuk memperoleh distribusi Δ_rand, lalu hitung p = N(Δ_rand ≥ Δ_obs) / 1000.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gugus dengan 100 galaksi anggota, jika Δ_obs = 148 sedangkan rata-rata Δ_rand ≈ 100 dengan hanya 2 dari 1000 simulasi melebihi 148, maka p = 0,002 — bukti kuat adanya subgugus aktif yang dapat membias M_HE maupun M_vir. Latihan: tafsirkan diagram gelembung DS yang memperlihatkan lingkaran besar berkelompok di satu kuadran luar inti.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi rekonstruksi lintasan merger dua benda (MCMAC) secara komputasional. Sumber: Dressler &amp; Shectman (1988), AJ 95, 985; Pinkney et al. (1996), ApJS 104, 1.</p>
+  <h4>Keterkaitan</h4><p>Menjadi alat penapisan sampel relaks bagi pengukuran f_gas di Bab 8 dan uji bias massa di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menafsirkan Δ_obs &gt; N sebagai bukti otomatis adanya substruktur tanpa menjalankan uji pengacakan Monte Carlo.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Simulasi N-Benda Kosmologis dan Pertumbuhan Hierarkis</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membedah metode numerik untuk mengikuti evolusi non-linear materi gelap dari z > 100 hingga saat ini, mulai dari persamaan Vlasov–Poisson dan algoritma TreePM hingga simulasi ikonik Millennium (2005) serta konstruksi pohon penggabungan (*merger trees*).</p>
-
+<summary><h2>Bab 11: Tekanan Ram dan Evolusi Galaksi di Lingkungan Gugus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme hidrodinamika dan gravitasi yang melucuti gas dingin maupun halo gas panas dari galaksi spiral saat jatuh ke dalam gugus, sehingga menjelaskan transformasi populasi di Bab 3.</p>
   <details>
-  <summary><h3>A. Persamaan Vlasov–Poisson dan Pembangkitan Kondisi Awal</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan spektrum daya linear pada z_init dengan kisi partikel awal dalam kotak kosmologis periodik.</p>
+  <summary><h3>A. Kriteria Pengupasan Tekanan Ram Gunn–Gott (1972)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menurunkan syarat kesetimbangan antara tekanan ram ICM dan gaya pemulih gravitasi cakram galaksi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung massa per partikel m_p dari ukuran kotak L_box dan jumlah partikel N^3 serta menjelaskan penggunaan 2LPT untuk membangkitkan posisi dan kecepatan awal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Persamaan Vlasov–Poisson tanpa tumbukan dalam ruang fase 6D; mengapa partikel simulasi adalah elemen makro fluida (bukan bintang atau partikel DM sejati); kondisi batas periodik torus 3D; inisialisasi berbasis aproksimasi Zel'dovich dan koreksi 2LPT pada z_init ≈ 50–127; penghindaran *transients* non-linear.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>L_box panjang sisi kotak komoving (h^-1 Mpc); N^3 jumlah partikel; m_p = ρ̄_m0 L_box^3 / N^3 massa partikel simulasi (h^-1 M_☉); ε panjang pelunakan gravitasi (*softening length*).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi resolusi massa: m_p = (Ω_m0 × 2,775 × 10^11 h^2) × (L_box / N)^3 h^-1 M_☉. Tetapkan panjang pelunakan ε ≈ (1/20 hingga 1/40) jarak antar-partikel rata-rata d_p = L_box / N guna mencegah hamburan dua-benda artifisial.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada simulasi Millennium (Springel et al. 2005), L_box = 500 h^-1 Mpc, N = 2160 (N^3 ≈ 1,008 × 10^10), dan Ω_m = 0,25: m_p ≈ 0,25 × 2,775×10^11 × (500/2160)^3 ≈ 8,6 × 10^8 h^-1 M_☉; dengan d_p ≈ 231 h^-1 kpc dan ε = 5 h^-1 kpc. Latihan: hitung m_p jika ukuran kotak diperbesar dua kali lipat menjadi 1000 h^-1 Mpc tanpa menambah jumlah partikel.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas aspek komputasi paralel MPI/GPU atau struktur memori *oct-tree* bahasa C++ (ranah Bidang 08 Ilmu Komputer).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggunakan fungsi transfer T(k) dan P(k) dari Bab 10C untuk membangun fondasi numerik seluruh simulasi halo.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan ukuran pelunakan ε yang terlalu kecil sehingga memicu hamburan dua-benda buatan (*two-body relaxation*), atau terlalu besar sehingga inti halo NFW menjadi pipih secara artifisial.</p>
-  <p><strong>Sumber:</strong> Springel, V., et al. (2005). Simulations of the Formation, Evolution and Clustering of Galaxies and Quasars. <em>Nature</em>, 435, 629–636; Crocce, M., Pueblas, S., &amp; Scoccimarro, R. (2006). <em>MNRAS</em>, 373, 369–381.</p>
+  <h4>Tujuan</h4><p>Menurunkan dan menerapkan ketidaksamaan Gunn–Gott (1972) untuk menentukan radius pengupasan gas pada galaksi spiral yang bergerak melalui ICM.</p>
+  <h4>Poin bahasan</h4><p>Tekanan ram P_ram = ρ_ICM V_in²; gaya pemulih per satuan luas F_grav = 2π G Σ_s(R) Σ_g(R); ketergantungan kuat terhadap kepadatan gas ICM dan kecepatan masuk galaksi (terutama pada inti gugus).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kerapatan massa ICM ρ_ICM; kecepatan relatif galaksi terhadap ICM V_in; kerapatan permukaan bintang Σ_s(R) dan gas Σ_g(R); radius pengupasan R_strip.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat pengupasan: ρ_ICM V_in² &gt; 2π G Σ_s(R) Σ_g(R). Prosedur: hitung sisi kiri dari model β ICM dan orbit galaksi, hitung sisi kanan dari profil eksponensial cakram bintang–gas, lalu cari perpotongan R_strip.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah galaksi spiral jatuh ke inti gugus dengan n_ICM = 10⁻³ cm⁻³ (ρ_ICM ≈ 1,9 × 10⁻²⁷ g cm⁻³) pada V_in = 1500 km s⁻¹ (1,5 × 10⁸ cm s⁻¹), mengalami tekanan ram P_ram ≈ 4,3 × 10⁻¹¹ dyn cm⁻². Pada tepi cakram tempat Σ_s = 10 M☉ pc⁻² dan Σ_g = 5 M☉ pc⁻², gaya pemulih jauh lebih lemah sehingga gas HI di luar ~3–5 kpc terkupas bersih. Latihan: hitung kenaikan faktor P_ram jika V_in naik dari 800 menjadi 1600 km s⁻¹.</p>
+  <h4>Batas Cakupan</h4><p>Rumus analitik asli berlaku untuk pendekatan muka (face-on) tipis; efek sudut miring (inclination) dan gas kental dibahas di Subbab B. Sumber: Gunn &amp; Gott (1972), ApJ 176, 1; tinjauan ram-pressure stripping (https://arxiv.org/html/1909.02744v2).</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan langsung defisiensi gas HI pada galaksi spiral gugus (Subbab B) dan efek morfologi–kerapatan (Bab 3).</p>
+  <h4>Kesalahan umum</h4><p>Memakai kecepatan dispersi proyeksi σ_los langsung tanpa memperhatikan bahwa kecepatan 3D orbit radial khas di inti mendekati √3 σ_los.</p>
   </details>
-
   <details>
-  <summary><h3>B. Algoritma Gaya Gravitasi: Direct-Sum, PM, Tree, dan TreePM</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan kompleksitas komputasi dan akurasi berbagai penyelesai gaya gravitasi N-benda.</p>
+  <summary><h3>B. Galaksi Ubur-Ubur (Jellyfish Galaxies) dan Ekor Gas Terkupas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengulas bukti visual paling dramatis pengupasan tekanan ram berupa ekor gas Hα, HI, dan sinar-X sepanjang puluhan kpc.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan penskalaan komputasi O(N^2), O(N log N), serta strategi pemisahan gaya jarak jauh–pendek pada kode hibrida *TreePM* seperti GADGET.</p>
-  <h4>Poin bahasan</h4>
-  <p>Keterbatasan *direct summation* O(N^2) untuk N > 10^6; penyelesai *Particle-Mesh* (PM) berbasis FFT yang cepat tetapi terbatas resolusi sel grid; algoritma *Barnes–Hut Tree* dengan kriteria sudut bukaan θ_BH; penggabungan gaya jarak jauh PM dan gaya jarak dekat Tree (Springel 2005 GADGET-2/4); integrator *leapfrog* simplektik.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>θ_BH = s / d kriteria sudut bukaan sel *tree* (tipikal 0,5–0,7); r_s panjang potong pemisahan gaya TreePM (h^-1 Mpc); Δt langkah waktu adaptif.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pisahkan potensial Poisson di ruang Fourier dengan faktor peredaman Gaussian: Φ_long(k) = Φ(k) exp(−k^2 r_s^2), lalu hitung sisa gaya jarak pendek melalui *oct-tree* dengan komplemen erfc(r / (2 r_s)). Evaluasi kekekalan energi numerik melalui error Hamiltonian |ΔE/E|.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk N = 10^10 partikel, perhitungan *direct sum* membutuhkan ~10^20 operasi gaya per langkah waktu (tidak layak), sedangkan metode Tree/PM O(N log N) hanya membutuhkan ~3×10^11 operasi — percepatan lebih dari delapan orde besaran! Latihan: hitung berapa gigabyte memori minimum yang diperlukan hanya untuk menyimpan posisi (3 float32) dan kecepatan (3 float32) bagi 2160^3 partikel.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pemrograman paralel detail penyelesai gaya bukan fokus fisika astrofisika buku ini (merujuk Bidang 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memungkinkan produksi simulasi volume raksasa (Subbab 16C) yang kemudian dianalisis menggunakan penemu halo (Subbab 16D).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai langkah waktu tetap yang terlalu besar di pusat gugus padat sehingga partikel inti terlempar keluar akibat ketidakstabilan numerik integrator.</p>
-  <p><strong>Sumber:</strong> Springel, V. (2005). The Cosmological Simulation Code GADGET-2. <em>MNRAS</em>, 364, 1105–1134; Barnes, J. &amp; Hut, P. (1986). A Hierarchical O(N log N) Force-Calculation Algorithm. <em>Nature</em>, 324, 446–449.</p>
+  <h4>Tujuan</h4><p>Mengenali ciri morfologi galaksi ubur-ubur dan menafsirkan fase kompresi pemicu pembentukan bintang sementara di sepanjang ekor gas.</p>
+  <h4>Poin bahasan</h4><p>Pengamatan survei GASP (MUSE/VLT) dan radio HI; kompresi depan cakram (bow edge) dan tentakel belakang; defisiensi gas HI pada galaksi gugus Virgo dan Coma.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter defisiensi HI: def_HI = log₁₀(M_HI,exp) − log₁₀(M_HI,obs); panjang tentakel L_tail; sudut inklinasi orbit terhadap bidang cakram.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk cakram terpenggal di R_strip, rasio gas tersisa ≈ 1 − (1 + R_strip/R_d) exp(−R_strip/R_d) (untuk profil eksponensial). Prosedur identifikasi: pasangkan citra Hα/UV (bintang muda di ekor) dengan peta HI 21 cm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Galaksi terkenal ESO 137-001 di gugus Norma menunjukkan ekor gas sinar-X dan Hα sepanjang ~80 kpc yang mengarah menjauhi pusat gugus saat melaju dengan kecepatan &gt; 3000 km s⁻¹. Latihan: evaluasi mengapa def_HI &gt; 0,5 menjadi indikator kuat bahwa galaksi pernah melintasi inti gugus padat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kimia molekuler H₂ di dalam awan ekor gas secara rinci. Sumber: Poggianti et al. (2017), ApJ 844, 48 (GASP); review pengupasan gas gugus (https://arxiv.org/html/1909.02744v2).</p>
+  <h4>Keterkaitan</h4><p>Menyambung mekanisme Gunn–Gott Subbab A dengan evolusi cepat galaksi di gugus.</p>
+  <h4>Kesalahan umum</h4><p>Mengira ekor panjang gas tunggal di satu sisi tanpa pasangan jembatan bintang tua disebabkan oleh merger pasang surut, padahal tidak ada gangguan pada cakram bintang.</p>
   </details>
-
   <details>
-  <summary><h3>C. Tonggak Simulasi Millennium (2005) hingga MillenniumTNG</h3></summary>
-  <p><strong>Catatan:</strong> Meninjau evolusi kemampuan simulasi kosmologis dari materi gelap murni menuju hidrodinamika skala gigaparsec.</p>
+  <summary><h3>C. Strangulation (Starvation): Penghentian Pasokan Gas Dingin</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas mekanisme penghentian pembentukan bintang skala panjang melalui pengupasan halo gas panas di sekitar galaksi satelit.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan spesifikasi utama (L_box, N, m_p, fisika baryon) dari Millennium (2005), Millennium-II, MultiDark, IllustrisTNG, hingga MillenniumTNG.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pencapaian Millennium (Springel et al. 2005): pelacakan 10^10 partikel dalam kotak 500 h^-1 Mpc sejak z = 127, prediksi ~20 juta galaksi lewat model semi-analitik; kebutuhan volume >1 Gpc^3 untuk menangkap gugus ekstrem (>10^15 M_☉) dan mode BAO; lompatan ke simulasi hidrodinamika kosmologis modern.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>L_box (h^-1 Mpc); m_p resolusi massa (M_☉); N_halo jumlah halo teridentifikasi di atas ambang 20 partikel.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan jumlah gugus kaya (M > 5×10^14 M_☉, kepadatan ruang n ≈ 10^-6 h^3 Mpc^-3) yang diharapkan dalam volume kotak V = L_box^3: N_exp = n L_box^3, dan galat Poisson √N_exp.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada kotak Millennium (L_box = 500 h^-1 Mpc → V = 0,125 h^-3 Gpc^3), untuk gugus paling ekstrem dengan n ≈ 10^-7 h^3 Mpc^-3 hanya diharapkan ~12 gugus (galat Poisson ~29%), sehingga kotak 1–3 Gpc^3 mutlak diperlukan untuk studi kosmologi gugus presisi. Latihan: hitung volume minimum agar didapat minimal 100 gugus dengan galat statistik ≤10%.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan model sub-grid pendinginan/AGN pada simulasi hidrodinamika dilanjutkan secara khusus pada Bab 17A.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyediakan data pembanding bagi fungsi massa Tinker (Bab 11D) dan evolusi jaring kosmos (Bab 13B).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap satu kotak simulasi 500 h^-1 Mpc bebas dari varians kosmik; mode gelombang lebih panjang dari ukuran kotak (*super-sample covariance*) hilang seluruhnya.</p>
-  <p><strong>Sumber:</strong> Springel, V., et al. (2005). <em>Nature</em>, 435, 629–636; Springel, V., et al. (2018). IllustrisTNG. <em>MNRAS</em>, 475, 676–698.</p>
+  <h4>Tujuan</h4><p>Membedakan mekanisme strangulation dari ram-pressure stripping langsung berdasarkan skala waktu pemadaman bintang (quenching timescale) dan efeknya pada metalitas bintang.</p>
+  <h4>Poin bahasan</h4><p>Pengupasan atmosfer gas panas galaksi satelit sejak jarak ~1–2 R₂₀₀; pembentukan bintang berlanjut perlahan sampai cadangan gas dingin internal habis (skala waktu ~2–4 Gyr); peningkatan metalitas bintang karena tidak ada lagi gas primordial baru yang mengencerkan ISM.</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu habis gas (depletion time) t_dep = M_gas / SFR; waktu padam t_quench; perbandingan t_quench cepat (RPS &lt; 0,5 Gyr) vs lambat (strangulation ~2–4 Gyr).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evolusi massa gas tertutup (closed-box sederhana): dM_gas/dt = −(1 − R_ret) SFR. Prosedur pembedaan: ukur gradien usia dan metalitas bintang secara spektroskopik — strangulation mempertahankan cakram utuh dengan kenaikan metalitas global.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sebuah galaksi spiral bermassa gas M_gas = 3 × 10⁹ M☉ memiliki laju SFR = 1,5 M☉/tahun dan fraksi pengembalian bintang R_ret = 0,4, maka t_dep efektif = (3 × 10⁹) / (0,6 × 1,5) ≈ 3,3 × 10⁹ tahun (3,3 Gyr). Latihan: bandingkan dampak RPS vs strangulation terhadap profil ukuran cakram Hα galaksi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan evolusi kimia terbuka (inflow/outflow) skala galaksi terisolasi (milik Buku 27). Sumber: Larson, Tinsley, &amp; Caldwell (1980), ApJ 237, 692; Peng, Maiolino, &amp; Cochrane (2015), Nature 521, 192.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan pembentukan galaksi lentikular (S0) di lingkungan grup dan tepi gugus (Bab 3).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan seluruh galaksi merah pasif di gugus dengan hasil ram-pressure stripping instan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Identifikasi Halo: *Friends-of-Friends* (FoF) dan SUBFIND</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah awan partikel diskret menjadi katalog halo induk dan subhalo yang terdefinisi rapi.</p>
+  <summary><h3>D. Pelecehan Galaksi (Galaxy Harassment) dan Pengupasan Pasang Surut</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan interaksi gravitasi berkecepatan tinggi berulang kali yang mengubah struktur cakram bintang galaksi ber-massa rendah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan algoritma *Friends-of-Friends* (panjang taut b = 0,2) serta membedakan halo FoF dari subhalo gravitasi terikat hasil SUBFIND.</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip panjang taut b_link = 0,2 × jarak antar-partikel rata-rata d_p yang setara kontur overdensity δ ≈ 180; kelemahan FoF berupa efek jembatan (*bridging*) yang menyatukan dua halo berdekatan secara palsu; algoritma SUBFIND untuk memisahkan struktur lokal di puncak kerapatan dan membuang partikel tidak terikat (E > 0); metode *Spherical Overdensity* (SO) untuk menghasilkan M_200c dan M_500c.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>l_link = b_link (L_box / N) panjang taut FoF; E_i = Φ_i + (1/2) v_i^2 energi spesifik partikel untuk uji keterikatan gravitasi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur SO: (1) temukan pusat potensial halo; (2) perluas bola konsentris hingga kerapatan rata-rata ρ̄(<R) tepat sama dengan Δ_c ρ_crit(z); (3) catat M_Δ dan R_Δ. Uji efek resolusi: hanya pakai halo dengan N_p ≥ 100–500 partikel untuk estimasi profil konsentrasi c(M).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada simulasi dengan L_box = 500 h^-1 Mpc dan N = 2160 (d_p = 231,5 h^-1 kpc), panjang taut standar b = 0,2 bernilai l_link = 46,3 h^-1 kpc. Sebuah gugus bermassa 10^15 h^-1 M_☉ terdiri dari lebih dari 1,1 juta partikel, memungkinkan pemetaan profil NFW dan subhalo sangat halus. Latihan: evaluasi jumlah partikel minimum yang dimiliki halo kerdil 10^11 h^-1 M_☉ pada resolusi yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas algoritma identifikasi halo 6D berbasis ruang fase penuh seperti ROCKSTAR secara mendalam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan keluaran simulasi N-benda dengan definisi M_200c/M_500c pada Bab 6A dan populasi subhalo pada Bab 6E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan massa halo FoF langsung dengan massa sinar-X M_500c tanpa mengonversi definisi overdensity maupun menangani jembatan FoF.</p>
-  <p><strong>Sumber:</strong> Davis, M., et al. (1985). The Evolution of Large-Scale Structure in a Universe Dominated by Cold Dark Matter. <em>ApJ</em>, 292, 371–394; Springel, V., et al. (2001). Populating a Cluster of Galaxies - I. SUBFIND. <em>MNRAS</em>, 328, 726–750.</p>
+  <h4>Tujuan</h4><p>Menghitung radius pasang surut r_t dan menjelaskan mengapa pertemuan cepat antar-galaksi di gugus cenderung memanaskan cakram alih-alih menghasilkan merger.</p>
+  <h4>Poin bahasan</h4><p>Di dalam gugus kaya, σ_v ~ 1000 km s⁻¹ jauh melampaui kecepatan rotasi internal galaksi (v_rot ~ 100–200 km s⁻¹); pendekatan berulang memicu bar, kehilangan sudut momentum, dan penebalan cakram menjadi dE/S0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Radius pasang surut Jacobi/tidal r_t; aproksimasi impulsif perubahan energi ΔE ∝ (G M_pert / (b² V))².</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perkiraan radius pasang surut pada posisi r di potensial gugus: r_t ≈ r · [M_gal / (3 M_cl(&lt;r))]^(1/3). Prosedur: evaluasi r_t saat galaksi mencapai perisenter orbitnya di dalam gugus untuk memprediksi fraksi halo/bintang yang terlepas menjadi ICL.</p>
+  <h4>Contoh &amp; latihan</h4><p>Galaksi kerdil bermassa M_gal = 10¹⁰ M☉ melintasi perisenter r = 200 kpc di gugus dengan M_cl(&lt;200 kpc) = 10¹⁴ M☉ memiliki radius pasang surut r_t ≈ 200 × (10¹⁰ / (3×10¹⁴))^(1/3) ≈ 6,4 kpc, cukup untuk melucuti sebagian besar halo luarnya. Latihan: hitung r_t jika galaksi bergerak pada perisenter 500 kpc dengan M_cl(&lt;500 kpc) = 3 × 10¹⁴ M☉.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi N-body resolusi tinggi interaksi pasang surut galaksi pasangan di lapangan (milik Buku 26–27). Sumber: Moore et al. (1996), Nature 379, 613; Binney &amp; Tremaine (2008), Galactic Dynamics, Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan asal-usul fisik cahaya intragugus (ICL) di Bab 3 dan populasi eliptis kerdil (dE) gugus.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan laju merger antar-galaksi paling tinggi di inti gugus kaya; nyatanya kecepatan relatif tinggi menekan penampang lintang merger.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pohon Penggabungan (*Merger Trees*) dan Model Semi-Analitik</h3></summary>
-  <p><strong>Catatan:</strong> Melacak silsilah pertumbuhan hierarkis gugus galaksi dari ratusan *snapshot* simulasi.</p>
+  <summary><h3>E. Pra-Pemrosesan (Pre-processing) di Grup dan Filamen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa banyak galaksi sudah mulai memerah dan miskin gas sebelum mencapai radius virial gugus utama.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membangun pohon penggabungan antar-*snapshot* serta membedakan *major merger* dari *minor merger* dan akresi mulus.</p>
-  <h4>Poin bahasan</h4>
-  <p>Cara menautkan halo induk dan keturunan memakai kesamaan ID partikel terikat (*unique particle IDs*); cabang utama (*main progenitor branch*) dan epoch pembentukan z_form; definisi *major merger* (rasio massa M_2/M_1 ≥ 1/3 atau 1/4); penggunaan *merger trees* untuk melacak evolusi BCG (Bab 8D) dan kuasar dini di simpul paling masif Millennium.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>ξ_m = M_2 / M_1 rasio massa penggabungan (M_2 ≤ M_1); z_form redshift ketika massa cabang utama mencapai 0,5 M_0.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan nenek moyang langsung sebuah halo B di *snapshot* t_k dengan mencari halo A di *snapshot* t_{k-1} yang menyumbangkan fraksi partikel terikat paling besar (berbobot peringkat energi ikat terdalam agar inti halo tetap terlacak saat terjadi *tidal stripping*).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada simulasi Millennium, salah satu halo gugus paling masif (M_0 ≈ 3,39 × 10^15 h^-1 M_☉) ditelusuri mundur ke z = 6,2 (M ≈ 4,85 × 10^12 h^-1 M_☉) hingga z = 16,7 (M ≈ 1,8 × 10^10 h^-1 M_☉ — sekitar 21 partikel!). Ini membuktikan bahwa simpul gugus kaya saat ini tumbuh dari puncak kerapatan paling langka di era awal. Latihan: evaluasi apakah penggabungan dua halo 1,2×10^14 M_☉ dan 3,0×10^14 M_☉ tergolong *major merger*.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas persamaan rinci model semi-analitik pembentukan bintang galaksi (diserahkan ke Buku 27).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan simulasi N-benda murni (Bab 16) ke perbandingan langsung terhadap observasi gugus hidrodinamika dan parameter kosmologi (Bab 17).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya melacak massa akhir tanpa mencatat riwayat *major merger*; dua gugus bermassa M_200 identik dapat memiliki entropi inti, status relaksasi, dan bias hidrostatik b yang sangat berbeda.</p>
-  <p><strong>Sumber:</strong> Springel, V., et al. (2005). <em>Nature</em>, 435, 629–636; Fakhouri, O., Ma, C.-P., &amp; Boylan-Kolchin, M. (2010). The Merger Rates and Mass Assembly Histories of Dark Matter Haloes. <em>MNRAS</em>, 406, 2267–2278.</p>
+  <h4>Tujuan</h4><p>Mengkuantifikasi peran pra-pemrosesan di grup galaksi dan filamen sebelum galaksi mengalami akresi ke gugus kaya.</p>
+  <h4>Poin bahasan</h4><p>Sekitar 30–50% galaksi di gugus masif lokal masuk sebagai anggota grup/subhalo; interaksi kecepatan rendah di dalam grup mendorong merger dan pemadaman dini; dampak terhadap interpretasi efek Butcher–Oemler.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi pra-pemrosesan f_pre; diagram fase proyeksi (R/R₂₀₀, |Δv|/σ_los) untuk memisahkan infall baru vs satelit tua.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi zona diagram fase: populasi virial/tua berada di R/R₂₀₀ &lt; 0,5 dan |Δv|/σ_los &lt; 1, sedangkan infall pertama mendominasi R/R₂₀₀ &gt; 1. Prosedur: ukur fraksi galaksi pasif di luar R₂₀₀ sepanjang filamen dibanding lapangan terisolasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika galaksi di dalam grup penginfall pada 2 R₂₀₀ memiliki fraksi pasif 35% sementara galaksi bermassa sama di lapangan kosong hanya 15%, maka kontribusi ekses pra-pemrosesan lingkungan grup mencapai ~20 poin persen. Latihan: uraikan mengapa keberadaan filamen di sekitar gugus mempercepat proses strangulation.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan secara rinci metode identifikasi filamen otomatis (dibahas khusus di Bab 13). Sumber: Zabludoff &amp; Mulchaey (1998), ApJ 496, 39; Haines et al. (2015), ApJ 806, 101.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan tematik langsung dari lingkungan gugus (Bab 11) menuju struktur jaring kosmos (Bab 12).</p>
+  <h4>Kesalahan umum</h4><p>Menjadikan populasi galaksi di 1,5–2 R₂₀₀ sebagai kontrol 'lapangan murni' tanpa menyaring pengaruh filamen dan grup penginfall.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Simulasi Hidrodinamika dan Pengujian Parameter Kosmologi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memadukan fisika baryon sub-grid dalam simulasi hidrodinamika dengan analisis statistik cacah gugus terkini—membedah hasil eROSITA eRASS1 (2024), ketegangan S_8, batas massa neutrino, dan energi gelap.</p>
-
+<summary><h2>Bab 12: Jaring Kosmos: Noda, Filamen, Dinding, dan Kekosongan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperluas sudut pandang dari node gugus individu menuju arsitektur kosmik global—teori kolaps anisotropik Zel'dovich dan jaringan filamen Bond–Kofman–Pogosyan (1996).</p>
   <details>
-  <summary><h3>A. Fisika Sub-Grid Baryon: IllustrisTNG, EAGLE, dan BAHAMAS</h3></summary>
-  <p><strong>Catatan:</strong> Memodelkan gas ICM, pembentukan bintang, dan umpan balik AGN yang tidak dapat dipecahkan secara eksplisit oleh kisi simulasi.</p>
+  <summary><h3>A. Aproksimasi Zel'dovich dan Kolaps Anisotropik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa keruntuhan gravitasi dari fluktuasi Gaussian acak membentuk lembar, filamen, lalu gugus — bukan bola simetris.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mengapa umpan balik AGN wajib dimasukkan dalam simulasi gugus agar profil entropi, fraksi gas f_gas, dan spektrum daya materi skala kecil sesuai pengamatan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Metode hidrodinamika *Smoothed Particle Hydrodynamics* (SPH) vs *moving-mesh* AREPO; kegagalan simulasi pendinginan murni (*overcooling catastrophe*); injeksi energi termal/kinetik AGN (*quasar mode* dan *radio/kinetic mode*); penekanan spektrum daya materi P(k) hingga 15–25% pada k ≈ 1–10 h Mpc^-1 akibat pengusiran gas oleh AGN.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>f_gas(M_500) fraksi gas dalam simulasi; S_P(k) = P_hydro(k) / P_DMO(k) rasio penekanan baryon terhadap simulasi materi gelap murni.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan profil fraksi gas simulasi terhadap observasi sinar-X (Vikhlinin/eROSITA) pada skala kelompok (M_500 ≈ 10^13–10^14 M_☉) dan gugus kaya (10^15 M_☉) untuk mengkalibrasi efisiensi kopling umpan balik AGN ε_AGN.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam proyeksi *BAHAMAS* dan *IllustrisTNG*, pada kelompok bermassa 10^13,5 M_☉ umpan balik AGN menurunkan f_gas dari nilai kosmik ~0,157 menjadi ~0,05–0,08, sambil menyisakan gugus kaya 10^15 M_☉ mendekati ~0,13–0,14 (selaras dengan pengamatan Bab 1C!). Latihan: jelaskan mengapa *overcooling* membuat f_★ terlalu besar dibanding f_gas.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Detail implementasi numerik persamaan Riemann solver pada AREPO berada di luar cakupan buku 30.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memvalidasi fisika inti pendingin dan rongga AGN (Bab 7) serta menyediakan koreksi baryon bagi fungsi massa halo (Bab 11D).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap model umpan balik AGN bersifat bebas-parameter dari prinsip pertama; nilainya dikalibrasi secara empiris pada beberapa observabel kunci (seperti fungsi massa bintang dan f_gas).</p>
-  <p><strong>Sumber:</strong> Schaye, J., et al. (2015). The EAGLE Project. <em>MNRAS</em>, 446, 521–554; McCarthy, I. G., et al. (2017). The BAHAMAS Project. <em>MNRAS</em>, 465, 2936–2965; Springel, V., et al. (2018). <em>MNRAS</em>, 475, 676–698.</p>
+  <h4>Tujuan</h4><p>Mengaitkan urutan tanda nilai eigen tensor deformasi Ψ_ij (λ₁ ≥ λ₂ ≥ λ₃) dengan pembentukan dinding, filamen, noda (gugus), dan kekosongan.</p>
+  <h4>Poin bahasan</h4><p>Lintasan partikel dari koordinat Lagrangian q ke Eulerian x(q, t); pertumbuhan linier D(t); kolaps pertama sepanjang sumbu nilai eigen terbesar membentuk pancake (dinding), disusul filamen, lalu noda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tensor deformasi ψ_ij = ∂²φ / (∂q_i ∂q_j) dengan nilai eigen λ₁ ≥ λ₂ ≥ λ₃; faktor pertumbuhan linier D(t).</p>
+  <h4>Rumus &amp; prosedur</h4><p>x(q, t) = q − D(t) ∇_q φ(q); kerapatan lokal ρ(x, t) = ρ̄ / [(1 − Dλ₁)(1 − Dλ₂)(1 − Dλ₃)]. Prosedur klasifikasi tanda: (+++) = noda/gugus; (++−) = filamen; (+−−) = lembar/dinding; (−−−) = void.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika pada suatu titik Lagrangian nilai eigen awal adalah D(t)λ₁ = 1,0, D(t)λ₂ = 0,4, dan D(t)λ₃ = −0,2, maka penyebut pertama menuju nol terlebih dahulu sehingga materi runtuh membentuk struktur lembar pipih (Zel'dovich pancake). Latihan: tentukan morfologi jaring kosmos bila Dλ₁ = 1,0, Dλ₂ = 0,95, dan Dλ₃ = −0,1.</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi Zel'dovich hanya akurat hingga persilangan lintasan (shell crossing); tidak membahas teori perturbasi Lagrangian orde tinggi (2LPT/EFTofLSS). Sumber: Zel'dovich (1970), A&amp;A 5, 84; analisis struktur jaring kosmos (https://arxiv.org/html/1501.01306v1).</p>
+  <h4>Keterkaitan</h4><p>Menyediakan dasar fisika bagi seluruh klasifikasi topologi kosmik di Bab 12 dan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap materi di alam semesta awal langsung runtuh membentuk gugus bola terisolasi tanpa melewati fase lembar dan filamen.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kosmologi Cacah Gugus dan Hasil eROSITA eRASS1 (2024)</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan distribusi dua dimensi jumlah gugus N(O, z) sebagai penentu presisi Ω_m dan σ_8.</p>
+  <summary><h3>B. Teori Jaring Kosmos Bond, Kofman, &amp; Pogosyan (1996)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana puncak-puncak massa ekstrem (gugus) mengatur jembatan filamen di antara mereka melalui efek pasang surut awal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis persamaan kemungkinan Poisson (*likelihood*) cacah gugus terkalibrasi lensa lemah dan menafsirkan kontur (Ω_m, σ_8) dari survei eRASS1.</p>
-  <h4>Poin bahasan</h4>
-  <p>Persamaan integral jumlah gugus terprediksi ⟨N_i⟩ pada bin observabel dan redshift dengan melibatkan fungsi massa Tinker, volume komoving dV/dz, relasi skala O–M, dan fungsi seleksi P(det|O, z); sampel 5.259 gugus kosmologi eRASS1 (Ghirardini et al. 2024); kalibrasi lensa lemah dari DES, KiDS, dan HSC.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>d^2V / (dz dΩ) = (c / H(z)) D_M^2(z) elemen volume komoving; O observabel proksi massa (laju cacah foton eROSITA atau Y_SZ); σ_8, Ω_m.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi kemungkinan Poisson logaritmik: ln ℒ = Σ_i [N_i ln ⟨N_i⟩ − ⟨N_i⟩] (dijumlahkan pada seluruh sel (O, z)). Dalam praktik, optimasi Bayesian dijalankan simultan bersama parameter relasi skala (A, B, σ_int) dan kalibrasi lensa lemah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apabila eRASS1 mengukur Ω_m = 0,29 ± 0,02 dan σ_8 = 0,88 ± 0,02 (atau dalam analisis spektrum daya sudut sinar-X eROSITA 2024/2025 diperoleh S_8 = 0,80 ± 0,02), periksa konsistensi degenerasi melengkung σ_8 (Ω_m / 0,3)^0,5 yang sejajar hampir tegak lurus dengan kontur lensa lemah kosmik. Latihan: jelaskan mengapa peningkatan jumlah sampel dari ~189 gugus (Planck PSZ2) menjadi >5000 gugus (eRASS1) tetap membutuhkan peningkatan presisi kalibrasi lensa lemah yang sepadan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menguraikan detail kode MCMC (`Cobaya`/`MontePython`).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan fungsi seleksi (Bab 9), kalibrasi massa (Bab 5E), dan fungsi massa halo (Bab 11D) ke dalam satu inferensi kosmologis utuh.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menambah ribuan gugus tanpa memperkecil galat sistematis kalibrasi massa lensa lemah; pada tahap tersebut ketidakpastian (Ω_m, σ_8) sepenuhnya terkunci oleh lantai sistematis kalibrasi massa.</p>
-  <p><strong>Sumber:</strong> Ghirardini, V., Bulbul, E., Artis, E., et al. (2024). The SRG/eROSITA All-Sky Survey: Cosmology Constraints from Cluster Abundances in the Western Galactic Hemisphere. <em>A&amp;A</em>; Artis, E., et al. (2025). arXiv:2410.22397.</p>
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana korelasi nilai eigen tensor pasang surut antara dua puncak massa tinggi otomatis memicu terbentuknya jembatan filamen kosmik.</p>
+  <h4>Poin bahasan</h4><p>Filamen sudah terukir dalam kondisi awal Gaussian (primordial peak-patch correlation); gugus pasangan berdekatan dan sejajar sumbu besar cenderung dihubungkan filamen padat; hubungan dengan pergerakan aliran materi menuju noda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi volume dan fraksi massa masing-masing elemen jaring kosmos; panjang korelasi puncak; tensor pasang surut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Distribusi massa–volume jaring kosmos khas (hasil simulasi Cautun et al. 2014): void menempati ~77% volume namun hanya ~15% massa; dinding ~17% volume (~25% massa); filamen ~6% volume (~50% massa); noda/gugus ~0,04% volume (~10% massa). Prosedur: bandingkan rasio massa terhadap volume (overdensitas efektif δ_eff) tiap lingkungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Meskipun noda/gugus hanya mengisi sekitar 0,04% volume alam semesta, mereka mengikat ~10% massa total, memberikan overdensitas rata-rata ratusan kali lipat; sebaliknya filamen menyimpan sekitar setengah dari seluruh massa alam semesta dalam hanya ~6% volume. Latihan: hitung rasio massa/volume efektif untuk void dan filamen.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan fungsi korelasi multi-titik medan acak Gaussian secara matematis. Sumber: Bond, Kofman, &amp; Pogosyan (1996), Nature 380, 603; Cautun et al. (2014), MNRAS 441, 2923 (https://arxiv.org/html/1501.01306v1).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani peta gugus individu (Bab 1–10) dengan metode ekstraksi filamen (Bab 13).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap filamen merupakan struktur terpisah yang muncul belakangan secara acak, terlepas dari korelasi puncak gugus di kedua ujungnya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Ketegangan S_8 antara CMB Planck dan Survei Struktur Skala Besar</h3></summary>
-  <p><strong>Catatan:</strong> Membedah salah satu perdebatan terpanas kosmologi modern: apakah amplitudo gumpalan materi hari ini lebih rendah daripada ramalan CMB?</p>
+  <summary><h3>C. Filamen Kosmis: WHIM, Jembatan Gas, dan Masalah Barion Hilang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada medium intergalaksi hangat-panas (WHIM) di dalam filamen kosmis yang sulit diamati langsung.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan nilai S_8 dari CMB primer Planck terhadap survei lensa lemah (KiDS, DES) serta gugus galaksi (Planck SZ, SPT, eRASS1) secara konsisten dengan skala galat masing-masing.</p>
-  <h4>Poin bahasan</h4>
-  <p>Asal-usul ketegangan ~2–3σ antara Planck CMB (S_8 ≈ 0,83) dengan survei lensa lemah/gugus terdahulu (S_8 ≈ 0,76–0,78); peran bias massa hidrostatik b dalam analisis Planck SZ 2015 (b ≈ 0,20 memberi S_8 rendah, sedangkan b ≈ 0,40 menaikkan ke Planck CMB); temuan terbaru eRASS1 (2024) yang melonggarkan ketegangan S_8; hipotesis fisika baru (neutrino masif, umpan balik baryon lebih kuat, materi gelap meluruh).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>S_8 ≡ σ_8 √(Ω_m / 0,3); T_S8 = |S_8,CMB − S_8,LSS| / √(σ_1^2 + σ_2^2) tingkat ketegangan Gaussian (dalam satuan σ).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung metrik ketegangan sederhana antara dua pengukuran independen: misalkan S_8,A = 0,832 ± 0,013 dan S_8,B = 0,776 ± 0,017.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Substitusikan nilai tersebut: T_S8 = |0,832 − 0,776| / √(0,013^2 + 0,017^2) = 0,056 / 0,0214 ≈ 2,62σ. Bandingkan dengan hasil spektrum daya sudut sinar-X eROSITA S_8 = 0,80 ± 0,02 yang memberi T_S8 = 0,032 / 0,0238 ≈ 1,34σ (konsisten secara statistik!). Latihan: evaluasi bias massa b minimum yang dibutuhkan agar sampel SZ lama sepakat dengan Planck CMB.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memihak satu solusi fisika baru sebagai fakta mapan; semua alternatif dibedakan jelas sebagai hipotesis yang masih diuji.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum seluruh rangkaian ketidakpastian bias hidrostatik Bab 3E dan kalibrasi lensa lemah Bab 5E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggabungkan pengukuran S_8 dari dua survei yang memakai kalibrasi lensa lemah yang sama (korelasi sistematis kuat) seolah-olah keduanya independen murni.</p>
-  <p><strong>Sumber:</strong> Planck Collaboration (2020). <em>A&amp;A</em>, 641, A6; Ghirardini, V., et al. (2024). eRASS1 Cosmology; Artis, E., et al. (2025). arXiv:2410.22397.</p>
+  <h4>Tujuan</h4><p>Menjelaskan sifat termodinamika WHIM (T ~ 10⁵–10⁷ K, δ ~ 10–100) serta metode deteksinya melalui penumpukan (stacking) sinyal tSZ dan sinar-X.</p>
+  <h4>Poin bahasan</h4><p>Sekitar 30–40% barion alam semesta lokal berada dalam fase WHIM; gas terlalu redup untuk sinar-X individu namun dapat dideteksi lewat penumpukan tSZ pasangan gugus (contoh: A399–A401) atau garis serapan O VII/O VIII.</p>
+  <h4>Definisi &amp; notasi</h4><p>Medium intergalaksi hangat-panas (WHIM); overdensitas gas δ = ρ/ρ̄ − 1; parameter Compton-y jembatan filamen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sinyal penumpukan (stacking) meningkatkan rasio sinyal-terhadap-derau SNR ∝ √N_pair. Prosedur deteksi jembatan: normalisasi dan rotasi peta SZ/sinar-X di sekitar N pasangan gugus terdekat sehingga kedua gugus berada pada sumbu-x yang sama, kurangkan kontribusi bola kedua gugus, lalu ukur ekses residu di antara keduanya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada jembatan filamen pasangan gugus Abell 399–401 (z ≈ 0,073), deteksi sinyal tSZ menunjukkan gas jembatan bersuhu ~6–7 keV atau jembatan gas hangat dengan n_e ~ 3 × 10⁻⁴ cm⁻³ — lebih padat ratusan kali daripada rata-rata semesta namun lebih renggang dari inti gugus. Latihan: berapa banyak pasangan gugus yang perlu ditumpuk untuk menaikkan SNR dari 1,5 menjadi 6,0?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fisika penyerapan hutan Lyman-α pada z &gt; 2 secara rinci (milik Buku 36/37). Sumber: Cen &amp; Ostriker (1999), ApJ 514, 1; Tanimura et al. / pasangan A399–A401 (https://www.researchgate.net/publication/396748096_The_thermal_and_kinematic_Sunyaev-Zeldovich_effect_in_galaxy_clusters_and_filaments_using_multifrequency_temperature_maps_of_the_cosmic_microwave_background_Abell_399--Abell_401_cluster_pair_case_stud).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan efek tSZ Bab 7 dengan arsitektur jaring kosmos Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira 'barion hilang' (missing baryons) merupakan bagian dari materi gelap non-barionik, padahal keduanya memiliki asal kosmologis berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menimbang Massa Neutrino Σm_ν dengan Gugus dan Jaring Kosmos</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan sifat aliran bebas (*free-streaming*) neutrino panas ringan untuk membatasi jumlah total massa tiga rasa neutrino.</p>
+  <summary><h3>D. Dinding Kosmis (Walls/Sheets) dan Pola Aliran Materi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan peran struktur dua dimensi sebagai pembatas antar-void dan jalur pengaliran massa menuju filamen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung skala aliran bebas k_fs dan penekanan amplitudo spektrum daya ΔP/P ≈ −8 f_ν akibat fraksi massa neutrino f_ν = Ω_ν / Ω_m.</p>
-  <h4>Poin bahasan</h4>
-  <p>Mengapa neutrino bermassa non-nol lolos keluar dari sumur potensial kecil sebelum menjadi non-relativistik; hubungan Ω_ν h^2 ≈ Σm_ν / (93,14 eV); penekanan relatif spektrum daya materi dan cacah gugus kaya pada skala kecil; sinergi penggabungan Planck CMB + BAO + gugus eRASS1 untuk memecahkan degenerasi Σm_ν–σ_8.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Σm_ν = m_1 + m_2 + m_3 jumlah massa ketiga rasa neutrino (eV); f_ν = Ω_ν / Ω_m fraksi energi materi berupa neutrino.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi Ω_ν h^2 = Σm_ν / 93,14 eV, lalu hitung f_ν = Ω_ν / Ω_m. Pada skala jauh di bawah panjang aliran bebas (k ≫ k_fs), gunakan aproksimasi Hu–Eisenstein–Tegmark: ΔP(k) / P(k) ≈ −8 f_ν.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk Σm_ν = 0,10 eV dengan h = 0,674 dan Ω_m = 0,315 (Ω_m h^2 = 0,143): Ω_ν h^2 = 0,00107 → f_ν ≈ 0,0075. Penekanan amplitudo spektrum daya materi di skala gugus mencapai ΔP/P ≈ −8 × 0,0075 ≈ −0,060 (−6,0%), cukup untuk memangkas jumlah gugus paling masif secara terukur! Latihan: hitung ΔP/P jika Σm_ν berada pada batas bawah hierarki terbalik (~0,10 eV) vs hierarki normal (~0,06 eV).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Derivasi mekanisme osilasi neutrino partikel dan eksperimen β-decay KATRIN di luar cakupan buku 30.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan spektrum daya materi (Bab 10C) dan ketegangan S_8 (Subbab 17C) ke fisika partikel fundamental.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan bahwa penekanan ΔP/P akibat neutrino juga dapat ditiru secara parsial oleh penurunan nilai σ_8 awal atau umpan balik AGN kuat di skala k ≈ 1 h Mpc^-1.</p>
-  <p><strong>Sumber:</strong> Hu, W., Eisenstein, D. J., &amp; Tegmark, M. (1998). Weighing Neutrinos with Galaxy Surveys. <em>PRL</em>, 80, 5255–5258; Lesgourgues, J. &amp; Pastor, S. (2006). <em>Physics Reports</em>, 429, 307–379.</p>
+  <h4>Tujuan</h4><p>Membedakan karakteristik kerapatan, ketebalan, dan kinematika aliran galaksi di dalam dinding kosmis dibanding filamen dan void.</p>
+  <h4>Poin bahasan</h4><p>Dinding memisahkan rongga void raksasa; materi mengalir keluar dari void ke dinding, di sepanjang dinding menuju filamen, lalu di sepanjang filamen menuju noda gugus; contoh terkenal: CfA2 Great Wall dan Sloan Great Wall.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aliran hierarkis massa (void → wall → filament → node); ketebalan tipikal dinding ~2–5 h⁻¹ Mpc; panjang bisa mencapai ratusan Mpc.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Arah vektor kecepatan peculiar relatif terhadap sumbu utama tensor deformasi: v_∥ menuju puncak potensial gravitasi sepanjang sumbu kolaps. Prosedur identifikasi: ukur sebaran galaksi pada irisan ruang redshift tipis (Δδ ~ beberapa derajat) dan uji dimensi fraktal lokal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sloan Great Wall (z ≈ 0,073) membentang sepanjang ~400 Mpc (~1,3 miliar tahun cahaya) sebagai kompleks filamen–dinding terhubung, melampaui ukuran gugus individu sebesar dua orde besaran. Latihan: gambarkan (secara skematis vektor) arah aliran peculiar dari pusat void menuju noda gugus melalui dinding dan filamen.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas klaim struktur raksasa tak terikat di luar batas prinsip kosmologis sebagai struktur virial. Sumber: Geller &amp; Huchra (1989), Science 246, 897; Gott et al. (2005), ApJ 624, 463; Cautun et al. (https://arxiv.org/html/1501.01306v1).</p>
+  <h4>Keterkaitan</h4><p>Menjadi pengantar bagi katalog superkluster dan dinding terkenal di Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap dinding kosmis sepanjang 400 Mpc merupakan objek terikat gravitasi tunggal yang akan runtuh menjadi satu gugus.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kendala Persamaan Keadaan Energi Gelap w_0–w_a</h3></summary>
-  <p><strong>Catatan:</strong> Menguji apakah energi gelap merupakan konstanta kosmologis sejati (w = −1) atau berkembang terhadap waktu kosmik.</p>
+  <summary><h3>E. Kekosongan Kosmis (Cosmic Voids) dan Profil Kerapatan Hamaus–Sutter–Wandelt</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan sifat fisis daerah berdensitas rendah terbesar di alam semesta dan parametrisasi profil radialnya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan parameterisasi Chevallier–Polarski–Linder (CPL) w(a) = w_0 + w_a (1 − a) dan menjelaskan mengapa evolusi cacah gugus sensitif terhadap w(z).</p>
-  <h4>Poin bahasan</h4>
-  <p>Pengaruh dua arah energi gelap pada gugus: (1) mengubah elemen volume komoving dV/dz dan (2) menghambat laju pertumbuhan linear D(z) sejak z ≲ 1; mengapa kombinasi BAO + SN Ia + cacah gugus (eRASS1, SPT, ACT) mematahkan degenerasi geometris–pertumbuhan; perbandingan nilai kosmologi terhadap batas ΛCDM (w_0 = −1, w_a = 0).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>w(a) = P_DE / (ρ_DE c^2) persamaan keadaan energi gelap; w_0 nilai pada z = 0; w_a turunan terhadap −a.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan evolusi kerapatan energi gelap dalam persamaan Friedmann: ρ_DE(a) = ρ_DE,0 a^{−3(1 + w_0 + w_a)} exp[−3 w_a (1 − a)]. Masukkan E(z) baru ini ke perhitungan D(z) (Bab 10B) dan dV/dz (Subbab 17B).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika w_0 = −0,85 dan w_a = 0 (energi gelap sedikit lebih lemah menghambat gravitasi di masa lalu), rasio kerapatan pada z = 1 (a = 0,5) menjadi ρ_DE(1)/ρ_DE(0) = 0,5^{−0,45} ≈ 1,37, lebih besar daripada nilai konstan ΛCDM (1,00). Akibatnya, struktur berhenti tumbuh lebih dini sehingga jumlah gugus kaya pada z = 0,5–1,0 berbeda signifikan. Latihan: evaluasi ρ_DE(1)/ρ_DE(0) untuk model CPL dengan w_0 = −0,75 dan w_a = −0,8.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan teori medan skalar *quintessence* dan kosmologi inflasi dini diserahkan ke buku kosmologi khusus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan BAO (Bab 12), pertumbuhan linear (Bab 10), dan cacah gugus (Subbab 17B) menuju uji akhir ΛCDM.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan variasi w_0–w_a hanya dari satu irisan redshift (z ≈ 0); karena efeknya bekerja kumulatif sepanjang sejarah ekspansi, pengamatan gugus lintas redshift (z = 0 hingga z > 1) bersifat mutlak.</p>
-  <p><strong>Sumber:</strong> Chevallier, M. &amp; Polarski, D. (2001). Accelerating Universes with Scaling Dark Matter. <em>IJMPD</em>, 10, 213–224; Allen, S. W., Evrard, A. E., &amp; Mantz, A. B. (2011). <em>ARAA</em>, 49, 409–470.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Uji Modifikasi Gravitasi dengan Perbandingan Massa Lensa vs Dinamika</h3></summary>
-  <p><strong>Catatan:</strong> Menguji validitas relativitas umum pada skala megaparsek menggunakan rasio potensial metrik slip gravitasi η = Ψ / Φ.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan potensial Newtonian Φ (pengatur gerak partikel lambat/gugus) dari potensial kurvatur Ψ (pengatur lensa foton) serta mendefinisikan uji *gravitational slip* skala gugus.</p>
-  <h4>Poin bahasan</h4>
-  <p>Dalam relativitas umum standar tanpa tekanan anisotropik, Ψ = Φ (η = 1); dalam teori gravitasi termodifikasi f(R) atau Horndeski, gaya kelima (*fifth force*) meningkatkan massa dinamis/virial relatif terhadap massa lensa (hingga faktor ~4/3 pada f(R) tanpa *screening*); efek *chameleon screening* di dalam inti gugus kaya; perbandingan profil M_HE/M_WL dan *escape velocity* *caustic*.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Φ potensial gravitasi waktu–waktu; Ψ potensial kurvatur ruang–ruang; η = Ψ / Φ parameter slip gravitasi; μ(k, a) modifikasi efektif konstanta gravitasi G_eff / G.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan massa dinamis (peka terhadap Φ) terhadap massa lensa lemah (peka terhadap potensial Weyl Φ_W = (Φ + Ψ)/2). Evaluasi rasio: M_dyn / M_lens = 2 Φ / (Φ + Ψ) = 2 / (1 + η).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apabila pada pinggiran gugus (R ≈ 2–5 Mpc, di luar zona *screening*) sebuah model gravitasi alternatif menghasilkan η = 0,75, maka massa dinamis akan tampak M_dyn / M_lens = 2 / 1,75 ≈ 1,14 (+14% lebih besar daripada massa lensa gravitasi). Pengukuran terkini dari gugus dan RSD secara konsisten berada dekat η ≈ 1,00 ± 0,15. Latihan: hitung rasio M_dyn/M_lens jika η = 1,20.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Derivasi tensor lapangan aksi f(R) dan aksi Einstein–Hilbert penuh diserahkan ke Buku 48 dan Buku 53.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan pengukuran massa *caustic* luar (Bab 2E) dan lensa lemah (Bab 5C) dengan laju pertumbuhan f(z) di Bab 10B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan selisih antara M_HE dan M_WL sebagai bukti otomatis modifikasi gravitasi tanpa terlebih dahulu memperhitungkan tekanan non-termal turbulensi ICM (bias b ≈ 0,15–0,20).</p>
-  <p><strong>Sumber:</strong> Teruk, I., et al. (2016). Testing Modified Gravity with Galaxy Clusters. <em>Nature Physics</em>, 12, 650–654; Cataneo, M., et al. (2015). New Constraints on f(R) Gravity from Clusters of Galaxies. <em>Phys. Rev. D</em>, 92, 044009.</p>
+  <h4>Tujuan</h4><p>Menjelaskan profil kerapatan universal void Hamaus–Sutter–Wandelt (HSW 2014) serta mengapa void sangat ideal menguji geometri kosmologi dan energi gelap.</p>
+  <h4>Poin bahasan</h4><p>Void menempati ~75–80% volume alam semesta; radius tipikal 10–50 h⁻¹ Mpc; pusat void δ ≈ −0,8 hingga −0,95; adanya dinding kompensasi (ridge, δ &gt; 0) di sekitar R_v; kegunaan uji Alcock–Paczyński.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kontras kerapatan void δ_v(r) = ρ(r)/ρ̄ − 1; radius efektif void R_v = [3V / (4π)]^(1/3); parameter HSW (δ_c, r_s, α, β).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Profil HSW (2014): δ_v(r) = δ_c · [1 − (r/r_s)^α] / [1 + (r/R_v)^β]. Prosedur: susun profil kerapatan galaksi melingkari pusat void hasil ekstraksi ZOBOV/VIDE, lalu cocokkan ke 4 parameter HSW.</p>
+  <h4>Contoh &amp; latihan</h4><p>Void tipikal berdiameter ~40 Mpc memiliki kerapatan pusat δ_c ≈ −0,85 (hanya ~15% kepadatan rata-rata alam semesta) dengan puncak punggungan kompensasi tipis di r ≈ R_v sebelum meluruh ke δ = 0 pada r &gt; 2 R_v. Latihan: evaluasi rumus HSW pada r = 0 dan r = r_s.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan statistik fungsi jumlah void Sheth–van de Weygaert secara lengkap. Sumber: Hamaus, Sutter, &amp; Wandelt (2014), Phys. Rev. Lett. 112, 251302; Cautun et al. (https://arxiv.org/html/1501.01306v1).</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke algoritma identifikasi struktur Bab 13 dan Dipole Repeller Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kekosongan kosmis benar-benar hampa tanpa galaksi sama sekali; nyatanya tetap dihuni galaksi kerdil redup dan filamen sangat tipis.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Studi Kasus Sintesis: Coma, Bullet Cluster, dan Laniakea–Shapley</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup menyatukan seluruh perangkat fisis, observasional, dan numerik dari Bab 1 sampai Bab 17 melalui lima studi kasus nyata kelas dunia serta agenda observasi dekade mendatang.</p>
-
+<summary><h2>Bab 13: Metode Identifikasi Struktur Skala Besar dan Analisis Kekosongan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas perangkat matematis dan algoritmis untuk mengekstrak node, filamen, dinding, dan void dari peta distribusi galaksi diskrit maupun simulasi kerapatan kontinu.</p>
   <details>
-  <summary><h3>A. Audit Massa Multi-Metode Gugus Coma (Abell 1656)</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan hasil timbangan massa dinamis, hidrostatik sinar-X, efek SZ, dan lensa lemah pada gugus terelaksasi-parsial paling ikonik.</p>
+  <summary><h3>A. Fungsi Korelasi Dua-Titik ξ(r) dan Spektrum Daya P(k)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan ukuran statistik dasar pengelompokan galaksi dan gugus pada skala Mpc hingga ratusan Mpc.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun anggaran massa komparatif Gugus Coma (z = 0,023) dari empat metode independen dan menjelaskan selisih historis Zwicky (1933) terhadap nilai modern.</p>
-  <h4>Poin bahasan</h4>
-  <p>Mengapa Zwicky (1933) memperoleh rasio M/L ≈ 400–500 (pengaruh konstanta Hubble lama H_0 = 558 km s^-1 Mpc^-1 dan pengabaian gas ICM); nilai modern pada R_200 ≈ 2,3 Mpc (M_200 ≈ 1,0–1,4 × 10^15 M_☉, σ_v ≈ 1000 km s^-1, k_B T_X ≈ 8 keV); tanda subgugus NGC 4839 di pinggiran barat daya; deteksi halo radio raksasa Coma.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>M_vir, M_HE, M_SZ, M_WL masing-masing estimasi massa (M_☉) yang diselaraskan ke radius bersama R_200c dan H_0 = 70 km s^-1 Mpc^-1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah audit: (1) koreksi estimasi lama Zwicky dengan faktor skala jarak (H_lama / H_modern) ≈ 558 / 70 ≈ 8,0 (menurunkan M/L secara proporsional dari ~500 ke ~60–70); (2) samakan radius integrasi keempat metode modern ke R_200c; (3) evaluasi selisih terhadap bias hidrostatik dan proyeksi subgugus.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dengan H_0 = 70 km s^-1 Mpc^-1, M_tot ≈ 1,2 × 10^15 M_☉, M_gas ≈ 1,5 × 10^14 M_☉, dan M_★ ≈ 2,0 × 10^13 M_☉; diperoleh rasio materi gelap terhadap baryon ~6,1:1 dan total M/L bintang ~60 M_☉/L_☉ — jauh lebih rendah dari 500 milik Zwicky namun tetap menegaskan dominasi mutlak materi gelap! Latihan: hitung ulang rasio M_tot / M_gas bila M_gas diukur hanya di dalam R_500.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas evolusi internal masing-masing galaksi eliptik NGC 4874 dan NGC 4889.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum dan menyandingkan secara langsung Bab 2 (virial), Bab 3 (sinar-X), Bab 4 (SZ), dan Bab 5 (lensa) pada satu objek nyata.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan angka literatur massa Coma tanpa menyeragamkan nilai H_0 dan definisi radius (R_500 vs R_200 vs radius Abell).</p>
-  <p><strong>Sumber:</strong> Zwicky, F. (1933). <em>Helv. Phys. Acta</em>, 6, 110–127; Bovy, J. (2024). <em>Dynamics and Astrophysics of Galaxies</em>, Ch. 6.1; Kubo, J. M., et al. (2007). <em>ApJ</em>, 671, 1466–1470.</p>
+  <h4>Tujuan</h4><p>Menghitung fungsi korelasi dua-titik ξ(r) dengan estimator Landy–Szalay dan menghubungkannya dengan bias gugus dibanding galaksi lapangan.</p>
+  <h4>Poin bahasan</h4><p>Panjang korelasi galaksi r₀ ≈ 5 h⁻¹ Mpc vs gugus kaya Abell r₀ ≈ 15–25 h⁻¹ Mpc; hubungan hukum pangkat ξ(r) = (r/r₀)⁻ᵞ (γ ≈ 1,8); transformasi Fourier menghubungkan ξ(r) ke spektrum daya P(k).</p>
+  <h4>Definisi &amp; notasi</h4><p>Estimator Landy–Szalay: ξ_LS(r) = (DD − 2DR + RR) / RR; panjang korelasi r₀ tempat ξ(r₀) = 1; faktor bias linear b dengan ξ_cl(r) = b² ξ_m(r).</p>
+  <h4>Rumus &amp; prosedur</h4><p>P(k) = ∫ ξ(r) exp(−i k·r) d³r. Prosedur: bangkitkan katalog acak (R) dengan fungsi seleksi geometri sama persis seperti data (D), hitung pasangan ternormalisasi DD, DR, RR dalam bin r, lalu evaluasi ξ_LS(r).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada r = 10 h⁻¹ Mpc, bila galaksi memiliki ξ_gal ≈ (10/5)⁻¹˙⁸ ≈ 0,29 sementara gugus kaya (r₀ = 20 h⁻¹ Mpc) memiliki ξ_cl ≈ (10/20)⁻¹˙⁸ ≈ 3,48, maka bias relatif gugus terhadap galaksi adalah b_cl/b_gal ≈ √(3,48/0,29) ≈ 3,46. Latihan: hitung rasio bias apabila r₀ gugus = 18 h⁻¹ Mpc dan r₀ galaksi = 5,4 h⁻¹ Mpc (γ = 1,8).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fungsi korelasi tiga-titik maupun bispektrum B(k₁, k₂, k₃) secara mendalam. Sumber: Landy &amp; Szalay (1993), ApJ 412, 64; Peebles (1980), The Large-Scale Structure of the Universe.</p>
+  <h4>Keterkaitan</h4><p>Menjadi fondasi statistik bagi analisis fungsi massa dan bias halo di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Memakai katalog acak RR dengan distribusi redshift berbeda dari sampel data D, yang memicu bias palsu pada skala besar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Sintesis Geometris Materi Gelap pada Bullet Cluster (1E0657-558)</h3></summary>
-  <p><strong>Catatan:</strong> Menyelaraskan peta Chandra X-ray, rekonstruksi lensa lemah Magellan/HST, dan kejut busur Merger.</p>
+  <summary><h3>B. Klasifikasi Multiskala NEXUS dan NEXUS+ (Cautun et al. 2013)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan algoritma berbasis matriks Hessian yang mampu mengenali filamen tipis dan tebal secara serentak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun argumen fisika komprehensif mengapa pemisahan spasial 8σ puncak Σ_gas dan Σ_lens menuntut komponen massa tak bertumbukan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Profil lengkap sistem ganda z = 0,296: gugus utama (M ≈ 1,5×10^15 M_☉) dan subgugus peluru (M ≈ 1,5×10^14 M_☉); kecepatan kejut busur ~4500–4700 km s^-1 (ℳ ≈ 3,0 dari Chandra); pergeseran proyeksi ~720 kpc antara pusat gas panas dan puncak konvergensi lensa κ; evaluasi ulang batas penampang hamburan-diri dan perbandingan terhadap varian teori gravitasi modifikasi (TeVeS/MOND).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>ℳ ≈ 3,0 bilangan Mach kejut busur; d_offset jarak proyeksi antar puncak (kpc); κ konvergensi lensa lemah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi konsistensi laju kejut: substitusi ℳ = 3,0 ke relasi Rankine–Hugoniot (Bab 7D) untuk mengecek lompatan kerapatan ρ_2 / ρ_1 = 4(9)/(9+3) = 3,0 dan suhu T_2 / T_1 = (44)(12)/144 ≈ 3,67.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada suhu pra-kejut k_B T_1 ≈ 9 keV, lompatan ℳ = 3,0 memanaskan plasma pasca-kejut secara ekstrem hingga T_2 ≈ 33 keV (di luar sensitivitas terbaik pita standar Chandra, terverifikasi melalui pengukuran suhu gabungan XMM/NuSTAR/Chandra!). Latihan: bandingkan energi kinetik tumbukan subgugus ~½ M_sub v^2 terhadap energi termal total ICM.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Diskusi model kandidat partikel materi gelap (*self-interacting dark matter*) secara mikroskopis diserahkan ke Buku 38.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi perluasan sintesis dari analisis awal Bab 7E dengan mengintegrasikan metode lensa gravitasi Bab 5C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap puncak lensa lemah sama persis dengan lokasi galaksi terang saja; total massa bintang galaksi di dalam subgugus hanya ~2% dari total massa lensa yang terukur.</p>
-  <p><strong>Sumber:</strong> Clowe, D., et al. (2006). <em>ApJ</em>, 648, L109–L113; Markevitch, M., et al. (2004). <em>ApJ</em>, 606, 819–824.</p>
+  <h4>Tujuan</h4><p>Memahami prinsip kerja filter skala-ruang matriks Hessian logaritmik pada algoritma NEXUS+ untuk memetakan noda, filamen, dan dinding.</p>
+  <h4>Poin bahasan</h4><p>Penghalusan Gaussian bertingkat (Log-Gaussian filter) di beberapa skala R_n; nilai eigen matriks Hessian λ₁ ≤ λ₂ ≤ λ₃; tanda respon morfologis F(λ) untuk noda, filamen, dan dinding; keunggulan bebas ambang tunggal tetap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Matriks Hessian logaritmik H_ij(x, R) = R² ∂² (log₁₀ f_R) / (∂x_i ∂x_j); tanda respon filamen S_f.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur NEXUS+: (1) transformasikan medan kerapatan menjadi f = log₁₀(1+δ); (2) haluskan dengan filter Gaussian berbagai skala R_n; (3) hitung nilai eigen Hessian tiap skala; (4) ambil respon maksimum S = max_n S(R_n); (5) tetapkan ambang optimal berbasis fluks massa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada medan kerapatan simulasi Millennium, NEXUS+ berhasil memisahkan filamen tipis di dalam void (diameter ~0,5 h⁻¹ Mpc) sekaligus filamen utama antargugus (diameter ~2–4 h⁻¹ Mpc) tanpa merusak batas tajam dinding. Latihan: sebutkan syarat tanda nilai eigen (λ₁, λ₂, λ₃) untuk mengidentifikasi puncak kerapatan lokal (noda).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas implementasi kode paralel C++/Python Hessian 3D secara baris per baris. Sumber: Cautun, van de Weygaert, &amp; Jones (2013), MNRAS 429, 1286; Cautun et al. (https://arxiv.org/html/1501.01306v1).</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembanding langsung metode topologi berbasis geometri Voronoi (Subbab C–D).</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan filter Gaussian pada satu skala tunggal R sehingga melewatkan filamen tipis atau memotong ujung filamen lebar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Peta Dinamis Tiga Dimensi: Laniakea, Shapley, dan Dipole Repeller</h3></summary>
-  <p><strong>Catatan:</strong> Mengintegrasikan kecepatan pekuliar, *voids*, dan supergugus untuk menjelaskan lokasi kosmik Bima Sakti.</p>
+  <summary><h3>C. Tessellasi Delaunay/Voronoi (DTFE) dan Rekonstruksi Medan Kerapatan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan cara mengubah distribusi titik galaksi diskrit menjadi medan kerapatan kontinu adaptif tanpa bias ukuran grid.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merekonstruksi diagram vektor aliran lokal yang menggabungkan tarikan *Great Attractor*, Konsentrasi Shapley, dan dorongan *Dipole Repeller*.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sintesis hasil *Cosmicflows-2* (Tully et al. 2014; Hoffman et al. 2017) dan pembaruan *Cosmicflows-4* (2023); mengapa Laniakea (160 Mpc, 10^17 M_☉) bukan batas akhir tarikan; keselarasan garis lurus Dipole Repeller → Kelompok Lokal → Great Attractor → Shapley terhadap dipol CMB (627 km s^-1); batas jangkauan survei jarak bebas-redshift saat ini.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>v_LG vektor kecepatan Kelompok Lokal (627 ± 22 km s^-1); d_DR, d_GA, d_Sh jarak masing-masing fitur kosmik (Mpc).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Susun proyeksi sudut θ terhadap arah puncak dipol CMB (l = 276°, b = 30°) bagi ketiga struktur lokal, lalu uraikan kontribusi komponen paralel v_i cos θ_i untuk menilai keseimbangan tarik–dorong total.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Shapley (l ≈ 312°, b ≈ 31°) dan *Great Attractor*/Norma (l ≈ 325°, b ≈ −7°) masing-masing membentuk sudut relatif sedang terhadap vektor CMB, sementara *Dipole Repeller* terletak hampir tepat 180° berlawanan di belakang sehingga memperkuat komponen vektor sejajar menuju Shapley secara koheren. Latihan: hitung proyeksi komponen v_Sh cos θ apabila kontribusi skalar Shapley sebesar 250 km s^-1 dengan sudut simpang θ = 30°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Peta struktur jaring kosmos di atas 500 Mpc hanya tercakup melalui survei redshift murni tanpa rekonstruksi v_pec langsung.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup benang merah Bab 13, 14, dan 15 menjadi satu peta naratif lingkungan kosmik kita.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira Bima Sakti berada di pusat Laniakea; rumah kita justru menempati tepi pinggiran *basin of attraction* Laniakea.</p>
-  <p><strong>Sumber:</strong> Tully, R. B., et al. (2014). <em>Nature</em>, 513, 71–73; Hoffman, Y., et al. (2017). <em>Nature Astronomy</em>, 1, 0036; Tully, R. B., et al. (2023). <em>ApJ</em>, 944, 94.</p>
+  <h4>Tujuan</h4><p>Menjelaskan keunggulan Delaunay Tessellation Field Estimator (DTFE) dibanding grid tetap Cloud-in-Cell (CIC) dalam merekonstruksi kerapatan jaring kosmos.</p>
+  <h4>Poin bahasan</h4><p>Volume sel Voronoi berbanding terbalik dengan kerapatan lokal; pelestarian fitur anisotropik (filamen tajam, dinding tipis, void luas); tidak memerlukan parameter penghalusan manual.</p>
+  <h4>Definisi &amp; notasi</h4><p>Estimasi kerapatan DTFE pada titik i: ρ̂_i = (D + 1) m_i / V(W_i), dengan D = 3 dimensi dan V(W_i) jumlah volume tetrahedron Delaunay yang berbagi simpul i.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ρ̂_i = 4 m_i / ∑_{k ∈ star(i)} V_k. Prosedur: bangun triangulasi Delaunay 3D dari katalog galaksi/partikel, hitung volume tiap tetrahedron, evaluasi ρ̂_i di simpul, lalu interpolasikan secara linear di dalam tiap sel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di dalam noda gugus padat, ukuran tetrahedron menyusut otomatis hingga skala ~0,1 Mpc sedangkan di dalam void mengembang hingga ~10 Mpc, sehingga DTFE menangkap rentang dinamis kerapatan hingga &gt; 10⁶ dalam satu rekonstruksi. Latihan: mengapa interpolasi CIC beresolusi tetap kurang cocok untuk memetakan tepi void tajam?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pembuktian geometri komputasional algoritma Quickhull/CGAL 3D (ranah Bidang 08 Ilmu Komputer). Sumber: Schaap &amp; van de Weygaert (2000), A&amp;A 363, L29; van de Weygaert &amp; Schaap (2009), LNP 665, 291.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan input medan kerapatan mulus bagi NEXUS+ (Subbab B) dan DisPerSE (Subbab D).</p>
+  <h4>Kesalahan umum</h4><p>Menghitung DTFE pada katalog survei tanpa menaruh partikel batas (buffer) di sekitar tepi geometri survei, menyebabkan volume sel tepi meledak tak terhingga.</p>
   </details>
-
   <details>
-  <summary><h3>D. Komparasi Lintas Survei: eROSITA eRASS1 vs Planck PSZ2</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana perbedaan seleksi panjang gelombang membentuk populasi gugus yang berbeda namun saling melengkapi.</p>
+  <summary><h3>D. Topologi Persisten (DisPerSE) dan Kerangka Filamen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan pendekatan teori Morse dan homologi persisten untuk mengekstrak tulang punggung (skeleton) filamen dari data galaksi ber-noise.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan sebaran massa–redshift (M–z), kelengkapan, dan sumber bias antara katalog sinar-X lunak eRASS1 dan katalog milimeter Planck PSZ2.</p>
-  <h4>Poin bahasan</h4>
-  <p>Perbandingan jumlah gugus (eRASS1: ~12.247 gugus di separuh langit; PSZ2: 1.653 kandidat di seluruh langit); sensitivitas eRASS1 pada gugus bermassa lebih rendah dan kelompok lokal vs ketangguhan PSZ2/SPT pada gugus sangat masif di z > 0,6; irisan silang antar-katalog sebagai alat penguji *cool-core bias* dan kalibrasi bias massa (1 − b).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>N_cross jumlah gugus yang cocok silang dalam radius pemadanan θ_match; f_CC fraksi gugus *cool-core* pada masing-masing sampel.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Lakukan pencocokan silang (*cross-match*) berbasis posisi langit (θ_match ≤ 2′ untuk PSZ2) dan verifikasi kesamaan redshift |z_eRASS1 − z_PSZ2| < 0,03. Bandingkan rasio L_X / Y_SZ untuk mendeteksi gugus yang sedang merger hebat (biasanya Y_SZ lebih terawetkan sementara L_X berfluktuasi).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada z = 0,8, sebuah gugus M_500 = 4 × 10^14 M_☉ masih sangat mungkin terdeteksi oleh survei SZ resolusi tinggi (SPT/ACT) tetapi berada dekat ambang batas fluks sinar-X eRASS1 kecuali berlokasi di zona eksposur kutub ekliptika yang dalam. Sebaliknya, pada z = 0,1, eRASS1 jauh melampaui Planck dalam mendeteksi kelompok bermassa 10^13,5 M_☉. Latihan: rancang kriteria pemilihan sub-sampel emas untuk membandingkan fraksi CC di kedua katalog.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas data eRASS2–eRASS4 penuh yang belum seluruhnya tersedia secara publik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum Bab 3, 4, 9, dan 17B dalam satu studi komparatif langsung dua survei utama abad ini.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan suatu gugus tidak nyata hanya karena muncul di eRASS1 tetapi tidak ada di PSZ2; perbedaan ambang massa dan resolusi sudut (berkas 10′ Planck) sepenuhnya menjelaskan ketiadaan tersebut.</p>
-  <p><strong>Sumber:</strong> Bulbul, E., et al. (2024). eRASS1 Cluster Catalog. <em>A&amp;A</em>; Planck Collaboration (2016). PSZ2 Catalog. <em>A&amp;A</em>, 594, A27; Ghirardini, V., et al. (2024). eRASS1 Cosmology.</p>
+  <h4>Tujuan</h4><p>Memahami cara algoritma DisPerSE mengekstrak kurva filamen dari titik pelana (saddle) menuju puncak kerapatan lokal serta menyaring noise Poisson memakai rasio persistensi.</p>
+  <h4>Poin bahasan</h4><p>Pasangan titik kritis Morse (maksimum–saddle); penyederhanaan topologi dengan membuang pasangan ber-persistensi rendah (&lt; nσ); ketahanan terhadap pengambilan sampel jarang (sparse sampling) galaksi survei.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persistensi pasangan titik kritis P = ρ_max / ρ_saddle; ambang signifikansi persistensi S (mis. 3σ–5σ); jaringan kerangka filamen 1D.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur DisPerSE: (1) rekonstruksi kerapatan memakai DTFE; (2) bangun kompleks Morse–Smale; (3) hitung persistensi tiap pasangan titik kritis; (4) pangkas pasangan di bawah ambang nσ; (5) simpan garis integral dari saddle ke maksimum sebagai filamen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada survei SDSS atau VIPERS, penggunaan ambang persistensi 3σ menyaring sebagian besar fluktuasi Poisson acak sambil mempertahankan jembatan filamen sejati yang menghubungkan gugus kaya. Latihan: evaluasi efek peningkatan ambang persistensi dari 2σ menjadi 6σ terhadap jumlah filamen pendek yang terdeteksi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan formal grup homologi aljabar (ranah Bidang 01 Matematika). Sumber: Sousbie (2011), MNRAS 414, 350; Malavasi et al. (2017), MNRAS 465, 3817.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke pengkajian jembatan gas filamen Bab 12 dan survei galaksi SDSS/DESI Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan panjang total filamen dari dua katalog tanpa menyamakan ambang persistensi dan kerapatan pelacak galaksi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Agenda Dekade Mendatang: Euclid, Vera Rubin LSST, dan CMB-S4</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan lompatan data dan tantangan sistematis baru dalam fisika gugus serta jaring kosmos dekade 2025–2035.</p>
+  <summary><h3>E. Algoritma Pencari Void (ZOBOV / VIDE) dan Efek Seleksi Redshift</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan prinsip watershed transform berbasis sel Voronoi untuk mendefinisikan batas void tanpa mengasumsikan bentuk bola.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memproyeksikan peningkatan ukuran sampel gugus, presisi kalibrasi lensa lemah, serta batas massa neutrino Σm_ν dari survei generasi mendatang.</p>
-  <h4>Poin bahasan</h4>
-  <p>Prediksi ratusan ribu gugus dari Euclid (lensa lemah antariksa beresolusi tinggi) dan Vera Rubin Observatory LSST (optik dalam berulang); ratusan ribu deteksi SZ hingga z ≈ 2 dari Simons Observatory dan CMB-S4; spektroskopi sinar-X beresolusi tinggi (XRISM) untuk mengukur langsung kecepatan turbulensi ICM dan memangkas ketidakpastian bias massa hidrostatik b; kebutuhan kode simulasi hidrodinamika gigaparsec yang makin presisi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>σ(S_8), σ(Σm_ν) proyeksi presisi parameter kosmologis; Δv_turb dispersi kecepatan turbulensi gas yang diukur dari pelebaran garis Fe-Kα.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan analisis *Fisher forecast* konseptual untuk menilai bagaimana penyempitan galat kalibrasi massa σ_b dari ~5% (saat ini) ke <1% (Euclid/LSST) meningkatkan *Figure of Merit* (FoM) energi gelap dan sensitivitas Σm_ν hingga mendekati lantai hierarki normal 0,06 eV.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apabila resolusi spektral mikrokalorimeter XRISM (ΔE ≈ 5 eV pada 6 keV) berhasil mengukur pelebaran turbulensi garis Fe-Kα di Gugus Perseus dengan v_turb ≈ 160–200 km s^-1, maka fraksi tekanan non-termal P_nt / P_th = (γ/3) (v_turb / c_s)^2 dapat ditentukan secara langsung tanpa menebak dari simulasi! Latihan: hitung rasio tekanan non-termal untuk v_turb = 200 km s^-1 dan c_s = 1000 km s^-1 (γ = 5/3).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Angka proyeksi *forecast* bergantung pada asumsi konfigurasi survei akhir yang masih dapat berubah.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup buku 30 dengan menautkan seluruh teori, metode pengukuran, simulasi, dan ketegangan kontemporer ke arah riset masa depan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira masalah kosmologi gugus akan tuntas otomatis hanya dengan mengumpulkan 100.000 gugus; ketidakpastian sistematis fisika baryon dan proyeksi LSS akan langsung menjadi penghambat utama.</p>
-  <p><strong>Sumber:</strong> XRISM Collaboration (2024). Early Science Observations of Perseus; Euclid Collaboration (2024). Euclid Overview; CMB-S4 Collaboration (2019). Science Case.</p>
+  <h4>Tujuan</h4><p>Menjelaskan langkah kerja algoritma watershed ZOBOV/VIDE dalam memetakan void dan mengenali bias akibat mask survei serta distorsi ruang redshift.</p>
+  <h4>Poin bahasan</h4><p>Mencari minimum lokal kepadatan sel Voronoi; menumbuhkan cekungan void sampai batas punggungan (ridge) terendah; penggabungan hierarkis menjadi pohon void; perlunya koreksi batas geometri survei.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio kerapatan void r = ρ_min / ρ_link; probabilitas false-positive dari katalog Poisson; bentuk void tak-bola.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Radius efektif void: R_eff = [3/(4π) ∑_{i ∈ void} V(W_i)]^(1/3). Prosedur: hitung sel Voronoi tiap galaksi, lakukan transformasi watershed naik menuju tepi, lalu terapkan kriteria pemangkasan batas survei (VIDE).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila suatu void yang tersusun dari gabungan sel Voronoi memiliki total volume ∑ V_i = 1,13 × 10⁵ h⁻³ Mpc³, maka radius efektifnya R_eff = [3(1,13×10⁵)/(4π)]^(1/3) ≈ 30 h⁻¹ Mpc. Latihan: jelaskan mengapa void yang terdeteksi dari katalog galaksi terang (jarang) cenderung lebih besar dibanding dari galaksi redup (rapat).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan analitik elipsoidal void secara rinci. Sumber: Neyrinck (2008), MNRAS 386, 2101 (ZOBOV); Sutter et al. (2015), Astron. Comput. 9, 1 (VIDE).</p>
+  <h4>Keterkaitan</h4><p>Menopang pengukuran profil HSW di Bab 12 dan peta void lokal di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Membuang informasi orientasi void dengan mengasumsikan seluruh void hasil watershed berbentuk bola murni.</p>
+  </details>
+  <details>
+  <summary><h3>F. Perbandingan Lintas Metode Identifikasi Jaring Kosmos</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memetakan konsistensi dan perbedaan antar-algoritma (Hessian, topologi, MST, dan kinematik V-web) dalam menandai lingkungan galaksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memilih metode identifikasi jaring kosmos yang paling tepat sesuai ketersediaan data (katalog galaksi sparse vs medan kerapatan/kecepatan kontinu).</p>
+  <h4>Poin bahasan</h4><p>NEXUS+ berbasis kerapatan (T-web) vs V-web berbasis tensor geser kecepatan v_i; Minimum Spanning Tree (MST) untuk survei tipis; tingkat kesepakatan antar-metode paling tinggi di noda dan inti void, serta paling beragam di dinding tipis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tensor geser kecepatan Σ_ij = −[1/(2H₀)] (∂v_i/∂x_j + ∂v_j/∂x_i); klasifikasi V-web vs T-web.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur benchmarking (Libeskind et al. 2018): terapkan seluruh metode pada kotak simulasi yang sama, lalu hitung matriks kebingungan (confusion matrix) fraksi volume dan fraksi massa tiap kelas lingkungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada proyek perbandingan Libeskind et al. (2018), seluruh 12 algoritma setuju bahwa noda gugus mengisi &lt; 1% volume namun memegang sebagian besar halo bermassa &gt; 10¹⁴ M☉, sementara fraksi volume dinding bervariasi cukup lebar antar-metode (~10–30%). Latihan: tentukan metode terbaik untuk mengekstrak filamen dari survei spektroskopi dengan kerapatan galaksi rendah.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas algoritma pembelajaran mesin graf (GNN) yang masih berkembang cepat untuk klasifikasi jaring kosmos. Sumber: Libeskind et al. (2018), MNRAS 473, 1195; Cautun et al. (https://arxiv.org/html/1501.01306v1).</p>
+  <h4>Keterkaitan</h4><p>Menutup bahasan metodologi Bab 13 sebelum diterapkan pada struktur nyata di Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan angka fraksi massa filamen lintas makalah yang memakai definisi algoritma berbeda (mis. MST vs NEXUS+).</p>
   </details>
 </details>
 
-<h2>Daftar Pustaka Pilihan</h2>
-<ol>
-  <li>Abell, G. O. (1958). The Distribution of Rich Clusters of Galaxies. <em>The Astrophysical Journal Supplement Series</em>, 3, 211–288.</li>
-  <li>Alam, S., et al. (2021). Completed SDSS-IV Extended Baryon Oscillation Spectroscopic Survey: Cosmological Implications. <em>Physical Review D</em>, 103, 083533.</li>
-  <li>Alcock, C. &amp; Paczynski, B. (1979). An Evolution Free Test for Non-Zero Cosmological Constant. <em>Nature</em>, 281, 358–359.</li>
-  <li>Allen, S. W., Evrard, A. E., &amp; Mantz, A. B. (2011). Cosmological Parameters from Observations of Galaxy Clusters. <em>Annual Review of Astronomy and Astrophysics</em>, 49, 409–470.</li>
-  <li>Arnaud, M., et al. (2010). The Universal Galaxy Cluster Pressure Profile from a Representative Sample of Nearby Systems. <em>Astronomy &amp; Astrophysics</em>, 517, A92.</li>
-  <li>Artis, E., et al. (2025). The SRG/eROSITA All-Sky Survey: Cosmology from the X-ray Angular Power Spectrum (arXiv:2410.22397).</li>
-  <li>Bartelmann, M. &amp; Schneider, P. (2001). Weak Gravitational Lensing. <em>Physics Reports</em>, 340, 291–472.</li>
-  <li>Bautz, L. P. &amp; Morgan, W. W. (1970). On the Classification of the Forms of Clusters of Galaxies. <em>ApJ</em>, 162, L149–L153.</li>
-  <li>Binney, J. &amp; Tremaine, S. (2008). <em>Galactic Dynamics</em> (2nd ed.). Princeton University Press.</li>
-  <li>Böhringer, H. &amp; Werner, N. (2010). X-Ray Spectroscopy of Galaxy Clusters: Studying Astrophysical Processes in the Largest Celestial Laboratories. <em>A&amp;ARv</em>, 18, 127–196.</li>
-  <li>Bond, J. R., Kofman, L., &amp; Pogosyan, D. (1996). How Filaments Are Woven Into the Cosmic Web. <em>Nature</em>, 380, 603–606.</li>
-  <li>Bovy, J. (2024). <em>Dynamics and Astrophysics of Galaxies</em>, Chapter 6.1: Dark Matter in the Coma Cluster (galaxiesbook.org).</li>
-  <li>Bryan, G. L. &amp; Norman, M. L. (1998). Statistical Properties of X-Ray Clusters: Analytic and Numerical Comparisons. <em>ApJ</em>, 495, 80–99.</li>
-  <li>Bulbul, E., et al. (2024). The SRG/eROSITA All-Sky Survey: The First Catalog of Galaxy Clusters and Groups in the Western Galactic Hemisphere. <em>Astronomy &amp; Astrophysics</em>.</li>
-  <li>Carlstrom, J. E., Holder, G. P., &amp; Reese, E. D. (2002). Cosmology with the Sunyaev-Zel'dovich Effect. <em>ARAA</em>, 40, 643–680.</li>
-  <li>Cavaliere, A. &amp; Fusco-Femiano, R. (1976). X-Rays from Hot Plasma in Clusters of Galaxies. <em>A&amp;A</em>, 49, 137–144.</li>
-  <li>Cautun, M., et al. (2014). Evolution of the Cosmic Web. <em>MNRAS</em>, 441, 2923–2949.</li>
-  <li>Clowe, D., et al. (2006). A Direct Empirical Proof of the Existence of Dark Matter. <em>ApJ</em>, 648, L109–L113 (astro-ph/0608407).</li>
-  <li>DESI Collaboration (2024). DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations.</li>
-  <li>Diaferio, A. &amp; Geller, M. J. (1997). Infall Regions of Galaxy Clusters. <em>ApJ</em>, 481, 633–643.</li>
-  <li>Dressler, A. (1980). Galaxy Morphology in Rich Clusters: Implications for the Formation and Evolution of Galaxies. <em>ApJ</em>, 236, 351–365.</li>
-  <li>Eisenstein, D. J. &amp; Hu, W. (1998). Baryonic Features in the Matter Transfer Function. <em>ApJ</em>, 496, 605–614.</li>
-  <li>Eisenstein, D. J., et al. (2005). Detection of the Baryon Acoustic Peak in the Large-Scale Correlation Function of SDSS Luminous Red Galaxies. <em>ApJ</em>, 633, 560–574.</li>
-  <li>Fabian, A. C. (1994). Cooling Flows in Clusters of Galaxies. <em>ARAA</em>, 32, 277–318.</li>
-  <li>Ghirardini, V., Bulbul, E., Artis, E., et al. (2024). The SRG/eROSITA All-Sky Survey: Cosmology Constraints from Cluster Abundances in the Western Galactic Hemisphere. <em>A&amp;A</em>.</li>
-  <li>Gunn, J. E. &amp; Gott, J. R. (1972). On the Infall of Matter into Clusters of Galaxies and Some Effects on Their Evolution. <em>ApJ</em>, 176, 1–19.</li>
-  <li>Hoffman, Y., Pomarède, D., Tully, R. B., &amp; Courtois, H. M. (2017). The Dipole Repeller. <em>Nature Astronomy</em>, 1, 0036 (arXiv:1702.02483).</li>
-  <li>Kaiser, N. (1987). Clustering in Real Space and in Redshift Space. <em>MNRAS</em>, 227, 1–21.</li>
-  <li>Kaiser, N. &amp; Squires, G. (1993). Mapping the Dark Matter with Weak Gravitational Lensing. <em>ApJ</em>, 404, 441–450.</li>
-  <li>Kneib, J.-P. &amp; Natarajan, P. (2011). Cluster Lenses. <em>A&amp;ARv</em>, 19, 47.</li>
-  <li>Kravtsov, A. V. &amp; Borgani, S. (2012). Formation of Galaxy Clusters. <em>ARAA</em>, 50, 353–409.</li>
-  <li>Markevitch, M. &amp; Vikhlinin, A. (2007). Shocks and Cold Fronts in Galaxy Clusters. <em>Physics Reports</em>, 443, 1–53.</li>
-  <li>McNamara, B. R. &amp; Nulsen, P. E. J. (2007). Heating Hot Atmospheres with Active Galactic Nuclei. <em>ARAA</em>, 45, 117–175.</li>
-  <li>Mo, H., van den Bosch, F., &amp; White, S. (2010). <em>Galaxy Formation and Evolution</em>. Cambridge University Press.</li>
-  <li>Navarro, J. F., Frenk, C. S., &amp; White, S. D. M. (1997). A Universal Density Profile from Hierarchical Clustering. <em>ApJ</em>, 490, 493–508.</li>
-  <li>Peebles, P. J. E. (1980). <em>The Large-Scale Structure of the Universe</em>. Princeton University Press.</li>
-  <li>Planck Collaboration (2016). Planck 2015 Results. XXVII. The Second Planck Catalogue of Sunyaev-Zeldovich Sources. <em>A&amp;A</em>, 594, A27.</li>
-  <li>Planck Collaboration (2020). Planck 2018 Results. VI. Cosmological Parameters. <em>A&amp;A</em>, 641, A6.</li>
-  <li>Press, W. H. &amp; Schechter, P. (1974). Formation of Galaxies and Clusters of Galaxies by Self-Similar Gravitational Condensation. <em>ApJ</em>, 187, 425–438.</li>
-  <li>Rykoff, E. S., et al. (2014). redMaPPer. I. Algorithm and SDSS DR8 Catalog. <em>ApJ</em>, 785, 104.</li>
-  <li>Sarazin, C. L. (1988). <em>X-Ray Emission from Clusters of Galaxies</em>. Cambridge University Press.</li>
-  <li>Sheth, R. K. &amp; Tormen, G. (1999). Large-Scale Bias and the Peak Background Split. <em>MNRAS</em>, 308, 119–126.</li>
-  <li>Springel, V. (2005). The Cosmological Simulation Code GADGET-2. <em>MNRAS</em>, 364, 1105–1134.</li>
-  <li>Springel, V., et al. (2005). Simulations of the Formation, Evolution and Clustering of Galaxies and Quasars. <em>Nature</em>, 435, 629–636.</li>
-  <li>Sunyaev, R. A. &amp; Zel'dovich, Ya. B. (1972). The Observations of Relic Radiation as a Test of the Nature of X-Ray Radiation from the Clusters of Galaxies. <em>Comments Astrophys. Space Phys.</em>, 4, 173–178.</li>
-  <li>Tinker, J., et al. (2008). Toward a Halo Mass Function for Precision Cosmology: The Limits of Universality. <em>ApJ</em>, 688, 709–728.</li>
-  <li>Tully, R. B., Courtois, H., Hoffman, Y., &amp; Pomarède, D. (2014). The Laniakea Supercluster of Galaxies. <em>Nature</em>, 513, 71–73.</li>
-  <li>Tully, R. B., et al. (2023). Cosmicflows-4. <em>ApJ</em>, 944, 94.</li>
-  <li>Vikhlinin, A., et al. (2006). Chandra Sample of Nearby Relaxed Galaxy Clusters: Mass, Gas Fraction, and Mass-Temperature Relation. <em>ApJ</em>, 640, 691–709.</li>
-  <li>Zel'dovich, Ya. B. (1970). Gravitational Instability: An Approximate Theory for Large Density Perturbations. <em>A&amp;A</em>, 5, 84–89.</li>
-  <li>Zwicky, F. (1933). Die Rotverschiebung von extragalaktischen Nebeln. <em>Helvetica Physica Acta</em>, 6, 110–127.</li>
-</ol>
+<details>
+<summary><h2>Bab 14: Superkluster, Dinding Galaksi, dan Konsentrasi Shapley</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas himpunan gugus terbesar di alam semesta dekat, menekankan perbedaan antara struktur yang akan runtuh versus yang sekadar tampak menyatu sesaat, dengan Konsentrasi Shapley sebagai studi kasus utama.</p>
+  <details>
+  <summary><h3>A. Definisi Superkluster: Kontras Kerapatan vs Batas Ikatan Gravitasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan kriteria perkolasi/overdensitas superkluster dari definisi ikatan gravitasi sejati di alam semesta yang dipercepat energi gelap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan kriteria turn-around dan ikatan gravitasi ΛCDM (δ_NL ≈ 7,8 pada z = 0) untuk menguji apakah suatu superkluster akan tetap menyatu atau terurai.</p>
+  <h4>Poin bahasan</h4><p>Di alam semesta ΛCDM, ekspansi dipercepat membekukan pertumbuhan struktur skala &gt; 10–15 Mpc; sebagian besar superkluster (seperti Laniakea) tidak terikat gravitasi secara keseluruhan; hanya inti terpadat yang akan runtuh membentuk satu gugus raksasa di masa depan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Radius turnaround R_ta tempat kecepatan radial total v_r = H₀r + v_pec = 0; massa turnaround kritis pada z = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kriteria ikatan gravitasi masa depan ΛCDM (Dünner et al. 2006): M(&lt;R) / M_bg(&lt;R) ≳ 7,86 (atau overdensitas rata-rata δ̄ ≥ 6,86 pada z = 0). Prosedur: ukur total massa dalam radius proyeksi superkluster dan bandingkan dengan ambang turnaround.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah inti superkluster berjari-jari 10 Mpc pada z = 0 (Ω_m = 0,315, h = 0,674) memiliki massa latar M_bg ≈ 1,66 × 10¹⁴ M☉, sehingga harus memiliki massa total ≳ 1,3 × 10¹⁵ M☉ agar terikat gravitasi melewati ekspansi ΛCDM. Latihan: evaluasi apakah gugus berpasangan terpisah 20 Mpc bermassa masing-masing 5 × 10¹⁴ M☉ akan pernah bergabung.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan Friedmann dengan konstanta kosmologis Λ (milik Buku 33 dan Buku 48). Sumber: Dünner et al. (2006), MNRAS 366, 803; Chon, Böhringer, &amp; Zaroubi (2015), A&amp;A 575, L14.</p>
+  <h4>Keterkaitan</h4><p>Menetapkan kriteria fisis untuk mengevaluasi Konsentrasi Shapley (Subbab B) dan Laniakea (Bab 15).</p>
+  <h4>Kesalahan umum</h4><p>Menyebut semua superkluster dalam katalog optik sebagai objek 'terikat gravitasi' layaknya gugus galaksi tunggal.</p>
+  </details>
+  <details>
+  <summary><h3>B. Konsentrasi Shapley (Shapley Supercluster): Penemuan dan Anatomi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedah superkluster paling masif dan terkaya di alam semesta lokal (z ≈ 0,046, d ≈ 200 Mpc).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menguraikan sejarah penemuan, struktur gugus inti (Abell 3558, A3562, A3556), dan skala massa Konsentrasi Shapley.</p>
+  <h4>Poin bahasan</h4><p>Catatan awal Harlow Shapley (1930); penemuan ulang oleh Scaramella et al. (1989, 'Alpha region') dan Raychaudhury (1989); berisi ~25–28 gugus kaya Abell; menampung 6 dari 46 gugus sinar-X terterang langit (|b| &gt; 20°) hanya dalam 1,4% luas langit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kompleks inti A3558 (terkaya di Shapley); rantai barat A3528–A3530–A3532; 'Front Eastern Wall' A3571–A3572–A3575.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhitungan kontras kerapatan lokal: δ_SSC = (N_cl,obs / Ω_SSC) / n̄_cl − 1. Prosedur pemetaan: kombinasikan survei optik/redshift (Shapley Optical Survey) dengan peta sinar-X ROSAT/XMM-Newton untuk melacak inti merger aktif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Inti padat Konsentrasi Shapley (radius ~12,4 Mpc di sekitar A3558) memiliki massa ~1,3 × 10¹⁶ M☉, menjadikannya inti superkluster kolaps terbesar yang diketahui di alam semesta lokal (z &lt; 0,1). Latihan: hitung massa rata-rata per gugus bila total 28 gugus menyumbang ~1,5 × 10¹⁶ M☉.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas klaim 'sungai besar' tak-terverifikasi di luar tarikan gravitasi ΛCDM standar. Sumber: Scaramella et al. (1989), Nature 338, 562; Raychaudhury (1989), Nature 342, 251; laporan ESO Messenger No. 71 (https://www.eso.org/sci/publications/messenger/archive/no.71-mar93/messenger-no71-34-37.pdf).</p>
+  <h4>Keterkaitan</h4><p>Menjadi penggerak gravitasi jauh yang diuji terhadap Great Attractor di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan posisi Konsentrasi Shapley (~200 Mpc) dengan posisi inti Great Attractor (~65–80 Mpc), padahal keduanya terpisah sepanjang garis pandang yang sama.</p>
+  </details>
+  <details>
+  <summary><h3>C. Dampak Gravitasi Shapley pada Dipol CMB dan Kecepatan Grup Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menghitung sumbangan percepatan gravitasi dari konsentrasi massa Shapley pada kecepatan peculiar Grup Lokal (~627 km s⁻¹ terhadap CMB).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menaksir fraksi kecepatan peculiar Grup Lokal yang dapat dijelaskan oleh Konsentrasi Shapley menggunakan teori perturbasi gravitasi linear.</p>
+  <h4>Poin bahasan</h4><p>Arah Shapley (l ≈ 312°, b ≈ 31°) hampir sejajar dengan arah dipol CMB (l ≈ 276°, b ≈ 30°); estimasi kontribusi Shapley sekitar 15–30% dari kecepatan total Grup Lokal (Scaramella et al. 1989/1991); peran gabungan dengan Great Attractor dan Dipole Repeller.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan peculiar Grup Lokal terhadap CMB: v_LG ≈ 627 ± 22 km s⁻¹; faktor pertumbuhan f(Ω_m) ≈ Ω_m^0,55.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aproksimasi linear percepatan oleh konsentrasi massa berlebih ΔM pada jarak d: v_pec ≈ (2/3) [f(Ω_m) / (H₀ Ω_m)] · (G ΔM / d²). Prosedur: bandingkan arah vektor g_SSC terhadap vektor dipol CMB dan vektor percepatan lokal (Virgo + Norma).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk kelebihan massa ΔM ≈ 1,3 × 10¹⁶ M☉ di pusat Shapley pada jarak d ≈ 200 Mpc, percepatan tarikannya ~1/9 lebih kecil per satuan massa dibanding struktur di d ≈ 67 Mpc, namun massanya yang raksasa tetap menyumbang puluhan hingga &gt;100 km s⁻¹ (~15–25% dari 627 km s⁻¹). Latihan: hitung perbandingan gaya gravitasi ΔM/d² antara Shapley (1,3×10¹⁶ M☉, 200 Mpc) dan Norma/Great Attractor (10¹⁵ M☉, 70 Mpc).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan detail koefisien multipol CMB (dipol Doppler kinetik dijelaskan secara singkat sebagai rujukan). Sumber: Scaramella et al. (1989), Nature 338, 562; ESO Messenger No. 71 (https://www.eso.org/sci/publications/messenger/archive/no.71-mar93/messenger-no71-34-37.pdf).</p>
+  <h4>Keterkaitan</h4><p>Menyambung langsung ke dekomposisi aliran lokal di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan satu superkluster tunggal bertanggung jawab atas 100% kecepatan dipol CMB Grup Lokal tanpa memperhitungkan tarikan lokal (Virgo/Norma) maupun tolakan void (Dipole Repeller).</p>
+  </details>
+  <details>
+  <summary><h3>D. Superkluster Terkenal Lainnya (Coma, Perseus–Pisces, Horologium–Reticulum)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan anatomi dan lingkungan beberapa superkluster referensi utama di langit utara dan selatan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan massa, jarak, jumlah gugus kaya, serta keberadaan jembatan filamen pada superkluster Coma, Perseus–Pisces, dan Horologium–Reticulum.</p>
+  <h4>Poin bahasan</h4><p>Coma Supercluster (A1656 + A1367 dalam CfA2 Great Wall, d ~ 100 Mpc); Perseus–Pisces (d ~ 70 Mpc, rantai filamen tajam); Horologium–Reticulum (d ~ 300 Mpc, sangat kaya namun lebih jauh dari Shapley).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rantai filamen antargugus; panjang sumbu utama; jumlah gugus Abell anggota (N_Abell).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan: sajikan matriks atribut homogen (z, jarak comoving, N_Abell, perkiraan massa total, dan apakah memiliki struktur inti terikat gravitasi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Coma Supercluster hanya berisi dua gugus kaya utama (A1656 dan A1367) yang terhubung oleh jembatan galaksi sepanjang ~30 Mpc, jauh lebih ringkas dibanding Shapley (~28 gugus) maupun Horologium–Reticulum (~35 gugus). Latihan: jelaskan mengapa efek Zona Penghindaran Bima Sakti (Zone of Avoidance) membatasi pemetaan penuh Perseus–Pisces.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menginventarisasi seluruh ratusan entri katalog superkluster Einasto/Liivamägi. Sumber: Einasto et al. (2001), AJ 122, 2222; Fleenor et al. (2005), AJ 130, 957.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi konteks geografis struktur skala besar di luar Laniakea (Bab 15).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan katalog superkluster dari ambang kerapatan perkolasi berbeda secara langsung tanpa normalisasi volume.</p>
+  </details>
+  <details>
+  <summary><h3>E. Batas Homogenitas Skala Besar dan Prinsip Kosmologis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini meninjau apakah keberadaan superkluster ratusan Mpc bertentangan dengan asumsi homogenitas alam semesta.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan skala homogenitas kosmis (~70–100 h⁻¹ Mpc) menggunakan statistik fraktal D₂(r) dan menjelaskan mengapa dinding besar jarang tetap konsisten dengan ΛCDM.</p>
+  <h4>Poin bahasan</h4><p>Dimensi korelasi fraktal D₂(r) mendekati nilai homogen 3 pada skala r ≳ 70–100 h⁻¹ Mpc (survei SDSS/BOSS); fluktuasi kerapatan rata-rata dalam bola berdiameter &gt; 300 Mpc sangat kecil (&lt; beberapa persen).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dimensi korelasi D₂(r) = d log N(&lt;r) / d log r; skala homogenitas R_H tempat |D₂(r) − 3| &lt; 0,01.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Varians massa dalam bola radius R: σ²(R) = (1 / (2π²)) ∫ k² P(k) |W(kR)|² dk. Prosedur: ukur jumlah galaksi N(&lt;r) dalam bola acak berpusat pada galaksi survei, lalu cek konvergensi D₂(r) → 3.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada skala r = 10 h⁻¹ Mpc, D₂ ≈ 1,8–2,0 (pengelompokan kuat seperti jaringan filamen), sedangkan pada r = 80–100 h⁻¹ Mpc, D₂ konvergen mendekati 2,98–3,00, memvalidasi homogenitas statistik model ΛCDM. Latihan: uraikan mengapa struktur besar jarang seperti Sloan Great Wall masih dapat terbentuk dalam simulasi Gaussian standar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas model kosmologi tak-homogen Lemaître–Tolman–Bondi (milik Buku 33). Sumber: Scrimgeour et al. (2012), MNRAS 425, 116; Hogg et al. (2005), ApJ 624, 54.</p>
+  <h4>Keterkaitan</h4><p>Menyambung langsung ke parameter kosmologi global di Bab 17–18.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan prinsip kosmologis gugur hanya karena terdapat satu filamen panjang ratusan Mpc tanpa mengukur rata-rata statistik volume besar.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Anisotropi Lokal, Aliran Peculiar, Great Attractor, dan Cekungan Laniakea</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah peta gerak tiga dimensi galaksi di sekitar Bima Sakti—pengantar konsep Great Attractor, batas aliran cekungan Laniakea (Tully et al. 2014), serta peran Dipole Repeller.</p>
+  <details>
+  <summary><h3>A. Pengukuran Kecepatan Peculiar Galaksi dan Indikator Jarak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana astronom memisahkan gerak ekspansi Hubble dari gerak peculiar lokal pada jarak &lt; 200 Mpc.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung kecepatan peculiar v_pec dari redshift terukur dan jarak bebas-redshift (Tully–Fisher, Fundamental Plane, TRGB) beserta pertumbuhan galatnya terhadap jarak.</p>
+  <h4>Poin bahasan</h4><p>Hubungan v_pec = cz_obs − H₀d; ketergantungan galat absolut σ_v = H₀ σ_d (~15–20% jarak); katalog kompilasi Cosmicflows-2/3/4.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan resesi v_obs = c z (aproksimasi jarak kecil); jarak berbasis indikator d (Mpc); galat fraksional jarak ε_d = σ_d / d.</p>
+  <h4>Rumus &amp; prosedur</h4><p>v_pec ≈ c z_obs − H₀ d (untuk z ≪ 1); ketidakpastian σ(v_pec) ≈ H₀ d · ε_d. Prosedur: pilih indikator jarak sesuai morfologi (Tully–Fisher untuk spiral, Fundamental Plane untuk eliptis), kalibrasi nol dengan Cepheid/TRGB, lalu kurangkan H₀d.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada galaksi spiral berjarak d = 100 Mpc dengan galat jarak Tully–Fisher 20% (σ_d = 20 Mpc) dan H₀ = 70 km s⁻¹ Mpc⁻¹, ketidakpastian kecepatan peculiarnya mencapai σ(v_pec) = 70 × 20 = 1400 km s⁻¹ — lebih besar dari v_pec itu sendiri (~300–600 km s⁻¹). Latihan: hitung σ(v_pec) untuk galaksi dekat pada d = 10 Mpc dengan galat TRGB 5%.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kalibrasi bintang Cepheid dan kurva cahaya SN Ia secara teknis (milik Buku 33). Sumber: Tully et al. (2014), Nature 513, 71 (https://arxiv.org/abs/1409.0880); Courtois et al. (2013), AJ 146, 69.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan data input bagi pemetaan aliran Great Attractor dan Laniakea (Subbab B–C).</p>
+  <h4>Kesalahan umum</h4><p>Menghitung aliran peculiar jarak &gt; 150 Mpc dari satu galaksi tunggal tanpa memperhitungkan bias Malmquist tak-homogen dan galat besar σ_v.</p>
+  </details>
+  <details>
+  <summary><h3>B. Anisotropi Lokal dan Pengantar Great Attractor</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan sejarah penemuan anomali aliran massal menuju wilayah Norma–Centaurus di dekat bidang Bima Sakti.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan bukti observasional aliran koheren galaksi eliptis (tim 'Seven Samurai') yang mendorong pengenalan konsep Great Attractor di sekitar gugus Norma (A3627).</p>
+  <h4>Poin bahasan</h4><p>Posisi perkiraan di konstelasi Norma/Triangulum Australe (~65–80 Mpc, l ≈ 325°, b ≈ −7°); kesulitan observasi akibat serapan debu Zona Penghindaran (Zone of Avoidance); pergeseran pemahaman dari 'satu bola massa raksasa' menjadi wilayah konvergensi luas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Zona Penghindaran (ZoA) di sekitar lintang Galaktik |b| &lt; 10°; kecepatan aliran masuk (infall velocity) v_in.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur deteksi (Lynden-Bell et al. 1988): gunakan relasi D_n–σ pada ~400 galaksi eliptis, petakan residu v_pec di seluruh langit, lalu fit model aliran simetri-bola untuk mencari puncak konvergensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengamatan optik dan sinar-X selanjutnya menemukan gugus sangat kaya Abell 3627 (Norma Cluster) bermassa ~10¹⁵ M☉ tersembunyi di balik debu Galaksi pada jarak ~68 Mpc — tepat di pusat perkiraan Great Attractor. Latihan: uraikan mengapa survei radio HI 21 cm dan sinar-X sangat krusial untuk mempelajari ZoA dibanding survei optik.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan rinci sejarah perdebatan kosmologi aliran gelap (dark flow) berada di luar cakupan pengantar ini. Sumber: Lynden-Bell et al. (1988), ApJ 326, 19; Kraan-Korteweg et al. (1996), Nature 379, 519; Tully et al. (2014) (https://www.researchgate.net/publication/265337589_The_Laniakea_supercluster_of_galaxies).</p>
+  <h4>Keterkaitan</h4><p>Menempatkan Great Attractor sebagai titik dasar aliran lokal di dalam cekungan Laniakea (Subbab C).</p>
+  <h4>Kesalahan umum</h4><p>Menggambarkan Great Attractor sebagai lubang hitam supermasif tunggal atau objek misterius non-gravitasi; ia merupakan wilayah konsentrasi gugus galaksi dan materi gelap yang tertutup debu Galaksi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Cekungan Atraksi Laniakea (Tully et al. 2014)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan definisi modern superkluster berbasis aliran kecepatan (watershed aliran peculiar) tempat Bima Sakti berada.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan definisi dinamika cekungan atraksi (basin of attraction) Laniakea, komponen utamanya, dan perkiraan skala diameter serta massanya.</p>
+  <h4>Poin bahasan</h4><p>Teknik rekonstruksi filter Wiener dari data Cosmicflows-2; diameter ~160 Mpc (~500–520 juta tahun cahaya); mencakup ~100.000 galaksi besar dan massa ~10¹⁷ M☉; memuat Superkluster Virgo/Lokal, Hydra–Centaurus, Norma, dan filamen Pavo–Indus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cekungan atraksi (Basin of Attraction / BoA) = domain ruang tempat garis aliran kecepatan peculiar konvergen ke satu atraktor lokal; batas watershed aliran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dekomposisi filter Wiener: v(r) = v_local(r) + v_tidal(r), dengan v_local diakibatkan oleh distribusi massa di dalam volume rekonstruksi dan v_tidal dari massa di luarnya. Prosedur: integrasikan garis arus (streamlines) dari grid awal untuk menentukan batas pemisah menuju Norma vs Perseus–Pisces.</p>
+  <h4>Contoh &amp; latihan</h4><p>Studi Tully et al. (2014) di jurnal Nature menunjukkan Bima Sakti dan Grup Lokal terletak di pinggir luar cekungan Laniakea, menjauh dari Void Lokal dan mengalir bersama ~13 gugus Abell menuju daerah Norma/Great Attractor. Latihan: bedakan definisi superkluster klasik (kontras kerapatan) dari definisi Laniakea (cekungan aliran).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan filter Wiener Bayesian matriks kovariansi secara matematis. Sumber: Tully, Courtois, Hoffman, &amp; Pomarède (2014), Nature 513, 71 (https://arxiv.org/abs/1409.0880).</p>
+  <h4>Keterkaitan</h4><p>Menyambung temuan Shapley di Bab 14 dengan pembaruan Cosmicflows-4 (Subbab D).</p>
+  <h4>Kesalahan umum</h4><p>Mengira Laniakea memiliki tepi materi fisik padat dan bersifat terikat gravitasi secara permanen.</p>
+  </details>
+  <details>
+  <summary><h3>D. Dipole Repeller dan Pembaruan Cosmicflows-4</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan peran void raksasa yang mendorong aliran lokal dan kajian terbaru yang menautkan Laniakea dengan Shapley.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana defisit massa pada arah berlawanan (Dipole Repeller) menyumbang tarikan efektif sama pentingnya dengan atraktor Shapley pada kecepatan Grup Lokal.</p>
+  <h4>Poin bahasan</h4><p>Penemuan Dipole Repeller (Hoffman et al. 2017) berlawanan arah dengan Konsentrasi Shapley; dalam teori gravitasi linear, defisit massa δ &lt; 0 memberikan gaya efektif menjauh ('repeller'); pembaruan Cosmicflows-4 (2024) mengusulkan Laniakea kemungkinan bagian dari cekungan probabilistik Shapley yang lebih besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dipole Repeller; Cekungan Atraksi Probabilistik (p-BoA) pada katalog Cosmicflows-4.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kontribusi gabungan dipol: v_LG ≈ v_push(void) + v_pull(attractor). Prosedur pemisahan: integrasikan vektor percepatan gravitasi di sekitar Grup Lokal hanya untuk wilayah δ &gt; 0 (atraktor) dibanding δ &lt; 0 (repeller).</p>
+  <h4>Contoh &amp; latihan</h4><p>Hoffman et al. (2017) menemukan kontribusi dorongan efektif dari wilayah void Dipole Repeller di arah l ≈ 94°, b ≈ −16° hampir seimbang dengan kontribusi tarikan Konsentrasi Shapley dalam menjelaskan gerak 627 km s⁻¹ Grup Lokal terhadap CMB. Latihan: uraikan mengapa menyebut void sebagai 'gaya tolak baru' adalah keliru secara fisis.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fisika energi gelap di dalam void (cakupan Bab 12/18). Sumber: Hoffman, Pomarède, Tully, &amp; Courtois (2017), Nature Astronomy 1, 0036; ringkasan Laniakea/Cosmicflows-4 (https://en.wikipedia.org/wiki/Laniakea_Supercluster).</p>
+  <h4>Keterkaitan</h4><p>Menyelesaikan teka-teki asal-usul dipol CMB yang dibuka di Bab 14 Subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Menafsirkan Dipole Repeller sebagai gaya antigravitasi eksotik, padahal ia murni efek defisit tarikan gravitasi dari daerah berdensitas rendah.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rekonstruksi Aliran Lokal sebagai Uji Model ΛCDM</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memverifikasi apakah amplitudo kecepatan bulk lokal (bulk flow) sejalan dengan prediksi varians kosmik standar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan kecepatan aliran massal terukur v_bulk(R) terhadap ekspektasi teoretis ΛCDM pada bola berjari-jari R = 50–150 h⁻¹ Mpc.</p>
+  <h4>Poin bahasan</h4><p>Definisi kecepatan aliran massal v_bulk; konsistensi aliran lokal pada skala ~50–100 h⁻¹ Mpc dengan spektrum daya P(k) Planck; pemanfaatan data kecepatan peculiar bersama RSD untuk mengukur laju pertumbuhan fσ₈.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan aliran massal v_bulk(R) = |∫ v_pec(r) W_R(r) d³r|; varians RMS teoretis σ_v(R).</p>
+  <h4>Rumus &amp; prosedur</h4><p>σ_v²(R) = [H₀² f(Ω_m)² / (2π²)] ∫ P(k) |W(kR)|² dk. Prosedur uji: bandingkan v_bulk,obs terhadap distribusi Maxwellian 3D ber-varians σ_v²(R)/3 per komponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada bola radius R = 50 h⁻¹ Mpc, model ΛCDM memprediksi σ_v ≈ 280–300 km s⁻¹; nilai pengukuran ~350 km s⁻¹ masih sangat konsisten dalam ~1σ–1,5σ terhadap fluktuasi kosmik Gaussian. Latihan: mengapa ketegangan bulk flow pada R &gt; 150 h⁻¹ Mpc sangat sensitif terhadap bias Malmquist?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas statistik chi-kuadrat penuh matriks kovariansi kecepatan seluruh langit. Sumber: Watkins, Feldman, &amp; Hudson (2009), MNRAS 392, 743; Courtois et al. (2013), AJ 146, 69.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani peta lokal Bab 15 ke simulasi kosmologis global di Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan komponen tunggal garis pandang v_bulk terhadap kecepatan 3D RMS tanpa faktor koreksi √3.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Pengantar Simulasi N-Body Kosmologi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memaparkan peran simulasi komputer N-body dalam melacak evolusi non-linier struktur skala besar dari kondisi awal CMB hingga jaring kosmos hari ini, sambil merujuk rincian analisis numerik integrator ke Bidang 01 (Matematika).</p>
+  <details>
+  <summary><h3>A. Persamaan Gerak Kosmologis dan Kondisi Awal Gaussian</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengenalkan koordinat comoving dan metode pembuatan kondisi awal partikel pada redshift tinggi (z ~ 50–127).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menuliskan persamaan gerak Newtonian dalam koordinat comoving serta menjelaskan penentuan posisi dan kecepatan awal partikel menggunakan aproksimasi Zel'dovich/2LPT.</p>
+  <h4>Poin bahasan</h4><p>Koordinat comoving x = r / a(t); faktor skala a(t) dan fungsi Hubble H(t); kondisi awal fluktuasi Gaussian acak yang diturunkan dari spektrum daya CMB (CAMB/CLASS) pada z_init ~ 50–127.</p>
+  <h4>Definisi &amp; notasi</h4><p>Potensial gravitasi peculiar Φ; parameter penghalusan gaya (softening length) ε; massa partikel m_p.</p>
+  <h4>Rumus &amp; prosedur</h4><p>d²x/dt² + 2 H(t) dx/dt = −(1/a²) ∇_x Φ; persamaan Poisson comoving: ∇_x² Φ = 4π G a² ρ̄(t) δ(x, t). Prosedur: bangkitkan medan δ(k) sesuai P(k, z_init), terapkan pergeseran 2LPT pada kisi partikel, lalu mulai integrasi waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada simulasi Millennium (Springel et al. 2005), N = 2160³ ≈ 10¹⁰ partikel ditempatkan dalam kotak comoving bersisi L = 500 h⁻¹ Mpc, menghasilkan massa satu partikel m_p ≈ 8,6 × 10⁸ h⁻¹ M☉ dengan softening length ε = 5 h⁻¹ kpc. Latihan: hitung massa partikel m_p jika jumlah partikel N = 1024³ pada kotak yang sama (ρ̄_m ≈ 8,6 × 10¹⁰ h² M☉ Mpc⁻³).</p>
+  <h4>Batas Cakupan</h4><p>Penurunan rinci skema integrasi diferensial biasa (ODE) dan analisis kestabilan numerik merupakan rujukan silang ke Bidang 01 (Matematika). Sumber: Springel et al. (2005), Nature 435, 629; tinjauan simulasi struktur skala besar (https://arxiv.org/html/1501.01306v1).</p>
+  <h4>Keterkaitan</h4><p>Menyambung langsung ke metode TreePM (Subbab B) dan pencari halo (Subbab C).</p>
+  <h4>Kesalahan umum</h4><p>Memulai simulasi N-body pada redshift terlalu rendah (z &lt; 10) memakai aproksimasi Zel'dovich linear saat mode skala kecil sudah non-linier.</p>
+  </details>
+  <details>
+  <summary><h3>B. Metode Gaya Gravitasi (PM, Tree, TreePM) dan Integrator Simplektik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan kompleksitas komputasi algoritma penghitung gaya N-body untuk miliaran partikel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan kompleksitas waktu O(N²), O(N log N), dan metode hibrida TreePM dalam menghitung gaya gravitasi kosmologis.</p>
+  <h4>Poin bahasan</h4><p>Direct summation O(N²) tak layak untuk N &gt; 10⁵; Barnes–Hut Tree O(N log N) akurat jarak pendek; Particle-Mesh (PM) cepat lewat FFT untuk jarak jauh; TreePM menggabungkan keunggulan keduanya; integrator Leapfrog simplektik (Kick–Drift–Kick) melestarikan volume ruang fase.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut buka pohon Barnes–Hut θ; panjang pisah gaya PM–Tree r_s; ukuran langkah waktu adaptif Δa.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pemisahan gaya TreePM di ruang Fourier: Φ_long(k) = Φ(k) exp(−k² r_s²), sedangkan gaya jarak pendek dihitung langsung lewat Tree. Prosedur verifikasi numerik: periksa kekekalan energi layar kosmologis (persamaan Layzer–Irvine).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N = 10⁹ partikel, direct summation membutuhkan ~10¹⁸ interaksi per langkah waktu (mustahil), sementara algoritma Tree/TreePM hanya memerlukan ~10¹⁰ operasi efektif—percepatan sebesar ~10⁸ kali lipat. Latihan: sebutkan syarat fisis pemilihan nilai softening length ε agar tumbukan dua-benda artifisial terhindar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pembuktian formal geometri simplektik integrator Hamiltonian (rujukan Bidang 01 Matematika). Sumber: Springel (2005), MNRAS 364, 1105 (GADGET-2); Barnes &amp; Hut (1986), Nature 324, 446.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke contoh simulasi Millennium/Millennium-II (Subbab D).</p>
+  <h4>Kesalahan umum</h4><p>Memakai softening length ε terlalu kecil dibanding jarak rata-rata antar-partikel, menyebabkan hamburan dua-benda buatan di inti halo.</p>
+  </details>
+  <details>
+  <summary><h3>C. Identifikasi Halo dan Subhalo (FoF dan Subfind)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan cara mengubah lautan partikel simulasi menjadi katalog halo gugus dan subhalo galaksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan algoritma Friends-of-Friends (FoF) dari pencari subhalo terikat (Subfind/ROCKSTAR) untuk membangun pohon merger halo.</p>
+  <h4>Poin bahasan</h4><p>FoF menyambung partikel berjarak &lt; b × d̄ (umumnya b = 0,2); kecenderungan FoF menjembatani dua halo yang berdekatan (over-linking); Subfind mencari puncak lokal kerapatan dan melepas partikel tak terikat gravitasi (unbinding).</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang tautan FoF b = 0,2; jarak antar-partikel rata-rata d̄ = L / N^(1/3); pohon merger (merger tree).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambang kerapatan batas isokontur FoF b = 0,2 setara kira-kira dengan overdensitas lokal δ ≈ 80–100 (atau rata-rata ~180–200 ρ_m). Prosedur: jalankan FoF untuk mengisolasi gugus utama, lalu jalankan Subfind di dalam tiap grup FoF untuk memisahkan halo induk vs subhalo.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kotak simulasi L = 500 h⁻¹ Mpc dengan N = 2160³, d̄ ≈ 0,231 h⁻¹ Mpc sehingga panjang tautan FoF b = 0,2 adalah l_link ≈ 46,3 h⁻¹ kpc. Latihan: uraikan mengapa penentuan massa M₂₀₀_c sferis lebih stabil daripada massa FoF saat dua gugus sedang bertabrakan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan analitik halo occupation distribution (HOD) secara rinci. Sumber: Davis et al. (1985), ApJ 292, 371 (FoF); Springel et al. (2001), MNRAS 328, 726 (Subfind).</p>
+  <h4>Keterkaitan</h4><p>Menyediakan katalog halo N-body untuk mengkalibrasi fungsi massa halo Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menyebut setiap grup partikel FoF kecil (&lt; 20 partikel) sebagai halo fisik valid tanpa memperhitungkan batas resolusi numerik.</p>
+  </details>
+  <details>
+  <summary><h3>D. Tonggak Simulasi: Millennium, Millennium-II, dan IllustrisTNG</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan kemajuan simulasi materi gelap murni (DMO) menuju simulasi hidrodinamika barionik penuh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan tujuan, ukuran kotak, dan keterbatasan fisika antara simulasi DMO (Millennium, Millennium-II) dan simulasi hidrodinamika kosmologis (IllustrisTNG, Magneticum).</p>
+  <h4>Poin bahasan</h4><p>Millennium (2005, L = 500 h⁻¹ Mpc, DMO) memetakan jutaan halo gugus; Millennium-II (2009, L = 100 h⁻¹ Mpc, resolusi massa 125× lebih tinggi) membedah substruktur galaksi; simulasi hidrodinamika (IllustrisTNG) memasukkan gas, pendinginan, pembentukan bintang, dan umpan balik AGN.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simulasi dark-matter-only (DMO) vs hidrodinamika kosmologis; model sub-grid untuk umpan balik supernova dan AGN.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rasio resolusi massa antara kotak berbeda: m_p,1/m_p,2 = (L₁/L₂)³ (N₂/N₁)³. Prosedur validasi: bandingkan profil kerapatan gas, fungsi luminositas galaksi, dan relasi f_gas–M₅₀₀ simulasi terhadap pengamatan sinar-X/optik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Millennium-II memperkecil sisi kotak sebesar faktor 5 dibanding Millennium (500 → 100 h⁻¹ Mpc) dengan jumlah partikel sama (10¹⁰), sehingga resolusi massa membaik faktor 5³ = 125× (menjadi m_p ≈ 6,9 × 10⁶ h⁻¹ M☉). Latihan: mengapa kotak 100 h⁻¹ Mpc kurang memadai untuk mengukur jumlah gugus sangat masif (&gt; 10¹⁵ M☉)?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas arsitektur superkomputer GPU/MPI maupun optimisasi kode AREPO. Sumber: Springel et al. (2005), Nature 435, 629; Boylan-Kolchin et al. (2009), MNRAS 398, 1150; Pillepich et al. (2018), MNRAS 473, 4077.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani hasil N-body dengan bias hidrostatik Bab 8 dan efek barion pada fungsi massa Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Memakai simulasi DMO murni untuk memprediksi fraksi massa gas ICM atau laju pendinginan tanpa memasukkan model fisika barion.</p>
+  </details>
+  <details>
+  <summary><h3>E. Dampak Fisika Barionik pada Profil dan Fungsi Massa Halo</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan bagaimana umpan balik AGN melontarkan gas dari grup/gugus sehingga mengubah massa halo dibanding simulasi DMO.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana efek barionik (pendinginan bintang dan ejeksi AGN) memengaruhi profil kerapatan total dan menekan jumlah halo pada massa menengah.</p>
+  <h4>Poin bahasan</h4><p>Di grup (10¹³–10¹⁴ M☉), umpan balik AGN dapat menekan massa M₅₀₀ hingga 10–25% relatif terhadap padanan DMO; di gugus sangat masif (&gt; 10¹⁵ M☉), sumur potensial terlalu dalam sehingga efeknya mengecil (&lt; 5%); implikasi sistematis untuk kosmologi presisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio massa hidrodinamika terhadap DMO: M_hydro / M_DMO; kontraksi adiabatik inti oleh pendinginan barion.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Koreksi spektrum daya non-linier: P_hydro(k) = R(k) · P_DMO(k). Prosedur: cocokkan pasangan halo identik pada kotak simulasi DMO dan hydro (matched halos) untuk mengkuantifikasi pergeseran fungsi massa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika umpan balik AGN menurunkan massa halo M₅₀₀ dari 2,0 × 10¹⁴ M☉ (DMO) menjadi 1,7 × 10¹⁴ M☉ (hydro), pergeseran sebesar 15% tersebut—jika diabaikan pada fungsi massa teoretis—akan memicu bias sistematis signifikan pada penentuan parameter S₈. Latihan: uraikan mengapa efek ejeksi gas AGN lebih kuat pada grup bermassa 10¹³ M☉ dibanding gugus 10¹⁵ M☉.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perbedaan detail implementasi sub-grid antar-kolaborasi (EAGLE, SIMBA, TNG). Sumber: Velliscig et al. (2014), MNRAS 442, 2641; Cui et al. (2014), MNRAS 445, 2979.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan koreksi sistematis penting bagi Bab 17 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan efek barionik selalu meningkatkan kerapatan halo akibat pendinginan tanpa memperhitungkan ekspansi balik oleh umpan balik AGN.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Fungsi Massa Halo dan Hubungan Skala Gugus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan prediksi analitik kelimpahan gugus galaksi sebagai fungsi massa dan redshift (Press–Schechter &amp; Tinker), serta merangkum hubungan skala observasional antara massa dan besaran teramati (L_X, T_X, Y_SZ, kekayaan λ).</p>
+  <details>
+  <summary><h3>A. Model Kolaps Sferis dan Formalisme Press–Schechter (1974)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan teori analitik klasik tentang seberapa banyak halo gugus bermassa M terbentuk pada redshift z.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan parameter ambang kolaps sferis δ_c ≈ 1,686, tinggi puncak ν = δ_c / σ(M, z), dan bentuk fungsi massa Press–Schechter.</p>
+  <h4>Poin bahasan</h4><p>Kolaps sferis Einstein–de Sitter memprediksi overdensitas linear kritis δ_c = (3/20)(12π)^(2/3) ≈ 1,686; ekor eksponensial tajam exp(−ν²/2) menyebabkan kelimpahan gugus sangat masif sangat sensitif terhadap σ₈ dan Ω_m.</p>
+  <h4>Definisi &amp; notasi</h4><p>Varians kerapatan terhalus σ(M, z) = D(z) σ(M, 0); tinggi puncak ν = δ_c / σ(M, z); fungsi massa diferensial dn/dM.</p>
+  <h4>Rumus &amp; prosedur</h4><p>dn/dM = √(2/π) · (ρ̄_m / M²) · ν · |d ln σ / d ln M| · exp(−ν² / 2). Prosedur: hitung σ(M) dari P(k) terintegrasi filter top-hat, tentukan ν pada redshift z, lalu evaluasi ekor eksponensial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada z = 0, gugus sangat masif 10¹⁵ M☉ memiliki σ(M) ≈ 0,55 sehingga ν ≈ 1,686/0,55 ≈ 3,07 (ekor 3σ distribusi Gaussian). Kenaikan kecil σ₈ sebesar 10% menurunkan ν menjadi 2,79 dan meningkatkan faktor eksponensial exp(−ν²/2) lebih dari 2 kali lipat! Latihan: hitung rasio exp(−ν²/2) untuk ν = 3,0 vs ν = 2,7.</p>
+  <h4>Batas Cakupan</h4><p>Formalisme Press–Schechter mengabaikan efek kolaps elipsoidal (diperbaiki oleh Sheth–Tormen 1999) dan presisi simulasi (Tinker 2008 di Subbab B). Sumber: Press &amp; Schechter (1974), ApJ 187, 425; review Kravtsov &amp; Borgani (2012) (https://ned.ipac.caltech.edu/level5/Sept12/Kravtsov/Kravtsov3.html).</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar teoretis langsung kepekaan jumlah gugus terhadap kosmologi di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan faktor pengali 2 (fudge factor Press–Schechter / argumen excursion set Bond 1991) sehingga integral total massa hanya bernilai 1/2.</p>
+  </details>
+  <details>
+  <summary><h3>B. Fungsi Massa Halo Tinker (2008) untuk Kosmologi Presisi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengenalkan kalibrasi fungsi massa standar modern yang mencapai akurasi ~5% terhadap simulasi N-body.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memahami bentuk fungsi multiplisitas Tinker f(σ) dan keunggulannya terhadap Press–Schechter serta Sheth–Tormen untuk survei gugus modern.</p>
+  <h4>Poin bahasan</h4><p>Dikalibrasi menggunakan halo Spherical Overdensity (SO) M_Δ terhadap berbagai nilai Δ = 200–3200; mematahkan anggapan universalitas sempurna terhadap redshift (ketergantungan parameter A, a, b, c pada z); menjadi standar analisis eROSITA, Planck, SPT, dan DES.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi multiplisitas halo f(σ); parameter kalibrasi Tinker (A, a, b, c) bergantung Δ dan z.</p>
+  <h4>Rumus &amp; prosedur</h4><p>dn/dM = f(σ) · (ρ̄_m / M) · (d ln σ⁻¹ / dM), dengan f(σ) = A [(σ/b)⁻ᵃ + 1] exp(−c / σ²). Prosedur: pilih Δ sesuai katalog (mis. Δ = 500_c dikonversi ke ρ_m), interpolasi koefisien Tinker (2008), lalu integrasikan dn/dM di dalam volume survei.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ujung massa tinggi (M &gt; 5 × 10¹⁴ M☉), Press–Schechter meremehkan jumlah gugus masif secara signifikan dibanding simulasi, sementara fungsi Tinker (2008) memulihkan kelimpahan halo dalam ketidakpastian ~5% hingga z ≈ 2. Latihan: sebutkan perbedaan definisi halo antara FoF dan Spherical Overdensity (SO) pada fungsi massa.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas emulator fungsi massa modern berbasis jaringan saraf (Aemulus/AbacusSummit). Sumber: Tinker et al. (2008), ApJ 688, 709; dokumentasi Cluster Toolkit (https://cluster-toolkit.readthedocs.io/en/latest/source/massfunction.html).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan simulasi N-body Bab 16 dengan likelihood kosmologi Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan parameter Tinker untuk Δ = 200_m langsung pada data katalog gugus bermassa M₅₀₀_c tanpa konversi definisi massa.</p>
+  </details>
+  <details>
+  <summary><h3>C. Hubungan Skala Self-Similar Kaiser (1986)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menurunkan hukum pangkat sederhana yang menghubungkan massa gugus M dengan T_X, L_X, dan Y_SZ di bawah gravitasi murni.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menurunkan eksponen self-similar untuk hubungan T_X–M, L_X,bol–M, dan Y_SZ–M serta membandingkannya terhadap deviasi pengamatan nyata.</p>
+  <h4>Poin bahasan</h4><p>Asumsi gravitasi murni tanpa pendinginan atau umpan balik AGN; T ∝ M^(2/3) E(z)^(2/3); L_X,bol ∝ M^(4/3) E(z)^(7/3); Y_SZ D_A² ∝ M^(5/3) E(z)^(2/3); fakta observasi menunjukkan kemiringan L_X–M lebih curam (~1,6–1,9) akibat pemanasan non-gravitasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi evolusi Hubble tak berdimensi E(z) = H(z)/H₀ = √[Ω_m(1+z)³ + Ω_Λ] (semesta datar).</p>
+  <h4>Rumus &amp; prosedur</h4><p>M_Δ ∝ T^(3/2) E(z)⁻¹; L_X,bol ∝ f_gas² M^(4/3) E(z)^(7/3) (untuk bremsstrahlung T¹/²). Prosedur: plot log(besaran teramati) terhadap log(M₅₀₀) setelah membagi faktor E(z) untuk menguji kemiringan self-similar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pengamatan nyata, grup bermassa rendah (&lt; 10¹⁴ M☉) memiliki luminositas L_X jauh lebih redup daripada prediksi self-similar karena umpan balik AGN melontarkan gas dari inti, sehingga kemiringan teramati naik dari 4/3 (≈ 1,33) menjadi ~1,7–1,9. Latihan: turunkan eksponen massa pada hubungan Y_SZ D_A² ∝ M_gas T bila f_gas konstan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan analitik prapemanasan (preheating) entropi awal secara terperinci. Sumber: Kaiser (1986), MNRAS 222, 323; Giodini et al. (2013), Space Sci. Rev. 177, 247.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan alat penerjemah dari katalog teramati (Bab 2, 5, 7) ke fungsi massa halo (Subbab B).</p>
+  <h4>Kesalahan umum</h4><p>Memakai faktor evolusi redshift E(z) tanpa memperhitungkan perbedaan antara definisi massa Δ_c (relatif ρ_c) vs Δ_m (relatif ρ_m).</p>
+  </details>
+  <details>
+  <summary><h3>D. Scatter Intrinsik dan Efek Eddington Bias pada Ujung Massa Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana sebaran log-normal σ_{ln M|O} pada hubungan skala menaikkan jumlah semu gugus masif yang diamati.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung efek bias Eddington akibat sebaran intrinsik σ_{ln O|M} pada ekor curam fungsi massa halo.</p>
+  <h4>Poin bahasan</h4><p>Jumlah gugus rendah jauh lebih banyak daripada gugus tinggi; fluktuasi naik jauh lebih sering terjadi daripada fluktuasi turun pada bin massa tertentu; pentingnya mengukur sebaran σ_{ln O|M} (Y_SZ ~ 10–15% vs L_X ~ 35–45%).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebaran log-normal intrinsik σ_{ln O|M}; kemiringan lokal fungsi massa γ_m = −d ln n / d ln M; pergeseran rata-rata bias Eddington.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aproksimasi pergeseran massa rata-rata: ⟨ln M | O⟩ ≈ ln M_0 − γ_m σ_{ln M|O}². Prosedur: masukkan matriks probabilitas P(O|M, z) langsung di dalam integral likelihood fungsi jumlah gugus agar bias Eddington terkoreksi otomatis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk fungsi massa curam di z = 0,5 (γ_m ≈ 4), proksi sinar-X L_X dengan scatter besar (σ_{ln M} ≈ 0,30) mengalami bias Eddington ~4 × 0,09 = 0,36 (~36% dalam massa), jauh lebih berat dibanding proksi SZ/T_X (σ_{ln M} ≈ 0,12 → ~6%). Latihan: hitung pengurangan bias Eddington jika scatter diturunkan dari 0,25 menjadi 0,10 pada γ_m = 3,5.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas inferensi Bayesian hierarkis (MCMC) penuh untuk estimasi kovariansi scatter lintas proksi. Sumber: Allen, Evrard, &amp; Mantz (2011), ARA&amp;A 49, 409; Kravtsov &amp; Borgani (2012).</p>
+  <h4>Keterkaitan</h4><p>Menentukan presisi kendala kosmologi pada survei gugus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Membalikkan regresi M–O menjadi O–M secara naif tanpa mengoreksi bentuk curam fungsi massa di baliknya.</p>
+  </details>
+  <details>
+  <summary><h3>E. Radius Splashback R_sp dan Batas Fisik Halo Gugus</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengenalkan batas fisis alami halo berbasis lintasan orbit apocenter pertama partikel yang baru jatuh masuk.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan definisi radius splashback R_sp sebagai alternatif fisik dari radius overdensitas arbitrer R₂₀₀ atau R₅₀₀.</p>
+  <h4>Poin bahasan</h4><p>Patahan curam (steep drop) kemiringan logaritmik kerapatan d ln ρ / d ln r &lt; −3 di sekitar 1–1,5 R₂₀₀; hubungan kuat antara posisi R_sp/R₂₀₀ dan laju akresi massa gugus Γ; pengamatan melalui kerapatan galaksi dan profil lensa lemah ter-stack.</p>
+  <h4>Definisi &amp; notasi</h4><p>Radius splashback R_sp; laju akresi massa halo Γ = d ln M / d ln a.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lokasi R_sp ditentukan dari minimum fungsi kemiringan logaritmik profil kerapatan radial: d ln ρ(r) / d ln r |_{r=R_sp} = min. Prosedur: tumpuk (stack) profil galaksi fotometrik dan shear lensa lemah dari ratusan gugus kaya untuk mendeteksi titik belok tajam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gugus yang sedang tumbuh cepat (laju akresi tinggi Γ ≈ 3), radius splashback menyusut mendekati ~0,8–1,0 R₂₀₀, sedangkan pada gugus tua yang akresinya melambat (Γ ≈ 1), R_sp mengembang hingga ~1,5 R₂₀₀. Latihan: mengapa definisi batas R_sp lebih fisis dibanding R₂₀₀ untuk mempelajari pengupasan gas tepi gugus?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi orbit individu partikel materi gelap di ruang fase 6D. Sumber: Diemer &amp; Kravtsov (2014), ApJ 789, 1; More et al. (2015), ApJ 810, 36.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke batas tepi profil NFW Bab 8 dan pra-pemrosesan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap R₂₀₀ merupakan batas keras tempat gravitasi gugus berhenti atau tempat seluruh materi sudah tervirialisasi.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Gugus Galaksi sebagai Probe Kosmologi dan Survei Mutakhir</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup mensintesis bagaimana jumlah gugus terhadap massa dan redshift (cluster counts) mengikat parameter kosmologi utama (Ω_m, σ₈, S₈, energi gelap w), mengevaluasi ketegangan S₈, dan meninjau peta survei dekade 2020-an.</p>
+  <details>
+  <summary><h3>A. Sensitivitas Jumlah Gugus terhadap Ω_m dan σ₈ (Parameter S₈)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memaparkan bentuk elips degenerasi miring (banana contour) pada bidang Ω_m–σ₈ dari perhitungan jumlah gugus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan secara fisik mengapa kelimpahan gugus masif mengikat kombinasi S₈ = σ₈ (Ω_m / 0,3)^0,5 dan bagaimana degenerasi ini dapat diputus.</p>
+  <h4>Poin bahasan</h4><p>Menaikkan Ω_m menaikkan massa halo namun menaikkan σ₈ juga menaikkan jumlah puncak 3σ; kombinasi kontur memotong tegak lurus terhadap S₈; evolusi jumlah gugus terhadap redshift z memecah degenerasi antara Ω_m dan σ₈.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter amplitudo pengelompokan S₈ = σ₈ (Ω_m / 0,3)^α (lazim α ≈ 0,5); elemen jumlah terprediksi N_i = ∫ dz dΩ (dV/dz dΩ) ∫ dM (dn/dM).</p>
+  <h4>Rumus &amp; prosedur</h4><p>dV / (dz dΩ) = [c / H(z)] · (1 + z)² D_A(z)². Prosedur: bagi katalog ke bin teramati dan redshift (O_j, z_k), hitung ekspektasi Poisson N_{jk}, lalu optimalkan likelihood Poisson C-statistic atau Cash terhadap parameter kosmologi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada z = 0, jumlah gugus saja mengekang kombinasi miring σ₈ (Ω_m / 0,3)^0,5 ≈ 0,77–0,83; penambahan sampel ber-redshift tinggi z = 0,5–1,2 yang sensitif terhadap faktor pertumbuhan D(z) membantu memisahkan Ω_m dari σ₈ secara tajam. Latihan: uraikan mengapa penentuan massa gugus yang bias 20% lebih rendah secara langsung menggeser nilai σ₈ ke arah lebih rendah.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas likelihood kosmologi penuh CMB primer Planck maupun BAO (milik Buku 33–35). Sumber: Allen, Evrard, &amp; Mantz (2011), ARA&amp;A 49, 409; Planck Collaboration XXIV (2016), A&amp;A 594, A24.</p>
+  <h4>Keterkaitan</h4><p>Merangkum aplikasi kosmologi dari seluruh Bab 2, 7, 8, 9, dan 17.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan nilai σ₈ antar-survei pada Ω_m tetap berbeda tanpa melaporkan kombinasi S₈ yang bebas degenerasi utama.</p>
+  </details>
+  <details>
+  <summary><h3>B. Ketegangan S₈: Gugus Galaksi vs CMB Primer Planck</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedah diskrepansi antara parameter amplitudo fluktuasi dari survei akhir (gugus/lensa) dan ekstrapolasi CMB primer Planck.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengevaluasi peran sistematis bias massa hidrostatik (1 − b), massa neutrino ∑m_ν, dan fisika barionik dalam menjelaskan ketegangan S₈.</p>
+  <h4>Poin bahasan</h4><p>CMB primer Planck memberi S₈ ≈ 0,83; sejumlah survei gugus (SZ Planck dengan prior hidrostatik, DES, SPT) sempat menemukan S₈ lebih rendah (~0,76–0,79); eROSITA (eRASS1 2024) melaporkan S₈ ≈ 0,86 yang lebih konsisten dengan CMB; pengaruh kalibrasi lensa lemah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bias massa hidrostatik (1 − b); massa total neutrino ∑m_ν yang menekan pertumbuhan struktur skala kecil; faktor efek barion.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perkiraan ketergantungan σ₈ pada kalibrasi massa: nilai σ₈ terinversi berkorelasi positif dengan (1 − b)⁻¹. Prosedur evaluasi: bandingkan kontur 68% dan 95% pada bidang (Ω_m, σ₈) dari eRASS1, SPT-3G, ACT, dan Planck CMB.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada analisis Planck SZ, menaikkan bias massa hidrostatik dari b = 0,20 (1 − b = 0,80) menjadi b ≈ 0,38 (1 − b ≈ 0,62) cukup untuk menggeser kontur gugus hingga bertumpuk dengan nilai CMB primer. Sementara eRASS1 (2024) dengan kalibrasi lensa lemah DES/KiDS/HSC memperoleh S₈ = 0,86 ± 0,01. Latihan: evaluasi dua penjelasan non-sistematis (fisika baru) bila ketegangan S₈ benar-benar nyata.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas model energi gelap awal (early dark energy) maupun modifikasi gravitasi f(R) secara matematis rinci. Sumber: Ghirardini et al. (2024), A&amp;A 689, A298 (eRASS1 kosmologi); Planck Collaboration XXIV (2016).</p>
+  <h4>Keterkaitan</h4><p>Menyambung langsung ke bias massa hidrostatik Bab 8 dan massa neutrino di Subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim ketegangan S₈ sudah mutlak membuktikan fisika baru di luar ΛCDM tanpa menyertakan ketidakpastian kalibrasi massa lensa lemah.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pengaruh Massa Neutrino ∑m_ν dan Persamaan Keadaan Energi Gelap w</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengulas bagaimana pertumbuhan lambat gugus pada z &lt; 1 mengikat konstanta w dan batas atas massa neutrino.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan mekanisme fisis penekanan spektrum daya P(k) skala gugus oleh streaming bebas (free-streaming) neutrino bermassa dan dampak w pada volume kosmis dV/dz.</p>
+  <h4>Poin bahasan</h4><p>Neutrino bermassa bergerak cepat keluar dari sumur potensial awal sehingga menekan σ₈ tanpa mengubah amplitudo CMB awal; energi gelap w &lt; −1 mempercepat ekspansi lebih lambat di masa lalu sehingga menambah waktu pertumbuhan gugus pada z ~ 0,5–1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jumlah massa ketiga spesies neutrino ∑m_ν (eV); parameter persamaan keadaan energi gelap w = P_DE / (ρ_DE c²); panjang free-streaming λ_fs.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aproksimasi penekanan spektrum daya linier pada k &gt; k_fs: ΔP / P ≈ −8 f_ν, dengan f_ν = Ω_ν / Ω_m ≈ ∑m_ν / (93,14 Ω_m h² eV). Prosedur: gabungkan data CMB primer + BAO + jumlah gugus untuk memutus degenerasi ∑m_ν vs σ₈.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Ω_m h² ≈ 0,143, nilai ∑m_ν = 0,12 eV menghasilkan f_ν ≈ 0,0090, sehingga menekan amplitudo spektrum daya P(k) skala gugus sekitar ΔP/P ≈ −7,2% relatif terhadap semesta neutrino tak bermassa. Latihan: hitung fraksi f_ν dan perkiraan penekanan ΔP/P bila ∑m_ν = 0,25 eV.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas osilasi neutrino maupun eksperimen fisika partikel laboratorium (milik Buku 39/40). Sumber: Lesgourgues &amp; Pastor (2006), Phys. Rep. 429, 307; Mantz et al. (2015), MNRAS 446, 2205.</p>
+  <h4>Keterkaitan</h4><p>Menyambung fisika gugus dengan kosmologi fundamental (Buku 33–35).</p>
+  <h4>Kesalahan umum</h4><p>Mencoba membatasi ∑m_ν hanya dari data gugus z = 0 saja tanpa jangkar amplitudo CMB pada z ≈ 1100.</p>
+  </details>
+  <details>
+  <summary><h3>D. Sinergi Survei Dekade 2020-an: eROSITA, Euclid, Rubin/LSST, CMB-S4</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memetakan lonjakan jumlah katalog gugus dari ratusan (Abell/Planck) menjadi &gt; 100.000 gugus terkarakterisasi penuh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan cakupan langit, rentang redshift, dan peran saling melengkapi antara survei sinar-X (eROSITA), optik/lensa lemah (Euclid, Rubin/LSST), dan SZ (SPT-3G, Simons Observatory, CMB-S4).</p>
+  <h4>Poin bahasan</h4><p>eROSITA (&gt; 100.000 gugus sinar-X hingga z ~ 1); Euclid dan Rubin/LSST (&gt; 100.000 gugus optik + kalibrasi lensa lemah berpresisi ~1%); SPT-3G / SO / CMB-S4 (gugus SZ bermassa tinggi hingga z ~ 2).</p>
+  <h4>Definisi &amp; notasi</h4><p>Katalog ter-cross-match multi-survei; kalibrasi massa lensa lemah self-calibration; akurasi fotometrik redshift σ_z/(1+z).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perbaikan presisi statistik: galat relatif rata-rata skala massa menurun sebagai σ_sys / √N_eff + batas sistematis kalibrasi lensa (~1%). Prosedur desain survei: padukan seleksi SZ yang bersih di z tinggi dengan kedalaman sinar-X eROSITA dan resolusi shear ruang angkasa Euclid.</p>
+  <h4>Contoh &amp; latihan</h4><p>Melonjaknya ukuran sampel dari ~439 gugus kosmologi Planck (2016) menuju &gt; 12.000 gugus eRASS1 (2024) dan &gt; 100.000 gugus LSST/Euclid memindahkan batas kesalahan utama dari statistik Poisson menjadi kontrol sistematis (kalibrasi shear, blend galaksi, efek barionik). Latihan: rancang kombinasi dua survei paling optimal untuk mendeteksi gugus bermassa M &gt; 3 × 10¹⁴ M☉ pada z = 1,5.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas jadwal peluncuran maupun spesifikasi teknis hardware satelit di luar peran sains gugusnya. Sumber: Bulbul et al. (2024), A&amp;A 685, A106 (eRASS1); Euclid Collaboration (2024), A&amp;A; LSST Dark Energy Science Collaboration (2018).</p>
+  <h4>Keterkaitan</h4><p>Menutup bahasan survei gugus dari Abell (1958) di Bab 2 hingga instrumen era 2020-an.</p>
+  <h4>Kesalahan umum</h4><p>Menambah ukuran sampel menjadi 100.000 gugus dengan keyakinan bahwa presisi kosmologi otomatis membaik 100× tanpa memperbaiki kontrol galat sistematis kalibrasi massa.</p>
+  </details>
+  <details>
+  <summary><h3>E. Peta Sintesis dan Batas Studi Gugus Galaksi &amp; Jaring Kosmos</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup menyatukan benang merah dari dinamika virial lokal, fisika gas ICM, lensa gravitasi, jaring kosmos, hingga kosmologi, sekaligus mengarahkan pembaca ke buku pasangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun peta sintesis keterkaitan antara massa, radiasi ICM, lingkungan galaksi, dan arsitektur skala besar serta mengidentifikasi batas cakupan buku berikutnya.</p>
+  <h4>Poin bahasan</h4><p>Segitiga verifikasi massa (dinamis optik, hidrostatik sinar-X/SZ, lensa gravitasi); peran ganda gugus sebagai laboratorium astrofisika gas &amp; galaksi sekaligus probe kosmologi; rujukan lintas buku ke kosmologi awal (Buku 33), kandidat materi gelap (Buku 38), dan relativitas umum (Buku 48/53).</p>
+  <h4>Definisi &amp; notasi</h4><p>Katalog sintesis besaran teramati (L_X, T_X, Y_SZ, σ_los, γ_t, λ) terhadap kuantitas fisis (M₂₀₀, M₅₀₀, f_gas, b_HE, σ₈).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Checklist audit analisis gugus lengkap: (1) verifikasi z dan status keanggotaan; (2) periksa status merger (substruktur DS/cold front); (3) pilih definisi overdensitas konsisten (R₅₀₀/R₂₀₀); (4) koreksi bias hidrostatik dan Eddington; (5) laporkan rujukan kosmologi (h, Ω_m, Ω_Λ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah makalah penentuan kosmologi modern wajib menyertakan uji silang paling sedikit dua jendela observasi (misalnya sinar-X eROSITA + lensa lemah DES/KiDS) untuk memisahkan efek astrofisika gas dari parameter kosmologi. Latihan: pilih satu objek referensi (Coma, Perseus, Bullet Cluster, atau Shapley) dan rangkum bagaimana keempat jendela observasi (optik, sinar-X, SZ, lensa) saling melengkapi.</p>
+  <h4>Batas Cakupan</h4><p>Menegaskan kembali batas cakupan: relativitas umum penuh milik Buku 48 &amp; 53; fisika kandidat partikel materi gelap milik Buku 38; sejarah awal alam semesta milik Buku 33–35. Sumber: Kravtsov &amp; Borgani (2012), ARA&amp;A 50, 353; Ghirardini et al. (2024), A&amp;A 689, A298; Tully et al. (2014), Nature 513, 71.</p>
+  <h4>Keterkaitan</h4><p>Menutup seluruh alur Buku 30 dan mengarahkan pembaca menuju rumpun Kosmologi dan Alam Semesta Awal (Buku 33).</p>
+  <h4>Kesalahan umum</h4><p>Menafsirkan hasil analisis gugus galaksi dari satu jendela observasi tunggal tanpa mempertimbangkan bias seleksi, proyeksi, maupun asumsi kesetimbangan.</p>
+  </details>
+</details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li>Abell, G. O. (1958). "The Distribution of Rich Clusters of Galaxies." <em>ApJS</em>, 3, 211&ndash;288. Dokumentasi katalog: http://haroldcorwin.net/abell/.</li>
+  <li>Abell, G. O., Corwin, H. G., Jr., &amp; Olowin, R. P. (1989). "A Catalog of Rich Clusters of Galaxies." <em>ApJS</em>, 70, 1&ndash;138.</li>
+  <li>Allen, S. W., Evrard, A. E., &amp; Mantz, A. B. (2011). "Cosmological Parameters from Observations of Galaxy Clusters." <em>Annu. Rev. Astron. Astrophys.</em>, 49, 409&ndash;470.</li>
+  <li>Arnaud, M., et al. (2010). "The universal galaxy cluster pressure profile from a representative sample of nearby systems (REXCESS) and the Y<sub>SZ</sub>&ndash;M<sub>500</sub> relation." <em>A&amp;A</em>, 517, A92.</li>
+  <li>Bautz, L. P., &amp; Morgan, W. W. (1970). "On the Classification of the Forms of Clusters of Galaxies." <em>ApJ</em>, 162, L149. Ringkasan: http://ned.ipac.caltech.edu/level5/March01/Bautz/Bautz.html.</li>
+  <li>Beers, T. C., Flynn, K., &amp; Gebhardt, K. (1990). "Measures of Location and Scale for Velocities in Clusters of Galaxies &ndash; A Large Sample Study." <em>AJ</em>, 100, 32&ndash;46.</li>
+  <li>Binney, J., &amp; Tremaine, S. (2008). <em>Galactic Dynamics</em> (2nd ed.). Princeton University Press.</li>
+  <li>Bond, J. R., Kofman, L., &amp; Pogosyan, D. (1996). "How filaments of galaxies are woven into the cosmic web." <em>Nature</em>, 380, 603&ndash;606.</li>
+  <li>Bovy, J. <em>Dynamics and Astrophysics of Galaxies</em>, Bab 6.1: "Dark matter in the Coma cluster." https://galaxiesbook.org/chapters/I-05.-Masses-of-Spherical-Stellar-Systems_1-Dark-matter-in-the-Coma-cluster.html.</li>
+  <li>Bulbul, E., et al. (2024). "The SRG/eROSITA All-Sky Survey: The first catalog of galaxy clusters and groups in the Western Galactic Hemisphere." <em>A&amp;A</em>, 685, A106.</li>
+  <li>Butcher, H., &amp; Oemler, A., Jr. (1984). "The Evolution of Galaxies in Clusters. V. A Study of Populations since z &sim; 0.5." <em>ApJ</em>, 285, 426&ndash;438.</li>
+  <li>Cautun, M., van de Weygaert, R., &amp; Jones, B. J. T. (2013). "NEXUS: tracing the cosmic web connection." <em>MNRAS</em>, 429, 1286&ndash;1308.</li>
+  <li>Cautun, M., et al. (2014). "Evolution of the cosmic web." <em>MNRAS</em>, 441, 2923&ndash;2943. Referensi lanjutan: https://arxiv.org/html/1501.01306v1.</li>
+  <li>Cavaliere, A., &amp; Fusco-Femiano, R. (1976). "X-rays from hot plasma in clusters of galaxies." <em>A&amp;A</em>, 49, 137&ndash;144.</li>
+  <li>Clowe, D., Gonzalez, A., &amp; Markevitch, M. (2004). "Weak-Lensing Mass Reconstruction of the Interacting Cluster 1E 0657&ndash;558: Direct Evidence for the Existence of Dark Matter." <em>ApJ</em>, 604, 596&ndash;603. https://www.researchgate.net/publication/249229638_Weak-Lensing_Mass_Reconstruction_of_the_Interacting_Cluster_1E_0657-558_Direct_Evidence_for_the_Existence_of_Dark_Matter.</li>
+  <li>Clowe, D., et al. (2006). "A Direct Empirical Proof of the Existence of Dark Matter." <em>ApJ</em>, 648, L109&ndash;L113.</li>
+  <li>Diaferio, A., &amp; Geller, M. J. (1997). "Infall Regions of Galaxy Clusters." <em>ApJ</em>, 481, 633&ndash;643.</li>
+  <li>Diemer, B., &amp; Kravtsov, A. V. (2014). "Dependence of the Outer Density Profiles of Halos on Their Mass Accretion Rate." <em>ApJ</em>, 789, 1.</li>
+  <li>Dressler, A. (1980). "Galaxy morphology in rich clusters: implications for the formation and evolution of galaxies." <em>ApJ</em>, 236, 351&ndash;365.</li>
+  <li>Dressler, A., &amp; Shectman, S. A. (1988). "Evidence for substructure in rich clusters of galaxies from radial-velocity measurements." <em>AJ</em>, 95, 985&ndash;995.</li>
+  <li>Fabian, A. C. (1994). "Cooling Flows in Clusters of Galaxies." <em>Annu. Rev. Astron. Astrophys.</em>, 32, 277&ndash;318.</li>
+  <li>Ghirardini, V., et al. (2024). "The SRG/eROSITA All-Sky Survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere." <em>A&amp;A</em>, 689, A298.</li>
+  <li>Gunn, J. E., &amp; Gott, J. R., III. (1972). "On the Infall of Matter into Clusters of Galaxies and Some Effects on Their Evolution." <em>ApJ</em>, 176, 1&ndash;19. Tinjauan RPS: https://arxiv.org/html/1909.02744v2.</li>
+  <li>Hamaus, N., Sutter, P. M., &amp; Wandelt, B. D. (2014). "Universal Density Profile for Cosmic Voids." <em>Phys. Rev. Lett.</em>, 112, 251302.</li>
+  <li>Hoffman, Y., Pomar&egrave;de, D., Tully, R. B., &amp; Courtois, H. M. (2017). "The dipole repeller." <em>Nature Astronomy</em>, 1, 0036.</li>
+  <li>Keel, W. C. <em>Galaxies and the Universe &mdash; Cluster Properties Comparison</em>. https://pages.astronomy.ua.edu/keel/galaxies/clusters.html.</li>
+  <li>Kravtsov, A. V., &amp; Borgani, S. (2012). "Formation of Galaxy Clusters." <em>Annu. Rev. Astron. Astrophys.</em>, 50, 353&ndash;409. https://ned.ipac.caltech.edu/level5/Sept12/Kravtsov/Kravtsov3.html.</li>
+  <li>Libeskind, N. I., et al. (2018). "Tracing the cosmic web." <em>MNRAS</em>, 473, 1195&ndash;1217.</li>
+  <li>Lynden-Bell, D., et al. (1988). "Spectroscopy and photometry of elliptical galaxies. V. Galaxy streaming toward the new supergalactic center." <em>ApJ</em>, 326, 19&ndash;49.</li>
+  <li>Markevitch, M., &amp; Vikhlinin, A. (2007). "Shocks and cold fronts in galaxy clusters." <em>Phys. Rep.</em>, 443, 1&ndash;53.</li>
+  <li>McNamara, B. R., &amp; Nulsen, P. E. J. (2007). "Heating Hot Atmospheres with Active Galactic Nuclei." <em>Annu. Rev. Astron. Astrophys.</em>, 45, 117&ndash;175.</li>
+  <li>Navarro, J. F., Frenk, C. S., &amp; White, S. D. M. (1997). "A Universal Density Profile from Hierarchical Clustering." <em>ApJ</em>, 490, 493&ndash;508. Tinjauan bias hidrostatik: https://arxiv.org/html/1401.7657v2.</li>
+  <li>Press, W. H., &amp; Schechter, P. (1974). "Formation of Galaxies and Clusters of Galaxies by Self-Similar Gravitational Condensation." <em>ApJ</em>, 187, 425&ndash;438.</li>
+  <li>Raychaudhury, S. (1989). "The distribution of galaxies in the direction of the Great Attractor." <em>Nature</em>, 342, 251&ndash;255.</li>
+  <li>Rood, H. J., &amp; Sastry, G. N. (1971). "Tuning Fork Classification of Rich Clusters of Galaxies." <em>PASP</em>, 83, 313&ndash;319.</li>
+  <li>Sarazin, C. L. (1988). <em>X-ray Emission from Clusters of Galaxies</em>. Cambridge University Press. https://ned.ipac.caltech.edu/level5/March02/Sarazin/book.pdf.</li>
+  <li>Scaramella, R., et al. (1989). "A marked concentration of galaxy clusters: is this the origin of large-scale motions?" <em>Nature</em>, 338, 562&ndash;564. Laporan ESO Messenger No. 71: https://www.eso.org/sci/publications/messenger/archive/no.71-mar93/messenger-no71-34-37.pdf.</li>
+  <li>Sousbie, T. (2011). "The persistent cosmic web and its filamentary structure &ndash; I. Theory and implementation." <em>MNRAS</em>, 414, 350&ndash;383.</li>
+  <li>Springel, V., et al. (2005). "Simulations of the formation, evolution and clustering of galaxies and quasars." <em>Nature</em>, 435, 629&ndash;636.</li>
+  <li>Sunyaev, R. A., &amp; Zel&rsquo;dovich, Ya. B. (1972). "The Observations of Relic Radiation as a Test of the Nature of X-Ray Radiation from the Clusters of Galaxies." <em>Comments Astrophys. Space Phys.</em>, 4, 173.</li>
+  <li>Tinker, J., et al. (2008). "Toward a Halo Mass Function for Precision Cosmology: The Limits of Universality." <em>ApJ</em>, 688, 709&ndash;728. Dokumentasi: https://cluster-toolkit.readthedocs.io/en/latest/source/massfunction.html.</li>
+  <li>Tully, R. B., Courtois, H., Hoffman, Y., &amp; Pomar&egrave;de, D. (2014). "The Laniakea supercluster of galaxies." <em>Nature</em>, 513, 71&ndash;73. https://arxiv.org/abs/1409.0880.</li>
+  <li>Vikhlinin, A., et al. (2006). "Chandra Sample of Nearby Relaxed Galaxy Clusters: Mass, Gas Fraction, and Mass-Temperature Relation." <em>ApJ</em>, 640, 691&ndash;709.</li>
+  <li>Zel&rsquo;dovich, Ya. B. (1970). "Gravitational instability: An approximate theory for large density perturbations." <em>A&amp;A</em>, 5, 84&ndash;89.</li>
+  <li>Zwicky, F. (1933). "Die Rotverschiebung von extragalaktischen Nebeln." <em>Helvetica Physica Acta</em>, 6, 110&ndash;127.</li>
+</ul>
