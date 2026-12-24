@@ -2102,7 +2102,7 @@
   <p>Latihan numerik ringkas memastikan alur pengubahan data meteran menjadi angka konfigurasi robot berjalan bebas salah tanda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika galat sudut belok 90 derajat sebesar +2 derajat (belok berlebihan/over-steering), berarti L_nominal terlalu kecil dibanding L_aktual sehingga perlu dinaikkan.</p>
+  <p>Jika galat sudut belok 90 derajat sebesar +2 derajat (belok berlebihan/over-steering), berarti L_nominal terlalu besar dibanding L_aktual sehingga nilai L di firmware perlu diturunkan: L_aktual = L_nominal * (theta_perintah / theta_aktual).</p>
   <ul>
     <li>Evaluasi arah kecenderungan putar berlebih atau kurang.</li>
     <li>Hitung faktor koreksi sudut aktual / sudut perintah.</li>
