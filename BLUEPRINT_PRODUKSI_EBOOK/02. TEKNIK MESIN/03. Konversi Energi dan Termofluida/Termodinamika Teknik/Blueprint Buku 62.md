@@ -1642,7 +1642,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah hitung: (1) pastikan tidak ada perubahan fase di antara $T_1$ dan $T_2$; (2) cari nilai $c_{\text{rata}}$ pada suhu rata-rata $(T_1+T_2)/2$; (3) konversi suhu ke K lalu hitung $m c_{\text{rata}} \ln(T_2/T_1)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Blok baja $10$ kg ($c = 0{,}45$ kJ/(kg·K)) didinginkan dari $327^\circ\text{C}$ ($600{,}15$ K) ke $27^\circ\text{C}$ ($300{,}15$ K). Perubahan entropinya $\Delta S = 10 \times 0{,}45 \times \ln(300{,}15/600{,}15) = -3{,}117$ kJ/K. Latihan: Hitung perubahan entropi $5$ kg air cair ($c = 4{,}18$ kJ/(kg·K)) saat dipanaskan dari $20^\circ\text{C}$ ke $80^\circ\text{C}$.</p>
+  <p>Contoh: Blok baja $10$ kg ($c = 0{,}45$ kJ/(kg·K)) didinginkan dari $327^\circ\text{C}$ ($600{,}15$ K) ke $27^\circ\text{C}$ ($300{,}15$ K). Perubahan entropinya $\Delta S = 10 \times 0{,}45 \times \ln(300{,}15/600{,}15) = -3{,}118$ kJ/K. Latihan: Hitung perubahan entropi $5$ kg air cair ($c = 4{,}18$ kJ/(kg·K)) saat dipanaskan dari $20^\circ\text{C}$ ke $80^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak berlaku untuk logam atau cairan di dekat titik lebur/didih di mana kalor laten mendominasi.</p>
   <h4>Keterkaitan</h4>
@@ -1692,7 +1692,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah terpadu: (1) pastikan wadah terisolasi dan tidak ada air yang mendidih; (2) hitung $T_f$ (dalam K atau $^\circ\text{C}$ untuk neraca, wajib K untuk logaritma); (3) hitung $\Delta S_1$, $\Delta S_2$, dan jumlahkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Blok besi $5$ kg ($c = 0{,}45$ kJ/(kg·K)) pada $400^\circ\text{C}$ ($673{,}15$ K) dicelup ke $20$ kg air ($c = 4{,}18$ kJ/(kg·K)) pada $20^\circ\text{C}$ ($293{,}15$ K). Diperoleh $T_f = 29{,}96^\circ\text{C}$ ($303{,}11$ K), $\Delta S_{\text{besi}} = -1{,}7955$ kJ/K, $\Delta S_{\text{air}} = +2{,}7924$ kJ/K, sehingga $S_{\text{gen}} = +0{,}9969$ kJ/K. Latihan: Ulangi jika media celup diganti minyak ($c = 2{,}0$ kJ/(kg·K)) bermassa sama.</p>
+  <p>Contoh: Blok besi $5$ kg ($c = 0{,}45$ kJ/(kg·K)) pada $400^\circ\text{C}$ ($673{,}15$ K) dicelup ke $20$ kg air ($c = 4{,}18$ kJ/(kg·K)) pada $20^\circ\text{C}$ ($293{,}15$ K). Diperoleh $T_f = 29{,}96^\circ\text{C}$ ($303{,}11$ K), $\Delta S_{\text{besi}} = -1{,}7952$ kJ/K, $\Delta S_{\text{air}} = +2{,}7930$ kJ/K, sehingga $S_{\text{gen}} = +0{,}9978$ kJ/K. Latihan: Ulangi jika media celup diganti minyak ($c = 2{,}0$ kJ/(kg·K)) bermassa sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi tanpa pendidihan film uap lokal di permukaan logam panas; metalurgi transformasi fasa di luar Buku 62.</p>
   <h4>Keterkaitan</h4>
@@ -1952,7 +1952,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah hitung: (1) pastikan nilai eksponen $n$; (2) gunakan bentuk logaritma jika $n = 1$; (3) gunakan bentuk pangkat jika $n \ne 1$ dengan $T_1$ dalam K; (4) bandingkan hasil numerik ketiga kasus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Udara ($R = 0{,}287$ kJ/(kg·K), $k = 1{,}4$) pada $300$ K dimampatkan dari $100$ kPa ke $800$ kPa: isotermal membutuhkan $0{,}287 \times 300 \times \ln 8 = 179{,}04$ kJ/kg; politropik ($n = 1{,}3$) membutuhkan $230{,}16$ kJ/kg; isentropik ($n = 1{,}4$) membutuhkan $243{,}47$ kJ/kg. Latihan: Mengapa kompresor industri berpendingin air selalu berusaha mendekati $n = 1$?</p>
+  <p>Contoh: Udara ($R = 0{,}287$ kJ/(kg·K), $k = 1{,}4$) pada $300$ K dimampatkan dari $100$ kPa ke $800$ kPa: isotermal membutuhkan $0{,}287 \times 300 \times \ln 8 = 179{,}04$ kJ/kg; politropik ($n = 1{,}3$) membutuhkan $229{,}78$ kJ/kg; isentropik ($n = 1{,}4$) membutuhkan $244{,}53$ kJ/kg. Latihan: Mengapa kompresor industri berpendingin air selalu berusaha mendekati $n = 1$?</p>
   <h4>Batas Cakupan</h4>
   <p>Pendekatan ini mengasumsikan gas ideal tanpa kehilangan tekanan katup atau volume celah (clearance).</p>
   <h4>Keterkaitan</h4>
@@ -1977,7 +1977,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah desain awal: (1) hitung $P_x = \sqrt{P_1 P_2}$; (2) hitung kerja satu tingkat dari $P_1$ ke $P_x$; (3) kalikan $2$ untuk mendapatkan kerja total minimum; (4) bandingkan penghematan terhadap kompresi satu tingkat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Udara dimampatkan politropik ($n = 1{,}3$) dari $100$ kPa, $300$ K ke $900$ kPa. Tanpa intercooling: $w = 246{,}92$ kJ/kg. Dengan intercooling optimal ($P_x = \sqrt{100 \times 900} = 300$ kPa): $w_{\text{total}} = 2 \times 107{,}70 = 215{,}40$ kJ/kg (hemat $31{,}52$ kJ/kg atau $12{,}8\%$). Latihan: Generalisasikan rumus tekanan optimal untuk kompresi $N$ tingkat.</p>
+  <p>Contoh: Udara dimampatkan politropik ($n = 1{,}3$) dari $100$ kPa, $300$ K ke $900$ kPa. Tanpa intercooling: $w = 246{,}39$ kJ/kg. Dengan intercooling optimal ($P_x = \sqrt{100 \times 900} = 300$ kPa): $w_{\text{total}} = 2 \times 107{,}70 = 215{,}40$ kJ/kg (hemat $31{,}06$ kJ/kg atau $12{,}8\%$). Latihan: Generalisasikan rumus tekanan optimal untuk kompresi $N$ tingkat.</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi pressure drop intercooler nol dan pendinginan sempurna kembali ke $T_1$.</p>
   <h4>Keterkaitan</h4>
@@ -2132,7 +2132,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah terpadu: (1) selesaikan neraca massa $m_2 - m_1 = m_i - m_e$; (2) selesaikan Hukum I tak-tunak untuk mencari $T_2$ atau $Q$; (3) cari $s_1, s_2$ dan $s_i/s_e$; (4) substitusi ke neraca entropi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tangki adiabatik terisolasi berawal vakum ($m_1 = 0$) diisi udara dari saluran pada $T_i = 300$ K dan $P_i = 500$ kPa hingga $m_2 = 1$ kg. Dari Hukum I, $u_2 = h_i \implies T_2 = k T_i = 420$ K. Maka $S_{\text{gen}} = 1 \times (s_2 - s_i) = 1{,}005\ln(420/300) - 0 = +0{,}3381$ kJ/K. Latihan: Mengapa suhu akhir tangki naik $40\%$ meskipun tidak ada kalor masuk?</p>
+  <p>Contoh: Tangki adiabatik terisolasi berawal vakum ($m_1 = 0$) diisi udara dari saluran pada $T_i = 300$ K dan $P_i = 500$ kPa hingga tekanan tangki menyamai saluran $P_2 = P_i = 500$ kPa ($m_2 = 1$ kg). Dari Hukum I, $u_2 = h_i \implies T_2 = k T_i = 420$ K. Maka $S_{\text{gen}} = 1 \times (s_2 - s_i) = 1{,}005\ln(420/300) - 0 = +0{,}3381$ kJ/K. Latihan: Mengapa suhu akhir tangki naik $40\%$ meskipun tidak ada kalor masuk?</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya memodelkan satu ruang seragam (uniform-flow) tanpa distribusi gradien tekanan spasial di dalam tangki.</p>
   <h4>Keterkaitan</h4>
