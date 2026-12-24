@@ -34,7 +34,7 @@ permissions:
 
 concurrency:
   group: auditor-ai-${{ github.event.inputs.file_path || github.sha }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   audit-ai:
