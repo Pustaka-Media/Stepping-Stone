@@ -652,7 +652,7 @@
   <ul>
     <li>Volume bola berjejari r_p = 118,28 AU (~2,32×10⁴⁰ m³)</li>
     <li>Kerapatan massa minimum tersembunyi ρ_min = 3M/(4π r_p³)</li>
-    <li>Nilai ρ_min melampaui ~3,6×10¹⁵ M_⊙ pc⁻³</li>
+    <li>Nilai ρ_min ≈ 5,26×10¹⁵ M_⊙ pc⁻³ (~3,6×10⁻⁴ kg m⁻³)</li>
     <li>Ketidakstabilan gugus bintang gelap terhadap tabrakan dan evaporasi (<10⁸ tahun)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -704,7 +704,7 @@
   <ul>
     <li>UCLA/Keck (Do et al. 2019, fit utama): M = (3,975 ± 0,058)×10⁶ M_⊙, R_0 = 7,971 ± 0,059 kpc</li>
     <li>MPE/GRAVITY (2019): M = (4,154 ± 0,014)×10⁶ M_⊙, R_0 = 8,178 ± 0,025 kpc</li>
-    <li>Selisih kecil R_0 (~0,23 kpc) dan M (~0,19×10⁶ M_⊙) yang sejalan dalam rasio M/R_0</li>
+    <li>Selisih kecil R_0 (~0,21 kpc) dan M (~0,18×10⁶ M_⊙) yang sejalan dalam rasio M/R_0</li>
     <li>Peran rasio θ_g = GM/(c² R_0) yang hampir identik pada kedua tim</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -712,7 +712,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung nilai θ_g dalam μas dari kedua pasangan (M, R_0) untuk menguji konsistensi prediksi bayangan EHT.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Untuk Keck (3,975×10⁶ M_⊙, 7,971 kpc): θ_g = 4,923 μas. Untuk GRAVITY (4,154×10⁶ M_⊙, 8,178 kpc): θ_g = 5,014 μas. Selisihnya hanya 0,089 μas (~1,8%!) meski nilai M dan R_0 masing-masing berbeda ~4,6% dan ~2,8%. <strong>Latihan:</strong> Hitung persentase selisih M/R_0 antara Keck (Do et al. 2019) dan GRAVITY (2019) dan bandingkan terhadap selisih M saja.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk Keck (3,975×10⁶ M_⊙, 7,971 kpc): θ_g = 4,923 μas. Untuk GRAVITY (4,154×10⁶ M_⊙, 8,178 kpc): θ_g = 5,014 μas. Selisihnya hanya 0,091 μas (~1,85%!) meski nilai M dan R_0 masing-masing berbeda ~4,5% dan ~2,6%. <strong>Latihan:</strong> Hitung persentase selisih M/R_0 antara Keck (Do et al. 2019) dan GRAVITY (2019) dan bandingkan terhadap selisih M saja.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sejarah persaingan pribadi kedua tim; fokus pada sifat fisika data.</p>
   <h4>Keterkaitan</h4>
@@ -2036,7 +2036,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung selisih absolut kedua estimasi, bagi dengan akar jumlah kuadrat kedua ketidakpastian total, lalu telusuri perbedaan definisi model (misal titik nol koordinat) jika z > 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Bandingkan massa Sgr A* dari Do et al. 2019 Keck (3,975 ± 0,058 × 10⁶ M_⊙) terhadap GRAVITY 2019 (4,154 ± 0,014 × 10⁶ M_⊙): selisih ΔM = 0,179 × 10⁶ M_⊙ dan σ_gab = √(0,058² + 0,014²) = 0,060 × 10⁶ M_⊙, menghasilkan z = 0,179/0,05967 = 3,00σ. <strong>Latihan:</strong> Hitung nilai z-score antara pengukuran jarak R₀ Keck 2019 (7,946 ± 0,050 kpc) dan GRAVITY 2019 (8,178 ± 0,026 kpc), lalu sarankan satu sumber sistematik penyebab selisih tersebut.</p>
+  <p><strong>Contoh terhitung:</strong> Bandingkan massa Sgr A* dari Do et al. 2019 Keck (3,975 ± 0,058 × 10⁶ M_⊙) terhadap GRAVITY 2019 (4,154 ± 0,014 × 10⁶ M_⊙): selisih ΔM = 0,179 × 10⁶ M_⊙ dan σ_gab = √(0,058² + 0,014²) = 0,060 × 10⁶ M_⊙, menghasilkan z = 0,179/0,05967 = 3,00σ. <strong>Latihan:</strong> Hitung nilai z-score antara pengukuran jarak R₀ Keck 2019 (fit utama: 7,971 ± 0,059 kpc) dan GRAVITY 2019 (8,178 ± 0,026 kpc), lalu sarankan satu sumber sistematik penyebab selisih tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup teori keputusan Bayesian faktor Bayes B_12 secara mendalam.</p>
   <h4>Keterkaitan</h4>
@@ -2062,7 +2062,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Transformasikan seluruh stempel waktu ke TDB (Barycentric Dynamical Time), petakan posisi bintang S terhadap jangkar maser radio SiO, lalu verifikasi bahwa pergeseran relatif pusat Sgr A* konsisten dengan gerak semu Matahari mengelilingi pusat galaksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Merujuk angka Rømer delay orbit S2 pada Bab 6.D (~5,9 hari pada skala sumbu semi-mayor), masalah penyelarasan bingkai jangka panjang tampak pada gerak sejati semu Sgr A* sepanjang bidang galaksi (μ_l ≈ −6,379 mas/thn). Selama 27 tahun kampanye Keck/VLT (1992–2019), pusat koordinat Sgr A* bergeser sebesar 27 × 6,379 = 172,2 mas (0,172″) terhadap kerangka quasar latar belakang — lebih besar daripada seluruh sumbu semi-mayor orbit S2 (0,125″). <strong>Latihan:</strong> Hitung keterlambatan waktu Rømer maksimum jika inklinasi orbit S2 mendekati i ≈ 134,6° (faktor proyeksi sin i = 0,712) dan a = 1025,5 AU.</p>
+  <p><strong>Contoh terhitung:</strong> Merujuk angka Rømer delay orbit S2 pada Bab 6.D (~5,8 hari untuk aproksimasi Δz = 1000 AU, atau ~5,9 hari untuk a = 1025,5 AU), masalah penyelarasan bingkai jangka panjang tampak pada gerak sejati semu Sgr A* sepanjang bidang galaksi (μ_l ≈ −6,379 mas/thn). Selama 27 tahun kampanye Keck/VLT (1992–2019), pusat koordinat Sgr A* bergeser sebesar 27 × 6,379 = 172,2 mas (0,172″) terhadap kerangka quasar latar belakang — lebih besar daripada seluruh sumbu semi-mayor orbit S2 (0,125″). <strong>Latihan:</strong> Hitung keterlambatan waktu Rømer maksimum jika inklinasi orbit S2 mendekati i ≈ 134,6° (faktor proyeksi sin i = 0,712) dan a = 1025,5 AU.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menjabarkan kerangka referensi internasional ICRF3 untuk seluruh katalog quasar langit.</p>
   <h4>Keterkaitan</h4>
