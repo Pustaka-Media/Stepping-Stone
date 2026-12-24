@@ -9,6 +9,7 @@
 <li>Ogata, K. (2010). <em>Modern Control Engineering</em> (Ed. 5). Upper Saddle River: Prentice Hall.</li>
 <li>Nise, N. S. (2019). <em>Control Systems Engineering</em> (Ed. 8). Hoboken: Wiley.</li>
 <li>Franklin, G. F., Powell, J. D., &amp; Emami-Naeini, A. (2019). <em>Feedback Control of Dynamic Systems</em> (Ed. 8). New York: Pearson.</li>
+<li>Seborg, D. E., Edgar, T. F., Mellichamp, D. A., &amp; Doyle, F. J. (2016). <em>Process Dynamics and Control</em> (Ed. 4). Hoboken: Wiley.</li>
 <li>Dorf, R. C., &amp; Bishop, R. H. (2022). <em>Modern Control Systems</em> (Ed. 14). Hoboken: Pearson.</li>
 </ul>
 
@@ -527,7 +528,7 @@
   <h4>Tujuan</h4><p>Memetakan seluruh pole dan zero untuk memilih kandidat model sederhana yang paling akurat.</p>
   <h4>Poin bahasan</h4><p>Prosedur dimulai dari menghitung semua pole/zero, membuang pasangan pole-zero berdekatan (<em>near cancellation</em>), lalu membuang pole cepat (<code>≥ 5×</code> jauh) sambil menjaga <strong>gain DC tetap identik</strong>.</p>
   <h4>Definisi &amp; notasi</h4><p>Syarat utama: <code>G_red(0) = G_asli(0)</code> agar nilai <em>steady-state</em> tidak berubah (Franklin et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. <code>G(s) = 100 / ((s+2)(s+10)(s+5))</code>. 2. Pertahankan <code>(s+2)</code> dominan. 3. <code>G_red(s) = 1 / (0,5s + 1)</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>G(s) = 200 / ((s+2)(s+10)(s+20))</code> (rasio pole non-dominan: <code>10/2 = 5×</code> dan <code>20/2 = 10×</code>, memenuhi syarat <code>≥ 5×</code>). 2. Pertahankan <code>(s+2)</code> dominan dengan gain statik <code>K = 200 / (2×10×20) = 0,5</code>. 3. Diperoleh <code>G_red(s) = 0,5 / (0,5s + 1)</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Reduksi model yang baik menghasilkan kurva langkah yang sangat berimpit pada rentang waktu settling meski berbeda tipis di milidetik pertama. Latihan: cari model reduksi DC-match untuk <code>G(s) = 60 / ((s+3)(s+20))</code>.</p>
   <h4>Batas Cakupan</h4><p>Metode analitik awal sebelum simulasi numerik penuh.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 6 dan Bab 7.</p>
@@ -539,7 +540,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum kurva respons S-shape sistem industri menjadi tiga angka: <code>K</code>, <code>τ</code>, dan <code>θ</code>.</p>
   <h4>Poin bahasan</h4><p>Model <strong>FOPDT</strong> <code>G(s) = K·e^(−θs) / (τs + 1)</code> sangat populer di kontrol proses industri karena mewakili sistem orde tinggi lewat tiga parameter grafis sederhana.</p>
-  <h4>Definisi &amp; notasi</h4><p>Metode dua titik: baca <code>t_28</code> (saat <code>y = 28,3% K</code>) dan <code>t_63</code> (<code>63,2% K</code>), maka <code>τ = 1,5(t_63 − t_28)</code> dan <code>θ = t_63 − τ</code> (Nise, 2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Metode dua titik: baca <code>t_28</code> (saat <code>y = 28,3% K</code>) dan <code>t_63</code> (<code>63,2% K</code>), maka <code>τ = 1,5(t_63 − t_28)</code> dan <code>θ = t_63 − τ</code> (Seborg et al., 2016).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. <code>K = 10</code>, <code>t_28 = 4 s</code>, <code>t_63 = 10 s</code>. 2. <code>τ = 1,5 × 6 = 9 s</code>. 3. <code>θ = 10 − 9 = 1 s</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Ketiga angka <code>(K, τ, θ)</code> ini siap langsung dimasukkan ke tabel tuning PID Ziegler–Nichols atau Cohen–Coon pada Buku 74. Latihan: hitung <code>τ</code> dan <code>θ</code> jika <code>t_28 = 3 s</code> dan <code>t_63 = 7 s</code>.</p>
   <h4>Batas Cakupan</h4><p>Metode empiris praktis untuk plant monotonik tanpa overshoot.</p>
@@ -998,7 +999,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung penurunan posisi sudut ketika beban mekanis mendadak menggantung di lengan servo.</p>
   <h4>Poin bahasan</h4><p>Dengan pengendali proporsional murni (<code>K_p</code>), gangguan torsi langkah konstan <code>T_L</code> menghasilkan <strong>error posisi permanen</strong> yang sebanding dengan <code>T_L / K_p</code>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Error gangguan statis <code>e_ss_dist = −K_T_load / K_p</code> (Dorf &amp; Bishop, 2022).</p>
+  <h4>Definisi &amp; notasi</h4><p>Error gangguan statis <code>e_ss_dist = −(T_L · R_a) / (K_t · K_p)</code>, dengan <code>T_L</code> torsi beban konstan, <code>R_a</code> hambatan jangkar, dan <code>K_t</code> konstanta torsi motor (Dorf &amp; Bishop, 2022).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Beban lengan konstan menimbulkan error statis <code>5°</code> pada <code>K_p = 1</code>. 2. Naikkan <code>K_p = 5</code> → error turun jadi <code>1°</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Menambahkan aksi integral (PI/PID) menghapus error gravitasi tersebut secara penuh hingga <code>0°</code>. Latihan: mengapa gangguan gravitasi konstan pada lengan robot disebut <em>steady-state droop</em>?</p>
   <h4>Batas Cakupan</h4><p>Penerapan Bab 12 pada servo nyata.</p>
@@ -1042,8 +1043,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengambil <code>t_28</code> dan <code>t_63</code> dari log sensor suhu untuk mendapatkan model FOPDT lengkap.</p>
   <h4>Poin bahasan</h4><p>Jarak antara elemen pemanas dan termokopel selalu menimbulkan <strong>tunda waktu (<code>θ</code>)</strong> yang membuat kurva suhu berbentuk huruf S datar di awal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Metode dua titik: <code>τ = 1,5(t_63 − t_28)</code> dan <code>θ = t_63 − τ</code> (Franklin et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. <code>t_28 = 30 s</code>, <code>t_63 = 90 s</code>. 2. <code>τ = 1,5 × 60 = 90 s</code>. 3. <code>θ = 90 − 90 = 0</code> (atau jika <code>t_28 = 45 s</code>, <code>t_63 = 95 s</code> → <code>τ = 75 s</code>, <code>θ = 20 s</code>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Metode dua titik: <code>τ = 1,5(t_63 − t_28)</code> dan <code>θ = t_63 − τ</code> (Seborg et al., 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Dari log sensor suhu awal <code>T₀ = 25 °C</code> dengan perubahan daya pemanas <code>Δu = 100 W</code> menuju <code>T_ss = 75 °C</code> (<code>ΔT = 50 °C</code>), catat <code>t_28 = 45 s</code> dan <code>t_63 = 95 s</code>. 2. Terapkan rumus dua titik pada Bab 8/B: <code>τ = 1,5 × (95 − 45) = 75 s</code>. 3. Hitung <em>dead time</em>: <code>θ = 95 − 75 = 20 s</code> dan gain statik <code>K = 50 / 100 = 0,5 °C/W</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Rasio <code>θ / τ</code> menentukan tingkat kesulitan kendali oven: makin besar <code>θ / τ</code>, makin sulit mencegah overshoot. Latihan: hitung <code>τ</code>, <code>θ</code>, dan rasio <code>θ/τ</code> bila <code>t_28 = 50 s</code> dan <code>t_63 = 110 s</code>.</p>
   <h4>Batas Cakupan</h4><p>Identifikasi praktis tanpa bongkar alat.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan tuning PID Buku 74.</p>
@@ -1137,7 +1138,7 @@
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memeriksa pelacakan error tunak secara langsung menggunakan fungsi <code>forced_response()</code>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa pelacakan error tunak secara langsung menggunakan fungsi <code>forced_response()</code>.</p>
-  <h4>Poin bahasan</h4><p>Selain <em>step</em>, gunakan <code>forced_response(T, t, r)</code> untuk menyuntikkan sinyal <em>ramp</em> (<code>r = t</code>), <em>parabola</em> (<code>r = 0.5 <em> t</em>*2</code>), maupun gabungan gangguan beban langkah bertunda.</p>
+  <h4>Poin bahasan</h4><p>Selain <em>step</em>, gunakan <code>forced_response(T, t, r)</code> untuk menyuntikkan sinyal <em>ramp</em> (<code>r = t</code>), <em>parabola</em> (<code>r = 0.5 * t**2</code>), maupun gabungan gangguan beban langkah bertunda.</p>
   <h4>Definisi &amp; notasi</h4><p>Plot kurva error <code>e(t) = r(t) − y(t)</code> untuk memverifikasi rumus <code>1/K_v</code> dan <code>1/K_a</code> secara langsung (Dorf &amp; Bishop, 2022).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bentuk <code>r = t</code>. 2. Hitung <code>t, y = ctrl.forced_response(T, t, r)</code>. 3. Cek nilai akhir <code>r[-1] - y[-1]</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Verifikasi numerik sinyal <em>ramp</em> langsung membuktikan apakah sistem Type 1 benar-benar melacak sejajar dengan galat <code>1/K_v</code>. Latihan: bagaimana cara menyuntikkan gangguan langkah pada <code>t = 5 s</code> dalam skrip simulasi?</p>
@@ -1194,7 +1195,7 @@
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memastikan rumus yang tepat selalu dipasang ke fungsi alih yang sesuai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan rumus yang tepat selalu dipasang ke fungsi alih yang sesuai.</p>
-  <h4>Poin bahasan</h4><p><strong>Tipe sistem</strong> dan konstanta <code>K_p, K_v, K_a</code> dibaca dari <strong>lup terbuka <code>G(s)</code>. Sebaliknya, </strong>pole transien<strong>, <code>ζ</code>, <code>ω_n</code>, dan <code>%OS</code> dibaca dari </strong>lup tertutup <code>T(s)</code>.</p>
+  <h4>Poin bahasan</h4><p><strong>Tipe sistem</strong> dan konstanta <code>K_p, K_v, K_a</code> dibaca dari <strong>lup terbuka</strong> <code>G(s)</code>. Sebaliknya, <strong>pole transien</strong>, <code>ζ</code>, <code>ω_n</code>, dan <code>%OS</code> dibaca dari <strong>lup tertutup</strong> <code>T(s)</code>.</p>
   <h4>Definisi &amp; notasi</h4><p>Hubungan umpan balik satuan: <code>T(s) = G(s) / (1 + G(s))</code> (Franklin et al., 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Diberi <code>G(s) = 10/[s(s+2)]</code> → tipe 1, <code>K_v = 5</code>. 2. Bentuk <code>T(s) = 10/(s²+2s+10)</code> → <code>ω_n = √10</code>, <code>ζ = 1/√10</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Tertukar antara <code>G(s)</code> dan <code>T(s)</code> merupakan sumber kesalahan nomor satu pada ujian maupun analisis awal proyek. Latihan: jika diberi <code>T(s) = 9/(s²+3s+9)</code>, cari <code>G(s)</code> umpan balik satuannya terlebih dahulu sebelum menentukan <code>K_v</code>.</p>
