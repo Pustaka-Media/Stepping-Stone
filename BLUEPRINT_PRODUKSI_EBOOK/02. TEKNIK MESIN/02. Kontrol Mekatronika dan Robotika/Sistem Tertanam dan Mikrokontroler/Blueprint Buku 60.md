@@ -42,7 +42,7 @@
   <h4>Poin bahasan</h4><p>Firmware industri mengutamakan <strong>determinisme</strong> (waktu eksekusi dapat diprediksi) dibanding kelincahan fitur abstrak. Kode harus berjalan stabil tanpa henti selama bertahun-tahun tanpa kebocoran memori.</p>
   <h4>Definisi &amp; notasi</h4><p>Penggunaan memori statis menghilangkan risiko kegagalan alokasi saat waktu jalan (<em>runtime out-of-memory</em>) (Barr &amp; Massa, 2006).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung ukuran buffer maksimum di waktu kompilasi. 2. Gunakan alokasi array statis. 3. Verifikasi pemakaian di berkas <code>.map</code>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mengganti <code>float</code> dengan aritmetika <em>fixed-point</em> pada MCU 8-bit memangkas ukuran biner serta mempercepat siklus kendali puluhan kali lipat. Latihan: mengapa konsumsi RAM puncak lebih berbahaya pada MCU tanpa MMU?</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengganti <code>float</code> dengan aritmetika <em>fixed-point</em> pada MCU 8-bit memangkas ukuran Flash dari <code>~4,5 KB</code> pustaka <em>soft-float</em> menjadi di bawah <code>200 B</code> operasi integer serta menurunkan durasi siklus dari <code>~180 µs</code> menjadi di bawah <code>15 µs</code> pada MCU 8-bit <code>16 MHz</code>. Latihan: mengapa konsumsi RAM puncak lebih berbahaya pada MCU tanpa MMU?</p>
   <h4>Batas Cakupan</h4><p>Prinsip disiplin rekayasa firmware.</p>
   <h4>Keterkaitan</h4><p>Diperdalam pada Bab 6 tentang tata letak memori.</p>
   <h4>Kesalahan umum</h4><p>Menambahkan pustaka string dinamis berat pada papan dengan SRAM hanya <code>4 KB</code>.</p>
@@ -975,7 +975,7 @@
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali aturan praktis yang langsung meningkatkan keamanan kode tanpa memperlambat pengembangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali aturan praktis yang langsung meningkatkan keamanan kode tanpa memperlambat pengembangan.</p>
-  <h4>Poin bahasan</h4><p>Prioritas cepat: (1) <strong>D4.6</strong> tipe lebar pasti <code>stdint.h</code>; (2) <strong>D4.12</strong> larangan <code>malloc/free</code>; (3) <strong>R11.11</strong> cek <code>ptr != NULL</code> eksplisit; (4) <strong>R19.3</strong> larangan baca anggota union tidak aktif; (5) <strong>R15.x</strong> cabang <code>default</code> wajib di <code>switch</code>.</p>
+  <h4>Poin bahasan</h4><p>Prioritas cepat: (1) <strong>D4.6</strong> tipe lebar pasti <code>stdint.h</code>; (2) <strong>D4.12</strong> larangan <code>malloc/free</code>; (3) <strong>R11.11</strong> cek <code>ptr != NULL</code> eksplisit; (4) <strong>R19.3</strong> larangan baca anggota union tidak aktif; (5) <strong>R16.4</strong> cabang <code>default</code> wajib di <code>switch</code>.</p>
   <h4>Definisi &amp; notasi</h4><p>Aturan-aturan ini mencegah kelas error paling sering penyebab crash di sistem tertanam (MISRA, 2025).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Audit 1 berkas driver terhadap 5 aturan di atas. 2. Perbaiki temuan konversi tipe dan pengecekan <code>NULL</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Menjalankan pemeriksaan 5 aturan inti ini saja sudah membuat kualitas kode melompat drastis dibanding kode hobi biasa. Latihan: mana dari lima aturan tersebut yang paling sering dilanggar pemula saat mengolah protokol biner?</p>
