@@ -489,7 +489,7 @@
   <h4>Poin bahasan</h4><p>Kebocoran fluida dari sisi tekan ke sisi isap di ujung bilah, vorteks ujung, serta rumus aproksimasi Prandtl.</p>
   <h4>Definisi &amp; notasi</h4><p>Faktor ujung: $F_{\text{tip}} = \frac{2}{\pi}\arccos(e^{-f_{\text{tip}}})$ dengan $f_{\text{tip}} = \frac{B}{2}\frac{R - r}{r\sin\phi}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi $F_{\text{tip}}$ dan $F_{\text{hub}}$ pada setiap iterasi saat sudut $\phi$ berubah; pastikan nilai $F$ dibatasi $0 < F \le 1$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $B = 3$, $r/R = 0{,}95$, dan $\phi = 8^\circ$, didapat $f_{\text{tip}} = 0{,}567$ sehingga $F_{\text{tip}} = 0{,}60$ (beban efektif berkurang $40\%$ dekat ujung!). Latihan: hitung $F_{\text{tip}}$ di $r/R = 0{,}70$ pada $\phi = 12^\circ$. (Sumber: [S-2] Burton dkk., 2021).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $B = 3$, $r/R = 0{,}95$, dan $\phi = 8^\circ$, didapat $f_{\text{tip}} = 0{,}567$ sehingga $F_{\text{tip}} = 0{,}62$ (beban efektif berkurang sekitar $38\%$ dekat ujung!). Latihan: hitung $F_{\text{tip}}$ di $r/R = 0{,}70$ pada $\phi = 12^\circ$. (Sumber: [S-2] Burton dkk., 2021).</p>
   <h4>Batas Cakupan</h4><p>Tidak memodelkan geometri *winglet* lengkung khusus pada ujung bilah.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan secara fisik mengapa bilah selalu menyempit meruncing di dekat ujung.</p>
   <h4>Kesalahan umum</h4><p>Menetapkan $F = 1$ hingga tepat di ujung bilah sehingga gaya dorong dan torsi di zona ujung meleset terlalu besar.</p>
@@ -616,7 +616,7 @@
   <h4>Poin bahasan</h4><p>Rumus chord Betz tanpa wake rotation vs Schmitz dengan wake rotation, batas transportasi jalan raya ($c_{\max} \approx 4{,}5\text{–}5{,}0\ \text{m}$).</p>
   <h4>Definisi &amp; notasi</h4><p>Aproksimasi Betz: $c(r) = \frac{16\pi r}{B C_l}\frac{1}{9\lambda_r^2}$; bentuk Schmitz: $c(r) = \frac{16\pi r}{B C_l}\sin^2\left(\frac{1}{3}\arctan\frac{1}{\lambda_r}\right)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung chord ideal pada tiap stasiun, pangkas lonjakan berlebihan dekat hub agar lebar maksimum sesuai batas cetakan/logistik, lalu haluskan transisi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $B = 3$, $R = 57\ \text{m}$, $\lambda = 8$, dan $C_l = 1{,}0$, di $r/R = 0{,}50$ ($r = 28{,}5\ \text{m}$, $\lambda_r = 4$) rumus Schmitz memberi $c \approx 2{,}89\ \text{m}$. Latihan: hitung chord di $r/R = 0{,}80$ dengan rumus yang sama. (Sumber: [S-3] Hansen, 2015).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $B = 3$, $R = 57\ \text{m}$, $\lambda = 8$, dan $C_l = 1{,}0$, di $r/R = 0{,}50$ ($r = 28{,}5\ \text{m}$, $\lambda_r = 4$) rumus Schmitz memberi $c \approx 3{,}18\ \text{m}$. Latihan: hitung chord di $r/R = 0{,}80$ dengan rumus yang sama. (Sumber: [S-3] Hansen, 2015).</p>
   <h4>Batas Cakupan</h4><p>Optimasi aero-struktural gabungan (*multi-disciplinary design optimization*) berada di luar cakupan buku dasar.</p>
   <h4>Keterkaitan</h4><p>Berpasangan erat dengan pemilihan distribusi ketebalan $t/c$ di Subbab 9C.</p>
   <h4>Kesalahan umum</h4><p>Mengikuti rumus teoretis chord hingga mendekati $r = 0$ yang menghasilkan lebar chord raksasa tak mungkin diangkut truk.</p>
@@ -1464,7 +1464,7 @@
   <h4>Poin bahasan</h4><p>Buku 01 (sifat fluida udara), Buku 09–10 (lapisan batas lanjut), Buku 28 (geothermal), Buku 30 (PLTS/surya), Buku 34 (penyimpanan energi), Buku 35 (bauran EBT & kebijakan).</p>
   <h4>Definisi &amp; notasi</h4><p>Pemisahan tegas ini menjaga fokus Buku 29 tetap tajam pada aerodinamika bilah dan rekayasa pembangkit tenaga bayu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rujuk langsung definisi lintas buku alih-alih menulis ulang penurunan teori fluida dasar atau siklus termodinamika.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika pembaca ingin menghitung kapasitas baterai BESS untuk meredam intermitensi PLTB, rujuk Buku 34 (*Simpan untuk Nanti: Penyimpanan Energi Utilitas*). Latihan: sebutkan buku rujukan untuk analisis bauran tarif EBT nasional. (Sumber: [S-7] Kementerian ESDM RI, 2018).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika pembaca ingin menghitung kapasitas baterai BESS untuk meredam intermitensi PLTB, rujuk Buku 34 (*Simpan untuk Nanti: Penyimpanan Energi Utilitas*); pemetaan nomor buku mengikuti struktur kurikulum internal rumpun Konversi Energi. Latihan: sebutkan buku rujukan untuk analisis bauran tarif EBT nasional. (Sumber: [S-6] NREL, 2024).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perbandingan politis atau insentif pajak lintas negara.</p>
   <h4>Keterkaitan</h4><p>Sejalan dengan `Batas Cakupan` tingkat buku pada halaman depan.</p>
   <h4>Kesalahan umum</h4><p>Menyisipkan bab panjang teori perpindahan kalor atau siklus Rankine di dalam buku khusus turbin angin.</p>
