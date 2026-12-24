@@ -2,6411 +2,2136 @@
 
 <h2>Daftar Bab Buku 34</h2>
 
-<p><strong>Batas Cakupan:</strong> Ekspansi Hubble (redshift); CMB (gema); abundansi ringan (H, He, D, Li); mengapa Big Bang mengalahkan steady-state; batasan FLRW; angka-angka: H0, Ωm, ΩΛ; konstanta Hubble lokal versus CMB (tension). TIDAK membahas detail CMB (milik Buku 35 (Astrofisika, Kosmologi, dan Relativitas)), tidak membahas nukleosintesis (milik Buku 37 (Astrofisika, Kosmologi, dan Relativitas))</p>
+<p><strong>Identitas Buku:</strong> Bidang 03 (Fisika) · Cabang Astrofisika, Kosmologi, dan Relativitas · Rumpun Kosmologi dan Alam Semesta Awal · Blueprint Buku 34.</p>
+
+<p><strong>Batas Cakupan:</strong> Ekspansi Hubble (redshift); CMB (gema); abundansi ringan (H, He, D, Li); mengapa Big Bang mengalahkan steady-state; batasan FLRW; angka-angka: H0, Ωm, ΩΛ; konstanta Hubble lokal versus CMB (tension). TIDAK membahas detail CMB (milik Buku 35 (Astrofisika, Kosmologi, dan Relativitas)), tidak membahas nukleosintesis (milik Buku 37 (Astrofisika, Kosmologi, dan Relativitas)).</p>
+
+<ol>
+  <li>Bab 1: Peta Kosmologi dan Kedudukan Tiga Pilar Bukti</li>
+  <li>Bab 2: Hukum Hubble–Lemaître dan Ekspansi Kosmik</li>
+  <li>Bab 3: Pergeseran Merah Kosmologis dan Efek Relativistik</li>
+  <li>Bab 4: Tangga Jarak Kosmik untuk Mengukur H_0</li>
+  <li>Bab 5: Prinsip Kosmologis dan Metrik FLRW</li>
+  <li>Bab 6: Persamaan Friedmann dan Dinamika Faktor Skala</li>
+  <li>Bab 7: Parameter Kepadatan Ω_m, Ω_r, Ω_Λ, dan Kelengkungan</li>
+  <li>Bab 8: Waktu Kosmik, Usia Alam Semesta, dan Jarak Kosmologis</li>
+  <li>Bab 9: Latar Belakang Gelombang Mikro Kosmik sebagai Gema Termal</li>
+  <li>Bab 10: Spektrum Benda Hitam FIRAS dan Evolusi Suhu T(z)</li>
+  <li>Bab 11: Kelimpahan Unsur Ringan Primordial sebagai Pilar Ketiga</li>
+  <li>Bab 12: Deuterium, Helium-4, dan Masalah Litium-7</li>
+  <li>Bab 13: Model Steady-State dan Uji Empiris yang Menggugurkannya</li>
+  <li>Bab 14: Uji Tolman, Tired Light, dan Bukti Alternatif</li>
+  <li>Bab 15: Pengukuran H_0 Alam Semesta Awal dari CMB dan BAO</li>
+  <li>Bab 16: Pengukuran H_0 Lokal: Cepheid, TRGB, dan JAGB</li>
+  <li>Bab 17: Ketegangan Hubble (Hubble Tension) dan Hipotesis Penyelesaiannya</li>
+  <li>Bab 18: Sintesis Tiga Pilar, Kalibrasi Sistematika, dan Arah Masa Depan</li>
+</ol>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 1: Peta Kosmologi dan Kedudukan Tiga Pilar Bukti</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka ini memetakan bagaimana ekspansi kosmik, gema termal gelombang mikro, dan kelimpahan unsur ringan saling mengunci kerangka Big Bang panas dalam konteks cabang Astrofisika, Kosmologi, dan Relativitas.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>A. Arsitektur Empiris Model Big Bang Panas</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan tiga pilar observasi dalam hierarki bukti fisika modern.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membedakan peran independen ekspansi ruang, radiasi latar termal, dan nukleosintesis awal sebagai penguji simultan model kosmologi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Definisi kerja model Big Bang panas; konvergensi tiga era waktu berbeda (detik pertama, 380 ribu tahun, dan miliar tahun kini); perbedaan antara hipotesis ad-hoc dan prediksi terukur; peta alur buku.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Faktor skala a(t) (tak berdimensi, a(t_0) = 1); pergeseran merah kosmologis z = (1/a) − 1; suhu latar T_0 dalam kelvin (K); rasio barion-terhadap-foton η = n_b/n_γ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Verifikasi konsistensi lintas pilar dilakukan dengan membandingkan satu parameter bebas utama, yakni kepadatan barion Ω_b h^2, yang diturunkan terpisah dari kelimpahan deuterium primordial dan dari spektrum daya latar gelombang mikro kosmik (CMB).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Nilai Planck 2018 menghasilkan Ω_b h^2 = 0,02237 ± 0,00015 (setara η ≈ 6,12 × 10^−10). Latihan: Hitung selisih relatif (dalam persen) antara η = 6,12 × 10^−10 dan nilai acuan Cyburt et al. (2016) η = 6,10 × 10^−10; jawaban: (0,02 / 6,10) × 100% ≈ 0,33%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya memetakan posisi konseptual tiga pilar tanpa menurunkan persamaan Friedmann penuh maupun detail reaksi nuklir.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi landasan konseptual bagi Bab 2 (ekspansi), Bab 9 (CMB), dan Bab 11 (unsur ringan); melengkapi ikhtisar naratif Buku 33. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (batas Chandrasekhar 1,4 massa Matahari bagi katai putih); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap istilah Big Bang hanya merujuk pada ledakan titik di ruang kosong yang sudah ada sebelumnya, bukan pemuaian metrik ruang-waktu itu sendiri.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Konvensi Satuan, Konstanta Fisika, dan Skala Kosmik</h3></summary>
+  <p><strong>Catatan:</strong> Menstandarkan satuan astrofisika dan SI yang dipakai di seluruh buku.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti.</p>
-
+  <p>Pembaca mampu mengonversi jarak megaparsek, kecepatan resesi, suhu radiasi, dan kepadatan energi antar satuan SI dan satuan kosmologi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); kerangka kerja terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Satuan megaparsek (Mpc), tahun cahaya, gigatahun (Gyr), elektronvolt (eV); konversi konstanta Hubble H_0 ke s^−1; waktu Hubble t_H = 1/H_0; suhu dalam satuan energi k_B T.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>1 pc = 3,0857 × 10^16 m; 1 Mpc = 3,0857 × 10^22 m; c = 2,9979 × 10^8 m s^−1; k_B = 1,3806 × 10^−23 J K^−1 = 8,6173 × 10^−5 eV K^−1; 1 Gyr = 3,1557 × 10^16 s.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>H_0 [s^−1] = H_0 [km s^−1 Mpc^−1] × 10^3 / (3,0857 × 10^22 m); t_H = 1 / H_0 [s] dibagi 3,1557 × 10^16 s Gyr^−1 ≈ 977,8 / H_0 [Gyr].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk H_0 = 67,4 km s^−1 Mpc^−1, H_0 = 2,184 × 10^−18 s^−1 dan t_H = 977,8 / 67,4 = 14,51 Gyr. Latihan: Hitung t_H untuk H_0 = 73,0 km s^−1 Mpc^−1; jawaban: 977,8 / 73,0 = 13,39 Gyr (lebih singkat sekitar 1,12 Gyr).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sistem satuan geometri (G = c = 1) secara operasional karena seluruh perhitungan numerik buku tetap menampilkan dimensi fisik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti dengan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat aritmetika untuk seluruh perhitungan jarak, usia, dan kepadatan kritis pada Bab 2–17. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (anomali presesi perihelion Merkurius 43 detik busur per abad); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa mengalikan faktor 10^3 saat mengubah km s^−1 menjadi m s^−1 sehingga waktu Hubble meleset tiga orde magnitudo.</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Batas Klaim: Fakta Observasi versus Interpretasi Model</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan data mentah teleskop dari besaran turunan model.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti.</p>
-
+  <p>Pembaca mampu membedakan observabel langsung (fluks, spektrum, z, T_0) dari parameter yang bergantung pada asumsi ΛCDM (H_0 CMB, usia kosmik, Ω_Λ).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Observabel bebas model versus parameter inferensi; contoh skala sudut puncak akustik θ_*; mengapa ketidaksepakatan H_0 mencerminkan perbedaan antara inferensi alam semesta awal dan kalibrasi lokal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Derajat signifikansi statistik Z = |x_1 − x_2| / √(σ_1^2 + σ_2^2) dalam satuan simpangan baku σ; selang kepercayaan 68% (1σ) dan 95% (2σ).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk dua pengukuran independen x_1 ± σ_1 dan x_2 ± σ_2, uji konsistensi dihitung dengan kuadratur simpangan baku gabungan σ_gab = √(σ_1^2 + σ_2^2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: H_0 Planck = 67,4 ± 0,5 km s^−1 Mpc^−1 dan SH0ES = 73,04 ± 1,04 km s^−1 Mpc^−1 memberi selisih 5,64 dan σ_gab = √(0,25 + 1,0816) = 1,154, sehingga Z ≈ 4,89σ (≈ 5σ). Latihan: Hitung Z terhadap nilai CCHP JWST TRGB 68,81 ± 2,22 km s^−1 Mpc^−1; jawaban: Z = 1,41 / 2,276 ≈ 0,62σ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik Bayesian MCMC penuh untuk estimasi posterior parameter multi-dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi kerangka evaluasi bukti di Bab 15, Bab 16, dan Bab 17 tentang ketegangan Hubble. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deret utama menampung ±90% bintang; titik belok gugus menandai umur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjumlahkan simpangan baku secara linear (σ_1 + σ_2) alih-alih secara kuadratur, yang mengecilkan signifikansi ketegangan statistik.</p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Pembagian Peran Antara Buku 33, 34, 35, 37, dan 48</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan batas cakupan rumpun Kosmologi dan Alam Semesta Awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti.</p>
-
+  <p>Pembaca mampu mengidentifikasi topik yang dituntaskan di Buku 34 dan topik lanjutan yang didelegasikan ke buku tetangga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Matriks cakupan: Buku 33 (garis waktu umum), Buku 34 (validasi tiga pilar dan parameter inti), Buku 35 (peta anisotropi dan polarisasi CMB), Buku 37 (jaringan reaksi nuklir BBN), Buku 48 (relativitas umum formal).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Parameter batas cakupan editorial: kedalaman derivasi metrik, kompleksitas spektrum daya C_ℓ, dan penyelesaian numerik persamaan Boltzmann.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur kurasi cakupan: setiap bab Buku 34 hanya mempertahankan persamaan latar belakang homogen (tingkat orde-nol FLRW) dan parameter ringkasan empiris.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Suhu T_0 = 2,72548 K dibahas tuntas di Buku 34, sedangkan rasio tinggi puncak akustik ke-1 terhadap ke-2 di Buku 35. Latihan: Tentukan di buku mana pembahasan detail polarisasi B-mode CMB ditempatkan; jawaban: Buku 35.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas editorial bersifat mengikat bagi seluruh bab berikutnya untuk mencegah pengulangan materi lintas buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti untuk dipakai pada bab berikutnya, "Mekanisme di balik batasan FLRW". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: big Bang: Tiga Pilar Bukti dengan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga keterhubungan kurikuler langsung dengan Buku 33, Buku 35, Buku 37, dan Buku 48. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan pembuktian keberadaan CMB (Buku 34) dengan fisika rekombinasi plasma mikroskopik dan polarisasi (Buku 35).</p>
   </details>
 
+  <details>
+  <summary><h3>E. Kriteria Falsifiabilitas dan Uji Konsistensi Kosmologi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan syarat pengamatan yang dapat membatalkan model Big Bang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merumuskan kriteria falsifikasi empiris bagi ketiga pilar bukti.</p>
+  <h4>Poin bahasan</h4>
+  <p>Prediksi benda hitam tanpa distorsi besar; keberadaan hubungan suhu T(z) = T_0(1 + z); batas atas usia bintang tertua terhadap usia kosmik; perbandingan kelimpahan deuterium lokal dan quasar jauh.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Toleransi distorsi spektral Compton y dan potensial kimia μ; batas atas ages bintang gugus bola t_* ≤ t_0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Model Big Bang panas akan gugur apabila ditemukan objek primer berumur jauh melebihi t_0 terukur, kegagalan hukum T(z) = T_0(1 + z) pada awan gas jauh, atau rasio D/H primordial negatif/tak konsisten lintas awan quasar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada z = 2,34, hukum T(z) = T_0(1 + z) memprediksi T(2,34) = 2,72548 × 3,34 = 9,10 K. Latihan: Hitung suhu CMB yang seharusnya diamati pada z = 1,78; jawaban: 2,72548 × 2,78 = 7,58 K.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menguraikan kriteria falsifikasi makroskopik tanpa membahas uji modifikasi gravitasi orde tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan analisis komparatif Big Bang versus steady-state di Bab 13 dan uji tired light di Bab 14. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan teori ilmiah mustahil diuji karena peristiwa awal terjadi miliaran tahun lalu, padahal residu termal dan nuklirnya dapat diukur kini.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Mekanisme di balik batasan FLRW</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui bukti, data, dan contoh pendukung batasan FLRW; Penerapan batasan FLRW pada kasus nyata; Salah tafsir yang lazim mengenai batasan FLRW; Pertanyaan terbuka terkait batasan FLRW. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik batasan FLRW sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung batasan FLRW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian mekanisme di balik batasan FLRW. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batasan FLRW — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik batasan FLRW</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung batasan FLRW pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batasan FLRW sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Pembaca dikenalkan pada kosakata pokoknya — batasan FLRW — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik batasan FLRW, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batasan FLRW diringkas oleh pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batasan FLRW pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batasan FLRW dari awal sampai akhir: rumusan soal, penerapan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur pada batasan FLRW, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batasan FLRW yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batasan FLRW dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik batasan FLRW. Ruang subbab berikutnya ("Penerapan batasan FLRW pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batasan FLRW meletakkan bekal bagi seluruh rangkaian mekanisme di balik batasan FLRW. Ke depan, hasilnya diteruskan ke "Penerapan batasan FLRW pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batasan FLRW sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 2: Hukum Hubble–Lemaître dan Ekspansi Kosmik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan bukti empiris pertama Big Bang: korelasi linear antara jarak galaksi dan kecepatan resesi radial pada skala kosmologis.</p>
 
   <details>
-  <summary><h3>B. Penerapan batasan FLRW pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Pengamatan Awal Slipher, Lemaître, dan Hubble (1929)</h3></summary>
+  <p><strong>Catatan:</strong> Rekonstruksi data 24 nebula ekstragalaktik Hubble dan pemisahan kontribusi historis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian mekanisme di balik batasan FLRW. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batasan FLRW dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan peralihan dari data pergeseran garis spektrum Slipher menuju diagram kecepatan-jarak Hubble tahun 1929.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan batasan FLRW pada kasus nyata dalam mekanisme di balik batasan FLRW</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Katalog kecepatan radial Slipher; gagasan metrik memuai Lemaître (1927); sampel 24 galaksi Hubble dengan indikator bintang paling terang dan Cepheid; penyebab kemiringan awal ~500 km s^−1 Mpc^−1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batasan FLRW, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Istilah penyusunnya — batasan FLRW — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik batasan FLRW. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kecepatan radial v_r (km s^−1); jarak r (Mpc); koefisien Hubble historis K ≈ 500 km s^−1 Mpc^−1 pada makalah 1929; gerak matahari V_0 ≈ 280 km s^−1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batasan FLRW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batasan FLRW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Model regresi linier Hubble (1929) menulis r K + X cos α cos δ + Y sin α cos δ + Z sin δ = v untuk memisahkan gerak khusus Matahari dari ekspansi linier.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik batasan FLRW yang memuat batasan FLRW: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada batasan FLRW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batasan FLRW diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batasan FLRW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada NGC 7619 (v_koreksi = +3910 km s^−1), K = 500 memberi jarak 3910/500 = 7,82 Mpc. Latihan: Jika kalibrasi modern memakai H_0 = 70 km s^−1 Mpc^−1 untuk kecepatan resesi murni yang sama, berapa jaraknya? Jawaban: 3910/70 = 55,9 Mpc (7,1 kali lebih jauh akibat revisi kalibrasi Cepheid).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik batasan FLRW. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung batasan FLRW") dan subbab berikutnya ("Salah tafsir yang lazim mengenai batasan FLRW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas biografi panjang astronom; fokus pada data, metode kalibrasi awal, dan bias skala jarak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung batasan FLRW" sebagai bekal masuk; tanpa bekal itu, batasan FLRW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai batasan FLRW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membuka jalan bagi konsep pergeseran merah kosmologis di Bab 3 dan tangga jarak modern di Bab 4. Sumber rujukan utama: Hubble (1929), PNAS 15(3):168–173, doi:10.1073/pnas.15.3.168.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batasan FLRW ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deret utama menampung ±90% bintang; titik belok gugus menandai umur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira nilai Hubble 1929 meleset akibat kesalahan rumus matematis, padahal penyebab utamanya adalah pencampuran Cepheid populasi I dan II serta kekeliruan membedakan gugus H II dari bintang tunggal.</p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai batasan FLRW</h3></summary>
-
+  <summary><h3>B. Formulasi Modern Hukum Hubble–Lemaître</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan kecepatan resesi ekspansi ruang dari kecepatan Doppler klasik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian mekanisme di balik batasan FLRW. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batasan FLRW tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan hukum Hubble–Lemaître pada ranah jarak linear (z ≪ 1) beserta batas validitasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai batasan FLRW dalam mekanisme di balik batasan FLRW</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Bentuk linier v = H_0 d; mengapa ekspansi lokal tidak memuai sistem terikat gravitasi (Tata Surya, Bima Sakti, Grup Lokal); domain linear hingga z ≈ 0,1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batasan FLRW, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Istilah penyusunnya — batasan FLRW — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik batasan FLRW. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>v_rec kecepatan resesi kosmologis (km s^−1); d jarak tepat saat ini D_p(t_0) (Mpc); H_0 konstanta Hubble pada t_0 (km s^−1 Mpc^−1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batasan FLRW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batasan FLRW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>v_rec = H_0 d = (da/dt)|_{t_0} × χ, dengan χ adalah jarak komoving; pada z ≪ 1 berlaku cz ≈ H_0 d.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik batasan FLRW yang memuat batasan FLRW: diketahui dan ditanyakan ditulis lebih dulu, pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang diterapkan pada batasan FLRW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batasan FLRW diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batasan FLRW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Galaksi di gugus Coma dengan z = 0,0231 memiliki cz = 6925 km s^−1; untuk H_0 = 70 km s^−1 Mpc^−1 diperoleh d ≈ 98,9 Mpc. Latihan: Hitung kecepatan resesi perkiraan untuk galaksi pada d = 150 Mpc dengan H_0 = 67,4 km s^−1 Mpc^−1; jawaban: 10.110 km s^−1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik batasan FLRW. Ruang subbab sebelumnya ("Penerapan batasan FLRW pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait batasan FLRW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aproksimasi linear dibatasi untuk z < 0,1; pada z lebih besar wajib memakai integral jarak FLRW di Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan batasan FLRW pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, batasan FLRW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait batasan FLRW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kurva rotasi galaksi yang datar menuntut halo materi gelap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berlanjut langsung ke perhitungan kecepatan resesi superluminal semu di Bab 3B. Sumber rujukan utama: Hubble (1929), PNAS 15(3):168–173, doi:10.1073/pnas.15.3.168; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batasan FLRW ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menerapkan cz = H_0 d untuk kuasar ber-z = 3 dan menyimpulkan galaksi tersebut bergerak tiga kali kecepatan cahaya melalui ruang lokal.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait batasan FLRW</h3></summary>
-
+  <summary><h3>C. Kecepatan Pekuliar dan Aliran Hubble Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan gerak gravitasi lokal dari sinyal ekspansi kosmik murni.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian mekanisme di balik batasan FLRW. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batasan FLRW dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung galat relatif akibat kecepatan pekuliar pada pengukuran H_0 jarak dekat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait batasan FLRW dalam mekanisme di balik batasan FLRW</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; kerangka kerja terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Sumber gerak pekuliar (tarikan Gugus Virgo, Great Attractor); amplitudo tipikal v_pec ≈ 200–400 km s^−1; alasan survei H_0 memakai galaksi jauh pada 0,02 < z < 0,15.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batasan FLRW sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — batasan FLRW — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik batasan FLRW, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>v_obs = v_Hubble + v_pec,∥; galat fraksional δH_0/H_0 = v_pec,∥ / (H_0 d).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batasan FLRW diringkas oleh pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batasan FLRW pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk membatasi bias kecepatan pekuliar tunggal di bawah ε, jarak minimal sampel memenuhi d_min = v_pec / (ε H_0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batasan FLRW dari awal sampai akhir: rumusan soal, penerapan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc pada batasan FLRW, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batasan FLRW yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batasan FLRW dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada d = 20 Mpc (H_0 = 70), v_pec = 300 km s^−1 menimbulkan bias 300/1400 = 21,4%. Latihan: Hitung bias jika galaksi berada di d = 120 Mpc dengan v_pec = 300 km s^−1; jawaban: 300/8400 = 3,57%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik batasan FLRW dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai batasan FLRW") dan subbab berikutnya ("Sejarah singkat pemahaman tentang batasan FLRW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memodelkan medan kecepatan pekuliar 3D dari rekonstruksi densitas galaksi penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai batasan FLRW" sebagai bekal masuk; tanpa bekal itu, batasan FLRW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang batasan FLRW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batasan FLRW sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang batasan FLRW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian mekanisme di balik batasan FLRW. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batasan FLRW dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang batasan FLRW dalam mekanisme di balik batasan FLRW</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batasan FLRW sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — batasan FLRW — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik batasan FLRW, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batasan FLRW diringkas oleh pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batasan FLRW pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batasan FLRW dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada batasan FLRW, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batasan FLRW yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batasan FLRW dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik batasan FLRW dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait batasan FLRW") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan batasan FLRW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait batasan FLRW" sebagai bekal masuk; tanpa bekal itu, batasan FLRW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan batasan FLRW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batasan FLRW sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan batasan FLRW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian mekanisme di balik batasan FLRW. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batasan FLRW tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan batasan FLRW dalam mekanisme di balik batasan FLRW</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batasan FLRW sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Istilah penyusunnya — batasan FLRW — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik batasan FLRW. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batasan FLRW diringkas oleh pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batasan FLRW pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batasan FLRW dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada batasan FLRW, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batasan FLRW yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batasan FLRW dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik batasan FLRW. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang batasan FLRW") dan subbab berikutnya ("Sintesis sementara mengenai batasan FLRW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang batasan FLRW" sebagai bekal masuk; tanpa bekal itu, batasan FLRW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai batasan FLRW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batasan FLRW sebagai bahan mentahnya.</p>
-
+  <p>Menjelaskan syarat pemilihan sampel supernova Ia pada Bab 4D dan Bab 16. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada batasan FLRW rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik batasan FLRW. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap seluruh galaksi dekat seperti Andromeda (v_r ≈ −300 km s^−1) membantah ekspansi Hubble, padahal itu gerak pekuliar gravitasi Grup Lokal.</p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai batasan FLRW</h3></summary>
-
+  <summary><h3>D. Hubungan Diagram Hubble dengan Parameter Deselerasi q_0</h3></summary>
+  <p><strong>Catatan:</strong> Ekspansi Taylor faktor skala di sekitar era sekarang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian mekanisme di balik batasan FLRW. Pada akhir subbab, pembaca sanggup membedakan batasan FLRW dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik batasan FLRW.</p>
-
+  <p>Pembaca mampu mengekspresikan koreksi orde kedua diagram Hubble menggunakan parameter deselerasi q_0.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai batasan FLRW dalam mekanisme di balik batasan FLRW</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Deret Taylor a(t) di sekitar t_0; hubungan q_0 dengan percepatan/perlambatan ekspansi; tanda q_0 negatif pada alam semesta yang dipercepat energi gelap.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batasan FLRW sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Unsur istilah yang menyusunnya (batasan FLRW) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik batasan FLRW umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>q_0 = −(a ä / ȧ^2)|_{t_0} (tak berdimensi); parameter jerk j_0 sebagai orde ketiga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batasan FLRW diringkas oleh pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batasan FLRW pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk z moderat, jarak luminositas dinyatakan sebagai d_L(z) ≈ (c z / H_0) [1 + (1 − q_0) z / 2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batasan FLRW dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada batasan FLRW, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batasan FLRW yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batasan FLRW dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk ΛCDM datar (Ω_m = 0,315; Ω_Λ = 0,685), q_0 = Ω_m/2 − Ω_Λ = 0,1575 − 0,685 = −0,5275. Latihan: Hitung d_L(z = 0,2) dengan H_0 = 67,4 km s^−1 Mpc^−1 dan q_0 = −0,5275; jawaban: (299792 × 0,2 / 67,4) × [1 + 0,7638 × 0,2] = 889,6 × 1,1528 ≈ 1025,5 Mpc.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik batasan FLRW. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan batasan FLRW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ekspansi Taylor hanya akurat hingga z ≲ 0,5; untuk z > 0,5 dipakai integrasi numerik penuh di Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan batasan FLRW" sebagai bekal masuk; tanpa bekal itu, batasan FLRW kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik batasan FLRW untuk dipakai pada bab berikutnya, "Bukti dan data mengenai ekspansi Hubble (redshift)". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batasan FLRW sebagai bahan mentahnya.</p>
-
+  <p>Menjembatani kinematika Hubble ke dinamika Friedmann pada Bab 6 dan parameter Ω pada Bab 7. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan q_0 bernilai positif tetap hanya karena gravitasi bersifat tarik-menarik, tanpa memasukkan energi gelap Λ.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Isotropi Ekspansi dan Bukti Tidak Adanya Pusat Ekspansi</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa pengamat di galaksi mana pun melihat hukum Hubble yang sama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan secara aljabar vektor bahwa ekspansi seragam r(t) = a(t) x invarian terhadap pergeseran titik asal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Analogi geometris ruang memuai; pembuktian vektor v_{AB} = H(t) r_{AB}; ketiadaan pusat istimewa dalam ruang tiga dimensi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Vektor posisi tepat r_i(t) = a(t) x_i; posisi relatif r_{12} = r_2 − r_1; fungsi Hubble H(t) = ȧ/a.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>v_2 − v_1 = ȧ(x_2 − x_1) = (ȧ/a) a(x_2 − x_1) = H(t) (r_2 − r_1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tiga galaksi A, B, C segaris dengan x_B = 10, x_C = 25 Mpc; saat a(t_0)=1 dan H_0=70, B menjauh 700 km s^−1 dari A dan C menjauh 1050 km s^−1 dari B. Latihan: Jika pengamat pindah ke B, berapa kecepatan C terhadap B? Jawaban: 70 × (25 − 10) = 1050 km s^−1 (hukum sama persis).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan tidak ada anisotropi skala besar (yang diuji melalui CMB dipole di Buku 35).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendasari perumusan Prinsip Kosmologis dan metrik FLRW di Bab 5. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan Bima Sakti berada di pusat alam semesta karena semua galaksi jauh tampak menjauh dari kita.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Bukti dan data mengenai ekspansi Hubble (redshift)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui bukti, data, dan contoh pendukung ekspansi Hubble (redshift); Penerapan ekspansi Hubble (redshift) pada kasus nyata; Salah tafsir yang lazim mengenai ekspansi Hubble (redshift); Sejarah singkat pemahaman tentang ekspansi Hubble (redshift). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai ekspansi Hubble (redshift) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung ekspansi Hubble (redshift)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian bukti dan data mengenai ekspansi Hubble (redshift). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekspansi Hubble (redshift) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai ekspansi Hubble (redshift)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ekspansi Hubble (redshift) pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspansi Hubble (redshift), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Pembaca dikenalkan pada kosakata pokoknya — ekspansi Hubble (redshift) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai ekspansi Hubble (redshift), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspansi Hubble (redshift).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspansi Hubble (redshift), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai ekspansi Hubble (redshift) yang memuat ekspansi Hubble (redshift): diketahui dan ditanyakan ditulis lebih dulu, pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur diterapkan pada ekspansi Hubble (redshift) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspansi Hubble (redshift) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspansi Hubble (redshift), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai ekspansi Hubble (redshift). Ruang subbab berikutnya ("Penerapan ekspansi Hubble (redshift) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ekspansi Hubble (redshift) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai ekspansi Hubble (redshift). Ke depan, hasilnya diteruskan ke "Penerapan ekspansi Hubble (redshift) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 3: Pergeseran Merah Kosmologis dan Efek Relativistik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengklarifikasi fisika pergeseran panjang gelombang cahaya dalam ruang memuai dan membedakannya dari pergeseran Doppler kinematik maupun gravitasi.</p>
 
   <details>
-  <summary><h3>B. Penerapan ekspansi Hubble (redshift) pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Definisi Operasional Pergeseran Merah Spektroskopik</h3></summary>
+  <p><strong>Catatan:</strong> Pengukuran z langsung dari garis spektrum atom dan ion galaksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian bukti dan data mengenai ekspansi Hubble (redshift). Pada akhir subbab, pembaca sanggup membedakan ekspansi Hubble (redshift) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai ekspansi Hubble (redshift).</p>
-
+  <p>Pembaca mampu menghitung z dari pasangan panjang gelombang teramati dan laboratorium serta memverifikasi hubungan dengan faktor skala.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ekspansi Hubble (redshift) pada kasus nyata dalam bukti dan data mengenai ekspansi Hubble (redshift)</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Garis acuan optik (Hα 656,28 nm, [O III] 500,68 nm, Lyα 121,57 nm); hubungan exact 1 + z = λ_obs / λ_emit = 1 / a(t_emit); perbedaan z spektroskopik dan fotometrik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspansi Hubble (redshift) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (ekspansi Hubble (redshift)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai ekspansi Hubble (redshift) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>z = (λ_obs − λ_emit) / λ_emit (tak berdimensi); ν_obs = ν_emit / (1 + z).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspansi Hubble (redshift) bertumpu pada pakem cabang ini: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspansi Hubble (redshift) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1 + z = λ_obs / λ_emit = ν_emit / ν_obs = a(t_0) / a(t_emit).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai ekspansi Hubble (redshift) diambil kasus yang memuat ekspansi Hubble (redshift), lalu ekspansi Hubble (redshift) dikerjakan mengikuti pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspansi Hubble (redshift) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspansi Hubble (redshift) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Garis Hα teramati pada 787,54 nm memberi z = (787,54 − 656,28) / 656,28 = 0,2000 dan a(t_emit) = 1/1,2 = 0,8333. Latihan: Di mana garis Lyα (121,57 nm) teramati untuk galaksi pada z = 4,0? Jawaban: 121,57 × 5,0 = 607,85 nm (cahaya tampak oranye).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai ekspansi Hubble (redshift). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ekspansi Hubble (redshift)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemodelan template fotometrik (photo-z) beserta outlier statistiknya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai ekspansi Hubble (redshift) dengan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi besaran dasar bagi analisis spektrum CMB (Bab 10) dan kelimpahan deuterium quasar (Bab 12). Sumber rujukan utama: Hubble (1929), PNAS 15(3):168–173, doi:10.1073/pnas.15.3.168.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ekspansi Hubble (redshift), kekeliruan khas pembaca adalah tertukar antara ekspansi Hubble (redshift) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menuliskan hubungan frekuensi sebagai ν_obs = (1 + z) ν_emit sehingga membalik arah perubahan energi foton.</p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>B. Tiga Jenis Pergeseran Merah: Doppler, Gravitasi, dan Kosmologis</h3></summary>
+  <p><strong>Catatan:</strong> Perbandingan mekanisme fisis pemicu peregangan panjang gelombang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian bukti dan data mengenai ekspansi Hubble (redshift). Pada akhir subbab, pembaca sanggup membedakan ekspansi Hubble (redshift) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai ekspansi Hubble (redshift).</p>
-
+  <p>Pembaca mampu membedakan pergeseran Doppler relativistik khusus, pergeseran gravitasi, dan peregangan metrik kosmologis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ekspansi Hubble (redshift) dalam bukti dan data mengenai ekspansi Hubble (redshift)</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; dimensi hitung terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Mekanisme gerak lokal dalam ruang datar; potensial sumur gravitasi; peregangan gelombang sepanjang geodetik nol FLRW; batas di mana kecepatan resesi melebihi c.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspansi Hubble (redshift) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Unsur istilah yang menyusunnya (ekspansi Hubble (redshift)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai ekspansi Hubble (redshift) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Doppler: 1 + z_D = √((1+β)/(1−β)) dengan β = v/c; Gravitasi (Schwarzschild lemah): z_g ≈ GM/(Rc^2); Kosmologis: 1 + z_cos = 1/a.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspansi Hubble (redshift) diringkas oleh pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspansi Hubble (redshift) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Total pergeseran merah teramati mengikuti perkalian: 1 + z_obs = (1 + z_cos)(1 + z_pec)(1 + z_g).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspansi Hubble (redshift) dari awal sampai akhir: rumusan soal, penerapan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon pada ekspansi Hubble (redshift), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspansi Hubble (redshift) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspansi Hubble (redshift) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Kuasar dengan z_cos = 2,000 dan kecepatan pekuliar v_pec = +300 km s^−1 (β = 0,001) memberi 1 + z_obs ≈ 3,000 × 1,001 = 3,003 (koreksi z = +0,003). Latihan: Hitung β Doppler jika z = 2,0 dipaksa ditafsirkan sebagai Doppler relativistik murni; jawaban: β = ((1+z)^2 − 1)/((1+z)^2 + 1) = (9 − 1)/(9 + 1) = 0,80c.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai ekspansi Hubble (redshift) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan ekspansi Hubble (redshift) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rumus z_g hanya untuk medan lemah; sumur gravitasi ekstrem lubang hitam dibahas di Buku 48.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ekspansi Hubble (redshift) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspansi Hubble (redshift) sebagai bahan mentahnya.</p>
-
+  <p>Mencegah kekeliruan interpretasi kecepatan superluminal pada Bab 8 dan uji tired light di Bab 14. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ekspansi Hubble (redshift) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai ekspansi Hubble (redshift). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem anomali presesi perihelion Merkurius 43 detik busur per abad, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjumlahkan z secara aditif (z_cos + z_pec) pada z tinggi, yang mengabaikan suku silang z_cos × z_pec.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>C. Peregangan Waktu Kosmologis (Time Dilation)</h3></summary>
+  <p><strong>Catatan:</strong> Bukti kuat bahwa pergeseran merah disebabkan ekspansi ruang, bukan penyerapan energi foton.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian bukti dan data mengenai ekspansi Hubble (redshift). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekspansi Hubble (redshift) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memprediksi pelebaran kurva cahaya supernova Ia pada z tinggi dan menggunakannya untuk menguji hipotesis tired light.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ekspansi Hubble (redshift) dalam bukti dan data mengenai ekspansi Hubble (redshift)</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Fenomena selang waktu teramati Δt_obs = (1 + z) Δt_emit; verifikasi empiris pada kurva cahaya supernova Ia (Goldhaber et al. / survei modern); konsistensi dengan metrik FLRW.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspansi Hubble (redshift) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Unsur istilah yang menyusunnya (ekspansi Hubble (redshift)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai ekspansi Hubble (redshift) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Δt_emit durasi intrinsik di kerangka sumber (hari); Δt_obs durasi teramati di Bumi (hari).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspansi Hubble (redshift) bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspansi Hubble (redshift) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Dari ds^2 = 0 pada metrik FLRW: ∫_{t_e}^{t_o} dt/a(t) = konstan → dt_o/a(t_o) = dt_e/a(t_e) → Δt_obs = (1 + z) Δt_emit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai ekspansi Hubble (redshift) diambil kasus yang memuat ekspansi Hubble (redshift), lalu ekspansi Hubble (redshift) dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspansi Hubble (redshift) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspansi Hubble (redshift) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Supernova Ia memiliki durasi fase puncak khas Δt_emit = 20 hari; pada z = 0,85, kurva cahaya teramati berlangsung Δt_obs = 20 × 1,85 = 37,0 hari. Latihan: Jika durasi teramati sebuah supernova adalah 45,0 hari pada z = 1,25, berapa durasi intrinsiknya? Jawaban: 45,0 / 2,25 = 20,0 hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai ekspansi Hubble (redshift) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)") dan subbab berikutnya ("Sintesis sementara mengenai ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memodelkan parameter peregangan intrinsik (stretch) spesifik populasi supernova.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai ekspansi Hubble (redshift) dengan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Digunakan langsung sebagai argumen pemukul terhadap model tired light di Bab 14B. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap foton hanya kehilangan energi saat berjalan tanpa mengalami peregangan laju kedatangan foton per detik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>D. Energi Foton dan Kepadatan Energi Radiasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa energi radiasi turun sebagai a^−4 sementara materi hanya a^−3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian bukti dan data mengenai ekspansi Hubble (redshift). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekspansi Hubble (redshift) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menurunkan hukum peluruhan kepadatan energi radiasi ρ_r ∝ a^−4 dari pengenceran jumlah foton dan penurunan energi per foton.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ekspansi Hubble (redshift) dalam bukti dan data mengenai ekspansi Hubble (redshift)</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pengenceran volume V ∝ a^3; pergeseran energi E = hc/λ ∝ a^−1; kombinasi menghasilkan ρ_r ∝ a^−4; konsekuensi historis adanya era dominasi radiasi di alam semesta awal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspansi Hubble (redshift) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Istilah penyusunnya — ekspansi Hubble (redshift) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai ekspansi Hubble (redshift). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>ρ_r kepadatan energi radiasi (J m^−3); ρ_m kepadatan massa-energi materi non-relativistik (kg m^−3 atau J m^−3); z_eq pergeseran merah kesetaraan materi-radiasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspansi Hubble (redshift) diringkas oleh pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspansi Hubble (redshift) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>ρ_r(a) = ρ_{r,0} a^−4; ρ_m(a) = ρ_{m,0} a^−3; titik kesetaraan 1 + z_eq = Ω_m / Ω_r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspansi Hubble (redshift) dari awal sampai akhir: rumusan soal, penerapan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) pada ekspansi Hubble (redshift), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspansi Hubble (redshift) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspansi Hubble (redshift) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dengan Ω_m ≈ 0,315 dan Ω_r ≈ 9,2 × 10^−5 (foton + 3 neutrino relativistik), diperoleh 1 + z_eq = 0,315 / 9,2×10^−5 ≈ 3424 (z_eq ≈ 3423). Latihan: Berapa kali lipat kepadatan energi radiasi pada z = 1000 dibanding hari ini? Jawaban: (1001)^4 ≈ 1,004 × 10^12 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai ekspansi Hubble (redshift). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menganggap massa neutrino dapat diabaikan pada era awal z > z_eq.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai ekspansi Hubble (redshift) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspansi Hubble (redshift) sebagai bahan mentahnya.</p>
-
+  <p>Dasar bagi persamaan Friedmann multikomponen di Bab 6 dan suhu CMB T(z) di Bab 10. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira energi foton yang hilang akibat ekspansi harus tersimpan sebagai panas di suatu tempat tersembunyi, padahal konservasi energi global tidak berlaku dalam ruang-waktu FLRW yang bergantung waktu.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Reduksi Spektroskopi dan Koreksi Kerangka Rest-Frame</h3></summary>
+  <p><strong>Catatan:</strong> Prosedur standar koreksi heliosentris dan CMB pada pengukuran z.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah pergeseran merah heliosentris z_hel ke kerangka diam CMB z_CMB.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pengukuran kecepatan matahari terhadap CMB (v_⊙ ≈ 369,8 km s^−1); alasan perlunya transformasi kerangka sebelum membandingkan sampel galaksi lintas arah langit.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>z_hel pergeseran merah relatif terhadap Matahari; z_CMB relatif terhadap dipol CMB; θ sudut antara arah galaksi dan apeks dipol CMB.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1 + z_CMB = (1 + z_hel) / (1 + v_⊙ cos θ / c) pada aproksimasi non-relativistik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk galaksi tepat searah apeks dipol (θ = 0°, β = 369,8/299792 = 0,001233) dan z_hel = 0,0500, diperoleh 1 + z_CMB = 1,0500 / 1,001233 = 1,04871 (z_CMB = 0,04871). Latihan: Hitung selisih kecepatan yang ditimbulkan koreksi dipol tersebut; jawaban: c × 0,00129 ≈ 387 km s^−1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Detail pemetaan peta dipol CMB penuh dibahas di Buku 35.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjamin presisi kalibrasi z untuk pengukuran H_0 lokal pada Bab 16. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai z_hel mentah pada survei z < 0,05 yang dapat menimbulkan bias sistematis H_0 beberapa persen tergantung arah langit.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui pengertian angka-angka: H0, Ωm, ΩΛ dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar angka-angka: H0, Ωm, ΩΛ; Bukti, data, dan contoh pendukung angka-angka: H0, Ωm, ΩΛ; Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian angka-angka: H0, Ωm, ΩΛ dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Pada akhir subbab, pembaca sanggup membedakan angka-angka: H0 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian angka-angka: H0 dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti angka-angka: H0, Ωm, ΩΛ sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Pembaca dikenalkan pada kosakata pokoknya — angka-angka: H0 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur angka-angka: H0, Ωm, ΩΛ diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi angka-angka: H0, Ωm, ΩΛ pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus angka-angka: H0 dari awal sampai akhir: rumusan soal, penerapan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari pada angka-angka: H0, Ωm, ΩΛ, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data angka-angka: H0 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang angka-angka: H0, Ωm, ΩΛ dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, angka-angka: H0, Ωm, ΩΛ meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil angka-angka: H0, Ωm, ΩΛ sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 4: Tangga Jarak Kosmik untuk Mengukur H_0</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memaparkan rantai kalibrasi geometris hingga indikator jarak kosmik jauh yang memungkinkan pengukuran langsung konstanta Hubble.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
+  <summary><h3>A. Prinsip Tangga Jarak Tiga Anak Tangga</h3></summary>
+  <p><strong>Catatan:</strong> Memahami propagasi ketidakpastian dari paralaks hingga supernova Ia.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai angka-angka: H0 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memetakan keterkaitan anak tangga geometris, indikator populasi bintang, dan indikator aliran Hubble.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ</li>
-    <li>Pokok hubungan dasar angka-angka: H0 pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Anak tangga 1: paralaks Gaia, maser NGC 4258, bintang biner gerhana LMC; anak tangga 2: Cepheid, TRGB, JAGB; anak tangga 3: Supernova Ia; propagasi galat sistematis dari bawah ke atas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah angka-angka: H0, Ωm, ΩΛ, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Unsur istilah yang menyusunnya (angka-angka: H0) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Modulus jarak μ = m − M = 5 log_10(d / 10 pc); galat jarak fraksional σ_d / d ≈ 0,461 σ_μ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks angka-angka: H0, Ωm, ΩΛ.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>d [pc] = 10^{(μ + 5)/5}; jika σ_μ = 0,05 mag, maka σ_d/d ≈ (ln 10 / 5) × 0,05 = 0,023 (2,3%).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ yang memuat angka-angka: H0: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada angka-angka: H0, Ωm, ΩΛ baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada angka-angka: H0 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada LMC (μ = 18,477 mag), d = 10^{23,477/5} = 49.591 pc ≈ 49,6 kpc. Latihan: Hitung galat jarak dalam kpc jika σ_μ = 0,026 mag; jawaban: 0,4605 × 0,026 × 49,6 ≈ 0,59 kpc (1,2%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian angka-angka: H0, Ωm, ΩΛ dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik interferometri radio VLBI maser secara instrumental.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian angka-angka: H0, Ωm, ΩΛ dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan perbandingan SH0ES versus CCHP pada Bab 16. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada angka-angka: H0, Ωm, ΩΛ ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap galat pada tiap anak tangga tidak berkorelasi, padahal satu pergeseran kalibrasi jangkar menggeser seluruh nilai H_0 secara sistematis.</p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
+  <summary><h3>B. Jangkar Geometris: Paralaks, LMC, dan NGC 4258</h3></summary>
+  <p><strong>Catatan:</strong> Menilai ketepatan jangkar absolut penentu titik nol skala jarak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok angka-angka: H0 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membandingkan ketelitian tiga jangkar utama yang digunakan tim SH0ES dan CCHP.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung angka-angka: H0 pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Paralaks bintang Gaia EDR3/DR3; bintang biner gerhana terpisah (DEB) di LMC; megamaser air di piringan akresi NGC 4258; konvergensi ke ketelitian ~1%.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti angka-angka: H0, Ωm, ΩΛ sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Istilah penyusunnya — angka-angka: H0 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sudut paralaks p (detik busur); jarak d = 1 / p (pc); zero-point offset paralaks Gaia Δϖ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur angka-angka: H0, Ωm, ΩΛ diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi angka-angka: H0, Ωm, ΩΛ pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pada NGC 4258, percepatan dan kecepatan orbit Keplerian awan maser memberi jarak sudut-linier D = v^2 / a_c.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus angka-angka: H0 dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada angka-angka: H0, Ωm, ΩΛ, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data angka-angka: H0 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang angka-angka: H0, Ωm, ΩΛ dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bintang dengan p = 0,0020″ berjarak d = 500 pc; galat Δp = 0,00002″ memberi galat jarak 1%. Latihan: Hitung jarak galaksi jika d_LMC = 49,59 kpc dan selisih modulus ke NGC 4258 adalah Δμ = 10,92 mag; jawaban: μ_4258 = 18,477 + 10,92 = 29,397 mag (d ≈ 7,58 Mpc).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar angka-angka: H0, Ωm, ΩΛ") dan subbab berikutnya ("Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas mekanisme pemompaan populasi molekul air pada maser astrofisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil angka-angka: H0, Ωm, ΩΛ sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok angka-angka: H0 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai angka-angka: H0 dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah angka-angka: H0, Ωm, ΩΛ, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Istilah penyusunnya — angka-angka: H0 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks angka-angka: H0, Ωm, ΩΛ.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ yang memuat angka-angka: H0: diketahui dan ditanyakan ditulis lebih dulu, pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon diterapkan pada angka-angka: H0, Ωm, ΩΛ baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada angka-angka: H0 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung angka-angka: H0, Ωm, ΩΛ") dan subbab berikutnya ("Pertanyaan terbuka terkait angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat kalibrasi bagi Cepheid, TRGB, dan JAGB di subbab berikutnya dan Bab 16. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada angka-angka: H0, Ωm, ΩΛ ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan paralaks Gaia mentah tanpa koreksi pergeseran titik nol (zero-point offset) yang bergantung pada magnitudo dan warna bintang.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
+  <summary><h3>C. Hukum Periode–Luminositas Leavitt pada Cepheid</h3></summary>
+  <p><strong>Catatan:</strong> Mengkalibrasi lilin standar utama untuk galaksi induk supernova Ia.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil angka-angka: H0 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menggunakan hubungan Wesenheit bebas-debu bagi bintang Cepheid untuk menentukan modulus jarak galaksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait angka-angka: H0 dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Mekanisme pulsasi radial Cepheid; ketergantungan pada periode P dan metalisitas [Fe/H]; indeks magnitudo Wesenheit W_H untuk menekan pengaruh debu antarbintang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti angka-angka: H0, Ωm, ΩΛ sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Pembaca dikenalkan pada kosakata pokoknya — angka-angka: H0 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>W_H = m_H − R_H (m_V − m_I) (mag); periode pulsasi P (hari); parameter kemiringan b_W dan metalisitas γ_W.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur angka-angka: H0, Ωm, ΩΛ diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi angka-angka: H0, Ωm, ΩΛ pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>W_H = M_{W,0} + b_W (log_10 P − 1) + γ_W [Fe/H] + μ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus angka-angka: H0 dari awal sampai akhir: rumusan soal, penerapan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc pada angka-angka: H0, Ωm, ΩΛ, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data angka-angka: H0 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang angka-angka: H0, Ωm, ΩΛ dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk P = 10 hari (log_10 P = 1), [Fe/H] = 0, M_{W,0} = −5,90, dan W_H = 25,10 mag, diperoleh μ = 31,00 mag (d = 15,85 Mpc). Latihan: Jika ada dua Cepheid pada galaksi sama dengan [Fe/H] = 0 dan P = 31,62 hari (log P = 1,5) serta b_W = −3,30, berapa nilai W_H yang diharapkan? Jawaban: 31,00 − 5,90 − 1,65 = 23,45 mag.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas efek crowding piksel HST secara rinci (diulas di Bab 16B).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil angka-angka: H0, Ωm, ΩΛ sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok angka-angka: H0 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan angka-angka: H0 dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah angka-angka: H0, Ωm, ΩΛ, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — angka-angka: H0 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks angka-angka: H0, Ωm, ΩΛ.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ yang memuat angka-angka: H0: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada angka-angka: H0, Ωm, ΩΛ baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada angka-angka: H0 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami angka-angka: H0, Ωm, ΩΛ untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Digunakan untuk mengkalibrasi 42 supernova Ia dalam survei SH0ES 2022. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada angka-angka: H0, Ωm, ΩΛ ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan koreksi metalisitas γ_W [Fe/H] saat berpindah dari galaksi LMC miskin logam ke galaksi spiral kaya logam.</p>
   </details>
 
+  <details>
+  <summary><h3>D. Supernova Tipe Ia sebagai Indikator Kosmologis</h3></summary>
+  <p><strong>Catatan:</strong> Standarisasi luminositas ledakan katai putih di batas Chandrasekhar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan hubungan lebar-luminositas Phillips dan menghitung H_0 dari magnitudo puncak supernova Ia.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kesesuaian supernova Ia hingga jarak ratusan Mpc; koreksi lebar kurva cahaya dan warna debu; batas atas presisi akibat dispersi intrinsik ~0,12–0,15 mag.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Magnitudo absolut puncak terkalibrasi M_B^0 ≈ −19,25 mag (SH0ES); intercept diagram Hubble a_B.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>log_10 H_0 = (M_B^0 + 5 a_B + 25) / 5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dengan M_B^0 = −19,253 dan a_B = 0,71415, diperoleh log_10 H_0 = (−19,253 + 3,57075 + 25)/5 = 1,86355 → H_0 = 73,04 km s^−1 Mpc^−1. Latihan: Jika M_B^0 bergeser lebih redup sebesar +0,10 mag (menjadi −19,153), berapa nilai H_0 baru? Jawaban: log_10 H_0 = 1,88355 → H_0 = 76,48 km s^−1 Mpc^−1 (naik ~4,7%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fisika hidro-nuklir pembakaran karbon-oksigen katai putih tidak diturunkan di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan tangga jarak lokal ke pengukuran H_0 pada Bab 16. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh supernova Ia memiliki kecerlangan identik tanpa koreksi laju redup (stretch) dan warna.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Anggaran Ketidakpastian dan Korelasi Sistematika</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung galat total H_0 secara kuadratur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggabungkan ketidakpastian statistik dan sistematis tangga jarak dalam bentuk tabel anggaran galat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sumber galat utama: jangkar (~0,7%), fotometri/crowding Cepheid (~0,5%), sampel kalibrator SN Ia (~0,7%), aliran Hubble (~0,3%); mengapa penambahan sampel SN Ia tidak menghilangkan bias jangkar.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>σ_tot = √(σ_stat^2 + σ_sys^2); kontribusi varians fraksional f_i = σ_i^2 / σ_tot^2.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Propagasi galat relatif: (σ_{H_0}/H_0)^2 = (σ_jangkar/d)^2 + (σ_kalibrasi)^2 + (σ_SN)^2 + (σ_aliran)^2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Empat komponen galat relatif 0,8%, 0,6%, 0,9%, dan 0,4% menghasilkan √(0,64 + 0,36 + 0,81 + 0,16)% = √1,97% = 1,40%. Latihan: Berapa H_0 ± σ jika H_0 = 73,0 km s^−1 Mpc^−1 dan galat relatif total 1,40%? Jawaban: 73,0 ± 1,02 km s^−1 Mpc^−1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis matriks kovarians penuh antar galaksi diserahkan ke literatur teknis SH0ES.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat kritik sistematis terhadap perbedaan SH0ES dan CCHP di Bab 17. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengutip galat statistik kecil sambil mengabaikan komponen sistematis jangkar atau efek populasi bintang.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui penerapan mengapa Big Bang mengalahkan steady-state pada kasus nyata; Batas keabsahan dan kegagalan model mengapa Big Bang mengalahkan steady-state; Salah tafsir yang lazim mengenai mengapa Big Bang mengalahkan steady-state; Pertanyaan terbuka terkait mengapa Big Bang mengalahkan steady-state. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 5: Prinsip Kosmologis dan Metrik FLRW</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan dasar geometris model Big Bang: asumsi homogenitas dan isotropi skala besar serta batasan berlakunya metrik Friedmann–Lemaître–Robertson–Walker.</p>
 
   <details>
-  <summary><h3>A. Penerapan mengapa Big Bang mengalahkan steady-state pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Homogenitas, Isotropi, dan Skala Perata-rataan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan pada skala ruang mana Prinsip Kosmologis mulai berlaku.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa Big Bang mengalahkan steady-state — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan sifat homogen dan isotropi serta mengidentifikasi skala transisi kosmik (~100–300 Mpc).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan mengapa Big Bang mengalahkan steady-state pada kasus nyata dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Contoh ruang homogen tapi tak isotropi; ruang isotropi di satu titik tapi tak homogen; struktur filamen dan void di bawah 100 Mpc; konfirmasi isotropi dari CMB (ΔT/T ~ 10^−5) dan survei galaksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa Big Bang mengalahkan steady-state dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Pembaca dikenalkan pada kosakata pokoknya — mengapa Big Bang mengalahkan steady-state — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Skala homogenitas R_hom ≈ 100–150 h^−1 Mpc; fluktuasi densitas fraksional δρ/ρ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa Big Bang mengalahkan steady-state bertumpu pada pakem cabang ini: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa Big Bang mengalahkan steady-state dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prinsip Kosmologis berlaku bila untuk setiap bola berjari-jari R > R_hom, simpangan baku rata-rata kontras densitas memenuhi σ(R) ≪ 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state diambil kasus yang memuat mengapa Big Bang mengalahkan steady-state, lalu mengapa Big Bang mengalahkan steady-state dikerjakan mengikuti pakem kurva rotasi galaksi yang datar menuntut halo materi gelap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa Big Bang mengalahkan steady-state dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa Big Bang mengalahkan steady-state harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada R = 10 h^−1 Mpc, σ(R) ≈ 0,8 (sangat tak homogen); pada R = 200 h^−1 Mpc, σ(R) ≈ 0,03. Latihan: Mengapa klaster galaksi (R ~ 5 Mpc) tidak melanggar Prinsip Kosmologis? Jawaban: Karena prinsip itu hanya berlaku pada skala rata-rata di atas ~100–300 Mpc.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan statistik fungsi korelasi dua-titik galaksi ξ(r).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengapa Big Bang mengalahkan steady-state meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state dengan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendasari penulisan metrik FLRW di subbab B dan dinamika Friedmann di Bab 6. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengapa Big Bang mengalahkan steady-state, kekeliruan khas pembaca adalah tertukar antara mengapa Big Bang mengalahkan steady-state dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap alam semesta harus rata sempurna di skala planet atau galaksi agar metrik FLRW sah digunakan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model mengapa Big Bang mengalahkan steady-state</h3></summary>
-
+  <summary><h3>B. Bentuk Umum Metrik FLRW dan Kelengkungan Spasial k</h3></summary>
+  <p><strong>Catatan:</strong> Memahami arti fisis ketiga geometri tiga dimensi berkecepatan seragam.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa Big Bang mengalahkan steady-state — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membaca elemen garis FLRW dan membedakan ruang tertutup (k = +1), datar (k = 0), dan terbuka (k = −1).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state</li>
-    <li>Pokok kegagalan model mengapa Big Bang mengalahkan steady-state pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Koordinat komoving (r, θ, φ) versus jarak tepat; faktor skala a(t); tiga nilai indeks kelengkungan k; sifat ruang datar tanpa batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa Big Bang mengalahkan steady-state sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (mengapa Big Bang mengalahkan steady-state) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>ds^2 = −c^2 dt^2 + a^2(t) [dr^2 / (1 − k r^2) + r^2 (dθ^2 + sin^2 θ dφ^2)].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa Big Bang mengalahkan steady-state diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa Big Bang mengalahkan steady-state pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk ruang datar (k = 0), elemen garis tereduksi menjadi ds^2 = −c^2 dt^2 + a^2(t) (dr^2 + r^2 dΩ^2) dengan keliling lingkaran tepat 2π a(t) r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa Big Bang mengalahkan steady-state dari awal sampai akhir: rumusan soal, penerapan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R pada mengapa Big Bang mengalahkan steady-state, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa Big Bang mengalahkan steady-state yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa Big Bang mengalahkan steady-state dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada ruang tertutup (k = +1), sudut dalam segitiga kosmik besar berjumlah > 180°, dan keliling lingkaran kurang dari 2π r_p. Latihan: Tentukan tanda k jika pengamatan gabungan CMB+BAO menunjukkan Ω_k = −0,001 ± 0,002; jawaban: Konsisten dengan k = 0 (datar) di dalam 0,5σ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Ruang subbab sebelumnya ("Penerapan mengapa Big Bang mengalahkan steady-state pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Derivasi tensor kelengkungan Riemann dan persamaan Einstein penuh diserahkan ke Buku 48.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan mengapa Big Bang mengalahkan steady-state pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa Big Bang mengalahkan steady-state sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai mengapa Big Bang mengalahkan steady-state</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa Big Bang mengalahkan steady-state — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai mengapa Big Bang mengalahkan steady-state dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; kerangka kerja terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa Big Bang mengalahkan steady-state, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — mengapa Big Bang mengalahkan steady-state — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa Big Bang mengalahkan steady-state.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state yang memuat mengapa Big Bang mengalahkan steady-state: diketahui dan ditanyakan ditulis lebih dulu, pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm diterapkan pada mengapa Big Bang mengalahkan steady-state baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa Big Bang mengalahkan steady-state diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model mengapa Big Bang mengalahkan steady-state") dan subbab berikutnya ("Pertanyaan terbuka terkait mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model mengapa Big Bang mengalahkan steady-state" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Digunakan langsung untuk menghitung jarak kosmologis di Bab 8. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengapa Big Bang mengalahkan steady-state ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira k = 0 berarti alam semesta berbentuk bidang datar dua dimensi, bukan ruang tiga dimensi bergeometri Euklides.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait mengapa Big Bang mengalahkan steady-state</h3></summary>
-
+  <summary><h3>C. Koordinat Komoving dan Waktu Kosmik</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan pemuaian koordinat ruang dari gerak fisik lokal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengapa Big Bang mengalahkan steady-state dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengonversi jarak komoving menjadi jarak tepat pada sebarang pergeseran merah z.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait mengapa Big Bang mengalahkan steady-state dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pengamat fundamental yang diam relatif terhadap fluida kosmik; makna waktu kosmik seragam t; hubungan jarak tepat D_p(t) = a(t) χ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa Big Bang mengalahkan steady-state, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Unsur istilah yang menyusunnya (mengapa Big Bang mengalahkan steady-state) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>χ jarak komoving (Mpc); D_p(t) jarak tepat (Mpc); t waktu kosmik (Gyr).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa Big Bang mengalahkan steady-state.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>D_p(z) = a(z) χ(z) = χ(z) / (1 + z).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state yang memuat mengapa Big Bang mengalahkan steady-state: diketahui dan ditanyakan ditulis lebih dulu, pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih diterapkan pada mengapa Big Bang mengalahkan steady-state baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa Big Bang mengalahkan steady-state diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika sebuah galaksi pada z = 3 berada di jarak komoving χ = 6400 Mpc, maka jarak tepatnya saat cahaya dipancarkan adalah D_p(t_emit) = 6400 / 4 = 1600 Mpc. Latihan: Berapa jarak tepat galaksi tersebut saat ini (z = 0)? Jawaban: 6400 Mpc (4 kali lipat lebih jauh).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai mengapa Big Bang mengalahkan steady-state") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya berlaku bagi pengamat dengan kecepatan pekuliar nol terhadap kerangka CMB.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai mengapa Big Bang mengalahkan steady-state" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Pada akhir subbab, pembaca sanggup membedakan mengapa Big Bang mengalahkan steady-state dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa Big Bang mengalahkan steady-state sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — mengapa Big Bang mengalahkan steady-state — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa Big Bang mengalahkan steady-state diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa Big Bang mengalahkan steady-state pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa Big Bang mengalahkan steady-state dari awal sampai akhir: rumusan soal, penerapan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari pada mengapa Big Bang mengalahkan steady-state, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa Big Bang mengalahkan steady-state yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa Big Bang mengalahkan steady-state dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait mengapa Big Bang mengalahkan steady-state") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait mengapa Big Bang mengalahkan steady-state" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa Big Bang mengalahkan steady-state sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan definisi jarak luminositas dan jarak diameter sudut di Bab 8. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengapa Big Bang mengalahkan steady-state rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap cahaya menempuh jarak tepat awal 1600 Mpc sehingga waktu tempuhnya hanya 5,2 Gyr; nyatanya ruang terus memuai selama perjalanan cahaya.</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam mengapa Big Bang mengalahkan steady-state</h3></summary>
-
+  <summary><h3>D. Batasan dan Anomali Pengujian Prinsip Kosmologis</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi struktur berskala gigaparsek dan uji dipol kuasar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Pada akhir subbab, pembaca sanggup membedakan mengapa Big Bang mengalahkan steady-state dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state.</p>
-
+  <p>Pembaca mampu merangkum batas validitas empiris metrik FLRW dan mengidentifikasi klaim anomali terkini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam mengapa Big Bang mengalahkan steady-state dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Keberadaan struktur superbesar (seperti *Sloan Great Wall*); uji kesesuaian dipol CMB terhadap dipol radio/quasar (Ellis–Baldwin test); mengapa anomali kecil tidak serta-merta meruntuhkan FLRW orde nol.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa Big Bang mengalahkan steady-state dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — mengapa Big Bang mengalahkan steady-state — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dipol CMB v ≈ 369,8 km s^−1; batas atas kelengkungan |Ω_k| < 0,004 (95%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa Big Bang mengalahkan steady-state bertumpu pada pakem cabang ini: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa Big Bang mengalahkan steady-state dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji Ellis–Baldwin memprediksi amplitudo dipol jumlah sumber radio/quasar D = [2 + x(1 + α)] (v / c), dengan x kemiringan fungsi fluks dan α indeks spektral.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state diambil kasus yang memuat mengapa Big Bang mengalahkan steady-state, lalu mengapa Big Bang mengalahkan steady-state dikerjakan mengikuti pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa Big Bang mengalahkan steady-state dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa Big Bang mengalahkan steady-state harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk v = 370 km s^−1 (v/c = 0,00123), x = 1, dan α = 0,75, dipol yang diharapkan D = 3,75 × 0,00123 = 0,0046 (0,46%). Latihan: Jika pengukuran dipol quasar menemukan nilai 0,0092 (2 kali lipat), berapa kecepatan inferensi semunya? Jawaban: ~740 km s^−1 (sinyal ketegangan yang sedang aktif diteliti).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state") dan subbab berikutnya ("Sintesis sementara mengenai mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model alam semesta tak homogen penuh (Lemaître–Tolman–Bondi) hanya disinggung sebagai pembanding.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperkuat evaluasi kritis batas asumsi FLRW di Bab 17. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan keberadaan galat seleksi langit dan kalibrasi magnitudo saat menafsirkan anomali dipol katalog ekstragalaktik.</p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai mengapa Big Bang mengalahkan steady-state</h3></summary>
-
+  <summary><h3>E. Fluida Kosmik Sempurna dan Persamaan Keadaan w</h3></summary>
+  <p><strong>Catatan:</strong> Mendeskripsikan isi alam semesta dengan dua besaran termodinamika makroskopik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengapa Big Bang mengalahkan steady-state tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menentukan evolusi kepadatan energi ρ(a) untuk sebarang nilai parameter persamaan keadaan w.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai mengapa Big Bang mengalahkan steady-state dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Definisi tekanan isotropik P dan kepadatan energi ρ; nilai w = 0 (materi), w = 1/3 (radiasi), dan w = −1 (konstanta kosmologi Λ).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa Big Bang mengalahkan steady-state dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — mengapa Big Bang mengalahkan steady-state — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>w = P / (ρ c^2) (tak berdimensi); persamaan kontinuitas fluida.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa Big Bang mengalahkan steady-state bertumpu pada pakem cabang ini: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa Big Bang mengalahkan steady-state dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Integrasi dρ/da = −3(1 + w) ρ/a menghasilkan ρ(a) = ρ_0 a^{−3(1+w)}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state diambil kasus yang memuat mengapa Big Bang mengalahkan steady-state, lalu mengapa Big Bang mengalahkan steady-state dikerjakan mengikuti pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa Big Bang mengalahkan steady-state dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa Big Bang mengalahkan steady-state harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk radiasi (w = 1/3), eksponen adalah −3(4/3) = −4 sehingga ρ ∝ a^−4; untuk Λ (w = −1), eksponen 0 sehingga ρ = konstan. Latihan: Tentukan hukum peluruhan kepadatan energi jika w = −2/3 (dinding domain); jawaban: ρ ∝ a^−1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas fluida dengan viskositas curah (bulk viscosity) atau interaksi antar komponen gelap.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam mengapa Big Bang mengalahkan steady-state" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state untuk dipakai pada bab berikutnya, "Mekanisme di balik abundansi ringan (H, He, D, Li)". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada mengapa Big Bang mengalahkan steady-state dengan pakem anomali presesi perihelion Merkurius 43 detik busur per abad; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat langsung untuk menurunkan persamaan Friedmann dan percepatan kosmik di Bab 6. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan tekanan negatif energi gelap dengan gaya hisap ruang kosong; nyatanya dalam relativitas umum tekanan negatif menghasilkan gravitasi tolak.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Mekanisme di balik abundansi ringan (H, He, D, Li)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui bukti, data, dan contoh pendukung abundansi ringan (H, He, D, Li); Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li); Salah tafsir yang lazim mengenai abundansi ringan (H, He, D, Li); Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik abundansi ringan (H, He, D, Li) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung abundansi ringan (H, He, D, Li)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian mekanisme di balik abundansi ringan (H, He, D, Li). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai abundansi ringan (H — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik abundansi ringan (H, He, D, Li)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung abundansi ringan (H pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah abundansi ringan (H, He, D, Li), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Unsur istilah yang menyusunnya (abundansi ringan (H) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik abundansi ringan (H, He, D, Li) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks abundansi ringan (H, He, D, Li).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada abundansi ringan (H, He, D, Li), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik abundansi ringan (H, He, D, Li) yang memuat abundansi ringan (H: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K diterapkan pada abundansi ringan (H, He, D, Li) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada abundansi ringan (H diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada abundansi ringan (H, He, D, Li), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik abundansi ringan (H, He, D, Li). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, abundansi ringan (H, He, D, Li) meletakkan bekal bagi seluruh rangkaian mekanisme di balik abundansi ringan (H, He, D, Li). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 6: Persamaan Friedmann dan Dinamika Faktor Skala</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan persamaan gerak utama alam semesta FLRW dan solusi analitik untuk era radiasi, materi, dan energi gelap.</p>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)</h3></summary>
-
+  <summary><h3>A. Persamaan Friedmann Pertama dan Kepadatan Kritis</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan laju ekspansi H(t) dengan kandungan energi total dan kelengkungan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian mekanisme di balik abundansi ringan (H, He, D, Li). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok abundansi ringan (H tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung kepadatan kritis ρ_c,0 dan membaca keseimbangan suku materi, radiasi, kelengkungan, dan Λ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik abundansi ringan (H, He, D, Li)</li>
-    <li>Pokok kegagalan model abundansi ringan (H pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Asal heuristik Newtonian (energi mekanik cangkang bola) dan padanan relativitas umum; definisi kepadatan kritis ρ_c = 3H^2 / (8π G); arti fisik kelengkungan datar pada ρ = ρ_c.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti abundansi ringan (H, He, D, Li) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Unsur istilah yang menyusunnya (abundansi ringan (H) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik abundansi ringan (H, He, D, Li) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>H^2 = (8π G / 3) ρ − k c^2 / a^2 + Λ c^2 / 3; G = 6,6743 × 10^−11 m^3 kg^−1 s^−2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur abundansi ringan (H, He, D, Li) diringkas oleh pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi abundansi ringan (H, He, D, Li) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>ρ_c,0 = 3 H_0^2 / (8π G) ≈ 1,878 × 10^−26 h^2 kg m^−3 (dengan h = H_0 / 100).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus abundansi ringan (H dari awal sampai akhir: rumusan soal, penerapan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon pada abundansi ringan (H, He, D, Li), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data abundansi ringan (H yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang abundansi ringan (H, He, D, Li) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk H_0 = 67,4 km s^−1 Mpc^−1 (h = 0,674), ρ_c,0 = 1,878×10^−26 × 0,4543 = 8,53 × 10^−27 kg m^−3 (≈ 5,1 proton m^−3). Latihan: Hitung ρ_c,0 untuk H_0 = 73,0 (h = 0,730); jawaban: 1,001 × 10^−26 kg m^−3 (≈ 6,0 proton m^−3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung abundansi ringan (H, He, D, Li)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Derivasi komponen-00 persamaan medan Einstein tidak dilakukan di buku ini (milik Buku 48).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil abundansi ringan (H, He, D, Li) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai abundansi ringan (H, He, D, Li)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian mekanisme di balik abundansi ringan (H, He, D, Li). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok abundansi ringan (H tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai abundansi ringan (H dalam mekanisme di balik abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — abundansi ringan (H — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik abundansi ringan (H, He, D, Li), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik abundansi ringan (H, He, D, Li) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)") dan subbab berikutnya ("Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan mekanisme di balik abundansi ringan (H, He, D, Li) dengan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi fondasi aljabar bagi definisi parameter Ω di Bab 7. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada abundansi ringan (H, He, D, Li), kekeliruan khas pembaca adalah tertukar antara abundansi ringan (H dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap kepadatan kritis ρ_c bernilai tetap sepanjang sejarah alam semesta, padahal ρ_c(t) turun drastis mengikuti H^2(t).</p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)</h3></summary>
-
+  <summary><h3>B. Persamaan Percepatan dan Syarat Percepatan Kosmik</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis kapan ekspansi melambat versus dipercepat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian mekanisme di balik abundansi ringan (H, He, D, Li). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil abundansi ringan (H dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan persamaan Friedmann kedua untuk menentukan ambang batas w < −1/3.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait abundansi ringan (H dalam mekanisme di balik abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Peran tekanan aktif ρ + 3P/c^2 dalam relativitas umum; alasan materi (w = 0) dan radiasi (w = 1/3) selalu memperlambat ekspansi; syarat percepatan untuk energi gelap.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti abundansi ringan (H, He, D, Li) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Istilah penyusunnya — abundansi ringan (H — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik abundansi ringan (H, He, D, Li). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>ä / a = −(4π G / 3)(ρ + 3P/c^2) + Λ c^2 / 3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur abundansi ringan (H, He, D, Li) diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi abundansi ringan (H, He, D, Li) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk fluida tunggal berparameter w, ä > 0 menuntut 1 + 3w < 0 → w < −1/3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus abundansi ringan (H dari awal sampai akhir: rumusan soal, penerapan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R pada abundansi ringan (H, He, D, Li), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data abundansi ringan (H yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang abundansi ringan (H, He, D, Li) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dalam ΛCDM (Ω_m = 0,315; Ω_Λ = 0,685), peralihan dari perlambatan ke percepatan terjadi saat Ω_m(1+z)^3 = 2 Ω_Λ → 1 + z = (1,37/0,315)^{1/3} = 1,632 → z_acc ≈ 0,63. Latihan: Hitung z_acc jika Ω_m = 0,30 dan Ω_Λ = 0,70; jawaban: (1,40/0,30)^{1/3} − 1 ≈ 0,67.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik abundansi ringan (H, He, D, Li) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai abundansi ringan (H, He, D, Li)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menganggap w = −1 konstan; model w_0–w_a dibahas ringkas di Bab 7D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil abundansi ringan (H, He, D, Li) sebagai bahan mentahnya.</p>
-
+  <p>Menjelaskan tanda negatif q_0 pada Bab 2D dan mendasari diskusi energi gelap di Bab 7. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka percepatan kosmik dimulai sejak Big Bang, padahal alam semesta baru mulai mengalami percepatan sekitar ~6 miliar tahun lalu (z ≈ 0,63).</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang abundansi ringan (H, He, D, Li)</h3></summary>
-
+  <summary><h3>C. Solusi Era Dominasi Radiasi dan Dominasi Materi</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan hukum pangkat a(t) pada masing-masing era tunggal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian mekanisme di balik abundansi ringan (H, He, D, Li). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil abundansi ringan (H dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menurunkan dan membandingkan laju pertumbuhan faktor skala serta usia kosmik t(H) di era radiasi dan materi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang abundansi ringan (H dalam mekanisme di balik abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Solusi Einstein–de Sitter (k=0, Ω_m=1): a(t) ∝ t^{2/3}; solusi era radiasi (k=0, Ω_r=1): a(t) ∝ t^{1/2}; keberadaan singularitas formal t = 0 pada model klasik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kurva rotasi galaksi yang datar menuntut halo materi gelap. Istilah penyusunnya — abundansi ringan (H — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik abundansi ringan (H, He, D, Li). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Era radiasi: H(t) = 1/(2t); Era materi: H(t) = 2/(3t).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk fluida tunggal datar: a(t) = (t/t_0)^{2/[3(1+w)]}, sehingga usia t_0 = 2 / [3(1+w) H_0].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk model Einstein–de Sitter (w=0) dengan H_0 = 67,4 (t_H = 14,51 Gyr), usia alam semesta hanya t_0 = (2/3) × 14,51 = 9,67 Gyr—lebih muda dari bintang gugus bola tertua (~13 Gyr). Latihan: Hitung t_0 pada era radiasi murni (w=1/3) untuk t_H yang sama; jawaban: 0,5 × 14,51 = 7,26 Gyr.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik abundansi ringan (H, He, D, Li) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model fluida tunggal mengabaikan transisi kontinu antar era dan peran Λ.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan mekanisme di balik abundansi ringan (H, He, D, Li) dengan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Membuktikan mengapa alam semesta membutuhkan Ω_Λ > 0 agar t_0 ≥ 13,8 Gyr di Bab 8. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan usia alam semesta dengan waktu Hubble 1/H_0 tanpa faktor pengali dinamika era.</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam abundansi ringan (H, He, D, Li)</h3></summary>
-
+  <summary><h3>D. Solusi Era Dominasi Energi Gelap (de Sitter)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami ekspansi eksponensial saat materi telah sangat encer.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian mekanisme di balik abundansi ringan (H, He, D, Li). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok abundansi ringan (H tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung faktor perbesaran skala eksponensial dan waktu pelipatan ganda ruang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam abundansi ringan (H dalam mekanisme di balik abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Sifat H = H_Λ = √(Λ c^2 / 3) konstan; solusi a(t) ∝ exp(H_Λ t); horizon peristiwa kosmik masa depan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Unsur istilah yang menyusunnya (abundansi ringan (H) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik abundansi ringan (H, He, D, Li) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>H_Λ = H_0 √Ω_Λ (s^−1); waktu e-folding τ_e = 1 / H_Λ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>a(t) = a_1 exp[H_Λ (t − t_1)], sehingga waktu pelipatan ganda adalah t_2 = ln 2 / H_Λ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dengan H_0 = 67,4 dan Ω_Λ = 0,685, H_Λ = 55,8 km s^−1 Mpc^−1 (τ_e = 977,8/55,8 = 17,52 Gyr). Latihan: Hitung waktu yang dibutuhkan ruang untuk memuai 2 kali lipat di era de Sitter penuh; jawaban: 0,693 × 17,52 = 12,14 Gyr.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang abundansi ringan (H, He, D, Li)") dan subbab berikutnya ("Sintesis sementara mengenai abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori medan skalar inflasi awal (dibahas di Buku 36).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan mekanisme di balik abundansi ringan (H, He, D, Li) dengan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup analisis tiga rezim klasik sebelum menggabungkannya secara numerik di Bab 7 dan 8. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ekspansi eksponensial masa depan akan merobek atom dan planet, padahal Λ konstan (w = −1) hanya mempercepat skala antar-gugus galaksi.</p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai abundansi ringan (H, He, D, Li)</h3></summary>
-
+  <summary><h3>E. Singularitas Awal dan Batas Fisika Klasik</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan secara jujur batas berlakunya persamaan Friedmann mendekati t → 0.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian mekanisme di balik abundansi ringan (H, He, D, Li). Pada akhir subbab, pembaca sanggup membedakan abundansi ringan (H dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik abundansi ringan (H, He, D, Li).</p>
-
+  <p>Pembaca mampu mengidentifikasi skala Planck sebagai batas akhir keabsahan relativitas umum klasik dalam model Big Bang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai abundansi ringan (H dalam mekanisme di balik abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; dimensi hitung terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Teorema singularitas Hawking–Penrose dalam batas klasik; waktu Planck t_P ≈ 5,39 × 10^−44 s dan energi Planck E_P ≈ 1,22 × 10^19 GeV; perbedaan antara ‘t=0 matematis’ dan ‘awal yang masih belum terjelaskan’.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah abundansi ringan (H, He, D, Li), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (abundansi ringan (H) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik abundansi ringan (H, He, D, Li) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>t_P = √(ℏ G / c^5); E_P = √(ℏ c^5 / G).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks abundansi ringan (H, He, D, Li).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada abundansi ringan (H, He, D, Li), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Selama t ≫ t_P dan k_B T ≪ E_P, persamaan Friedmann klasik berlaku akurat; pada t ≤ t_P efek gravitasi kuantum mendominasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik abundansi ringan (H, He, D, Li) yang memuat abundansi ringan (H: diketahui dan ditanyakan ditulis lebih dulu, pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc diterapkan pada abundansi ringan (H, He, D, Li) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada abundansi ringan (H diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada abundansi ringan (H, He, D, Li), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada masa BBN (t ≈ 1 s, k_B T ≈ 1 MeV), rasio E/E_P ≈ 10^−3 / 1,22×10^19 ≈ 8 × 10^−23, sehingga fisika klasik sangat valid. Latihan: Hitung rasio E/E_P saat rekombinasi CMB (k_B T ≈ 0,3 eV); jawaban: ~2,5 × 10^−29.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas spekulasi gravitasi kuantum loop atau teori dawai.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik abundansi ringan (H, He, D, Li) untuk dipakai pada bab berikutnya, "Studi kasus: ekspansi Hubble (redshift) pada sistem nyata". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjaga objektivitas epistemologis Buku 34 terhadap batasan model FLRW. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan model Big Bang membuktikan penciptaan alam semesta dari ketiadaan mutlak pada t = 0.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Studi kasus: ekspansi Hubble (redshift) pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui penerapan ekspansi Hubble (redshift) pada kasus nyata; Batas keabsahan dan kegagalan model ekspansi Hubble (redshift); Salah tafsir yang lazim mengenai ekspansi Hubble (redshift); Sejarah singkat pemahaman tentang ekspansi Hubble (redshift). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: ekspansi Hubble (redshift) pada sistem nyata sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 7: Parameter Kepadatan Ω_m, Ω_r, Ω_Λ, dan Kelengkungan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah inventaris massa-energi alam semesta dalam model standar ΛCDM beserta nilai presisi terkini dari Planck dan DESI.</p>
 
   <details>
-  <summary><h3>A. Penerapan ekspansi Hubble (redshift) pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Definisi Parameter Kepadatan Tak Berdimensi Ω_i</h3></summary>
+  <p><strong>Catatan:</strong> Menormalkan seluruh komponen energi terhadap kepadatan kritis saat ini.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian studi kasus: ekspansi Hubble (redshift) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan ekspansi Hubble (redshift) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: ekspansi Hubble (redshift) pada sistem nyata.</p>
-
+  <p>Pembaca mampu menulis persamaan Friedmann tak berdimensi E(z) = H(z)/H_0 dan memverifikasi aturan jumlah Ω.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ekspansi Hubble (redshift) pada kasus nyata dalam studi kasus: ekspansi Hubble (redshift) pada sistem nyata</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Definisi Ω_i = ρ_{i,0} / ρ_{c,0}; kontribusi Ω_m = Ω_b + Ω_c (barion + materi gelap dingin); radiasi Ω_r; konstanta kosmologi Ω_Λ; kelengkungan Ω_k = −k c^2 / (a_0^2 H_0^2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspansi Hubble (redshift) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Istilah penyusunnya — ekspansi Hubble (redshift) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: ekspansi Hubble (redshift) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ω_m + Ω_r + Ω_Λ + Ω_k = 1; E^2(z) = Ω_r (1+z)^4 + Ω_m (1+z)^3 + Ω_k (1+z)^2 + Ω_Λ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspansi Hubble (redshift) diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspansi Hubble (redshift) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk sembarang z, laju ekspansi dihitung via H(z) = H_0 E(z).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspansi Hubble (redshift) dari awal sampai akhir: rumusan soal, penerapan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc pada ekspansi Hubble (redshift), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspansi Hubble (redshift) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspansi Hubble (redshift) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada z = 1 dengan Ω_m = 0,315, Ω_Λ = 0,685, dan Ω_r ≈ 0, Ω_k = 0: E^2(1) = 0,315 × 8 + 0,685 = 3,205 → E(1) = 1,790 → H(1) = 67,4 × 1,790 = 120,7 km s^−1 Mpc^−1. Latihan: Hitung H(z=2) dengan parameter sama; jawaban: E^2(2) = 0,315 × 27 + 0,685 = 9,190 → H(2) = 67,4 × 3,032 = 204,3 km s^−1 Mpc^−1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: ekspansi Hubble (redshift) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengabaikan suku massa neutrino non-relativistik saat z mendekati rekombinasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ekspansi Hubble (redshift) meletakkan bekal bagi seluruh rangkaian studi kasus: ekspansi Hubble (redshift) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspansi Hubble (redshift) sebagai bahan mentahnya.</p>
-
+  <p>Dipakai langsung dalam perhitungan integral jarak di Bab 8 dan evaluasi BAO di Bab 15. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ekspansi Hubble (redshift) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: ekspansi Hubble (redshift) pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira Ω_m dan Ω_Λ bernilai konstan sepanjang waktu kosmik; yang tetap pada model ΛCDM datar adalah Ω_{m,0} dan Ω_{Λ,0} hari ini.</p>
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>B. Parameter Dasar Planck 2018: H_0, Ω_m, Ω_b, dan Ω_Λ</h3></summary>
+  <p><strong>Catatan:</strong> Anggaran energi alam semesta berdasarkan enam parameter dasar ΛCDM.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian studi kasus: ekspansi Hubble (redshift) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekspansi Hubble (redshift) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menguraikan persentase energi total menjadi barion (~4,9%), materi gelap dingin (~26,6%), dan energi gelap (~68,5%).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: ekspansi Hubble (redshift) pada sistem nyata</li>
-    <li>Pokok kegagalan model ekspansi Hubble (redshift) pada subbab ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Nilai resmi Planck 2018 (TT,TE,EE+lowE+lensing): H_0 = 67,36 ± 0,54 km s^−1 Mpc^−1; Ω_m = 0,3153 ± 0,0073; Ω_b h^2 = 0,02237 ± 0,00015; Ω_c h^2 = 0,1200 ± 0,0012; pemisahan Ω_b dari Ω_c.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspansi Hubble (redshift) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Pembaca dikenalkan pada kosakata pokoknya — ekspansi Hubble (redshift) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: ekspansi Hubble (redshift) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>h = H_0 / 100 = 0,6736; h^2 = 0,4537; Ω_b = (Ω_b h^2) / h^2; Ω_c = (Ω_c h^2) / h^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspansi Hubble (redshift) bertumpu pada pakem cabang ini: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspansi Hubble (redshift) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung fraksi barion kosmik f_b = Ω_b / Ω_m = Ω_b h^2 / (Ω_b h^2 + Ω_c h^2) yang bebas dari nilai H_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: ekspansi Hubble (redshift) pada sistem nyata diambil kasus yang memuat ekspansi Hubble (redshift), lalu ekspansi Hubble (redshift) dikerjakan mengikuti pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspansi Hubble (redshift) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspansi Hubble (redshift) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Ω_b = 0,02237 / 0,4537 = 0,0493 (4,93%) dan Ω_c = 0,1200 / 0,4537 = 0,2645 (26,45%), sehingga Ω_m ≈ 0,3138 (selisih kecil karena neutrino masif). Latihan: Hitung f_b dari Ω_b h^2 dan Ω_c h^2; jawaban: 0,02237 / (0,02237 + 0,1200) = 0,1571 (15,7%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: ekspansi Hubble (redshift) pada sistem nyata. Ruang subbab sebelumnya ("Penerapan ekspansi Hubble (redshift) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik ekstraksi likelihud spektrum daya CMB (milik Buku 35).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ekspansi Hubble (redshift) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan studi kasus: ekspansi Hubble (redshift) pada sistem nyata dengan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian studi kasus: ekspansi Hubble (redshift) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspansi Hubble (redshift) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ekspansi Hubble (redshift) dalam studi kasus: ekspansi Hubble (redshift) pada sistem nyata</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspansi Hubble (redshift) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kurva rotasi galaksi yang datar menuntut halo materi gelap. Pembaca dikenalkan pada kosakata pokoknya — ekspansi Hubble (redshift) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: ekspansi Hubble (redshift) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspansi Hubble (redshift) bertumpu pada pakem cabang ini: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspansi Hubble (redshift) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: ekspansi Hubble (redshift) pada sistem nyata diambil kasus yang memuat ekspansi Hubble (redshift), lalu ekspansi Hubble (redshift) dikerjakan mengikuti pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspansi Hubble (redshift) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspansi Hubble (redshift) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: ekspansi Hubble (redshift) pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ekspansi Hubble (redshift)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan studi kasus: ekspansi Hubble (redshift) pada sistem nyata dengan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi acuan numerik pembanding untuk DESI 2024/2025 di Bab 15 dan BBN di Bab 12. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ekspansi Hubble (redshift), kekeliruan khas pembaca adalah tertukar antara ekspansi Hubble (redshift) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyamakan rasio barion terhadap materi total (15,7%) dengan fraksi barion terhadap energi total alam semesta (4,9%).</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>C. Kepadatan Radiasi Total Ω_r dan Peran Neutrino</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan foton CMB dengan latar belakang neutrino kosmik (CνB).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian studi kasus: ekspansi Hubble (redshift) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekspansi Hubble (redshift) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung Ω_γ dari suhu CMB T_0 dan menambahkan kontribusi N_eff spesies neutrino relativistik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ekspansi Hubble (redshift) dalam studi kasus: ekspansi Hubble (redshift) pada sistem nyata</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Kepadatan energi foton u_γ = a_rad T_0^4; rasio suhu neutrino terhadap foton T_ν/T_γ = (4/11)^{1/3}; faktor (7/8) statistik Fermi–Dirac; nilai standar N_eff = 3,044.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspansi Hubble (redshift) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — anomali presesi perihelion Merkurius 43 detik busur per abad. Istilah penyusunnya — ekspansi Hubble (redshift) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: ekspansi Hubble (redshift) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>a_rad = 7,5657 × 10^−16 J m^−3 K^−4; Ω_γ h^2 = 2,473 × 10^−5 (T_0 / 2,72548)^4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspansi Hubble (redshift) bertumpu pada pakem cabang ini: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspansi Hubble (redshift) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ω_r = Ω_γ [1 + (7/8)(4/11)^{4/3} N_eff] ≈ 1,691 Ω_γ untuk N_eff = 3,044.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: ekspansi Hubble (redshift) pada sistem nyata diambil kasus yang memuat ekspansi Hubble (redshift), lalu ekspansi Hubble (redshift) dikerjakan mengikuti pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspansi Hubble (redshift) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspansi Hubble (redshift) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk T_0 = 2,72548 K dan h = 0,6736: Ω_γ = 2,473×10^−5 / 0,4537 = 5,45 × 10^−5, sehingga Ω_r = 1,691 × 5,45×10^−5 = 9,22 × 10^−5. Latihan: Jika ada 1 spesies neutrino steril tambahan relativistik penuh (N_eff = 4,044), berapa faktor pengali Ω_r/Ω_γ? Jawaban: 1 + 0,2271 × 4,044 = 1,918 (naik ~13,4%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: ekspansi Hubble (redshift) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)") dan subbab berikutnya ("Sintesis sementara mengenai ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menganggap neutrino tak bermassa saat awal; efek massa neutrino pada struktur besar tidak dibahas penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan studi kasus: ekspansi Hubble (redshift) pada sistem nyata dengan pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Digunakan untuk menetapkan z_eq di Bab 3D dan menguji batasan N_eff dari BBN di Bab 11. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan kontribusi neutrino dan memakai Ω_r = Ω_γ saja, sehingga estimasi z_eq meleset hampir 70%.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>D. Batas Kelengkungan Ω_k dan Parameter Keadaan w</h3></summary>
+  <p><strong>Catatan:</strong> Menilai seberapa dekat geometri alam semesta dengan ruang datar dan Λ murni.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian studi kasus: ekspansi Hubble (redshift) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekspansi Hubble (redshift) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menafsirkan ketidakpastian pengamatan terkini atas Ω_k dan parameter persamaan keadaan energi gelap w.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ekspansi Hubble (redshift) dalam studi kasus: ekspansi Hubble (redshift) pada sistem nyata</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Degenerasi geometris CMB tunggal terhadap Ω_k; pemecahan degenerasi dengan BAO; hasil Planck+BAO Ω_k = 0,001 ± 0,002; batasan DESI 2024/2025 pada w = −0,99^{+0,15}_{−0,13} (BAO saja).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspansi Hubble (redshift) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Unsur istilah yang menyusunnya (ekspansi Hubble (redshift)) diurai lebih dulu, sebab kekeliruan pada studi kasus: ekspansi Hubble (redshift) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ω_k = 1 − Ω_tot; persamaan keadaan konstan w = P_DE / (ρ_DE c^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspansi Hubble (redshift) diringkas oleh pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspansi Hubble (redshift) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Dalam model wCDM datar, suku Ω_Λ pada E^2(z) diganti menjadi Ω_DE (1 + z)^{3(1+w)}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspansi Hubble (redshift) dari awal sampai akhir: rumusan soal, penerapan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang pada ekspansi Hubble (redshift), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspansi Hubble (redshift) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspansi Hubble (redshift) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika w = −0,90 (bukan −1,00), maka pada z = 1 faktor densitas energi gelap menjadi 2^{0,3} = 1,231 (23% lebih besar dari saat ini). Latihan: Hitung faktor tersebut pada z = 2 untuk w = −1,05 (phantom); jawaban: 3^{−0,15} = 0,848 (15,2% lebih kecil).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: ekspansi Hubble (redshift) pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas parametrisasi w_0–w_a CPL penuh kecuali sebagai catatan tren observasi DESI.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: ekspansi Hubble (redshift) pada sistem nyata untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension)". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspansi Hubble (redshift) sebagai bahan mentahnya.</p>
-
+  <p>Menunjukkan mengapa model datar ΛCDM masih menjadi baseline pembanding pada Bab 17. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengartikan Ω_k = 0,001 ± 0,002 sebagai bukti bahwa kelengkungan pasti persis nol; hasil itu hanya menetapkan batas atas absolut |Ω_k| ≲ 0,005.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Masalah Koinsidensi dan Kebutuhan Komponen Gelap</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi fakta bahwa Ω_m dan Ω_Λ saat ini berorde sama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rasio Ω_Λ(z)/Ω_m(z) lintas era kosmik untuk memahami mengapa masa kini tampak istimewa.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbandingan rasio Ω_Λ/Ω_m saat BBN, rekombinasi, dan hari ini; mengapa penyesuaian awal yang ekstrem diperlukan dalam ΛCDM; batas jawaban fisika saat ini.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>R(z) = ρ_Λ(z) / ρ_m(z) = (Ω_{Λ,0} / Ω_{m,0}) (1 + z)^−3.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada masa lalu (z ≫ 1), energi gelap benar-benar terabaikan dibandingkan materi dan radiasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Saat ini (z = 0), R = 0,685 / 0,315 = 2,17. Saat rekombinasi (z = 1090), R = 2,17 / (1091)^3 = 1,67 × 10^−9. Latihan: Pada pergeseran merah berapa ρ_Λ tepat sama dengan ρ_m (R = 1)? Jawaban: (1 + z)^3 = 2,17 → z_Λm = 0,295 (~3,5 miliar tahun lalu).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berspekulasi tentang prinsip antropik atau lanskap multiverse.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup inventaris Ω sebelum membahas implikasi usia dan jarak di Bab 8. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan masalah koinsidensi membatalkan bukti ekspansi Hubble atau CMB.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui mekanisme konstanta Hubble lokal versus CMB (tension) langkah demi langkah; Batas keabsahan dan kegagalan model konstanta Hubble lokal versus CMB (tension); Salah tafsir yang lazim mengenai konstanta Hubble lokal versus CMB (tension); Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 8: Waktu Kosmik, Usia Alam Semesta, dan Jarak Kosmologis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengonversi pergeseran merah terukur menjadi usia kosmik, waktu lihat-balik, jarak luminositas, dan jarak diameter sudut dalam model FLRW.</p>
 
   <details>
-  <summary><h3>A. Mekanisme konstanta Hubble lokal versus CMB (tension) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Integral Usia Alam Semesta dan Waktu Lihat-Balik</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan z langsung ke waktu kosmik dalam satuan gigatahun.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension). Pada akhir subbab, pembaca sanggup membedakan konstanta Hubble lokal versus CMB (tension) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension).</p>
-
+  <p>Pembaca mampu menyusun integral usia kosmik t(z) dan waktu lihat-balik t_L(z) serta menafsirkannya untuk z ekstrem.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme konstanta Hubble lokal versus CMB (tension) langkah demi langkah dalam besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Perbedaan usia saat emisi t(z) dan waktu lihat-balik t_L(z) = t_0 − t(z); nilai standar Planck t_0 = 13,797 ± 0,023 Gyr; dampak nilai H_0 terhadap usia kosmik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konstanta Hubble lokal versus CMB (tension), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Istilah penyusunnya — konstanta Hubble lokal versus CMB (tension) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>t_L(z) = (1/H_0) ∫_0^z dz' / [(1+z') E(z')]; t_0 = (1/H_0) ∫_0^∞ dz' / [(1+z') E(z')].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konstanta Hubble lokal versus CMB (tension).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Dalam ΛCDM datar (tanpa Ω_r), solusi analitik usia adalah t_0 = [2 / (3 H_0 √Ω_Λ)] arcsinh(√(Ω_Λ / Ω_m)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension) yang memuat konstanta Hubble lokal versus CMB (tension): diketahui dan ditanyakan ditulis lebih dulu, pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon diterapkan pada konstanta Hubble lokal versus CMB (tension) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konstanta Hubble lokal versus CMB (tension) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dengan H_0 = 67,4 km s^−1 Mpc^−1 (t_H = 14,51 Gyr), Ω_m = 0,315, Ω_Λ = 0,685: √(Ω_Λ/Ω_m) = 1,475, arcsinh(1,475) = 1,181, sehingga t_0 = (2/3) × 14,51 × (1,181/0,8276) = 13,80 Gyr. Latihan: Jika H_0 naik menjadi 73,0 (t_H = 13,39 Gyr) dengan Ω_m dan Ω_Λ sama, berapa t_0? Jawaban: 13,80 × (67,4/73,0) = 12,74 Gyr.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aproksimasi analitik mengabaikan era radiasi (~50 ribu tahun pertama) yang kontribusinya < 0,001 Gyr.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, konstanta Hubble lokal versus CMB (tension) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memberi uji konsistensi independen usia bintang tertua terhadap H_0 pada Bab 17. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada konstanta Hubble lokal versus CMB (tension) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deret utama menampung ±90% bintang; titik belok gugus menandai umur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghitung usia bintang tertua lebih dari 13 Gyr lalu menyimpulkan H_0 = 73 pasti mustahil tanpa memeriksa apakah Ω_m ikut berubah.</p>
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>B. Jarak Komoving Radial dan Jarak Tepat Horizon</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana galaksi yang cahayanya baru tiba kini sudah berada jauh melampaui c t_0.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konstanta Hubble lokal versus CMB (tension) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung jarak komoving χ(z) dan radius alam semesta teramati (horizon partikel).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Pokok kegagalan model konstanta Hubble lokal versus CMB (tension) pada subbab ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Jarak tempuh cahaya c t_L versus jarak tepat saat ini χ(z); mengapa radius alam semesta teramati mencapai ~46 miliar tahun cahaya (~14,2 Gpc) walau usia hanya 13,8 Gyr.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konstanta Hubble lokal versus CMB (tension) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — konstanta Hubble lokal versus CMB (tension) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>χ(z) = (c / H_0) ∫_0^z dz' / E(z'); jarak Hubble D_H = c / H_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konstanta Hubble lokal versus CMB (tension) bertumpu pada pakem cabang ini: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konstanta Hubble lokal versus CMB (tension) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pada z = 0, c / H_0 = 299792,458 / 67,4 = 4448 Mpc (≈ 14,51 miliar tahun cahaya).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension) diambil kasus yang memuat konstanta Hubble lokal versus CMB (tension), lalu konstanta Hubble lokal versus CMB (tension) dikerjakan mengikuti pakem kurva rotasi galaksi yang datar menuntut halo materi gelap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konstanta Hubble lokal versus CMB (tension) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konstanta Hubble lokal versus CMB (tension) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Integrasi numerik ΛCDM datar memberi χ(z=1) ≈ 0,765 × D_H ≈ 3403 Mpc dan χ(z=1090) ≈ 3,12 × D_H ≈ 13,9 Gpc (~45,3 miliar tahun cahaya). Latihan: Jika galaksi memancarkan cahaya pada z = 1 (t_L ≈ 7,9 Gyr), mengapa jaraknya kini 3,40 Gpc (~11,1 miliar tahun cahaya)? Jawaban: Karena ruang antara galaksi dan pengamat memuai selama foton merambat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension). Ruang subbab sebelumnya ("Mekanisme konstanta Hubble lokal versus CMB (tension) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Integrasi akurat untuk z > 0,5 memerlukan metode kuadratur numerik (mis. Simpson).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme konstanta Hubble lokal versus CMB (tension) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension) dengan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension). Pada akhir subbab, pembaca sanggup membedakan konstanta Hubble lokal versus CMB (tension) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai konstanta Hubble lokal versus CMB (tension) dalam besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konstanta Hubble lokal versus CMB (tension), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Unsur istilah yang menyusunnya (konstanta Hubble lokal versus CMB (tension)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konstanta Hubble lokal versus CMB (tension).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension) yang memuat konstanta Hubble lokal versus CMB (tension): diketahui dan ditanyakan ditulis lebih dulu, pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari diterapkan pada konstanta Hubble lokal versus CMB (tension) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konstanta Hubble lokal versus CMB (tension) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model konstanta Hubble lokal versus CMB (tension)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model konstanta Hubble lokal versus CMB (tension)" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi blok pembangun jarak luminositas d_L dan jarak diameter sudut d_A di subbab berikutnya. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada konstanta Hubble lokal versus CMB (tension) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyimpulkan alam semesta teramati berjari-jari tepat 13,8 miliar tahun cahaya karena mengalikan c × t_0 secara statis.</p>
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>C. Jarak Luminositas d_L dan Pengujian Supernova Ia</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan fluks teramati dengan luminositas intrinsik di alam semesta memuai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konstanta Hubble lokal versus CMB (tension) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan relasi d_L(z) = (1 + z) χ(z) untuk menghitung fluks atau magnitudo semu sumber jauh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension) dalam besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Dua faktor reduksi (1+z): penurunan energi tiap foton dan penurunan laju kedatangan foton akibat peregangan waktu; bentuk umum untuk ruang datar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konstanta Hubble lokal versus CMB (tension), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Unsur istilah yang menyusunnya (konstanta Hubble lokal versus CMB (tension)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>F = L / (4π d_L^2); d_L(z) = (1 + z) D_M(z), dengan D_M = χ untuk k = 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konstanta Hubble lokal versus CMB (tension).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Faktorkan peredupan kuadrat: setiap kenaikan faktor (1+z) menurunkan kecerlangan permukaan sumber sebesar (1+z)^−4 (efek Tolman).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension) yang memuat konstanta Hubble lokal versus CMB (tension): diketahui dan ditanyakan ditulis lebih dulu, pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm diterapkan pada konstanta Hubble lokal versus CMB (tension) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konstanta Hubble lokal versus CMB (tension) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Galaksi pada z = 1 dengan χ = 3403 Mpc memiliki d_L = 2 × 3403 = 6806 Mpc. Latihan: Hitung modulus jarak μ untuk supernova Ia di z = 1 tersebut; jawaban: μ = 5 log_10(6,806 × 10^8) = 5 × 8,833 = 44,16 mag.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai konstanta Hubble lokal versus CMB (tension)") dan subbab berikutnya ("Sintesis sementara mengenai konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengabaikan koreksi K spektral dan lensa gravitasi lemah sepanjang garis pandang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai konstanta Hubble lokal versus CMB (tension)" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dipakai langsung dalam uji kecerlangan permukaan Tolman pada Bab 14A. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memasukkan salah satu faktor (1+z) sehingga menggunakan d_L = χ atau d_L = √(1+z) χ.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>D. Jarak Diameter Sudut d_A dan Fenomena Pembalikan Ukuran</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa galaksi pada z = 3 tampak lebih besar secara sudut daripada galaksi identik pada z = 1,5.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konstanta Hubble lokal versus CMB (tension) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung ukuran sudut θ objek standar dan memverifikasi relasi dualitas Etherington.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai konstanta Hubble lokal versus CMB (tension) dalam besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Definisi d_A = l / θ; relasi dualitas d_L = (1 + z)^2 d_A; puncak maksimum d_A(z) di sekitar z ≈ 1,6 dalam ΛCDM standar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konstanta Hubble lokal versus CMB (tension), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Pembaca dikenalkan pada kosakata pokoknya — konstanta Hubble lokal versus CMB (tension) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>d_A(z) = χ(z) / (1 + z) untuk k = 0; sudut dalam radian θ = l / d_A.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konstanta Hubble lokal versus CMB (tension).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji dualitas Etherington: rasio η_E = d_L / [(1 + z)^2 d_A] harus tepat sama dengan 1 dalam setiap teori gravitasi metrik tanpa penyerapan foton.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension) yang memuat konstanta Hubble lokal versus CMB (tension): diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada konstanta Hubble lokal versus CMB (tension) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konstanta Hubble lokal versus CMB (tension) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada z = 1 (χ = 3403 Mpc), d_A = 3403 / 2 = 1701,5 Mpc. Sebuah galaksi berdiameter 30 kpc membentang sudut θ = 0,03 / 1701,5 = 1,76 × 10^−5 rad ≈ 3,64″. Latihan: Hitung d_A pada z = 1090 bila χ ≈ 13,9 Gpc; jawaban: 13900 / 1091 = 12,74 Mpc (~1091 kali lebih kecil dari jarak komovingnya).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Relasi dualitas mengasumsikan konservasi jumlah foton (tidak ada foton-aksion atau debu abu-abu).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada konstanta Hubble lokal versus CMB (tension) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai konstanta Hubble lokal versus CMB (tension)". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kunci geometris untuk membaca skala sudut penggaris standar BAO pada Bab 15. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan benda yang semakin jauh selalu memiliki ukuran sudut semakin kecil di ruang yang memuai.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Jejak Uji Konsistensi Usia Bintang Tertua terhadap H_0</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi batas bawah usia alam semesta dari evolusi bintang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan usia gugus bola dan bintang miskin logam tertua terhadap prediksi t_0(H_0, Ω_m).</p>
+  <h4>Poin bahasan</h4>
+  <p>Metode penentuan usia gugus bola melalui *main-sequence turnoff* dan katai putih; batas bawah empiris t_* ≈ 12,5–13,5 Gyr; ruang parameter (H_0, Ω_m) yang kompatibel.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Syarat kausalitas: t_0(H_0, Ω_m, Ω_Λ) ≥ t_* + Δt_form, dengan Δt_form ≈ 0,1–0,3 Gyr.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kombinasi t_0 ∝ H_0^−1 membatasi batas atas H_0 bila Ω_m tetap tinggi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika t_0 = 13,80 Gyr (Planck) dan bintang tertua berumur 13,0 ± 0,6 Gyr, selisihnya +0,8 Gyr (aman). Latihan: Jika ada objek berumur 13,6 Gyr sementara model Einstein–de Sitter (Ω_m=1, H_0=67,4) hanya memberi t_0 = 9,67 Gyr, berapa defisit usianya? Jawaban: Defisit 3,93 Gyr (model gagal secara tegas).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memodelkan konveksi dalam dan difusi helium bintang secara rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat argumen historis penerimaan Ω_Λ > 0 dan uji konsistensi di Bab 17. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan ketidakpastian jarak dan kelimpahan oksigen/alfa saat mengutip usia bintang tertua sebagai bukti tunggal.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Bukti dan data mengenai konstanta Hubble lokal versus CMB (tension)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui pengertian konstanta Hubble lokal versus CMB (tension) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar konstanta Hubble lokal versus CMB (tension); Mekanisme konstanta Hubble lokal versus CMB (tension) langkah demi langkah; Bukti, data, dan contoh pendukung konstanta Hubble lokal versus CMB (tension). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian konstanta Hubble lokal versus CMB (tension) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konstanta Hubble lokal versus CMB (tension) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian konstanta Hubble lokal versus CMB (tension) dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konstanta Hubble lokal versus CMB (tension) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Unsur istilah yang menyusunnya (konstanta Hubble lokal versus CMB (tension)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konstanta Hubble lokal versus CMB (tension) diringkas oleh pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konstanta Hubble lokal versus CMB (tension) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konstanta Hubble lokal versus CMB (tension) dari awal sampai akhir: rumusan soal, penerapan pakem kurva rotasi galaksi yang datar menuntut halo materi gelap pada konstanta Hubble lokal versus CMB (tension), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konstanta Hubble lokal versus CMB (tension) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konstanta Hubble lokal versus CMB (tension) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, konstanta Hubble lokal versus CMB (tension) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem anomali presesi perihelion Merkurius 43 detik busur per abad; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konstanta Hubble lokal versus CMB (tension) sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 9: Latar Belakang Gelombang Mikro Kosmik sebagai Gema Termal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pilar bukti kedua: radiasi sisa era panas yang diprediksi sejak 1948 dan ditemukan secara tak terduga pada 1965.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>A. Prediksi Awal Alpher, Herman, dan Gamow (1948)</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana syarat reaksi nuklir awal memprediksi keberadaan lautan foton sisa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konstanta Hubble lokal versus CMB (tension) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjelaskan penalaran fisis mengapa pembentukan deuterium awal menuntut suhu latar hari ini beberapa kelvin.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Pokok hubungan dasar konstanta Hubble lokal versus CMB (tension) pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Makalah Alpher, Bethe, & Gamow (1948) tentang asal unsur kimia; prediksi lanjutan Alpher & Herman (~5 K) dan Dicke–Peebles–Roll–Wilkinson; konsep permukaan hamburan terakhir.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konstanta Hubble lokal versus CMB (tension), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Pembaca dikenalkan pada kosakata pokoknya — konstanta Hubble lokal versus CMB (tension) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai konstanta Hubble lokal versus CMB (tension), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Temperatur rekombinasi T_rec ≈ 3000 K (energi k_B T ≈ 0,26 eV); faktor ekspansi z_rec ≈ 1090.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konstanta Hubble lokal versus CMB (tension).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Estimasi kasar T_0 = T_rec / (1 + z_rec) ≈ 3000 / 1091 ≈ 2,75 K.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) yang memuat konstanta Hubble lokal versus CMB (tension): diketahui dan ditanyakan ditulis lebih dulu, pakem anomali presesi perihelion Merkurius 43 detik busur per abad diterapkan pada konstanta Hubble lokal versus CMB (tension) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konstanta Hubble lokal versus CMB (tension) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Apabila T_rec = 2970 K dan z_rec = 1089, T_0 = 2970 / 1090 = 2,725 K. Latihan: Jika alam semesta belum pernah memuai setelah rekombinasi (z = 0), berapa suhu langit malam hari ini? Jawaban: ~3000 K (langit akan seterang permukaan bintang katai merah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian konstanta Hubble lokal versus CMB (tension) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme konstanta Hubble lokal versus CMB (tension) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas fisika kuantum ionisasi Saha secara mendalam (milik Buku 35).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian konstanta Hubble lokal versus CMB (tension) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme konstanta Hubble lokal versus CMB (tension) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membuka analisis eksperimental penemuan 1965 di subbab B dan spektrum FIRAS di Bab 10. Sumber rujukan utama: Alpher, Bethe, &amp; Gamow (1948), Phys. Rev. 73:803–804, doi:10.1103/PhysRev.73.803; Penzias &amp; Wilson (1965), ApJ 142:419–421, doi:10.1086/148307.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada konstanta Hubble lokal versus CMB (tension) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira Big Bang baru diprediksi memiliki radiasi sisa setelah Penzias & Wilson menemukannya, padahal prediksi teoretisnya sudah terbit 17 tahun lebih awal.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme konstanta Hubble lokal versus CMB (tension) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Penemuan Penzias dan Wilson (1965) pada 4080 MHz</h3></summary>
+  <p><strong>Catatan:</strong> Analisis sinyal derau isotropik 3,5 K dari antena tanduk Holmdel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Pada akhir subbab, pembaca sanggup membedakan konstanta Hubble lokal versus CMB (tension) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension).</p>
-
+  <p>Pembaca mampu membedakan derau termal antena, atmosfer, dan galaksi dari sinyal kosmik ekstra 3,5 ± 1,0 K.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme konstanta Hubble lokal versus CMB (tension) langkah demi langkah dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pengukuran antena reflektor tanduk 20 kaki Bell Labs di frekuensi 4080 MHz (λ = 7,35 cm); koreksi atmosfer ~2,3 K, rugi ohmik ~0,9 K, dan derau latar belakang; sifat isotropik tanpa variasi siang/malam atau musim.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konstanta Hubble lokal versus CMB (tension) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Unsur istilah yang menyusunnya (konstanta Hubble lokal versus CMB (tension)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Temperatur antena total T_ant = 6,7 K; kontribusi non-kosmik ~3,2 K; residu berlebih ΔT = 3,5 ± 1,0 K.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konstanta Hubble lokal versus CMB (tension) bertumpu pada pakem cabang ini: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konstanta Hubble lokal versus CMB (tension) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Frekuensi ν = 4,080 GHz bersesuaian dengan panjang gelombang λ = c / ν = 2,9979×10^8 / 4,080×10^9 = 7,35 cm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) diambil kasus yang memuat konstanta Hubble lokal versus CMB (tension), lalu konstanta Hubble lokal versus CMB (tension) dikerjakan mengikuti pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konstanta Hubble lokal versus CMB (tension) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konstanta Hubble lokal versus CMB (tension) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Energi satu foton pada λ = 7,35 cm adalah E = hc/λ = 2,70 × 10^−24 J (16,9 μeV). Latihan: Bandingkan E ini terhadap energi termal rata-rata k_B T pada T = 2,725 K (k_B T = 235 μeV); jawaban: E / (k_B T) = 0,072 (berada jauh di rezim Rayleigh–Jeans).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar konstanta Hubble lokal versus CMB (tension)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail desain penguat maser ruby dan kalibrator beban dingin cair helium tidak dibahas secara teknik kelistrikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar konstanta Hubble lokal versus CMB (tension)" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) dengan pakem anomali presesi perihelion Merkurius 43 detik busur per abad; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi tonggak empiris yang sekaligus melumpuhkan model steady-state di Bab 13. Sumber rujukan utama: Penzias &amp; Wilson (1965), ApJ 142:419–421, doi:10.1086/148307.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada konstanta Hubble lokal versus CMB (tension), kekeliruan khas pembaca adalah tertukar antara konstanta Hubble lokal versus CMB (tension) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyatakan Penzias dan Wilson langsung mengukur seluruh kurva benda hitam Planck; mereka hanya mengukur satu titik frekuensi (4080 MHz).</p>
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>C. Mengapa Model Steady-State Gagal Menjelaskan CMB</h3></summary>
+  <p><strong>Catatan:</strong> Uji kesesuaian suhu dan isotropi terhadap hipotesis debu antarbintang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Pada akhir subbab, pembaca sanggup membedakan konstanta Hubble lokal versus CMB (tension) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension).</p>
-
+  <p>Pembaca mampu menjelaskan dua syarat berat bagi model steady-state untuk meniru CMB tanpa era panas awal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung konstanta Hubble lokal versus CMB (tension) pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; kerangka kerja terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Upaya ‘termalisasi cahaya bintang oleh butir besi/jarum debu’; masalah menghasilkan isotropi ekstrem ΔT/T ~ 10^−5 sekaligus tembus pandang terhadap kuasar jauh di z > 6; ketiadaan mekanisme spektrum Planck murni.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konstanta Hubble lokal versus CMB (tension) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Pembaca dikenalkan pada kosakata pokoknya — konstanta Hubble lokal versus CMB (tension) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai konstanta Hubble lokal versus CMB (tension), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kedalaman optik τ_debu; kontras kecerlangan anisotropi ΔT/T ~ 10^−5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konstanta Hubble lokal versus CMB (tension) bertumpu pada pakem cabang ini: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konstanta Hubble lokal versus CMB (tension) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Jika τ_debu ≫ 1 pada panjang gelombang milimeter agar menghasilkan benda hitam sempurna, maka galaksi jauh pada gelombang submilimeter akan teredam hebat menurut exp(−τ_debu).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) diambil kasus yang memuat konstanta Hubble lokal versus CMB (tension), lalu konstanta Hubble lokal versus CMB (tension) dikerjakan mengikuti pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konstanta Hubble lokal versus CMB (tension) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konstanta Hubble lokal versus CMB (tension) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada τ_debu = 3, fraksi transmisi foton hanya exp(−3) = 0,0498 (~5%), bertentangan dengan pengamatan tegas galaksi submilimeter pada z > 3. Latihan: Berapa fraksi energi yang terserap bila τ_debu = 5? Jawaban: 1 − exp(−5) = 99,3%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Ruang subbab sebelumnya ("Mekanisme konstanta Hubble lokal versus CMB (tension) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas secara luas seluruh variasi model quasi-steady-state.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme konstanta Hubble lokal versus CMB (tension) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) dengan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terhubung langsung dengan evaluasi komprehensif Bab 13. Sumber rujukan utama: Penzias &amp; Wilson (1965), ApJ 142:419–421, doi:10.1086/148307; Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap keberadaan CMB saja sudah membuktikan fluktuasi anisotropi, padahal bukti utama terhadap steady-state datang dari kesempurnaan spektrum termal ditambah transparansi langit jauh.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>D. Transparansi Alam Semesta dan Permukaan Hamburan Terakhir</h3></summary>
+  <p><strong>Catatan:</strong> Gagasan intuitif mengapa CMB datang dari bola jarak 13,8 miliar tahun lalu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konstanta Hubble lokal versus CMB (tension) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan analogi permukaan awan foton CMB dari permukaan fisik benda padat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang konstanta Hubble lokal versus CMB (tension) dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Perubahan mendadak jalur bebas rata-rata foton Thomson λ_mfp saat elektron bergabung membentuk hidrogen netral pada z ≈ 1090; tebal relatif lapisan rekombinasi Δz ≈ 80–100.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konstanta Hubble lokal versus CMB (tension), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Istilah penyusunnya — konstanta Hubble lokal versus CMB (tension) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>λ_mfp = 1 / (n_e σ_T); σ_T = 6,6525 × 10^−29 m^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konstanta Hubble lokal versus CMB (tension).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hamburan terakhir terjadi ketika laju hamburan Thomson Γ = n_e σ_T c turun menjadi sebanding dengan laju ekspansi H(z).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) yang memuat konstanta Hubble lokal versus CMB (tension): diketahui dan ditanyakan ditulis lebih dulu, pakem anomali presesi perihelion Merkurius 43 detik busur per abad diterapkan pada konstanta Hubble lokal versus CMB (tension) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konstanta Hubble lokal versus CMB (tension) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Saat ini dengan n_e ≈ 0,25 m^−3 (rata-rata kosmik terionisasi), λ_mfp = 1 / (0,25 × 6,65×10^−29) = 6,0 × 10^28 m (≈ 6300 Gpc ≫ radius alam semesta teramati). Latihan: Berapa kali lebih besar kepadatan elektron saat z = 1090 sebelum rekombinasi? Jawaban: (1091)^3 ≈ 1,30 × 10^9 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung konstanta Hubble lokal versus CMB (tension)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas profil fungsi visibilitas g(η) secara matematis penuh (milik Buku 35).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung konstanta Hubble lokal versus CMB (tension)" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjelaskan asal fisis foton yang spektrumnya dianalisis di Bab 10. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membayangkan permukaan hamburan terakhir berada di ‘tepi luar ruang’ tertentu, padahal permukaan itu berpusat pada pengamat mana pun.</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>E. Isotropi Orde Nol dan Pemisahan Ruang Lingkup ke Buku 35</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan batas antara bukti keberadaan gema termal dan analisis peta fluktuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Pada akhir subbab, pembaca sanggup membedakan konstanta Hubble lokal versus CMB (tension) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension).</p>
-
+  <p>Pembaca mampu menjelaskan besaran suhu rata-rata dan dipol gerak lokal tanpa melangkah ke dekomposisi harmonik bola C_ℓ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension) dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dimensi hitung terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Keseragaman suhu CMB ke segala arah hingga 1 bagian dalam 10^5 setelah dikurangi dipol lokal ~3,36 mK; ringkasan peran peta anisotropi sebagai penegas parameter Ω.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konstanta Hubble lokal versus CMB (tension), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Unsur istilah yang menyusunnya (konstanta Hubble lokal versus CMB (tension)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>T_0 = 2,72548 K; amplitudo dipol ΔT_dip ≈ 3,36 mK (fraksi ~1,23 × 10^−3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konstanta Hubble lokal versus CMB (tension).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pergeseran Doppler dipol suhu pada sudut θ terhadap arah gerak Matahari memenuhi T(θ) ≈ T_0 (1 + (v/c) cos θ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) yang memuat konstanta Hubble lokal versus CMB (tension): diketahui dan ditanyakan ditulis lebih dulu, pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik diterapkan pada konstanta Hubble lokal versus CMB (tension) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konstanta Hubble lokal versus CMB (tension) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dengan v = 369,8 km s^−1 (β = 1,233 × 10^−3), ΔT_dip = 2,72548 × 1,233×10^−3 = 3,36 mK. Latihan: Hitung suhu CMB maksimum tepat di arah apeks dipol; jawaban: 2,72548 + 0,00336 = 2,72884 K.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang konstanta Hubble lokal versus CMB (tension)") dan subbab berikutnya ("Sintesis sementara mengenai konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Puncak akustik ke-1/2/3, peta WMAP/Planck, dan polarisasi E/B-mode seluruhnya diserahkan ke Buku 35.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang konstanta Hubble lokal versus CMB (tension)" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghormati batas cakupan Buku 34 sekaligus memberi jembatan mulus ke Buku 35. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan anisotropi dipol 3,36 mK sebagai bukti alam semesta tidak isotropik, padahal itu hanya efek gerak Matahari terhadap kerangka CMB.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konstanta Hubble lokal versus CMB (tension) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai konstanta Hubble lokal versus CMB (tension) dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konstanta Hubble lokal versus CMB (tension) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Istilah penyusunnya — konstanta Hubble lokal versus CMB (tension) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konstanta Hubble lokal versus CMB (tension) diringkas oleh pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konstanta Hubble lokal versus CMB (tension) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konstanta Hubble lokal versus CMB (tension) dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada konstanta Hubble lokal versus CMB (tension), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konstanta Hubble lokal versus CMB (tension) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konstanta Hubble lokal versus CMB (tension) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai konstanta Hubble lokal versus CMB (tension). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai konstanta Hubble lokal versus CMB (tension) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konstanta Hubble lokal versus CMB (tension) sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui pengertian mengapa Big Bang mengalahkan steady-state dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar mengapa Big Bang mengalahkan steady-state; Mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah; Bukti, data, dan contoh pendukung mengapa Big Bang mengalahkan steady-state. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian mengapa Big Bang mengalahkan steady-state dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengapa Big Bang mengalahkan steady-state tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian mengapa Big Bang mengalahkan steady-state dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa Big Bang mengalahkan steady-state, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — mengapa Big Bang mengalahkan steady-state — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa Big Bang mengalahkan steady-state.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state yang memuat mengapa Big Bang mengalahkan steady-state: diketahui dan ditanyakan ditulis lebih dulu, pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon diterapkan pada mengapa Big Bang mengalahkan steady-state baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa Big Bang mengalahkan steady-state diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengapa Big Bang mengalahkan steady-state meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 10: Spektrum Benda Hitam FIRAS dan Evolusi Suhu T(z)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguji presisi spektrum Planck radiasi latar serta pembuktian langsung bahwa alam semesta masa lalu memang lebih panas.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar mengapa Big Bang mengalahkan steady-state</h3></summary>
-
+  <summary><h3>A. Hukum Radiasi Planck dan Puncak Frekuensi CMB</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan kerapatan energi, jumlah foton, dan panjang gelombang puncak CMB.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Pada akhir subbab, pembaca sanggup membedakan mengapa Big Bang mengalahkan steady-state dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state.</p>
-
+  <p>Pembaca mampu menghitung energi puncak, frekuensi puncak, dan kerapatan jumlah foton CMB saat ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state</li>
-    <li>Pokok hubungan dasar mengapa Big Bang mengalahkan steady-state pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Rumus intensitas spesifik B_ν(T); hukum pergeseran Wien dalam frekuensi dan panjang gelombang; kerapatan jumlah foton n_γ ≈ 411 cm^−3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa Big Bang mengalahkan steady-state sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — mengapa Big Bang mengalahkan steady-state — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>B_ν(T) = (2hν^3/c^2) / [exp(hν/k_B T) − 1]; n_γ = [2ζ(3)/π^2] (k_B T / ℏc)^3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa Big Bang mengalahkan steady-state diringkas oleh pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa Big Bang mengalahkan steady-state pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Puncak B_ν terjadi pada ν_peak ≈ 58,79 GHz × (T / 1 K); puncak B_λ terjadi pada λ_peak ≈ 2,8978 mm / (T / 1 K).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa Big Bang mengalahkan steady-state dari awal sampai akhir: rumusan soal, penerapan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) pada mengapa Big Bang mengalahkan steady-state, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa Big Bang mengalahkan steady-state yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa Big Bang mengalahkan steady-state dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk T_0 = 2,72548 K, ν_peak = 58,79 × 2,72548 = 160,2 GHz dan λ_peak = 2,8978 / 2,72548 = 1,063 mm. Latihan: Hitung kerapatan foton n_γ pada z = 1090 bila saat ini 410,7 cm^−3; jawaban: 410,7 × (1091)^3 ≈ 5,33 × 10^11 foton cm^−3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Ruang subbab sebelumnya ("Pengertian mengapa Big Bang mengalahkan steady-state dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik spektrometri interferometer Michelson polarisasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian mengapa Big Bang mengalahkan steady-state dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa Big Bang mengalahkan steady-state sebagai bahan mentahnya.</p>
-
+  <p>Dasar perhitungan kuantitatif batas distorsi spektral FIRAS di subbab B. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengapa Big Bang mengalahkan steady-state rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira λ_peak = c / ν_peak berlaku untuk puncak distribusi B_λ dan B_ν; nyatanya keduanya berbeda faktor ~1,76 karena transformasi Jacobian dν/dλ.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Hasil COBE/FIRAS dan Nilai Rujukan T_0 = 2,72548 K</h3></summary>
+  <p><strong>Catatan:</strong> Presisi benda hitam paling sempurna yang pernah diukur di alam.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Pada akhir subbab, pembaca sanggup membedakan mengapa Big Bang mengalahkan steady-state dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state.</p>
-
+  <p>Pembaca mampu menafsirkan galat pengukuran Fixsen (2009) dan batas ketat distorsi spektral y serta μ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pengukuran COBE/FIRAS (rentang ~68–640 GHz); kalibrasi ulang dengan WMAP menghasilkan T_0 = 2,7260 ± 0,0013 K; rata-rata gabungan literatur Fixsen (2009) T_0 = 2,72548 ± 0,00057 K; deviasi spektral < 50 ppm.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa Big Bang mengalahkan steady-state dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — mengapa Big Bang mengalahkan steady-state — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Parameter Compton y (injeksi panas pada z ≲ 5 × 10^4) dan potensial kimia μ (5 × 10^4 ≲ z ≲ 2 × 10^6).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa Big Bang mengalahkan steady-state bertumpu pada pakem cabang ini: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa Big Bang mengalahkan steady-state dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Batas atas empiris FIRAS menetapkan |y| < 1,5 × 10^−5 dan |μ| < 9 × 10^−5 (95% kepercayaan).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state diambil kasus yang memuat mengapa Big Bang mengalahkan steady-state, lalu mengapa Big Bang mengalahkan steady-state dikerjakan mengikuti pakem anomali presesi perihelion Merkurius 43 detik busur per abad sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa Big Bang mengalahkan steady-state dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa Big Bang mengalahkan steady-state harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Ketidakpastian relatif suhu CMB kini σ_T / T_0 = 0,00057 / 2,72548 = 2,09 × 10^−4 (0,021%). Latihan: Jika Ω_γ ∝ T_0^4, berapa ketidakpastian relatif Ω_γ akibat σ_T? Jawaban: 4 × 0,021% = 0,084%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar mengapa Big Bang mengalahkan steady-state") dan subbab berikutnya ("Bukti, data, dan contoh pendukung mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain misi pengukur distorsi masa depan seperti PIXIE.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar mengapa Big Bang mengalahkan steady-state" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state dengan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjamin keakuratan dasar bagi parameter Ω_r di Bab 7C dan rasio η di Bab 11. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengapa Big Bang mengalahkan steady-state, kekeliruan khas pembaca adalah tertukar antara mengapa Big Bang mengalahkan steady-state dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengutip angka bulat ‘2,7 K’ dalam perhitungan Ω_γ h^2 yang menggeser hasil hingga ~3,7% akibat pangkat empat suhu.</p>
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung mengapa Big Bang mengalahkan steady-state</h3></summary>
-
+  <summary><h3>C. Hukum Evolusi Suhu Adiabatik T(z) = T_0 (1 + z)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara langsung bahwa alam semesta mendingin akibat ekspansi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Pada akhir subbab, pembaca sanggup membedakan mengapa Big Bang mengalahkan steady-state dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa bentuk spektrum benda hitam tetap terjaga sempurna selama ruang memuai.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung mengapa Big Bang mengalahkan steady-state pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Invariansi distribusi Planck di bawah transformasi ν → ν/(1+z) dan T → T/(1+z); implikasi pengamatan garis halus atom karbon netral (C I) dan molekul CO pada awan gas jauh.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa Big Bang mengalahkan steady-state dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Istilah penyusunnya — mengapa Big Bang mengalahkan steady-state — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>T(z) = T_0 (1 + z)^{1−β}, dengan prediksi exact Big Bang β = 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa Big Bang mengalahkan steady-state bertumpu pada pakem cabang ini: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa Big Bang mengalahkan steady-state dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Jika energi foton dan suhu keduanya diskalakan oleh (1+z), rasio hν/(k_B T) tetap invarian sepanjang waktu kosmik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state diambil kasus yang memuat mengapa Big Bang mengalahkan steady-state, lalu mengapa Big Bang mengalahkan steady-state dikerjakan mengikuti pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa Big Bang mengalahkan steady-state dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa Big Bang mengalahkan steady-state harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada z = 2,69, prediksi Big Bang adalah T = 2,72548 × 3,69 = 10,06 K. Latihan: Jika sebuah model non-standar memprediksi β = 0,10, berapa suhu pada z = 2,69? Jawaban: 2,72548 × 3,69^{0,90} = 8,83 K (berbeda 1,23 K sehingga mudah dibedakan spektrum molekul).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Ruang subbab sebelumnya ("Mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Koreksi efek pemanasan lokal akibat radiasi bintang di dalam awan gas hanya dibahas sebagai batas sistematis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state dengan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa Big Bang mengalahkan steady-state — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa Big Bang mengalahkan steady-state, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (mengapa Big Bang mengalahkan steady-state) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa Big Bang mengalahkan steady-state.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state yang memuat mengapa Big Bang mengalahkan steady-state: diketahui dan ditanyakan ditulis lebih dulu, pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm diterapkan pada mengapa Big Bang mengalahkan steady-state baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa Big Bang mengalahkan steady-state diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung mengapa Big Bang mengalahkan steady-state") dan subbab berikutnya ("Sintesis sementara mengenai mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung mengapa Big Bang mengalahkan steady-state" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi bukti empiris langsung yang menggugurkan hipotesis tired light di Bab 14. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengapa Big Bang mengalahkan steady-state ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (anomali presesi perihelion Merkurius 43 detik busur per abad); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap spektrum CMB dapat mempertahankan suhu tinggi di z besar bila energi disuntikkan secara lambat; bentuk Planck murni hanya invarian di bawah ekspansi adiabatik.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai mengapa Big Bang mengalahkan steady-state</h3></summary>
-
+  <summary><h3>D. Bukti Tidak Langsung dari Efek Sunyaev–Zel’dovich Termal</h3></summary>
+  <p><strong>Catatan:</strong> Menguji suhu CMB di lokasi gugus galaksi jauh.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Pada akhir subbab, pembaca sanggup membedakan mengapa Big Bang mengalahkan steady-state dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state.</p>
-
+  <p>Pembaca mampu menjelaskan secara kualitatif bagaimana distorsi spektrum ke arah gugus galaksi mengukur T_CMB(z).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai mengapa Big Bang mengalahkan steady-state dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dimensi hitung terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hamburan Compton balik foton CMB oleh elektron panas intragugus; ketidaktergantungan amplitudo tSZ pada jarak sehingga dapat memetakan T(z) hingga z > 1; kesesuaian dengan β ≈ 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa Big Bang mengalahkan steady-state sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Istilah penyusunnya — mengapa Big Bang mengalahkan steady-state — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>ΔI_ν / I_0 = y g(x), dengan x = hν / (k_B T_CMB(z)).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa Big Bang mengalahkan steady-state diringkas oleh pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa Big Bang mengalahkan steady-state pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Titik nol (null frequency) efek tSZ berada tetap pada x_0 ≈ 3,83 (ν_0 ≈ 217 GHz) hanya bila T(z) mengikuti T_0(1+z).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa Big Bang mengalahkan steady-state dari awal sampai akhir: rumusan soal, penerapan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur pada mengapa Big Bang mengalahkan steady-state, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa Big Bang mengalahkan steady-state yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa Big Bang mengalahkan steady-state dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada z = 1,0, elektron intragugus memanaskan foton CMB dari suhu latar 5,45 K. Latihan: Di frekuensi berapa titik nol tSZ muncul jika T_0 = 2,72548 K? Jawaban: 3,83 × 56,79 GHz ≈ 217,5 GHz.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis detail peta klaster tSZ (Planck/ACT/SPT) tidak diuraikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang mengapa Big Bang mengalahkan steady-state untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li)". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa Big Bang mengalahkan steady-state sebagai bahan mentahnya.</p>
-
+  <p>Menambah bukti independen terhadap evolusi T(z) selain spektroskopi quasar. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira efek tSZ merupakan bukti adanya emisi debu baru dari gugus galaksi, padahal itu pemindahan energi foton CMB dari frekuensi rendah ke tinggi.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Rasio Barion-terhadap-Foton η dan Entropi Kosmik</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur betapa ‘dingin’ tapi padatnya foton dibanding materi biasa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung η = n_b / n_γ dan menjelaskan maknanya bagi stabilitas deuterium awal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Definisi η_10 = 10^10 η; hubungan linier η_10 = 273,9 Ω_b h^2 (untuk T_0 = 2,72548 K); mengapa setiap satu proton didampingi sekitar 1,6 miliar foton.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>n_b = Ω_b ρ_{c,0} / m_p (m^−3); n_γ ≈ 4,107 × 10^8 m^−3.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>η = n_b / n_γ ≈ 2,739 × 10^−8 Ω_b h^2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dengan Ω_b h^2 = 0,02237 (Planck 2018), η = 2,739×10^−8 × 0,02237 = 6,127 × 10^−10 (η_10 = 6,13), atau ~1,63 miliar foton per barion. Latihan: Hitung η_10 jika Ω_b h^2 = 0,02200; jawaban: 273,9 × 0,02200 = 6,03.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan kontribusi energi pengikatan nuklir kecil dalam konversi massa barion.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan kuantitatif langsung menuju pilar ketiga (unsur ringan) di Bab 11 dan 12. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap jumlah foton lebih sedikit dari proton karena kita melihat banyak materi padat di sekitar Bumi.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui pengertian abundansi ringan (H, He, D, Li) dan kedudukannya dalam bab ini; Penerapan abundansi ringan (H, He, D, Li) pada kasus nyata; Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li); Sejarah singkat pemahaman tentang abundansi ringan (H, He, D, Li). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian abundansi ringan (H, He, D, Li) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil abundansi ringan (H dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian abundansi ringan (H dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah abundansi ringan (H, He, D, Li), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — abundansi ringan (H — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks abundansi ringan (H, He, D, Li).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada abundansi ringan (H, He, D, Li), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li) yang memuat abundansi ringan (H: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada abundansi ringan (H, He, D, Li) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada abundansi ringan (H diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada abundansi ringan (H, He, D, Li), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Ruang subbab berikutnya ("Penerapan abundansi ringan (H, He, D, Li) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, abundansi ringan (H, He, D, Li) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Ke depan, hasilnya diteruskan ke "Penerapan abundansi ringan (H, He, D, Li) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 11: Kelimpahan Unsur Ringan Primordial sebagai Pilar Ketiga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan nukleosintesis Big Bang (BBN) sebagai bukti empiris ketiga tanpa membedah seluruh jaringan reaksi nuklir (yang menjadi milik Buku 37).</p>
 
   <details>
-  <summary><h3>B. Penerapan abundansi ringan (H, He, D, Li) pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Gambaran Besar Jendela Waktu Menit Pertama</h3></summary>
+  <p><strong>Catatan:</strong> Kronologi makroskopik dari freeze-out lemah hingga pengikatan inti ringan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai abundansi ringan (H — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memetakan tiga tahap utama pembentukan H, D, ^3He, ^4He, dan ^7Li dalam tiga menit pertama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan abundansi ringan (H dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li)</li>
-    <li>Pokok li) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; kerangka kerja terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pembekuan rasio neutron-proton pada k_B T ≈ 0,8 MeV (t ≈ 1 s); hambatan deuterium bottleneck hingga k_B T ≈ 0,07 MeV (t ≈ 3 menit); penghentian fusi akibat pendinginan ekspansi dan ketiadaan inti stabil bermassa 5 dan 8.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Pembaca dikenalkan pada kosakata pokoknya — abundansi ringan (H — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio n/p pada suhu pembekuan: (n/p)_f ≈ exp(−Δm c^2 / k_B T_f), dengan Δm c^2 = 1,293 MeV.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Waktu dalam era radiasi mengikuti t [s] ≈ 1,39 / (T [MeV])^2 (untuk N_eff = 3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada T_f = 0,8 MeV, (n/p)_f = exp(−1,293 / 0,8) = exp(−1,616) ≈ 0,199 (≈ 1/5). Latihan: Setelah peluruhan neutron bebas menurunkan n/p ke ~1/7 (0,143), hitung fraksi massa helium maksimum Y_p = 2(n/p) / [1 + (n/p)]; jawaban: 0,286 / 1,143 = 0,250 (25%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Pengertian abundansi ringan (H, He, D, Li) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan persamaan laju Boltzmann untuk tiap reaksi p(n,γ)d atau d(d,n)^3He (milik Buku 37).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian abundansi ringan (H, He, D, Li) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li) dengan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendasari analisis pengamatan spesifik D, ^4He, dan ^7Li di Bab 12. Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada abundansi ringan (H, He, D, Li), kekeliruan khas pembaca adalah tertukar antara abundansi ringan (H dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira unsur berat seperti karbon dan besi juga dihasilkan signifikan saat Big Bang; unsur berat disintesis di dalam bintang.</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)</h3></summary>
-
+  <summary><h3>B. Ketergantungan Tunggal pada Rasio Barion η</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa BBN standar disebut teori berparameter tunggal yang sangat ketat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Pada akhir subbab, pembaca sanggup membedakan abundansi ringan (H dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li).</p>
-
+  <p>Pembaca mampu menafsirkan diagram Schramm (kelimpahan unsur ringan terhadap η) secara kualitatif dan kuantitatif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li)</li>
-    <li>Pokok kegagalan model abundansi ringan (H pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Dalam Model Standar partikel (N_ν = 3) dan relativitas umum, seluruh empat kelimpahan primordial hanya bergantung pada satu parameter bebas η = n_b/n_γ; zona keselarasan (concordance window) dengan nilai Planck.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — abundansi ringan (H — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Y_p (fraksi massa ^4He); D/H, ^3He/H, ^7Li/H (rasio jumlah terhadap hidrogen).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji kesesuaian menuntut satu nilai tunggal η_10 ≈ 6,1 sekaligus cocok dengan D/H dan Y_p teramati.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Kenaikan η meningkatkan laju pembakaran deuterium sehingga D/H turun tajam menurut D/H ∝ η^−1,6. Latihan: Jika η naik 10%, kira-kira berapa persen D/H turun? Jawaban: (1,10)^−1,6 − 1 ≈ −14,1%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Penerapan abundansi ringan (H, He, D, Li) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kalkulasi Monte Carlo propagasi galat nuklir (milik Buku 37).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan abundansi ringan (H, He, D, Li) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li) dengan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang abundansi ringan (H, He, D, Li)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil abundansi ringan (H dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang abundansi ringan (H dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Pembaca dikenalkan pada kosakata pokoknya — abundansi ringan (H — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem anomali presesi perihelion Merkurius 43 detik busur per abad sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li) dengan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Pada akhir subbab, pembaca sanggup membedakan abundansi ringan (H dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan abundansi ringan (H dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — abundansi ringan (H — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang abundansi ringan (H, He, D, Li)") dan subbab berikutnya ("Sintesis sementara mengenai abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li) dengan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan η dari CMB (Bab 10E) ke data pengamatan quasar dan daerah H II di Bab 12. Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada abundansi ringan (H, He, D, Li), kekeliruan khas pembaca adalah tertukar antara abundansi ringan (H dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap para kosmolog bebas mengatur parameter terpisah untuk tiap unsur ringan agar cocok dengan data.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai abundansi ringan (H, He, D, Li)</h3></summary>
-
+  <summary><h3>C. Mengapa Bintang Tidak Dapat Menghasilkan ^4He Sebanyak ~25%</h3></summary>
+  <p><strong>Catatan:</strong> Argumen kuantitatif bahwa produksi helium bintang terlalu kecil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok abundansi ringan (H tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung fraksi massa helium maksimum yang dapat diproduksi oleh luminositas bintang selama 13,8 Gyr.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai abundansi ringan (H dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Total cahaya bintang terintegrasi di galaksi seperti Bima Sakti; energi fusi 4p → ^4He sebesar ~26,7 MeV per inti (~6,4 × 10^14 J kg^−1); mengapa bintang hanya mampu menambah ΔY ≈ 0,01–0,03 di atas lantai primordial Y_p ≈ 0,245.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah abundansi ringan (H, He, D, Li), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — abundansi ringan (H — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Y_bintang = L_tot t_gal / (M_gas Q_fusi); Q_fusi ≈ 6,4 × 10^14 J kg^−1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks abundansi ringan (H, He, D, Li).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada abundansi ringan (H, He, D, Li), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk rasio L/M_bintang ≈ 1 L_⊙/M_⊙ (≈ 2 × 10^−4 W kg^−1) selama 10 Gyr, total energi fusi per kg hanya ~6,3 × 10^13 J kg^−1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li) yang memuat abundansi ringan (H: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva rotasi galaksi yang datar menuntut halo materi gelap diterapkan pada abundansi ringan (H, He, D, Li) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada abundansi ringan (H diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada abundansi ringan (H, He, D, Li), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ΔY_bintang ≈ (6,3×10^13 / 6,4×10^14) ≈ 0,098 bila seluruh massa berupa bintang aktif sepanjang 10 Gyr, atau hanya ~0,01–0,02 ketika dirata-rata pada seluruh gas dan bintang redup. Latihan: Berapa energi yang diperlukan untuk menghasilkan 1 kg helium dari hidrogen? Jawaban: 6,4 × 10^14 J.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memodelkan sejarah laju pembentukan bintang (SFRD) Madau–Dickinson secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada abundansi ringan (H, He, D, Li) untuk dipakai pada bab berikutnya, "Keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperkuat penolakan terhadap hipotesis produksi unsur murni bintang di model steady-state (Bab 13). Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004; Aver et al. (2021), JCAP 03(2021):027, arXiv:2010.04180.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan fakta bahwa gas paling miskin logam pun (Z ≈ 0) tetap memiliki fraksi massa helium ~24,5%.</p>
   </details>
 
+  <details>
+  <summary><h3>D. Sensitivitas terhadap N_eff dan Waktu Hidup Neutron τ_n</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana BBN menjadi laboratorium fisika partikel awal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memperkirakan pergeseran Y_p akibat perubahan jumlah spesies neutrino relativistik atau τ_n.</p>
+  <h4>Poin bahasan</h4>
+  <p>Efek N_eff terhadap laju ekspansi H(T) era radiasi: N_eff lebih besar → freeze-out lebih dini → lebih banyak neutron → Y_p naik; sensitivitas kecil terhadap τ_n ≈ 880 s.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ΔY_p ≈ 0,013 ΔN_eff; ΔY_p ≈ 0,0002 Δτ_n [s].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pergeseran linear orde pertama valid di sekitar nilai acuan N_eff = 3,044 dan τ_n = 880 s.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tambahan satu keluarga neutrino relativistik penuh (ΔN_eff = 1) menaikkan Y_p dari 0,247 menjadi 0,260 (kenaikan +0,013, jauh melampaui galat observasi ±0,004). Latihan: Jika τ_n bergeser dari 880 s ke 885 s, berapa ΔY_p? Jawaban: 0,0002 × 5 = +0,001.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas anomali percobaan botol versus berkas neutron laboratorium secara mendalam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan konsistensi batas N_eff antara BBN dan CMB (Bab 7C). Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ketidakpastian waktu hidup neutron laboratorium mendominasi deviasi D/H, padahal efek utamanya ada pada Y_p.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Batas Cakupan BBN di Buku 34</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan pemisahan peran antara pembuktian pilar dan pemodelan reaksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan tujuan buku ini (uji konsistensi global tiga pilar) dari tujuan Buku 37.</p>
+  <h4>Poin bahasan</h4>
+  <p>Materi yang dibahas tuntas: prediksi makroskopik, jendela η, data observasi D/^4He/^7Li, uji silang CMB; materi yang diserahkan ke Buku 37: laju penampang melintang σv, kode numerik Wagoner/PRIMAT, dan sensitivitas reaksi sekunder.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel pemetaan topik Buku 34 versus Buku 37.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur verifikasi editorial sebelum pindah bab: pastikan setiap klaim angka BBN merujuk pada tinjauan Cyburt et al. (2016) dan pengukuran terbaru Aver/Cooke.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Perbandingan Ω_b h^2 dari D/H dan Planck dibahas di Buku 34, sedangkan perhitungan integral termal Maxwell–Boltzmann reaksi d(p,γ)^3He dibahas di Buku 37. Latihan: Tentukan buku tempat analisis detail masalah botol versus berkas neutron berada; jawaban: Buku 37.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengatur batas tegas agar tidak terjadi tumpang tindih dengan Buku 37.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kerangka BBN ke evaluasi data empiris tiap unsur di Bab 12. Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan pembuktian kosmologis umum dengan derivasi fisika nuklir energi rendah yang terlalu panjang.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui besaran penentu dan hubungan dasar angka-angka: H0, Ωm, ΩΛ; Bukti, data, dan contoh pendukung angka-angka: H0, Ωm, ΩΛ; Batas keabsahan dan kegagalan model angka-angka: H0, Ωm, ΩΛ; Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 12: Deuterium, Helium-4, dan Masalah Litium-7</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan langsung kelimpahan primordial terukur dengan prediksi BBN berbasis nilai η dari Planck.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
+  <summary><h3>A. Pengukuran Deuterium Primordial pada Awan Quasar Jauh</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan sistem damped Lyman-alpha (DLA) miskin logam sebagai arsip gas murni.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai angka-angka: H0 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa deuterium adalah ‘barionometer’ paling sensitif dan menafsirkan presisi 1% Cooke et al. (2018).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar angka-angka: H0 pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Sifat deuterium yang mudah terbakar di bintang (tidak pernah diproduksi bintang secara netto); pengukuran rasio serapan D I/H I pada garis Lyman di awan gas z ~ 2–3; nilai D/H = (2,527 ± 0,030) × 10^−5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah angka-angka: H0, Ωm, ΩΛ, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Pembaca dikenalkan pada kosakata pokoknya — angka-angka: H0 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pergeseran isotop Δv = −81,6 km s^−1 antara garis H I dan D I akibat perbedaan massa tereduksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks angka-angka: H0, Ωm, ΩΛ.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Dari selisih rasio massa tereduksi μ_D/μ_H: Δλ / λ = −(m_e/m_p) × (1/2) ≈ −2,72 × 10^−4 → Δv ≈ −81,6 km s^−1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini yang memuat angka-angka: H0: diketahui dan ditanyakan ditulis lebih dulu, pakem anomali presesi perihelion Merkurius 43 detik busur per abad diterapkan pada angka-angka: H0, Ωm, ΩΛ baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada angka-angka: H0 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Nilai (D/H)_p = (2,527 ± 0,030) × 10^−5 memiliki presisi relatif 0,030 / 2,527 = 1,19% (~1%). Latihan: Jika sebuah garis H I Lyα berada pada 121,567 nm di kerangka diam awan, pada panjang gelombang berapa garis D I muncul? Jawaban: 121,567 × (1 − 2,72×10^−4) = 121,534 nm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemodelan profil Voigt multi-komponen secara perangkat lunak.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, angka-angka: H0, Ωm, ΩΛ meletakkan bekal bagi seluruh rangkaian keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi uji silang paling tajam terhadap Ω_b h^2 Planck pada subbab D. Sumber rujukan utama: Cooke, Pettini, &amp; Steidel (2018), ApJ 855:102, doi:10.3847/1538-4357/aaab53.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada angka-angka: H0, Ωm, ΩΛ ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap pengukuran deuterium di Tata Surya atau ISM lokal mewakili nilai primordial, padahal sudah terdeplesi oleh pemrosesan bintang.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
+  <summary><h3>B. Helium-4 Primordial dari Daerah H II Miskin Logam</h3></summary>
+  <p><strong>Catatan:</strong> Ekstrapolasi linear Y terhadap metalisitas O/H ke titik logam nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai angka-angka: H0 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memetakan prosedur regresi Y_p dan menjelaskan ketidakpastian sistematis utamanya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung angka-angka: H0 pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pengamatan spektroskopi garis emisi He I/H I pada galaksi katai biru miskin logam (termasuk Leo P); koreksi serapan bintang, kedalaman optik, dan eksitasi tumbukan; hasil Aver et al. (2021) Y_p = 0,2453 ± 0,0034.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: angka-angka: H0, Ωm, ΩΛ dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Unsur istilah yang menyusunnya (angka-angka: H0) diurai lebih dulu, sebab kekeliruan pada keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Model regresi linier Y(O/H) = Y_p + (dY/d(O/H)) × (O/H).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada angka-angka: H0, Ωm, ΩΛ bertumpu pada pakem cabang ini: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal angka-angka: H0, Ωm, ΩΛ dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ekstrapolasi ke O/H → 0 menghasilkan fraksi massa helium primordial Y_p.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini diambil kasus yang memuat angka-angka: H0, lalu angka-angka: H0, Ωm, ΩΛ dikerjakan mengikuti pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data angka-angka: H0 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga angka-angka: H0, Ωm, ΩΛ harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika sebuah daerah H II memiliki Y = 0,250 dan O/H = 1,0 × 10^−4 dengan kemiringan dY/d(O/H) = 50, maka Y_p = 0,250 − 50 × 10^−4 = 0,245. Latihan: Bandingkan Y_p = 0,2453 ± 0,0034 (Aver et al. 2021) terhadap prediksi SBBN berbasis Planck Y_p = 0,2471 ± 0,0002; jawaban: selisih −0,0018, σ_gab = 0,0034, sehingga Z = 0,53σ (sangat konsisten).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar angka-angka: H0, Ωm, ΩΛ") dan subbab berikutnya ("Batas keabsahan dan kegagalan model angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rincian pemodelan pemindahan radiasi Kasus B untuk tiap garis He I.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini dengan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok angka-angka: H0 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model angka-angka: H0 pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah angka-angka: H0, Ωm, ΩΛ, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Pembaca dikenalkan pada kosakata pokoknya — angka-angka: H0 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks angka-angka: H0, Ωm, ΩΛ.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini yang memuat angka-angka: H0: diketahui dan ditanyakan ditulis lebih dulu, pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari diterapkan pada angka-angka: H0, Ωm, ΩΛ baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada angka-angka: H0 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung angka-angka: H0, Ωm, ΩΛ") dan subbab berikutnya ("Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai angka-angka: H0 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai angka-angka: H0 dalam keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: angka-angka: H0, Ωm, ΩΛ dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Unsur istilah yang menyusunnya (angka-angka: H0) diurai lebih dulu, sebab kekeliruan pada keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada angka-angka: H0, Ωm, ΩΛ bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal angka-angka: H0, Ωm, ΩΛ dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini diambil kasus yang memuat angka-angka: H0, lalu angka-angka: H0, Ωm, ΩΛ dikerjakan mengikuti pakem anomali presesi perihelion Merkurius 43 detik busur per abad sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data angka-angka: H0 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga angka-angka: H0, Ωm, ΩΛ harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model angka-angka: H0, Ωm, ΩΛ") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini dengan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi batas N_eff dari CMB di Bab 7C. Sumber rujukan utama: Aver et al. (2021), JCAP 03(2021):027, arXiv:2010.04180; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada angka-angka: H0, Ωm, ΩΛ, kekeliruan khas pembaca adalah tertukar antara angka-angka: H0 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencampuradukkan fraksi massa Y_p (~0,245) dengan fraksi jumlah atom y_p = n(He)/n(H) (~0,081).</p>
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
+  <summary><h3>C. Masalah Litium-7 Primordial (Spite Plateau)</h3></summary>
+  <p><strong>Catatan:</strong> Satu-satunya anomali besar yang masih terbuka di antara tiga pilar klasik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok angka-angka: H0 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengkuantifikasi faktor ketidaksesuaian antara prediksi SBBN dan pengamatan bintang halo miskin logam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan angka-angka: H0 dalam keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Dataran Spite (*Spite plateau*) pada bintang populasi II tua; prediksi BBN berbasis Planck ^7Li/H ≈ (4,6–5,2) × 10^−10; nilai observasi khas ^7Li/H ≈ 1,6 × 10^−10; selisih faktor ~3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: angka-angka: H0, Ωm, ΩΛ dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Istilah penyusunnya — angka-angka: H0 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi logaritma astronomi A(Li) = 12 + log_10(n_Li / n_H).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada angka-angka: H0, Ωm, ΩΛ bertumpu pada pakem cabang ini: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal angka-angka: H0, Ωm, ΩΛ dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Selisih dalam skala A(Li): ΔA(Li) = log_10[(Li/H)_BBN / (Li/H)_obs].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini diambil kasus yang memuat angka-angka: H0, lalu angka-angka: H0, Ωm, ΩΛ dikerjakan mengikuti pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data angka-angka: H0 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga angka-angka: H0, Ωm, ΩΛ harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: BBN memprediksi Li/H ≈ 4,7 × 10^−10 → A(Li) = 12 − 9,33 = 2,67; dataran Spite memberi ~1,6 × 10^−10 → A(Li) = 2,20. Selisihnya ΔA(Li) ≈ 0,47 dex (faktor 10^{0,47} ≈ 2,95). Latihan: Jika difusi atom dan pencampuran bintang menurunkan litium permukaan sebesar 0,40 dex, berapa sisa ketegangannya? Jawaban: 0,07 dex (~17%, hampir tuntas).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memihak satu solusi tertentu antara deplesi astrofisika bintang dan fisika partikel melampaui Model Standar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini dengan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi contoh disiplin epistemologis jujur tentang anomali terbuka dalam Big Bang. Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada angka-angka: H0, Ωm, ΩΛ, kekeliruan khas pembaca adalah tertukar antara angka-angka: H0 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyatakan masalah litium menggugurkan seluruh model Big Bang, padahal D/H dan ^4He cocok hingga presisi persen sementara litium rentan terhadap perusakan di dalam bintang.</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
+  <summary><h3>D. Uji Silang Ω_b h^2: BBN Deuterium versus Planck CMB</h3></summary>
+  <p><strong>Catatan:</strong> Bukti keselarasan lintas zaman kosmik (t ≈ 3 menit vs t ≈ 380 ribu tahun).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai angka-angka: H0 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membandingkan dua pengukuran independen kepadatan barion secara statistik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam angka-angka: H0 dalam keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Nilai D/H menghasilkan Ω_b h^2 = 0,02166–0,02235 (tergantung pembaruan laju reaksi d(p,γ)^3He); nilai Planck 2018 Ω_b h^2 = 0,02237 ± 0,00015; kesepakatan di bawah 2σ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah angka-angka: H0, Ωm, ΩΛ, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Pembaca dikenalkan pada kosakata pokoknya — angka-angka: H0 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Z = |Ω_b h^2 (BBN) − Ω_b h^2 (CMB)| / √(σ_BBN^2 + σ_CMB^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks angka-angka: H0, Ωm, ΩΛ.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Evaluasi dilakukan pada pasangan bebas korelasi karena pengamatan quasar (optik/UV) sepenuhnya independen dari teleskop gelombang mikro Planck.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini yang memuat angka-angka: H0: diketahui dan ditanyakan ditulis lebih dulu, pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon diterapkan pada angka-angka: H0, Ωm, ΩΛ baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada angka-angka: H0 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk Ω_b h^2 (BBN) = 0,02166 ± 0,00055 dan Planck 0,02237 ± 0,00015: Z = 0,00071 / √(3,025×10^−7 + 2,25×10^−8) = 0,00071 / 0,00057 ≈ 1,25σ. Latihan: Mengapa kesepakatan di dalam 1,3σ ini disebut kemenangan besar teori? Jawaban: Karena fisika nuklir t ≈ 3 menit dan akustik plasma t ≈ 380.000 tahun memberi angka barion sama hingga tiga desimal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ") dan subbab berikutnya ("Sintesis sementara mengenai angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembaruan laju reaksi LUNA terbaru secara detail (milik Buku 37).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi puncak sintesis kuantitatif tiga pilar pada Bab 18. Sumber rujukan utama: Cooke, Pettini, &amp; Steidel (2018), ApJ 855:102, doi:10.3847/1538-4357/aaab53; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap data CMB dipakai untuk memaksa nilai D/H; kedua estimasi diukur secara terpisah dan baru dibandingkan setelahnya.</p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
+  <summary><h3>E. Mengapa Helium-3 Hanya Dipakai sebagai Batas Atas Lemah</h3></summary>
+  <p><strong>Catatan:</strong> Peran bintang yang rumit dalam memproduksi sekaligus menghancurkan ^3He.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok angka-angka: H0 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjelaskan alasan ^3He tidak setajam D/H dalam membatasi kepadatan barion.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai angka-angka: H0 dalam keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; dimensi hitung terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Ketidakpastian evolusi kimia galaksi untuk ^3He; tidak adanya pengamatan langsung ^3He/H di awan quasar miskin logam; penggunaan hanya sebagai batas konsistensi orde magnitudo (~10^−5).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti angka-angka: H0, Ωm, ΩΛ sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Unsur istilah yang menyusunnya (angka-angka: H0) diurai lebih dulu, sebab kekeliruan pada keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rasio primordial prediksi SBBN: ^3He/H ≈ 1,0 × 10^−5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur angka-angka: H0, Ωm, ΩΛ diringkas oleh pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi angka-angka: H0, Ωm, ΩΛ pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Evaluasi tren: perbandingan rasio ^3He/H lintas radius galaktosentris menunjukkan kemiringan yang datar atau sedikit meningkat di luar, membatasi produksi netto bintang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus angka-angka: H0 dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada angka-angka: H0, Ωm, ΩΛ, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data angka-angka: H0 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang angka-angka: H0, Ωm, ΩΛ dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Prediksi SBBN memberi ^3He/H ≈ 1,0 × 10^−5 sedangkan pengukuran ISM Bima Sakti berkisar (1–2) × 10^−5. Latihan: Mengapa ^3He tidak bisa menggantikan deuterium sebagai barionometer? Jawaban: Karena bintang bermassa rendah dapat menghasilkan ^3He baru sehingga nilai lokal tidak murni primordial.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pengukuran garis hiperhalus ^3He+ 8,665 GHz secara instrumental.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan angka-angka: H0, Ωm, ΩΛ dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil angka-angka: H0, Ωm, ΩΛ sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi peta seluruh unsur ringan yang disebut dalam batas cakupan buku. Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis bahwa semua isotop ringan (H, D, ^3He, ^4He, ^7Li) memiliki tingkat ketelitian uji kosmologi yang sama.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui batas keabsahan dan kegagalan model angka-angka: H0, Ωm, ΩΛ; Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ; Pertanyaan terbuka terkait angka-angka: H0, Ωm, ΩΛ; Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Batas keabsahan dan kegagalan model angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok angka-angka: H0 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ</li>
-    <li>Pokok kegagalan model angka-angka: H0 pada subbab ini</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti angka-angka: H0, Ωm, ΩΛ sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Pembaca dikenalkan pada kosakata pokoknya — angka-angka: H0 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur angka-angka: H0, Ωm, ΩΛ diringkas oleh pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi angka-angka: H0, Ωm, ΩΛ pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus angka-angka: H0 dari awal sampai akhir: rumusan soal, penerapan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R pada angka-angka: H0, Ωm, ΩΛ, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data angka-angka: H0 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang angka-angka: H0, Ωm, ΩΛ dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, angka-angka: H0, Ωm, ΩΛ meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil angka-angka: H0, Ωm, ΩΛ sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 13: Model Steady-State dan Uji Empiris yang Menggugurkannya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan secara langsung prediksi model alam semesta tunak (steady-state) Bondi–Gold–Hoyle terhadap data observasi modern.</p>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
+  <summary><h3>A. Prinsip Kosmologis Sempurna dan Penciptaan Materi Kontinu</h3></summary>
+  <p><strong>Catatan:</strong> Formulasi awal 1948 yang menghindari singularitas awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok angka-angka: H0 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung laju penciptaan materi kontinu yang dituntut model steady-state untuk mempertahankan kepadatan konstan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai angka-angka: H0 dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Perbedaan Prinsip Kosmologis (seragam dalam ruang) versus Prinsip Kosmologis Sempurna (seragam dalam ruang dan waktu); syarat ekspansi eksponensial abadi H = konstan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti angka-angka: H0, Ωm, ΩΛ sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Istilah penyusunnya — angka-angka: H0 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kepadatan rata-rata ρ_0 = konstan; laju penciptaan massa per satuan volume dρ_cipta / dt = 3 H_0 ρ_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur angka-angka: H0, Ωm, ΩΛ diringkas oleh pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi angka-angka: H0, Ωm, ΩΛ pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Dari d(ρ a^3)/dt = (dρ_cipta/dt) a^3 dengan ρ konstan, diperoleh dρ_cipta/dt = 3 H_0 ρ_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus angka-angka: H0 dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada angka-angka: H0, Ωm, ΩΛ, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data angka-angka: H0 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang angka-angka: H0, Ωm, ΩΛ dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk H_0 = 2,2 × 10^−18 s^−1 dan ρ_0 = 8,5 × 10^−27 kg m^−3, dρ_cipta/dt = 3 × 2,2×10^−18 × 8,5×10^−27 = 5,6 × 10^−44 kg m^−3 s^−1. Latihan: Konversi laju itu ke atom hidrogen per km^3 per abad (m_p = 1,67×10^−27 kg, 1 km^3 = 10^9 m^3, 1 abad = 3,16×10^9 s); jawaban: ≈ 0,11 atom H km^−3 abad^−1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model angka-angka: H0, Ωm, ΩΛ") dan subbab berikutnya ("Pertanyaan terbuka terkait angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas versi modifikasi akhir Quasi-Steady-State (QSS) secara rinci selain prinsip dasarnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil angka-angka: H0, Ωm, ΩΛ sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan perbandingan uji empiris di subbab B–E. Sumber rujukan utama: Hubble (1929), PNAS 15(3):168–173, doi:10.1073/pnas.15.3.168.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada angka-angka: H0, Ωm, ΩΛ rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap model steady-state ditolak karena laju penciptaan materinya mudah dilihat di laboratorium; laju itu terlampau kecil untuk diukur langsung sehingga penolakan berasal dari uji astronomi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
+  <summary><h3>B. Hitung Sumber Radio (log N – log S) dan Evolusi Populasi</h3></summary>
+  <p><strong>Catatan:</strong> Bukti historis pertama bahwa alam semesta berevolusi seiring waktu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil angka-angka: H0 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan hukum Euklides N(>S) ∝ S^{−3/2} dan menafsirkan deviasi pengamatan katalog radio.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait angka-angka: H0 dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Prediksi cacah sumber radio terhadap ambang fluks S dalam ruang statis/tunak; observasi kelebihan sumber radio redup (jauh) dibandingkan prediksi non-evolusi; fakta bahwa populasi kuasar memuncak di z ≈ 2 dan jauh lebih jarang hari ini.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah angka-angka: H0, Ωm, ΩΛ, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (angka-angka: H0) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>N(>S) jumlah sumber per steradian lebih terang dari fluks S; kemiringan log-log γ = d(log N)/d(log S).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks angka-angka: H0, Ωm, ΩΛ.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk sumber homogen ber-luminositas tetap di ruang Euklides: S ∝ r^−2 dan N(>S) ∝ r^3 ∝ S^{−3/2} (γ = −1,5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ yang memuat angka-angka: H0: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R diterapkan pada angka-angka: H0, Ωm, ΩΛ baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada angka-angka: H0 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada angka-angka: H0, Ωm, ΩΛ, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika fluks ambang diturunkan faktor 4 (S_2 = S_1/4), prediksi Euklides menaikkan jumlah sumber sebesar 4^{3/2} = 8 kali. Latihan: Pengamatan radio jauh menunjukkan kemiringan lebih curam (γ ≈ −1,8) pada fluks sedang; berapa faktor kenaikan bila S turun faktor 4? Jawaban: 4^{1,8} = 12,1 kali (menunjukkan lebih banyak sumber di masa lalu).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Efek redshifting dan kelengkungan ruang hanya dibahas sejauh membedakan tren non-evolusi dari evolusi nyata.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kurva rotasi galaksi yang datar menuntut halo materi gelap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok angka-angka: H0 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan angka-angka: H0 dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti angka-angka: H0, Ωm, ΩΛ sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Istilah penyusunnya — angka-angka: H0 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur angka-angka: H0, Ωm, ΩΛ diringkas oleh pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi angka-angka: H0, Ωm, ΩΛ pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus angka-angka: H0 dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada angka-angka: H0, Ωm, ΩΛ, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data angka-angka: H0 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang angka-angka: H0, Ωm, ΩΛ dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait angka-angka: H0, Ωm, ΩΛ") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil angka-angka: H0, Ωm, ΩΛ sebagai bahan mentahnya.</p>
-
+  <p>Menambah bukti evolusi populasi ekstragalaktik selain CMB dan unsur ringan. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada angka-angka: H0, Ωm, ΩΛ rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyangka kelebihan sumber redup otomatis mematahkan Big Bang; dalam Big Bang murni tanpa evolusi kemiringan justru lebih landai, sehingga data curam membuktikan galaksi radio berevolusi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
+  <summary><h3>C. Evolusi Kuasar dan Galaksi pada Pergeseran Merah Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menguji prediksi ‘usia rata-rata galaksi sama di setiap jarak’.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil angka-angka: H0 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membandingkan ciri fisik galaksi di z ≈ 6–10 terhadap galaksi lokal z ≈ 0.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam angka-angka: H0 dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Galaksi masa kini terstruktur spiral/eliptis tua dan berdebu; galaksi muda jauh (pengamatan HST/JWST) lebih kompak, tak beraturan, miskin logam, dan laju pembentukan bintang tinggi; puncak aktivitas kuasar di z ≈ 2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti angka-angka: H0, Ωm, ΩΛ sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Unsur istilah yang menyusunnya (angka-angka: H0) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Metalisitas Z/Z_⊙; usia alam semesta t(z) pada era pengamatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur angka-angka: H0, Ωm, ΩΛ diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi angka-angka: H0, Ωm, ΩΛ pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pada z = 2, usia alam semesta hanya ~3,3 Gyr; pada z = 7, hanya ~0,76 Gyr — membatasi waktu maksimum evolusi populasi bintang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus angka-angka: H0 dari awal sampai akhir: rumusan soal, penerapan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih pada angka-angka: H0, Ωm, ΩΛ, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data angka-angka: H0 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang angka-angka: H0, Ωm, ΩΛ dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sebuah kuasar pada z = 6 hanya memiliki waktu ~0,93 Gyr sejak Big Bang untuk menumbuhkan lubang hitam supermasif. Latihan: Bandingkan kelimpahan kuasar terang pada z = 2 versus z = 0; jawaban: kerapatan kuasar terang ratusan kali lebih tinggi di z = 2 dibanding hari ini (melanggar steady-state).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ") dan subbab berikutnya ("Sintesis sementara mengenai angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail evolusi morfologi galaksi dibahas di Buku 27.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai angka-angka: H0, Ωm, ΩΛ", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil angka-angka: H0, Ωm, ΩΛ sebagai bahan mentahnya.</p>
-
+  <p>Menutup kemungkinan alam semesta tanpa awal waktu (tak berubah rata-rata). Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan penemuan galaksi matang awal pada z > 8 membuktikan steady-state; galaksi itu tetap lebih kecil dan miskin logam daripada raksasa lokal.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai angka-angka: H0, Ωm, ΩΛ</h3></summary>
-
+  <summary><h3>D. Ketidakmampuan Menjelaskan CMB dan Deuterium Sekaligus</h3></summary>
+  <p><strong>Catatan:</strong> Dua benteng sekaligus yang tak mampu ditembus oleh model tunak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka-angka: H0, Ωm, ΩΛ secara tepat dalam rangkaian salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai angka-angka: H0 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun argumen komparatif mengapa CMB dan D/H membunuh steady-state secara definitif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai angka-angka: H0 dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Steady-state tidak memiliki fase panas awal padat sehingga gagal memproduksi T_0 = 2,72548 K berdistorsi < 50 ppm; kegagalan memproduksi rasio D/H = 2,53 × 10^−5 tanpa menghancurkannya di bintang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: angka-angka: H0, Ωm, ΩΛ dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Istilah penyusunnya — angka-angka: H0 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tabel uji silang 5 kriteria: ekspansi, CMB benda hitam, evolusi T(z), D/H & Y_p, serta evolusi galaksi/kuasar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada angka-angka: H0, Ωm, ΩΛ bertumpu pada pakem cabang ini: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal angka-angka: H0, Ωm, ΩΛ dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Metode matriks skor falsifikasi: setiap model diberi status lulus, gagal, atau membutuhkan hipotesis ad-hoc tak teruji pada tiap kriteria.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ diambil kasus yang memuat angka-angka: H0, lalu angka-angka: H0, Ωm, ΩΛ dikerjakan mengikuti pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data angka-angka: H0 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga angka-angka: H0, Ωm, ΩΛ harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Model steady-state hanya lulus 1 dari 5 kriteria utama (ekspansi), sementara gagal atau bergantung ad-hoc pada 4 lainnya. Latihan: Jelaskan mengapa bintang tidak mampu mengisi ulang deuterium yang terbakar di model steady-state; jawaban: Karena deuterium langsung hancur menjadi ^3He pada suhu inti > 10^6 K.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam angka-angka: H0, Ωm, ΩΛ") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Evaluasi hanya mencakup versi klasik Hoyle–Bondi–Gold dan kerangka QSS utama.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam angka-angka: H0, Ωm, ΩΛ" sebagai bekal masuk; tanpa bekal itu, angka-angka: H0, Ωm, ΩΛ kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ untuk dipakai pada bab berikutnya, "Pendalaman: mengapa Big Bang mengalahkan steady-state". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang angka-angka: H0, Ωm, ΩΛ dengan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi perbandingan terhadap model non-ekspansi tired light di Bab 14. Sumber rujukan utama: Penzias &amp; Wilson (1965), ApJ 142:419–421, doi:10.1086/148307; Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap penemuan energi gelap (ekspansi eksponensial saat ini) berarti model steady-state kembali benar; di ΛCDM, kerapatan materi terus turun sebagai a^−3, bukan konstan.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Pelajaran Metodologi dari Gugurnya Steady-State</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana sains kosmologi beralih dari persaingan dua paradigma ke konsensus presisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengambil pelajaran metodologis mengenai kekuatan prediksi kuantitatif dibanding estetika filosofis.</p>
+  <h4>Poin bahasan</h4>
+  <p>Peran penting Hoyle dalam menstimulasi prediksi nukleosintesis bintang (proses triple-alpha); mengapa argumen kesederhanaan filosofis kalah oleh data FIRAS dan WMAP/Planck.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kriteria Lakatosian program riset progresif versus degeneratif.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Program progresif memprediksi fakta baru (seperti CMB dan nilai D/H dari η CMB) sebelum diukur.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Big Bang memprediksi keberadaan CMB 17 tahun sebelum 1965 dan memprediksi puncak akustik CMB sebelum WMAP/Planck. Latihan: Sebutkan satu prediksi kuantitatif baru yang gagal dipenuhi steady-state tanpa tambahan parameter bebas; jawaban: Rasio suhu T(z) = 2,72548(1+z) K dan bentuk spektrum Planck murni.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sosiologi sains panjang lebar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan historis menuju uji alternatif lain (tired light) di Bab 14. Sumber rujukan utama: Alpher, Bethe, &amp; Gamow (1948), Phys. Rev. 73:803–804, doi:10.1103/PhysRev.73.803; Penzias &amp; Wilson (1965), ApJ 142:419–421, doi:10.1086/148307.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengecilkan peran historis Fred Hoyle; meski model kosmologinya gugur, karyanya tentang nukleosintesis bintang tetap menjadi pilar astrofisika.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Pendalaman: mengapa Big Bang mengalahkan steady-state</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui pengertian mengapa Big Bang mengalahkan steady-state dan kedudukannya dalam bab ini; Mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah; Batas keabsahan dan kegagalan model mengapa Big Bang mengalahkan steady-state; Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: mengapa Big Bang mengalahkan steady-state sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian mengapa Big Bang mengalahkan steady-state dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian pendalaman: mengapa Big Bang mengalahkan steady-state. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa Big Bang mengalahkan steady-state — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian mengapa Big Bang mengalahkan steady-state dalam pendalaman: mengapa Big Bang mengalahkan steady-state</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa Big Bang mengalahkan steady-state, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Istilah penyusunnya — mengapa Big Bang mengalahkan steady-state — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: mengapa Big Bang mengalahkan steady-state. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa Big Bang mengalahkan steady-state.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: mengapa Big Bang mengalahkan steady-state yang memuat mengapa Big Bang mengalahkan steady-state: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K diterapkan pada mengapa Big Bang mengalahkan steady-state baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa Big Bang mengalahkan steady-state diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: mengapa Big Bang mengalahkan steady-state. Ruang subbab berikutnya ("Mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengapa Big Bang mengalahkan steady-state meletakkan bekal bagi seluruh rangkaian pendalaman: mengapa Big Bang mengalahkan steady-state. Ke depan, hasilnya diteruskan ke "Mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 14: Uji Tolman, Tired Light, dan Bukti Alternatif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguji hipotesis non-ekspansi (cahaya lelah / tired light) dengan tiga eksperimen observasi langsung yang tegas.</p>
 
   <details>
-  <summary><h3>B. Mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Uji Kecerlangan Permukaan Tolman</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan penurunan kecerlangan permukaan galaksi pada ruang statis versus ruang memuai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian pendalaman: mengapa Big Bang mengalahkan steady-state. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengapa Big Bang mengalahkan steady-state dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung rasio peredupan kecerlangan permukaan pada z tinggi di kedua model.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah dalam pendalaman: mengapa Big Bang mengalahkan steady-state</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Kecerlangan permukaan I (W m^−2 sr^−1); pada ruang statis tired light I ∝ (1+z)^−1; pada ruang memuai FLRW I ∝ (1+z)^−4 (dua faktor dari dilatasi waktu dan sudut padat); tantangan koreksi evolusi ukuran galaksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa Big Bang mengalahkan steady-state, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (mengapa Big Bang mengalahkan steady-state) diurai lebih dulu, sebab kekeliruan pada pendalaman: mengapa Big Bang mengalahkan steady-state umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>I_FLRW(z) = I_0 (1 + z)^{−4}; I_TL(z) = I_0 (1 + z)^{−1}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa Big Bang mengalahkan steady-state.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Rasio kedua prediksi pada z yang sama: I_TL / I_FLRW = (1 + z)^3 (dalam magnitudo: Δμ_SB = 7,5 log_10(1 + z)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: mengapa Big Bang mengalahkan steady-state yang memuat mengapa Big Bang mengalahkan steady-state: diketahui dan ditanyakan ditulis lebih dulu, pakem anomali presesi perihelion Merkurius 43 detik busur per abad diterapkan pada mengapa Big Bang mengalahkan steady-state baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa Big Bang mengalahkan steady-state diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada z = 1, FLRW meredupkan kecerlangan permukaan faktor 2^4 = 16 (3,01 mag), sedangkan tired light hanya faktor 2 (0,75 mag); selisihnya faktor 8 (2,26 mag). Latihan: Hitung selisih magnitudo kedua model pada z = 3; jawaban: 7,5 log_10(4) = 4,52 mag.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: mengapa Big Bang mengalahkan steady-state. Ruang subbab sebelumnya ("Pengertian mengapa Big Bang mengalahkan steady-state dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Evolusi luminositas dan radius efektif galaksi wajib dikoreksi dalam analisis empiris penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian mengapa Big Bang mengalahkan steady-state dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menguatkan bukti d_L versus d_A yang diturunkan di Bab 8C–8D. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengapa Big Bang mengalahkan steady-state ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deret utama menampung ±90% bintang; titik belok gugus menandai umur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira uji Tolman hanya membandingkan fluks total bintang, padahal yang diuji adalah fluks per satuan sudut padat (kecerlangan permukaan).</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model mengapa Big Bang mengalahkan steady-state</h3></summary>
-
+  <summary><h3>B. Kegagalan Tired Light pada Peregangan Waktu Supernova Ia</h3></summary>
+  <p><strong>Catatan:</strong> Bukti paling lugas tanpa koreksi evolusi populasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian pendalaman: mengapa Big Bang mengalahkan steady-state. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengapa Big Bang mengalahkan steady-state dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menguji prediksi Δt_obs = (1+z) Δt_emit versus Δt_obs = Δt_emit pada data kurva cahaya supernova Ia.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: mengapa Big Bang mengalahkan steady-state</li>
-    <li>Pokok kegagalan model mengapa Big Bang mengalahkan steady-state pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Dalam tired light, foton kehilangan energi sepanjang lintasan tetapi laju kedatangan foton tidak melambat sehingga durasi ledakan supernova seharusnya konstan; pengamatan tegas menunjukkan pelebaran linier sebanding (1+z).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa Big Bang mengalahkan steady-state, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (mengapa Big Bang mengalahkan steady-state) diurai lebih dulu, sebab kekeliruan pada pendalaman: mengapa Big Bang mengalahkan steady-state umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Model uji pangkat: Δt_obs = Δt_emit (1 + z)^α, dengan prediksi FLRW α = 1 dan tired light α = 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa Big Bang mengalahkan steady-state.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung kemiringan α dari regresi log(Δt_obs/Δt_emit) terhadap log(1+z).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: mengapa Big Bang mengalahkan steady-state yang memuat mengapa Big Bang mengalahkan steady-state: diketahui dan ditanyakan ditulis lebih dulu, pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm diterapkan pada mengapa Big Bang mengalahkan steady-state baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa Big Bang mengalahkan steady-state diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada z = 1,0, FLRW memprediksi durasi 2,0 kali lipat sementara tired light 1,0 kali lipat. Latihan: Jika survei mengukur α = 1,00 ± 0,05, berapa simpangan baku penolakan model tired light (α = 0)? Jawaban: 1,00 / 0,05 = 20σ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: mengapa Big Bang mengalahkan steady-state dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis detail koreksi K-spektral fotometri bandpass supernova tidak diuraikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme mengapa Big Bang mengalahkan steady-state langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian pendalaman: mengapa Big Bang mengalahkan steady-state. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa Big Bang mengalahkan steady-state — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state dalam pendalaman: mengapa Big Bang mengalahkan steady-state</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa Big Bang mengalahkan steady-state dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Istilah penyusunnya — mengapa Big Bang mengalahkan steady-state — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: mengapa Big Bang mengalahkan steady-state. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa Big Bang mengalahkan steady-state bertumpu pada pakem cabang ini: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa Big Bang mengalahkan steady-state dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: mengapa Big Bang mengalahkan steady-state diambil kasus yang memuat mengapa Big Bang mengalahkan steady-state, lalu mengapa Big Bang mengalahkan steady-state dikerjakan mengikuti pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa Big Bang mengalahkan steady-state dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa Big Bang mengalahkan steady-state harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: mengapa Big Bang mengalahkan steady-state dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model mengapa Big Bang mengalahkan steady-state") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model mengapa Big Bang mengalahkan steady-state" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam mengapa Big Bang mengalahkan steady-state", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pendalaman: mengapa Big Bang mengalahkan steady-state dengan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengaplikasikan kembali rumus peregangan waktu Bab 3C sebagai uji falsifikasi tajam. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengapa Big Bang mengalahkan steady-state, kekeliruan khas pembaca adalah tertukar antara mengapa Big Bang mengalahkan steady-state dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengklaim supernova jauh sekadar lebih lambat secara intrinsik akibat evolusi metalisitas, tanpa menjelaskan mengapa korelasi cocok tepat dengan (1+z) lintas semua warna spektrum.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam mengapa Big Bang mengalahkan steady-state</h3></summary>
-
+  <summary><h3>C. Ketajaman Citra Sumber Jauh dan Efek Hamburan Foton</h3></summary>
+  <p><strong>Catatan:</strong> Kendala mekanisme mikroskopik tired light.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa Big Bang mengalahkan steady-state secara tepat dalam rangkaian pendalaman: mengapa Big Bang mengalahkan steady-state. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengapa Big Bang mengalahkan steady-state dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa interaksi foton dengan medium untuk menurunkan energi akan mengaburkan citra galaksi jauh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam mengapa Big Bang mengalahkan steady-state dalam pendalaman: mengapa Big Bang mengalahkan steady-state</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Hamburan Compton atau foton-partikel selalu mengalihkan momentum transversal Δp_⊥ sehingga sudut pandang sumber melebar; pengamatan tajam galaksi dan kuasar pada z > 3 oleh HST/JWST tidak menunjukkan pengaburan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa Big Bang mengalahkan steady-state, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — mengapa Big Bang mengalahkan steady-state — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: mengapa Big Bang mengalahkan steady-state, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sudut simpang hamburan θ_s ≈ Δp_⊥ / p; batas ketajaman resolusi JWST ≈ 0,07″.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa Big Bang mengalahkan steady-state.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Jika energi foton berkurang setengahnya (z = 1) melalui tumbukan elastis, simpangan sudut khas berorde puluhan derajat kecuali ada mekanisme koheren tak dikenal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: mengapa Big Bang mengalahkan steady-state yang memuat mengapa Big Bang mengalahkan steady-state: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva rotasi galaksi yang datar menuntut halo materi gelap diterapkan pada mengapa Big Bang mengalahkan steady-state baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa Big Bang mengalahkan steady-state diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa Big Bang mengalahkan steady-state, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Citra galaksi padat pada z = 4 tetap tajam di bawah resolusi 0,1″ (setara ~700 pc). Latihan: Mengapa model tired light tetap gagal menyelamatkan bentuk spektrum Planck? Jawaban: Pengurangan frekuensi tunggal ν → ν/(1+z) tanpa dilusi jumlah foton menghasilkan spektrum graybody yang melanggar batas FIRAS.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: mengapa Big Bang mengalahkan steady-state dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas usulan hipotesis eksotis yang tak teruji di laboratorium.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan mengapa Big Bang mengalahkan steady-state" sebagai bekal masuk; tanpa bekal itu, mengapa Big Bang mengalahkan steady-state kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: mengapa Big Bang mengalahkan steady-state untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li)". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menautkan kembali ke presisi spektrum FIRAS di Bab 10B. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap foton dapat ‘kehilangan tenaga karena usia’ tanpa melanggar mekanika kuantum dan konservasi momentum.</p>
   </details>
 
+  <details>
+  <summary><h3>D. Evaluasi Model Hibrida Non-Standar</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa menambahkan ‘cahaya lelah’ ke dalam Big Bang tidak memecahkan masalah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji klaim model hibrida (sebagian ekspansi, sebagian tired light) terhadap relasi dualitas Etherington.</p>
+  <h4>Poin bahasan</h4>
+  <p>Bila pergeseran merah dibagi dua (1+z = (1+z_exp)(1+z_TL)), maka suhu CMB T(z), peregangan waktu supernova, dan uji Tolman seluruhnya menyimpang secara simultan dari data.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Parameter fraksi hibrida f_TL; batas atas observasi f_TL ≪ 1.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika 50% redshift berasal dari tired light, maka T(z) = T_0 (1+z)^{0,5} bukan T_0(1+z).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada z = 3, prediksi hibrida 50% memberi T = 2,725 × 2 = 5,45 K, jauh di bawah prediksi standar 10,90 K dan data spektrum awan quasar. Latihan: Jika supernova Ia terukur pada α = 1,00 ± 0,05, berapa batas atas kontribusi tired light? Jawaban: Maksimal ~5–10% pada 2σ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menguji model hibrida umum tanpa membahas artikel tunggal kontroversial secara bertele-tele.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan konsistensi internal ketiga pilar dalam menutup celah model alternatif. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan satu anomali tunggal (misalnya galaksi awal terang) otomatis membenarkan penggantian seluruh model ekspansi FLRW.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Status Bukti Ekspansi Ruang</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun rangkuman tabel perbandingan antara FLRW, Steady-State, dan Tired Light.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merekonstruksi argumentasi kuantitatif lengkap yang mendasari konsensus ekspansi metrik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lima uji penentu: hukum Hubble, peregangan waktu SN Ia, uji Tolman, evolusi T(z), dan spektrum CMB; mengapa hanya model Big Bang panas yang lolos seluruhnya tanpa kontradiksi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel evaluasi 3 model × 5 uji observasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Standar evaluasi: status diterima menuntut nol kegagalan fatal > 5σ pada pengamatan primer independen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: FLRW ΛCDM lolos 5/5 uji fundamental (meski menyisakan ketegangan presisi H_0 di Bab 17). Latihan: Identifikasi dua uji yang paling efektif membedakan FLRW dari tired light; jawaban: Peregangan waktu supernova Ia dan evolusi suhu T(z).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memasukkan perdebatan modifikasi gravitasi galaksi (MOND) yang lebih relevan untuk kurva rotasi galaksi (Buku 26).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup bagian pembuktian klasik dan beralih ke kosmologi presisi tinggi (Bab 15–17). Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan ‘ketegangan presisi 5% pada H_0’ dengan ‘keruntuhan seluruh paradigma Big Bang’.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui pengertian abundansi ringan (H, He, D, Li) dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li); Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li); Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian abundansi ringan (H, He, D, Li) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai abundansi ringan (H — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian abundansi ringan (H dalam besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah abundansi ringan (H, He, D, Li), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Pembaca dikenalkan pada kosakata pokoknya — abundansi ringan (H — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks abundansi ringan (H, He, D, Li).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada abundansi ringan (H, He, D, Li), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) yang memuat abundansi ringan (H: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada abundansi ringan (H, He, D, Li) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada abundansi ringan (H diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada abundansi ringan (H, He, D, Li), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, abundansi ringan (H, He, D, Li) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 15: Pengukuran H_0 Alam Semesta Awal dari CMB dan BAO</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan bagaimana fisika alam semesta awal menetapkan nilai H_0 ≈ 67,4–68,5 km s^−1 Mpc^−1 secara tidak langsung melalui model ΛCDM.</p>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)</h3></summary>
-
+  <summary><h3>A. Skala Sudut Akustik θ_* sebagai Jangkar Geometris CMB</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana ukuran penggaris suara primordial menentukan rasio r_s / D_A.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai abundansi ringan (H — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan ketelitian tinggi pengukuran θ_* dan perannya dalam membatasi H_0.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li)</li>
-    <li>Pokok kegagalan model abundansi ringan (H pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Penggaris standar horizon suara r_s(z_*) ≈ 144,4 Mpc saat rekombinasi; pengukuran sudut puncak akustik pertama 100 θ_* = 1,04110 ± 0,00031 (presisi 0,03%); mengapa CMB tidak mengukur H_0 secara langsung melainkan via asumsi ekspansi z = 1090→0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti abundansi ringan (H, He, D, Li) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Pembaca dikenalkan pada kosakata pokoknya — abundansi ringan (H — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>θ_* = r_s(z_*) / D_M(z_*), dengan D_M(z_*) jarak komoving transversal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur abundansi ringan (H, He, D, Li) diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi abundansi ringan (H, He, D, Li) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Dengan r_s tetap, nilai Ω_m h^2 mengontrol D_M(z_*) sehingga menentukan H_0 secara unik dalam ΛCDM datar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus abundansi ringan (H dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada abundansi ringan (H, He, D, Li), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data abundansi ringan (H yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang abundansi ringan (H, He, D, Li) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk r_s = 144,43 Mpc dan θ_* = 0,010411 rad, diperoleh D_M(z_*) = 144,43 / 0,010411 = 13.873 Mpc. Latihan: Jika ada fisika baru yang mengecilkan r_s sebesar 5% (menjadi 137,2 Mpc) pada θ_* tetap, bagaimana perubahan D_M dan H_0? Jawaban: D_M mengecil 5% sehingga H_0 naik ~5% (dari ~67,4 ke ~70,9 km s^−1 Mpc^−1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian abundansi ringan (H, He, D, Li) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail penentuan spektrum daya puncak akustik penuh dibahas di Buku 35.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian abundansi ringan (H, He, D, Li) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil abundansi ringan (H, He, D, Li) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai abundansi ringan (H — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait abundansi ringan (H dalam besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Unsur istilah yang menyusunnya (abundansi ringan (H) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: anomali presesi perihelion Merkurius 43 detik busur per abad. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) dengan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil abundansi ringan (H dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan abundansi ringan (H dalam besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah abundansi ringan (H, He, D, Li), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Unsur istilah yang menyusunnya (abundansi ringan (H) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks abundansi ringan (H, He, D, Li).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada abundansi ringan (H, He, D, Li), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) yang memuat abundansi ringan (H: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada abundansi ringan (H, He, D, Li) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada abundansi ringan (H diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada abundansi ringan (H, He, D, Li), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)") dan subbab berikutnya ("Sintesis sementara mengenai abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi dasar utama memahami hipotesis fisika baru awal (Early Dark Energy) di Bab 17. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada abundansi ringan (H, He, D, Li) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap satelit Planck mengukur H_0 langsung dari galaksi dekat, padahal nilainya adalah inferensi model ΛCDM dari skala sudut z = 1090.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai abundansi ringan (H, He, D, Li)</h3></summary>
-
+  <summary><h3>B. Osilasi Akustik Barion (BAO) sebagai Penggaris Standar z Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan jejak gelombang suara yang sama pada distribusi galaksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok abundansi ringan (H tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan rasio D_V(z)/r_d dan D_H(z)/r_d untuk menguji laju ekspansi di z = 0,1–2,5.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai abundansi ringan (H dalam besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perbedaan kecil antara r_s(z_*) (rekombinasi) dan r_d(z_d ≈ 1060) (epoch drag, r_d ≈ 147,1 Mpc); bagaimana BAO memisahkan H_0 dari Ω_m ketika dikalibrasi prior BBN.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Istilah penyusunnya — abundansi ringan (H — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>D_H(z) = c / H(z); D_M(z) jarak komoving; D_V(z) = [z D_M(z)^2 D_H(z)]^{1/3}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kalibrasi BBN menetapkan Ω_b h^2 → menetapkan r_d → mengubah sudut BAO menjadi pengukuran langsung H_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem anomali presesi perihelion Merkurius 43 detik busur per abad sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Kombinasi DESI 2024 BAO + BBN + θ_* CMB menghasilkan H_0 = 68,52 ± 0,62 km s^−1 Mpc^−1 (Adame et al. 2025). Latihan: Bandingkan nilai ini terhadap SH0ES 73,04 ± 1,04 km s^−1 Mpc^−1; jawaban: selisih 4,52, σ_gab = √(0,384 + 1,082) = 1,21, sehingga Z ≈ 3,73σ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik rekonstruksi kerapatan medan BAO atau RSD (redshift-space distortion) secara algoritma.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) untuk dipakai pada bab berikutnya, "Model teoretis untuk ekspansi Hubble (redshift)". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada abundansi ringan (H, He, D, Li) dengan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memberi bukti alam semesta awal kedua yang bebas dari sistematika fotometri Planck. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka ketegangan Hubble semata-mata kesalahan instrumen satelit Planck; kombinasi BAO+BBN tanpa anisotropi penuh Planck tetap memberi H_0 ~ 68 km s^−1 Mpc^−1.</p>
   </details>
 
+  <details>
+  <summary><h3>C. Hasil Gabungan DESI 2024/2025 + Planck + ACT Lensing</h3></summary>
+  <p><strong>Catatan:</strong> Konvergensi data CMB tanah, luar angkasa, dan peta jutaan galaksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan peningkatan presisi parameter Ω_m dan H_0 dari penggabungan survei modern.</p>
+  <h4>Poin bahasan</h4>
+  <p>Survei DESI menggunakan lebih dari 6 juta galaksi/quasar pada tahun pertama (DR1); nilai gabungan DESI+Planck+ACT lensing: Ω_m = 0,307 ± 0,005 dan H_0 = 67,97 ± 0,38 km s^−1 Mpc^−1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penurunan galat relatif H_0: dari ±0,54 (Planck) ke ±0,38 (DESI+CMB) atau ~0,56%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pengurangan ketidakpastian terjadi karena DESI memotong degenerasi Ω_m–H_0 di sumbu z rendah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Selisih terhadap SH0ES (73,04 ± 1,04) menjadi 5,07 km s^−1 Mpc^−1 dengan σ_gab = √(0,144 + 1,082) = 1,107, memberi Z ≈ 4,58σ. Latihan: Hitung selisih relatif (persen) antara 67,97 dan 73,04; jawaban: (5,07 / 67,97) × 100% ≈ 7,5%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mengutip hasil kunci ΛCDM dan wCDM konstan dari publikasi DR1 DESI.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat sisi ‘alam semesta awal’ dalam tabel perbandingan Bab 17. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan peran lensa gravitasi CMB (ACT/Planck) dalam menekan bias amplitudo daya.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Peran Kombinasi ‘Inverse Distance Ladder’</h3></summary>
+  <p><strong>Catatan:</strong> Mengkalibrasi diagram Hubble supernova Ia mundur dari BAO + BBN.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan perbedaan fundamental tangga jarak langsung (lokal) dan tangga jarak terbalik (inverse).</p>
+  <h4>Poin bahasan</h4>
+  <p>Alih-alih melangkah ke atas dari paralaks → Cepheid → SN Ia, metode terbalik melangkah ke bawah dari BBN/CMB → BAO (z=0,3–2) → SN Ia → H_0; hasil M_B^0 ≈ −19,40 mag (lebih terang ~0,15 mag dari kalibrasi SH0ES).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ΔM_B = M_B(SH0ES) − M_B(inverse) ≈ 0,15 mag.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Karena log_10 H_0 ∝ 0,2 M_B, selisih 0,15 mag setara perubahan 10^{0,03} ≈ 1,072 (7,2% pada H_0).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 67,97 × 1,072 = 72,9 km s^−1 Mpc^−1 — langsung menjembatani jurang kedua kubu! Latihan: Jika ada bias kalibrasi jarak sebesar 0,075 mag pada Cepheid, berapa persen perubahan H_0 yang ditimbulkannya? Jawaban: 10^{0,015} − 1 ≈ 3,5%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memodelkan kovarians matriks Pantheon+ penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerjemahkan ketegangan H_0 menjadi masalah kesesuaian magnitudo absolut M_B^0 SN Ia di Bab 17. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021; Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan ketegangan H_0 sebagai masalah kemiringan lokal, padahal bentuk kurva Hubble SN Ia z = 0,02–1 cocok sempurna di kedua kubu; yang berbeda hanyalah titik nol kalibrasi.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Evaluasi Batas Sistematika di Pengukuran Awal</h3></summary>
+  <p><strong>Catatan:</strong> Menguji apakah ada potensi kesalahan di kubu CMB/BAO.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengevaluasi uji silang internal Planck versus WMAP, ACT, dan SPT.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kesepakatan kuat antar teleskop CMB independen (WMAP 2013, Planck 2018, ACT DR4/DR6, SPT-3G); konsistensi dengan metode non-CMB (BBN+BAO); mengapa kecil kemungkinan ketegangan hanya akibat cacat kalibrasi satu satelit.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selisih H_0 antar survei CMB independen umumnya < 1 km s^−1 Mpc^−1 (< 1σ).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kriteria robustnes: bila ≥ 3 instrumen independen memberi hasil bertumpuk dalam 1σ, peluang galat instrumen tunggal menurun drastis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Planck memberi 67,4 ± 0,5, DESI+BBN memberi 68,5 ± 0,6, dan BAO+Planck memberi 67,97 ± 0,38. Latihan: Apakah BBN+BAO masih memakai anisotropi suhu Planck? Jawaban: Tidak (hanya memakai skala sudut puncak pertama θ_* dan Ω_b h^2 dari deuterium).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Detail kalibrasi gain dan beam sistemik tiap instrumen gelombang mikro dibahas di Buku 35.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan analisis setara bagi kubu pengukuran lokal di Bab 16. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan seluruh nilai 67–68 km s^−1 Mpc^−1 hanya bergantung pada satu berkas data satelit Planck.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Model teoretis untuk ekspansi Hubble (redshift)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui pengertian ekspansi Hubble (redshift) dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model ekspansi Hubble (redshift); Salah tafsir yang lazim mengenai ekspansi Hubble (redshift); Pertanyaan terbuka terkait ekspansi Hubble (redshift). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk ekspansi Hubble (redshift) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian ekspansi Hubble (redshift) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian model teoretis untuk ekspansi Hubble (redshift). Pada akhir subbab, pembaca sanggup membedakan ekspansi Hubble (redshift) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk ekspansi Hubble (redshift).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ekspansi Hubble (redshift) dalam model teoretis untuk ekspansi Hubble (redshift)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspansi Hubble (redshift) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Unsur istilah yang menyusunnya (ekspansi Hubble (redshift)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk ekspansi Hubble (redshift) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspansi Hubble (redshift) diringkas oleh pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspansi Hubble (redshift) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspansi Hubble (redshift) dari awal sampai akhir: rumusan soal, penerapan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur pada ekspansi Hubble (redshift), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspansi Hubble (redshift) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspansi Hubble (redshift) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk ekspansi Hubble (redshift). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ekspansi Hubble (redshift) meletakkan bekal bagi seluruh rangkaian model teoretis untuk ekspansi Hubble (redshift). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspansi Hubble (redshift) sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 16: Pengukuran H_0 Lokal: Cepheid, TRGB, dan JAGB</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas perbandingan presisi tinggi antar indikator tangga jarak lokal pada era teleskop Hubble (HST) dan James Webb (JWST).</p>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>A. Program SH0ES (Riess et al. 2022) Berbasis HST</h3></summary>
+  <p><strong>Catatan:</strong> Pengukuran lokal presisi ~1,4% menggunakan 42 supernova Ia.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian model teoretis untuk ekspansi Hubble (redshift). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekspansi Hubble (redshift) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menguraikan metodologi SH0ES, sampel kalibrator, dan angka resmi H_0 = 73,04 ± 1,04 km s^−1 Mpc^−1.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk ekspansi Hubble (redshift)</li>
-    <li>Pokok kegagalan model ekspansi Hubble (redshift) pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Lebih dari 1000 orbit pengamatan HST; 42 supernova Ia pada z < 0,01 yang dikalibrasi oleh Cepheid dan tiga jangkar (Gaia, NGC 4258, LMC); pengurangan ketidakpastian hingga ~1 km s^−1 Mpc^−1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspansi Hubble (redshift), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Istilah penyusunnya — ekspansi Hubble (redshift) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk ekspansi Hubble (redshift). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>N_cal = 42 SN Ia kalibrator; H_0 = 73,04 ± 1,04 km s^−1 Mpc^−1 (galat relatif 1,42%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspansi Hubble (redshift).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspansi Hubble (redshift), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Penurunan galat statistik sampel kalibrator mengikuti σ_cal ∝ 1 / √N_cal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk ekspansi Hubble (redshift) yang memuat ekspansi Hubble (redshift): diketahui dan ditanyakan ditulis lebih dulu, pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik diterapkan pada ekspansi Hubble (redshift) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspansi Hubble (redshift) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspansi Hubble (redshift), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Kenaikan jumlah kalibrator dari 19 (2016) menjadi 42 (2022) menurunkan galat statistik sampel sekitar √(42/19) = 1,49 kali lipat. Latihan: Berapa H_0 ± σ jika N_cal kelak meningkat menjadi 84 dengan galat sistematis jangkar tetap dominan? Jawaban: Galat total akan mendekati lantai sistematis (~0,7–0,8 km s^−1 Mpc^−1), bukan nol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk ekspansi Hubble (redshift) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian ekspansi Hubble (redshift) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak merinci kode regresi matriks desain penuh milik tim SH0ES.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ekspansi Hubble (redshift) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian model teoretis untuk ekspansi Hubble (redshift). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspansi Hubble (redshift) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ekspansi Hubble (redshift) dalam model teoretis untuk ekspansi Hubble (redshift)</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspansi Hubble (redshift) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Pembaca dikenalkan pada kosakata pokoknya — ekspansi Hubble (redshift) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk ekspansi Hubble (redshift), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspansi Hubble (redshift) diringkas oleh pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspansi Hubble (redshift) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspansi Hubble (redshift) dari awal sampai akhir: rumusan soal, penerapan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik pada ekspansi Hubble (redshift), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspansi Hubble (redshift) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspansi Hubble (redshift) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk ekspansi Hubble (redshift). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ekspansi Hubble (redshift)") dan subbab berikutnya ("Pertanyaan terbuka terkait ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspansi Hubble (redshift) sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi konsep tangga jarak Bab 4 ke data publikasi utama. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ekspansi Hubble (redshift) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk ekspansi Hubble (redshift). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap seluruh perubahan SH0ES dari 2016 ke 2022 berasal dari penggantian rumus fisika, padahal utamanya dari perluasan sampel 19 → 42 galaksi induk.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>B. Uji Crowding Cepheid oleh James Webb Space Telescope (JWST)</h3></summary>
+  <p><strong>Catatan:</strong> Menjawab dugaan apakah kaburnya citra HST membiaskan kecerlangan Cepheid.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian model teoretis untuk ekspansi Hubble (redshift). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspansi Hubble (redshift) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menafsirkan pengamatan inframerah dekat JWST NIRCam terhadap Cepheid di galaksi induk supernova Ia.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ekspansi Hubble (redshift) dalam model teoretis untuk ekspansi Hubble (redshift)</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Resolusi spasial JWST jauh lebih tajam dan lebih peka di inframerah dibanding HST; efek pencampuran cahaya bintang latar (*crowding*); hasil observasi awal JWST terhadap Cepheid menunjukkan kesesuaian erat dengan pengukuran HST sehingga mengesampingkan bias crowding besar sebagai penyebab tunggal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspansi Hubble (redshift), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Istilah penyusunnya — ekspansi Hubble (redshift) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk ekspansi Hubble (redshift). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Δμ = μ_JWST − μ_HST (mag); resolusi sudut NIRCam λ = 1,5 μm ≈ 0,05″.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspansi Hubble (redshift).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspansi Hubble (redshift), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Agar bias crowding dapat menghapus selisih 5,6 km s^−1 Mpc^−1 (~7,8%), diperlukan pergeseran sistematis Δμ ≈ +0,16 mag.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk ekspansi Hubble (redshift) yang memuat ekspansi Hubble (redshift): diketahui dan ditanyakan ditulis lebih dulu, pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R diterapkan pada ekspansi Hubble (redshift) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspansi Hubble (redshift) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspansi Hubble (redshift), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika perbandingan JWST−HST memberi Δμ = 0,01 ± 0,03 mag, maka efek crowding hanya menjelaskan ~0,5% pada H_0 (sangat jauh dari ~7,8%). Latihan: Hitung perubahan persen H_0 jika Δμ = +0,05 mag; jawaban: 10^{0,01} − 1 = 2,3% (belum menutup ketegangan penuh).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk ekspansi Hubble (redshift) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Status pembaruan sampel JWST masih terus bertambah seiring siklus pengamatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan perdebatan teknis instrumentasi langsung ke evaluasi ketegangan di Bab 17. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan bahwa bias crowding HST otomatis terdeteksi atau terhapus tanpa membandingkan selisih Δμ terhadap ambang 0,16 mag.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>C. Metode Tip of the Red Giant Branch (TRGB)</h3></summary>
+  <p><strong>Catatan:</strong> Mengkalibrasi bintang raksasa merah tua di halo luar galaksi yang minim debu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian model teoretis untuk ekspansi Hubble (redshift). Pada akhir subbab, pembaca sanggup membedakan ekspansi Hubble (redshift) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk ekspansi Hubble (redshift).</p>
-
+  <p>Pembaca mampu menjelaskan keunggulan fisik TRGB dan membandingkan hasil CCHP Freedman et al. (2025).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ekspansi Hubble (redshift) dalam model teoretis untuk ekspansi Hubble (redshift)</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Mekanisme kilatan helium (*helium flash*) pada inti bintang bermassa rendah memberi batas magnitudo absolut tajam di pita I (M_I ≈ −4,05 mag); lokasi di halo luar yang jarang bintang mengurangi crowding dan debu; hasil CCHP TRGB gabungan HST+JWST: H_0 = 70,39 ± 1,22 (stat) ± 1,33 (sys) ± 0,70 (σ_SN) km s^−1 Mpc^−1; khusus JWST saja: 68,81 ± 1,79 (stat) ± 1,32 (sys).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspansi Hubble (redshift) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kurva rotasi galaksi yang datar menuntut halo materi gelap. Istilah penyusunnya — ekspansi Hubble (redshift) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk ekspansi Hubble (redshift). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Galat gabungan kuadratur CCHP JWST TRGB: σ = √(1,79^2 + 1,32^2) = 2,22 km s^−1 Mpc^−1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspansi Hubble (redshift) bertumpu pada pakem cabang ini: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspansi Hubble (redshift) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>H_0(TRGB) diuji konsistensinya terhadap kedua kubu (Planck dan SH0ES) memakai rumus Z Bab 1C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk ekspansi Hubble (redshift) diambil kasus yang memuat ekspansi Hubble (redshift), lalu ekspansi Hubble (redshift) dikerjakan mengikuti pakem anomali presesi perihelion Merkurius 43 detik busur per abad sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspansi Hubble (redshift) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspansi Hubble (redshift) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Terhadap Planck (67,4 ± 0,5), CCHP JWST TRGB (68,81 ± 2,22) memberi Z = 1,41 / 2,28 = 0,62σ. Terhadap SH0ES (73,04 ± 1,04), Z = 4,23 / 2,45 = 1,73σ. Latihan: Mengapa satu nilai tengah 68,8–70,4 dengan galat ~2 km s^−1 Mpc^−1 secara statistik masih kompatibel dengan kedua kubu? Jawaban: Karena kedua nilai Z berada di bawah 2σ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk ekspansi Hubble (redshift) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ekspansi Hubble (redshift)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik filter tepi Sobel untuk mendeteksi patahan fungsi luminositas TRGB.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan model teoretis untuk ekspansi Hubble (redshift) dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi pembanding independen terpenting terhadap kalibrasi Cepheid SH0ES. Sumber rujukan utama: Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan CCHP 2025 telah sepenuhnya ‘membunuh’ ketegangan Hubble; galat totalnya masih ~2,2–2,5 km s^−1 Mpc^−1, lebih lebar daripada SH0ES (±1,04).</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>D. Metode J-Region Asymptotic Giant Branch (JAGB)</h3></summary>
+  <p><strong>Catatan:</strong> Lilin standar bintang karbon berlimpah di pita inframerah dekat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian model teoretis untuk ekspansi Hubble (redshift). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekspansi Hubble (redshift) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengevaluasi potensi dan keterbatasan metode JAGB dalam program CCHP.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ekspansi Hubble (redshift) dalam model teoretis untuk ekspansi Hubble (redshift)</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Bintang karbon di fase AGB membentuk distribusi magnitudo sempit di pita J (M_J ≈ −6,2 mag); lebih terang dari TRGB sehingga dapat menjangkau galaksi lebih jauh; hasil CCHP JWST JAGB (Freedman et al. 2025): H_0 = 67,80 ± 2,17 (stat) ± 1,64 (sys) km s^−1 Mpc^−1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspansi Hubble (redshift) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Istilah penyusunnya — ekspansi Hubble (redshift) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk ekspansi Hubble (redshift). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Galat kuadratur CCHP JWST JAGB: σ = √(2,17^2 + 1,64^2) = 2,72 km s^−1 Mpc^−1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspansi Hubble (redshift) diringkas oleh pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspansi Hubble (redshift) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji signifikansi terhadap SH0ES dan Planck untuk mengevaluasi posisi JAGB.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspansi Hubble (redshift) dari awal sampai akhir: rumusan soal, penerapan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc pada ekspansi Hubble (redshift), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspansi Hubble (redshift) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspansi Hubble (redshift) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Terhadap Planck (67,4 ± 0,5), JAGB memberi Z = 0,40 / 2,77 = 0,14σ. Terhadap SH0ES (73,04 ± 1,04), Z = 5,24 / 2,91 = 1,80σ. Latihan: Sebutkan dua keunggulan JAGB dibanding Cepheid; jawaban: Tidak memerlukan pengamatan banyak fase waktu (cukup satu potret) dan diamati pada pita inframerah yang lebih tahan debu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk ekspansi Hubble (redshift). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sensitivitas modus distribusi JAGB terhadap umur dan metalisitas populasi bintang masih aktif diperdebatkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk ekspansi Hubble (redshift) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension)". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspansi Hubble (redshift) sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi triangulasi tiga metode lokal (Cepheid, TRGB, JAGB) di Bab 17. Sumber rujukan utama: Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap JAGB sepenuhnya bebas dari efek metalisitas atau pemilihan algoritma modus statistik.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Metode Lokal Independen Tanpa Tangga Jarak</h3></summary>
+  <p><strong>Catatan:</strong> Lensa gravitasi kuat waktu-tunda dan sirene standar gelombang gravitasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan potensi jangka panjang metode non-tangga untuk memutus kebuntuan H_0.</p>
+  <h4>Poin bahasan</h4>
+  <p>Selisih waktu tiba citra kuasar berlensa (time-delay cosmography, mis. TDCOSMO); sirene standar penggabungan bintang neutron (GW170817 memberi H_0 ~ 70 km s^−1 Mpc^−1 dengan galat besar ~10%); megamaser geometris jauh.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Δt ∝ D_Δt ∝ 1 / H_0; galat fraksional GW170817 ~12–15% akibat degenerasi sudut inklinasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk penggabungan bintang neutron multi-pembawa pesan (multimessenger), N kejadian serupa mengurangi galat statistik menurut σ ∝ 1/√N.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika satu kejadian setara GW170817 memiliki galat 14%, maka untuk mencapai presisi 2% diperlukan N ≈ (14/2)^2 = 49 kejadian teramati dengan pasangan elektromagnetik. Latihan: Mengapa time-delay lensa kuat bebas dari kalibrasi Cepheid/SN Ia? Jawaban: Karena mengukur jarak fisik langsung dari geometri waktu tempuh cahaya dan potensial lensa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan rumus degenerasi profil massa (mass-sheet degeneracy) lensa kuat secara matematis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberi prospek resolusi independen pada Bab 18. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengutip angka tengah GW170817 (~70) tanpa menyertakan rentang ketidakpastian lebarnya (~−8/+12 km s^−1 Mpc^−1).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui pengertian konstanta Hubble lokal versus CMB (tension) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar konstanta Hubble lokal versus CMB (tension); Bukti, data, dan contoh pendukung konstanta Hubble lokal versus CMB (tension); Batas keabsahan dan kegagalan model konstanta Hubble lokal versus CMB (tension). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian konstanta Hubble lokal versus CMB (tension) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konstanta Hubble lokal versus CMB (tension) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian konstanta Hubble lokal versus CMB (tension) dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konstanta Hubble lokal versus CMB (tension) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Unsur istilah yang menyusunnya (konstanta Hubble lokal versus CMB (tension)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konstanta Hubble lokal versus CMB (tension) bertumpu pada pakem cabang ini: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konstanta Hubble lokal versus CMB (tension) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) diambil kasus yang memuat konstanta Hubble lokal versus CMB (tension), lalu konstanta Hubble lokal versus CMB (tension) dikerjakan mengikuti pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konstanta Hubble lokal versus CMB (tension) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konstanta Hubble lokal versus CMB (tension) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, konstanta Hubble lokal versus CMB (tension) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) dengan pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 17: Ketegangan Hubble (Hubble Tension) dan Hipotesis Penyelesaiannya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan seluruh pengukuran awal dan lokal serta mengevaluasi secara kritis apakah selisih ~5σ berasal dari sistematika instrumen atau fisika baru.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>A. Peta Kuantitatif Ketegangan H_0 Terkini</h3></summary>
+  <p><strong>Catatan:</strong> Visualisasi numerik selisih antara kubu awal (67–68,5) dan lokal (68–73,5).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konstanta Hubble lokal versus CMB (tension) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun tabel perbandingan resmi H_0 dari lima survei kunci beserta signifikansi Z masing-masing.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Pokok hubungan dasar konstanta Hubble lokal versus CMB (tension) pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Rekapitulasi data terverifikasi: Planck 2018 (67,36 ± 0,54), DESI+Planck+ACT (67,97 ± 0,38), DESI+BBN+θ_* (68,52 ± 0,62), CCHP JWST TRGB (68,81 ± 2,22), CCHP JWST JAGB (67,80 ± 2,72), SH0ES HST (73,04 ± 1,04).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konstanta Hubble lokal versus CMB (tension) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Pembaca dikenalkan pada kosakata pokoknya — konstanta Hubble lokal versus CMB (tension) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rentang selisih puncak-ke-puncak ΔH_0 ≈ 5,6 km s^−1 Mpc^−1 (~8,3%); signifikansi puncak ~4,9–5,0σ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konstanta Hubble lokal versus CMB (tension) diringkas oleh pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konstanta Hubble lokal versus CMB (tension) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung peluang acak Gaussian dua-ekor untuk Z = 5,0: p ≈ 5,7 × 10^−7 (sekitar 1 dari 1,7 juta).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konstanta Hubble lokal versus CMB (tension) dari awal sampai akhir: rumusan soal, penerapan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon pada konstanta Hubble lokal versus CMB (tension), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konstanta Hubble lokal versus CMB (tension) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konstanta Hubble lokal versus CMB (tension) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Selisih Planck (67,36 ± 0,54) dan SH0ES (73,04 ± 1,04) memberi ΔH_0 = 5,68, σ_gab = √(0,292 + 1,082) = 1,172, Z = 4,85σ. Latihan: Hitung Z antara DESI+BBN (68,52 ± 0,62) dan SH0ES (73,04 ± 1,04); jawaban: 4,52 / 1,211 = 3,73σ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian konstanta Hubble lokal versus CMB (tension) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Data hanya mencakup publikasi utama hingga 2025 yang telah terverifikasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian konstanta Hubble lokal versus CMB (tension) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konstanta Hubble lokal versus CMB (tension) sebagai bahan mentahnya.</p>
-
+  <p>Menjadi landasan numerik seluruh evaluasi hipotesis di subbab B–F. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada konstanta Hubble lokal versus CMB (tension) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memperlakukan semua pengukuran sebagai identik bobotnya tanpa memperhitungkan lebar ketidakpastian (error bar) masing-masing.</p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>B. Hipotesis 1: Sistematika Tangga Jarak Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi kemungkinan bahwa perbedaan lahir di kalibrasi bintang lokal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konstanta Hubble lokal versus CMB (tension) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menguji apakah perbedaan titik nol Cepheid versus TRGB/JAGB cukup menjelaskan ketegangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung konstanta Hubble lokal versus CMB (tension) pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Selisih ~0,05–0,10 mag pada kalibrasi SN Ia; perbedaan perlakuan populasi bintang muda (Cepheid) vs tua (TRGB/JAGB); peran sampel galaksi induk kecil (24 vs 42 SN Ia).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konstanta Hubble lokal versus CMB (tension) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kurva rotasi galaksi yang datar menuntut halo materi gelap. Istilah penyusunnya — konstanta Hubble lokal versus CMB (tension) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Δμ_perlu ≈ 5 log_10(73,04 / 67,36) = 0,176 mag.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konstanta Hubble lokal versus CMB (tension) bertumpu pada pakem cabang ini: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konstanta Hubble lokal versus CMB (tension) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Seluruh sumber bias sistematika lokal harus berjumlah sekurang-kurangnya ~0,15–0,18 mag ke arah yang sama agar meniadakan ketegangan penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) diambil kasus yang memuat konstanta Hubble lokal versus CMB (tension), lalu konstanta Hubble lokal versus CMB (tension) dikerjakan mengikuti pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konstanta Hubble lokal versus CMB (tension) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konstanta Hubble lokal versus CMB (tension) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika koreksi metalisitas menggeser μ sebesar +0,04 mag dan seleksi sampel galaksi sebesar +0,04 mag, sisanya masih ~0,10 mag (~4% pada H_0). Latihan: Mengapa perbedaan antara SH0ES dan CCHP disebut ‘tegangan internal tangga jarak’? Jawaban: Karena keduanya memakai galaksi supernova Ia dekat yang sebagian tumpang tindih tetapi berbeda metode kalibrasi bintang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar konstanta Hubble lokal versus CMB (tension)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menyimpulkan secara sepihak pihak mana yang benar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar konstanta Hubble lokal versus CMB (tension)" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) dengan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengimbangi evaluasi sistematika awal di subbab C. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap satu makalah JWST tunggal sudah mengakhiri perdebatan antar tim Cepheid dan TRGB.</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>C. Hipotesis 2: Modifikasi Alam Semesta Awal (Early Dark Energy)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah penggaris standar r_s tanpa merusak kurva Hubble lokal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konstanta Hubble lokal versus CMB (tension) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjelaskan mekanisme fisis EDE dalam menaikkan H_0 CMB sekaligus kelemahan utamanya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Pokok kegagalan model konstanta Hubble lokal versus CMB (tension) pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Komponen energi gelap sementara sekitar z ≈ 3000 (z_eq) meningkatkan H(z) awal → mengecilkan r_s sekitar ~5% → menaikkan H_0 inferensi CMB ke ~71–72 km s^−1 Mpc^−1; biaya penyesuaian: cenderung memperparah sedikit ketegangan amplitudo struktur S_8 dan menaikkan n_s.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konstanta Hubble lokal versus CMB (tension) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Istilah penyusunnya — konstanta Hubble lokal versus CMB (tension) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fraksi energi puncak f_EDE ≈ 0,08–0,12 di z_c ≈ 3500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konstanta Hubble lokal versus CMB (tension) bertumpu pada pakem cabang ini: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konstanta Hubble lokal versus CMB (tension) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Karena θ_* = r_s / D_M tetap pada 0,03%, maka H_0 ∝ 1 / r_s.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) diambil kasus yang memuat konstanta Hubble lokal versus CMB (tension), lalu konstanta Hubble lokal versus CMB (tension) dikerjakan mengikuti pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konstanta Hubble lokal versus CMB (tension) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konstanta Hubble lokal versus CMB (tension) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Penurunan r_s dari 144,4 Mpc menjadi 134,5 Mpc (−6,9%) menaikkan H_0 dari 67,4 menjadi 67,4 / 0,931 = 72,4 km s^−1 Mpc^−1. Latihan: Mengapa EDE sulit disetel agar tidak merusak tinggi puncak akustik CMB? Jawaban: Karena menuntut potensi medan skalar khusus yang menghilang cepat tepat setelah rekombinasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung konstanta Hubble lokal versus CMB (tension)") dan subbab berikutnya ("Pertanyaan terbuka terkait konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas konstruksi Lagrangian axion-like EDE secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung konstanta Hubble lokal versus CMB (tension)" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) dengan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan kembali ke rumus θ_* Bab 15A. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menambahkan energi gelap ekstra di alam semesta awal tidak memengaruhi kelimpahan materi Ω_m h^2 atau parameter struktur S_8.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>D. Hipotesis 3: Energi Gelap Dinamis di Alam Semesta Akhir</h3></summary>
+  <p><strong>Catatan:</strong> Menguji apakah perubahan w(z) di z < 1 dapat menyelesaikan ketegangan H_0.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konstanta Hubble lokal versus CMB (tension) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa data BAO dan SN Ia membatasi keras solusi alam semesta akhir.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait konstanta Hubble lokal versus CMB (tension) dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; dimensi hitung terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Model phantom (w < −1) di z < 0,5 dapat menaikkan H_0 sambil menjaga integral D_M(z_*); tetapi sangat dibatasi oleh bentuk diagram Hubble supernova Ia dan data BAO DESI.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konstanta Hubble lokal versus CMB (tension), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Istilah penyusunnya — konstanta Hubble lokal versus CMB (tension) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>D_M(z_*) = c ∫_0^{z_*} dz / H(z) harus tetap tetap sesuai θ_*.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konstanta Hubble lokal versus CMB (tension).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Jika H(z) hanya dinaikkan pada z < 0,1 sementara z > 0,1 tetap, maka terjadi patahan tajam tak alami pada M_B^0 supernova Ia.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) yang memuat konstanta Hubble lokal versus CMB (tension): diketahui dan ditanyakan ditulis lebih dulu, pakem kurva rotasi galaksi yang datar menuntut halo materi gelap diterapkan pada konstanta Hubble lokal versus CMB (tension) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konstanta Hubble lokal versus CMB (tension) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Menaikkan H_0 sebesar 8% dengan mempertahankan jarak BAO pada z = 0,5 menuntut penurunan tajam energi gelap di z ≈ 0,1–0,5 yang tidak didukung SN Ia. Latihan: Bandingkan solusi awal (mengecilkan r_s) versus solusi akhir (mengubah H(z) lokal); jawaban: Solusi awal otomatis menjaga kecocokan bentuk kurva SN Ia dan BAO.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model konstanta Hubble lokal versus CMB (tension)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan parametrisasi w_0–w_a CPL dibatasi pada tren umum DESI DR1.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model konstanta Hubble lokal versus CMB (tension)" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Merujuk langsung ke hasil wCDM Bab 7D. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan bukti energi gelap berkembang (w ≠ −1) dari DESI otomatis menaikkan H_0; faktanya model w_0–w_a yang disukai DESI justru sering menggeser H_0 sedikit lebih rendah.</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>E. Hipotesis 4: Variasi Fisika Partikel dan Kekosongan Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Menilai gagasan ΔN_eff, interaksi neutrino, dan void lokal raksasa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konstanta Hubble lokal versus CMB (tension) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengevaluasi mengapa peningkatan N_eff dan void lokal menghadapi kendala data yang berat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension) dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Menambah N_eff menaikkan H_0 namun ditolak oleh batas Y_p BBN (Bab 11D) dan redaman Silk CMB; void lokal (KBC void) berjari-jari ratusan Mpc sulit terbentuk dalam ΛCDM dan bertentangan dengan data SN Ia pada z = 0,02–0,15.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konstanta Hubble lokal versus CMB (tension), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Istilah penyusunnya — konstanta Hubble lokal versus CMB (tension) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Batas BBN: N_eff ≈ 2,88 ± 0,27 (menolak ΔN_eff ≥ 1 secara tegas).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konstanta Hubble lokal versus CMB (tension).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Jika H_0 naik 5 km s^−1 Mpc^−1 semata dari N_eff, dibutuhkan ΔN_eff ≈ +0,8–1,0 yang menaikkan Y_p sebesar +0,011.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) yang memuat konstanta Hubble lokal versus CMB (tension): diketahui dan ditanyakan ditulis lebih dulu, pakem kurva rotasi galaksi yang datar menuntut halo materi gelap diterapkan pada konstanta Hubble lokal versus CMB (tension) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konstanta Hubble lokal versus CMB (tension) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ΔY_p = +0,011 menggeser prediksi dari 0,247 menjadi 0,258, lebih dari 3σ di atas data Aver et al. (2021) (0,2453 ± 0,0034). Latihan: Mengapa void lokal gagal menjelaskan seluruh ketegangan? Jawaban: Karena aliran Hubble lokal dari z = 0,02 hingga 0,5 tidak memperlihatkan undakan kecepatan tajam sebesar ~8%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konstanta Hubble lokal versus CMB (tension)") dan subbab berikutnya ("Sintesis sementara mengenai konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas model gravitasi termodifikasi spesifik di luar kerangka FLRW.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konstanta Hubble lokal versus CMB (tension)" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai konstanta Hubble lokal versus CMB (tension)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menguji konsistensi lintas pilar antara BBN (Bab 11–12) dan Hubble tension. Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004; Aver et al. (2021), JCAP 03(2021):027, arXiv:2010.04180; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengusulkan fisika baru untuk memperbaiki H_0 tanpa mengecek apakah model itu merusak Y_p atau D/H.</p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai konstanta Hubble lokal versus CMB (tension)</h3></summary>
-
+  <summary><h3>F. Kriteria Penyelesaian Ilmiah Ketegangan Hubble</h3></summary>
+  <p><strong>Catatan:</strong> Standar bukti yang harus dipenuhi agar status tension dinyatakan tuntas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta Hubble lokal versus CMB (tension) secara tepat dalam rangkaian pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konstanta Hubble lokal versus CMB (tension) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merumuskan kriteria objektif untuk memutuskan antara solusi sistematika versus fisika baru.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai konstanta Hubble lokal versus CMB (tension) dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension)</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Konvergensi antar ≥ 3 metode lokal independen (JWST Cepheid, TRGB, JAGB, sirene gravitasi) di bawah galat ±0,8 km s^−1 Mpc^−1; konsistensi bersama antara H_0, S_8, BAO, dan BBN.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konstanta Hubble lokal versus CMB (tension), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Pembaca dikenalkan pada kosakata pokoknya — konstanta Hubble lokal versus CMB (tension) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Target presisi komunitas: σ_{H_0} ≤ 0,7 km s^−1 Mpc^−1 (~1%) pada setiap metode independen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konstanta Hubble lokal versus CMB (tension).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hanya jika nilai gabungan metode lokal non-Cepheid tetap berada > 5σ di atas nilai awal (dan cocok dengan EDE/teori baru pada data CMB generasi baru), fisika baru dapat diklaim terkonfirmasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) yang memuat konstanta Hubble lokal versus CMB (tension): diketahui dan ditanyakan ditulis lebih dulu, pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc diterapkan pada konstanta Hubble lokal versus CMB (tension) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konstanta Hubble lokal versus CMB (tension) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konstanta Hubble lokal versus CMB (tension), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika kelak 50 sirene gelombang gravitasi memberi H_0 = 72,8 ± 1,0, argumen sistematika Cepheid runtuh total; sebaliknya bila memberi 67,9 ± 1,0, sorotan kembali ke tangga jarak lokal. Latihan: Mengapa analisis buta (*blinded analysis*) wajib dipakai oleh tim pengukur H_0? Jawaban: Untuk mencegah bias konfirmasi saat memilih sampel dan potongan data.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bersifat prospektif metodologis; tidak meramalkan pemenang akhir.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam konstanta Hubble lokal versus CMB (tension)" sebagai bekal masuk; tanpa bekal itu, konstanta Hubble lokal versus CMB (tension) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar konstanta Hubble lokal versus CMB (tension) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan ekspansi Hubble (redshift)". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengantarkan pembaca ke bab penutup sintesis (Bab 18). Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuntut kepastian final segera dari data yang galatnya masih ~2–3 km s^−1 Mpc^−1.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Contoh penerapan gagasan ekspansi Hubble (redshift)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui pengertian ekspansi Hubble (redshift) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar ekspansi Hubble (redshift); Mekanisme ekspansi Hubble (redshift) langkah demi langkah; Penerapan ekspansi Hubble (redshift) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan ekspansi Hubble (redshift) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian ekspansi Hubble (redshift) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian contoh penerapan gagasan ekspansi Hubble (redshift). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekspansi Hubble (redshift) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ekspansi Hubble (redshift) dalam contoh penerapan gagasan ekspansi Hubble (redshift)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspansi Hubble (redshift) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Unsur istilah yang menyusunnya (ekspansi Hubble (redshift)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan ekspansi Hubble (redshift) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspansi Hubble (redshift) diringkas oleh pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspansi Hubble (redshift) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspansi Hubble (redshift) dari awal sampai akhir: rumusan soal, penerapan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang pada ekspansi Hubble (redshift), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspansi Hubble (redshift) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspansi Hubble (redshift) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan ekspansi Hubble (redshift). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ekspansi Hubble (redshift) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan ekspansi Hubble (redshift). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspansi Hubble (redshift) sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 18: Sintesis Tiga Pilar, Kalibrasi Sistematika, dan Arah Masa Depan</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup merangkum koherensi menyeluruh model Big Bang panas serta peta jalan pengamatan kosmologi dekade berikutnya.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>A. Matriks Konsistensi Lintas Era Tiga Pilar Bukti</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan semua angka kunci dalam satu pandangan makro.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian contoh penerapan gagasan ekspansi Hubble (redshift). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekspansi Hubble (redshift) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu merangkum bagaimana tiga pengamatan berbeda menyepakati parameter fundamental yang sama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan ekspansi Hubble (redshift)</li>
-    <li>Pokok hubungan dasar ekspansi Hubble (redshift) pada subbab ini</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; kerangka kerja terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Era t ≈ 3 menit (D/H, ^4He): Ω_b h^2 ≈ 0,022, N_eff ≈ 3; era t ≈ 380 ribu tahun (CMB): T_0 = 2,72548 K, Ω_b h^2 = 0,02237, Ω_m = 0,315, Ω_Λ = 0,685; era t ≈ 1–13,8 Gyr (Hubble, BAO, SN Ia): H(z) dan t_0 ≈ 13,8 Gyr.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspansi Hubble (redshift), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Unsur istilah yang menyusunnya (ekspansi Hubble (redshift)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan ekspansi Hubble (redshift) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ringkasan 6 parameter kunci dan tingkat konsistensi antar metode.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspansi Hubble (redshift).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspansi Hubble (redshift), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Evaluasi koherensi global: dua dari tiga pilar (CMB & BBN) selaras hingga < 1,5σ; satu anomali presisi menengah (^7Li) dan satu ketegangan presisi tinggi (H_0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan ekspansi Hubble (redshift) yang memuat ekspansi Hubble (redshift): diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada ekspansi Hubble (redshift) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspansi Hubble (redshift) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspansi Hubble (redshift), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Ketepatan ramalan Ω_b h^2 dari t = 3 menit dan t = 380.000 tahun berada di dalam ~1,3σ. Latihan: Susun satu kalimat kesimpulan ilmiah jujur tentang status Big Bang saat ini; jawaban: Kerangka ekspansi panas didukung kuat oleh tiga pilar independen, sementara anomali litium-7 dan ketegangan Hubble menjadi fokus penyempurnaan presisi tinggi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan ekspansi Hubble (redshift). Ruang subbab sebelumnya ("Pengertian ekspansi Hubble (redshift) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme ekspansi Hubble (redshift) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang derivasi rinci dari bab-bab sebelumnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ekspansi Hubble (redshift) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme ekspansi Hubble (redshift) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi simpul akhir seluruh isi Buku 34. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004; Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ekspansi Hubble (redshift) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyajikan kosmologi modern sebagai dogma tertutup tanpa ruang revisi, atau sebaliknya sebagai teori rapuh tanpa bukti kuat.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme ekspansi Hubble (redshift) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Protokol Analisis Buta dan Reprodusibilitas Data</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin integritas kesimpulan dalam kosmologi presisi 1%.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian contoh penerapan gagasan ekspansi Hubble (redshift). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekspansi Hubble (redshift) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan prinsip analisis buta dan keterbukaan kode dalam evaluasi data kosmologis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme ekspansi Hubble (redshift) langkah demi langkah dalam contoh penerapan gagasan ekspansi Hubble (redshift)</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Penggunaan offset rahasia sebelum seluruh potongan seleksi sampel dan uji sistematis dibekukan; rilis publik katalog (Planck Legacy Archive, DESI DR1, SH0ES GitHub); reproduksi ulang independen antar tim.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspansi Hubble (redshift) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Unsur istilah yang menyusunnya (ekspansi Hubble (redshift)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan ekspansi Hubble (redshift) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Parameter offset buta δ_blind yang hanya dibuka saat pipeline tuntas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspansi Hubble (redshift) diringkas oleh pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspansi Hubble (redshift) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur 4 langkah: (1) definisi potongan sampel, (2) simulasi mock, (3) verifikasi nul-test, (4) pembukaan offset buta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspansi Hubble (redshift) dari awal sampai akhir: rumusan soal, penerapan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) pada ekspansi Hubble (redshift), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspansi Hubble (redshift) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspansi Hubble (redshift) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Baik tim DESI maupun beberapa analisis ulang CCHP menggunakan prosedur blinding agar keputusan pemilihan bintang tidak dipengaruhi angka target 67 atau 73. Latihan: Mengapa uji nul (null test) penting sebelum membuka blinding? Jawaban: Untuk memastikan selisih antara sub-sampel utara/selatan atau dekat/jauh konsisten dengan nol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan ekspansi Hubble (redshift). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ekspansi Hubble (redshift)") dan subbab berikutnya ("Penerapan ekspansi Hubble (redshift) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknis perangkat lunak pipeline tertentu secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan ekspansi Hubble (redshift) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspansi Hubble (redshift) sebagai bahan mentahnya.</p>
-
+  <p>Memastikan keandalan epistemologis seluruh angka yang dipakai di Bab 15–17. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ekspansi Hubble (redshift) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan ekspansi Hubble (redshift). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengubah kriteria seleksi sampel setelah melihat hasil H_0 akhir (*unblinded tuning*).</p>
   </details>
 
   <details>
-  <summary><h3>D. Penerapan ekspansi Hubble (redshift) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Peta Jalan Observatorium Generasi Berikutnya</h3></summary>
+  <p><strong>Catatan:</strong> Teleskop utama yang akan mengunci ketegangan Hubble dan batas Ω_k.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian contoh penerapan gagasan ekspansi Hubble (redshift). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspansi Hubble (redshift) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengidentifikasi kontribusi unik JWST, Vera Rubin LSST, Euclid, DESI penuh, CMB-S4, dan detektor gelombang gravitasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ekspansi Hubble (redshift) pada kasus nyata dalam contoh penerapan gagasan ekspansi Hubble (redshift)</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>JWST (memperbanyak sampel TRGB/Cepheid/JAGB); Euclid &amp; Roman (BAO/lensa z tinggi); DESI 5-tahun (40 juta spektrum); detektor LIGO-Virgo-KAGRA (memperbanyak sirene standar).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspansi Hubble (redshift) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Istilah penyusunnya — ekspansi Hubble (redshift) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan ekspansi Hubble (redshift). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Target presisi masa depan: σ(H_0) < 0,5 km s^−1 Mpc^−1; σ(w_0) < 0,03.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspansi Hubble (redshift) bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspansi Hubble (redshift) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengurangan ketidakpastian statistik survei galaksi berskala sebanding dengan 1 / √V_survei.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan ekspansi Hubble (redshift) diambil kasus yang memuat ekspansi Hubble (redshift), lalu ekspansi Hubble (redshift) dikerjakan mengikuti pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspansi Hubble (redshift) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspansi Hubble (redshift) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Perluasan volume pengamatan DESI dari tahun pertama ke lima tahun akan menurunkan galat parameter BAO kira-kira √3 hingga √5 kali lipat. Latihan: Instrumen mana yang paling menjanjikan untuk menguji apakah CMB memiliki distorsi spektral μ/y di luar batas FIRAS? Jawaban: Spektrometer ruang angkasa khusus distorsi CMB generasi baru.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan ekspansi Hubble (redshift) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme ekspansi Hubble (redshift) langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Proyeksi jangka panjang bersifat informatif berdasarkan desain instrumen publik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ekspansi Hubble (redshift) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan ekspansi Hubble (redshift) dengan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup sudut pandang ke depan dan membuka transisi alami ke Buku 35. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ekspansi Hubble (redshift), kekeliruan khas pembaca adalah tertukar antara ekspansi Hubble (redshift) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengasumsikan satu teleskop tunggal dapat menjawab seluruh pertanyaan kosmologi tanpa kombinasi lintas panjang gelombang.</p>
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>D. Daftar Periksa Audit Mandiri Pembaca</h3></summary>
+  <p><strong>Catatan:</strong> Alat evaluasi pemahaman lintas seluruh 18 bab Buku 34.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian contoh penerapan gagasan ekspansi Hubble (redshift). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekspansi Hubble (redshift) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memverifikasi penguasaan konsep, satuan, rumus, dan batas cakupan melalui latihan integratif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ekspansi Hubble (redshift) dalam contoh penerapan gagasan ekspansi Hubble (redshift)</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dimensi hitung terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Lima pertanyaan sintesis mandiri: (1) konversi H_0 ke t_H, (2) perhitungan z dan T(z), (3) uji kesesuaian Z dua nilai H_0, (4) beda d_L dan d_A, (5) alasan kegagalan steady-state dan tired light.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspansi Hubble (redshift) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — ekspansi Hubble (redshift) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan ekspansi Hubble (redshift), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rubrik skor pemahaman kuantitatif dan konseptual (0–5).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspansi Hubble (redshift) diringkas oleh pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspansi Hubble (redshift) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Evaluasi diri: hitung kelima besaran berikut tanpa melihat kembali rumus di bab awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspansi Hubble (redshift) dari awal sampai akhir: rumusan soal, penerapan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih pada ekspansi Hubble (redshift), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspansi Hubble (redshift) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspansi Hubble (redshift) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh soal integratif: Diberikan H_0 = 68,0 km s^−1 Mpc^−1, z = 2,0, Ω_m = 0,31, Ω_Λ = 0,69. Hitung: (a) t_H = 977,8/68,0 = 14,38 Gyr; (b) T(z) = 2,72548 × 3 = 8,18 K; (c) E(2) = √(0,31×27 + 0,69) = √9,06 = 3,01 → H(2) = 204,7 km s^−1 Mpc^−1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan ekspansi Hubble (redshift). Ruang subbab sebelumnya ("Penerapan ekspansi Hubble (redshift) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan ujian formal bersertifikat; berfungsi sebagai rangkuman belajar mandiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ekspansi Hubble (redshift) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspansi Hubble (redshift) sebagai bahan mentahnya.</p>
-
+  <p>Merangkum kompetensi akhir Buku 34 sebelum melanjut ke Buku 35. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ekspansi Hubble (redshift) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan ekspansi Hubble (redshift). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya menghafal angka 13,8 miliar tahun dan 2,7 K tanpa mampu menurunkan konsistensinya dari rumus dasar.</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam ekspansi Hubble (redshift)</h3></summary>
-
+  <summary><h3>E. Transisi Menuju Buku 35 (CMB) dan Buku 37 (BBN)</h3></summary>
+  <p><strong>Catatan:</strong> Jembatan kurikuler yang rapi menuju pendalaman rumpun Kosmologi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian contoh penerapan gagasan ekspansi Hubble (redshift). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspansi Hubble (redshift) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menentukan buku lanjutan yang tepat sesuai minat pendalaman.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ekspansi Hubble (redshift) dalam contoh penerapan gagasan ekspansi Hubble (redshift)</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Rute A: Buku 35 (*CMB: Gema Ledakan Besar*) untuk mendalami peta anisotropi, puncak akustik 1–3, dan polarisasi E/B-mode; Rute B: Buku 37 (*Nukleosintesis Big Bang*) untuk mendalami penampang melintang reaksi nuklir dan kode BBN; Rute C: Buku 48 untuk derivasi tensor penuh relativitas umum.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspansi Hubble (redshift) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Istilah penyusunnya — ekspansi Hubble (redshift) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan ekspansi Hubble (redshift). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Peta dependensi prasyarat: Buku 34 → {Buku 35, Buku 37, Buku 48}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspansi Hubble (redshift) diringkas oleh pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspansi Hubble (redshift) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Setiap pembaca yang telah menguasai Bab 7, 9, 10 siap langsung masuk ke Buku 35; pembaca yang telah menguasai Bab 11–12 siap masuk ke Buku 37.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspansi Hubble (redshift) dari awal sampai akhir: rumusan soal, penerapan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc pada ekspansi Hubble (redshift), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspansi Hubble (redshift) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspansi Hubble (redshift) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk memahami bagaimana rasio puncak akustik ke-2 terhadap ke-1 mengukur Ω_b h^2 secara presisi, lanjutkan ke Buku 35. Latihan: Tentukan bab prasyarat di Buku 34 sebelum mempelajari masalah pengikatan deuterium di Buku 37; jawaban: Bab 11 dan Bab 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan ekspansi Hubble (redshift) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ekspansi Hubble (redshift)") dan subbab berikutnya ("Sintesis sementara mengenai ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup seluruh rangkaian Buku 34 sesuai Batas Cakupan yang ditetapkan di awal berkas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ekspansi Hubble (redshift)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspansi Hubble (redshift) sebagai bahan mentahnya.</p>
-
+  <p>Menjaga keterpaduan seri Astrofisika, Kosmologi, dan Relativitas di repositori Stepping-Stone. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompat langsung ke analisis polarisasi B-mode tanpa memahami evolusi suhu T(z) dan skala sudut θ_*.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai ekspansi Hubble (redshift)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspansi Hubble (redshift) secara tepat dalam rangkaian contoh penerapan gagasan ekspansi Hubble (redshift). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekspansi Hubble (redshift) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ekspansi Hubble (redshift) dalam contoh penerapan gagasan ekspansi Hubble (redshift)</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspansi Hubble (redshift), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — ekspansi Hubble (redshift) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan ekspansi Hubble (redshift), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspansi Hubble (redshift).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspansi Hubble (redshift), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan ekspansi Hubble (redshift) yang memuat ekspansi Hubble (redshift): diketahui dan ditanyakan ditulis lebih dulu, pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur diterapkan pada ekspansi Hubble (redshift) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspansi Hubble (redshift) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspansi Hubble (redshift), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan ekspansi Hubble (redshift). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam ekspansi Hubble (redshift)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam ekspansi Hubble (redshift)" sebagai bekal masuk; tanpa bekal itu, ekspansi Hubble (redshift) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan ekspansi Hubble (redshift) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang batasan FLRW". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 19: Salah tafsir yang lazim tentang batasan FLRW</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui besaran penentu dan hubungan dasar batasan FLRW; Mekanisme batasan FLRW langkah demi langkah; Bukti, data, dan contoh pendukung batasan FLRW; Batas keabsahan dan kegagalan model batasan FLRW. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang batasan FLRW sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar batasan FLRW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian salah tafsir yang lazim tentang batasan FLRW. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batasan FLRW dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang batasan FLRW</li>
-    <li>Pokok hubungan dasar batasan FLRW pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batasan FLRW sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Unsur istilah yang menyusunnya (batasan FLRW) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang batasan FLRW umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batasan FLRW diringkas oleh pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batasan FLRW pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batasan FLRW dari awal sampai akhir: rumusan soal, penerapan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K pada batasan FLRW, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batasan FLRW yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batasan FLRW dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang batasan FLRW dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme batasan FLRW langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batasan FLRW meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang batasan FLRW. Ke depan, hasilnya diteruskan ke "Mekanisme batasan FLRW langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batasan FLRW sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada batasan FLRW rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang batasan FLRW. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme batasan FLRW langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian salah tafsir yang lazim tentang batasan FLRW. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batasan FLRW dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme batasan FLRW langkah demi langkah dalam salah tafsir yang lazim tentang batasan FLRW</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batasan FLRW dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Pembaca dikenalkan pada kosakata pokoknya — batasan FLRW — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang batasan FLRW, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batasan FLRW bertumpu pada pakem cabang ini: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batasan FLRW dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang batasan FLRW diambil kasus yang memuat batasan FLRW, lalu batasan FLRW dikerjakan mengikuti pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batasan FLRW dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batasan FLRW harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang batasan FLRW dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar batasan FLRW") dan subbab berikutnya ("Bukti, data, dan contoh pendukung batasan FLRW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar batasan FLRW" sebagai bekal masuk; tanpa bekal itu, batasan FLRW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung batasan FLRW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang batasan FLRW dengan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batasan FLRW, kekeliruan khas pembaca adalah tertukar antara batasan FLRW dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung batasan FLRW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian salah tafsir yang lazim tentang batasan FLRW. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batasan FLRW tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang batasan FLRW</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung batasan FLRW pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batasan FLRW, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Pembaca dikenalkan pada kosakata pokoknya — batasan FLRW — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang batasan FLRW, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batasan FLRW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batasan FLRW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang batasan FLRW yang memuat batasan FLRW: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada batasan FLRW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batasan FLRW diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batasan FLRW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang batasan FLRW. Ruang subbab sebelumnya ("Mekanisme batasan FLRW langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model batasan FLRW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme batasan FLRW langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, batasan FLRW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model batasan FLRW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model batasan FLRW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian salah tafsir yang lazim tentang batasan FLRW. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batasan FLRW tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang batasan FLRW</li>
-    <li>Pokok kegagalan model batasan FLRW pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batasan FLRW, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Pembaca dikenalkan pada kosakata pokoknya — batasan FLRW — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang batasan FLRW, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batasan FLRW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batasan FLRW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang batasan FLRW yang memuat batasan FLRW: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada batasan FLRW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batasan FLRW diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batasan FLRW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang batasan FLRW dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung batasan FLRW") dan subbab berikutnya ("Pertanyaan terbuka terkait batasan FLRW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung batasan FLRW" sebagai bekal masuk; tanpa bekal itu, batasan FLRW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait batasan FLRW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait batasan FLRW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian salah tafsir yang lazim tentang batasan FLRW. Pada akhir subbab, pembaca sanggup membedakan batasan FLRW dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang batasan FLRW.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait batasan FLRW dalam salah tafsir yang lazim tentang batasan FLRW</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; dimensi hitung terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batasan FLRW, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Unsur istilah yang menyusunnya (batasan FLRW) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang batasan FLRW umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batasan FLRW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batasan FLRW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang batasan FLRW yang memuat batasan FLRW: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K diterapkan pada batasan FLRW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batasan FLRW diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batasan FLRW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang batasan FLRW. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model batasan FLRW") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam batasan FLRW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model batasan FLRW" sebagai bekal masuk; tanpa bekal itu, batasan FLRW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam batasan FLRW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam batasan FLRW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan FLRW secara tepat dalam rangkaian salah tafsir yang lazim tentang batasan FLRW. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batasan FLRW — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam batasan FLRW dalam salah tafsir yang lazim tentang batasan FLRW</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batasan FLRW, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Unsur istilah yang menyusunnya (batasan FLRW) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang batasan FLRW umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batasan FLRW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batasan FLRW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang batasan FLRW yang memuat batasan FLRW: diketahui dan ditanyakan ditulis lebih dulu, pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang diterapkan pada batasan FLRW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batasan FLRW diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batasan FLRW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang batasan FLRW. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait batasan FLRW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait batasan FLRW" sebagai bekal masuk; tanpa bekal itu, batasan FLRW kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang batasan FLRW untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang CMB (gema)". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kurva rotasi galaksi yang datar menuntut halo materi gelap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Salah tafsir yang lazim tentang CMB (gema)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui pengertian CMB (gema) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung CMB (gema); Penerapan CMB (gema) pada kasus nyata; Pertanyaan terbuka terkait CMB (gema). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang CMB (gema) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian CMB (gema) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CMB (gema) secara tepat dalam rangkaian salah tafsir yang lazim tentang CMB (gema). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai CMB (gema) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian CMB (gema) dalam salah tafsir yang lazim tentang CMB (gema)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: CMB (gema) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — CMB (gema) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang CMB (gema), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada CMB (gema) bertumpu pada pakem cabang ini: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal CMB (gema) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang CMB (gema) diambil kasus yang memuat CMB (gema), lalu CMB (gema) dikerjakan mengikuti pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data CMB (gema) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga CMB (gema) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang CMB (gema). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung CMB (gema)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, CMB (gema) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang CMB (gema). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung CMB (gema)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang CMB (gema) dengan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung CMB (gema)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CMB (gema) secara tepat dalam rangkaian salah tafsir yang lazim tentang CMB (gema). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok CMB (gema) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang CMB (gema)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung CMB (gema) pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CMB (gema) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Istilah penyusunnya — CMB (gema) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang CMB (gema). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CMB (gema) diringkas oleh pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CMB (gema) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CMB (gema) dari awal sampai akhir: rumusan soal, penerapan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon pada CMB (gema), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CMB (gema) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CMB (gema) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang CMB (gema). Ruang subbab sebelumnya ("Pengertian CMB (gema) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan CMB (gema) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian CMB (gema) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, CMB (gema) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan CMB (gema) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CMB (gema) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan CMB (gema) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CMB (gema) secara tepat dalam rangkaian salah tafsir yang lazim tentang CMB (gema). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai CMB (gema) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan CMB (gema) pada kasus nyata dalam salah tafsir yang lazim tentang CMB (gema)</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CMB (gema), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Pembaca dikenalkan pada kosakata pokoknya — CMB (gema) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang CMB (gema), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CMB (gema).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CMB (gema), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang CMB (gema) yang memuat CMB (gema): diketahui dan ditanyakan ditulis lebih dulu, pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon diterapkan pada CMB (gema) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CMB (gema) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CMB (gema), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang CMB (gema) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung CMB (gema)") dan subbab berikutnya ("Pertanyaan terbuka terkait CMB (gema)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung CMB (gema)" sebagai bekal masuk; tanpa bekal itu, CMB (gema) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait CMB (gema)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada CMB (gema) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait CMB (gema)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CMB (gema) secara tepat dalam rangkaian salah tafsir yang lazim tentang CMB (gema). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai CMB (gema) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait CMB (gema) dalam salah tafsir yang lazim tentang CMB (gema)</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CMB (gema), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Istilah penyusunnya — CMB (gema) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang CMB (gema). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CMB (gema).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CMB (gema), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang CMB (gema) yang memuat CMB (gema): diketahui dan ditanyakan ditulis lebih dulu, pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R diterapkan pada CMB (gema) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CMB (gema) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CMB (gema), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang CMB (gema). Ruang subbab sebelumnya ("Penerapan CMB (gema) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam CMB (gema)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan CMB (gema) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, CMB (gema) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam CMB (gema)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam CMB (gema)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CMB (gema) secara tepat dalam rangkaian salah tafsir yang lazim tentang CMB (gema). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai CMB (gema) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam CMB (gema) dalam salah tafsir yang lazim tentang CMB (gema)</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CMB (gema), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Pembaca dikenalkan pada kosakata pokoknya — CMB (gema) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang CMB (gema), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CMB (gema).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CMB (gema), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang CMB (gema) yang memuat CMB (gema): diketahui dan ditanyakan ditulis lebih dulu, pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih diterapkan pada CMB (gema) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CMB (gema) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CMB (gema), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang CMB (gema) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait CMB (gema)") dan subbab berikutnya ("Sintesis sementara mengenai CMB (gema)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait CMB (gema)" sebagai bekal masuk; tanpa bekal itu, CMB (gema) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai CMB (gema)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai CMB (gema)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CMB (gema) secara tepat dalam rangkaian salah tafsir yang lazim tentang CMB (gema). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok CMB (gema) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai CMB (gema) dalam salah tafsir yang lazim tentang CMB (gema)</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); kerangka kerja terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CMB (gema), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Istilah penyusunnya — CMB (gema) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang CMB (gema). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CMB (gema).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CMB (gema), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang CMB (gema) yang memuat CMB (gema): diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada CMB (gema) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CMB (gema) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CMB (gema), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang CMB (gema). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam CMB (gema)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam CMB (gema)" sebagai bekal masuk; tanpa bekal itu, CMB (gema) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang CMB (gema) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar abundansi ringan (H, He, D, Li)". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Pertanyaan terbuka seputar abundansi ringan (H, He, D, Li)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui besaran penentu dan hubungan dasar abundansi ringan (H, He, D, Li); Penerapan abundansi ringan (H, He, D, Li) pada kasus nyata; Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li); Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar abundansi ringan (H, He, D, Li)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Pada akhir subbab, pembaca sanggup membedakan abundansi ringan (H dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li)</li>
-    <li>Pokok hubungan dasar abundansi ringan (H pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Pembaca dikenalkan pada kosakata pokoknya — abundansi ringan (H — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar abundansi ringan (H, He, D, Li), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Ruang subbab berikutnya ("Penerapan abundansi ringan (H, He, D, Li) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, abundansi ringan (H, He, D, Li) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Ke depan, hasilnya diteruskan ke "Penerapan abundansi ringan (H, He, D, Li) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) dengan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada abundansi ringan (H, He, D, Li), kekeliruan khas pembaca adalah tertukar antara abundansi ringan (H dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan abundansi ringan (H, He, D, Li) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai abundansi ringan (H — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan abundansi ringan (H dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li)</li>
-    <li>Pokok li) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — abundansi ringan (H — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar abundansi ringan (H, He, D, Li)") dan subbab berikutnya ("Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada abundansi ringan (H, He, D, Li), kekeliruan khas pembaca adalah tertukar antara abundansi ringan (H dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil abundansi ringan (H dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait abundansi ringan (H dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; dimensi hitung terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — anomali presesi perihelion Merkurius 43 detik busur per abad. Unsur istilah yang menyusunnya (abundansi ringan (H) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Penerapan abundansi ringan (H, He, D, Li) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan abundansi ringan (H, He, D, Li) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) dengan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai abundansi ringan (H — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan abundansi ringan (H dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; kerangka kerja terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah abundansi ringan (H, He, D, Li), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — abundansi ringan (H — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks abundansi ringan (H, He, D, Li).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada abundansi ringan (H, He, D, Li), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) yang memuat abundansi ringan (H: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R diterapkan pada abundansi ringan (H, He, D, Li) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada abundansi ringan (H diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada abundansi ringan (H, He, D, Li), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada abundansi ringan (H, He, D, Li) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam abundansi ringan (H, He, D, Li)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Pada akhir subbab, pembaca sanggup membedakan abundansi ringan (H dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam abundansi ringan (H dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Unsur istilah yang menyusunnya (abundansi ringan (H) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: anomali presesi perihelion Merkurius 43 detik busur per abad. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)") dan subbab berikutnya ("Sintesis sementara mengenai abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai abundansi ringan (H, He, D, Li)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) dengan pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai abundansi ringan (H, He, D, Li)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan abundansi ringan (H, He, D, Li) secara tepat dalam rangkaian pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil abundansi ringan (H dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai abundansi ringan (H dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li)</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: abundansi ringan (H, He, D, Li) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (abundansi ringan (H) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada abundansi ringan (H, He, D, Li) bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal abundansi ringan (H, He, D, Li) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) diambil kasus yang memuat abundansi ringan (H, lalu abundansi ringan (H, He, D, Li) dikerjakan mengikuti pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data abundansi ringan (H dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga abundansi ringan (H, He, D, Li) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar abundansi ringan (H, He, D, Li). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam abundansi ringan (H, He, D, Li)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam abundansi ringan (H, He, D, Li)" sebagai bekal masuk; tanpa bekal itu, abundansi ringan (H, He, D, Li) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) untuk dipakai pada bab berikutnya, "CMB (gema)". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar abundansi ringan (H, He, D, Li) dengan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: CMB (gema)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui besaran penentu dan hubungan dasar CMB (gema); Mekanisme CMB (gema) langkah demi langkah; Pertanyaan terbuka terkait CMB (gema); Sejarah singkat pemahaman tentang CMB (gema). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan CMB (gema) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar CMB (gema)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CMB (gema) secara tepat dalam rangkaian CMB (gema). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil CMB (gema) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam CMB (gema)</li>
-    <li>Pokok hubungan dasar CMB (gema) pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: CMB (gema) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Unsur istilah yang menyusunnya (CMB (gema)) diurai lebih dulu, sebab kekeliruan pada CMB (gema) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada CMB (gema) bertumpu pada pakem cabang ini: anomali presesi perihelion Merkurius 43 detik busur per abad. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal CMB (gema) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi CMB (gema) diambil kasus yang memuat CMB (gema), lalu CMB (gema) dikerjakan mengikuti pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data CMB (gema) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga CMB (gema) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini CMB (gema) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme CMB (gema) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, CMB (gema) meletakkan bekal bagi seluruh rangkaian CMB (gema). Ke depan, hasilnya diteruskan ke "Mekanisme CMB (gema) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan CMB (gema) dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada CMB (gema), kekeliruan khas pembaca adalah tertukar antara CMB (gema) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme CMB (gema) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CMB (gema) secara tepat dalam rangkaian CMB (gema). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil CMB (gema) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme CMB (gema) langkah demi langkah dalam CMB (gema)</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CMB (gema), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Pembaca dikenalkan pada kosakata pokoknya — CMB (gema) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di CMB (gema), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CMB (gema).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CMB (gema), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang CMB (gema) yang memuat CMB (gema): diketahui dan ditanyakan ditulis lebih dulu, pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih diterapkan pada CMB (gema) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CMB (gema) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CMB (gema), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini CMB (gema) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar CMB (gema)") dan subbab berikutnya ("Pertanyaan terbuka terkait CMB (gema)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar CMB (gema)" sebagai bekal masuk; tanpa bekal itu, CMB (gema) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait CMB (gema)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada CMB (gema) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait CMB (gema)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CMB (gema) secara tepat dalam rangkaian CMB (gema). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai CMB (gema) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait CMB (gema) dalam CMB (gema)</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CMB (gema) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — CMB (gema) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam CMB (gema). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CMB (gema) diringkas oleh pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CMB (gema) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CMB (gema) dari awal sampai akhir: rumusan soal, penerapan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik pada CMB (gema), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CMB (gema) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CMB (gema) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam CMB (gema). Ruang subbab sebelumnya ("Mekanisme CMB (gema) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang CMB (gema)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme CMB (gema) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, CMB (gema) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang CMB (gema)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CMB (gema) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang CMB (gema)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CMB (gema) secara tepat dalam rangkaian CMB (gema). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai CMB (gema) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang CMB (gema) dalam CMB (gema)</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CMB (gema) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — CMB (gema) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam CMB (gema). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CMB (gema) diringkas oleh pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CMB (gema) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CMB (gema) dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada CMB (gema), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CMB (gema) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CMB (gema) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini CMB (gema) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait CMB (gema)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan CMB (gema)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait CMB (gema)" sebagai bekal masuk; tanpa bekal itu, CMB (gema) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan CMB (gema)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CMB (gema) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan CMB (gema)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CMB (gema) secara tepat dalam rangkaian CMB (gema). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai CMB (gema) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan CMB (gema) dalam CMB (gema)</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CMB (gema) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Pembaca dikenalkan pada kosakata pokoknya — CMB (gema) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di CMB (gema), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CMB (gema) diringkas oleh pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CMB (gema) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CMB (gema) dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada CMB (gema), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CMB (gema) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CMB (gema) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini CMB (gema) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang CMB (gema)") dan subbab berikutnya ("Sintesis sementara mengenai CMB (gema)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang CMB (gema)" sebagai bekal masuk; tanpa bekal itu, CMB (gema) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai CMB (gema)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CMB (gema) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada CMB (gema) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam CMB (gema). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai CMB (gema)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CMB (gema) secara tepat dalam rangkaian CMB (gema). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai CMB (gema) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai CMB (gema) dalam CMB (gema)</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CMB (gema) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Istilah penyusunnya — CMB (gema) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam CMB (gema). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CMB (gema) diringkas oleh pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CMB (gema) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CMB (gema) dari awal sampai akhir: rumusan soal, penerapan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K pada CMB (gema), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CMB (gema) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CMB (gema) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam CMB (gema). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan CMB (gema)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan CMB (gema)" sebagai bekal masuk; tanpa bekal itu, CMB (gema) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal CMB (gema) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CMB (gema) sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 23: Sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Big Bang: Tiga Pilar Bukti" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Kosmologi dan Alam Semesta Awal). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (batas Chandrasekhar 1,4 massa Matahari bagi katai putih); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Kosmologi dan Alam Semesta Awal. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: big Bang: Tiga Pilar Bukti. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<summary><h2>Daftar Pustaka Kunci</h2></summary>
+<ol>
+  <li>Alpher, R. A., Bethe, H., &amp; Gamow, G. (1948). The Origin of Chemical Elements. <em>Physical Review</em>, 73(7), 803–804. doi:10.1103/PhysRev.73.803.</li>
+  <li>Aver, E., Berg, D. A., Olive, K. A., Pogge, R. W., Salzer, J. J., &amp; Skillman, E. D. (2021). Improving Helium Abundance Determinations with Leo P as a Case Study. <em>JCAP</em>, 03(2021), 027. arXiv:2010.04180.</li>
+  <li>Cooke, R. J., Pettini, M., &amp; Steidel, C. C. (2018). One Percent Determination of the Primordial Deuterium Abundance. <em>The Astrophysical Journal</em>, 855(2), 102. doi:10.3847/1538-4357/aaab53.</li>
+  <li>Cyburt, R. H., Fields, B. D., Olive, K. A., &amp; Yeh, T.-H. (2016). Big bang nucleosynthesis: Present status. <em>Reviews of Modern Physics</em>, 88(1), 015004. doi:10.1103/RevModPhys.88.015004.</li>
+  <li>DESI Collaboration, Adame, A. G., et al. (2025). DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations. <em>JCAP</em>, 02(2025), 021. doi:10.1088/1475-7516/2025/02/021.</li>
+  <li>Fixsen, D. J. (2009). The Temperature of the Cosmic Microwave Background. <em>The Astrophysical Journal</em>, 707(2), 916–920. doi:10.1088/0004-637X/707/2/916.</li>
+  <li>Freedman, W. L., Madore, B. F., Hoyt, T. J., Jang, I. S., Lee, A. J., &amp; Owens, K. A. (2025). Status Report on the Chicago-Carnegie Hubble Program (CCHP): Measurement of the Hubble Constant Using the Hubble and James Webb Space Telescopes. <em>The Astrophysical Journal</em>, 985(2), 203. doi:10.3847/1538-4357/adce78.</li>
+  <li>Hubble, E. (1929). A relation between distance and radial velocity among extra-galactic nebulae. <em>Proceedings of the National Academy of Sciences</em>, 15(3), 168–173. doi:10.1073/pnas.15.3.168.</li>
+  <li>Penzias, A. A., &amp; Wilson, R. W. (1965). A Measurement of Excess Antenna Temperature at 4080 Mc/s. <em>The Astrophysical Journal</em>, 142, 419–421. doi:10.1086/148307.</li>
+  <li>Planck Collaboration, Aghanim, N., et al. (2020). Planck 2018 results. VI. Cosmological parameters. <em>Astronomy &amp; Astrophysics</em>, 641, A6. doi:10.1051/0004-6361/201833910.</li>
+  <li>Riess, A. G., Yuan, W., Macri, L. M., et al. (2022). A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km/s/Mpc Uncertainty from the Hubble Space Telescope and the SH0ES Team. <em>The Astrophysical Journal Letters</em>, 934(1), L7. doi:10.3847/2041-8213/ac5c5b.</li>
+</ol>
 </details>
