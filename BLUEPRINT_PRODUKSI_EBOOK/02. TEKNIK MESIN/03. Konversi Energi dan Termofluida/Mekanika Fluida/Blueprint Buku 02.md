@@ -124,8 +124,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu mengonversi tekanan ke satuan *pressure head* $h = p/(\rho g)$ dan mengubah antar-kolom fluida berbeda massa jenis [S1][S2].</p>
   <h4>Poin bahasan</h4><p>Makna fisik *head* sebagai tinggi kolom fluida statis yang dibutuhkan untuk menghasilkan tekanan $p$; konversi antar-fluida melalui $SG_1 h_1 = SG_2 h_2$; alasan penggunaan satuan *head* dalam pompa dan sistem perpipaan [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4><p>*Pressure head* $h_p = \frac{p}{\rho g} = \frac{p}{\gamma}$ (m) [S1].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah konversi: (1) ubah tekanan $p$ ke pascal (Pa); (2) tentukan fluida acuan ($
-ho$ dalam $\text{kg/m}^3$); (3) bagi $p$ dengan $\rho g$; (4) untuk membandingkan dua fluida, gunakan $h_2 = h_1 (\rho_1 / \rho_2)$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah konversi: (1) ubah tekanan $p$ ke pascal (Pa); (2) tentukan fluida acuan ($\rho$ dalam $\text{kg/m}^3$); (3) bagi $p$ dengan $\rho g$; (4) untuk membandingkan dua fluida, gunakan $h_2 = h_1 (\rho_1 / \rho_2)$ [S1].</p>
   <h4>Contoh &amp; latihan</h4><p>Tekanan $p_g = 98{,}10\text{ kPa}$ setara dengan *head* air $h = 98\,100 / (1000 \times 9{,}81) = 10{,}00\text{ m H}_2\text{O}$, atau *head* raksa $h_{\text{Hg}} = 10{,}00 / 13{,}6 = 0{,}7353\text{ m Hg}$. Latihan: hitung *head* minyak ($SG = 0{,}85$) yang setara dengan $50\text{ kPa}$.</p>
   <h4>Batas Cakupan</h4><p>Energi kecepatan ($v^2/2g$) dan *head loss* gesekan aliran tidak dibahas di sini karena masuk Buku 03 [S1].</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan langsung ke pembacaan kolom barometer (Bab 5) dan manometer (Bab 6–7).</p>
@@ -1042,8 +1041,7 @@ ho_u \approx 1{,}2\text{ kg/m}^3$) menghubungkan dua pipa air dengan $h = 0{,}15
   <h4>Poin bahasan</h4><p>Berat udara sekitar yang dipindahkan $\rho_{\text{udara}} g V$ dikurangi berat gas pengisi $\rho_{\text{gas}} g V$ dan berat kulit/muatan; pengaruh suhu terhadap $\rho_{\text{udara panas}}$ [S1].</p>
   <h4>Definisi &amp; notasi</h4><p>$F_{\text{bersih}} = (\rho_{\text{udara}} - \rho_{\text{gas}}) g V_{\text{balon}} - W_{\text{struktur+muatan}}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan: (1) hitung $\rho_{\text{udara}}$ pada suhu dan tekanan atmosfer setempat (Bab 4); (2) hitung $\rho_{\text{gas}}$ dalam balon; (3) kalikan selisih dengan $g V_{\text{balon}}$ lalu kurangi berat struktur [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Balon helium bervolume $10\text{ m}^3$ di udara ($
-ho = 1{,}2\text{ kg/m}^3$, $\rho_{\text{He}} = 0{,}17\text{ kg/m}^3$) menghasilkan gaya angkat gas bersih sebesar $(1{,}2 - 0{,}17) \times 9{,}81 \times 10 = 101{,}0\text{ N}$ ($\approx 10{,}3\text{ kg}$). Latihan: jelaskan mengapa balon udara panas terus naik hingga mencapai ketinggian setimbang tertentu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Balon helium bervolume $10\text{ m}^3$ di udara ($\rho = 1{,}2\text{ kg/m}^3$, $\rho_{\text{He}} = 0{,}17\text{ kg/m}^3$) menghasilkan gaya angkat gas bersih sebesar $(1{,}2 - 0{,}17) \times 9{,}81 \times 10 = 101{,}0\text{ N}$ ($\approx 10{,}3\text{ kg}$). Latihan: jelaskan mengapa balon udara panas terus naik hingga mencapai ketinggian setimbang tertentu.</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan hambatan aerodinamik saat balon bergerak naik [S2].</p>
   <h4>Keterkaitan</h4><p>Memadukan hidrostatika gas Bab 4 dengan gaya apung Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Melupakan pengurangan berat gas pengisi di dalam balon saat menghitung daya angkat muatan maksimum [S1].</p>
