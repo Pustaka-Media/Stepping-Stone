@@ -150,7 +150,7 @@
   <h4>Poin bahasan</h4><p>Kation kecil tidak boleh berjarak terlalu jauh dari anion di sekitarnya agar tetap stabil. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio jari-jari r_c / r_a menentukan bilangan koordinasi keramik ionik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung rasio r_c/r_a terlebih dahulu sebelum menebak struktur kristal garam atau oksida.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada NaCl (r_Na=0,102 nm, r_Cl=0,181 nm), rasio 0,564 berada di rentang 0,414-0,732 sehingga koordinasinya 6 (oktahedral). Hitung untuk CsCl (r_Cs=0,170 nm).</p>
+  <h4>Contoh &amp; latihan</h4><p>Secara kualitatif, kation Na+ yang lebih kecil daripada anion Cl- harus cukup besar agar anion-anion di sekelilingnya tidak saling bersentuhan dan tolak-menolak; rincian ambang numerik rasio jari-jari kation/anion dan perhitungannya dibahas tuntas pada Bab 9A. Jelaskan mengapa penyusutan ukuran kation ekstrem menurunkan bilangan koordinasi ionik.</p>
   <h4>Batas Cakupan</h4><p>Asumsi bola keras ideal; karakter kovalen dapat menurunkan koordinasi.</p>
   <h4>Keterkaitan</h4><p>Jembatan menuju struktur kristal keramik Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menganggap semua senyawa biner AB memakai struktur garam batu NaCl.</p>
@@ -557,7 +557,7 @@
   <h4>Poin bahasan</h4><p>Dislokasi selalu memilih bergerak di sepanjang bidang dan arah terpadat (close-packed)! (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>LD = jumlah atom berpusat di garis / panjang garis; PD = jumlah atom berpusat di bidang / luas bidang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor 1/2, 1/4, atau 1/6 untuk atom yang hanya terpotong sebagian oleh batas bidang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada FCC, arah terpadat [1 1 0] memiliki panjang diagonal muka a akar 2 = 4R sehingga LD = 2/(4R) = 1/(2R) (nm^-1) dan fraksi pengepakan linier LPF = [2/(4R)] × 2R = 1,0 (100% terisi penuh atom bersentuhan!), sedangkan bidang (1 1 1) memiliki PD ≈ 0,907! Hitung LD arah [1 0 0] FCC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada FCC, arah terpadat [1 1 0] memiliki panjang diagonal muka a akar 2 = 4R sehingga LD = 2/(4R) = 1/(2R) (nm^-1) dan fraksi pengepakan linier LPF = [2/(4R)] × 2R = 1,0 (100% terisi penuh atom bersentuhan!), sedangkan bidang (1 1 1) memiliki PD = 1/(2 akar 3 R²) (nm^-2) dan fraksi pengepakan planar PPF ≈ 0,907! Hitung LD arah [1 0 0] FCC.</p>
   <h4>Batas Cakupan</h4><p>Hanya relevan untuk analisis atomistik dan slip kristal.</p>
   <h4>Keterkaitan</h4><p>Penghubung langsung ke dislokasi Buku 03.</p>
   <h4>Kesalahan umum</h4><p>Menghitung seluruh lingkaran atom sudut sebagai 1 penuh alih-alih fraksinya.</p>
@@ -681,7 +681,7 @@
   <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Membedakan pelunakan bertahap daerah amorf (T_g) dari pencairan tajam daerah kristalin (T_m).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan pelunakan bertahap daerah amorf (T_g) dari pencairan tajam daerah kristalin (T_m).</p>
-  <h4>Poin bahasan</h4><p>Pada polimer semikristalin, keduanya muncul berurutan dengan T_g umumnya 0,5 hingga 0,8 kali T_m (dalam Kelvin!). (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Poin bahasan</h4><p>Pada polimer semikristalin, keduanya muncul berurutan dengan T_g umumnya 0,5 hingga 0,8 kali T_m (dalam Kelvin; polimer sangat simetris seperti PE dapat berada di bawah 0,5, sekitar 0,38, sedangkan PP mendekati 0,59). (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>Di bawah T_g: keras-getas; antara T_g dan T_m: liat-fleksibel; di atas T_m: leleh cair.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu konversi suhu ke Kelvin saat membandingkan rasio T_g/T_m.</p>
   <h4>Contoh &amp; latihan</h4><p>Polietilena memiliki T_g≈-120 °C dan T_m≈135 °C sehingga liat di suhu ruang; polikarbonat memiliki T_g≈145 °C sehingga keras transparan tahan panas! Sebutkan mengapa karet alam harus punya T_g di bawah -50 °C.</p>
@@ -1010,7 +1010,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung rasio sin²(theta) terhadap nilai terkecil untuk menebak apakah strukturnya BCC atau FCC.</p>
   <h4>Contoh &amp; latihan</h4><p>Dari tiga puncak aluminium (2-theta: 38,5°, 44,7°, 65,1°) pada lambda=0,1542 nm, rasio sin²(theta) ≈ 3:4:8 memastikan FCC dengan a ≈ 0,405 nm! Uji langkahnya untuk puncak pertama (111).</p>
   <h4>Batas Cakupan</h4><p>Analisis Rietveld penuh di luar lingkup pengantar.</p>
-  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 7E dan Bab 13E.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 7E dan Bab 12E.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengkuadratkan sin(theta) saat membentuk rasio perbandingan.</p>
   </details>
   <details>
