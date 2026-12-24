@@ -131,17 +131,17 @@
   <h4>Kesalahan umum</h4><p>Menerapkan hukum afinitas tanpa memperhitungkan bahwa rugi gesek relatif pada prototipe lebih kecil daripada model.</p>
   </details>
   <details>
-  <summary><h3>D. Kecepatan sinkron jaringan dan jumlah pasangan kutub</h3></summary>
+  <summary><h3>D. Kecepatan sinkron jaringan dan jumlah kutub generator</h3></summary>
   <p><strong>Catatan:</strong> Menghubungkan kecepatan putar turbin air yang diizinkan langsung dengan frekuensi listrik jaringan (50 Hz atau 60 Hz).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih nilai $n$ sinkron yang tepat agar menghasilkan $n_s$ optimal dan menghindari generator khusus berbiaya tinggi.</p>
-  <h4>Poin bahasan</h4><p>Rumus frekuensi sinkron; tabel pasangan kutub untuk PLTA $50\ \text{Hz}$ (Indonesia/Eropa) dan $60\ \text{Hz}$; pertimbangan *gearbox* pada turbin mikro-hidro berkecepatan rendah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Frekuensi listrik $f_e$ ($\text{Hz}$); jumlah kutub $p$ (genap); kecepatan sinkron $n = \frac{120 f_e}{p}$ ($\text{rpm}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $f_e = 50\ \text{Hz}$, nilai $n$ yang tersedia misalnya $1000, 750, 600, 500, 375, 300, 250, 150\ \text{rpm}$ ($p = 6, 8, 10, 12, 16, 20, 24, 40$). Prosedur: pilih $n$ sinkron terdekat dengan putaran optimal turbin agar tidak memerlukan *speed increaser*.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada Pelton $H = 450\ \text{m}$, putaran $n = 500\ \text{rpm}$ ($f_e = 50\ \text{Hz}$, $p = 12$ kutub) menghasilkan diameter lingkaran *pitch* $D = 1{,}65\ \text{m}$ dan $n_s = 19{,}3$ per jet. Latihan: periksa perubahan $D$ dan $n_s$ bila dipilih $n = 600\ \text{rpm}$ ($p = 10$). (Sumber: [S-2] Çengel &amp; Cimbala, 2018).</p>
-  <h4>Batas Cakupan</h4><p>Desain elektromagnetik stator dan eksitasi generator listrik dibahas pada bidang Kelistrikan (04).</p>
-  <h4>Keterkaitan</h4><p>Mengunci nilai putaran poros pada contoh perancangan Pelton (Bab 6), Francis (Bab 8), dan Kaplan (Bab 10).</p>
-  <h4>Kesalahan umum</h4><p>Memilih putaran turbin sembarang (mis. 432 rpm) yang tidak cocok dengan generator sinkron 50 Hz tanpa *gearbox* atau inverter.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung dan memilih nilai kecepatan sinkron $n_{\text{sink}}$ yang tepat agar selaras dengan frekuensi jaringan dan menghindari generator khusus berbiaya tinggi.</p>
+  <h4>Poin bahasan</h4><p>Rumus frekuensi sinkron berbasis jumlah kutub genap $p$; tabel putaran standar 50 Hz ($1000, 750, 500, 375, 300, 150\ \text{rpm}$); dampak perbedaan frekuensi 50 Hz vs 60 Hz terhadap $n_s$ turbin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi jaringan $f_e$ ($\text{Hz}$); jumlah kutub generator $p$ (bilangan bulat genap); kecepatan sinkron $n_{\text{sink}}$ ($\text{rpm}$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>$n_{\text{sink}} = \frac{120 f_e}{p}$. Prosedur: (1) tetapkan $f_e$ sistem ($50\ \text{Hz}$ di Indonesia/Eropa); (2) pilih bilangan genap $p$; (3) uji apakah $n_{\text{sink}}$ menghasilkan kecepatan spesifik $n_s$ yang efisien bagi jenis turbin terpilih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada jaringan $50\ \text{Hz}$ dengan $p = 12$ kutub, diperoleh $n_{\text{sink}} = \frac{120 \times 50}{12} = 500\ \text{rpm}$. Latihan: hitung $p$ yang diperlukan untuk memperoleh $n_{\text{sink}} = 300\ \text{rpm}$ pada jaringan $60\ \text{Hz}$. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan *trade-off* mekanis antara biaya generator kutub banyak versus pemakaian *gearbox* dibahas pada Bab 13A.</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan notasi baku $n_{\text{sink}}$ dan $p$ (jumlah kutub) di seluruh bab desain termasuk Bab 13A.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar antara jumlah kutub $p$ dan jumlah pasangan kutub sehingga keliru memasukkan faktor $60 f_e / p$ dan menghasilkan putaran dua kali lipat dari semestinya.</p>
   </details>
   <details>
   <summary><h3>E. Diagram Cordier dan batasan fisik pemilihan mesin</h3></summary>
@@ -507,17 +507,17 @@
   <h4>Kesalahan umum</h4><p>Menyamakan korelasi proporsi dimensi Francis *low-ns* pada perancangan Francis *high-ns*.</p>
   </details>
   <details>
-  <summary><h3>D. Keseimbangan gaya aksial hidraulik dan celah labirin (wear ring)</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis tekanan di belakang *crown* dan *band* *runner* serta cara mereduksi beban dorong aksial.</p>
+  <summary><h3>D. Keseimbangan gaya aksial hidraulik dan fungsi segel labirin</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis distribusi tekanan di belakang *crown* dan *band* *runner* Francis serta prinsip kerja *labyrinth seal* dan lubang penyeimbang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan fungsi lubang penyeimbang (*balance holes*) dan dampak keausan *wear ring*.</p>
-  <h4>Poin bahasan</h4><p>Distribusi tekanan pada ruang belakang *crown* dan ruang luar *band*; fungsi *labyrinth seals* membatasi debit bocor ($Q_{\text{bocor}}$); *balance holes* atau pipa penyeimbang ke *draft tube*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gaya dorong aksial $F_a = \int p\,dA + \rho Q (v_{a1} - v_{a2})$; efisiensi volumetrik $\eta_v$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemantauan: (1) ukur tekanan di belakang *crown* selama operasi; (2) pantau celah *wear ring* saat *overhaul* — celah yang melebar dua kali lipat menaikkan kebocoran signifikan dan mengganggu keseimbangan aksial.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada turbin Francis $26\ \text{MW}$, pelebaran celah *wear ring* dari $1{,}0\ \text{mm}$ ke $2{,}5\ \text{mm}$ karena pasir dapat memangkas efisiensi volumetrik $1$–$2\%$ serta menaikkan beban *thrust bearing*. Latihan: hitung kehilangan daya per tahun pada rugi efisiensi $1{,}5\%$ dan $CF = 0{,}60$. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan tebal film oli *Kingsbury thrust bearing* berada di rumpun Elemen Mesin/Tribologi.</p>
-  <h4>Keterkaitan</h4><p>Berkaitan langsung dengan pemeliharaan keausan celah di Bab 17 dan erosi sedimen di Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan fungsi pipa penyeimbang tersumbat yang dapat menyebabkan *thrust bearing* terbakar akibat lonjakan gaya aksial.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan arah dorong aksial neto pada *runner* Francis dan menjelaskan fungsi hidrolis *balance holes* serta *labyrinth seal*.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan tekanan di ruang belakang *crown* dan ruang luar *band*; mekanisme *pressure relief* melalui lubang penyeimbang (*balance holes*); peran geometri gigi labirin untuk menghambat aliran bocor internal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya dorong aksial $F_a$ ($\text{N}$); tekanan ruang belakang *crown* $p_c$; luas permukaan penyeimbang $A_c$; celah radial desain $c_r$ ($\text{mm}$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>$F_a = \int p_c\,dA_c - \int p_{\text{runner}}\,dA - F_{\text{mom}}$. Prosedur evaluasi desain: (1) petakan tekanan di atas *crown* dan di bawah *band*; (2) hitung kapasitas *relief pipe* atau *balance holes* ke sisi *draft tube*; (3) pastikan sisa beban aksial selalu terarah ke bawah dan berada dalam kapasitas *thrust bearing*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada turbin Francis berdiameter $D_1 = 2{,}0\ \text{m}$ dengan selisih tekanan efektif $350\ \text{kPa}$ pada area belakang *crown* $0{,}8\ \text{m}^2$, gaya aksial dapat mencapai $280\ \text{kN}$ sebelum direduksi oleh ruang penyeimbang. Latihan: jelaskan perubahan arah gaya dorong ketika katup *balance line* tersumbat. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Prosedur pengukuran keausan *wear ring* di lapangan dengan *feeler gauge*, kerugian ekonomi kebocoran, dan penjadwalan *overhaul* dibahas khusus pada Bab 17B.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi anatomi internal turbin Francis (Bab 7A–C) dan menjadi dasar inspeksi keausan pada Bab 17B.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan kontribusi gaya dorong hidraulik tambahan akibat beban penolakan (*load rejection*) saat mendesain bantalan aksial *runner*.</p>
   </details>
   <details>
   <summary><h3>E. Kondisi off-design dan timbulnya swirl keluar runner</h3></summary>
@@ -577,17 +577,17 @@
   <h4>Kesalahan umum</h4><p>Mengganti *shear pin* asli yang putus berulang kali dengan baja berkekuatan lebih tinggi hingga justru mematahkan batang poros *wicket gate*.</p>
   </details>
   <details>
-  <summary><h3>D. Peningkatan performa dan retrofit runner Francis lama</h3></summary>
-  <p><strong>Catatan:</strong> Membahas cara menaikkan daya, efisiensi, dan batas kavitasi PLTA tua dengan mengganti *runner* menggunakan desain CFD modern.</p>
+  <summary><h3>D. Integrasi spiral case, stay vane, dan pencegahan singing edge</h3></summary>
+  <p><strong>Catatan:</strong> Membahas keselarasan hidraulik antara *spiral casing*, *stay vane* tetap, dan bentuk tepi belakang sudu *runner* Francis baru.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menilai kelayakan penggantian *runner* tanpa membongkar *spiral casing* dan *draft tube* beton.</p>
-  <h4>Poin bahasan</h4><p>Keterbatasan geometri *concrete embedment* eksisting; peningkatan efisiensi $1{,}5$–$3\%$ dan pelebaran rentang bebas *rough zone*; pembaruan *wear ring* baja tahan karat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kenaikan daya $\Delta P$; rasio manfaat–biaya penggantian *runner* terhadap usia sisa sipil.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi retrofit: (1) lakukan pemindaian laser 3D (*laser scanning*) *spiral casing* dan *draft tube* lama; (2) lakukan uji dasar (*baseline test*) sesuai IEC 60041; (3) evaluasi kenaikan AEP selama 25 tahun umur tambahan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada PLTA Francis $30\ \text{MW}$ berusia 35 tahun dengan $\eta = 89\%$, penggantian *runner* modern dapat menaikkan $\eta$ menjadi $92\%$ ($+0{,}9\ \text{MW}$ daya tambahan pada debit sama). Latihan: hitung tambahan energi listrik per tahun pada $CF = 0{,}55$. (Sumber: [S-4] IEC 60041:1991).</p>
-  <h4>Batas Cakupan</h4><p>Perbaikan retak beton *powerhouse* berada di domain Teknik Sipil.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan menuju metodologi seleksi & retrofit penuh di Buku 82.</p>
-  <h4>Kesalahan umum</h4><p>Memasang *runner* berkapasitas debit lebih besar tanpa memeriksa kapasitas *draft tube* dan kekuatan poros generator eksisting.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis fungsi distribusi kecepatan merata di *spiral case* dan menjelaskan modifikasi *anti-singing edge* untuk mencegah resonansi akustik.</p>
+  <h4>Poin bahasan</h4><p>Hukum pusaran bebas ($r c_u = \text{konstan}$) dalam desain penampang *spiral casing*; sudut tetap *stay vane* sebagai penopang struktural sekaligus pengarah awal; fenomena *Karman vortex shedding* pada tepi keluar sudu dan pemangkasan *Donaldson trailing edge*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan keliling spiral $c_u$ ($\text{m/s}$); frekuensi pelepasan pusaran Karman $f_v = \text{St}\frac{w_2}{t_e}$; bilangan Strouhal $\text{St} \approx 0{,}20$–$0{,}24$; tebal tepi keluar $t_e$ ($\text{mm}$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk mencegah *blade singing*, jauhkan frekuensi pelepasan pusaran $f_v$ dari frekuensi alami sudu $f_n$ (margin minimal $\pm 20\%$). Prosedur: ukur ketebalan efektif $t_e$, bentuk profil tepi asimetris (*chamfer* $45^\circ$ satu sisi), lalu verifikasi tidak ada dengungan nada tinggi pada beban nominal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan kecepatan relatif keluar $w_2 = 28\ \text{m/s}$ dan tebal tepi $t_e = 14\ \text{mm}$ ($\text{St} = 0{,}21$), frekuensi pusaran adalah $f_v = 0{,}21 \times 28 / 0{,}014 = 420\ \text{Hz}$. Latihan: hitung pergeseran $f_v$ bila profil *chamfer* menipiskan tebal efektif aliran menjadi $9\ \text{mm}$. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Kajian menyeluruh *retrofit*, penggantian *runner* tua, dan peningkatan daya (*uprating*) PLTA berusia lanjut dibahas terpisah pada Bab 17E.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perancangan komponen stasioner turbin Francis (Bab 8A–C) dan berlanjut ke analisis getaran mekanis pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menipiskan tepi belakang sudu secara berlebihan demi menekan *singing* hingga melemahkan ketahanan fatik akar sudu terhadap getaran aliran.</p>
   </details>
   <details>
   <summary><h3>E. Operasi mode kondensor sinkron (synchronous condenser)</h3></summary>
@@ -915,43 +915,43 @@ eq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); freku
 <summary><h2>Bab 13: Pemilihan Kecepatan Putaran, Diameter Runner, dan Submergensi</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menyatukan pemilihan kecepatan sinkron generator, penentuan diameter runner utama, serta kedalaman submergensi terhadap biaya sipil dan keandalan anti-kavitasi.</p>
   <details>
-  <summary><h3>A. Kecepatan sinkron generator dan jumlah pasangan kutub</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan frekuensi jaringan listrik (50 Hz atau 60 Hz) dengan pilihan kecepatan putar poros turbin air.</p>
+  <summary><h3>A. Optimasi pemilihan putaran: ukuran generator versus gearbox</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi *trade-off* tekno-ekonomis pemilihan kecepatan putar sinkron terhadap dimensi generator dan opsi pemakaian *speed increaser*.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung daftar kecepatan sinkron yang diizinkan untuk turbin yang terhubung langsung ke jaringan listrik.</p>
-  <h4>Poin bahasan</h4><p>Persamaan kecepatan sinkron; frekuensi jaringan 50 Hz (Indonesia/Eropa) vs 60 Hz (Amerika); batas fisik jumlah pasangan kutub $p$ dan kecepatan lari (*runaway speed*).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan sinkron $n_s = \frac{120 f}{P_{\text{kutub}}} = \frac{60 f}{p}$ ($\text{rpm}$); frekuensi jaringan $f$ ($\text{Hz}$); jumlah pasangan kutub $p$ (bilangan bulat positif).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan: (1) hitung kecepatan spesifik optimal $n_q$ untuk jenis turbin terpilih; (2) dapatkan kecepatan ideal $n_{\text{ideal}}$; (3) bulatkan ke kecepatan sinkron terdekat yang memiliki jumlah pasangan kutub genap yang ekonomis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk jaringan $50\ \text{Hz}$, kecepatan sinkron yang tersedia antara lain $1000\ \text{rpm}$ ($p=3$), $750\ \text{rpm}$ ($p=4$), $500\ \text{rpm}$ ($p=6$), $375\ \text{rpm}$ ($p=8$), $300\ \text{rpm}$ ($p=10$), dan $150\ \text{rpm}$ ($p=20$). Jika $n_{\text{ideal}} = 385\ \text{rpm}$, pilih $375\ \text{rpm}$. Latihan: hitung daftar kecepatan sinkron untuk $p = 6, 8, 12, 16$ pada jaringan $60\ \text{Hz}$. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
-  <h4>Batas Cakupan</h4><p>Turbin dengan *variable-speed drive* (penggerak kecepatan variabel) atau *full-converter* dibahas singkat di Bab 19.</p>
-  <h4>Keterkaitan</h4><p>Menentukan variabel $n$ pada perhitungan diameter runner dan koefisien kecepatan spesifik Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Memilih kecepatan putar arbitrer hasil rumus tanpa menyesuaikannya ke kecepatan sinkron generator.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih kombinasi $n_{\text{sink}}$ dan jumlah kutub $p$ (mengacu notasi Bab 2D) yang mengoptimalkan biaya generator, ukuran *powerhouse*, dan efisiensi mekanis.</p>
+  <h4>Poin bahasan</h4><p>Trade-off putaran rendah (generator besar, berat, mahal, tetapi aman kavitasi) vs putaran tinggi (generator kompak, biaya lebih rendah, tetapi menuntut submergensi lebih dalam); kriteria pemakaian *gearbox* (*speed increaser*) pada PLTMH head rendah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan sinkron $n_{\text{sink}} = 120 f_e / p$ ($\text{rpm}$); jumlah kutub genap $p$; efisiensi transmisi *gearbox* $\eta_{\text{gb}} \approx 0{,}96$–$0{,}98$; faktor biaya relatif generator $C_g \propto (P/n_{\text{sink}})^{0{,}7}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur seleksi tekno-ekonomis: (1) petakan 2–3 kandidat $n_{\text{sink}}$ dari daftar kutub genap Bab 2D yang masih memenuhi batas $n_s$ dan $H_s$; (2) bandingkan biaya generator *direct-drive* terhadap opsi *gearbox* + generator $1000/1500\ \text{rpm}$; (3) hitung nilai kini rugi energi mekanis $\Delta P = (1 - \eta_{\text{gb}}) P$ sepanjang umur operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah PLTMH berdaya $400\ \text{kW}$ pada $n_{\text{sink}} = 250\ \text{rpm}$ ($p = 24$ kutub) membutuhkan generator sangat besar; penggunaan *gearbox* rasio $1:4$ menuju generator $1000\ \text{rpm}$ memangkas berat generator sekitar $55\%$ dengan rugi mekanis $2{,}5\%$ ($10\ \text{kW}$). Latihan: hitung kerugian energi tahunan (kWh) jika unit beroperasi $7000\ \text{jam/tahun}$. (Sumber: [S-1] Dixon &amp; Hall, 2013; [S-5] IEC 62006:2010).</p>
+  <h4>Batas Cakupan</h4><p>Derivasi rumus frekuensi sinkron dan daftar lengkap putaran standar 50 Hz telah ditetapkan di Bab 2D dan tidak diulang di sini.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan notasi baku Bab 2D dan menjadi input penetapan batas fisik instalasi di Bab 13B–E.</p>
+  <h4>Kesalahan umum</h4><p>Memilih *gearbox* pada unit PLTA besar ($> 10\ \text{MW}$) di mana biaya perawatan, kebisingan, dan rugi transmisi $2$–$3\%$ jauh melampaui penghematan biaya generator.</p>
   </details>
   <details>
-  <summary><h3>B. Kecepatan lari (runaway speed) dan keselamatan mekanis</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan kondisi terburuk ketika beban listrik terputus mendadak dan *governor* gagal menutup aliran air.</p>
+  <summary><h3>B. Konsekuensi mekanis kecepatan lari, overspeed trip, dan interlock</h3></summary>
+  <p><strong>Catatan:</strong> Merancang proteksi keselamatan mekanis rotor dan katup penutup darurat saat terjadi lepas beban total (*load rejection*) bersamaan kegagalan *governor*.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membandingkan rasio kecepatan lari terhadap kecepatan desain untuk Pelton, Francis, dan Kaplan.</p>
-  <h4>Poin bahasan</h4><p>Definisi *runaway speed* ($n_{\text{run}}$); penyebab *load rejection*; perbedaan rasio $n_{\text{run}}/n_d$ antara Pelton ($\approx 1{,}8$–$2{,}0$), Francis ($\approx 1{,}6$–$2{,}1$), dan Kaplan *double-regulated* (bisa mencapai $2{,}5$–$3{,}0$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio kecepatan lari $k_r = n_{\text{run}}/n_d$; tegangan sentrifugal sebanding dengan $n^2$; durasi desain ketahanan bantalan (umumnya beberapa menit).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur desain keselamatan: (1) periksa nilai $n_{\text{run}}$ dari uji model IEC 60193; (2) pastikan rotor generator dirancang menahan tegangan pada $n_{\text{run}}$; (3) sediakan katup penutup darurat (*inlet valve* atau *headgate*) yang menutup dengan gravitasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Turbin Francis berkecepatan desain $n_d = 375\ \text{rpm}$ dengan rasio $k_r = 1{,}85$ memiliki kecepatan lari $n_{\text{run}} = 694\ \text{rpm}$. Tegangan sentrifugal naik menjadi $1{,}85^2 = 3{,}42$ kali tegangan operasi normal. Latihan: hitung kenaikan gaya sentrifugal untuk turbin Kaplan berdesain $150\ \text{rpm}$ saat mencapai $n_{\text{run}} = 390\ \text{rpm}$. (Sumber: [S-3] IEC 60193:2019).</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan elemen hingga (*FEA*) tegangan rotor generator berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Terkait langsung dengan sistem proteksi *governor* dan penutupan darurat pada Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Merancang poros dan bantalan hanya berdasarkan torsi dan putaran normal tanpa menguji batas kecepatan lari.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menetapkan protokol proteksi *overspeed*, ambang *trip* mekanis, dan persyaratan tahanan tegangan rotor terhadap rasio *runaway* dari Bab 3C.</p>
+  <h4>Poin bahasan</h4><p>Batas desain tegangan luluh (*yield stress*) rotor generator dan *runner* pada kondisi *runaway*; mekanisme *overspeed trip* dua lapis (elektronik &amp; mekanis sentrifugal); katup pengaman penutup berbasis pemberat gravitasi (*counterweight*).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang *alarm overspeed* ($110$–$115\%\ n$); ambang *emergency trip* ($125$–$140\%\ n$); waktu uji ketahanan *runaway* standar (umumnya $2$ menit tanpa deformasi plastis).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur keselamatan *overspeed*: (1) ambil rasio $n_{\text{run}}/n$ dari kurva Bab 3C sesuai tipe turbin; (2) verifikasi bantalan aksial dan pelumasan tetap aktif pada kondisi *runaway* tanpa listrik AC (*DC backup pump*); (3) atur *interlock* penutupan katup *inlet* gravitasi agar mematuhi batas *water hammer* Bab 15.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada unit PLTA dengan putaran nominal $n = 375\ \text{rpm}$, relai *overspeed* tahap pertama diatur *trip* di $450\ \text{rpm}$ ($120\%$) dan pemicu mekanis cadangan di $506\ \text{rpm}$ ($135\%$), sedangkan rotor wajib lulus uji ketahanan *runaway* penuh. Latihan: sebutkan dua alasan mengapa pompa oli bantalan wajib memiliki pasokan baterai DC independen. (Sumber: [S-4] IEC 60041:1991; [S-1] Dixon &amp; Hall, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Definisi kurva dan perhitungan rasio $n_{\text{run}}/n$ serta kenaikan gaya sentrifugal kuadratik telah dibahas di Bab 3C.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan sistem *governor* dan analisis *load rejection* pada Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan hanya satu sensor kecepatan elektronik tanpa *hardwired mechanical trip* atau penutupan katup pemberat gravitasi.</p>
   </details>
   <details>
-  <summary><h3>C. Estimasi diameter runner utama dan dimensi selubung</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan dimensi pokok runner untuk studi kelayakan tata letak gedung pembangkit.</p>
+  <summary><h3>C. Batasan fisik, logistik transportasi, dan kapasitas crane powerhouse</h3></summary>
+  <p><strong>Catatan:</strong> Menilai kelayakan fabrikasi, pengiriman, dan penanganan angkat *runner* serta *spiral casing* di lokasi proyek terpencil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengestimasi diameter runner Francis ($D_1, D_2$), Kaplan ($D$), dan Pelton ($D_{\text{pitch}}$) dari head dan debit.</p>
-  <h4>Poin bahasan</h4><p>Hubungan faktor kecepatan keliling $k_u = \frac{\pi D n}{60 \sqrt{2gH}}$; tabel rentang $k_u$ tipikal masing-masing turbin; implikasi diameter terhadap lebar rumah keong (*spiral case*) dan ukuran *crane*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor kecepatan keliling $k_u$ (tak berdimensi); diameter runner $D$ ($\text{m}$); kecepatan semburan teoritis $c_0 = \sqrt{2gH}$ ($\text{m/s}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rumus estimasi: $D = \frac{60 k_u \sqrt{2gH}}{\pi n}$. Prosedur: (1) pilih $k_u$ sesuai jenis turbin (Pelton $0{,}45$–$0{,}48$; Francis $0{,}65$–$0{,}85$; Kaplan $1{,}4$–$2{,}1$); (2) hitung $D$; (3) periksa kecepatan absolut keluar dan batasan transportasi jalan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk turbin Francis dengan $H = 120\ \text{m}$, $n = 375\ \text{rpm}$, dan $k_u = 0{,}72$, diperoleh $c_0 = 48{,}52\ \text{m/s}$ dan $D_1 = (60 \times 0{,}72 \times 48{,}52)/(\pi \times 375) = 1{,}78\ \text{m}$. Latihan: hitung diameter runner Kaplan jika $H = 18\ \text{m}$, $n = 150\ \text{rpm}$, dan $k_u = 1{,}80$. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
-  <h4>Batas Cakupan</h4><p>Geometri profil sudu 3D rinci memerlukan perancangan hidrodinamik pabrikan dan verifikasi uji model.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan keputusan kecepatan sinkron di subbab A dengan kebutuhan ruang *powerhouse*.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan batas ukuran pengangkutan darat (jembatan/terowongan) saat menetapkan satu runner raksasa tunggal.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi apakah dimensi dan massa komponen turbin terbesar lolos batas transportasi jalan/terowongan dan menentukan kapasitas *overhead crane*.</p>
+  <h4>Poin bahasan</h4><p>Batas lebar dan tinggi muatan jalan/jembatan (*shipping envelope*); teknik *split runner* (baut/las lapangan) untuk diameter besar; estimasi massa stator/rotor generator dan *runner*; pemilihan kapasitas *bridge crane* gedung pembangkit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas lebar jalan akses $W_{\text{max}}$ ($\text{m}$); batas beban gandar jembatan $M_{\text{gandar}}$ ($\text{ton}$); kapasitas angkat *overhead crane* $M_{\text{crane}} \ge 1{,}15\,M_{\text{terberat}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan logistik: (1) ambil diameter *runner* dari perhitungan Bab 6A, 8A, atau 10C; (2) tambahkan toleransi kemasan angkut dan bandingkan dengan lebar terowongan/jembatan; (3) jika melebihi batas, tentukan desain *split runner* atau pemecahan menjadi dua unit berkapasitas setengahnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah *runner* Francis berdiameter luar $4{,}8\ \text{m}$ melampaui batas lebar jembatan akses $4{,}2\ \text{m}$. Solusinya adalah memecah kapasitas menjadi dua unit berdiameter sekitar $3{,}4\ \text{m}$ atau mengirim *runner* terbelah dua (*split runner*) untuk dirakit di lokasi. Latihan: sebutkan dua konsekuensi biaya dari opsi *split runner* las lapangan. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Rumus dan contoh perhitungan diameter *runner* Pelton, Francis, dan Kaplan telah dituntaskan masing-masing di Bab 6A, 8A, dan 10C.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ukuran komponen dari Bab 6/8/10 dengan keputusan jumlah unit pada Bab 4 dan tata letak gedung di Bab 13E.</p>
+  <h4>Kesalahan umum</h4><p>Menetapkan diameter *runner* tunggal terbesar demi efisiensi puncak tanpa mengecek batas ketinggian terowongan dan radius belok jalan pegunungan menuju lokasi PLTA.</p>
   </details>
   <details>
   <summary><h3>D. Submergensi ($H_s$) dan trade-off biaya galian sipil</h3></summary>
@@ -967,17 +967,17 @@ eq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); freku
   <h4>Kesalahan umum</h4><p>Memilih turbin berkecepatan tinggi semata-mata karena harga unit mekanis termurah tanpa menghitung lonjakan biaya penggalian *powerhouse*.</p>
   </details>
   <details>
-  <summary><h3>E. Orientasi poros: vertikal vs horizontal</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan kelebihan dan keterbatasan pemasangan poros vertikal dan horizontal pada berbagai kelas daya dan head.</p>
+  <summary><h3>E. Tata letak struktural powerhouse, elevasi banjir, dan sistem dewatering</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur penempatan elevasi lantai generator, ruang turbin, akses servis *draft tube*, dan proteksi banjir di dalam gedung pembangkit.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan orientasi poros terbaik berdasarkan akses perawatan, risiko banjir, dan dimensi unit.</p>
-  <h4>Poin bahasan</h4><p>Poros horizontal untuk PLTMH hingga unit menengah (Pelton/Francis kompak); poros vertikal untuk Francis dan Kaplan besar guna memudahkan tata letak *draft tube* dan menjaga generator tetap di atas muka air banjir.</p>
-  <h4>Definisi &amp; notasi</h4><p>Elevasi lantai generator $z_{\text{gen}}$ ($\text{m}$); muka air banjir maksimum $z_{\text{banjir}}$ ($\text{m}$); panjang poros $L_p$ ($\text{m}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur keputusan: (1) bandingkan selisih $H_s$ terhadap $z_{\text{banjir}}$; (2) periksa kebutuhan ruang horizontal vs vertikal; (3) evaluasi kemudahan pembongkaran *thrust bearing* dan runner saat *overhaul*.</p>
-  <h4>Contoh &amp; latihan</h4><p>PLTA Kaplan dengan $H_s = -1{,}5\ \text{m}$ dan muka air banjir $+4{,}0\ \text{m}$ hampir selalu memakai poros vertikal agar generator berada aman di lantai atas tanpa dinding penahan air yang masif di sekitar ruang turbin. Latihan: tentukan orientasi poros paling logis untuk turbin Pelton 2-nosel $3\ \text{MW}$ pada ruang terbatas di lereng sungai. (Sumber: [S-5] IEC 62006:2010).</p>
-  <h4>Batas Cakupan</h4><p>Tata letak khusus *bulb turbine* dan *tubular turbine* diringkas sebagai varian horizontal berhead sangat rendah di Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri mesin dengan arsitektur bangunan PLTA pada studi kasus Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Memasang generator poros horizontal terlalu dekat dengan muka air *tailrace* pada daerah rawan banjir bandang.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun tata letak ruang *powerhouse* dasar yang menjamin keamanan banjir, kemudahan perawatan *draft tube*, dan fungsi *dewatering*.</p>
+  <h4>Poin bahasan</h4><p>Elevasi aman lantai generator terhadap banjir periode ulang 100–1000 tahun (*PMF*); integrasi *stoplog* (*bulkhead gate*) di muara *tailrace*; kapasitas sumur pompa *drainage/dewatering* untuk pengeringan ruang turbin saat inspeksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Elevasi banjir desain $EL_{\text{PMF}}$ ($\text{m}$); volume air ruang turbin &amp; *draft tube* $V_{\text{dw}}$ ($\text{m}^3$); target waktu pengeringan $t_{\text{dw}}$ ($\text{jam}$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kapasitas pompa *dewatering* minimum: $Q_{\text{dw}} = \frac{V_{\text{dw}}}{t_{\text{dw}}} + Q_{\text{rembes}}$. Prosedur: (1) pastikan lantai peralatan listrik utama berada di atas $EL_{\text{PMF}}$; (2) sediakan jalur *hatch* vertikal di lantai generator untuk pengangkatan *runner* dengan *crane*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ruang turbin dan *draft tube* dengan volume $V_{\text{dw}} = 1200\ \text{m}^3$ serta rembesan *stoplog* $20\ \text{m}^3/\text{jam}$ yang ditargetkan kering dalam $10\ \text{jam}$ memerlukan kapasitas pompa *dewatering* minimal $140\ \text{m}^3/\text{jam}$. Latihan: sebutkan mengapa *dewatering pump* biasanya dipasang ganda (1 kerja + 1 cadangan). (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan umum poros vertikal vs horizontal untuk masing-masing jenis turbin telah dibahas pada Bab 4E.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan perhitungan submergensi Bab 13D dengan konstruksi sipil dasar dan operasional pemeliharaan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan panel kendali SCADA atau trafo di lantai turbin bawah tanpa dinding kedap air sehingga berisiko terendam total saat pipa segel *draft tube* bocor.</p>
   </details>
   <details>
   <summary><h3>F. Kopling turbin-generator dan sistem bantalan aksial/radial</h3></summary>
@@ -998,43 +998,43 @@ eq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); freku
 <summary><h2>Bab 14: Operasi Luar-Desain, Beban Parsial, dan Peta Bukit Efisiensi</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membahas perilaku turbin air di luar titik efisiensi terbaik (BEP), cara membaca diagram bukit (*hill chart*), serta batas zona operasi aman.</p>
   <details>
-  <summary><h3>A. Membaca diagram bukit (hill chart) dan parameter tereduksi</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan penyajian data performa turbin menyeluruh menggunakan kecepatan unit ($n_{11}$ atau $n_{ED}$) dan debit unit ($Q_{11}$ atau $Q_{ED}$).</p>
+  <summary><h3>A. Dampak variasi head musiman ekstrem terhadap amplop operasi PLTA</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi pergeseran titik kerja turbin di lapangan sepanjang musim hujan dan kemarau menggunakan peta *hill chart* yang telah dipahami pada Bab 3A.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengekstrak efisiensi turbin pada sembarang kombinasi head dan debit dari *hill chart* standar IEC 60193.</p>
-  <h4>Poin bahasan</h4><p>Parameter kecepatan tereduksi $n_{11} = nD/\sqrt{H}$ dan $n_{ED} = nD/\sqrt{gH}$; debit tereduksi $Q_{11} = Q/(D^2\sqrt{H})$; garis kontur efisiensi konstan dan garis bukaan *guide vane*.</p>
-  <h4>Definisi &amp; notasi</h4><p>$n_{11}$ ($\text{rpm}\cdot\text{m}^{1/2}$); $Q_{11}$ ($\text{m}^{1/2}/\text{s}$); faktor IEC tak berdimensi $n_{ED} = \frac{nD}{\sqrt{E}}$ dan $Q_{ED} = \frac{Q}{D^2\sqrt{E}}$, dengan energi spesifik $E = gH$ ($\text{J/kg}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur membaca *hill chart*: (1) hitung $n_{ED}$ dari $H$, $n$, dan $D$; (2) hitung $Q_{ED}$ dari $Q$, $H$, dan $D$; (3) plot titik $(n_{ED}, Q_{ED})$ pada peta; (4) interpolasi nilai efisiensi $\eta$ dan bukaan *guide vane* $\alpha$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika turbin bekerja pada $E = 981\ \text{J/kg}$ ($H = 100\ \text{m}$), $D = 2{,}0\ \text{m}$, $n = 6{,}25\ \text{rev/s}$ ($375\ \text{rpm}$), dan $Q = 25\ \text{m}^3/\text{s}$, maka $n_{ED} = (6{,}25 \times 2{,}0)/\sqrt{981} = 0{,}399$ dan $Q_{ED} = 25/(4 \times \sqrt{981}) = 0{,}200$. Latihan: hitung pergeseran $n_{ED}$ dan $Q_{ED}$ jika head waduk turun $15\%$. (Sumber: [S-3] IEC 60193:2019).</p>
-  <h4>Batas Cakupan</h4><p>Skala koreksi efisiensi dari model laboratorium ke prototipe mengikuti prosedur *scale-up* IEC 60193 pada Bab 16.</p>
-  <h4>Keterkaitan</h4><p>Memperluas teori keserupaan Bab 3 menjadi peta operasional harian PLTA.</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan konvensi $n_{11}$ berdimensi dengan $n_{ED}$ tak berdimensi sehingga pembacaan kurva meleset jauh.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung pergeseran titik kerja pada perubahan elevasi waduk ekstrem ($H_{\min}$ hingga $H_{\max}$) dan menetapkan batas operasi daya terjamin.</p>
+  <h4>Poin bahasan</h4><p>Pengaruh fluktuasi muka air *headwater* dan *tailwater* terhadap head bersih; pergeseran daya keluaran maksimum akibat batas bukaan *guide vane* pada $H_{\min}$ vs batas kapasitas generator pada $H_{\max}$; risiko keluar dari rentang jaminan efisiensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio variasi head $r_H = H_{\max}/H_{\min}$; head desain nominal $H_d$; daya batas generator $P_{g,\max}$ ($\text{MW}$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi amplop musiman: (1) petakan pasangan $(H_{\min}, H_d, H_{\max})$ dari hidrologi tahunan; (2) plot pergeseran garis operasi daya penuh di atas *hill chart* Bab 3A; (3) periksa apakah pada $H_{\min}$ unit masuk area kavitasi atau kehilangan kapasitas lebih dari $15\%$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah PLTA waduk beroperasi pada $H_d = 100\ \text{m}$, $H_{\max} = 112\ \text{m}$, dan $H_{\min} = 78\ \text{m}$ ($r_H = 1{,}44$). Pada $H_{\min}$, debit yang dapat dilewatkan turun sekitar $\sqrt{78/100} = 0{,}883\times$, sehingga daya turun mendekati $0{,}78 \times 0{,}883 \approx 69\%$ daya desain. Latihan: sebutkan strategi *reservoir rule curve* untuk menjaga head tetap di atas batas kritis. (Sumber: [S-3] IEC 60193:2019).</p>
+  <h4>Batas Cakupan</h4><p>Definisi rumus $n_{11}, Q_{11}, n_{ED}, Q_{ED}$ serta prosedur dasar membaca kontur *hill chart* telah dibahas tuntas di Bab 3A.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan pembacaan peta karakteristik Bab 3 dengan praktik manajemen operasi harian di Bab 14B–E.</p>
+  <h4>Kesalahan umum</h4><p>Memilih satu titik desain rata-rata tahunan tanpa memverifikasi performa dan kavitasi unit pada elevasi waduk terendah saat puncak musim kemarau.</p>
   </details>
   <details>
-  <summary><h3>B. Perbandingan penurunan efisiensi beban parsial: Pelton, Francis, dan Kaplan</h3></summary>
-  <p><strong>Catatan:</strong> Mengontraskan kepekaan efisiensi masing-masing jenis turbin saat debit turun dari 100% menuju 30%.</p>
+  <summary><h3>B. Adaptasi operasi PLTA terhadap profil beban harian dan beban puncak</h3></summary>
+  <p><strong>Catatan:</strong> Menilai implikasi siklus naik-turun beban (*load cycling*, *peaking*, dan *start–stop*) terhadap umur fatik dan efisiensi stasiun.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih jenis turbin berdasarkan profil fluktuasi beban harian dan musiman.</p>
-  <h4>Poin bahasan</h4><p>Kurva datar Pelton (pengaturan nosel bertahap) dan Kaplan *double-regulated*; penurunan tajam efisiensi turbin Francis tunggal dan Propeller (*fixed-blade*) di bawah 60% beban.</p>
-  <h4>Definisi &amp; notasi</h4><p>Beban relatif $Q/Q_d$ ($\%$); efisiensi puncak $\eta_{\text{BEP}}$; efisiensi beban 40% $\eta_{40}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) plot kurva $\eta$ terhadap $Q/Q_d$ pada head desain; (2) timbang dengan distribusi durasi beban tahunan dari FDC Bab 1; (3) pilih turbin dengan energi rata-rata tertimbang tertinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada beban 40%, turbin Pelton multi-nosel dan Kaplan umumnya mempertahankan efisiensi mendekati $85$–$90\%$, sedangkan turbin Francis berdesain tunggal dapat merosot ke kisaran $70$–$78\%$. Latihan: hitung selisih energi bangkitan dalam 2.000 jam beban parsial pada unit $10\ \text{MW}$. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
-  <h4>Batas Cakupan</h4><p>Nilai efisiensi tepat bergantung pada desain spesifik pabrikan dan kecepatan spesifik $n_q$.</p>
-  <h4>Keterkaitan</h4><p>Menjadi bukti kuantitatif pendukung matriks pemilihan di Bab 4 dan Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Hanya membandingkan efisiensi puncak di BEP tanpa mempertimbangkan seberapa lama turbin benar-benar beroperasi di titik puncak tersebut.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan strategi operasi PLTA *base-load*, *load-following*, dan *peaking*, serta menghitung dampak frekuensi *start–stop* terhadap keausan mekanis.</p>
+  <h4>Poin bahasan</h4><p>Profil kebutuhan listrik harian (beban dasar malam vs puncak sore); biaya tersembunyi akibat *start–stop* (beban kejut termal/mekanis generator, siklus kelelahan *runner*, keausan *guide vane bushing*); penyesuaian kecepatan *ramping*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jumlah *start–stop* tahunan $N_{\text{ss}}$; waktu *ramp-up* dari sinkronisasi ke beban penuh $t_{\text{ramp}}$ ($\text{menit}$); faktor kapasitas $CF$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penjadwalan: (1) kelompokkan unit yang berperan sebagai *base-load* (dioperasikan dekat BEP) dan unit *peaking* (siaga cepat); (2) batasi jumlah *start–stop* harian sesuai rekomendasi OEM guna mempertahankan umur lelah rotor dan *runner*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah PLTA 3 unit yang memindahkan seluruh fluktuasi beban harian ke Unit 3 (sementara Unit 1–2 tetap konstan di $90\%$ beban) menekan keausan *servomotor* dan siklus fatik pada dua unit utama. Latihan: bandingkan efisiensi energi total harian bila ketiga unit membagi beban secara merata pada beban rendah $55\%$. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan bentuk kurva efisiensi beban parsial Pelton, Francis, dan Kaplan pada beban ~40% telah disajikan pada Bab 3B.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar aturan *skip zone* beban di Bab 14C dan *dispatch* multi-unit di Bab 14E.</p>
+  <h4>Kesalahan umum</h4><p>Mengoperasikan semua unit naik-turun secara serentak mengikuti fluktuasi jaringan sehingga melipatgandakan jam kerja siklus mekanis *guide vane* dan *governor*.</p>
   </details>
   <details>
-  <summary><h3>C. Zona operasi kasar (rough zone) dan batasan operasi stabil</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan rentang debit terlarang pada turbin Francis akibat pusaran aliran dan fluktuasi tekanan tinggi.</p>
+  <summary><h3>C. Aturan skip-zone beban, laju transisi, dan logika alarm SCADA</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan zona operasi kasar (*rough zone*) yang telah dipetakan secara hidraulik di Bab 3D menjadi aturan otomasi kendali di ruang operator PLTA.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memetakan batas zona stabil, zona transisi, dan *rough zone* pada instruksi operasi PLTA.</p>
-  <h4>Poin bahasan</h4><p>Penyebab *rough zone* (beban 45–65% pada banyak unit Francis); lonjakan getaran bantalan dan suara gemuruh; strategi *jumping through rough zone* saat menaikkan/menurunkan beban.</p>
-  <h4>Definisi &amp; notasi</h4><p>Amplitudo pulsasi tekanan $\Delta p/(\rho g H)$; batas getaran poros ($\mu\text{m}$ pk-pk); waktu transisi melintasi zona terlarang.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemetaan: (1) lakukan uji *load sweep* dari beban minimum hingga 100% saat komisioning; (2) catat getaran bantalan dan fluktuasi tekanan draft tube; (3) tetapkan batas larangan operasi menetap (*continuous hold*) di SCADA.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah turbin Francis $30\ \text{MW}$ mungkin dilarang beroperasi menetap pada rentang $13$–$18\ \text{MW}$ karena pulsasi tekanan melebihi $6\%$ head bersih. Operator wajib melompati rentang ini secara cepat menuju $\ge 19\ \text{MW}$ atau turun ke mode kompensator sinkron. Latihan: rancang diagram aturan operasi beban untuk 2 unit paralel. (Sumber: [S-4] IEC 60041:1991).</p>
-  <h4>Batas Cakupan</h4><p>Detail mekanika getaran rotor dan spektrum FFT mendalam dirujuk ke Buku 81.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan fenomena *vortex rope* Bab 11 dengan praktik kendali otomatis PLTA.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan unit bekerja berjam-jam di dalam *rough zone* demi mengikuti permintaan daya kecil, yang mempercepat retak lelah sudu runner.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merancang logika *skip zone* (batas daya terlarang, waktu tunda transisi, dan alarm getaran) pada sistem SCADA/DCS pembangkit.</p>
+  <h4>Poin bahasan</h4><p>Pengaturan *deadband* daya agar operator tidak menahan unit di zona transisi; batas waktu maksimal melewati zona terlarang (*transit timer*); integrasi sensor getaran poros dan tekanan *draft tube* ke logika pengamanan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas bawah/atas *skip zone* ($P_{rz,\min}, P_{rz,\max}$); waktu transisi maksimum $t_{\text{trans}}$ ($\text{detik}$); ambang getaran *alarm/trip* ($\text{mm/s RMS}$ atau $\mu\text{m pk-pk}$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur implementasi SCADA: (1) kunci rentang $[P_{rz,\min}, P_{rz,\max}]$ sebagai zona non-tahan; (2) bila *setpoint* jatuh di dalamnya, geser otomatis ke batas bawah atau batas atas terdekat; (3) aktifkan *timer* alarm jika unit berada di dalam zona tersebut lebih dari $60$ detik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada unit Francis $50\ \text{MW}$ dengan *rough zone* $22$–$31\ \text{MW}$, *setpoint* AGC $26\ \text{MW}$ diarahkan otomatis turun ke $21\ \text{MW}$ (atau naik ke $32\ \text{MW}$ sesuai ketersediaan air) sehingga getaran bantalan turun di bawah batas peringatan. Latihan: sebutkan mengapa *bypass* darurat untuk melewati zona ini tetap perlu diizinkan saat pemulihan jaringan (*black start*). (Sumber: [S-4] IEC 60041:1991; [S-1] Dixon &amp; Hall, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Mekanisme hidrodinamika pusaran tali *draft tube* dan definisi fisik *rough zone* telah dijelaskan di Bab 3D.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan pemantauan kondisi Bab 17A dengan keputusan pembagian beban multi-unit Bab 14E.</p>
+  <h4>Kesalahan umum</h4><p>Mengizinkan kontrol AGC otomatis menahan beban turbin di tengah *rough zone* berjam-jam demi memenuhi angka *setpoint* jaringan hingga memicu retak lelah pada lasan sudu *runner*.</p>
   </details>
   <details>
   <summary><h3>D. Pengaruh variasi head waduk terhadap titik kerja</h3></summary>
@@ -1050,17 +1050,17 @@ eq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); freku
   <h4>Kesalahan umum</h4><p>Merancang PLTA hanya untuk satu angka head rata-rata ketika waduk musiman memiliki rasio $H_{\max}/H_{\min} > 1{,}4$.</p>
   </details>
   <details>
-  <summary><h3>E. Strategi dispatch multi-unit dan mode kompensator sinkron</h3></summary>
-  <p><strong>Catatan:</strong> Mengoptimalkan pembagian beban antar-beberapa turbin paralel untuk memaksimalkan efisiensi stasiun.</p>
+  <summary><h3>E. Strategi dispatch multi-unit dan alokasi spinning reserve</h3></summary>
+  <p><strong>Catatan:</strong> Mengoptimalkan pembagian debit antar-beberapa unit paralel untuk memaksimalkan keluaran kWh sekaligus memenuhi komitmen cadangan putar jaringan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun strategi operasi paralel dua atau lebih unit turbin guna menghindari beban parsial buruk.</p>
-  <h4>Poin bahasan</h4><p>Pembagian beban sama vs berurutan (*equal loading* vs *sequential dispatch*); konsep *spinning reserve*; mode kompensator sinkron (*synchronous condenser*) dengan pengosongan air melalui udara tekan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Efisiensi stasiun total $\eta_{\text{stasiun}} = \frac{\sum P_i}{\sum \rho g Q_i H}$; batas minimum unit $P_{\min}$; konsumsi daya pemompaan udara tekan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur *dispatch*: (1) tentukan daya total permintaan $P_{\text{req}}$; (2) bandingkan total debit $\sum Q$ untuk konfigurasi 1 unit penuh vs 2 unit setengah beban; (3) jalankan kombinasi dengan debit total terkecil yang masih di luar *rough zone*.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk melayani beban $20\ \text{MW}$ pada dua unit Francis $20\ \text{MW}$, menjalankan satu unit pada $100\%$ beban ($\eta \approx 91\%$) menghemat air secara drastis dibanding menjalankan dua unit masing-masing pada $50\%$ beban ($\eta \approx 78\%$). Latihan: hitung penghematan debit dalam $\text{m}^3/\text{s}$ pada $H = 100\ \text{m}$. (Sumber: [S-5] IEC 62006:2010).</p>
-  <h4>Batas Cakupan</h4><p>Optimasi unit commitment jaringan listrik skala nasional berada di luar cakupan Teknik Mesin.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan keputusan jumlah unit di Bab 1 dan Bab 18 dengan realitas operasional PLTA.</p>
-  <h4>Kesalahan umum</h4><p>Membagi beban sama rata ke seluruh unit demi alasan praktis tanpa menyadari efisiensi stasiun turun tajam.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung perbedaan produksi energi antara *equal loading* dan *sequential loading* pada stasiun multi-unit serta merujuk mekanisme kondensor sinkron dari Bab 8E.</p>
+  <h4>Poin bahasan</h4><p>Optimasi berbasis kurva konsumsi debit spesifik (*incremental water rate*); prioritas unit efisien tinggi; penempatan unit cadangan berputar (*spinning reserve*) dan pemanfaatan mode *synchronous condenser* (lihat mekanisme *blow-down* Bab 8E) pada jam beban rendah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Debit spesifik $q_s = Q/P$ ($\text{m}^3/\text{s per MW}$); efisiensi total stasiun $\eta_{\text{st}} = \frac{\sum P_i}{\rho g H \sum Q_i}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur *dispatch*: (1) urutkan unit berdasarkan efisiensi puncak; (2) bebani unit aktif sedekat mungkin ke BEP sebelum menyalakan unit berikutnya (*sequential loading*); (3) untuk menjaga cadangan putar tanpa membuang air berlebih, operasikan satu unit dalam mode kondensor sinkron mengacu Bab 8E.</p>
+  <h4>Contoh &amp; latihan</h4><p>Stasiun 3 unit × $40\ \text{MW}$ melayani beban total $50\ \text{MW}$: *equal loading* ($16{,}7\ \text{MW}$/unit, $42\%$ beban) memberi $\eta_{\text{st}} \approx 79\%$, sedangkan *sequential loading* ($1 \times 38\ \text{MW}$ + unit 2 mati/siaga + opsi split) menaikkan $\eta_{\text{st}}$ ke $\approx 88\%$. Latihan: hitung penghematan debit air (dalam $\text{m}^3/\text{s}$) bila $H = 100\ \text{m}$. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Mekanisme injeksi udara tekan (*blow-down*) dan pendinginan *wear ring* untuk operasi kondensor sinkron telah dibahas di Bab 8E.</p>
+  <h4>Keterkaitan</h4><p>Penutup operasional Bab 14 yang menjembatani sistem *governor* Bab 15 dan evaluasi kinerja lapangan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Membagi beban secara merata pada seluruh unit saat debit sungai sedang tipis sehingga seluruh unit terjebak di efisiensi rendah dan zona getaran.</p>
   </details>
 </details>
 
@@ -1190,17 +1190,17 @@ eq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); freku
   <h4>Kesalahan umum</h4><p>Memasang pengukur aliran tepat di belakang belokan atau katup kupu-kupu tanpa jarak penstabilan aliran lurus.</p>
   </details>
   <details>
-  <summary><h3>E. Pengukuran head bersih, daya listrik, dan efisiensi indeks</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan instrumen pengukuran head bersih dan konsep *index test* untuk optimasi *cam curve* turbin Kaplan.</p>
+  <summary><h3>E. Pengukuran head bersih dan daya listrik lapangan (IEC 60041)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan instrumentasi presisi untuk mengukur tekanan *spiral case*, elevasi *tailrace*, dan keluaran daya listrik saat uji penerimaan lapangan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan pengujian efisiensi absolut dan uji indeks relatif di lapangan.</p>
-  <h4>Poin bahasan</h4><p>Penempatan tap piezometer tekanan pada dinding *spiral case* dan *tailrace*; koreksi tinggi tekan kecepatan $v^2/(2g)$; metode *Winter–Kennedy* untuk debit relatif; *index test* untuk kalibrasi sudut bilah Kaplan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Energi spesifik aktual $E = \frac{p_1 - p_2}{\rho} + \frac{v_1^2 - v_2^2}{2} + g(z_1 - z_2)$; indeks debit $Q = K \sqrt{\Delta p_{\text{WK}}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur *index test*: (1) pasang tap *Winter–Kennedy* di rumah keong; (2) pada Kaplan, kunci sudut bilah lalu sapu bukaan *guide vane*; (3) ulangi untuk beberapa sudut bilah; (4) bentuk kurva sampul (*envelope*) untuk memprogram *cam curve* optimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Melalui *index test* lapangan, banyak PLTA Kaplan menemukan *cam curve* bawaan pabrik meleset beberapa derajat dan berhasil menaikkan efisiensi rata-rata $0{,}5$–$1{,}5\%$ tanpa modifikasi perangkat keras apa pun. Latihan: sebutkan mengapa uji indeks tidak dapat menggantikan uji debit absolut untuk penalti garansi. (Sumber: [S-4] IEC 60041:1991).</p>
-  <h4>Batas Cakupan</h4><p>Kelas akurasi transformator arus (CT) dan tegangan (PT) mengacu pada standar teknik elektro.</p>
-  <h4>Keterkaitan</h4><p>Terhubung langsung ke pengoperasian *double-regulated* Kaplan (Bab 9) dan pemantauan degradasi (Bab 17).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan tinggi kecepatan antara pipa masuk dan *tailrace* saat menghitung head bersih aktual.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan posisi titik ukur tekanan dan prosedur koreksi daya listrik generator menurut IEC 60041 untuk memperoleh efisiensi turbin bersih.</p>
+  <h4>Poin bahasan</h4><p>Pemasangan empat tap piezometer keliling pada penampang masuk *spiral case* (*pressure manifold*); pengukuran elevasi muka air *tailrace* bebas riak; koreksi efisiensi generator (rugi tembaga, rugi inti, eksitasi) untuk mengisolasi daya poros turbin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Head bersih IEC 60041 $H_n = \frac{p_1 - p_2}{\rho g} + \frac{v_1^2 - v_2^2}{2g} + (z_1 - z_2)$; daya poros $P_t = P_e / \eta_g$; akurasi kelas daya ($0{,}1$–$0{,}2$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengukuran: (1) lakukan *flushing* seluruh pipa *impulse* transduser agar bebas gelembung udara; (2) catat rata-rata 3–5 menit pembacaan tekanan, elevasi, suhu air, dan *wattmeter* kelas presisi secara serentak; (3) hitung efisiensi turbin $\eta_t = \frac{P_e/\eta_g}{\rho g Q H_n}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika *wattmeter* presisi mencatat $P_e = 44{,}1\ \text{MW}$ dan efisiensi generator tersertifikasi pada titik uji $\eta_g = 0{,}980$, maka daya poros turbin adalah $P_t = 45{,}0\ \text{MW}$. Pada $H_n = 100\ \text{m}$, $Q = 49{,}8\ \text{m}^3/\text{s}$, $\rho = 998\ \text{kg/m}^3$, diperoleh $\eta_t = 92{,}3\%$. Latihan: sebutkan dampak adanya kantong udara pada selang piezometer sisi masuk. (Sumber: [S-4] IEC 60041:1991).</p>
+  <h4>Batas Cakupan</h4><p>Prosedur uji indeks relatif *Winter–Kennedy* untuk kalibrasi *cam curve* turbin Kaplan telah dijelaskan terperinci pada Bab 10D.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan metode pengukuran debit (Bab 16C–D) dan analisis ketidakpastian RSS (Bab 16F).</p>
+  <h4>Kesalahan umum</h4><p>Mengukur tekanan hanya dari satu tap lokal di sisi luar belokan *spiral case* sehingga pembacaan terdistorsi efek sentrifugal aliran.</p>
   </details>
   <details>
   <summary><h3>F. Analisis ketidakpastian dan interpretasi batas garansi</h3></summary>
@@ -1304,30 +1304,30 @@ eq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); freku
   <h4>Kesalahan umum</h4><p>Menggunakan satu nosel besar sehingga rasio $D/d_j$ menjadi terlalu kecil dan efisiensi jatuh akibat ruang mangkuk sempit.</p>
   </details>
   <details>
-  <summary><h3>B. Kasus 2: Head sedang (120 m) — seleksi Francis dan submergensi</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan pemilihan turbin Francis untuk PLTA head menengah lengkap dengan pemeriksaan bilangan Thoma dan elevasi runner.</p>
+  <summary><h3>B. Kasus 2: Head sedang di dataran tinggi (145 m, 1500 m dpl) — Francis</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan pemilihan turbin Francis pada lokasi pegunungan di mana penurunan tekanan atmosfer memperketat syarat submergensi kavitasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi kecepatan spesifik, daya keluaran, dan kebutuhan penggalian *submergence* $H_s$ pada turbin Francis.</p>
-  <h4>Poin bahasan</h4><p>Data masukan ($H = 120\ \text{m}, Q = 25\ \text{m}^3/\text{s}$); pemilihan kecepatan sinkron 50 Hz; perhitungan $n_q$, $n_s$, dan $\Omega_s$; evaluasi $H_{s,\max}$ pada elevasi permukaan laut vs dataran tinggi.</p>
-  <h4>Definisi &amp; notasi</h4><p>$H = 120\ \text{m}$; $Q = 25\ \text{m}^3/\text{s}$; $n = 375\ \text{rpm}$; $\eta_t = 0{,}90$; $\sigma_c = 0{,}085$; $H_{\text{atm}} = 10{,}35\ \text{m}$; $H_v = 0{,}24\ \text{m}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyelesaian: (1) hitung daya poros $P$; (2) hitung $n_q$, $n_s$, dan $\Omega_s$; (3) konfirmasi wilayah Francis; (4) hitung $H_{s,\max} = H_{\text{atm}} - H_v - \sigma_c H$; (5) bandingkan opsi 1 vs 2 unit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hasil perhitungan: $P = 26{,}44\ \text{MW}$, $n_q = 51{,}7$, $n_s = 153{,}5$, $\Omega_s = 0{,}977$ (zona Francis ideal), dan $H_{s,\max} = -0{,}09\ \text{m}$ (runner perlu diletakkan sedikit di bawah muka air *tailrace* minimum). Latihan: hitung ulang $H_{s,\max}$ bila elevasi lokasi berada di pegunungan ($H_{\text{atm}} = 8{,}62\ \text{m}$). (Sumber: [S-2] Çengel &amp; Cimbala, 2018).</p>
-  <h4>Batas Cakupan</h4><p>Biaya struktur penggalian beton tidak dihitung dalam nilai rupiah/dolar spesifik lokasi.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teori Francis Bab 7–8, kavitasi Bab 12, dan optimasi *submergence* Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan tanda negatif pada $H_{s,\max}$ sehingga salah menempatkan runner di atas muka air *tailrace*.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi kecepatan spesifik, daya keluaran, dan koreksi tekanan atmosfer untuk kebutuhan penggalian *submergence* $H_s$ pada turbin Francis.</p>
+  <h4>Poin bahasan</h4><p>Data masukan ($H = 145\ \text{m}$, $Q = 18\ \text{m}^3/\text{s}$, elevasi situs $1500\ \text{m}$ dpl); perhitungan $p_{\text{atm}}$ terkoreksi elevasi; pemilihan putaran sinkron dan pemeriksaan batas $H_{s,\max}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan atmosfer pada elevasi $1500\ \text{m}$ dpl $p_{\text{atm}} \approx 84{,}5\ \text{kPa}$ abs; tekanan uap air $15^\circ\text{C}$ $p_v = 1{,}71\ \text{kPa}$ abs; bilangan Thoma kritis $\sigma_c = 0{,}078$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung daya estimasi $P = \eta_t \rho g Q H$; (2) pilih $n_{\text{sink}}$ yang memberi $n_s$ optimal Francis; (3) terapkan rumus $H_{s,\max} = \frac{p_{\text{atm}} - p_v}{\rho g} - \sigma_c H$ (bandingkan dengan contoh permukaan laut Bab 12B).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $\eta_t = 0{,}92$ dan $\rho = 999\ \text{kg/m}^3$, diperoleh $P = 0{,}92 \times 999 \times 9{,}81 \times 18 \times 145 = 23{,}53\ \text{MW}$. Di ketinggian $1500\ \text{m}$ dpl, head atmosfer efektif $\frac{84{,}5 - 1{,}71}{9{,}80} = 8{,}45\ \text{m}$, sehingga $H_{s,\max} = 8{,}45 - 0{,}078 \times 145 = -2{,}86\ \text{m}$ (runner wajib ditanam minimal $2{,}86\ \text{m}$ di bawah *tailwater*). Latihan: bandingkan penggalian ekstra terhadap situs di permukaan laut ($p_{\text{atm}} = 101{,}3\ \text{kPa}$). (Sumber: [S-1] Dixon &amp; Hall, 2013; [S-6] IEC 60609-1:2004).</p>
+  <h4>Batas Cakupan</h4><p>Merupakan kasus baru di dataran tinggi yang memperluas prinsip submergensi Bab 12B tanpa menyalin angka contohnya.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2D, 7, 8, 12B, dan 13D ke dalam skenario perencanaan PLTA pegunungan.</p>
+  <h4>Kesalahan umum</h4><p>Tetap memakai $p_{\text{atm}} = 101{,}3\ \text{kPa}$ pada proyek pegunungan $1500\ \text{m}$ dpl sehingga kedalaman galian *draft tube* meleset terlalu dangkal sekitar $1{,}7\ \text{m}$.</p>
   </details>
   <details>
-  <summary><h3>C. Kasus 3: Head rendah (18 m) — seleksi Kaplan dan draft tube</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis kasus PLTA aliran sungai (*run-of-river*) berhead rendah dan berdebit besar menggunakan turbin Kaplan.</p>
+  <summary><h3>C. Kasus 3: Head rendah aliran sungai multi-unit (14 m) — Kaplan</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis PLTA *run-of-river* berhead rendah dan berdebit besar dengan skenario pembagian menjadi dua unit turbin Kaplan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung parameter Kaplan, memeriksa *submergence* wajib, dan menilai pentingnya efisiensi draft tube.</p>
-  <h4>Poin bahasan</h4><p>Data masukan ($H = 18\ \text{m}, Q = 90\ \text{m}^3/\text{s}$); perbandingan Kaplan vs Propeller tetap; perhitungan $n_q$, $n_s$, $\Omega_s$; perhitungan $H_{s,\max}$ dengan $\sigma_c = 0{,}48$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$H = 18\ \text{m}$; $Q = 90\ \text{m}^3/\text{s}$; $n = 150\ \text{rpm}$; $\eta_t = 0{,}91$; $\sigma_c = 0{,}48$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyelesaian: (1) hitung daya poros $P$; (2) hitung $n_q$, $n_s$, $\Omega_s$; (3) evaluasi $H_{s,\max}$; (4) bandingkan proporsi pemulihan energi draft tube terhadap head bersih $18\ \text{m}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hasil perhitungan: $P = 14{,}44\ \text{MW}$, $n_q = 162{,}8$, $n_s = 486{,}1$, dan $\Omega_s = 3{,}076$ (zona Kaplan). Dengan $\sigma_c = 0{,}48$, diperoleh $H_{s,\max} = 10{,}35 - 0{,}24 - 0{,}48 \times 18 = 1{,}47\ \text{m}$. Latihan: evaluasi dua unit masing-masing $45\ \text{m}^3/\text{s}$ dan bandingkan perubahan $n$ yang memungkinkan. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
-  <h4>Batas Cakupan</h4><p>Analisis banjir dan pintu pelimpah bendung gerak (*weir*) diserahkan kepada Teknik Sipil.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan teori Kaplan Bab 9–10, draft tube Bab 11, dan FDC aliran sungai Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Memilih turbin Propeller sudu tetap untuk sungai yang debit kemaraunya turun hingga $30\%$ dari debit desain.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung parameter Kaplan per unit, memeriksa *submergence* wajib dengan margin aman, dan mengevaluasi peran *draft tube*.</p>
+  <h4>Poin bahasan</h4><p>Data masukan ($H = 14\ \text{m}$, $Q_{\text{tot}} = 160\ \text{m}^3/\text{s}$ dibagi $2 \times 80\ \text{m}^3/\text{s}$, suhu air $28^\circ\text{C}$); seleksi *double-regulated* Kaplan; perhitungan daya dan *submergence*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Head atmosfer permukaan laut $H_{\text{atm}} - H_v = 9{,}95\ \text{m}$ (air $28^\circ\text{C}$, $p_v = 3{,}78\ \text{kPa}$ abs); koefisien kavitasi kritis $\sigma_c = 0{,}56$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung daya per unit dan total stasiun; (2) tentukan $H_{s,\max} = 9{,}95 - \sigma_c H$; (3) evaluasi tambahan kedalaman galian untuk margin aman $1{,}0\ \text{m}$ dan bandingkan kontribusi pemulihan *draft tube* (rujuk Bab 11).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk satu unit ($Q = 80\ \text{m}^3/\text{s}$, $H = 14\ \text{m}$, $\eta_t = 0{,}90$, $\rho = 996\ \text{kg/m}^3$), daya poros $P = 9{,}83\ \text{MW}$ (total 2 unit $19{,}67\ \text{MW}$). Submergensi maksimum $H_{s,\max} = 9{,}95 - 0{,}56 \times 14 = 2{,}11\ \text{m}$ di atas *tailwater* (atau desain aman di $\le 1{,}11\ \text{m}$ dengan margin $1{,}0\ \text{m}$). Latihan: hitung penurunan daya bila efisiensi pemulihan *draft tube* merosot $25\%$ akibat sedimentasi saluran keluar. (Sumber: [S-1] Dixon &amp; Hall, 2013; [S-3] IEC 60193:2019).</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan skenario debit sungai dan suhu air tropis baru yang berbeda dari contoh tunggal Bab 9E.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 9, 10, 11, 12, dan 14E dalam satu kajian kelayakan PLTA dataran rendah.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan suhu air tropis ($28$–$32^\circ\text{C}$) saat menghitung $H_v$ sehingga melebih-lebihkan margin anti-kavitasi turbin Kaplan.</p>
   </details>
   <details>
   <summary><h3>D. Kasus 4: Zona abu-abu (tumpang tindih Pelton–Francis & Francis–Kaplan)</h3></summary>
@@ -1435,6 +1435,6 @@ eq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); freku
   <li><strong>[S-3]</strong> IEC. (2019). <em>IEC 60193:2019 — Hydraulic turbines, storage pumps and pump-turbines — Model acceptance tests</em> (edisi ke-3.0). International Electrotechnical Commission. <a href="https://webstore.iec.ch/en/publication/60951">IEC Webstore</a></li>
   <li><strong>[S-4]</strong> IEC. (1991). <em>IEC 60041:1991 — Field acceptance tests to determine the hydraulic performance of hydraulic turbines, storage pumps and pump-turbines</em> (edisi ke-3.0). International Electrotechnical Commission. <a href="https://webstore.iec.ch/en/publication/154">IEC Webstore</a></li>
   <li><strong>[S-5]</strong> IEC. (2010). <em>IEC 62006:2010 — Hydraulic machines — Acceptance tests of small hydroelectric installations</em> (edisi ke-1.0). International Electrotechnical Commission. <a href="https://webstore.iec.ch/en/publication/6286">IEC Webstore</a></li>
-  <li><strong>[S-6]</strong> IEC. (2004). <em>IEC 60609-1:2004 — Hydraulic turbines, storage pumps and pump-turbines — Cavitation pitting evaluation — Part 1</em>. International Electrotechnical Commission. <a href="https://cdn.standards.iteh.ai/samples/8718/b2fa81517d2b4a6586f848c34edaccb0/IEC-60609-1-2004.pdf">iTeh Preview</a></li>
+  <li><strong>[S-6]</strong> IEC. (2004). <em>IEC 60609-1:2004 — Hydraulic turbines, storage pumps and pump-turbines — Cavitation pitting evaluation — Part 1</em>. International Electrotechnical Commission. <a href="https://webstore.iec.ch/en/publication/2718">iTeh Preview</a></li>
 </ol>
 </details>
