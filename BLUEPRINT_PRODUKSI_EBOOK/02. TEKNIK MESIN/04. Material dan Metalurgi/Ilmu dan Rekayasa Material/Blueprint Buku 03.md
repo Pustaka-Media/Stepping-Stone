@@ -603,7 +603,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Waspadai korosi antar-butir jika pengotor atau endapan rapuh mengumpul di batas butir.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada suhu tinggi, batas butir justru meluncur lebih cepat (grain boundary sliding) memicu rangkak sehingga turbin modern sengaja dibuat tanpa batas butir (kristal tunggal)! Jelaskan paradoks batas butir di suhu ruang vs suhu tinggi.</p>
   <h4>Batas Cakupan</h4><p>Pengukuran ukuran butir ASTM E112 diulas di Bab 10C.</p>
-  <h4>Keterkaitan</h4><p>Dasar kekuatan Hall-Petch Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Dasar kekuatan Hall-Petch Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menganggap batas butir selalu menguntungkan di semua suhu operasi.</p>
   </details>
   <details>
@@ -673,7 +673,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pastikan satuan d (mm atau m) konsisten dengan satuan konstanta k_y tabel!</p>
   <h4>Contoh &amp; latihan</h4><p>Bila baja punya sigma_0=70 MPa dan k_y=0,74 MPa·m^(1/2), mengecilkan d dari 100 µm (1e-4 m) ke 25 µm (2,5e-5 m) menaikkan sigma_y dari 144 MPa menjadi 218 MPa (+51%)! Hitung untuk d=4 µm.</p>
   <h4>Batas Cakupan</h4><p>Hanya valid untuk ukuran butir mikro-meter normal (~1 µm hingga 1 mm).</p>
-  <h4>Keterkaitan</h4><p>Puncak kuantitatif Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Puncak kuantitatif Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan d dalam mikrometer ke konstanta k_y yang bersatuan MPa·m^(1/2).</p>
   </details>
   <details>
@@ -883,7 +883,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Amati kenaikan kekuatan yang proporsional dengan akar kerapatan dislokasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat pengerolan dingin menaikkan rho_d sebesar 100× lipat (dari 10^12 ke 10^14 m^-2), komponen penguatan dislokasi naik 10× lipat! Hitung rasio jika rho_d naik 10.000×.</p>
   <h4>Batas Cakupan</h4><p>Juga disertai terbentuknya jog penghalang (Bab 5D).</p>
-  <h4>Keterkaitan</h4><p>Puncak kuantitatif Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Puncak kuantitatif Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menganggap hubungan tegangan dan kerapatan dislokasi bersifat linier.</p>
   </details>
   <details>
