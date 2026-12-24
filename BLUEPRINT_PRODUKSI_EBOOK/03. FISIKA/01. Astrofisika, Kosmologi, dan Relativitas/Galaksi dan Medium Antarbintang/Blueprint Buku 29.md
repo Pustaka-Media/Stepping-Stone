@@ -50,7 +50,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Substitusikan massa ejekta dan kecepatan tipikal masing-masing objek ke rumus energi kinetik, lalu bandingkan rasio $E_{k,\text{SNR}}/E_{k,\text{PN}}$ serta skala waktu ekspansi $t_\text{exp} \sim R/v_\text{exp}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk SNR ($M_\text{ej} = 5\,M_\odot \approx 9{,}94\times 10^{30}\text{ kg}$, $v_\text{ej} = 4.500\text{ km/s}$), $E_k \approx 1{,}0\times 10^{44}\text{ J}$. Untuk PN ($M_\text{ej} = 0{,}3\,M_\odot$, $v_\text{ej} = 20\text{ km/s}$), $E_k \approx 1{,}2\times 10^{38}\text{ J}$ (selisih ~6 orde magnitudo). Sumber: Draine (2011), Physics of the Interstellar and Intergalactic Medium.</p>
+  <p>Untuk SNR ($M_\text{ej} = 5\,M_\odot \approx 9{,}94\times 10^{30}\text{ kg}$, $v_\text{ej} = 4.500\text{ km/s}$), $E_k \approx 1{,}0\times 10^{44}\text{ J}$. Untuk PN ($M_\text{ej} = 0{,}3\,M_\odot$, $v_\text{ej} = 20\text{ km/s}$), $E_k \approx 1{,}2\times 10^{38}\text{ J}$ (selisih ~6 orde magnitudo). Latihan: hitung energi kinetik ejekta PN bila kecepatan ekspansi meningkat menjadi $35\text{ km/s}$ untuk massa ejekta yang sama (jawaban: $\approx 3{,}7\times 10^{38}\text{ J}$). Sumber: Draine (2011), Physics of the Interstellar and Intergalactic Medium.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membandingkan parameter fisis global; perbandingan spektral BPT dan distribusi piringan galaksi dikaji rinci di Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -74,7 +74,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Petakan setiap pertanyaan fisis ke ranah waktu, suhu, dan kerapatan yang sesuai; arahkan proses sebelum pelepasan ejekta ke buku evolusi bintang/objek kompak dan proses pascapencampuran besar ke evolusi galaksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pertanyaan 'bagaimana gelombang kejut balik memanaskan ejekta oksigen Cas A?' termasuk Buku 29, sedangkan 'bagaimana osilasi neutrino memicu kembali kejut supernova?' berada di luar cakupan. Latihan: klasifikasikan lima topik (SASI, NEI X-ray, BBN deuterium, ISW bipolar, awan molekul raksasa) ke buku yang tepat. Sumber: Vink (2012), A&ARv 20:49.</p>
+  <p>Pertanyaan 'bagaimana gelombang kejut balik memanaskan ejekta oksigen Cas A?' termasuk Buku 29, sedangkan 'bagaimana osilasi neutrino memicu kembali kejut supernova?' berada di luar cakupan. Latihan: klasifikasikan lima topik (SASI, NEI X-ray, BBN deuterium, ISW bipolar, awan molekul raksasa) ke buku yang tepat (jawaban: SASI ke rumpun Lubang Hitam dan Bintang Neutron; NEI X-ray ke Buku 29; BBN deuterium ke Buku 37; ISW bipolar ke Buku 29; awan molekul raksasa ke Buku 28). Sumber: Vink (2012), A&ARv 20:49.</p>
   <h4>Batas Cakupan</h4>
   <p>Menjaga konsistensi batas cakupan repositori tanpa mengambil alih teori astrofisika nuklir dasar atau mekanisme inti kompak.</p>
   <h4>Keterkaitan</h4>
@@ -247,7 +247,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Konversi $n_0$ ke $\rho_0$ dalam $\text{kg/m}^3$ (dengan $\mu_H \approx 1{,}4$ untuk ISM netral ber-He), lalu substitusi $M_\text{ej}$ dan $E_0$ untuk mendapatkan $R_\text{ch}$ dan $t_\text{ch}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan $M_\text{ej} = 3\,M_\odot = 5{,}97\times 10^{30}\text{ kg}$, $E_0 = 10^{44}\text{ J}$, dan $n_0 = 1\text{ cm}^{-3}$ ($\rho_0 \approx 2{,}34\times 10^{-21}\text{ kg/m}^3$), diperoleh $R_\text{ch} \approx 1{,}37\times 10^{17}\text{ m} \approx 4{,}4\text{ pc}$ dan $t_\text{ch} \approx 2{,}34\times 10^{10}\text{ s} \approx 740\text{ tahun}$. Latihan: hitung $t_\text{ch}$ untuk $n_0 = 0{,}1\text{ cm}^{-3}$ (jawaban: $\approx 1.594\text{ tahun}$). Sumber: Truelove & McKee (1999), ApJS 120:299.</p>
+  <p>Dengan $M_\text{ej} = 3\,M_\odot = 5{,}97\times 10^{30}\text{ kg}$, $E_0 = 10^{44}\text{ J}$, dan $n_0 = 1\text{ cm}^{-3}$ ($\rho_0 \approx 2{,}34\times 10^{-21}\text{ kg/m}^3$), diperoleh $R_\text{ch} \approx 1{,}37\times 10^{17}\text{ m} \approx 4{,}4\text{ pc}$ dan $t_\text{ch} \approx 3{,}34\times 10^{10}\text{ s} \approx 1.057\text{ tahun}$. Latihan: hitung $t_\text{ch}$ untuk $n_0 = 0{,}1\text{ cm}^{-3}$ (jawaban: $\approx 2.278\text{ tahun}$). Sumber: Truelove & McKee (1999), ApJS 120:299.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk medium seragam tanpa kehilangan radiatif berarti sebelum mencapai $t_\text{ch}$.</p>
   <h4>Keterkaitan</h4>
@@ -901,7 +901,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan nilai $M_{\text{O},\text{ej}}/M_{\text{Fe},\text{ej}}$ untuk CCSN ($10\text{–}20$) terhadap SN Ia ($\lesssim 0{,}2$) untuk menentukan kontributor dominan suatu lingkungan galaksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu CCSN 20 $M_\odot$ dapat melepaskan $M_\text{O} \approx 1{,}5\,M_\odot$ dan $M_\text{Fe} \approx 0{,}07\,M_\odot$ (rasio O/Fe $\approx 21$), sedangkan satu SN Ia melepaskan $M_\text{O} \approx 0{,}1\,M_\odot$ dan $M_\text{Fe} \approx 0{,}6\,M_\odot$ (rasio O/Fe $\approx 0{,}17$). Latihan: berapa rasio jumlah CCSN terhadap SN Ia agar massa total O dan Fe yang dihasilkan bernilai sama? (jawaban: sekitar 1 CCSN per 2,4 SN Ia dalam skema sederhana ini; faktanya Bima Sakti punya ~3–5 CCSN per SN Ia sehingga O lebih melimpah). Sumber: Kobayashi, Karakas & Lugaro (2020), ApJ 900:179.</p>
+  <p>Satu CCSN 20 $M_\odot$ dapat melepaskan $M_\text{O} \approx 1{,}5\,M_\odot$ dan $M_\text{Fe} \approx 0{,}07\,M_\odot$ (rasio O/Fe $\approx 21$), sedangkan satu SN Ia melepaskan $M_\text{O} \approx 0{,}1\,M_\odot$ dan $M_\text{Fe} \approx 0{,}6\,M_\odot$ (rasio O/Fe $\approx 0{,}17$). Latihan: berapa rasio jumlah CCSN terhadap SN Ia agar massa total O dan Fe yang dihasilkan bernilai sama? (jawaban: sekitar 1 CCSN per 2,86 SN Ia dalam skema sederhana ini, dari $1{,}43\,N_\text{CCSN} = 0{,}50\,N_\text{Ia}$; faktanya Bima Sakti punya ~3–5 CCSN per SN Ia sehingga O lebih melimpah). Sumber: Kobayashi, Karakas & Lugaro (2020), ApJ 900:179.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas jaringan reaksi nuklir eksplosif detik-pertama di inti supernova.</p>
   <h4>Keterkaitan</h4>
@@ -2271,7 +2271,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Telusuri satu unsur kimia contoh (mis. oksigen atau karbon) mulai dari dilepaskan oleh bintang, fase fisik yang dilaluinya, metode deteksinya, hingga masuk ke generasi bintang berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu atom oksigen yang dilepaskan oleh ejekta CCSN pertama-tama dipanaskan kejut balik hingga memancarkan garis O VII/O VIII sinar-X, kemudian mendingin menjadi gas netral dan tergabung ke butir debu silikat, bercampur secara turbulen selama ~30 Myr ke awan molekul, dan akhirnya ikut meruntuhkan inti bintang baru. Latihan: buat peta konsep serupa untuk satu atom karbon dari bintang karbon AGB hingga membentuk molekul PAH di NGC 6720 dan awan molekul generasi berikutnya. Sumber: Kobayashi, Karakas & Lugaro (2020), ApJ 900:179.</p>
+  <p>Satu atom oksigen yang dilepaskan oleh ejekta CCSN pertama-tama dipanaskan kejut balik hingga memancarkan garis O VII/O VIII sinar-X, kemudian mendingin menjadi gas netral dan tergabung ke butir debu silikat, bercampur secara turbulen selama ~30 Myr ke awan molekul, dan akhirnya ikut meruntuhkan inti bintang baru. Latihan: buat peta konsep serupa untuk satu atom karbon dari bintang karbon AGB hingga membentuk molekul PAH di NGC 6720 dan awan molekul generasi berikutnya (jawaban: produksi C melalui *triple-alpha* di inti He dan *third dredge-up* ke selubung AGB dengan C/O > 1, ejeksi angin lambat dan kondensasi butir karbon amorf/PAH, pembentukan cangkang PN yang disinari bintang pusat panas sehingga memancarkan fitur PAH inframerah tengah seperti pada NGC 6720, percampuran ke ISM dingin/awan molekul melalui turbulensi galaksi, hingga penggabungan ke piringan protoplanet generasi bintang baru). Sumber: Kobayashi, Karakas & Lugaro (2020), ApJ 900:179.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulang uraian detail dari bab-bab sebelumnya, melainkan mensintesis alur besarnya.</p>
   <h4>Keterkaitan</h4>
