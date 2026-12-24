@@ -112,7 +112,7 @@
   <h4>Poin bahasan</h4><p>Korelasi Orgill–Hollands, Erbs, dan Reindl; karakteristik tingginya fraksi baur (0,40–0,55) di Indonesia; dampak terhadap kegagalan teknologi konsentrator di area berawan.</p>
   <h4>Definisi &amp; notasi</h4><p>k_T = GHI / G_0 (indeks kejelasan jam-an); k_d = DHI / GHI (fraksi difus); G_0 = G_on * cos(theta_z).</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan model Erbs untuk k_T &lt;= 0,22: k_d = 1 - 0,09*k_T; untuk 0,22 &lt; k_T &lt;= 0,80: k_d = 0,9511 - 0,1604*k_T + 4,388*k_T^2 - 16,638*k_T^3 + 12,336*k_T^4; untuk k_T &gt; 0,80: k_d = 0,165. Lalu DNI = (GHI - DHI)/cos(theta_z).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada GHI = 650 W/m^2 dan G_0 = 1.000 W/m^2 (k_T = 0,65), model Erbs menghasilkan k_d = 0,382 sehingga DHI = 248,3 W/m^2. Latihan: evaluasi mengapa lokasi dengan fraksi difus tahunan 52% lebih cocok untuk PV non-konsentrasi daripada CSP.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada GHI = 650 W/m^2 dan G_0 = 1.000 W/m^2 (k_T = 0,65), model Erbs menghasilkan k_d = 0,334 sehingga DHI = 216,8 W/m^2. Latihan: evaluasi mengapa lokasi dengan fraksi difus tahunan 52% lebih cocok untuk PV non-konsentrasi daripada CSP.</p>
   <h4>Batas Cakupan</h4><p>Model Erbs berbasis data lintang menengah; kalibrasi lokal Indonesia diperlukan sebelum keputusan investasi CSP. Sumber: Duffie et al. (2020), Bab 2.</p>
   <h4>Keterkaitan</h4><p>Menggunakan k_T dari Bab 1E dan persamaan kesetimbangan Bab 2B; hasil DNI menentukan kelayakan CSP pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan korelasi dekomposisi harian untuk data jam-an sehingga meratakan lonjakan awan transien.</p>
@@ -1214,7 +1214,7 @@
   <h4>Poin bahasan</h4><p>Integrasi GHI/POA bulanan, PR 0,79–0,81, dan degradasi tahunan 0,45%; evaluasi selisih musim hujan vs kemarau.</p>
   <h4>Definisi &amp; notasi</h4><p>E_year1 = P_DC * PSH_avg * 365 * PR; E_25 = E_1 * (1 - d_1) * (1 - d_lin)^24.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung E_year1 untuk kapasitas 99,0 kWp; (2) tampilkan rincian rugi suhu, kabel, inverter, dan soiling; (3) hitung output sisa tahun ke-25 untuk penilaian keandalan jangka panjang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem 99,0 kWp dengan PSH rata-rata 4,6 jam/hari dan PR = 0,80 menghasilkan E_year1 = 99,0 * 4,6 * 365 * 0,80 = 132.976,8 kWh/tahun (specific yield 1.343 kWh/kWp). Pada d_1=1,5% dan d_lin=0,45%, tahun ke-25 masih menghasilkan ~117.450 kWh. Latihan: hitung dampak jika soiling pabrik menaikkan rugi dan menurunkan PR menjadi 0,72.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem 99,0 kWp dengan PSH rata-rata 4,6 jam/hari dan PR = 0,80 menghasilkan E_year1 = 99,0 * 4,6 * 365 * 0,80 = 132.976,8 kWh/tahun (specific yield 1.343 kWh/kWp). Pada d_1=1,5% dan d_lin=0,45%, tahun ke-25 masih menghasilkan ~117.540 kWh. Latihan: hitung dampak jika soiling pabrik menaikkan rugi dan menurunkan PR menjadi 0,72.</p>
   <h4>Batas Cakupan</h4><p>Simulasi jam-an PVsyst digunakan untuk laporan bankabilitas proyek formal. Sumber: Duffie et al. (2020), Bab 23; Masters (2004).</p>
   <h4>Keterkaitan</h4><p>Menyatukan metode Bab 11A–D dalam kasus industri nyata.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan satu angka PR seragam 0,85 tanpa memperhitungkan suhu atap seng logam tertutup yang sangat panas.</p>
