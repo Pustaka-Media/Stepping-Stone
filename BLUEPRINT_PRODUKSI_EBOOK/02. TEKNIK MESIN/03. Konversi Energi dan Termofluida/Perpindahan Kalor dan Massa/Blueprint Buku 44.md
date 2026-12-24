@@ -2,5535 +2,3818 @@
 
 <h2>Daftar Bab Buku 44</h2>
 
-<p><strong>Batas Cakupan:</strong> Perpindahan massa: difusi molekuler (hukum Fick); difusivitas massa (gas, cair, padat); perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis; analogi perpindahan kalor dan massa (Chilton–Colburn); penguapan dan absorption; evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang Nyaman: Psikrometri untuk Tata Udara (Konversi Energi dan Termofluida)); aplikasi pada pengeringan dan penyaringan pengantar; mass transfer pada stack dan gas buangan. TIDAK membahas termodinamika larutan kimia (milik rumpun Termodinamika Teknik), tidak membahas teknologi desiccant dan adsorption penuh (di luar cakupan seri ini), dan tidak membahas kinetika reaksi kimia penuh (di luar cakupan seri ini)</p>
+<p><strong>Batas Cakupan:</strong> Perpindahan massa: difusi molekuler (hukum Fick); difusivitas massa (gas, cair, padat); perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis; analogi perpindahan kalor dan massa (Chilton–Colburn); penguapan dan absorption; evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang Nyaman: Psikrometri untuk Tata Udara (Konversi Energi dan Termofluida)); aplikasi pada pengeringan dan penyaringan pengantar; mass transfer pada stack dan gas buangan. TIDAK membahas termodinamika larutan kimia (milik rumpun Termodinamika Teknik), tidak membahas teknologi desiccant dan adsorption penuh (di luar cakupan seri ini), dan tidak membahas kinetika reaksi kimia penuh (di luar cakupan seri ini).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa</h2></summary>
+<summary><h2>Bab 1: Fondasi Perpindahan Massa dalam Sistem Teknik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini; Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memetakan peran perpindahan massa berdampingan dengan perpindahan kalor dan momentum dalam proses pengeringan, absorpsi gas, dan pengendalian emisi menurut [S1] dan [S3].</p>
 
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pengertian gaya penggerak konsentrasi dan fraksi mol</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mendefinisikan gradien konsentrasi molar c_A, fraksi mol y_A/x_A, dan tekanan parsial p_A sebagai pendorong perpindahan massa. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 1.A mengenai pengertian gaya penggerak konsentrasi dan fraksi mol, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan fondasi perpindahan massa dalam sistem teknik [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada pengertian gaya penggerak konsentrasi dan fraksi mol [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 1.A mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk pengertian gaya penggerak konsentrasi dan fraksi mol.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Mendefinisikan gradien konsentrasi molar c_A, fraksi mol y_A/x_A, dan tekanan parsial p_A sebagai pendorong perpindahan massa. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 1.A hanya membahas pengertian gaya penggerak konsentrasi dan fraksi mol dan tidak mengulang uraian subbab berikutnya (&quot;Perbedaan difusi molekuler dan perpindahan massa konvektif&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 1.A melanjutkan bekal dari Batas Cakupan di awal berkas dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Perbedaan difusi molekuler dan perpindahan massa konvektif&quot;) [S3].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sirip memperluas luas; efisiensinya di bawah 100%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang sering muncul pada pengertian gaya penggerak konsentrasi dan fraksi mol meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Perbedaan difusi molekuler dan perpindahan massa konvektif</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membedakan gerak acak molekul pada fluida diam dari pengangkutan oleh gerak ruah fluida. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 1.B mengenai perbedaan difusi molekuler dan perpindahan massa konvektif, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan fondasi perpindahan massa dalam sistem teknik [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada perbedaan difusi molekuler dan perpindahan massa konvektif [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 1.B mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk perbedaan difusi molekuler dan perpindahan massa konvektif.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Membedakan gerak acak molekul pada fluida diam dari pengangkutan oleh gerak ruah fluida. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 1.B hanya membahas perbedaan difusi molekuler dan perpindahan massa konvektif dan tidak mengulang uraian subbab berikutnya (&quot;Besaran fluks molar dan fluks massa pada koordinat tetap&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 1.B melanjutkan bekal dari subbab sebelumnya (&quot;Pengertian gaya penggerak konsentrasi dan fraksi mol&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Besaran fluks molar dan fluks massa pada koordinat tetap&quot;) [S2].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fourier: q = -k A dT/dx pada konduksi tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada perbedaan difusi molekuler dan perpindahan massa konvektif meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Besaran fluks molar dan fluks massa pada koordinat tetap</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menuliskan hubungan N_A = n_A/M_A dan memisahkan komponen difusif J_A dari komponen konvektif ruah. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa.</p>
+  <p>Setelah mempelajari subbab 1.C mengenai besaran fluks molar dan fluks massa pada koordinat tetap, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan fondasi perpindahan massa dalam sistem teknik [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Prinsip dasar dan persamaan pengatur pada besaran fluks molar dan fluks massa pada koordinat tetap [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <p>Prosedur analisis pada subbab 1.C mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk besaran fluks molar dan fluks massa pada koordinat tetap.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menuliskan hubungan N_A = n_A/M_A dan memisahkan komponen difusif J_A dari komponen konvektif ruah. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 1.C hanya membahas besaran fluks molar dan fluks massa pada koordinat tetap dan tidak mengulang uraian subbab berikutnya (&quot;Kesetaraan dan perbedaan neraca massa terhadap neraca energi&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: perpindahan Massa: Difusi dan Konveksi Massa untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick)". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 1.C melanjutkan bekal dari subbab sebelumnya (&quot;Perbedaan difusi molekuler dan perpindahan massa konvektif&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Kesetaraan dan perbedaan neraca massa terhadap neraca energi&quot;) [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada besaran fluks molar dan fluks massa pada koordinat tetap meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kesetaraan dan perbedaan neraca massa terhadap neraca energi</h3></summary>
+
+  <p><strong>Brief:</strong> Menjelaskan paralelisme antara fluks kalor Fourier dan fluks massa Fick serta peran unik efek aliran ruah Stefan. [S3]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 1.D mengenai kesetaraan dan perbedaan neraca massa terhadap neraca energi, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan fondasi perpindahan massa dalam sistem teknik [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada kesetaraan dan perbedaan neraca massa terhadap neraca energi [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 1.D mengikuti urutan baku [S3]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk kesetaraan dan perbedaan neraca massa terhadap neraca energi.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S3]: Menjelaskan paralelisme antara fluks kalor Fourier dan fluks massa Fick serta peran unik efek aliran ruah Stefan. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 1.D hanya membahas kesetaraan dan perbedaan neraca massa terhadap neraca energi dan tidak mengulang uraian subbab berikutnya (&quot;Peta cakupan buku dan batas keilmuan perpindahan massa&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 1.D melanjutkan bekal dari subbab sebelumnya (&quot;Besaran fluks molar dan fluks massa pada koordinat tetap&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Peta cakupan buku dan batas keilmuan perpindahan massa&quot;) [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada kesetaraan dan perbedaan neraca massa terhadap neraca energi meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Peta cakupan buku dan batas keilmuan perpindahan massa</h3></summary>
+
+  <p><strong>Brief:</strong> Memisahkan materi difusi/konveksi dasar dari termodinamika larutan, adsorpsi penuh, dan kinetika reaksi kimia. [S1]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 1.E mengenai peta cakupan buku dan batas keilmuan perpindahan massa, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan fondasi perpindahan massa dalam sistem teknik [S1].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada peta cakupan buku dan batas keilmuan perpindahan massa [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 1.E mengikuti urutan baku [S1]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk peta cakupan buku dan batas keilmuan perpindahan massa.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S1]: Memisahkan materi difusi/konveksi dasar dari termodinamika larutan, adsorpsi penuh, dan kinetika reaksi kimia. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 1.E hanya membahas peta cakupan buku dan batas keilmuan perpindahan massa dan tidak mengulang uraian pembuka Bab 2. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 1.E melanjutkan bekal dari subbab sebelumnya (&quot;Kesetaraan dan perbedaan neraca massa terhadap neraca energi&quot;) dan menjadi pijakan langsung bagi pembuka Bab 2 [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada peta cakupan buku dan batas keilmuan perpindahan massa meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick)</h2></summary>
+<summary><h2>Bab 2: Hukum Fick Pertama dan Difusi Molekuler Tunak</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian perpindahan massa: difusi molekuler (hukum Fick) dan kedudukannya dalam bab ini; Mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah; Bukti, data, dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick); Penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan hukum Fick pertama untuk difusi biner satu dimensi tunak pada kondisi counterdiffusion ekuimolar maupun difusi melalui gas stagnan berdasarkan [S2] dan [S1].</p>
 
   <details>
-  <summary><h3>A. Pengertian perpindahan massa: difusi molekuler (hukum Fick) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Formulasi hukum Fick pertama untuk campuran biner</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menuliskan J*_A = −c D_AB d(x_A)/dz dan konvensi tanda negatif searah penurunan konsentrasi. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa: difusi molekuler (hukum Fick) secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perpindahan massa: difusi molekuler (hukum Fick) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 2.A mengenai formulasi hukum fick pertama untuk campuran biner, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan hukum fick pertama dan difusi molekuler tunak [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian perpindahan massa: difusi molekuler (hukum Fick) dalam besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada formulasi hukum fick pertama untuk campuran biner [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perpindahan massa: difusi molekuler (hukum Fick) sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Unsur istilah yang menyusunnya (perpindahan massa: difusi molekuler (hukum Fick)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perpindahan massa: difusi molekuler (hukum Fick) diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 2.A mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Berangkat dari definisi perpindahan massa: difusi molekuler (hukum Fick) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk formulasi hukum fick pertama untuk campuran biner.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perpindahan massa: difusi molekuler (hukum Fick) dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada perpindahan massa: difusi molekuler (hukum Fick), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perpindahan massa: difusi molekuler (hukum Fick) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perpindahan massa: difusi molekuler (hukum Fick) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Menuliskan J*_A = −c D_AB d(x_A)/dz dan konvensi tanda negatif searah penurunan konsentrasi. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 2.A hanya membahas formulasi hukum fick pertama untuk campuran biner dan tidak mengulang uraian subbab berikutnya (&quot;Difusi balik ekuimolar (equimolar counterdiffusion)&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perpindahan massa: difusi molekuler (hukum Fick) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick). Ke depan, hasilnya diteruskan ke "Mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perpindahan massa: difusi molekuler (hukum Fick) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa: difusi molekuler (hukum Fick) secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick). Pada akhir subbab, pembaca sanggup membedakan perpindahan massa: difusi molekuler (hukum Fick) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah dalam besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick)</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpindahan massa: difusi molekuler (hukum Fick), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Pembaca dikenalkan pada kosakata pokoknya — perpindahan massa: difusi molekuler (hukum Fick) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpindahan massa: difusi molekuler (hukum Fick).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) yang memuat perpindahan massa: difusi molekuler (hukum Fick): diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada perpindahan massa: difusi molekuler (hukum Fick) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpindahan massa: difusi molekuler (hukum Fick) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian perpindahan massa: difusi molekuler (hukum Fick) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian perpindahan massa: difusi molekuler (hukum Fick) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, perpindahan massa: difusi molekuler (hukum Fick) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Fourier: q = -k A dT/dx pada konduksi tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 2.A melanjutkan bekal dari penutup Bab 1 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Difusi balik ekuimolar (equimolar counterdiffusion)&quot;) [S2].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perpindahan massa: difusi molekuler (hukum Fick) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada formulasi hukum fick pertama untuk campuran biner meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick)</h3></summary>
+  <summary><h3>B. Difusi balik ekuimolar (equimolar counterdiffusion)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menurunkan kondisi N_A = −N_B pada pipa penghubung dua ruang gas bertekanan sama. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa: difusi molekuler (hukum Fick) secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick). Pada akhir subbab, pembaca sanggup membedakan perpindahan massa: difusi molekuler (hukum Fick) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick).</p>
+  <p>Setelah mempelajari subbab 2.B mengenai difusi balik ekuimolar (equimolar counterdiffusion), pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan hukum fick pertama dan difusi molekuler tunak [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick) pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada difusi balik ekuimolar (equimolar counterdiffusion) [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpindahan massa: difusi molekuler (hukum Fick), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (perpindahan massa: difusi molekuler (hukum Fick)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpindahan massa: difusi molekuler (hukum Fick).</p>
+  <p>Prosedur analisis pada subbab 2.B mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk difusi balik ekuimolar (equimolar counterdiffusion).</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) yang memuat perpindahan massa: difusi molekuler (hukum Fick): diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada perpindahan massa: difusi molekuler (hukum Fick) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpindahan massa: difusi molekuler (hukum Fick) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menurunkan kondisi N_A = −N_B pada pipa penghubung dua ruang gas bertekanan sama. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick). Ruang subbab sebelumnya ("Mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah") dan subbab berikutnya ("Penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 2.B hanya membahas difusi balik ekuimolar (equimolar counterdiffusion) dan tidak mengulang uraian subbab berikutnya (&quot;Difusi komponen A melalui komponen B stagnan (efek Stefan)&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, perpindahan massa: difusi molekuler (hukum Fick) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa: difusi molekuler (hukum Fick) secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perpindahan massa: difusi molekuler (hukum Fick) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata dalam besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick)</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perpindahan massa: difusi molekuler (hukum Fick) sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (perpindahan massa: difusi molekuler (hukum Fick)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perpindahan massa: difusi molekuler (hukum Fick) diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perpindahan massa: difusi molekuler (hukum Fick) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perpindahan massa: difusi molekuler (hukum Fick) dari awal sampai akhir: rumusan soal, penerapan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni pada perpindahan massa: difusi molekuler (hukum Fick), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perpindahan massa: difusi molekuler (hukum Fick) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perpindahan massa: difusi molekuler (hukum Fick) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perpindahan massa: difusi molekuler (hukum Fick)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick)" sebagai bekal masuk; tanpa bekal itu, perpindahan massa: difusi molekuler (hukum Fick) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perpindahan massa: difusi molekuler (hukum Fick)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perpindahan massa: difusi molekuler (hukum Fick) sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 2.B melanjutkan bekal dari subbab sebelumnya (&quot;Formulasi hukum Fick pertama untuk campuran biner&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Difusi komponen A melalui komponen B stagnan (efek Stefan)&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada perpindahan massa: difusi molekuler (hukum Fick) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sirip memperluas luas; efisiensinya di bawah 100%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang sering muncul pada difusi balik ekuimolar (equimolar counterdiffusion) meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model perpindahan massa: difusi molekuler (hukum Fick)</h3></summary>
+  <summary><h3>C. Difusi komponen A melalui komponen B stagnan (efek Stefan)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menurunkan faktor koreksi logaritmik pada penguapan cairan ke kolom gas diam. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa: difusi molekuler (hukum Fick) secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpindahan massa: difusi molekuler (hukum Fick) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 2.C mengenai difusi komponen a melalui komponen b stagnan (efek stefan), pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan hukum fick pertama dan difusi molekuler tunak [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick)</li>
-    <li>Pokok kegagalan model perpindahan massa: difusi molekuler (hukum Fick) pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada difusi komponen a melalui komponen b stagnan (efek stefan) [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpindahan massa: difusi molekuler (hukum Fick), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Istilah penyusunnya — perpindahan massa: difusi molekuler (hukum Fick) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpindahan massa: difusi molekuler (hukum Fick).</p>
+  <p>Prosedur analisis pada subbab 2.C mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk difusi komponen a melalui komponen b stagnan (efek stefan).</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) yang memuat perpindahan massa: difusi molekuler (hukum Fick): diketahui dan ditanyakan ditulis lebih dulu, pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan diterapkan pada perpindahan massa: difusi molekuler (hukum Fick) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpindahan massa: difusi molekuler (hukum Fick) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Menurunkan faktor koreksi logaritmik pada penguapan cairan ke kolom gas diam. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan perpindahan massa: difusi molekuler (hukum Fick)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 2.C hanya membahas difusi komponen a melalui komponen b stagnan (efek stefan) dan tidak mengulang uraian subbab berikutnya (&quot;Studi kasus difusi uap air melewati celah udara 5 cm&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perpindahan massa: difusi molekuler (hukum Fick) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan perpindahan massa: difusi molekuler (hukum Fick)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan perpindahan massa: difusi molekuler (hukum Fick)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa: difusi molekuler (hukum Fick) secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perpindahan massa: difusi molekuler (hukum Fick) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan perpindahan massa: difusi molekuler (hukum Fick) dalam besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick)</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpindahan massa: difusi molekuler (hukum Fick), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — perpindahan massa: difusi molekuler (hukum Fick) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpindahan massa: difusi molekuler (hukum Fick).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) yang memuat perpindahan massa: difusi molekuler (hukum Fick): diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada perpindahan massa: difusi molekuler (hukum Fick) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpindahan massa: difusi molekuler (hukum Fick) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perpindahan massa: difusi molekuler (hukum Fick)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perpindahan massa: difusi molekuler (hukum Fick)" sebagai bekal masuk; tanpa bekal itu, perpindahan massa: difusi molekuler (hukum Fick) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada perpindahan massa: difusi molekuler (hukum Fick) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 2.C melanjutkan bekal dari subbab sebelumnya (&quot;Difusi balik ekuimolar (equimolar counterdiffusion)&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Studi kasus difusi uap air melewati celah udara 5 cm&quot;) [S4].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perpindahan massa: difusi molekuler (hukum Fick) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (faktor pengotoran menurunkan kinerja penukar kalor berjalan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada difusi komponen a melalui komponen b stagnan (efek stefan) meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Studi kasus difusi uap air melewati celah udara 5 cm</h3></summary>
+
+  <p><strong>Brief:</strong> Menghitung C_A1 = 1,2788 mol/m³, N_A = 6,650×10⁻⁴ mol/(m²·s), dan m″ = 0,0431 kg/(m²·jam) pada 25 °C (D_AB = 2,6×10⁻⁵ m²/s). [S1]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 2.D mengenai studi kasus difusi uap air melewati celah udara 5 cm, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan hukum fick pertama dan difusi molekuler tunak [S1].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada studi kasus difusi uap air melewati celah udara 5 cm [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 2.D mengikuti urutan baku [S1]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk studi kasus difusi uap air melewati celah udara 5 cm.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S1]: Menghitung C_A1 = 1,2788 mol/m³, N_A = 6,650×10⁻⁴ mol/(m²·s), dan m″ = 0,0431 kg/(m²·jam) pada 25 °C (D_AB = 2,6×10⁻⁵ m²/s). Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 2.D hanya membahas studi kasus difusi uap air melewati celah udara 5 cm dan tidak mengulang uraian subbab berikutnya (&quot;Pengaruh suhu dan tekanan pada difusi gas biner&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 2.D melanjutkan bekal dari subbab sebelumnya (&quot;Difusi komponen A melalui komponen B stagnan (efek Stefan)&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Pengaruh suhu dan tekanan pada difusi gas biner&quot;) [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada studi kasus difusi uap air melewati celah udara 5 cm meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pengaruh suhu dan tekanan pada difusi gas biner</h3></summary>
+
+  <p><strong>Brief:</strong> Mengevaluasi kebergantungan laju difusi molar terhadap rasio D_AB/L dan gradien tekanan parsial. [S3]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 2.E mengenai pengaruh suhu dan tekanan pada difusi gas biner, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan hukum fick pertama dan difusi molekuler tunak [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada pengaruh suhu dan tekanan pada difusi gas biner [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 2.E mengikuti urutan baku [S3]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk pengaruh suhu dan tekanan pada difusi gas biner.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S3]: Mengevaluasi kebergantungan laju difusi molar terhadap rasio D_AB/L dan gradien tekanan parsial. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 2.E hanya membahas pengaruh suhu dan tekanan pada difusi gas biner dan tidak mengulang uraian pembuka Bab 3. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 2.E melanjutkan bekal dari subbab sebelumnya (&quot;Studi kasus difusi uap air melewati celah udara 5 cm&quot;) dan menjadi pijakan langsung bagi pembuka Bab 3 [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada pengaruh suhu dan tekanan pada difusi gas biner meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan</h2></summary>
+<summary><h2>Bab 3: Difusivitas Massa pada Fase Gas, Cair, dan Padat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar mass transfer pada stack dan gas buangan; Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah; Penerapan mass transfer pada stack dan gas buangan pada kasus nyata; Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas rentang orde magnitudo difusivitas massa D_AB lintas tiga fase materi serta model korelasi praktis untuk estimasinya mengacu pada [S2] dan [S3].</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar mass transfer pada stack dan gas buangan</h3></summary>
+  <summary><h3>A. Orde magnitudo difusivitas gas, cair, dan padat</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membandingkan nilai tipikal gas (~10⁻⁵ m²/s), cair (~10⁻⁹ m²/s), dan padat (10⁻¹¹ hingga 10⁻¹⁴ m²/s). [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mass transfer pada stack — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 3.A mengenai orde magnitudo difusivitas gas, cair, dan padat, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan difusivitas massa pada fase gas, cair, dan padat [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan</li>
-    <li>Pokok hubungan dasar mass transfer pada stack pada subbab ini</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada orde magnitudo difusivitas gas, cair, dan padat [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mass transfer pada stack dan gas buangan, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Istilah penyusunnya — mass transfer pada stack; gas buangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mass transfer pada stack dan gas buangan.</p>
+  <p>Prosedur analisis pada subbab 3.A mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mass transfer pada stack dan gas buangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk orde magnitudo difusivitas gas, cair, dan padat.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan yang memuat mass transfer pada stack: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada mass transfer pada stack dan gas buangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mass transfer pada stack diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mass transfer pada stack dan gas buangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Membandingkan nilai tipikal gas (~10⁻⁵ m²/s), cair (~10⁻⁹ m²/s), dan padat (10⁻¹¹ hingga 10⁻¹⁴ m²/s). Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 3.A hanya membahas orde magnitudo difusivitas gas, cair, dan padat dan tidak mengulang uraian subbab berikutnya (&quot;Estimasi difusivitas gas biner menggunakan korelasi Chapman–Enskog&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mass transfer pada stack dan gas buangan meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Ke depan, hasilnya diteruskan ke "Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 3.A melanjutkan bekal dari penutup Bab 2 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Estimasi difusivitas gas biner menggunakan korelasi Chapman–Enskog&quot;) [S2].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mass transfer pada stack dan gas buangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (faktor pengotoran menurunkan kinerja penukar kalor berjalan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada orde magnitudo difusivitas gas, cair, dan padat meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah</h3></summary>
+  <summary><h3>B. Estimasi difusivitas gas biner menggunakan korelasi Chapman–Enskog</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengenali ketergantungan D_AB ~ T^(3/2)/P pada gas bertekanan rendah hingga sedang. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mass transfer pada stack tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 3.B mengenai estimasi difusivitas gas biner menggunakan korelasi chapman–enskog, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan difusivitas massa pada fase gas, cair, dan padat [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme mass transfer pada stack dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Prinsip dasar dan persamaan pengatur pada estimasi difusivitas gas biner menggunakan korelasi chapman–enskog [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mass transfer pada stack dan gas buangan, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Istilah penyusunnya — mass transfer pada stack; gas buangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mass transfer pada stack dan gas buangan.</p>
+  <p>Prosedur analisis pada subbab 3.B mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mass transfer pada stack dan gas buangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk estimasi difusivitas gas biner menggunakan korelasi chapman–enskog.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan yang memuat mass transfer pada stack: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan diterapkan pada mass transfer pada stack dan gas buangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mass transfer pada stack diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mass transfer pada stack dan gas buangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Mengenali ketergantungan D_AB ~ T^(3/2)/P pada gas bertekanan rendah hingga sedang. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar mass transfer pada stack dan gas buangan") dan subbab berikutnya ("Penerapan mass transfer pada stack dan gas buangan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 3.B hanya membahas estimasi difusivitas gas biner menggunakan korelasi chapman–enskog dan tidak mengulang uraian subbab berikutnya (&quot;Difusivitas dalam cairan dan persamaan Stokes–Einstein&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan mass transfer pada stack dan gas buangan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem LMTD lawan metode NTU-effectiveness pada penukar kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 3.B melanjutkan bekal dari subbab sebelumnya (&quot;Orde magnitudo difusivitas gas, cair, dan padat&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Difusivitas dalam cairan dan persamaan Stokes–Einstein&quot;) [S3].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mass transfer pada stack dan gas buangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada estimasi difusivitas gas biner menggunakan korelasi chapman–enskog meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan mass transfer pada stack dan gas buangan pada kasus nyata</h3></summary>
+  <summary><h3>C. Difusivitas dalam cairan dan persamaan Stokes–Einstein</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghubungkan penurunan difusivitas cair terhadap kenaikan viskositas pelarut dan jari-jari molekul terlarut. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mass transfer pada stack — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 3.C mengenai difusivitas dalam cairan dan persamaan stokes–einstein, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan difusivitas massa pada fase gas, cair, dan padat [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan mass transfer pada stack dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada difusivitas dalam cairan dan persamaan stokes–einstein [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mass transfer pada stack dan gas buangan, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — mass transfer pada stack; gas buangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mass transfer pada stack dan gas buangan.</p>
+  <p>Prosedur analisis pada subbab 3.C mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mass transfer pada stack dan gas buangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk difusivitas dalam cairan dan persamaan stokes–einstein.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan yang memuat mass transfer pada stack: diketahui dan ditanyakan ditulis lebih dulu, pakem Fourier: q = -k A dT/dx pada konduksi tunak diterapkan pada mass transfer pada stack dan gas buangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mass transfer pada stack diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mass transfer pada stack dan gas buangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Menghubungkan penurunan difusivitas cair terhadap kenaikan viskositas pelarut dan jari-jari molekul terlarut. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 3.C hanya membahas difusivitas dalam cairan dan persamaan stokes–einstein dan tidak mengulang uraian subbab berikutnya (&quot;Mekanisme difusi dalam padatan: interstisi dan vakansi&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 3.C melanjutkan bekal dari subbab sebelumnya (&quot;Estimasi difusivitas gas biner menggunakan korelasi Chapman–Enskog&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Mekanisme difusi dalam padatan: interstisi dan vakansi&quot;) [S2].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mass transfer pada stack dan gas buangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sirip memperluas luas; efisiensinya di bawah 100%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada difusivitas dalam cairan dan persamaan stokes–einstein meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan</h3></summary>
+  <summary><h3>D. Mekanisme difusi dalam padatan: interstisi dan vakansi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menjelaskan proses perpindahan karbon dalam kisi baja austenitik serta sifat permeabilitas membran polimer. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mass transfer pada stack tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 3.D mengenai mekanisme difusi dalam padatan: interstisi dan vakansi, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan difusivitas massa pada fase gas, cair, dan padat [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan</li>
-    <li>Pokok kegagalan model mass transfer pada stack pada subbab ini</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Prinsip dasar dan persamaan pengatur pada mekanisme difusi dalam padatan: interstisi dan vakansi [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mass transfer pada stack dan gas buangan, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Unsur istilah yang menyusunnya (mass transfer pada stack; gas buangan) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mass transfer pada stack dan gas buangan.</p>
+  <p>Prosedur analisis pada subbab 3.D mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mass transfer pada stack dan gas buangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk mekanisme difusi dalam padatan: interstisi dan vakansi.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan yang memuat mass transfer pada stack: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada mass transfer pada stack dan gas buangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mass transfer pada stack diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mass transfer pada stack dan gas buangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menjelaskan proses perpindahan karbon dalam kisi baja austenitik serta sifat permeabilitas membran polimer. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Penerapan mass transfer pada stack dan gas buangan pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 3.D hanya membahas mekanisme difusi dalam padatan: interstisi dan vakansi dan tidak mengulang uraian subbab berikutnya (&quot;Ketergantungan difusivitas padatan terhadap suhu (hukum Arrhenius)&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan mass transfer pada stack dan gas buangan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 3.D melanjutkan bekal dari subbab sebelumnya (&quot;Difusivitas dalam cairan dan persamaan Stokes–Einstein&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Ketergantungan difusivitas padatan terhadap suhu (hukum Arrhenius)&quot;) [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada mekanisme difusi dalam padatan: interstisi dan vakansi meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait mass transfer pada stack dan gas buangan</h3></summary>
+  <summary><h3>E. Ketergantungan difusivitas padatan terhadap suhu (hukum Arrhenius)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menggunakan hubungan D = D₀ exp(−E_d/(RT)) untuk menilai sensitivitas proses perlakuan permukaan. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mass transfer pada stack — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 3.E mengenai ketergantungan difusivitas padatan terhadap suhu (hukum arrhenius), pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan difusivitas massa pada fase gas, cair, dan padat [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait mass transfer pada stack dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada ketergantungan difusivitas padatan terhadap suhu (hukum arrhenius) [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mass transfer pada stack dan gas buangan, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Istilah penyusunnya — mass transfer pada stack; gas buangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mass transfer pada stack dan gas buangan.</p>
+  <p>Prosedur analisis pada subbab 3.E mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mass transfer pada stack dan gas buangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk ketergantungan difusivitas padatan terhadap suhu (hukum arrhenius).</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan yang memuat mass transfer pada stack: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada mass transfer pada stack dan gas buangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mass transfer pada stack diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mass transfer pada stack dan gas buangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menggunakan hubungan D = D₀ exp(−E_d/(RT)) untuk menilai sensitivitas proses perlakuan permukaan. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 3.E hanya membahas ketergantungan difusivitas padatan terhadap suhu (hukum arrhenius) dan tidak mengulang uraian pembuka Bab 4. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 3.E melanjutkan bekal dari subbab sebelumnya (&quot;Mekanisme difusi dalam padatan: interstisi dan vakansi&quot;) dan menjadi pijakan langsung bagi pembuka Bab 4 [S1].</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Pada akhir subbab, pembaca sanggup membedakan mass transfer pada stack dari gas buangan dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang mass transfer pada stack dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mass transfer pada stack dan gas buangan, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — mass transfer pada stack; gas buangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mass transfer pada stack dan gas buangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mass transfer pada stack dan gas buangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan yang memuat mass transfer pada stack: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada mass transfer pada stack dan gas buangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mass transfer pada stack diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mass transfer pada stack dan gas buangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami mass transfer pada stack dan gas buangan untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat)". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada ketergantungan difusivitas padatan terhadap suhu (hukum arrhenius) meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat)</h2></summary>
+<summary><h2>Bab 4: Persamaan Difusi Tak Tunak dan Kedalaman Penetrasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian difusivitas massa (gas, cair, padat) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat); Mekanisme difusivitas massa (gas, cair, padat) langkah demi langkah; Penerapan difusivitas massa (gas, cair, padat) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas hukum Fick kedua untuk sistem yang berubah terhadap waktu, solusi medium semi-tak-hingga, dan estimasi jarak penetrasi massa menurut [S1] dan [S2].</p>
 
   <details>
-  <summary><h3>A. Pengertian difusivitas massa (gas, cair, padat) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Penurunan hukum Fick kedua dari neraca massa diferensial</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghasilkan ∂c_A/∂t = D_AB ∂²c_A/∂z² untuk medium isotropik tanpa reaksi kimia. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok difusivitas massa (gas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 4.A mengenai penurunan hukum fick kedua dari neraca massa diferensial, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan persamaan difusi tak tunak dan kedalaman penetrasi [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian difusivitas massa (gas dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada penurunan hukum fick kedua dari neraca massa diferensial [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah difusivitas massa (gas, cair, padat), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (difusivitas massa (gas; cair; padat)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks difusivitas massa (gas, cair, padat).</p>
+  <p>Prosedur analisis pada subbab 4.A mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada difusivitas massa (gas, cair, padat), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk penurunan hukum fick kedua dari neraca massa diferensial.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat) yang memuat difusivitas massa (gas: diketahui dan ditanyakan ditulis lebih dulu, pakem sirip memperluas luas; efisiensinya di bawah 100% diterapkan pada difusivitas massa (gas, cair, padat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada difusivitas massa (gas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada difusivitas massa (gas, cair, padat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menghasilkan ∂c_A/∂t = D_AB ∂²c_A/∂z² untuk medium isotropik tanpa reaksi kimia. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 4.A hanya membahas penurunan hukum fick kedua dari neraca massa diferensial dan tidak mengulang uraian subbab berikutnya (&quot;Solusi fungsi galat (error function) pada medium semi-tak-hingga&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, difusivitas massa (gas, cair, padat) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil difusivitas massa (gas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok hubungan dasar difusivitas massa (gas pada subbab ini</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah difusivitas massa (gas, cair, padat), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Unsur istilah yang menyusunnya (difusivitas massa (gas; cair; padat)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks difusivitas massa (gas, cair, padat).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada difusivitas massa (gas, cair, padat), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat) yang memuat difusivitas massa (gas: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada difusivitas massa (gas, cair, padat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada difusivitas massa (gas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada difusivitas massa (gas, cair, padat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Pengertian difusivitas massa (gas, cair, padat) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme difusivitas massa (gas, cair, padat) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian difusivitas massa (gas, cair, padat) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme difusivitas massa (gas, cair, padat) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Fourier: q = -k A dT/dx pada konduksi tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 4.A melanjutkan bekal dari penutup Bab 3 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Solusi fungsi galat (error function) pada medium semi-tak-hingga&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada difusivitas massa (gas, cair, padat) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (korelasi Dittus-Boelter untuk aliran turbulen dalam pipa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada penurunan hukum fick kedua dari neraca massa diferensial meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme difusivitas massa (gas, cair, padat) langkah demi langkah</h3></summary>
+  <summary><h3>B. Solusi fungsi galat (error function) pada medium semi-tak-hingga</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menerapkan profil konsentrasi erf(z / (2√(D_AB t))) untuk kontak mendadak pada batas permukaan. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Pada akhir subbab, pembaca sanggup membedakan difusivitas massa (gas dari cair dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat).</p>
+  <p>Setelah mempelajari subbab 4.B mengenai solusi fungsi galat (error function) pada medium semi-tak-hingga, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan persamaan difusi tak tunak dan kedalaman penetrasi [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme difusivitas massa (gas dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada solusi fungsi galat (error function) pada medium semi-tak-hingga [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: difusivitas massa (gas, cair, padat) dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — difusivitas massa (gas; cair; padat) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada difusivitas massa (gas, cair, padat) bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 4.B mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Tulis ulang soal difusivitas massa (gas, cair, padat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk solusi fungsi galat (error function) pada medium semi-tak-hingga.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat) diambil kasus yang memuat difusivitas massa (gas, lalu difusivitas massa (gas, cair, padat) dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data difusivitas massa (gas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga difusivitas massa (gas, cair, padat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Menerapkan profil konsentrasi erf(z / (2√(D_AB t))) untuk kontak mendadak pada batas permukaan. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)") dan subbab berikutnya ("Penerapan difusivitas massa (gas, cair, padat) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 4.B hanya membahas solusi fungsi galat (error function) pada medium semi-tak-hingga dan tidak mengulang uraian subbab berikutnya (&quot;Studi kasus penetrasi CO₂ ke dalam air selama 1 jam&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan difusivitas massa (gas, cair, padat) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat) dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 4.B melanjutkan bekal dari subbab sebelumnya (&quot;Penurunan hukum Fick kedua dari neraca massa diferensial&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Studi kasus penetrasi CO₂ ke dalam air selama 1 jam&quot;) [S2].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada difusivitas massa (gas, cair, padat), kekeliruan khas pembaca adalah tertukar antara difusivitas massa (gas dan cair, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang sering muncul pada solusi fungsi galat (error function) pada medium semi-tak-hingga meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan difusivitas massa (gas, cair, padat) pada kasus nyata</h3></summary>
+  <summary><h3>C. Studi kasus penetrasi CO₂ ke dalam air selama 1 jam</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghitung kedalaman penetrasi karakteristik 2√(Dt) = 5,23 mm untuk D = 1,9×10⁻⁹ m²/s. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil difusivitas massa (gas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 4.C mengenai studi kasus penetrasi co₂ ke dalam air selama 1 jam, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan persamaan difusi tak tunak dan kedalaman penetrasi [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan difusivitas massa (gas dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada studi kasus penetrasi co₂ ke dalam air selama 1 jam [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah difusivitas massa (gas, cair, padat), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — difusivitas massa (gas; cair; padat) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks difusivitas massa (gas, cair, padat).</p>
+  <p>Prosedur analisis pada subbab 4.C mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada difusivitas massa (gas, cair, padat), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk studi kasus penetrasi co₂ ke dalam air selama 1 jam.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat) yang memuat difusivitas massa (gas: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan diterapkan pada difusivitas massa (gas, cair, padat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada difusivitas massa (gas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada difusivitas massa (gas, cair, padat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Menghitung kedalaman penetrasi karakteristik 2√(Dt) = 5,23 mm untuk D = 1,9×10⁻⁹ m²/s. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme difusivitas massa (gas, cair, padat) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 4.C hanya membahas studi kasus penetrasi co₂ ke dalam air selama 1 jam dan tidak mengulang uraian subbab berikutnya (&quot;Studi kasus difusi karbon dalam baja pada 950 °C selama 10 jam&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme difusivitas massa (gas, cair, padat) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem LMTD lawan metode NTU-effectiveness pada penukar kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 4.C melanjutkan bekal dari subbab sebelumnya (&quot;Solusi fungsi galat (error function) pada medium semi-tak-hingga&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Studi kasus difusi karbon dalam baja pada 950 °C selama 10 jam&quot;) [S2].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada difusivitas massa (gas, cair, padat) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada studi kasus penetrasi co₂ ke dalam air selama 1 jam meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai difusivitas massa (gas, cair, padat)</h3></summary>
+  <summary><h3>D. Studi kasus difusi karbon dalam baja pada 950 °C selama 10 jam</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghitung kedalaman penetrasi 2√(Dt) = 1,47 mm untuk D = 1,5×10⁻¹¹ m²/s. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok difusivitas massa (gas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 4.D mengenai studi kasus difusi karbon dalam baja pada 950 °c selama 10 jam, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan persamaan difusi tak tunak dan kedalaman penetrasi [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai difusivitas massa (gas dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada studi kasus difusi karbon dalam baja pada 950 °c selama 10 jam [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti difusivitas massa (gas, cair, padat) sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — difusivitas massa (gas; cair; padat) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur difusivitas massa (gas, cair, padat) diringkas oleh pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 4.D mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Berangkat dari definisi difusivitas massa (gas, cair, padat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk studi kasus difusi karbon dalam baja pada 950 °c selama 10 jam.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus difusivitas massa (gas dari awal sampai akhir: rumusan soal, penerapan pakem sirip memperluas luas; efisiensinya di bawah 100% pada difusivitas massa (gas, cair, padat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data difusivitas massa (gas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang difusivitas massa (gas, cair, padat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menghitung kedalaman penetrasi 2√(Dt) = 1,47 mm untuk D = 1,5×10⁻¹¹ m²/s. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Penerapan difusivitas massa (gas, cair, padat) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 4.D hanya membahas studi kasus difusi karbon dalam baja pada 950 °c selama 10 jam dan tidak mengulang uraian subbab berikutnya (&quot;Perbandingan skala waktu difusi antar fase materi&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan difusivitas massa (gas, cair, padat) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil difusivitas massa (gas, cair, padat) sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 4.D melanjutkan bekal dari subbab sebelumnya (&quot;Studi kasus penetrasi CO₂ ke dalam air selama 1 jam&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Perbandingan skala waktu difusi antar fase materi&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada difusivitas massa (gas, cair, padat) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang sering muncul pada studi kasus difusi karbon dalam baja pada 950 °c selama 10 jam meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang difusivitas massa (gas, cair, padat)</h3></summary>
+  <summary><h3>E. Perbandingan skala waktu difusi antar fase materi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menunjukkan mengapa pengadukan mekanis wajib diterapkan pada fase cair agar waktu pencampuran tidak memakan jam. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Pada akhir subbab, pembaca sanggup membedakan difusivitas massa (gas dari cair dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat).</p>
+  <p>Setelah mempelajari subbab 4.E mengenai perbandingan skala waktu difusi antar fase materi, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan persamaan difusi tak tunak dan kedalaman penetrasi [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang difusivitas massa (gas dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada perbandingan skala waktu difusi antar fase materi [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: difusivitas massa (gas, cair, padat) dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — difusivitas massa (gas; cair; padat) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada difusivitas massa (gas, cair, padat) bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 4.E mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Tulis ulang soal difusivitas massa (gas, cair, padat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk perbandingan skala waktu difusi antar fase materi.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat) diambil kasus yang memuat difusivitas massa (gas, lalu difusivitas massa (gas, cair, padat) dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data difusivitas massa (gas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga difusivitas massa (gas, cair, padat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Menunjukkan mengapa pengadukan mekanis wajib diterapkan pada fase cair agar waktu pencampuran tidak memakan jam. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai difusivitas massa (gas, cair, padat)") dan subbab berikutnya ("Sintesis sementara mengenai difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 4.E hanya membahas perbandingan skala waktu difusi antar fase materi dan tidak mengulang uraian pembuka Bab 5. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai difusivitas massa (gas, cair, padat)" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat) dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 4.E melanjutkan bekal dari subbab sebelumnya (&quot;Studi kasus difusi karbon dalam baja pada 950 °C selama 10 jam&quot;) dan menjadi pijakan langsung bagi pembuka Bab 5 [S2].</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai difusivitas massa (gas, cair, padat)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok difusivitas massa (gas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai difusivitas massa (gas dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti difusivitas massa (gas, cair, padat) sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — difusivitas massa (gas; cair; padat) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur difusivitas massa (gas, cair, padat) diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi difusivitas massa (gas, cair, padat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus difusivitas massa (gas dari awal sampai akhir: rumusan soal, penerapan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa pada difusivitas massa (gas, cair, padat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data difusivitas massa (gas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang difusivitas massa (gas, cair, padat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang difusivitas massa (gas, cair, padat)" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami difusivitas massa (gas, cair, padat) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat)". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Fourier: q = -k A dT/dx pada konduksi tunak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil difusivitas massa (gas, cair, padat) sebagai bahan mentahnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada perbandingan skala waktu difusi antar fase materi meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat)</h2></summary>
+<summary><h2>Bab 5: Difusi pada Geometri Silinder, Bola, dan Material Berpori</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian difusivitas massa (gas, cair, padat) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat); Bukti, data, dan contoh pendukung difusivitas massa (gas, cair, padat); Batas keabsahan dan kegagalan model difusivitas massa (gas, cair, padat). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas pemodelan difusi satu dimensi ke dinding tabung, tetesan/partikel sferis, dan media berpori seperti filter atau katalis sesuai [S1] dan [S3].</p>
 
   <details>
-  <summary><h3>A. Pengertian difusivitas massa (gas, cair, padat) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Difusi radial tunak melalui dinding tabung dan selubung membran</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menurunkan rumus hambatan difusi silinder ln(r₂/r₁)/(2πLD_AB) untuk kebocoran gas atau permeasi pipa plastik. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil difusivitas massa (gas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 5.A mengenai difusi radial tunak melalui dinding tabung dan selubung membran, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan difusi pada geometri silinder, bola, dan material berpori [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian difusivitas massa (gas dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada difusi radial tunak melalui dinding tabung dan selubung membran [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah difusivitas massa (gas, cair, padat), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Pembaca dikenalkan pada kosakata pokoknya — difusivitas massa (gas; cair; padat) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks difusivitas massa (gas, cair, padat).</p>
+  <p>Prosedur analisis pada subbab 5.A mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada difusivitas massa (gas, cair, padat), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk difusi radial tunak melalui dinding tabung dan selubung membran.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) yang memuat difusivitas massa (gas: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada difusivitas massa (gas, cair, padat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada difusivitas massa (gas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada difusivitas massa (gas, cair, padat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menurunkan rumus hambatan difusi silinder ln(r₂/r₁)/(2πLD_AB) untuk kebocoran gas atau permeasi pipa plastik. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 5.A hanya membahas difusi radial tunak melalui dinding tabung dan selubung membran dan tidak mengulang uraian subbab berikutnya (&quot;Difusi radial tunak dari partikel atau tetesan bola&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, difusivitas massa (gas, cair, padat) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem LMTD lawan metode NTU-effectiveness pada penukar kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai difusivitas massa (gas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok hubungan dasar difusivitas massa (gas pada subbab ini</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah difusivitas massa (gas, cair, padat), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Istilah penyusunnya — difusivitas massa (gas; cair; padat) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks difusivitas massa (gas, cair, padat).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada difusivitas massa (gas, cair, padat), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) yang memuat difusivitas massa (gas: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada difusivitas massa (gas, cair, padat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada difusivitas massa (gas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada difusivitas massa (gas, cair, padat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian difusivitas massa (gas, cair, padat) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian difusivitas massa (gas, cair, padat) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 5.A melanjutkan bekal dari penutup Bab 4 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Difusi radial tunak dari partikel atau tetesan bola&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada difusivitas massa (gas, cair, padat) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fourier: q = -k A dT/dx pada konduksi tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada difusi radial tunak melalui dinding tabung dan selubung membran meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung difusivitas massa (gas, cair, padat)</h3></summary>
+  <summary><h3>B. Difusi radial tunak dari partikel atau tetesan bola</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghitung laju penguapan tetesan bundar dalam udara diam sebagai dasar model pengeringan semprot. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil difusivitas massa (gas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 5.B mengenai difusi radial tunak dari partikel atau tetesan bola, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan difusi pada geometri silinder, bola, dan material berpori [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung difusivitas massa (gas pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada difusi radial tunak dari partikel atau tetesan bola [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah difusivitas massa (gas, cair, padat), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (difusivitas massa (gas; cair; padat)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks difusivitas massa (gas, cair, padat).</p>
+  <p>Prosedur analisis pada subbab 5.B mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada difusivitas massa (gas, cair, padat), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk difusi radial tunak dari partikel atau tetesan bola.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) yang memuat difusivitas massa (gas: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada difusivitas massa (gas, cair, padat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada difusivitas massa (gas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada difusivitas massa (gas, cair, padat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Menghitung laju penguapan tetesan bundar dalam udara diam sebagai dasar model pengeringan semprot. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 5.B hanya membahas difusi radial tunak dari partikel atau tetesan bola dan tidak mengulang uraian subbab berikutnya (&quot;Difusivitas efektif pada media berpori (porositas dan tortuositas)&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model difusivitas massa (gas, cair, padat)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Pada akhir subbab, pembaca sanggup membedakan difusivitas massa (gas dari cair dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok kegagalan model difusivitas massa (gas pada subbab ini</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: difusivitas massa (gas, cair, padat) dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — difusivitas massa (gas; cair; padat) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada difusivitas massa (gas, cair, padat) bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal difusivitas massa (gas, cair, padat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) diambil kasus yang memuat difusivitas massa (gas, lalu difusivitas massa (gas, cair, padat) dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data difusivitas massa (gas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga difusivitas massa (gas, cair, padat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung difusivitas massa (gas, cair, padat)") dan subbab berikutnya ("Pertanyaan terbuka terkait difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung difusivitas massa (gas, cair, padat)" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) dengan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait difusivitas massa (gas, cair, padat)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok difusivitas massa (gas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait difusivitas massa (gas dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah difusivitas massa (gas, cair, padat), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — difusivitas massa (gas; cair; padat) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks difusivitas massa (gas, cair, padat).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada difusivitas massa (gas, cair, padat), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) yang memuat difusivitas massa (gas: diketahui dan ditanyakan ditulis lebih dulu, pakem sirip memperluas luas; efisiensinya di bawah 100% diterapkan pada difusivitas massa (gas, cair, padat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada difusivitas massa (gas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada difusivitas massa (gas, cair, padat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model difusivitas massa (gas, cair, padat)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model difusivitas massa (gas, cair, padat)" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang difusivitas massa (gas, cair, padat)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai difusivitas massa (gas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang difusivitas massa (gas dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: difusivitas massa (gas, cair, padat) dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Istilah penyusunnya — difusivitas massa (gas; cair; padat) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada difusivitas massa (gas, cair, padat) bertumpu pada pakem kelompok ini: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal difusivitas massa (gas, cair, padat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) diambil kasus yang memuat difusivitas massa (gas, lalu difusivitas massa (gas, cair, padat) dikerjakan mengikuti pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data difusivitas massa (gas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga difusivitas massa (gas, cair, padat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait difusivitas massa (gas, cair, padat)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait difusivitas massa (gas, cair, padat)" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) dengan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan difusivitas massa (gas, cair, padat)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai difusivitas massa (gas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan difusivitas massa (gas dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah difusivitas massa (gas, cair, padat), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — difusivitas massa (gas; cair; padat) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks difusivitas massa (gas, cair, padat).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada difusivitas massa (gas, cair, padat), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) yang memuat difusivitas massa (gas: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan diterapkan pada difusivitas massa (gas, cair, padat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada difusivitas massa (gas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada difusivitas massa (gas, cair, padat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang difusivitas massa (gas, cair, padat)" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada difusivitas massa (gas, cair, padat) untuk dipakai pada bab berikutnya, "Model teoretis untuk mass transfer pada stack dan gas buangan". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 5.B melanjutkan bekal dari subbab sebelumnya (&quot;Difusi radial tunak melalui dinding tabung dan selubung membran&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Difusivitas efektif pada media berpori (porositas dan tortuositas)&quot;) [S3].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada difusivitas massa (gas, cair, padat) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fourier: q = -k A dT/dx pada konduksi tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada difusi radial tunak dari partikel atau tetesan bola meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Difusivitas efektif pada media berpori (porositas dan tortuositas)</h3></summary>
+
+  <p><strong>Brief:</strong> Memperkenalkan koreksi D_eff = (ε/τ) D_AB akibat jalur liku-liku pori padat. [S2]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 5.C mengenai difusivitas efektif pada media berpori (porositas dan tortuositas), pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan difusi pada geometri silinder, bola, dan material berpori [S2].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada difusivitas efektif pada media berpori (porositas dan tortuositas) [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 5.C mengikuti urutan baku [S2]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk difusivitas efektif pada media berpori (porositas dan tortuositas).</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S2]: Memperkenalkan koreksi D_eff = (ε/τ) D_AB akibat jalur liku-liku pori padat. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 5.C hanya membahas difusivitas efektif pada media berpori (porositas dan tortuositas) dan tidak mengulang uraian subbab berikutnya (&quot;Difusi Knudsen dalam pori berukuran nanometer&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 5.C melanjutkan bekal dari subbab sebelumnya (&quot;Difusi radial tunak dari partikel atau tetesan bola&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Difusi Knudsen dalam pori berukuran nanometer&quot;) [S2].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada difusivitas efektif pada media berpori (porositas dan tortuositas) meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Difusi Knudsen dalam pori berukuran nanometer</h3></summary>
+
+  <p><strong>Brief:</strong> Membedakan rezim tumbukan antar-molekul dari tumbukan molekul-dinding pori pada penyaring halus. [S2]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 5.D mengenai difusi knudsen dalam pori berukuran nanometer, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan difusi pada geometri silinder, bola, dan material berpori [S2].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada difusi knudsen dalam pori berukuran nanometer [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 5.D mengikuti urutan baku [S2]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk difusi knudsen dalam pori berukuran nanometer.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S2]: Membedakan rezim tumbukan antar-molekul dari tumbukan molekul-dinding pori pada penyaring halus. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 5.D hanya membahas difusi knudsen dalam pori berukuran nanometer dan tidak mengulang uraian subbab berikutnya (&quot;Hambatan difusi seri pada komposit berlapis&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 5.D melanjutkan bekal dari subbab sebelumnya (&quot;Difusivitas efektif pada media berpori (porositas dan tortuositas)&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Hambatan difusi seri pada komposit berlapis&quot;) [S2].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada difusi knudsen dalam pori berukuran nanometer meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Hambatan difusi seri pada komposit berlapis</h3></summary>
+
+  <p><strong>Brief:</strong> Menggabungkan resistansi lapisan gas dan lapisan membran dalam perhitungan laju permeasi total. [S1]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 5.E mengenai hambatan difusi seri pada komposit berlapis, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan difusi pada geometri silinder, bola, dan material berpori [S1].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada hambatan difusi seri pada komposit berlapis [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 5.E mengikuti urutan baku [S1]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk hambatan difusi seri pada komposit berlapis.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S1]: Menggabungkan resistansi lapisan gas dan lapisan membran dalam perhitungan laju permeasi total. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 5.E hanya membahas hambatan difusi seri pada komposit berlapis dan tidak mengulang uraian pembuka Bab 6. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 5.E melanjutkan bekal dari subbab sebelumnya (&quot;Difusi Knudsen dalam pori berukuran nanometer&quot;) dan menjadi pijakan langsung bagi pembuka Bab 6 [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada hambatan difusi seri pada komposit berlapis meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Model teoretis untuk mass transfer pada stack dan gas buangan</h2></summary>
+<summary><h2>Bab 6: Perpindahan Massa Konvektif dan Konsep Lapisan Batas</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar mass transfer pada stack dan gas buangan; Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah; Penerapan mass transfer pada stack dan gas buangan pada kasus nyata; Salah tafsir yang lazim mengenai mass transfer pada stack dan gas buangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk mass transfer pada stack dan gas buangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme perpindahan massa konvektif antara permukaan benda padat atau antarmuka cairan dengan aliran fluida bergerak berdasarkan [S1] dan [S3].</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar mass transfer pada stack dan gas buangan</h3></summary>
+  <summary><h3>A. Definisi koefisien perpindahan massa konvektif k_m</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menuliskan N_A = k_m (c_A,s − c_A,∞) beserta satuan baku SI dalam m/s. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian model teoretis untuk mass transfer pada stack dan gas buangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mass transfer pada stack — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 6.A mengenai definisi koefisien perpindahan massa konvektif k_m, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa konvektif dan konsep lapisan batas [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk mass transfer pada stack dan gas buangan</li>
-    <li>Pokok hubungan dasar mass transfer pada stack pada subbab ini</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Prinsip dasar dan persamaan pengatur pada definisi koefisien perpindahan massa konvektif k_m [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mass transfer pada stack dan gas buangan sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Istilah penyusunnya — mass transfer pada stack; gas buangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk mass transfer pada stack dan gas buangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mass transfer pada stack dan gas buangan diringkas oleh pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 6.A mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Berangkat dari definisi mass transfer pada stack dan gas buangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk definisi koefisien perpindahan massa konvektif k_m.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mass transfer pada stack dari awal sampai akhir: rumusan soal, penerapan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor pada mass transfer pada stack dan gas buangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mass transfer pada stack yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mass transfer pada stack dan gas buangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menuliskan N_A = k_m (c_A,s − c_A,∞) beserta satuan baku SI dalam m/s. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk mass transfer pada stack dan gas buangan. Ruang subbab berikutnya ("Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 6.A hanya membahas definisi koefisien perpindahan massa konvektif k_m dan tidak mengulang uraian subbab berikutnya (&quot;Perkembangan lapisan batas konsentrasi pada pelat datar&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mass transfer pada stack dan gas buangan meletakkan bekal bagi seluruh rangkaian model teoretis untuk mass transfer pada stack dan gas buangan. Ke depan, hasilnya diteruskan ke "Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mass transfer pada stack dan gas buangan sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 6.A melanjutkan bekal dari penutup Bab 5 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Perkembangan lapisan batas konsentrasi pada pelat datar&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mass transfer pada stack dan gas buangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk mass transfer pada stack dan gas buangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang sering muncul pada definisi koefisien perpindahan massa konvektif k_m meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah</h3></summary>
+  <summary><h3>B. Perkembangan lapisan batas konsentrasi pada pelat datar</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membandingkan ketebalan lapisan batas kecepatan δ, termal δ_t, dan konsentrasi δ_c. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian model teoretis untuk mass transfer pada stack dan gas buangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mass transfer pada stack dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 6.B mengenai perkembangan lapisan batas konsentrasi pada pelat datar, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa konvektif dan konsep lapisan batas [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme mass transfer pada stack dalam model teoretis untuk mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada perkembangan lapisan batas konsentrasi pada pelat datar [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mass transfer pada stack dan gas buangan, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Istilah penyusunnya — mass transfer pada stack; gas buangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk mass transfer pada stack dan gas buangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mass transfer pada stack dan gas buangan.</p>
+  <p>Prosedur analisis pada subbab 6.B mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mass transfer pada stack dan gas buangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk perkembangan lapisan batas konsentrasi pada pelat datar.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk mass transfer pada stack dan gas buangan yang memuat mass transfer pada stack: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada mass transfer pada stack dan gas buangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mass transfer pada stack diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mass transfer pada stack dan gas buangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Membandingkan ketebalan lapisan batas kecepatan δ, termal δ_t, dan konsentrasi δ_c. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar mass transfer pada stack dan gas buangan") dan subbab berikutnya ("Penerapan mass transfer pada stack dan gas buangan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 6.B hanya membahas perkembangan lapisan batas konsentrasi pada pelat datar dan tidak mengulang uraian subbab berikutnya (&quot;Konveksi massa internal di dalam pipa dan saluran&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan mass transfer pada stack dan gas buangan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 6.B melanjutkan bekal dari subbab sebelumnya (&quot;Definisi koefisien perpindahan massa konvektif k_m&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Konveksi massa internal di dalam pipa dan saluran&quot;) [S3].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mass transfer pada stack dan gas buangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (korelasi Dittus-Boelter untuk aliran turbulen dalam pipa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada perkembangan lapisan batas konsentrasi pada pelat datar meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan mass transfer pada stack dan gas buangan pada kasus nyata</h3></summary>
+  <summary><h3>C. Konveksi massa internal di dalam pipa dan saluran</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menjelaskan peralihan daerah masukan (entry region) menuju profil konsentrasi berkembang penuh. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian model teoretis untuk mass transfer pada stack dan gas buangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mass transfer pada stack dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 6.C mengenai konveksi massa internal di dalam pipa dan saluran, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa konvektif dan konsep lapisan batas [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan mass transfer pada stack dalam model teoretis untuk mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada konveksi massa internal di dalam pipa dan saluran [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mass transfer pada stack dan gas buangan dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — sirip memperluas luas; efisiensinya di bawah 100%. Pembaca dikenalkan pada kosakata pokoknya — mass transfer pada stack; gas buangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk mass transfer pada stack dan gas buangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mass transfer pada stack dan gas buangan bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 6.C mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Tulis ulang soal mass transfer pada stack dan gas buangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk konveksi massa internal di dalam pipa dan saluran.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk mass transfer pada stack dan gas buangan diambil kasus yang memuat mass transfer pada stack, lalu mass transfer pada stack dan gas buangan dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mass transfer pada stack dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mass transfer pada stack dan gas buangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menjelaskan peralihan daerah masukan (entry region) menuju profil konsentrasi berkembang penuh. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 6.C hanya membahas konveksi massa internal di dalam pipa dan saluran dan tidak mengulang uraian subbab berikutnya (&quot;Pengaruh rezim laminar dan turbulen terhadap pengangkutan massa&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan model teoretis untuk mass transfer pada stack dan gas buangan dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 6.C melanjutkan bekal dari subbab sebelumnya (&quot;Perkembangan lapisan batas konsentrasi pada pelat datar&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Pengaruh rezim laminar dan turbulen terhadap pengangkutan massa&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mass transfer pada stack dan gas buangan, kekeliruan khas pembaca adalah tertukar antara mass transfer pada stack dan gas buangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang sering muncul pada konveksi massa internal di dalam pipa dan saluran meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai mass transfer pada stack dan gas buangan</h3></summary>
+  <summary><h3>D. Pengaruh rezim laminar dan turbulen terhadap pengangkutan massa</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menunjukkan peran pusaran turbulen (eddy diffusivity) dalam meningkatkan laju transfer dibandingkan difusi molekuler. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian model teoretis untuk mass transfer pada stack dan gas buangan. Pada akhir subbab, pembaca sanggup membedakan mass transfer pada stack dari gas buangan dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk mass transfer pada stack dan gas buangan.</p>
+  <p>Setelah mempelajari subbab 6.D mengenai pengaruh rezim laminar dan turbulen terhadap pengangkutan massa, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa konvektif dan konsep lapisan batas [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai mass transfer pada stack dalam model teoretis untuk mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada pengaruh rezim laminar dan turbulen terhadap pengangkutan massa [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mass transfer pada stack dan gas buangan sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Unsur istilah yang menyusunnya (mass transfer pada stack; gas buangan) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk mass transfer pada stack dan gas buangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mass transfer pada stack dan gas buangan diringkas oleh pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 6.D mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Berangkat dari definisi mass transfer pada stack dan gas buangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk pengaruh rezim laminar dan turbulen terhadap pengangkutan massa.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mass transfer pada stack dari awal sampai akhir: rumusan soal, penerapan pakem Fourier: q = -k A dT/dx pada konduksi tunak pada mass transfer pada stack dan gas buangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mass transfer pada stack yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mass transfer pada stack dan gas buangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Menunjukkan peran pusaran turbulen (eddy diffusivity) dalam meningkatkan laju transfer dibandingkan difusi molekuler. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Penerapan mass transfer pada stack dan gas buangan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 6.D hanya membahas pengaruh rezim laminar dan turbulen terhadap pengangkutan massa dan tidak mengulang uraian subbab berikutnya (&quot;Evaluasi konsentrasi film rata-rata pada sifat fluida berubah&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan mass transfer pada stack dan gas buangan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mass transfer pada stack dan gas buangan sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 6.D melanjutkan bekal dari subbab sebelumnya (&quot;Konveksi massa internal di dalam pipa dan saluran&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Evaluasi konsentrasi film rata-rata pada sifat fluida berubah&quot;) [S3].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mass transfer pada stack dan gas buangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk mass transfer pada stack dan gas buangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang sering muncul pada pengaruh rezim laminar dan turbulen terhadap pengangkutan massa meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan</h3></summary>
+  <summary><h3>E. Evaluasi konsentrasi film rata-rata pada sifat fluida berubah</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menetapkan prosedur pemilihan suhu dan komposisi film sebagai titik evaluasi viskositas serta D_AB. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian model teoretis untuk mass transfer pada stack dan gas buangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mass transfer pada stack — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 6.E mengenai evaluasi konsentrasi film rata-rata pada sifat fluida berubah, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa konvektif dan konsep lapisan batas [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang mass transfer pada stack dalam model teoretis untuk mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada evaluasi konsentrasi film rata-rata pada sifat fluida berubah [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mass transfer pada stack dan gas buangan dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — faktor pengotoran menurunkan kinerja penukar kalor berjalan. Pembaca dikenalkan pada kosakata pokoknya — mass transfer pada stack; gas buangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk mass transfer pada stack dan gas buangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mass transfer pada stack dan gas buangan bertumpu pada pakem kelompok ini: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 6.E mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Tulis ulang soal mass transfer pada stack dan gas buangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk evaluasi konsentrasi film rata-rata pada sifat fluida berubah.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk mass transfer pada stack dan gas buangan diambil kasus yang memuat mass transfer pada stack, lalu mass transfer pada stack dan gas buangan dikerjakan mengikuti pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mass transfer pada stack dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mass transfer pada stack dan gas buangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Menetapkan prosedur pemilihan suhu dan komposisi film sebagai titik evaluasi viskositas serta D_AB. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai mass transfer pada stack dan gas buangan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 6.E hanya membahas evaluasi konsentrasi film rata-rata pada sifat fluida berubah dan tidak mengulang uraian pembuka Bab 7. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan model teoretis untuk mass transfer pada stack dan gas buangan dengan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 6.E melanjutkan bekal dari subbab sebelumnya (&quot;Pengaruh rezim laminar dan turbulen terhadap pengangkutan massa&quot;) dan menjadi pijakan langsung bagi pembuka Bab 7 [S3].</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam mass transfer pada stack dan gas buangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian model teoretis untuk mass transfer pada stack dan gas buangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mass transfer pada stack tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam mass transfer pada stack dalam model teoretis untuk mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mass transfer pada stack dan gas buangan, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Istilah penyusunnya — mass transfer pada stack; gas buangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk mass transfer pada stack dan gas buangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mass transfer pada stack dan gas buangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mass transfer pada stack dan gas buangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk mass transfer pada stack dan gas buangan yang memuat mass transfer pada stack: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada mass transfer pada stack dan gas buangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mass transfer pada stack diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mass transfer pada stack dan gas buangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk mass transfer pada stack dan gas buangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan") dan subbab berikutnya ("Sintesis sementara mengenai mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai mass transfer pada stack dan gas buangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian model teoretis untuk mass transfer pada stack dan gas buangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mass transfer pada stack dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai mass transfer pada stack dalam model teoretis untuk mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mass transfer pada stack dan gas buangan sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (mass transfer pada stack; gas buangan) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk mass transfer pada stack dan gas buangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mass transfer pada stack dan gas buangan diringkas oleh pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mass transfer pada stack dan gas buangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mass transfer pada stack dari awal sampai akhir: rumusan soal, penerapan pakem Fourier: q = -k A dT/dx pada konduksi tunak pada mass transfer pada stack dan gas buangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mass transfer pada stack yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mass transfer pada stack dan gas buangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk mass transfer pada stack dan gas buangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk mass transfer pada stack dan gas buangan untuk dipakai pada bab berikutnya, "Mekanisme di balik penguapan dan absorption". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sirip memperluas luas; efisiensinya di bawah 100%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mass transfer pada stack dan gas buangan sebagai bahan mentahnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada evaluasi konsentrasi film rata-rata pada sifat fluida berubah meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Mekanisme di balik penguapan dan absorption</h2></summary>
+<summary><h2>Bab 7: Bilangan Tak Berdimensi: Sherwood, Schmidt, dan Lewis</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian penguapan dan absorption dan kedudukannya dalam bab ini; Mekanisme penguapan dan absorption langkah demi langkah; Batas keabsahan dan kegagalan model penguapan dan absorption; Salah tafsir yang lazim mengenai penguapan dan absorption. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik penguapan dan absorption sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan makna fisik tiga bilangan tak berdimensi utama dalam perpindahan massa konvektif beserta penerapannya pada sistem udara-uap air menurut [S1] dan [S3].</p>
 
   <details>
-  <summary><h3>A. Pengertian penguapan dan absorption dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Bilangan Schmidt (Sc = ν/D_AB) sebagai nisbah difusi momentum dan massa</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menafsirkan perbandingan ketebalan lapisan batas kecepatan terhadap lapisan batas konsentrasi. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian mekanisme di balik penguapan dan absorption. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penguapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 7.A mengenai bilangan schmidt (sc = ν/d_ab) sebagai nisbah difusi momentum dan massa, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan bilangan tak berdimensi: sherwood, schmidt, dan lewis [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian penguapan dalam mekanisme di balik penguapan dan absorption</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada bilangan schmidt (sc = ν/d_ab) sebagai nisbah difusi momentum dan massa [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penguapan dan absorption, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — penguapan; absorption — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik penguapan dan absorption. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penguapan dan absorption.</p>
+  <p>Prosedur analisis pada subbab 7.A mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penguapan dan absorption, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk bilangan schmidt (sc = ν/d_ab) sebagai nisbah difusi momentum dan massa.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik penguapan dan absorption yang memuat penguapan: diketahui dan ditanyakan ditulis lebih dulu, pakem sirip memperluas luas; efisiensinya di bawah 100% diterapkan pada penguapan dan absorption baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penguapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penguapan dan absorption, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menafsirkan perbandingan ketebalan lapisan batas kecepatan terhadap lapisan batas konsentrasi. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik penguapan dan absorption dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme penguapan dan absorption langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 7.A hanya membahas bilangan schmidt (sc = ν/d_ab) sebagai nisbah difusi momentum dan massa dan tidak mengulang uraian subbab berikutnya (&quot;Bilangan Sherwood (Sh = k_m L/D_AB) sebagai analog bilangan Nusselt&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penguapan dan absorption meletakkan bekal bagi seluruh rangkaian mekanisme di balik penguapan dan absorption. Ke depan, hasilnya diteruskan ke "Mekanisme penguapan dan absorption langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Fourier: q = -k A dT/dx pada konduksi tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme penguapan dan absorption langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian mekanisme di balik penguapan dan absorption. Pada akhir subbab, pembaca sanggup membedakan penguapan dari absorption dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik penguapan dan absorption.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penguapan dalam mekanisme di balik penguapan dan absorption</li>
-    <li>Pokok absorption langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penguapan dan absorption dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Pembaca dikenalkan pada kosakata pokoknya — penguapan; absorption — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik penguapan dan absorption, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penguapan dan absorption bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penguapan dan absorption dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik penguapan dan absorption diambil kasus yang memuat penguapan, lalu penguapan dan absorption dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penguapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penguapan dan absorption harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik penguapan dan absorption. Ruang subbab sebelumnya ("Pengertian penguapan dan absorption dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penguapan dan absorption dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik penguapan dan absorption dengan pakem sirip memperluas luas; efisiensinya di bawah 100%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 7.A melanjutkan bekal dari penutup Bab 6 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Bilangan Sherwood (Sh = k_m L/D_AB) sebagai analog bilangan Nusselt&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada penguapan dan absorption, kekeliruan khas pembaca adalah tertukar antara penguapan dan absorption, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang sering muncul pada bilangan schmidt (sc = ν/d_ab) sebagai nisbah difusi momentum dan massa meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model penguapan dan absorption</h3></summary>
+  <summary><h3>B. Bilangan Sherwood (Sh = k_m L/D_AB) sebagai analog bilangan Nusselt</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghubungkan rasio transfer massa konvektif terhadap difusi molekuler murni pada dimensi karakteristik L. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian mekanisme di balik penguapan dan absorption. Pada akhir subbab, pembaca sanggup membedakan penguapan dari absorption dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik penguapan dan absorption.</p>
+  <p>Setelah mempelajari subbab 7.B mengenai bilangan sherwood (sh = k_m l/d_ab) sebagai analog bilangan nusselt, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan bilangan tak berdimensi: sherwood, schmidt, dan lewis [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik penguapan dan absorption</li>
-    <li>Pokok kegagalan model penguapan pada subbab ini</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada bilangan sherwood (sh = k_m l/d_ab) sebagai analog bilangan nusselt [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penguapan dan absorption sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Pembaca dikenalkan pada kosakata pokoknya — penguapan; absorption — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik penguapan dan absorption, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penguapan dan absorption diringkas oleh pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 7.B mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Berangkat dari definisi penguapan dan absorption pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk bilangan sherwood (sh = k_m l/d_ab) sebagai analog bilangan nusselt.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penguapan dari awal sampai akhir: rumusan soal, penerapan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 pada penguapan dan absorption, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penguapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penguapan dan absorption dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Menghubungkan rasio transfer massa konvektif terhadap difusi molekuler murni pada dimensi karakteristik L. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik penguapan dan absorption. Ruang subbab sebelumnya ("Mekanisme penguapan dan absorption langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 7.B hanya membahas bilangan sherwood (sh = k_m l/d_ab) sebagai analog bilangan nusselt dan tidak mengulang uraian subbab berikutnya (&quot;Bilangan Lewis (Le = α/D_AB) sebagai penghubung kalor dan massa&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penguapan dan absorption langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sirip memperluas luas; efisiensinya di bawah 100%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penguapan dan absorption sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai penguapan dan absorption</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian mekanisme di balik penguapan dan absorption. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penguapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penguapan dalam mekanisme di balik penguapan dan absorption</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penguapan dan absorption sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Unsur istilah yang menyusunnya (penguapan; absorption) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik penguapan dan absorption umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penguapan dan absorption diringkas oleh pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penguapan dan absorption pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penguapan dari awal sampai akhir: rumusan soal, penerapan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 pada penguapan dan absorption, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penguapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penguapan dan absorption dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik penguapan dan absorption. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penguapan dan absorption") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penguapan dan absorption" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penguapan dan absorption sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 7.B melanjutkan bekal dari subbab sebelumnya (&quot;Bilangan Schmidt (Sc = ν/D_AB) sebagai nisbah difusi momentum dan massa&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Bilangan Lewis (Le = α/D_AB) sebagai penghubung kalor dan massa&quot;) [S3].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penguapan dan absorption rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik penguapan dan absorption. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang sering muncul pada bilangan sherwood (sh = k_m l/d_ab) sebagai analog bilangan nusselt meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang penguapan dan absorption</h3></summary>
+  <summary><h3>C. Bilangan Lewis (Le = α/D_AB) sebagai penghubung kalor dan massa</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengevaluasi kesetaraan difusivitas termal terhadap difusivitas massa pada proses penguapan dan pengeringan. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian mekanisme di balik penguapan dan absorption. Pada akhir subbab, pembaca sanggup membedakan penguapan dari absorption dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik penguapan dan absorption.</p>
+  <p>Setelah mempelajari subbab 7.C mengenai bilangan lewis (le = α/d_ab) sebagai penghubung kalor dan massa, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan bilangan tak berdimensi: sherwood, schmidt, dan lewis [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penguapan dalam mekanisme di balik penguapan dan absorption</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada bilangan lewis (le = α/d_ab) sebagai penghubung kalor dan massa [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penguapan dan absorption dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Unsur istilah yang menyusunnya (penguapan; absorption) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik penguapan dan absorption umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penguapan dan absorption bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 7.C mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Tulis ulang soal penguapan dan absorption dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk bilangan lewis (le = α/d_ab) sebagai penghubung kalor dan massa.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik penguapan dan absorption diambil kasus yang memuat penguapan, lalu penguapan dan absorption dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penguapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penguapan dan absorption harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Mengevaluasi kesetaraan difusivitas termal terhadap difusivitas massa pada proses penguapan dan pengeringan. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik penguapan dan absorption. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penguapan dan absorption") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 7.C hanya membahas bilangan lewis (le = α/d_ab) sebagai penghubung kalor dan massa dan tidak mengulang uraian subbab berikutnya (&quot;Studi kasus evaluasi Sc, Pr, dan Le campuran udara–uap air 25 °C&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penguapan dan absorption" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik penguapan dan absorption dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 7.C melanjutkan bekal dari subbab sebelumnya (&quot;Bilangan Sherwood (Sh = k_m L/D_AB) sebagai analog bilangan Nusselt&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Studi kasus evaluasi Sc, Pr, dan Le campuran udara–uap air 25 °C&quot;) [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada bilangan lewis (le = α/d_ab) sebagai penghubung kalor dan massa meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam penguapan dan absorption</h3></summary>
+  <summary><h3>D. Studi kasus evaluasi Sc, Pr, dan Le campuran udara–uap air 25 °C</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghitung Sc = 0,600, Pr = 0,706, dan Le = 0,850 dari ν = 1,56×10⁻⁵, α = 2,21×10⁻⁵, dan D_AB = 2,6×10⁻⁵ m²/s. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian mekanisme di balik penguapan dan absorption. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penguapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 7.D mengenai studi kasus evaluasi sc, pr, dan le campuran udara–uap air 25 °c, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan bilangan tak berdimensi: sherwood, schmidt, dan lewis [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam penguapan dalam mekanisme di balik penguapan dan absorption</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada studi kasus evaluasi sc, pr, dan le campuran udara–uap air 25 °c [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penguapan dan absorption dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — penguapan; absorption — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik penguapan dan absorption. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penguapan dan absorption bertumpu pada pakem kelompok ini: LMTD lawan metode NTU-effectiveness pada penukar kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 7.D mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Tulis ulang soal penguapan dan absorption dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk studi kasus evaluasi sc, pr, dan le campuran udara–uap air 25 °c.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik penguapan dan absorption diambil kasus yang memuat penguapan, lalu penguapan dan absorption dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penguapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penguapan dan absorption harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menghitung Sc = 0,600, Pr = 0,706, dan Le = 0,850 dari ν = 1,56×10⁻⁵, α = 2,21×10⁻⁵, dan D_AB = 2,6×10⁻⁵ m²/s. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik penguapan dan absorption dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 7.D hanya membahas studi kasus evaluasi sc, pr, dan le campuran udara–uap air 25 °c dan tidak mengulang uraian subbab berikutnya (&quot;Bilangan Peclet massa dan interpretasi dominasi adveksi&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penguapan dan absorption" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik penguapan dan absorption untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik penguapan dan absorption dengan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 7.D melanjutkan bekal dari subbab sebelumnya (&quot;Bilangan Lewis (Le = α/D_AB) sebagai penghubung kalor dan massa&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Bilangan Peclet massa dan interpretasi dominasi adveksi&quot;) [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada studi kasus evaluasi sc, pr, dan le campuran udara–uap air 25 °c meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Bilangan Peclet massa dan interpretasi dominasi adveksi</h3></summary>
+
+  <p><strong>Brief:</strong> Menentukan kapan laju aliran ruah mengungguli difusi aksial di dalam saluran pipa. [S3]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 7.E mengenai bilangan peclet massa dan interpretasi dominasi adveksi, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan bilangan tak berdimensi: sherwood, schmidt, dan lewis [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada bilangan peclet massa dan interpretasi dominasi adveksi [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 7.E mengikuti urutan baku [S3]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk bilangan peclet massa dan interpretasi dominasi adveksi.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S3]: Menentukan kapan laju aliran ruah mengungguli difusi aksial di dalam saluran pipa. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 7.E hanya membahas bilangan peclet massa dan interpretasi dominasi adveksi dan tidak mengulang uraian subbab berikutnya (&quot;Perbandingan nilai Sc khas pada fase gas dibandingkan fase cair&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 7.E melanjutkan bekal dari subbab sebelumnya (&quot;Studi kasus evaluasi Sc, Pr, dan Le campuran udara–uap air 25 °C&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Perbandingan nilai Sc khas pada fase gas dibandingkan fase cair&quot;) [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada bilangan peclet massa dan interpretasi dominasi adveksi meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan nilai Sc khas pada fase gas dibandingkan fase cair</h3></summary>
+
+  <p><strong>Brief:</strong> Menjelaskan mengapa cairan memiliki Sc sangat tinggi (~10²–10³) sehingga lapisan batas massanya sangat tipis. [S2]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 7.F mengenai perbandingan nilai sc khas pada fase gas dibandingkan fase cair, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan bilangan tak berdimensi: sherwood, schmidt, dan lewis [S2].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada perbandingan nilai sc khas pada fase gas dibandingkan fase cair [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 7.F mengikuti urutan baku [S2]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk perbandingan nilai sc khas pada fase gas dibandingkan fase cair.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S2]: Menjelaskan mengapa cairan memiliki Sc sangat tinggi (~10²–10³) sehingga lapisan batas massanya sangat tipis. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 7.F hanya membahas perbandingan nilai sc khas pada fase gas dibandingkan fase cair dan tidak mengulang uraian pembuka Bab 8. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 7.F melanjutkan bekal dari subbab sebelumnya (&quot;Bilangan Peclet massa dan interpretasi dominasi adveksi&quot;) dan menjadi pijakan langsung bagi pembuka Bab 8 [S2].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada perbandingan nilai sc khas pada fase gas dibandingkan fase cair meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar</h2></summary>
+<summary><h2>Bab 8: Korelasi Konveksi Massa di Dalam Pipa dan Aliran Eksternal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui bukti, data, dan contoh pendukung aplikasi pada pengeringan dan penyaringan pengantar; Penerapan aplikasi pada pengeringan dan penyaringan pengantar pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi pada pengeringan dan penyaringan pengantar; Pertanyaan terbuka terkait aplikasi pada pengeringan dan penyaringan pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum korelasi empiris dan analitik terpenting untuk menghitung k_m pada pipa sirkular, pelat datar, silinder, dan bola mengacu pada [S1] dan [S3].</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung aplikasi pada pengeringan dan penyaringan pengantar</h3></summary>
+  <summary><h3>A. Korelasi aliran turbulen internal analog Dittus–Boelter</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menerapkan Sh = 0,023 Re^0,8 Sc^0,4 beserta batas keabsahan bilangan Reynolds dan Schmidt. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pengeringan dan penyaringan pengantar secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi pada pengeringan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 8.A mengenai korelasi aliran turbulen internal analog dittus–boelter, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan korelasi konveksi massa di dalam pipa dan aliran eksternal [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi pada pengeringan pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada korelasi aliran turbulen internal analog dittus–boelter [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pengeringan dan penyaringan pengantar, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Unsur istilah yang menyusunnya (aplikasi pada pengeringan; penyaringan pengantar) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pengeringan dan penyaringan pengantar.</p>
+  <p>Prosedur analisis pada subbab 8.A mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk korelasi aliran turbulen internal analog dittus–boelter.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar yang memuat aplikasi pada pengeringan: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada aplikasi pada pengeringan dan penyaringan pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pengeringan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menerapkan Sh = 0,023 Re^0,8 Sc^0,4 beserta batas keabsahan bilangan Reynolds dan Schmidt. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan aplikasi pada pengeringan dan penyaringan pengantar pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 8.A hanya membahas korelasi aliran turbulen internal analog dittus–boelter dan tidak mengulang uraian subbab berikutnya (&quot;Studi kasus transfer massa dalam pipa d = 50 mm, u = 2 m/s&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi pada pengeringan dan penyaringan pengantar meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi pada pengeringan dan penyaringan pengantar pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan aplikasi pada pengeringan dan penyaringan pengantar pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pengeringan dan penyaringan pengantar secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi pada pengeringan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi pada pengeringan dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar</li>
-    <li>Pokok penyaringan pengantar pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pengeringan dan penyaringan pengantar, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — aplikasi pada pengeringan; penyaringan pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pengeringan dan penyaringan pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar yang memuat aplikasi pada pengeringan: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada aplikasi pada pengeringan dan penyaringan pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pengeringan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi pada pengeringan dan penyaringan pengantar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi pada pengeringan dan penyaringan pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi pada pengeringan dan penyaringan pengantar" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pengeringan dan penyaringan pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi pada pengeringan dan penyaringan pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem LMTD lawan metode NTU-effectiveness pada penukar kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 8.A melanjutkan bekal dari penutup Bab 7 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Studi kasus transfer massa dalam pipa d = 50 mm, u = 2 m/s&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi pada pengeringan dan penyaringan pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fourier: q = -k A dT/dx pada konduksi tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada korelasi aliran turbulen internal analog dittus–boelter meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi pada pengeringan dan penyaringan pengantar</h3></summary>
+  <summary><h3>B. Studi kasus transfer massa dalam pipa d = 50 mm, u = 2 m/s</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghitung Re = 6.410, Sh = 20,82, dan koefisien transfer massa k_m = 0,01083 m/s pada sistem udara–uap air. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pengeringan dan penyaringan pengantar secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi pada pengeringan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 8.B mengenai studi kasus transfer massa dalam pipa d = 50 mm, u = 2 m/s, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan korelasi konveksi massa di dalam pipa dan aliran eksternal [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar</li>
-    <li>Pokok kegagalan model aplikasi pada pengeringan pada subbab ini</li>
-    <li>Pokok penyaringan pengantar pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada studi kasus transfer massa dalam pipa d = 50 mm, u = 2 m/s [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi pada pengeringan dan penyaringan pengantar sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Unsur istilah yang menyusunnya (aplikasi pada pengeringan; penyaringan pengantar) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi pada pengeringan dan penyaringan pengantar diringkas oleh pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 8.B mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Berangkat dari definisi aplikasi pada pengeringan dan penyaringan pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk studi kasus transfer massa dalam pipa d = 50 mm, u = 2 m/s.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi pada pengeringan dari awal sampai akhir: rumusan soal, penerapan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 pada aplikasi pada pengeringan dan penyaringan pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi pada pengeringan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi pada pengeringan dan penyaringan pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menghitung Re = 6.410, Sh = 20,82, dan koefisien transfer massa k_m = 0,01083 m/s pada sistem udara–uap air. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Ruang subbab sebelumnya ("Penerapan aplikasi pada pengeringan dan penyaringan pengantar pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi pada pengeringan dan penyaringan pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 8.B hanya membahas studi kasus transfer massa dalam pipa d = 50 mm, u = 2 m/s dan tidak mengulang uraian subbab berikutnya (&quot;Korelasi pelat datar laminar dan turbulen untuk penguapan permukaan&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi pada pengeringan dan penyaringan pengantar pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pengeringan dan penyaringan pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi pada pengeringan dan penyaringan pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi pada pengeringan dan penyaringan pengantar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi pada pengeringan dan penyaringan pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pengeringan dan penyaringan pengantar secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Pada akhir subbab, pembaca sanggup membedakan aplikasi pada pengeringan dari penyaringan pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi pada pengeringan dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar</li>
-    <li>Pokok penyaringan pengantar pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pengeringan dan penyaringan pengantar, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Istilah penyusunnya — aplikasi pada pengeringan; penyaringan pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pengeringan dan penyaringan pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar yang memuat aplikasi pada pengeringan: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan diterapkan pada aplikasi pada pengeringan dan penyaringan pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pengeringan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi pada pengeringan dan penyaringan pengantar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi pada pengeringan dan penyaringan pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi pada pengeringan dan penyaringan pengantar" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pengeringan dan penyaringan pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi pada pengeringan dan penyaringan pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem LMTD lawan metode NTU-effectiveness pada penukar kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi pada pengeringan dan penyaringan pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pengeringan dan penyaringan pengantar secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi pada pengeringan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi pada pengeringan dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar</li>
-    <li>Pokok penyaringan pengantar pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi pada pengeringan dan penyaringan pengantar sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Istilah penyusunnya — aplikasi pada pengeringan; penyaringan pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi pada pengeringan dan penyaringan pengantar diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi pada pengeringan dan penyaringan pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi pada pengeringan dari awal sampai akhir: rumusan soal, penerapan pakem Fourier: q = -k A dT/dx pada konduksi tunak pada aplikasi pada pengeringan dan penyaringan pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi pada pengeringan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi pada pengeringan dan penyaringan pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi pada pengeringan dan penyaringan pengantar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi pada pengeringan dan penyaringan pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi pada pengeringan dan penyaringan pengantar" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pengeringan dan penyaringan pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi pada pengeringan dan penyaringan pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi pada pengeringan dan penyaringan pengantar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi pada pengeringan dan penyaringan pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pengeringan dan penyaringan pengantar secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Pada akhir subbab, pembaca sanggup membedakan aplikasi pada pengeringan dari penyaringan pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi pada pengeringan dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar</li>
-    <li>Pokok penyaringan pengantar pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pengeringan dan penyaringan pengantar, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Istilah penyusunnya — aplikasi pada pengeringan; penyaringan pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pengeringan dan penyaringan pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar yang memuat aplikasi pada pengeringan: diketahui dan ditanyakan ditulis lebih dulu, pakem Fourier: q = -k A dT/dx pada konduksi tunak diterapkan pada aplikasi pada pengeringan dan penyaringan pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pengeringan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi pada pengeringan dan penyaringan pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi pada pengeringan dan penyaringan pengantar" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pengeringan dan penyaringan pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aplikasi pada pengeringan dan penyaringan pengantar untuk dipakai pada bab berikutnya, "Keterkaitan penguapan dan absorption dengan bahasan lain di buku ini". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 8.B melanjutkan bekal dari subbab sebelumnya (&quot;Korelasi aliran turbulen internal analog Dittus–Boelter&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Korelasi pelat datar laminar dan turbulen untuk penguapan permukaan&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi pada pengeringan dan penyaringan pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada studi kasus transfer massa dalam pipa d = 50 mm, u = 2 m/s meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Korelasi pelat datar laminar dan turbulen untuk penguapan permukaan</h3></summary>
+
+  <p><strong>Brief:</strong> Menghitung rata-rata Sh_L pada kolam terbuka atau baki pengering berembus udara. [S3]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 8.C mengenai korelasi pelat datar laminar dan turbulen untuk penguapan permukaan, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan korelasi konveksi massa di dalam pipa dan aliran eksternal [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada korelasi pelat datar laminar dan turbulen untuk penguapan permukaan [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 8.C mengikuti urutan baku [S3]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk korelasi pelat datar laminar dan turbulen untuk penguapan permukaan.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S3]: Menghitung rata-rata Sh_L pada kolam terbuka atau baki pengering berembus udara. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 8.C hanya membahas korelasi pelat datar laminar dan turbulen untuk penguapan permukaan dan tidak mengulang uraian subbab berikutnya (&quot;Korelasi bola (Ranz–Marshall) pada tetesan dan partikel padat&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 8.C melanjutkan bekal dari subbab sebelumnya (&quot;Studi kasus transfer massa dalam pipa d = 50 mm, u = 2 m/s&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Korelasi bola (Ranz–Marshall) pada tetesan dan partikel padat&quot;) [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada korelasi pelat datar laminar dan turbulen untuk penguapan permukaan meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Korelasi bola (Ranz–Marshall) pada tetesan dan partikel padat</h3></summary>
+
+  <p><strong>Brief:</strong> Menggunakan Sh = 2 + 0,6 Re^0,5 Sc^(1/3) untuk analisis penguapan tetesan semprot. [S3]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 8.D mengenai korelasi bola (ranz–marshall) pada tetesan dan partikel padat, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan korelasi konveksi massa di dalam pipa dan aliran eksternal [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada korelasi bola (ranz–marshall) pada tetesan dan partikel padat [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 8.D mengikuti urutan baku [S3]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk korelasi bola (ranz–marshall) pada tetesan dan partikel padat.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S3]: Menggunakan Sh = 2 + 0,6 Re^0,5 Sc^(1/3) untuk analisis penguapan tetesan semprot. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 8.D hanya membahas korelasi bola (ranz–marshall) pada tetesan dan partikel padat dan tidak mengulang uraian subbab berikutnya (&quot;Batasan korelasi empiris dan koreksi variasi sifat fisik&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 8.D melanjutkan bekal dari subbab sebelumnya (&quot;Korelasi pelat datar laminar dan turbulen untuk penguapan permukaan&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Batasan korelasi empiris dan koreksi variasi sifat fisik&quot;) [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada korelasi bola (ranz–marshall) pada tetesan dan partikel padat meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Batasan korelasi empiris dan koreksi variasi sifat fisik</h3></summary>
+
+  <p><strong>Brief:</strong> Mencegah ekstrapolasi korelasi di luar rentang Re, Sc, atau rasio L/d yang diuji eksperimen. [S3]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 8.E mengenai batasan korelasi empiris dan koreksi variasi sifat fisik, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan korelasi konveksi massa di dalam pipa dan aliran eksternal [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada batasan korelasi empiris dan koreksi variasi sifat fisik [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 8.E mengikuti urutan baku [S3]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk batasan korelasi empiris dan koreksi variasi sifat fisik.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S3]: Mencegah ekstrapolasi korelasi di luar rentang Re, Sc, atau rasio L/d yang diuji eksperimen. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 8.E hanya membahas batasan korelasi empiris dan koreksi variasi sifat fisik dan tidak mengulang uraian pembuka Bab 9. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 8.E melanjutkan bekal dari subbab sebelumnya (&quot;Korelasi bola (Ranz–Marshall) pada tetesan dan partikel padat&quot;) dan menjadi pijakan langsung bagi pembuka Bab 9 [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada batasan korelasi empiris dan koreksi variasi sifat fisik meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Keterkaitan penguapan dan absorption dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 9: Analogi Perpindahan Kalor dan Massa (Chilton–Colburn)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar penguapan dan absorption; Bukti, data, dan contoh pendukung penguapan dan absorption; Penerapan penguapan dan absorption pada kasus nyata; Batas keabsahan dan kegagalan model penguapan dan absorption. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan penguapan dan absorption dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas keserupaan struktur persamaan diferensial energi dan spesies sehingga data perpindahan kalor dapat digunakan untuk memprediksi perpindahan massa sesuai [S1] dan [S3].</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar penguapan dan absorption</h3></summary>
+  <summary><h3>A. Analogi Reynolds dan syarat berlakunya Pr = Sc = 1</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Memahami landasan teoretis kesetaraan gesekan, kalor, dan massa pada kondisi ideal. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penguapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 9.A mengenai analogi reynolds dan syarat berlakunya pr = sc = 1, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan analogi perpindahan kalor dan massa (chilton–colburn) [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar penguapan pada subbab ini</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada analogi reynolds dan syarat berlakunya pr = sc = 1 [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penguapan dan absorption dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — penguapan; absorption — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penguapan dan absorption bertumpu pada pakem kelompok ini: LMTD lawan metode NTU-effectiveness pada penukar kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 9.A mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Tulis ulang soal penguapan dan absorption dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk analogi reynolds dan syarat berlakunya pr = sc = 1.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan penguapan dan absorption dengan bahasan lain di buku ini diambil kasus yang memuat penguapan, lalu penguapan dan absorption dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penguapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penguapan dan absorption harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Memahami landasan teoretis kesetaraan gesekan, kalor, dan massa pada kondisi ideal. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 9.A hanya membahas analogi reynolds dan syarat berlakunya pr = sc = 1 dan tidak mengulang uraian subbab berikutnya (&quot;Faktor Colburn j_H dan j_D pada rentang Pr dan Sc luas&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penguapan dan absorption meletakkan bekal bagi seluruh rangkaian keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan penguapan dan absorption dengan bahasan lain di buku ini dengan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 9.A melanjutkan bekal dari penutup Bab 8 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Faktor Colburn j_H dan j_D pada rentang Pr dan Sc luas&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada penguapan dan absorption, kekeliruan khas pembaca adalah tertukar antara penguapan dan absorption, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang sering muncul pada analogi reynolds dan syarat berlakunya pr = sc = 1 meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung penguapan dan absorption</h3></summary>
+  <summary><h3>B. Faktor Colburn j_H dan j_D pada rentang Pr dan Sc luas</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menurunkan hubungan j_D = j_H → h/(ρ c_p k_m) = Le^(2/3). [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penguapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 9.B mengenai faktor colburn j_h dan j_d pada rentang pr dan sc luas, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan analogi perpindahan kalor dan massa (chilton–colburn) [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung penguapan pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Prinsip dasar dan persamaan pengatur pada faktor colburn j_h dan j_d pada rentang pr dan sc luas [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penguapan dan absorption, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Istilah penyusunnya — penguapan; absorption — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penguapan dan absorption.</p>
+  <p>Prosedur analisis pada subbab 9.B mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penguapan dan absorption, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk faktor colburn j_h dan j_d pada rentang pr dan sc luas.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan penguapan dan absorption dengan bahasan lain di buku ini yang memuat penguapan: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan diterapkan pada penguapan dan absorption baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penguapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penguapan dan absorption, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Menurunkan hubungan j_D = j_H → h/(ρ c_p k_m) = Le^(2/3). Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar penguapan dan absorption") dan subbab berikutnya ("Penerapan penguapan dan absorption pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 9.B hanya membahas faktor colburn j_h dan j_d pada rentang pr dan sc luas dan tidak mengulang uraian subbab berikutnya (&quot;Studi kasus estimasi k_m dari h = 15 W/(m²·K) untuk udara–uap air&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar penguapan dan absorption" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan penguapan dan absorption pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan penguapan dan absorption pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penguapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan penguapan dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini</li>
-    <li>Pokok absorption pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penguapan dan absorption dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (penguapan; absorption) diurai lebih dulu, sebab kekeliruan pada keterkaitan penguapan dan absorption dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penguapan dan absorption bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penguapan dan absorption dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan penguapan dan absorption dengan bahasan lain di buku ini diambil kasus yang memuat penguapan, lalu penguapan dan absorption dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penguapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penguapan dan absorption harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan penguapan dan absorption dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung penguapan dan absorption") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung penguapan dan absorption" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan penguapan dan absorption dengan bahasan lain di buku ini dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 9.B melanjutkan bekal dari subbab sebelumnya (&quot;Analogi Reynolds dan syarat berlakunya Pr = Sc = 1&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Studi kasus estimasi k_m dari h = 15 W/(m²·K) untuk udara–uap air&quot;) [S3].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada penguapan dan absorption, kekeliruan khas pembaca adalah tertukar antara penguapan dan absorption, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang sering muncul pada faktor colburn j_h dan j_d pada rentang pr dan sc luas meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model penguapan dan absorption</h3></summary>
+  <summary><h3>C. Studi kasus estimasi k_m dari h = 15 W/(m²·K) untuk udara–uap air</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghitung k_m = 0,01402 m/s menggunakan ρ = 1,184 kg/m³, c_p = 1.007 J/(kg·K), dan Le = 0,850. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penguapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 9.C mengenai studi kasus estimasi k_m dari h = 15 w/(m²·k) untuk udara–uap air, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan analogi perpindahan kalor dan massa (chilton–colburn) [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model penguapan pada subbab ini</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada studi kasus estimasi k_m dari h = 15 w/(m²·k) untuk udara–uap air [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penguapan dan absorption sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (penguapan; absorption) diurai lebih dulu, sebab kekeliruan pada keterkaitan penguapan dan absorption dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penguapan dan absorption diringkas oleh pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 9.C mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Berangkat dari definisi penguapan dan absorption pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk studi kasus estimasi k_m dari h = 15 w/(m²·k) untuk udara–uap air.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penguapan dari awal sampai akhir: rumusan soal, penerapan pakem Fourier: q = -k A dT/dx pada konduksi tunak pada penguapan dan absorption, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penguapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penguapan dan absorption dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menghitung k_m = 0,01402 m/s menggunakan ρ = 1,184 kg/m³, c_p = 1.007 J/(kg·K), dan Le = 0,850. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan penguapan dan absorption dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan penguapan dan absorption pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 9.C hanya membahas studi kasus estimasi k_m dari h = 15 w/(m²·k) untuk udara–uap air dan tidak mengulang uraian subbab berikutnya (&quot;Kondisi yang menggagalkan analogi kalor–massa&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan penguapan dan absorption pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penguapan dan absorption sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait penguapan dan absorption</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan penguapan dari absorption dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait penguapan dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penguapan dan absorption dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — sirip memperluas luas; efisiensinya di bawah 100%. Pembaca dikenalkan pada kosakata pokoknya — penguapan; absorption — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan penguapan dan absorption dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penguapan dan absorption bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penguapan dan absorption dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan penguapan dan absorption dengan bahasan lain di buku ini diambil kasus yang memuat penguapan, lalu penguapan dan absorption dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penguapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penguapan dan absorption harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan penguapan dan absorption dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penguapan dan absorption") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penguapan dan absorption" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan penguapan dan absorption dengan bahasan lain di buku ini dengan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan penguapan dan absorption</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan penguapan dari absorption dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan penguapan dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penguapan dan absorption dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (penguapan; absorption) diurai lebih dulu, sebab kekeliruan pada keterkaitan penguapan dan absorption dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penguapan dan absorption bertumpu pada pakem kelompok ini: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penguapan dan absorption dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan penguapan dan absorption dengan bahasan lain di buku ini diambil kasus yang memuat penguapan, lalu penguapan dan absorption dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penguapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penguapan dan absorption harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait penguapan dan absorption") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait penguapan dan absorption" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan penguapan dan absorption dengan bahasan lain di buku ini dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 9.C melanjutkan bekal dari subbab sebelumnya (&quot;Faktor Colburn j_H dan j_D pada rentang Pr dan Sc luas&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Kondisi yang menggagalkan analogi kalor–massa&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada penguapan dan absorption, kekeliruan khas pembaca adalah tertukar antara penguapan dan absorption, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang sering muncul pada studi kasus estimasi k_m dari h = 15 w/(m²·k) untuk udara–uap air meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam penguapan dan absorption</h3></summary>
+  <summary><h3>D. Kondisi yang menggagalkan analogi kalor–massa</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengidentifikasi pengaruh radiasi kuat, reaksi kimia homogen, serta pemisahan aliran tumpul (drag bentuk). [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penguapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 9.D mengenai kondisi yang menggagalkan analogi kalor–massa, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan analogi perpindahan kalor dan massa (chilton–colburn) [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam penguapan dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada kondisi yang menggagalkan analogi kalor–massa [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penguapan dan absorption, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — penguapan; absorption — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan penguapan dan absorption dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penguapan dan absorption.</p>
+  <p>Prosedur analisis pada subbab 9.D mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penguapan dan absorption, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk kondisi yang menggagalkan analogi kalor–massa.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan penguapan dan absorption dengan bahasan lain di buku ini yang memuat penguapan: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada penguapan dan absorption baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penguapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penguapan dan absorption, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Mengidentifikasi pengaruh radiasi kuat, reaksi kimia homogen, serta pemisahan aliran tumpul (drag bentuk). Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan penguapan dan absorption dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 9.D hanya membahas kondisi yang menggagalkan analogi kalor–massa dan tidak mengulang uraian subbab berikutnya (&quot;Penerapan analogi pada perancangan pendingin evaporatif dan penukar gas&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan penguapan dan absorption" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan penguapan dan absorption dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn)". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 9.D melanjutkan bekal dari subbab sebelumnya (&quot;Studi kasus estimasi k_m dari h = 15 W/(m²·K) untuk udara–uap air&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Penerapan analogi pada perancangan pendingin evaporatif dan penukar gas&quot;) [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada kondisi yang menggagalkan analogi kalor–massa meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penerapan analogi pada perancangan pendingin evaporatif dan penukar gas</h3></summary>
+
+  <p><strong>Brief:</strong> Menyederhanakan estimasi laju penguapan dari kurva kinerja perpindahan kalor pabrikan. [S1]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 9.E mengenai penerapan analogi pada perancangan pendingin evaporatif dan penukar gas, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan analogi perpindahan kalor dan massa (chilton–colburn) [S1].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada penerapan analogi pada perancangan pendingin evaporatif dan penukar gas [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 9.E mengikuti urutan baku [S1]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk penerapan analogi pada perancangan pendingin evaporatif dan penukar gas.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S1]: Menyederhanakan estimasi laju penguapan dari kurva kinerja perpindahan kalor pabrikan. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 9.E hanya membahas penerapan analogi pada perancangan pendingin evaporatif dan penukar gas dan tidak mengulang uraian pembuka Bab 10. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 9.E melanjutkan bekal dari subbab sebelumnya (&quot;Kondisi yang menggagalkan analogi kalor–massa&quot;) dan menjadi pijakan langsung bagi pembuka Bab 10 [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada penerapan analogi pada perancangan pendingin evaporatif dan penukar gas meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn)</h2></summary>
+<summary><h2>Bab 10: Perpindahan Massa Antar-Fase dan Teori Dua Film</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar analogi perpindahan kalor dan massa (Chilton–Colburn); Bukti, data, dan contoh pendukung analogi perpindahan kalor dan massa (Chilton–Colburn); Penerapan analogi perpindahan kalor dan massa (Chilton–Colburn) pada kasus nyata; Pertanyaan terbuka terkait analogi perpindahan kalor dan massa (Chilton–Colburn). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menganalisis perpindahan massa melewati batas gas–cair menggunakan model dua film dan kesetimbangan antarmuka menurut [S4] dan [S2].</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar analogi perpindahan kalor dan massa (Chilton–Colburn)</h3></summary>
+  <summary><h3>A. Kesetimbangan antarmuka gas–cair dan hukum Henry pengantar</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghubungkan konsentrasi cair x_A,i dengan tekanan parsial gas p_A,i melalui konstanta kelarutan. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analogi perpindahan kalor dan massa (Chilton–Colburn) secara tepat dalam rangkaian besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analogi perpindahan kalor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 10.A mengenai kesetimbangan antarmuka gas–cair dan hukum henry pengantar, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa antar-fase dan teori dua film [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn)</li>
-    <li>Pokok hubungan dasar analogi perpindahan kalor pada subbab ini</li>
-    <li>Pokok massa (Chilton–Colburn) pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada kesetimbangan antarmuka gas–cair dan hukum henry pengantar [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analogi perpindahan kalor dan massa (Chilton–Colburn), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — analogi perpindahan kalor; massa (Chilton–Colburn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analogi perpindahan kalor dan massa (Chilton–Colburn).</p>
+  <p>Prosedur analisis pada subbab 10.A mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analogi perpindahan kalor dan massa (Chilton–Colburn), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk kesetimbangan antarmuka gas–cair dan hukum henry pengantar.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn) yang memuat analogi perpindahan kalor: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada analogi perpindahan kalor dan massa (Chilton–Colburn) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analogi perpindahan kalor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analogi perpindahan kalor dan massa (Chilton–Colburn), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Menghubungkan konsentrasi cair x_A,i dengan tekanan parsial gas p_A,i melalui konstanta kelarutan. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung analogi perpindahan kalor dan massa (Chilton–Colburn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 10.A hanya membahas kesetimbangan antarmuka gas–cair dan hukum henry pengantar dan tidak mengulang uraian subbab berikutnya (&quot;Teori dua film (Whitman) dan resistansi lokal k_G serta k_L&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, analogi perpindahan kalor dan massa (Chilton–Colburn) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung analogi perpindahan kalor dan massa (Chilton–Colburn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 10.A melanjutkan bekal dari penutup Bab 9 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Teori dua film (Whitman) dan resistansi lokal k_G serta k_L&quot;) [S4].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analogi perpindahan kalor dan massa (Chilton–Colburn) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (LMTD lawan metode NTU-effectiveness pada penukar kalor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada kesetimbangan antarmuka gas–cair dan hukum henry pengantar meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung analogi perpindahan kalor dan massa (Chilton–Colburn)</h3></summary>
+  <summary><h3>B. Teori dua film (Whitman) dan resistansi lokal k_G serta k_L</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menguraikan penurunan gradien konsentrasi pada kedua sisi antarmuka tanpa penumpukan massa. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analogi perpindahan kalor dan massa (Chilton–Colburn) secara tepat dalam rangkaian besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analogi perpindahan kalor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 10.B mengenai teori dua film (whitman) dan resistansi lokal k_g serta k_l, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa antar-fase dan teori dua film [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung analogi perpindahan kalor pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada teori dua film (whitman) dan resistansi lokal k_g serta k_l [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analogi perpindahan kalor dan massa (Chilton–Colburn) dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — analogi perpindahan kalor; massa (Chilton–Colburn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analogi perpindahan kalor dan massa (Chilton–Colburn) bertumpu pada pakem kelompok ini: LMTD lawan metode NTU-effectiveness pada penukar kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 10.B mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Tulis ulang soal analogi perpindahan kalor dan massa (Chilton–Colburn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk teori dua film (whitman) dan resistansi lokal k_g serta k_l.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn) diambil kasus yang memuat analogi perpindahan kalor, lalu analogi perpindahan kalor dan massa (Chilton–Colburn) dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analogi perpindahan kalor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analogi perpindahan kalor dan massa (Chilton–Colburn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Menguraikan penurunan gradien konsentrasi pada kedua sisi antarmuka tanpa penumpukan massa. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar analogi perpindahan kalor dan massa (Chilton–Colburn)") dan subbab berikutnya ("Penerapan analogi perpindahan kalor dan massa (Chilton–Colburn) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 10.B hanya membahas teori dua film (whitman) dan resistansi lokal k_g serta k_l dan tidak mengulang uraian subbab berikutnya (&quot;Koefisien perpindahan massa keseluruhan K_G dan K_L&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar analogi perpindahan kalor dan massa (Chilton–Colburn)" sebagai bekal masuk; tanpa bekal itu, analogi perpindahan kalor dan massa (Chilton–Colburn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan analogi perpindahan kalor dan massa (Chilton–Colburn) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn) dengan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan analogi perpindahan kalor dan massa (Chilton–Colburn) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analogi perpindahan kalor dan massa (Chilton–Colburn) secara tepat dalam rangkaian besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analogi perpindahan kalor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan analogi perpindahan kalor dalam besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn)</li>
-    <li>Pokok massa (Chilton–Colburn) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analogi perpindahan kalor dan massa (Chilton–Colburn) dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — analogi perpindahan kalor; massa (Chilton–Colburn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analogi perpindahan kalor dan massa (Chilton–Colburn) bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analogi perpindahan kalor dan massa (Chilton–Colburn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn) diambil kasus yang memuat analogi perpindahan kalor, lalu analogi perpindahan kalor dan massa (Chilton–Colburn) dikerjakan mengikuti pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analogi perpindahan kalor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analogi perpindahan kalor dan massa (Chilton–Colburn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung analogi perpindahan kalor dan massa (Chilton–Colburn)") dan subbab berikutnya ("Pertanyaan terbuka terkait analogi perpindahan kalor dan massa (Chilton–Colburn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung analogi perpindahan kalor dan massa (Chilton–Colburn)" sebagai bekal masuk; tanpa bekal itu, analogi perpindahan kalor dan massa (Chilton–Colburn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait analogi perpindahan kalor dan massa (Chilton–Colburn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn) dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 10.B melanjutkan bekal dari subbab sebelumnya (&quot;Kesetimbangan antarmuka gas–cair dan hukum Henry pengantar&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Koefisien perpindahan massa keseluruhan K_G dan K_L&quot;) [S4].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada analogi perpindahan kalor dan massa (Chilton–Colburn), kekeliruan khas pembaca adalah tertukar antara analogi perpindahan kalor dan massa (Chilton–Colburn), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang sering muncul pada teori dua film (whitman) dan resistansi lokal k_g serta k_l meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait analogi perpindahan kalor dan massa (Chilton–Colburn)</h3></summary>
+  <summary><h3>C. Koefisien perpindahan massa keseluruhan K_G dan K_L</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menjumlahkan resistansi fase gas dan cair menjadi 1/K_G = 1/k_G + H/k_L. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analogi perpindahan kalor dan massa (Chilton–Colburn) secara tepat dalam rangkaian besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analogi perpindahan kalor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 10.C mengenai koefisien perpindahan massa keseluruhan k_g dan k_l, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa antar-fase dan teori dua film [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait analogi perpindahan kalor dalam besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn)</li>
-    <li>Pokok massa (Chilton–Colburn) pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Prinsip dasar dan persamaan pengatur pada koefisien perpindahan massa keseluruhan k_g dan k_l [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analogi perpindahan kalor dan massa (Chilton–Colburn) dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — analogi perpindahan kalor; massa (Chilton–Colburn) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analogi perpindahan kalor dan massa (Chilton–Colburn) bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 10.C mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Tulis ulang soal analogi perpindahan kalor dan massa (Chilton–Colburn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk koefisien perpindahan massa keseluruhan k_g dan k_l.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn) diambil kasus yang memuat analogi perpindahan kalor, lalu analogi perpindahan kalor dan massa (Chilton–Colburn) dikerjakan mengikuti pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analogi perpindahan kalor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analogi perpindahan kalor dan massa (Chilton–Colburn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Menjumlahkan resistansi fase gas dan cair menjadi 1/K_G = 1/k_G + H/k_L. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Ruang subbab sebelumnya ("Penerapan analogi perpindahan kalor dan massa (Chilton–Colburn) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam analogi perpindahan kalor dan massa (Chilton–Colburn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 10.C hanya membahas koefisien perpindahan massa keseluruhan k_g dan k_l dan tidak mengulang uraian subbab berikutnya (&quot;Identifikasi fase pengendali (gas-side vs liquid-side controlled)&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan analogi perpindahan kalor dan massa (Chilton–Colburn) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, analogi perpindahan kalor dan massa (Chilton–Colburn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam analogi perpindahan kalor dan massa (Chilton–Colburn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn) dengan pakem sirip memperluas luas; efisiensinya di bawah 100%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 10.C melanjutkan bekal dari subbab sebelumnya (&quot;Teori dua film (Whitman) dan resistansi lokal k_G serta k_L&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Identifikasi fase pengendali (gas-side vs liquid-side controlled)&quot;) [S4].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada koefisien perpindahan massa keseluruhan k_g dan k_l meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam analogi perpindahan kalor dan massa (Chilton–Colburn)</h3></summary>
+  <summary><h3>D. Identifikasi fase pengendali (gas-side vs liquid-side controlled)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menentukan kapan kelarutan gas tinggi atau rendah membuat salah satu resistansi mendominasi laju total. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analogi perpindahan kalor dan massa (Chilton–Colburn) secara tepat dalam rangkaian besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analogi perpindahan kalor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 10.D mengenai identifikasi fase pengendali (gas-side vs liquid-side controlled), pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa antar-fase dan teori dua film [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam analogi perpindahan kalor dalam besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn)</li>
-    <li>Pokok massa (Chilton–Colburn) pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Prinsip dasar dan persamaan pengatur pada identifikasi fase pengendali (gas-side vs liquid-side controlled) [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analogi perpindahan kalor dan massa (Chilton–Colburn), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Pembaca dikenalkan pada kosakata pokoknya — analogi perpindahan kalor; massa (Chilton–Colburn) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analogi perpindahan kalor dan massa (Chilton–Colburn).</p>
+  <p>Prosedur analisis pada subbab 10.D mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analogi perpindahan kalor dan massa (Chilton–Colburn), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk identifikasi fase pengendali (gas-side vs liquid-side controlled).</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn) yang memuat analogi perpindahan kalor: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada analogi perpindahan kalor dan massa (Chilton–Colburn) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analogi perpindahan kalor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analogi perpindahan kalor dan massa (Chilton–Colburn), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Menentukan kapan kelarutan gas tinggi atau rendah membuat salah satu resistansi mendominasi laju total. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait analogi perpindahan kalor dan massa (Chilton–Colburn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 10.D hanya membahas identifikasi fase pengendali (gas-side vs liquid-side controlled) dan tidak mengulang uraian subbab berikutnya (&quot;Perbandingan model penetrasi Higbie terhadap model dua film&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait analogi perpindahan kalor dan massa (Chilton–Colburn)" sebagai bekal masuk; tanpa bekal itu, analogi perpindahan kalor dan massa (Chilton–Colburn) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada analogi perpindahan kalor dan massa (Chilton–Colburn) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat)". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Fourier: q = -k A dT/dx pada konduksi tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 10.D melanjutkan bekal dari subbab sebelumnya (&quot;Koefisien perpindahan massa keseluruhan K_G dan K_L&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Perbandingan model penetrasi Higbie terhadap model dua film&quot;) [S2].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada identifikasi fase pengendali (gas-side vs liquid-side controlled) meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan model penetrasi Higbie terhadap model dua film</h3></summary>
+
+  <p><strong>Brief:</strong> Menjelaskan peralihan ketergantungan koefisien transfer dari D_AB^1 menjadi D_AB^(0,5). [S2]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 10.E mengenai perbandingan model penetrasi higbie terhadap model dua film, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa antar-fase dan teori dua film [S2].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada perbandingan model penetrasi higbie terhadap model dua film [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 10.E mengikuti urutan baku [S2]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk perbandingan model penetrasi higbie terhadap model dua film.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S2]: Menjelaskan peralihan ketergantungan koefisien transfer dari D_AB^1 menjadi D_AB^(0,5). Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 10.E hanya membahas perbandingan model penetrasi higbie terhadap model dua film dan tidak mengulang uraian pembuka Bab 11. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 10.E melanjutkan bekal dari subbab sebelumnya (&quot;Identifikasi fase pengendali (gas-side vs liquid-side controlled)&quot;) dan menjadi pijakan langsung bagi pembuka Bab 11 [S2].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada perbandingan model penetrasi higbie terhadap model dua film meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat)</h2></summary>
+<summary><h2>Bab 11: Penguapan (Evaporation) dan Humidifikasi Dasar</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian difusivitas massa (gas, cair, padat) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat); Batas keabsahan dan kegagalan model difusivitas massa (gas, cair, padat); Salah tafsir yang lazim mengenai difusivitas massa (gas, cair, padat). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas dasar penguapan permukaan bebas dan perpindahan uap air ke aliran udara kering, sambil merujuk bahasan psikrometri lengkap ke Buku 53 sesuai Batas Cakupan [S1] dan [S4].</p>
 
   <details>
-  <summary><h3>A. Pengertian difusivitas massa (gas, cair, padat) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Neraca massa dan energi simultan pada permukaan cairan menguap</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menyeimbangkan kalor konveksi sensibel dari udara terhadap kebutuhan kalor laten penguapan. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil difusivitas massa (gas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 11.A mengenai neraca massa dan energi simultan pada permukaan cairan menguap, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan penguapan (evaporation) dan humidifikasi dasar [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian difusivitas massa (gas dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Prinsip dasar dan persamaan pengatur pada neraca massa dan energi simultan pada permukaan cairan menguap [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah difusivitas massa (gas, cair, padat), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — difusivitas massa (gas; cair; padat) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks difusivitas massa (gas, cair, padat).</p>
+  <p>Prosedur analisis pada subbab 11.A mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada difusivitas massa (gas, cair, padat), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk neraca massa dan energi simultan pada permukaan cairan menguap.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat) yang memuat difusivitas massa (gas: diketahui dan ditanyakan ditulis lebih dulu, pakem sirip memperluas luas; efisiensinya di bawah 100% diterapkan pada difusivitas massa (gas, cair, padat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada difusivitas massa (gas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada difusivitas massa (gas, cair, padat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menyeimbangkan kalor konveksi sensibel dari udara terhadap kebutuhan kalor laten penguapan. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 11.A hanya membahas neraca massa dan energi simultan pada permukaan cairan menguap dan tidak mengulang uraian subbab berikutnya (&quot;Konsep suhu bola basah (wet-bulb) sebagai kondisi kesetimbangan dinamik&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, difusivitas massa (gas, cair, padat) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil difusivitas massa (gas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok hubungan dasar difusivitas massa (gas pada subbab ini</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti difusivitas massa (gas, cair, padat) sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (difusivitas massa (gas; cair; padat)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur difusivitas massa (gas, cair, padat) diringkas oleh pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi difusivitas massa (gas, cair, padat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus difusivitas massa (gas dari awal sampai akhir: rumusan soal, penerapan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa pada difusivitas massa (gas, cair, padat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data difusivitas massa (gas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang difusivitas massa (gas, cair, padat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian difusivitas massa (gas, cair, padat) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian difusivitas massa (gas, cair, padat) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil difusivitas massa (gas, cair, padat) sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 11.A melanjutkan bekal dari penutup Bab 10 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Konsep suhu bola basah (wet-bulb) sebagai kondisi kesetimbangan dinamik&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada difusivitas massa (gas, cair, padat) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang sering muncul pada neraca massa dan energi simultan pada permukaan cairan menguap meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model difusivitas massa (gas, cair, padat)</h3></summary>
+  <summary><h3>B. Konsep suhu bola basah (wet-bulb) sebagai kondisi kesetimbangan dinamik</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menjelaskan peran bilangan Lewis mendekati satu pada udara–uap air sehingga suhu bola basah mendekati suhu jenuh adiabatik. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Pada akhir subbab, pembaca sanggup membedakan difusivitas massa (gas dari cair dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat).</p>
+  <p>Setelah mempelajari subbab 11.B mengenai konsep suhu bola basah (wet-bulb) sebagai kondisi kesetimbangan dinamik, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan penguapan (evaporation) dan humidifikasi dasar [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok kegagalan model difusivitas massa (gas pada subbab ini</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada konsep suhu bola basah (wet-bulb) sebagai kondisi kesetimbangan dinamik [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah difusivitas massa (gas, cair, padat), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — difusivitas massa (gas; cair; padat) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks difusivitas massa (gas, cair, padat).</p>
+  <p>Prosedur analisis pada subbab 11.B mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada difusivitas massa (gas, cair, padat), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk konsep suhu bola basah (wet-bulb) sebagai kondisi kesetimbangan dinamik.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat) yang memuat difusivitas massa (gas: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada difusivitas massa (gas, cair, padat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada difusivitas massa (gas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada difusivitas massa (gas, cair, padat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Menjelaskan peran bilangan Lewis mendekati satu pada udara–uap air sehingga suhu bola basah mendekati suhu jenuh adiabatik. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 11.B hanya membahas konsep suhu bola basah (wet-bulb) sebagai kondisi kesetimbangan dinamik dan tidak mengulang uraian subbab berikutnya (&quot;Faktor penggerak kelembapan pada penguapan kolam terbuka&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar difusivitas massa (gas, cair, padat)" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai difusivitas massa (gas, cair, padat)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai difusivitas massa (gas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai difusivitas massa (gas dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah difusivitas massa (gas, cair, padat), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Istilah penyusunnya — difusivitas massa (gas; cair; padat) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks difusivitas massa (gas, cair, padat).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada difusivitas massa (gas, cair, padat), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat) yang memuat difusivitas massa (gas: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada difusivitas massa (gas, cair, padat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada difusivitas massa (gas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada difusivitas massa (gas, cair, padat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model difusivitas massa (gas, cair, padat)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model difusivitas massa (gas, cair, padat)" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 11.B melanjutkan bekal dari subbab sebelumnya (&quot;Neraca massa dan energi simultan pada permukaan cairan menguap&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Faktor penggerak kelembapan pada penguapan kolam terbuka&quot;) [S4].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada difusivitas massa (gas, cair, padat) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (korelasi Dittus-Boelter untuk aliran turbulen dalam pipa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada konsep suhu bola basah (wet-bulb) sebagai kondisi kesetimbangan dinamik meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam difusivitas massa (gas, cair, padat)</h3></summary>
+  <summary><h3>C. Faktor penggerak kelembapan pada penguapan kolam terbuka</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengevaluasi pengaruh kecepatan angin, luas permukaan, dan kelembapan relatif ambien terhadap laju kehilangan air. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Pada akhir subbab, pembaca sanggup membedakan difusivitas massa (gas dari cair dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat).</p>
+  <p>Setelah mempelajari subbab 11.C mengenai faktor penggerak kelembapan pada penguapan kolam terbuka, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan penguapan (evaporation) dan humidifikasi dasar [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam difusivitas massa (gas dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada faktor penggerak kelembapan pada penguapan kolam terbuka [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti difusivitas massa (gas, cair, padat) sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Istilah penyusunnya — difusivitas massa (gas; cair; padat) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur difusivitas massa (gas, cair, padat) diringkas oleh pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 11.C mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Berangkat dari definisi difusivitas massa (gas, cair, padat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk faktor penggerak kelembapan pada penguapan kolam terbuka.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus difusivitas massa (gas dari awal sampai akhir: rumusan soal, penerapan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni pada difusivitas massa (gas, cair, padat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data difusivitas massa (gas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang difusivitas massa (gas, cair, padat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Mengevaluasi pengaruh kecepatan angin, luas permukaan, dan kelembapan relatif ambien terhadap laju kehilangan air. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai difusivitas massa (gas, cair, padat)") dan subbab berikutnya ("Sintesis sementara mengenai difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 11.C hanya membahas faktor penggerak kelembapan pada penguapan kolam terbuka dan tidak mengulang uraian subbab berikutnya (&quot;Pengantar menara pendingin (cooling tower) berbasis kontak udara–air&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai difusivitas massa (gas, cair, padat)" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai difusivitas massa (gas, cair, padat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sirip memperluas luas; efisiensinya di bawah 100%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil difusivitas massa (gas, cair, padat) sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 11.C melanjutkan bekal dari subbab sebelumnya (&quot;Konsep suhu bola basah (wet-bulb) sebagai kondisi kesetimbangan dinamik&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Pengantar menara pendingin (cooling tower) berbasis kontak udara–air&quot;) [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada faktor penggerak kelembapan pada penguapan kolam terbuka meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai difusivitas massa (gas, cair, padat)</h3></summary>
+  <summary><h3>D. Pengantar menara pendingin (cooling tower) berbasis kontak udara–air</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghubungkan prinsip humidifikasi dengan pelepasan beban kalor limbah pabrik. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu difusivitas massa (gas, cair, padat) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil difusivitas massa (gas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 11.D mengenai pengantar menara pendingin (cooling tower) berbasis kontak udara–air, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan penguapan (evaporation) dan humidifikasi dasar [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai difusivitas massa (gas dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat)</li>
-    <li>Pokok cair pada subbab ini</li>
-    <li>Pokok padat) pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada pengantar menara pendingin (cooling tower) berbasis kontak udara–air [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti difusivitas massa (gas, cair, padat) sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — difusivitas massa (gas; cair; padat) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur difusivitas massa (gas, cair, padat) diringkas oleh pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 11.D mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Berangkat dari definisi difusivitas massa (gas, cair, padat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk pengantar menara pendingin (cooling tower) berbasis kontak udara–air.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus difusivitas massa (gas dari awal sampai akhir: rumusan soal, penerapan pakem Fourier: q = -k A dT/dx pada konduksi tunak pada difusivitas massa (gas, cair, padat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data difusivitas massa (gas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang difusivitas massa (gas, cair, padat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Menghubungkan prinsip humidifikasi dengan pelepasan beban kalor limbah pabrik. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam difusivitas massa (gas, cair, padat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 11.D hanya membahas pengantar menara pendingin (cooling tower) berbasis kontak udara–air dan tidak mengulang uraian subbab berikutnya (&quot;Rujukan lintas buku ke psikrometri tata udara lengkap&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam difusivitas massa (gas, cair, padat)" sebagai bekal masuk; tanpa bekal itu, difusivitas massa (gas, cair, padat) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang difusivitas massa (gas, cair, padat) untuk dipakai pada bab berikutnya, "Mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sirip memperluas luas; efisiensinya di bawah 100%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil difusivitas massa (gas, cair, padat) sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 11.D melanjutkan bekal dari subbab sebelumnya (&quot;Faktor penggerak kelembapan pada penguapan kolam terbuka&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Rujukan lintas buku ke psikrometri tata udara lengkap&quot;) [S4].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada pengantar menara pendingin (cooling tower) berbasis kontak udara–air meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Rujukan lintas buku ke psikrometri tata udara lengkap</h3></summary>
+
+  <p><strong>Brief:</strong> Menegaskan bahwa pembacaan bagan psikrometri dan beban tata udara mendalam dibahas pada Buku 53. [S1]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 11.E mengenai rujukan lintas buku ke psikrometri tata udara lengkap, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan penguapan (evaporation) dan humidifikasi dasar [S1].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada rujukan lintas buku ke psikrometri tata udara lengkap [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 11.E mengikuti urutan baku [S1]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk rujukan lintas buku ke psikrometri tata udara lengkap.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S1]: Menegaskan bahwa pembacaan bagan psikrometri dan beban tata udara mendalam dibahas pada Buku 53. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 11.E hanya membahas rujukan lintas buku ke psikrometri tata udara lengkap dan tidak mengulang uraian pembuka Bab 12. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 11.E melanjutkan bekal dari subbab sebelumnya (&quot;Pengantar menara pendingin (cooling tower) berbasis kontak udara–air&quot;) dan menjadi pijakan langsung bagi pembuka Bab 12 [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada rujukan lintas buku ke psikrometri tata udara lengkap meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar</h2></summary>
+<summary><h2>Bab 12: Dasar Absorpsi Gas (Gas Absorption) pada Kolom Kontak</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian aplikasi pada pengeringan dan penyaringan pengantar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi pada pengeringan dan penyaringan pengantar; Mekanisme aplikasi pada pengeringan dan penyaringan pengantar langkah demi langkah; Batas keabsahan dan kegagalan model aplikasi pada pengeringan dan penyaringan pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan proses penyerapan komponen gas berbahaya atau terlarut ke dalam fase cair menggunakan menara semprot dan kolom isian (packed column) berdasarkan [S4] dan [S3].</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi pada pengeringan dan penyaringan pengantar dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Prinsip absorpsi fisik versus absorpsi kimia secara pengantar</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membedakan penyerapan murni berbasis kelarutan dari penyerapan yang dipercepat penetralan basa. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pengeringan dan penyaringan pengantar secara tepat dalam rangkaian mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi pada pengeringan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 12.A mengenai prinsip absorpsi fisik versus absorpsi kimia secara pengantar, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan dasar absorpsi gas (gas absorption) pada kolom kontak [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi pada pengeringan dalam mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar</li>
-    <li>Pokok penyaringan pengantar pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada prinsip absorpsi fisik versus absorpsi kimia secara pengantar [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pengeringan dan penyaringan pengantar, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pada pengeringan; penyaringan pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pengeringan dan penyaringan pengantar.</p>
+  <p>Prosedur analisis pada subbab 12.A mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk prinsip absorpsi fisik versus absorpsi kimia secara pengantar.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar yang memuat aplikasi pada pengeringan: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada aplikasi pada pengeringan dan penyaringan pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pengeringan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Membedakan penyerapan murni berbasis kelarutan dari penyerapan yang dipercepat penetralan basa. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi pada pengeringan dan penyaringan pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 12.A hanya membahas prinsip absorpsi fisik versus absorpsi kimia secara pengantar dan tidak mengulang uraian subbab berikutnya (&quot;Neraca massa dan garis operasi pada kolom arus berlawanan (countercurrent)&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi pada pengeringan dan penyaringan pengantar meletakkan bekal bagi seluruh rangkaian mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi pada pengeringan dan penyaringan pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi pada pengeringan dan penyaringan pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pengeringan dan penyaringan pengantar secara tepat dalam rangkaian mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi pada pengeringan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar</li>
-    <li>Pokok hubungan dasar aplikasi pada pengeringan pada subbab ini</li>
-    <li>Pokok penyaringan pengantar pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pengeringan dan penyaringan pengantar, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Istilah penyusunnya — aplikasi pada pengeringan; penyaringan pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pengeringan dan penyaringan pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar yang memuat aplikasi pada pengeringan: diketahui dan ditanyakan ditulis lebih dulu, pakem sirip memperluas luas; efisiensinya di bawah 100% diterapkan pada aplikasi pada pengeringan dan penyaringan pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pengeringan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar. Ruang subbab sebelumnya ("Pengertian aplikasi pada pengeringan dan penyaringan pengantar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi pada pengeringan dan penyaringan pengantar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi pada pengeringan dan penyaringan pengantar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pengeringan dan penyaringan pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi pada pengeringan dan penyaringan pengantar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 12.A melanjutkan bekal dari penutup Bab 11 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Neraca massa dan garis operasi pada kolom arus berlawanan (countercurrent)&quot;) [S4].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi pada pengeringan dan penyaringan pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada prinsip absorpsi fisik versus absorpsi kimia secara pengantar meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme aplikasi pada pengeringan dan penyaringan pengantar langkah demi langkah</h3></summary>
+  <summary><h3>B. Neraca massa dan garis operasi pada kolom arus berlawanan (countercurrent)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghubungkan laju aliran gas G dan cair L dengan penurunan fraksi mol polutan sepanjang tinggi menara. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pengeringan dan penyaringan pengantar secara tepat dalam rangkaian mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi pada pengeringan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 12.B mengenai neraca massa dan garis operasi pada kolom arus berlawanan (countercurrent), pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan dasar absorpsi gas (gas absorption) pada kolom kontak [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi pada pengeringan dalam mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar</li>
-    <li>Pokok penyaringan pengantar langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Prinsip dasar dan persamaan pengatur pada neraca massa dan garis operasi pada kolom arus berlawanan (countercurrent) [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pengeringan dan penyaringan pengantar, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pada pengeringan; penyaringan pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pengeringan dan penyaringan pengantar.</p>
+  <p>Prosedur analisis pada subbab 12.B mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk neraca massa dan garis operasi pada kolom arus berlawanan (countercurrent).</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar yang memuat aplikasi pada pengeringan: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada aplikasi pada pengeringan dan penyaringan pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pengeringan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pengeringan dan penyaringan pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Menghubungkan laju aliran gas G dan cair L dengan penurunan fraksi mol polutan sepanjang tinggi menara. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi pada pengeringan dan penyaringan pengantar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi pada pengeringan dan penyaringan pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 12.B hanya membahas neraca massa dan garis operasi pada kolom arus berlawanan (countercurrent) dan tidak mengulang uraian subbab berikutnya (&quot;Konsep tinggi unit transfer (HTU) dan jumlah unit transfer (NTU)&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi pada pengeringan dan penyaringan pengantar" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pengeringan dan penyaringan pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi pada pengeringan dan penyaringan pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Fourier: q = -k A dT/dx pada konduksi tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 12.B melanjutkan bekal dari subbab sebelumnya (&quot;Prinsip absorpsi fisik versus absorpsi kimia secara pengantar&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Konsep tinggi unit transfer (HTU) dan jumlah unit transfer (NTU)&quot;) [S4].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi pada pengeringan dan penyaringan pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada neraca massa dan garis operasi pada kolom arus berlawanan (countercurrent) meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi pada pengeringan dan penyaringan pengantar</h3></summary>
+  <summary><h3>C. Konsep tinggi unit transfer (HTU) dan jumlah unit transfer (NTU)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menaksir tinggi packing Z = HTU × NTU sebagai ukuran fisik kemudahan pemisahan. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pengeringan dan penyaringan pengantar secara tepat dalam rangkaian mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi pada pengeringan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 12.C mengenai konsep tinggi unit transfer (htu) dan jumlah unit transfer (ntu), pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan dasar absorpsi gas (gas absorption) pada kolom kontak [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar</li>
-    <li>Pokok kegagalan model aplikasi pada pengeringan pada subbab ini</li>
-    <li>Pokok penyaringan pengantar pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada konsep tinggi unit transfer (htu) dan jumlah unit transfer (ntu) [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi pada pengeringan dan penyaringan pengantar sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (aplikasi pada pengeringan; penyaringan pengantar) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi pada pengeringan dan penyaringan pengantar diringkas oleh pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 12.C mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Berangkat dari definisi aplikasi pada pengeringan dan penyaringan pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk konsep tinggi unit transfer (htu) dan jumlah unit transfer (ntu).</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi pada pengeringan dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada aplikasi pada pengeringan dan penyaringan pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi pada pengeringan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi pada pengeringan dan penyaringan pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Menaksir tinggi packing Z = HTU × NTU sebagai ukuran fisik kemudahan pemisahan. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi pada pengeringan dan penyaringan pengantar langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi pada pengeringan dan penyaringan pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 12.C hanya membahas konsep tinggi unit transfer (htu) dan jumlah unit transfer (ntu) dan tidak mengulang uraian subbab berikutnya (&quot;Peran bahan isian (packing) dalam memperluas antarmuka gas–cair&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi pada pengeringan dan penyaringan pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pengeringan dan penyaringan pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi pada pengeringan dan penyaringan pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi pada pengeringan dan penyaringan pengantar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai aplikasi pada pengeringan dan penyaringan pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pengeringan dan penyaringan pengantar secara tepat dalam rangkaian mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar. Pada akhir subbab, pembaca sanggup membedakan aplikasi pada pengeringan dari penyaringan pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi pada pengeringan dalam mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar</li>
-    <li>Pokok penyaringan pengantar pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi pada pengeringan dan penyaringan pengantar sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pada pengeringan; penyaringan pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi pada pengeringan dan penyaringan pengantar diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi pada pengeringan dan penyaringan pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi pada pengeringan dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada aplikasi pada pengeringan dan penyaringan pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi pada pengeringan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi pada pengeringan dan penyaringan pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi pada pengeringan dan penyaringan pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi pada pengeringan dan penyaringan pengantar" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pengeringan dan penyaringan pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi pada pengeringan dan penyaringan pengantar sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 12.C melanjutkan bekal dari subbab sebelumnya (&quot;Neraca massa dan garis operasi pada kolom arus berlawanan (countercurrent)&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Peran bahan isian (packing) dalam memperluas antarmuka gas–cair&quot;) [S4].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi pada pengeringan dan penyaringan pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik aplikasi pada pengeringan dan penyaringan pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sirip memperluas luas; efisiensinya di bawah 100%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang sering muncul pada konsep tinggi unit transfer (htu) dan jumlah unit transfer (ntu) meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Peran bahan isian (packing) dalam memperluas antarmuka gas–cair</h3></summary>
+
+  <p><strong>Brief:</strong> Menjelaskan trade-off antara luas permukaan spesifik tinggi dan kenaikan penurunan tekanan kipas. [S3]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 12.D mengenai peran bahan isian (packing) dalam memperluas antarmuka gas–cair, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan dasar absorpsi gas (gas absorption) pada kolom kontak [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada peran bahan isian (packing) dalam memperluas antarmuka gas–cair [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 12.D mengikuti urutan baku [S3]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk peran bahan isian (packing) dalam memperluas antarmuka gas–cair.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S3]: Menjelaskan trade-off antara luas permukaan spesifik tinggi dan kenaikan penurunan tekanan kipas. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 12.D hanya membahas peran bahan isian (packing) dalam memperluas antarmuka gas–cair dan tidak mengulang uraian subbab berikutnya (&quot;Pemilihan pelarut dan batas keabsahan model linear encer&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 12.D melanjutkan bekal dari subbab sebelumnya (&quot;Konsep tinggi unit transfer (HTU) dan jumlah unit transfer (NTU)&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Pemilihan pelarut dan batas keabsahan model linear encer&quot;) [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada peran bahan isian (packing) dalam memperluas antarmuka gas–cair meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemilihan pelarut dan batas keabsahan model linear encer</h3></summary>
+
+  <p><strong>Brief:</strong> Menjaga cakupan buku tetap pada fluida encer tanpa membahas termodinamika larutan kompleks. [S4]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 12.E mengenai pemilihan pelarut dan batas keabsahan model linear encer, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan dasar absorpsi gas (gas absorption) pada kolom kontak [S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada pemilihan pelarut dan batas keabsahan model linear encer [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 12.E mengikuti urutan baku [S4]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk pemilihan pelarut dan batas keabsahan model linear encer.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S4]: Menjaga cakupan buku tetap pada fluida encer tanpa membahas termodinamika larutan kompleks. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 12.E hanya membahas pemilihan pelarut dan batas keabsahan model linear encer dan tidak mengulang uraian pembuka Bab 13. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 12.E melanjutkan bekal dari subbab sebelumnya (&quot;Peran bahan isian (packing) dalam memperluas antarmuka gas–cair&quot;) dan menjadi pijakan langsung bagi pembuka Bab 13 [S4].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada pemilihan pelarut dan batas keabsahan model linear encer meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</h2></summary>
+<summary><h2>Bab 13: Aplikasi Pengantar pada Proses Pengeringan Bahan Padat</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang; Bukti, data, dan contoh pendukung evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang; Sejarah singkat pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang; Teknik pengukuran yang terkait dengan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas perpindahan massa uap air dari padatan basah ke aliran udara panas melalui kurva laju pengeringan dan dua periode utama operasi menurut [S4] dan [S1].</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</h3></summary>
+  <summary><h3>A. Definisi kadar air basis kering (X) dan basis basah</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mencegah kesalahan neraca massa saat mengonversi massa air teruapkan sepanjang siklus pengeringan. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai evaporasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 13.A mengenai definisi kadar air basis kering (x) dan basis basah, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan aplikasi pengantar pada proses pengeringan bahan padat [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</li>
-    <li>Pokok hubungan dasar evaporasi pada subbab ini</li>
-    <li>Pokok humidifikasi (lengkapnya di Buku 53 — Udara yang pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada definisi kadar air basis kering (x) dan basis basah [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Pembaca dikenalkan pada kosakata pokoknya — evaporasi; humidifikasi (lengkapnya di Buku 53 — Udara yang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 13.A mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Tulis ulang soal evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk definisi kadar air basis kering (x) dan basis basah.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang diambil kasus yang memuat evaporasi, lalu evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data evaporasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Mencegah kesalahan neraca massa saat mengonversi massa air teruapkan sepanjang siklus pengeringan. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 13.A hanya membahas definisi kadar air basis kering (x) dan basis basah dan tidak mengulang uraian subbab berikutnya (&quot;Periode laju pengeringan konstan yang dikendalikan konveksi udara&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dengan pakem sirip memperluas luas; efisiensinya di bawah 100%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 13.A melanjutkan bekal dari penutup Bab 12 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Periode laju pengeringan konstan yang dikendalikan konveksi udara&quot;) [S4].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, kekeliruan khas pembaca adalah tertukar antara evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang sering muncul pada definisi kadar air basis kering (x) dan basis basah meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</h3></summary>
+  <summary><h3>B. Periode laju pengeringan konstan yang dikendalikan konveksi udara</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menunjukkan kesamaan laju pengeringan dengan penguapan air bebas pada suhu bola basah. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok evaporasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 13.B mengenai periode laju pengeringan konstan yang dikendalikan konveksi udara, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan aplikasi pengantar pada proses pengeringan bahan padat [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung evaporasi pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada periode laju pengeringan konstan yang dikendalikan konveksi udara [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — evaporasi; humidifikasi (lengkapnya di Buku 53 — Udara yang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 13.B mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Tulis ulang soal evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk periode laju pengeringan konstan yang dikendalikan konveksi udara.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang diambil kasus yang memuat evaporasi, lalu evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data evaporasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Menunjukkan kesamaan laju pengeringan dengan penguapan air bebas pada suhu bola basah. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") dan subbab berikutnya ("Sejarah singkat pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 13.B hanya membahas periode laju pengeringan konstan yang dikendalikan konveksi udara dan tidak mengulang uraian subbab berikutnya (&quot;Periode laju pengeringan menurun dan kendala difusi internal&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang" sebagai bekal masuk; tanpa bekal itu, evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai evaporasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang evaporasi dalam sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</li>
-    <li>Pokok humidifikasi (lengkapnya di Buku 53 — Udara yang pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Istilah penyusunnya — evaporasi; humidifikasi (lengkapnya di Buku 53 — Udara yang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang diringkas oleh pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus evaporasi dari awal sampai akhir: rumusan soal, penerapan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data evaporasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang" sebagai bekal masuk; tanpa bekal itu, evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Pada akhir subbab, pembaca sanggup membedakan evaporasi dari humidifikasi (lengkapnya di Buku 53 — Udara yang dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan evaporasi dalam sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</li>
-    <li>Pokok humidifikasi (lengkapnya di Buku 53 — Udara yang pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Unsur istilah yang menyusunnya (evaporasi; humidifikasi (lengkapnya di Buku 53 — Udara yang) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang yang memuat evaporasi: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaporasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang" sebagai bekal masuk; tanpa bekal itu, evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 13.B melanjutkan bekal dari subbab sebelumnya (&quot;Definisi kadar air basis kering (X) dan basis basah&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Periode laju pengeringan menurun dan kendala difusi internal&quot;) [S4].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fourier: q = -k A dT/dx pada konduksi tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada periode laju pengeringan konstan yang dikendalikan konveksi udara meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</h3></summary>
+  <summary><h3>C. Periode laju pengeringan menurun dan kendala difusi internal</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menjelaskan pergeseran hambatan utama dari lapisan batas udara ke migrasi kapiler dan difusi dalam pori padat. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil evaporasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 13.C mengenai periode laju pengeringan menurun dan kendala difusi internal, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan aplikasi pengantar pada proses pengeringan bahan padat [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam evaporasi dalam sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</li>
-    <li>Pokok humidifikasi (lengkapnya di Buku 53 — Udara yang pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada periode laju pengeringan menurun dan kendala difusi internal [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — evaporasi; humidifikasi (lengkapnya di Buku 53 — Udara yang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang diringkas oleh pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 13.C mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Berangkat dari definisi evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk periode laju pengeringan menurun dan kendala difusi internal.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus evaporasi dari awal sampai akhir: rumusan soal, penerapan pakem Fourier: q = -k A dT/dx pada konduksi tunak pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data evaporasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menjelaskan pergeseran hambatan utama dari lapisan batas udara ke migrasi kapiler dan difusi dalam pori padat. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 13.C hanya membahas periode laju pengeringan menurun dan kendala difusi internal dan tidak mengulang uraian subbab berikutnya (&quot;Pengaruh suhu udara, kelembapan relatif, dan kecepatan aliran&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang" sebagai bekal masuk; tanpa bekal itu, evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sirip memperluas luas; efisiensinya di bawah 100%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 13.C melanjutkan bekal dari subbab sebelumnya (&quot;Periode laju pengeringan konstan yang dikendalikan konveksi udara&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Pengaruh suhu udara, kelembapan relatif, dan kecepatan aliran&quot;) [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada periode laju pengeringan menurun dan kendala difusi internal meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pengaruh suhu udara, kelembapan relatif, dan kecepatan aliran</h3></summary>
+
+  <p><strong>Brief:</strong> Memilih kondisi udara pengering yang mempercepat penguapan tanpa merusak kualitas bahan peka panas. [S4]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 13.D mengenai pengaruh suhu udara, kelembapan relatif, dan kecepatan aliran, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan aplikasi pengantar pada proses pengeringan bahan padat [S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada pengaruh suhu udara, kelembapan relatif, dan kecepatan aliran [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 13.D mengikuti urutan baku [S4]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk pengaruh suhu udara, kelembapan relatif, dan kecepatan aliran.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S4]: Memilih kondisi udara pengering yang mempercepat penguapan tanpa merusak kualitas bahan peka panas. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 13.D hanya membahas pengaruh suhu udara, kelembapan relatif, dan kecepatan aliran dan tidak mengulang uraian subbab berikutnya (&quot;Estimasi awal waktu pengeringan dan efisiensi energi panas&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 13.D melanjutkan bekal dari subbab sebelumnya (&quot;Periode laju pengeringan menurun dan kendala difusi internal&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Estimasi awal waktu pengeringan dan efisiensi energi panas&quot;) [S4].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada pengaruh suhu udara, kelembapan relatif, dan kecepatan aliran meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Estimasi awal waktu pengeringan dan efisiensi energi panas</h3></summary>
+
+  <p><strong>Brief:</strong> Menyusun neraca massa–energi sederhana guna menilai kebutuhan aliran udara pengering industri. [S1]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 13.E mengenai estimasi awal waktu pengeringan dan efisiensi energi panas, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan aplikasi pengantar pada proses pengeringan bahan padat [S1].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada estimasi awal waktu pengeringan dan efisiensi energi panas [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 13.E mengikuti urutan baku [S1]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk estimasi awal waktu pengeringan dan efisiensi energi panas.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S1]: Menyusun neraca massa–energi sederhana guna menilai kebutuhan aliran udara pengering industri. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 13.E hanya membahas estimasi awal waktu pengeringan dan efisiensi energi panas dan tidak mengulang uraian pembuka Bab 14. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 13.E melanjutkan bekal dari subbab sebelumnya (&quot;Pengaruh suhu udara, kelembapan relatif, dan kecepatan aliran&quot;) dan menjadi pijakan langsung bagi pembuka Bab 14 [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada estimasi awal waktu pengeringan dan efisiensi energi panas meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</h2></summary>
+<summary><h2>Bab 14: Aplikasi Pengantar pada Penyaringan dan Membran Pemisah</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang; Batas keabsahan dan kegagalan model evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang; Salah tafsir yang lazim mengenai evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang; Pertanyaan terbuka terkait evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan peran difusi selektif dan hambatan massa pada proses penyaringan gas maupun pemisahan membran secara pengantar sesuai [S2] dan [S3].</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</h3></summary>
+  <summary><h3>A. Mekanisme larutan-difusi (solution-diffusion) pada membran rapat</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menjelaskan hubungan permeabilitas sebagai hasil kali kelarutan dan difusivitas spesies di dalam polimer. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Pada akhir subbab, pembaca sanggup membedakan evaporasi dari humidifikasi (lengkapnya di Buku 53 — Udara yang dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang.</p>
+  <p>Setelah mempelajari subbab 14.A mengenai mekanisme larutan-difusi (solution-diffusion) pada membran rapat, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan aplikasi pengantar pada penyaringan dan membran pemisah [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</li>
-    <li>Pokok hubungan dasar evaporasi pada subbab ini</li>
-    <li>Pokok humidifikasi (lengkapnya di Buku 53 — Udara yang pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada mekanisme larutan-difusi (solution-diffusion) pada membran rapat [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — evaporasi; humidifikasi (lengkapnya di Buku 53 — Udara yang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang.</p>
+  <p>Prosedur analisis pada subbab 14.A mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk mekanisme larutan-difusi (solution-diffusion) pada membran rapat.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang yang memuat evaporasi: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaporasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Menjelaskan hubungan permeabilitas sebagai hasil kali kelarutan dan difusivitas spesies di dalam polimer. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 14.A hanya membahas mekanisme larutan-difusi (solution-diffusion) pada membran rapat dan tidak mengulang uraian subbab berikutnya (&quot;Selektivitas pemisahan dan perbedaan laju permeasi antar gas&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 14.A melanjutkan bekal dari penutup Bab 13 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Selektivitas pemisahan dan perbedaan laju permeasi antar gas&quot;) [S2].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada mekanisme larutan-difusi (solution-diffusion) pada membran rapat meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</h3></summary>
+  <summary><h3>B. Selektivitas pemisahan dan perbedaan laju permeasi antar gas</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menilai mengapa molekul kecil lebih cepat menembus lapisan membran dibanding molekul besar. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok evaporasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 14.B mengenai selektivitas pemisahan dan perbedaan laju permeasi antar gas, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan aplikasi pengantar pada penyaringan dan membran pemisah [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</li>
-    <li>Pokok kegagalan model evaporasi pada subbab ini</li>
-    <li>Pokok humidifikasi (lengkapnya di Buku 53 — Udara yang pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada selektivitas pemisahan dan perbedaan laju permeasi antar gas [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — evaporasi; humidifikasi (lengkapnya di Buku 53 — Udara yang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 14.B mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Tulis ulang soal evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk selektivitas pemisahan dan perbedaan laju permeasi antar gas.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang diambil kasus yang memuat evaporasi, lalu evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dikerjakan mengikuti pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data evaporasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Menilai mengapa molekul kecil lebih cepat menembus lapisan membran dibanding molekul besar. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") dan subbab berikutnya ("Salah tafsir yang lazim mengenai evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 14.B hanya membahas selektivitas pemisahan dan perbedaan laju permeasi antar gas dan tidak mengulang uraian subbab berikutnya (&quot;Polarisasi konsentrasi di dekat permukaan filter atau membran&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang" sebagai bekal masuk; tanpa bekal itu, evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Pada akhir subbab, pembaca sanggup membedakan evaporasi dari humidifikasi (lengkapnya di Buku 53 — Udara yang dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai evaporasi dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</li>
-    <li>Pokok humidifikasi (lengkapnya di Buku 53 — Udara yang pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Istilah penyusunnya — evaporasi; humidifikasi (lengkapnya di Buku 53 — Udara yang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang diringkas oleh pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus evaporasi dari awal sampai akhir: rumusan soal, penerapan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data evaporasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") dan subbab berikutnya ("Pertanyaan terbuka terkait evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang" sebagai bekal masuk; tanpa bekal itu, evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sirip memperluas luas; efisiensinya di bawah 100%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 14.B melanjutkan bekal dari subbab sebelumnya (&quot;Mekanisme larutan-difusi (solution-diffusion) pada membran rapat&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Polarisasi konsentrasi di dekat permukaan filter atau membran&quot;) [S2].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang sering muncul pada selektivitas pemisahan dan perbedaan laju permeasi antar gas meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</h3></summary>
+  <summary><h3>C. Polarisasi konsentrasi di dekat permukaan filter atau membran</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menjelaskan penumpukan zat tertahan yang menurunkan fluks efektif dan mendorong kebutuhan aliran silang. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai evaporasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 14.C mengenai polarisasi konsentrasi di dekat permukaan filter atau membran, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan aplikasi pengantar pada penyaringan dan membran pemisah [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait evaporasi dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</li>
-    <li>Pokok humidifikasi (lengkapnya di Buku 53 — Udara yang pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada polarisasi konsentrasi di dekat permukaan filter atau membran [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — evaporasi; humidifikasi (lengkapnya di Buku 53 — Udara yang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 14.C mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Tulis ulang soal evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk polarisasi konsentrasi di dekat permukaan filter atau membran.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang diambil kasus yang memuat evaporasi, lalu evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data evaporasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Menjelaskan penumpukan zat tertahan yang menurunkan fluks efektif dan mendorong kebutuhan aliran silang. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") dan subbab berikutnya ("Sintesis sementara mengenai evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 14.C hanya membahas polarisasi konsentrasi di dekat permukaan filter atau membran dan tidak mengulang uraian subbab berikutnya (&quot;Perbedaan filtrasi ukuran pori terhadap pemisahan berbasis difusi&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang" sebagai bekal masuk; tanpa bekal itu, evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 14.C melanjutkan bekal dari subbab sebelumnya (&quot;Selektivitas pemisahan dan perbedaan laju permeasi antar gas&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Perbedaan filtrasi ukuran pori terhadap pemisahan berbasis difusi&quot;) [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada polarisasi konsentrasi di dekat permukaan filter atau membran meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</h3></summary>
+  <summary><h3>D. Perbedaan filtrasi ukuran pori terhadap pemisahan berbasis difusi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membedakan mikrofiltrasi fisik dari osmosis balik dan pemisahan gas membran. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang. Pada akhir subbab, pembaca sanggup membedakan evaporasi dari humidifikasi (lengkapnya di Buku 53 — Udara yang dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang.</p>
+  <p>Setelah mempelajari subbab 14.D mengenai perbedaan filtrasi ukuran pori terhadap pemisahan berbasis difusi, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan aplikasi pengantar pada penyaringan dan membran pemisah [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai evaporasi dalam parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang</li>
-    <li>Pokok humidifikasi (lengkapnya di Buku 53 — Udara yang pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Prinsip dasar dan persamaan pengatur pada perbedaan filtrasi ukuran pori terhadap pemisahan berbasis difusi [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Unsur istilah yang menyusunnya (evaporasi; humidifikasi (lengkapnya di Buku 53 — Udara yang) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang diringkas oleh pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 14.D mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Berangkat dari definisi evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk perbedaan filtrasi ukuran pori terhadap pemisahan berbasis difusi.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus evaporasi dari awal sampai akhir: rumusan soal, penerapan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data evaporasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Membedakan mikrofiltrasi fisik dari osmosis balik dan pemisahan gas membran. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 14.D hanya membahas perbedaan filtrasi ukuran pori terhadap pemisahan berbasis difusi dan tidak mengulang uraian subbab berikutnya (&quot;Langkah pemeliharaan awal untuk menjaga fluks perpindahan massa&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang" sebagai bekal masuk; tanpa bekal itu, evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sirip memperluas luas; efisiensinya di bawah 100%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil evaporasi dan humidifikasi (lengkapnya di Buku 53 — Udara yang sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 14.D melanjutkan bekal dari subbab sebelumnya (&quot;Polarisasi konsentrasi di dekat permukaan filter atau membran&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Langkah pemeliharaan awal untuk menjaga fluks perpindahan massa&quot;) [S2].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada perbedaan filtrasi ukuran pori terhadap pemisahan berbasis difusi meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Langkah pemeliharaan awal untuk menjaga fluks perpindahan massa</h3></summary>
+
+  <p><strong>Brief:</strong> Mengenali dampak pengotoran (fouling) terhadap peningkatan resistansi massa total sistem. [S3]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 14.E mengenai langkah pemeliharaan awal untuk menjaga fluks perpindahan massa, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan aplikasi pengantar pada penyaringan dan membran pemisah [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada langkah pemeliharaan awal untuk menjaga fluks perpindahan massa [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 14.E mengikuti urutan baku [S3]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk langkah pemeliharaan awal untuk menjaga fluks perpindahan massa.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S3]: Mengenali dampak pengotoran (fouling) terhadap peningkatan resistansi massa total sistem. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 14.E hanya membahas langkah pemeliharaan awal untuk menjaga fluks perpindahan massa dan tidak mengulang uraian pembuka Bab 15. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 14.E melanjutkan bekal dari subbab sebelumnya (&quot;Perbedaan filtrasi ukuran pori terhadap pemisahan berbasis difusi&quot;) dan menjadi pijakan langsung bagi pembuka Bab 15 [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada langkah pemeliharaan awal untuk menjaga fluks perpindahan massa meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</h2></summary>
+<summary><h2>Bab 15: Perpindahan Massa pada Cerobong (Stack) dan Gas Buangan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis; Mekanisme perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis langkah demi langkah; Bukti, data, dan contoh pendukung perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis; Penerapan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas dasar difusi, pencampuran turbulen, dan dispersi polutan gas di dalam saluran cerobong serta pelepasannya ke atmosfer berdasarkan [S3] dan [S1].</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</h3></summary>
+  <summary><h3>A. Mekanisme pencampuran gas buang di dalam saluran cerobong</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menguraikan peran difusi turbulen dan waktu tinggal dalam menghomogenkan profil gas sebelum pemantauan emisi. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Pada akhir subbab, pembaca sanggup membedakan perpindahan massa konvektif — bilangan Sherwood dari schmidt dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis.</p>
+  <p>Setelah mempelajari subbab 15.A mengenai mekanisme pencampuran gas buang di dalam saluran cerobong, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa pada cerobong (stack) dan gas buangan [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</li>
-    <li>Pokok hubungan dasar perpindahan massa konvektif — bilangan Sherwood pada subbab ini</li>
-    <li>Pokok schmidt pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Prinsip dasar dan persamaan pengatur pada mekanisme pencampuran gas buang di dalam saluran cerobong [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Unsur istilah yang menyusunnya (perpindahan massa konvektif — bilangan Sherwood; schmidt; lewis) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis diringkas oleh pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 15.A mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Berangkat dari definisi perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk mekanisme pencampuran gas buang di dalam saluran cerobong.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perpindahan massa konvektif — bilangan Sherwood dari awal sampai akhir: rumusan soal, penerapan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perpindahan massa konvektif — bilangan Sherwood yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Menguraikan peran difusi turbulen dan waktu tinggal dalam menghomogenkan profil gas sebelum pemantauan emisi. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 15.A hanya membahas mekanisme pencampuran gas buang di dalam saluran cerobong dan tidak mengulang uraian subbab berikutnya (&quot;Pengaruh kondensasi uap air dan asam di dinding dalam cerobong&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Ke depan, hasilnya diteruskan ke "Mekanisme perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 15.A melanjutkan bekal dari penutup Bab 14 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Pengaruh kondensasi uap air dan asam di dinding dalam cerobong&quot;) [S3].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang sering muncul pada mekanisme pencampuran gas buang di dalam saluran cerobong meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis langkah demi langkah</h3></summary>
+  <summary><h3>B. Pengaruh kondensasi uap air dan asam di dinding dalam cerobong</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghubungkan perpindahan massa uap menuju dinding dingin dengan risiko korosi titik embun. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perpindahan massa konvektif — bilangan Sherwood — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 15.B mengenai pengaruh kondensasi uap air dan asam di dinding dalam cerobong, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa pada cerobong (stack) dan gas buangan [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme perpindahan massa konvektif — bilangan Sherwood dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</li>
-    <li>Pokok schmidt pada subbab ini</li>
-    <li>Pokok lewis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada pengaruh kondensasi uap air dan asam di dinding dalam cerobong [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (perpindahan massa konvektif — bilangan Sherwood; schmidt; lewis) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis diringkas oleh pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 15.B mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Berangkat dari definisi perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk pengaruh kondensasi uap air dan asam di dinding dalam cerobong.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perpindahan massa konvektif — bilangan Sherwood dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perpindahan massa konvektif — bilangan Sherwood yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menghubungkan perpindahan massa uap menuju dinding dingin dengan risiko korosi titik embun. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis") dan subbab berikutnya ("Bukti, data, dan contoh pendukung perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 15.B hanya membahas pengaruh kondensasi uap air dan asam di dinding dalam cerobong dan tidak mengulang uraian subbab berikutnya (&quot;Prinsip dasar pengenceran dan dispersi kepulan asap (plume)&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis" sebagai bekal masuk; tanpa bekal itu, perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 15.B melanjutkan bekal dari subbab sebelumnya (&quot;Mekanisme pencampuran gas buang di dalam saluran cerobong&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Prinsip dasar pengenceran dan dispersi kepulan asap (plume)&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fourier: q = -k A dT/dx pada konduksi tunak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang sering muncul pada pengaruh kondensasi uap air dan asam di dinding dalam cerobong meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</h3></summary>
+  <summary><h3>C. Prinsip dasar pengenceran dan dispersi kepulan asap (plume)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menjelaskan peran momentum keluar cerobong, gaya apung termal, dan turbulensi angin ambien. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpindahan massa konvektif — bilangan Sherwood tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 15.C mengenai prinsip dasar pengenceran dan dispersi kepulan asap (plume), pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa pada cerobong (stack) dan gas buangan [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung perpindahan massa konvektif — bilangan Sherwood pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada prinsip dasar pengenceran dan dispersi kepulan asap (plume) [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Pembaca dikenalkan pada kosakata pokoknya — perpindahan massa konvektif — bilangan Sherwood; schmidt; lewis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis.</p>
+  <p>Prosedur analisis pada subbab 15.C mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk prinsip dasar pengenceran dan dispersi kepulan asap (plume).</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis yang memuat perpindahan massa konvektif — bilangan Sherwood: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpindahan massa konvektif — bilangan Sherwood diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Menjelaskan peran momentum keluar cerobong, gaya apung termal, dan turbulensi angin ambien. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Ruang subbab sebelumnya ("Mekanisme perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis langkah demi langkah") dan subbab berikutnya ("Penerapan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 15.C hanya membahas prinsip dasar pengenceran dan dispersi kepulan asap (plume) dan tidak mengulang uraian subbab berikutnya (&quot;Pengaruh kecepatan angin dan stabilitas atmosfer pada konsentrasi hilir&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpindahan massa konvektif — bilangan Sherwood tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan perpindahan massa konvektif — bilangan Sherwood dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</li>
-    <li>Pokok schmidt pada subbab ini</li>
-    <li>Pokok lewis pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Unsur istilah yang menyusunnya (perpindahan massa konvektif — bilangan Sherwood; schmidt; lewis) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis bertumpu pada pakem kelompok ini: LMTD lawan metode NTU-effectiveness pada penukar kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis diambil kasus yang memuat perpindahan massa konvektif — bilangan Sherwood, lalu perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis dikerjakan mengikuti pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perpindahan massa konvektif — bilangan Sherwood dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis" sebagai bekal masuk; tanpa bekal itu, perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 15.C melanjutkan bekal dari subbab sebelumnya (&quot;Pengaruh kondensasi uap air dan asam di dinding dalam cerobong&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Pengaruh kecepatan angin dan stabilitas atmosfer pada konsentrasi hilir&quot;) [S3].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, kekeliruan khas pembaca adalah tertukar antara perpindahan massa konvektif — bilangan Sherwood dan schmidt, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang sering muncul pada prinsip dasar pengenceran dan dispersi kepulan asap (plume) meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</h3></summary>
+  <summary><h3>D. Pengaruh kecepatan angin dan stabilitas atmosfer pada konsentrasi hilir</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengenali kondisi inversi suhu yang menghambat difusi vertikal gas buangan di permukaan tanah. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Pada akhir subbab, pembaca sanggup membedakan perpindahan massa konvektif — bilangan Sherwood dari schmidt dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis.</p>
+  <p>Setelah mempelajari subbab 15.D mengenai pengaruh kecepatan angin dan stabilitas atmosfer pada konsentrasi hilir, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa pada cerobong (stack) dan gas buangan [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</li>
-    <li>Pokok kegagalan model perpindahan massa konvektif — bilangan Sherwood pada subbab ini</li>
-    <li>Pokok schmidt pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Prinsip dasar dan persamaan pengatur pada pengaruh kecepatan angin dan stabilitas atmosfer pada konsentrasi hilir [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (perpindahan massa konvektif — bilangan Sherwood; schmidt; lewis) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis.</p>
+  <p>Prosedur analisis pada subbab 15.D mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk pengaruh kecepatan angin dan stabilitas atmosfer pada konsentrasi hilir.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis yang memuat perpindahan massa konvektif — bilangan Sherwood: diketahui dan ditanyakan ditulis lebih dulu, pakem Fourier: q = -k A dT/dx pada konduksi tunak diterapkan pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpindahan massa konvektif — bilangan Sherwood diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Mengenali kondisi inversi suhu yang menghambat difusi vertikal gas buangan di permukaan tanah. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Ruang subbab sebelumnya ("Penerapan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 15.D hanya membahas pengaruh kecepatan angin dan stabilitas atmosfer pada konsentrasi hilir dan tidak mengulang uraian subbab berikutnya (&quot;Hubungan scrubber gas buang terhadap penurunan emisi partikulat dan SO₂&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem LMTD lawan metode NTU-effectiveness pada penukar kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 15.D melanjutkan bekal dari subbab sebelumnya (&quot;Prinsip dasar pengenceran dan dispersi kepulan asap (plume)&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Hubungan scrubber gas buang terhadap penurunan emisi partikulat dan SO₂&quot;) [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada pengaruh kecepatan angin dan stabilitas atmosfer pada konsentrasi hilir meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</h3></summary>
+  <summary><h3>E. Hubungan scrubber gas buang terhadap penurunan emisi partikulat dan SO₂</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghubungkan unit absorpsi Bab 12 dengan kepatuhan batas emisi cerobong industri. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpindahan massa konvektif — bilangan Sherwood tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 15.E mengenai hubungan scrubber gas buang terhadap penurunan emisi partikulat dan so₂, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan perpindahan massa pada cerobong (stack) dan gas buangan [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait perpindahan massa konvektif — bilangan Sherwood dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</li>
-    <li>Pokok schmidt pada subbab ini</li>
-    <li>Pokok lewis pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada hubungan scrubber gas buang terhadap penurunan emisi partikulat dan so₂ [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — perpindahan massa konvektif — bilangan Sherwood; schmidt; lewis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis.</p>
+  <p>Prosedur analisis pada subbab 15.E mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk hubungan scrubber gas buang terhadap penurunan emisi partikulat dan so₂.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis yang memuat perpindahan massa konvektif — bilangan Sherwood: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpindahan massa konvektif — bilangan Sherwood diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Menghubungkan unit absorpsi Bab 12 dengan kepatuhan batas emisi cerobong industri. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 15.E hanya membahas hubungan scrubber gas buang terhadap penurunan emisi partikulat dan so₂ dan tidak mengulang uraian pembuka Bab 16. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis" sebagai bekal masuk; tanpa bekal itu, perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 15.E melanjutkan bekal dari subbab sebelumnya (&quot;Pengaruh kecepatan angin dan stabilitas atmosfer pada konsentrasi hilir&quot;) dan menjadi pijakan langsung bagi pembuka Bab 16 [S4].</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis secara tepat dalam rangkaian besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perpindahan massa konvektif — bilangan Sherwood — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam perpindahan massa konvektif — bilangan Sherwood dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis</li>
-    <li>Pokok schmidt pada subbab ini</li>
-    <li>Pokok lewis pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — perpindahan massa konvektif — bilangan Sherwood; schmidt; lewis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis diambil kasus yang memuat perpindahan massa konvektif — bilangan Sherwood, lalu perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis dikerjakan mengikuti pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perpindahan massa konvektif — bilangan Sherwood dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis" sebagai bekal masuk; tanpa bekal itu, perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang mass transfer pada stack dan gas buangan". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada perpindahan massa konvektif — bilangan Sherwood, Schmidt, Lewis dengan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada hubungan scrubber gas buang terhadap penurunan emisi partikulat dan so₂ meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Batas keabsahan uraian tentang mass transfer pada stack dan gas buangan</h2></summary>
+<summary><h2>Bab 16: Teknik Pengukuran dan Karakterisasi Perpindahan Massa</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian mass transfer pada stack dan gas buangan dan kedudukannya dalam bab ini; Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah; Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan; Salah tafsir yang lazim mengenai mass transfer pada stack dan gas buangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang mass transfer pada stack dan gas buangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan metode eksperimental standar untuk mengukur difusivitas massa, laju penguapan, serta koefisien konveksi massa di laboratorium dan lapangan menurut [S2] dan [S3].</p>
 
   <details>
-  <summary><h3>A. Pengertian mass transfer pada stack dan gas buangan dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Sel difusi Arnold dan Stefan untuk mengukur D_AB gas–uap</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghitung difusivitas dari laju penurunan permukaan cairan di dalam tabung vertikal berpenampang seragam. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Pada akhir subbab, pembaca sanggup membedakan mass transfer pada stack dari gas buangan dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan.</p>
+  <p>Setelah mempelajari subbab 16.A mengenai sel difusi arnold dan stefan untuk mengukur d_ab gas–uap, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan teknik pengukuran dan karakterisasi perpindahan massa [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian mass transfer pada stack dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada sel difusi arnold dan stefan untuk mengukur d_ab gas–uap [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mass transfer pada stack dan gas buangan, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — mass transfer pada stack; gas buangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mass transfer pada stack dan gas buangan.</p>
+  <p>Prosedur analisis pada subbab 16.A mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mass transfer pada stack dan gas buangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk sel difusi arnold dan stefan untuk mengukur d_ab gas–uap.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang mass transfer pada stack dan gas buangan yang memuat mass transfer pada stack: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada mass transfer pada stack dan gas buangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mass transfer pada stack diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mass transfer pada stack dan gas buangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Menghitung difusivitas dari laju penurunan permukaan cairan di dalam tabung vertikal berpenampang seragam. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Ruang subbab berikutnya ("Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 16.A hanya membahas sel difusi arnold dan stefan untuk mengukur d_ab gas–uap dan tidak mengulang uraian subbab berikutnya (&quot;Sel diafragma untuk pengukuran difusivitas fase cair&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mass transfer pada stack dan gas buangan meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Ke depan, hasilnya diteruskan ke "Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mass transfer pada stack dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme mass transfer pada stack dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mass transfer pada stack dan gas buangan dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Unsur istilah yang menyusunnya (mass transfer pada stack; gas buangan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang mass transfer pada stack dan gas buangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mass transfer pada stack dan gas buangan bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mass transfer pada stack dan gas buangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang mass transfer pada stack dan gas buangan diambil kasus yang memuat mass transfer pada stack, lalu mass transfer pada stack dan gas buangan dikerjakan mengikuti pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mass transfer pada stack dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mass transfer pada stack dan gas buangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Pengertian mass transfer pada stack dan gas buangan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian mass transfer pada stack dan gas buangan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang mass transfer pada stack dan gas buangan dengan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 16.A melanjutkan bekal dari penutup Bab 15 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Sel diafragma untuk pengukuran difusivitas fase cair&quot;) [S2].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mass transfer pada stack dan gas buangan, kekeliruan khas pembaca adalah tertukar antara mass transfer pada stack dan gas buangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang sering muncul pada sel difusi arnold dan stefan untuk mengukur d_ab gas–uap meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan</h3></summary>
+  <summary><h3>B. Sel diafragma untuk pengukuran difusivitas fase cair</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Memantau perubahan konsentrasi dua kompartemen yang dipisahkan cakram berpori terkalibrasi. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mass transfer pada stack — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah mempelajari subbab 16.B mengenai sel diafragma untuk pengukuran difusivitas fase cair, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan teknik pengukuran dan karakterisasi perpindahan massa [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan</li>
-    <li>Pokok kegagalan model mass transfer pada stack pada subbab ini</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Prinsip dasar dan persamaan pengatur pada sel diafragma untuk pengukuran difusivitas fase cair [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mass transfer pada stack dan gas buangan, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — mass transfer pada stack; gas buangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang mass transfer pada stack dan gas buangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mass transfer pada stack dan gas buangan.</p>
+  <p>Prosedur analisis pada subbab 16.B mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mass transfer pada stack dan gas buangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk sel diafragma untuk pengukuran difusivitas fase cair.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang mass transfer pada stack dan gas buangan yang memuat mass transfer pada stack: diketahui dan ditanyakan ditulis lebih dulu, pakem Fourier: q = -k A dT/dx pada konduksi tunak diterapkan pada mass transfer pada stack dan gas buangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mass transfer pada stack diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mass transfer pada stack dan gas buangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Memantau perubahan konsentrasi dua kompartemen yang dipisahkan cakram berpori terkalibrasi. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang mass transfer pada stack dan gas buangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 16.B hanya membahas sel diafragma untuk pengukuran difusivitas fase cair dan tidak mengulang uraian subbab berikutnya (&quot;Metode sublimasi naftalena untuk memetakan koefisien massa lokal&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme mass transfer pada stack dan gas buangan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai mass transfer pada stack dan gas buangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mass transfer pada stack — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai mass transfer pada stack dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mass transfer pada stack dan gas buangan, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (mass transfer pada stack; gas buangan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang mass transfer pada stack dan gas buangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mass transfer pada stack dan gas buangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mass transfer pada stack dan gas buangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang mass transfer pada stack dan gas buangan yang memuat mass transfer pada stack: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada mass transfer pada stack dan gas buangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mass transfer pada stack diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mass transfer pada stack dan gas buangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang mass transfer pada stack dan gas buangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan") dan subbab berikutnya ("Pertanyaan terbuka terkait mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 16.B melanjutkan bekal dari subbab sebelumnya (&quot;Sel difusi Arnold dan Stefan untuk mengukur D_AB gas–uap&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Metode sublimasi naftalena untuk memetakan koefisien massa lokal&quot;) [S2].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mass transfer pada stack dan gas buangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fourier: q = -k A dT/dx pada konduksi tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada sel diafragma untuk pengukuran difusivitas fase cair meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait mass transfer pada stack dan gas buangan</h3></summary>
+  <summary><h3>C. Metode sublimasi naftalena untuk memetakan koefisien massa lokal</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengukur pengurangan ketebalan permukaan padat untuk memvalidasi korelasi Sherwood via analogi. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mass transfer pada stack dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 16.C mengenai metode sublimasi naftalena untuk memetakan koefisien massa lokal, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan teknik pengukuran dan karakterisasi perpindahan massa [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait mass transfer pada stack dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Prinsip dasar dan persamaan pengatur pada metode sublimasi naftalena untuk memetakan koefisien massa lokal [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mass transfer pada stack dan gas buangan sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Unsur istilah yang menyusunnya (mass transfer pada stack; gas buangan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang mass transfer pada stack dan gas buangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mass transfer pada stack dan gas buangan diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 16.C mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Berangkat dari definisi mass transfer pada stack dan gas buangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk metode sublimasi naftalena untuk memetakan koefisien massa lokal.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mass transfer pada stack dari awal sampai akhir: rumusan soal, penerapan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 pada mass transfer pada stack dan gas buangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mass transfer pada stack yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mass transfer pada stack dan gas buangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Mengukur pengurangan ketebalan permukaan padat untuk memvalidasi korelasi Sherwood via analogi. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang mass transfer pada stack dan gas buangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai mass transfer pada stack dan gas buangan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 16.C hanya membahas metode sublimasi naftalena untuk memetakan koefisien massa lokal dan tidak mengulang uraian subbab berikutnya (&quot;Sensor kelembapan, penganalisis gas, dan pencatatan deret waktu&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mass transfer pada stack dan gas buangan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mass transfer pada stack — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang mass transfer pada stack dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mass transfer pada stack dan gas buangan sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Unsur istilah yang menyusunnya (mass transfer pada stack; gas buangan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang mass transfer pada stack dan gas buangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mass transfer pada stack dan gas buangan diringkas oleh pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mass transfer pada stack dan gas buangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mass transfer pada stack dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada mass transfer pada stack dan gas buangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mass transfer pada stack yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mass transfer pada stack dan gas buangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait mass transfer pada stack dan gas buangan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mass transfer pada stack dan gas buangan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan mass transfer pada stack dan gas buangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Pada akhir subbab, pembaca sanggup membedakan mass transfer pada stack dari gas buangan dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan mass transfer pada stack dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mass transfer pada stack dan gas buangan dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Istilah penyusunnya — mass transfer pada stack; gas buangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mass transfer pada stack dan gas buangan bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mass transfer pada stack dan gas buangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang mass transfer pada stack dan gas buangan diambil kasus yang memuat mass transfer pada stack, lalu mass transfer pada stack dan gas buangan dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mass transfer pada stack dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mass transfer pada stack dan gas buangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang mass transfer pada stack dan gas buangan untuk dipakai pada bab berikutnya, "Penguapan dan absorption". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang mass transfer pada stack dan gas buangan dengan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 16.C melanjutkan bekal dari subbab sebelumnya (&quot;Sel diafragma untuk pengukuran difusivitas fase cair&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Sensor kelembapan, penganalisis gas, dan pencatatan deret waktu&quot;) [S3].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mass transfer pada stack dan gas buangan, kekeliruan khas pembaca adalah tertukar antara mass transfer pada stack dan gas buangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang sering muncul pada metode sublimasi naftalena untuk memetakan koefisien massa lokal meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sensor kelembapan, penganalisis gas, dan pencatatan deret waktu</h3></summary>
+
+  <p><strong>Brief:</strong> Memilih penempatan sensor di luar lapisan batas mati agar pembacaan konsentrasi mencerminkan aliran ruah. [S3]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 16.D mengenai sensor kelembapan, penganalisis gas, dan pencatatan deret waktu, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan teknik pengukuran dan karakterisasi perpindahan massa [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada sensor kelembapan, penganalisis gas, dan pencatatan deret waktu [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 16.D mengikuti urutan baku [S3]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk sensor kelembapan, penganalisis gas, dan pencatatan deret waktu.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S3]: Memilih penempatan sensor di luar lapisan batas mati agar pembacaan konsentrasi mencerminkan aliran ruah. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 16.D hanya membahas sensor kelembapan, penganalisis gas, dan pencatatan deret waktu dan tidak mengulang uraian subbab berikutnya (&quot;Analisis ketidakpastian eksperimen pada besaran D_AB dan k_m&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 16.D melanjutkan bekal dari subbab sebelumnya (&quot;Metode sublimasi naftalena untuk memetakan koefisien massa lokal&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Analisis ketidakpastian eksperimen pada besaran D_AB dan k_m&quot;) [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada sensor kelembapan, penganalisis gas, dan pencatatan deret waktu meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Analisis ketidakpastian eksperimen pada besaran D_AB dan k_m</h3></summary>
+
+  <p><strong>Brief:</strong> Melacak perambatan ralat dari pengukuran suhu, panjang difusi, dan pembacaan konsentrasi. [S2]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 16.E mengenai analisis ketidakpastian eksperimen pada besaran d_ab dan k_m, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan teknik pengukuran dan karakterisasi perpindahan massa [S2].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada analisis ketidakpastian eksperimen pada besaran d_ab dan k_m [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 16.E mengikuti urutan baku [S2]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk analisis ketidakpastian eksperimen pada besaran d_ab dan k_m.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S2]: Melacak perambatan ralat dari pengukuran suhu, panjang difusi, dan pembacaan konsentrasi. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 16.E hanya membahas analisis ketidakpastian eksperimen pada besaran d_ab dan k_m dan tidak mengulang uraian pembuka Bab 17. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 16.E melanjutkan bekal dari subbab sebelumnya (&quot;Sensor kelembapan, penganalisis gas, dan pencatatan deret waktu&quot;) dan menjadi pijakan langsung bagi pembuka Bab 17 [S2].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada analisis ketidakpastian eksperimen pada besaran d_ab dan k_m meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Penguapan dan absorption</h2></summary>
+<summary><h2>Bab 17: Kesalahan Umum, Validasi Asumsi, dan Strategi Pemecahan Soal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian penguapan dan absorption dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model penguapan dan absorption; Salah tafsir yang lazim mengenai penguapan dan absorption; Teknik pengukuran yang terkait dengan penguapan dan absorption. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penguapan dan absorption sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghimpun kekeliruan yang paling sering terjadi dalam pemodelan perpindahan massa serta menyusun daftar periksa verifikasi perhitungan yang sistematis berdasarkan [S1]–[S4].</p>
 
   <details>
-  <summary><h3>A. Pengertian penguapan dan absorption dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pencampuran satuan molar (mol/m³) dengan satuan massa (kg/m³)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menekankan verifikasi dimensi konsisten sebelum mensubstitusi ke persamaan fluks atau k_m. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian penguapan dan absorption. Pada akhir subbab, pembaca sanggup membedakan penguapan dari absorption dan memilih pendekatan yang tepat untuk masing-masing di dalam penguapan dan absorption.</p>
+  <p>Setelah mempelajari subbab 17.A mengenai pencampuran satuan molar (mol/m³) dengan satuan massa (kg/m³), pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan kesalahan umum, validasi asumsi, dan strategi pemecahan soal [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian penguapan dalam penguapan dan absorption</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Prinsip dasar dan persamaan pengatur pada pencampuran satuan molar (mol/m³) dengan satuan massa (kg/m³) [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penguapan dan absorption sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — penguapan; absorption — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penguapan dan absorption. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penguapan dan absorption diringkas oleh pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 17.A mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Berangkat dari definisi penguapan dan absorption pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk pencampuran satuan molar (mol/m³) dengan satuan massa (kg/m³).</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penguapan dari awal sampai akhir: rumusan soal, penerapan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 pada penguapan dan absorption, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penguapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penguapan dan absorption dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menekankan verifikasi dimensi konsisten sebelum mensubstitusi ke persamaan fluks atau k_m. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penguapan dan absorption. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 17.A hanya membahas pencampuran satuan molar (mol/m³) dengan satuan massa (kg/m³) dan tidak mengulang uraian subbab berikutnya (&quot;Pengabaian efek aliran ruah Stefan pada konsentrasi tinggi&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penguapan dan absorption meletakkan bekal bagi seluruh rangkaian penguapan dan absorption. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penguapan dan absorption sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model penguapan dan absorption</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian penguapan dan absorption. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penguapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam penguapan dan absorption</li>
-    <li>Pokok kegagalan model penguapan pada subbab ini</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penguapan dan absorption, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — penguapan; absorption — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penguapan dan absorption, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penguapan dan absorption.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penguapan dan absorption, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penguapan dan absorption yang memuat penguapan: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan diterapkan pada penguapan dan absorption baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penguapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penguapan dan absorption, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penguapan dan absorption. Ruang subbab sebelumnya ("Pengertian penguapan dan absorption dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penguapan dan absorption dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai penguapan dan absorption</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian penguapan dan absorption. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penguapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penguapan dalam penguapan dan absorption</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penguapan dan absorption dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Unsur istilah yang menyusunnya (penguapan; absorption) diurai lebih dulu, sebab kekeliruan pada penguapan dan absorption umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penguapan dan absorption bertumpu pada pakem kelompok ini: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penguapan dan absorption dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penguapan dan absorption diambil kasus yang memuat penguapan, lalu penguapan dan absorption dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penguapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penguapan dan absorption harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penguapan dan absorption. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penguapan dan absorption") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penguapan dan absorption" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan penguapan dan absorption dengan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 17.A melanjutkan bekal dari penutup Bab 16 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Pengabaian efek aliran ruah Stefan pada konsentrasi tinggi&quot;) [S1].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada penguapan dan absorption, kekeliruan khas pembaca adalah tertukar antara penguapan dan absorption, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang sering muncul pada pencampuran satuan molar (mol/m³) dengan satuan massa (kg/m³) meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan penguapan dan absorption</h3></summary>
+  <summary><h3>B. Pengabaian efek aliran ruah Stefan pada konsentrasi tinggi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menentukan ambang fraksi mol saat aproksimasi campuran encer mulai menghasilkan galat besar. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian penguapan dan absorption. Pada akhir subbab, pembaca sanggup membedakan penguapan dari absorption dan memilih pendekatan yang tepat untuk masing-masing di dalam penguapan dan absorption.</p>
+  <p>Setelah mempelajari subbab 17.B mengenai pengabaian efek aliran ruah stefan pada konsentrasi tinggi, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan kesalahan umum, validasi asumsi, dan strategi pemecahan soal [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan penguapan dalam penguapan dan absorption</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Prinsip dasar dan persamaan pengatur pada pengabaian efek aliran ruah stefan pada konsentrasi tinggi [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penguapan dan absorption, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Unsur istilah yang menyusunnya (penguapan; absorption) diurai lebih dulu, sebab kekeliruan pada penguapan dan absorption umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penguapan dan absorption.</p>
+  <p>Prosedur analisis pada subbab 17.B mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penguapan dan absorption, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk pengabaian efek aliran ruah stefan pada konsentrasi tinggi.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penguapan dan absorption yang memuat penguapan: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan diterapkan pada penguapan dan absorption baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penguapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penguapan dan absorption, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Menentukan ambang fraksi mol saat aproksimasi campuran encer mulai menghasilkan galat besar. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penguapan dan absorption. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penguapan dan absorption") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 17.B hanya membahas pengabaian efek aliran ruah stefan pada konsentrasi tinggi dan tidak mengulang uraian subbab berikutnya (&quot;Kesalahan arah analogi dan pemilihan bilangan tak berdimensi&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penguapan dan absorption" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam penguapan dan absorption", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 17.B melanjutkan bekal dari subbab sebelumnya (&quot;Pencampuran satuan molar (mol/m³) dengan satuan massa (kg/m³)&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Kesalahan arah analogi dan pemilihan bilangan tak berdimensi&quot;) [S4].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penguapan dan absorption ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (korelasi Dittus-Boelter untuk aliran turbulen dalam pipa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang sering muncul pada pengabaian efek aliran ruah stefan pada konsentrasi tinggi meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam penguapan dan absorption</h3></summary>
+  <summary><h3>C. Kesalahan arah analogi dan pemilihan bilangan tak berdimensi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Memastikan penggunaan Sc untuk transfer massa dan Pr untuk transfer kalor pada eksponen korelasi yang sesuai. [S3]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguapan dan absorption secara tepat dalam rangkaian penguapan dan absorption. Pada akhir subbab, pembaca sanggup membedakan penguapan dari absorption dan memilih pendekatan yang tepat untuk masing-masing di dalam penguapan dan absorption.</p>
+  <p>Setelah mempelajari subbab 17.C mengenai kesalahan arah analogi dan pemilihan bilangan tak berdimensi, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan kesalahan umum, validasi asumsi, dan strategi pemecahan soal [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam penguapan dalam penguapan dan absorption</li>
-    <li>Pokok absorption pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada kesalahan arah analogi dan pemilihan bilangan tak berdimensi [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penguapan dan absorption sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — penguapan; absorption — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penguapan dan absorption, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penguapan dan absorption diringkas oleh pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 17.C mengikuti urutan baku [S3]:</p>
   <ul>
-    <li>Berangkat dari definisi penguapan dan absorption pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk kesalahan arah analogi dan pemilihan bilangan tak berdimensi.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penguapan dari awal sampai akhir: rumusan soal, penerapan pakem sirip memperluas luas; efisiensinya di bawah 100% pada penguapan dan absorption, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penguapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penguapan dan absorption dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S3]: Memastikan penggunaan Sc untuk transfer massa dan Pr untuk transfer kalor pada eksponen korelasi yang sesuai. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penguapan dan absorption. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan penguapan dan absorption") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 17.C hanya membahas kesalahan arah analogi dan pemilihan bilangan tak berdimensi dan tidak mengulang uraian subbab berikutnya (&quot;Daftar periksa pemodelan lima langkah sebelum menghitung&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan penguapan dan absorption" sebagai bekal masuk; tanpa bekal itu, penguapan dan absorption kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penguapan dan absorption untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penguapan dan absorption sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 17.C melanjutkan bekal dari subbab sebelumnya (&quot;Pengabaian efek aliran ruah Stefan pada konsentrasi tinggi&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Daftar periksa pemodelan lima langkah sebelum menghitung&quot;) [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada kesalahan arah analogi dan pemilihan bilangan tak berdimensi meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Daftar periksa pemodelan lima langkah sebelum menghitung</h3></summary>
+
+  <p><strong>Brief:</strong> Menentukan sistem koordinat, kondisi tunak/tak tunak, fasa pengendali, data D_AB, dan batas keabsahan korelasi. [S2]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 17.D mengenai daftar periksa pemodelan lima langkah sebelum menghitung, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan kesalahan umum, validasi asumsi, dan strategi pemecahan soal [S2].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada daftar periksa pemodelan lima langkah sebelum menghitung [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 17.D mengikuti urutan baku [S2]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk daftar periksa pemodelan lima langkah sebelum menghitung.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S2]: Menentukan sistem koordinat, kondisi tunak/tak tunak, fasa pengendali, data D_AB, dan batas keabsahan korelasi. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 17.D hanya membahas daftar periksa pemodelan lima langkah sebelum menghitung dan tidak mengulang uraian subbab berikutnya (&quot;Uji kewajaran fisik hasil akhir dan pemeriksaan batas ekstrem&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 17.D melanjutkan bekal dari subbab sebelumnya (&quot;Kesalahan arah analogi dan pemilihan bilangan tak berdimensi&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Uji kewajaran fisik hasil akhir dan pemeriksaan batas ekstrem&quot;) [S2].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada daftar periksa pemodelan lima langkah sebelum menghitung meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Uji kewajaran fisik hasil akhir dan pemeriksaan batas ekstrem</h3></summary>
+
+  <p><strong>Brief:</strong> Memastikan nilai k_m, kedalaman penetrasi, dan laju penguapan masuk akal secara orde magnitudo. [S1]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 17.E mengenai uji kewajaran fisik hasil akhir dan pemeriksaan batas ekstrem, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan kesalahan umum, validasi asumsi, dan strategi pemecahan soal [S1].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada uji kewajaran fisik hasil akhir dan pemeriksaan batas ekstrem [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 17.E mengikuti urutan baku [S1]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk uji kewajaran fisik hasil akhir dan pemeriksaan batas ekstrem.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S1]: Memastikan nilai k_m, kedalaman penetrasi, dan laju penguapan masuk akal secara orde magnitudo. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 17.E hanya membahas uji kewajaran fisik hasil akhir dan pemeriksaan batas ekstrem dan tidak mengulang uraian pembuka Bab 18. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 17.E melanjutkan bekal dari subbab sebelumnya (&quot;Daftar periksa pemodelan lima langkah sebelum menghitung&quot;) dan menjadi pijakan langsung bagi pembuka Bab 18 [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada uji kewajaran fisik hasil akhir dan pemeriksaan batas ekstrem meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan</h2></summary>
+<summary><h2>Bab 18: Studi Kasus Terpadu Rekayasa Perpindahan Massa Industri</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian mass transfer pada stack dan gas buangan dan kedudukannya dalam bab ini; Penerapan mass transfer pada stack dan gas buangan pada kasus nyata; Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan; Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini merangkai seluruh teori difusi, bilangan tak berdimensi, analogi Chilton–Colburn, absorpsi, dan pengeringan dalam satu alur perancangan terpadu mengacu pada [S1]–[S4].</p>
 
   <details>
-  <summary><h3>A. Pengertian mass transfer pada stack dan gas buangan dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Deskripsi masalah terpadu: pengeringan udara dan scrubber gas buang</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menetapkan kondisi masuk udara, beban uap air, serta target pengurangan konsentrasi gas terlarut. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mass transfer pada stack dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah mempelajari subbab 18.A mengenai deskripsi masalah terpadu: pengeringan udara dan scrubber gas buang, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan studi kasus terpadu rekayasa perpindahan massa industri [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian mass transfer pada stack dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada deskripsi masalah terpadu: pengeringan udara dan scrubber gas buang [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mass transfer pada stack dan gas buangan dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — faktor pengotoran menurunkan kinerja penukar kalor berjalan. Unsur istilah yang menyusunnya (mass transfer pada stack; gas buangan) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mass transfer pada stack dan gas buangan bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 18.A mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Tulis ulang soal mass transfer pada stack dan gas buangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk deskripsi masalah terpadu: pengeringan udara dan scrubber gas buang.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan diambil kasus yang memuat mass transfer pada stack, lalu mass transfer pada stack dan gas buangan dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mass transfer pada stack dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mass transfer pada stack dan gas buangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Menetapkan kondisi masuk udara, beban uap air, serta target pengurangan konsentrasi gas terlarut. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan. Ruang subbab berikutnya ("Penerapan mass transfer pada stack dan gas buangan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 18.A hanya membahas deskripsi masalah terpadu: pengeringan udara dan scrubber gas buang dan tidak mengulang uraian subbab berikutnya (&quot;Analisis difusi molekuler dan skala penetrasi komponen kritis&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mass transfer pada stack dan gas buangan meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan. Ke depan, hasilnya diteruskan ke "Penerapan mass transfer pada stack dan gas buangan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan dengan pakem sirip memperluas luas; efisiensinya di bawah 100%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan mass transfer pada stack dan gas buangan pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan. Pada akhir subbab, pembaca sanggup membedakan mass transfer pada stack dari gas buangan dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan mass transfer pada stack dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mass transfer pada stack dan gas buangan sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — mass transfer pada stack; gas buangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mass transfer pada stack dan gas buangan diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mass transfer pada stack dan gas buangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mass transfer pada stack dari awal sampai akhir: rumusan soal, penerapan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 pada mass transfer pada stack dan gas buangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mass transfer pada stack yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mass transfer pada stack dan gas buangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian mass transfer pada stack dan gas buangan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian mass transfer pada stack dan gas buangan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mass transfer pada stack dan gas buangan sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 18.A melanjutkan bekal dari penutup Bab 17 dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Analisis difusi molekuler dan skala penetrasi komponen kritis&quot;) [S4].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mass transfer pada stack dan gas buangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sirip memperluas luas; efisiensinya di bawah 100%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang sering muncul pada deskripsi masalah terpadu: pengeringan udara dan scrubber gas buang meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan</h3></summary>
+  <summary><h3>B. Analisis difusi molekuler dan skala penetrasi komponen kritis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengevaluasi difusivitas gas–uap pada kondisi operasi dan menentukan peran tahanan lapisan batas. [S2]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan. Pada akhir subbab, pembaca sanggup membedakan mass transfer pada stack dari gas buangan dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan.</p>
+  <p>Setelah mempelajari subbab 18.B mengenai analisis difusi molekuler dan skala penetrasi komponen kritis, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan studi kasus terpadu rekayasa perpindahan massa industri [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan</li>
-    <li>Pokok kegagalan model mass transfer pada stack pada subbab ini</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada analisis difusi molekuler dan skala penetrasi komponen kritis [S2].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mass transfer pada stack dan gas buangan sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — mass transfer pada stack; gas buangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi SI mengikuti konvensi [S2]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mass transfer pada stack dan gas buangan diringkas oleh pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Prosedur analisis pada subbab 18.B mengikuti urutan baku [S2]:</p>
   <ul>
-    <li>Berangkat dari definisi mass transfer pada stack dan gas buangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk analisis difusi molekuler dan skala penetrasi komponen kritis.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mass transfer pada stack dari awal sampai akhir: rumusan soal, penerapan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 pada mass transfer pada stack dan gas buangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mass transfer pada stack yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mass transfer pada stack dan gas buangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S2]: Mengevaluasi difusivitas gas–uap pada kondisi operasi dan menentukan peran tahanan lapisan batas. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Penerapan mass transfer pada stack dan gas buangan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 18.B hanya membahas analisis difusi molekuler dan skala penetrasi komponen kritis dan tidak mengulang uraian subbab berikutnya (&quot;Perhitungan Re, Sc, Sh, Le, dan koefisien k_m saluran pipa&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S2].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan mass transfer pada stack dan gas buangan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mass transfer pada stack dan gas buangan sebagai bahan mentahnya.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 18.B melanjutkan bekal dari subbab sebelumnya (&quot;Deskripsi masalah terpadu: pengeringan udara dan scrubber gas buang&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Perhitungan Re, Sc, Sh, Le, dan koefisien k_m saluran pipa&quot;) [S2].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada analisis difusi molekuler dan skala penetrasi komponen kritis meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S2].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan</h3></summary>
+  <summary><h3>C. Perhitungan Re, Sc, Sh, Le, dan koefisien k_m saluran pipa</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menerapkan prosedur pipa d = 50 mm, u = 2 m/s (Sh = 20,82; k_m = 0,01083 m/s) serta membandingkannya dengan analogi Chilton–Colburn. [S1]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mass transfer pada stack tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah mempelajari subbab 18.C mengenai perhitungan re, sc, sh, le, dan koefisien k_m saluran pipa, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan studi kasus terpadu rekayasa perpindahan massa industri [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang mass transfer pada stack dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada perhitungan re, sc, sh, le, dan koefisien k_m saluran pipa [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mass transfer pada stack dan gas buangan dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — mass transfer pada stack; gas buangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mass transfer pada stack dan gas buangan bertumpu pada pakem kelompok ini: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 18.C mengikuti urutan baku [S1]:</p>
   <ul>
-    <li>Tulis ulang soal mass transfer pada stack dan gas buangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk perhitungan re, sc, sh, le, dan koefisien k_m saluran pipa.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan diambil kasus yang memuat mass transfer pada stack, lalu mass transfer pada stack dan gas buangan dikerjakan mengikuti pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mass transfer pada stack dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mass transfer pada stack dan gas buangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S1]: Menerapkan prosedur pipa d = 50 mm, u = 2 m/s (Sh = 20,82; k_m = 0,01083 m/s) serta membandingkannya dengan analogi Chilton–Colburn. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 18.C hanya membahas perhitungan re, sc, sh, le, dan koefisien k_m saluran pipa dan tidak mengulang uraian subbab berikutnya (&quot;Penentuan tahanan dominan pada kolom absorpsi countercurrent&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam mass transfer pada stack dan gas buangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan dengan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 18.C melanjutkan bekal dari subbab sebelumnya (&quot;Analisis difusi molekuler dan skala penetrasi komponen kritis&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Penentuan tahanan dominan pada kolom absorpsi countercurrent&quot;) [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada perhitungan re, sc, sh, le, dan koefisien k_m saluran pipa meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam mass transfer pada stack dan gas buangan</h3></summary>
+  <summary><h3>D. Penentuan tahanan dominan pada kolom absorpsi countercurrent</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengidentifikasi apakah peningkatan laju cair atau peningkatan luas packing lebih efektif meningkatkan efisiensi. [S4]</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mass transfer pada stack dan gas buangan secara tepat dalam rangkaian besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan. Pada akhir subbab, pembaca sanggup membedakan mass transfer pada stack dari gas buangan dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan.</p>
+  <p>Setelah mempelajari subbab 18.D mengenai penentuan tahanan dominan pada kolom absorpsi countercurrent, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan studi kasus terpadu rekayasa perpindahan massa industri [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam mass transfer pada stack dalam besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan</li>
-    <li>Pokok gas buangan pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Prinsip dasar dan persamaan pengatur pada penentuan tahanan dominan pada kolom absorpsi countercurrent [S4].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mass transfer pada stack dan gas buangan dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (mass transfer pada stack; gas buangan) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi SI mengikuti konvensi [S4]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mass transfer pada stack dan gas buangan bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prosedur analisis pada subbab 18.D mengikuti urutan baku [S4]:</p>
   <ul>
-    <li>Tulis ulang soal mass transfer pada stack dan gas buangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk penentuan tahanan dominan pada kolom absorpsi countercurrent.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan diambil kasus yang memuat mass transfer pada stack, lalu mass transfer pada stack dan gas buangan dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mass transfer pada stack dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mass transfer pada stack dan gas buangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan kasus terverifikasi [S4]: Mengidentifikasi apakah peningkatan laju cair atau peningkatan luas packing lebih efektif meningkatkan efisiensi. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab 18.D hanya membahas penentuan tahanan dominan pada kolom absorpsi countercurrent dan tidak mengulang uraian subbab berikutnya (&quot;Evaluasi dampak pada cerobong pembuangan dan kondisi ambien&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S4].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang mass transfer pada stack dan gas buangan" sebagai bekal masuk; tanpa bekal itu, mass transfer pada stack dan gas buangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan untuk dipakai pada bab berikutnya, "Model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick)". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada mass transfer pada stack dan gas buangan dengan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dalam struktur 18 bab buku ini, subbab 18.D melanjutkan bekal dari subbab sebelumnya (&quot;Perhitungan Re, Sc, Sh, Le, dan koefisien k_m saluran pipa&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Evaluasi dampak pada cerobong pembuangan dan kondisi ambien&quot;) [S4].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada penentuan tahanan dominan pada kolom absorpsi countercurrent meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S4].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Evaluasi dampak pada cerobong pembuangan dan kondisi ambien</h3></summary>
+
+  <p><strong>Brief:</strong> Memeriksa konsistensi suhu gas keluar terhadap titik embun dinding dalam cerobong. [S3]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 18.E mengenai evaluasi dampak pada cerobong pembuangan dan kondisi ambien, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan studi kasus terpadu rekayasa perpindahan massa industri [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada evaluasi dampak pada cerobong pembuangan dan kondisi ambien [S3].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S3]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 18.E mengikuti urutan baku [S3]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk evaluasi dampak pada cerobong pembuangan dan kondisi ambien.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S3]: Memeriksa konsistensi suhu gas keluar terhadap titik embun dinding dalam cerobong. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 18.E hanya membahas evaluasi dampak pada cerobong pembuangan dan kondisi ambien dan tidak mengulang uraian subbab berikutnya (&quot;Ringkasan batas keilmuan dan rujukan pendalaman lanjutan&quot;). Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S3].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 18.E melanjutkan bekal dari subbab sebelumnya (&quot;Penentuan tahanan dominan pada kolom absorpsi countercurrent&quot;) dan menjadi pijakan langsung bagi subbab berikutnya (&quot;Ringkasan batas keilmuan dan rujukan pendalaman lanjutan&quot;) [S3].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada evaluasi dampak pada cerobong pembuangan dan kondisi ambien meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S3].</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Ringkasan batas keilmuan dan rujukan pendalaman lanjutan</h3></summary>
+
+  <p><strong>Brief:</strong> Mengarahkan pembaca menuju Buku 53 untuk psikrometri lengkap serta literatur teknik kimia untuk kinetika reaksi dan adsorpsi penuh. [S1]</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah mempelajari subbab 18.F mengenai ringkasan batas keilmuan dan rujukan pendalaman lanjutan, pembaca mampu menurunkan parameter kunci dan menyelesaikan persoalan perpindahan massa yang relevan dengan studi kasus terpadu rekayasa perpindahan massa industri [S1].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar dan persamaan pengatur pada ringkasan batas keilmuan dan rujukan pendalaman lanjutan [S1].</li>
+    <li>Pengaruh sifat fisik fluida (D_AB, viskositas, densitas) serta kondisi batas geometri terhadap laju transfer.</li>
+    <li>Interpretasi praktis bagi proses pengeringan, absorpsi, penyaringan, atau pengendalian gas buangan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi SI mengikuti konvensi [S1]: fluks molar <em>N<sub>A</sub></em> (mol/(m²·s)), konsentrasi molar <em>c<sub>A</sub></em> (mol/m³), difusivitas massa <em>D<sub>AB</sub></em> (m²/s), koefisien perpindahan massa <em>k<sub>m</sub></em> (m/s), viskositas kinematik <em>ν</em> (m²/s), difusivitas termal <em>α</em> (m²/s), serta bilangan tak berdimensi <em>Sc</em>, <em>Sh</em>, <em>Le</em>, dan <em>Re</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur analisis pada subbab 18.F mengikuti urutan baku [S1]:</p>
+  <ul>
+    <li>Identifikasi fase materi, rezim aliran, dan gaya penggerak utama untuk ringkasan batas keilmuan dan rujukan pendalaman lanjutan.</li>
+    <li>Tentukan nilai <em>D<sub>AB</sub></em> dan sifat transpor pada suhu film rata-rata sebelum menghitung bilangan tak berdimensi.</li>
+    <li>Lakukan substitusi dengan satuan SI konsisten dan periksa kecocokan hasil terhadap batas keabsahan model.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terapkan kasus terverifikasi [S1]: Mengarahkan pembaca menuju Buku 53 untuk psikrometri lengkap serta literatur teknik kimia untuk kinetika reaksi dan adsorpsi penuh. Selanjutnya, kerjakan latihan variasi dengan mengganti kecepatan aliran atau suhu operasi dan evaluasi persentase perubahan fluks massa maupun koefisien <em>k<sub>m</sub></em>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab 18.F hanya membahas ringkasan batas keilmuan dan rujukan pendalaman lanjutan dan tidak mengulang uraian Daftar Pustaka buku ini. Pembahasan tetap mematuhi Batas Cakupan buku di awal berkas (tidak membahas termodinamika larutan kimia, adsorpsi penuh, atau kinetika reaksi kimia penuh) [S1].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dalam struktur 18 bab buku ini, subbab 18.F melanjutkan bekal dari subbab sebelumnya (&quot;Evaluasi dampak pada cerobong pembuangan dan kondisi ambien&quot;) dan menjadi pijakan langsung bagi Daftar Pustaka buku ini [S1].</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang sering muncul pada ringkasan batas keilmuan dan rujukan pendalaman lanjutan meliputi pencampuran satuan molar dengan massa, pemakaian korelasi turbulen pada rezim laminar, pengabaian efek aliran ruah Stefan pada konsentrasi tinggi, serta tertukarnya nilai bilangan Schmidt dan Prandtl [S1].</p>
 
   </details>
 
 </details>
 
-<details>
-<summary><h2>Bab 19: Model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar perpindahan massa: difusi molekuler (hukum Fick); Mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah; Bukti, data, dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick); Penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar perpindahan massa: difusi molekuler (hukum Fick)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa: difusi molekuler (hukum Fick) secara tepat dalam rangkaian model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perpindahan massa: difusi molekuler (hukum Fick) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick)</li>
-    <li>Pokok hubungan dasar perpindahan massa: difusi molekuler (hukum Fick) pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; kerangka kerja terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perpindahan massa: difusi molekuler (hukum Fick) dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — sirip memperluas luas; efisiensinya di bawah 100%. Unsur istilah yang menyusunnya (perpindahan massa: difusi molekuler (hukum Fick)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perpindahan massa: difusi molekuler (hukum Fick) bertumpu pada pakem kelompok ini: Fourier: q = -k A dT/dx pada konduksi tunak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perpindahan massa: difusi molekuler (hukum Fick) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) diambil kasus yang memuat perpindahan massa: difusi molekuler (hukum Fick), lalu perpindahan massa: difusi molekuler (hukum Fick) dikerjakan mengikuti pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perpindahan massa: difusi molekuler (hukum Fick) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perpindahan massa: difusi molekuler (hukum Fick) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Ruang subbab berikutnya ("Mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perpindahan massa: difusi molekuler (hukum Fick) meletakkan bekal bagi seluruh rangkaian model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Ke depan, hasilnya diteruskan ke "Mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) dengan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perpindahan massa: difusi molekuler (hukum Fick), kekeliruan khas pembaca adalah tertukar antara perpindahan massa: difusi molekuler (hukum Fick) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa: difusi molekuler (hukum Fick) secara tepat dalam rangkaian model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perpindahan massa: difusi molekuler (hukum Fick) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick)</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpindahan massa: difusi molekuler (hukum Fick), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (perpindahan massa: difusi molekuler (hukum Fick)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpindahan massa: difusi molekuler (hukum Fick).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) yang memuat perpindahan massa: difusi molekuler (hukum Fick): diketahui dan ditanyakan ditulis lebih dulu, pakem Fourier: q = -k A dT/dx pada konduksi tunak diterapkan pada perpindahan massa: difusi molekuler (hukum Fick) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpindahan massa: difusi molekuler (hukum Fick) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar perpindahan massa: difusi molekuler (hukum Fick)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar perpindahan massa: difusi molekuler (hukum Fick)" sebagai bekal masuk; tanpa bekal itu, perpindahan massa: difusi molekuler (hukum Fick) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perpindahan massa: difusi molekuler (hukum Fick) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (faktor pengotoran menurunkan kinerja penukar kalor berjalan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa: difusi molekuler (hukum Fick) secara tepat dalam rangkaian model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perpindahan massa: difusi molekuler (hukum Fick) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick) pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpindahan massa: difusi molekuler (hukum Fick), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Unsur istilah yang menyusunnya (perpindahan massa: difusi molekuler (hukum Fick)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpindahan massa: difusi molekuler (hukum Fick).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) yang memuat perpindahan massa: difusi molekuler (hukum Fick): diketahui dan ditanyakan ditulis lebih dulu, pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan diterapkan pada perpindahan massa: difusi molekuler (hukum Fick) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpindahan massa: difusi molekuler (hukum Fick) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Ruang subbab sebelumnya ("Mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah") dan subbab berikutnya ("Penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme perpindahan massa: difusi molekuler (hukum Fick) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, perpindahan massa: difusi molekuler (hukum Fick) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa: difusi molekuler (hukum Fick) secara tepat dalam rangkaian model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpindahan massa: difusi molekuler (hukum Fick) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick)</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perpindahan massa: difusi molekuler (hukum Fick) dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — faktor pengotoran menurunkan kinerja penukar kalor berjalan. Pembaca dikenalkan pada kosakata pokoknya — perpindahan massa: difusi molekuler (hukum Fick) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perpindahan massa: difusi molekuler (hukum Fick) bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perpindahan massa: difusi molekuler (hukum Fick) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) diambil kasus yang memuat perpindahan massa: difusi molekuler (hukum Fick), lalu perpindahan massa: difusi molekuler (hukum Fick) dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perpindahan massa: difusi molekuler (hukum Fick) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perpindahan massa: difusi molekuler (hukum Fick) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang perpindahan massa: difusi molekuler (hukum Fick)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung perpindahan massa: difusi molekuler (hukum Fick)" sebagai bekal masuk; tanpa bekal itu, perpindahan massa: difusi molekuler (hukum Fick) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang perpindahan massa: difusi molekuler (hukum Fick)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) dengan pakem sirip memperluas luas; efisiensinya di bawah 100%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perpindahan massa: difusi molekuler (hukum Fick), kekeliruan khas pembaca adalah tertukar antara perpindahan massa: difusi molekuler (hukum Fick) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang perpindahan massa: difusi molekuler (hukum Fick)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa: difusi molekuler (hukum Fick) secara tepat dalam rangkaian model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perpindahan massa: difusi molekuler (hukum Fick) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang perpindahan massa: difusi molekuler (hukum Fick) dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick)</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpindahan massa: difusi molekuler (hukum Fick), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — perpindahan massa: difusi molekuler (hukum Fick) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpindahan massa: difusi molekuler (hukum Fick).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) yang memuat perpindahan massa: difusi molekuler (hukum Fick): diketahui dan ditanyakan ditulis lebih dulu, pakem sirip memperluas luas; efisiensinya di bawah 100% diterapkan pada perpindahan massa: difusi molekuler (hukum Fick) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpindahan massa: difusi molekuler (hukum Fick) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Ruang subbab sebelumnya ("Penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai perpindahan massa: difusi molekuler (hukum Fick)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perpindahan massa: difusi molekuler (hukum Fick) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perpindahan massa: difusi molekuler (hukum Fick) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perpindahan massa: difusi molekuler (hukum Fick)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai perpindahan massa: difusi molekuler (hukum Fick)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan massa: difusi molekuler (hukum Fick) secara tepat dalam rangkaian model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Pada akhir subbab, pembaca sanggup membedakan perpindahan massa: difusi molekuler (hukum Fick) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai perpindahan massa: difusi molekuler (hukum Fick) dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick)</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpindahan massa: difusi molekuler (hukum Fick), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — perpindahan massa: difusi molekuler (hukum Fick) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpindahan massa: difusi molekuler (hukum Fick).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) yang memuat perpindahan massa: difusi molekuler (hukum Fick): diketahui dan ditanyakan ditulis lebih dulu, pakem sirip memperluas luas; efisiensinya di bawah 100% diterapkan pada perpindahan massa: difusi molekuler (hukum Fick) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpindahan massa: difusi molekuler (hukum Fick) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpindahan massa: difusi molekuler (hukum Fick), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang perpindahan massa: difusi molekuler (hukum Fick)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang perpindahan massa: difusi molekuler (hukum Fick)" sebagai bekal masuk; tanpa bekal itu, perpindahan massa: difusi molekuler (hukum Fick) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk perpindahan massa: difusi molekuler (hukum Fick) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perpindahan Massa: Difusi dan Konveksi Massa" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa dengan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fourier: q = -k A dT/dx pada konduksi tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: Fourier: q = -k A dT/dx pada konduksi tunak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Perpindahan Kalor dan Massa. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: perpindahan Massa: Difusi dan Konveksi Massa dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li><strong>[S1]</strong> Bergman, T. L., Lavine, A. S., Incropera, F. P., &amp; DeWitt, D. P. (2017). <em>Fundamentals of Heat and Mass Transfer</em> (8th ed.). Wiley. ISBN 978-1-119-35388-1. <a href="https://www.wiley.com/en-us/shop/general-introductory-mechanical-engineering/fundamentals-of-heat-and-mass-transfer-8th-edition-p-9781119353881R150">https://www.wiley.com/en-us/shop/general-introductory-mechanical-engineering/fundamentals-of-heat-and-mass-transfer-8th-edition-p-9781119353881R150</a></li>
+  <li><strong>[S2]</strong> Cussler, E. L. (2009). <em>Diffusion: Mass Transfer in Fluid Systems</em> (3rd ed.). Cambridge University Press. ISBN 978-0-521-87121-1. <a href="https://www.cambridge.org/highereducation/books/diffusion/52ADCBD2746CA771AFF0CC572CE190A6">https://www.cambridge.org/highereducation/books/diffusion/52ADCBD2746CA771AFF0CC572CE190A6</a></li>
+  <li><strong>[S3]</strong> Welty, J., Rorrer, G. L., &amp; Foster, D. G. (2019). <em>Fundamentals of Momentum, Heat, and Mass Transfer</em> (7th ed.). Wiley. ISBN 978-1-119-49541-3. <a href="https://www.wiley.com/en-us/shop/general-introductory-chemical-engineering/fundamentals-of-momentum-heat-and-mass-transfer-7th-edition-p-9781119495413">https://www.wiley.com/en-us/shop/general-introductory-chemical-engineering/fundamentals-of-momentum-heat-and-mass-transfer-7th-edition-p-9781119495413</a></li>
+  <li><strong>[S4]</strong> Treybal, R. E. (1980). <em>Mass-Transfer Operations</em> (3rd ed.). McGraw-Hill. ISBN 978-0-07-065176-0. <a href="https://www.biblio.com/book/mass-transfer-operations-3rd-edition-treybal/d/446037196">https://www.biblio.com/book/mass-transfer-operations-3rd-edition-treybal/d/446037196</a></li>
+</ul>
