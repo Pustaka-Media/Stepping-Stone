@@ -1194,7 +1194,7 @@
 <p><strong>Catatan:</strong> Bab ini memberikan panduan praktis mengenali tujuh profil penampang pit, menghitung faktor pitting (PF), serta mendokumentasikan kepadatan, ukuran, dan kedalaman maksimum sesuai ASTM G46.</p>
 
   <details>
-  <summary><h3>A. Tujuh Bentuk Penampang Melintang Pit (ASTM G46)</h3></summary>
+  <summary><h3>A. Tujuh Bentuk Penampang Melintang Pit (ASTM G46, 2013)</h3></summary>
 
   <p><strong>Catatan:</strong> Mengenali variasi geometri bawah permukaan pit yang menentukan tingkat bahaya kebocoran maupun konsentrasi tegangan.</p>
 
@@ -1212,7 +1212,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Morfologi penampang pit: klasifikasi bentuk lubang berdasarkan irisan melintang di bawah mikroskop metalografi (ASTM G46).</p>
+  <p>Morfologi penampang pit: klasifikasi bentuk lubang berdasarkan irisan melintang di bawah mikroskop metalografi (ASTM G46, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Identifikasi langkah: potong spesimen tepat melalui sumbu terdalam pit, lakukan pemolesan metalografi, amati rasio kedalaman terhadap lebar mulut (h/d) untuk menentukan tipologi ASTM G46.</p>
@@ -1250,7 +1250,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pitting Factor (PF): PF = p_max / p_avg, selalu bernilai minimal 1,0 (ASTM G46; Fontana, 1987).</p>
+  <p>Pitting Factor (PF): PF = p_max / p_avg, selalu bernilai minimal 1,0 (ASTM G46, 2013; Fontana, 1987).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah evaluasi: (1) hitung p_avg dari kehilangan berat total dibagi luas area dan massa jenis; (2) ukur kedalaman pit terdalam p_max dengan jarum pengukur (depth gauge) atau mikroskop fokus; (3) bagi p_max dengan p_avg.</p>
@@ -1288,7 +1288,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Sistem rating visual ASTM G46: matriks kode huruf-angka (A = density, B = size, C = depth) untuk perbandingan cepat tanpa mendeskripsikan ulang panjang (ASTM G46).</p>
+  <p>Sistem rating visual ASTM G46: matriks kode huruf-angka (A = density, B = size, C = depth) untuk perbandingan cepat tanpa mendeskripsikan ulang panjang (ASTM G46, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur rating: (1) bersihkan spesimen; (2) hitung jumlah pit per satuan area representatif untuk kode A; (3) ukur area bukaan tipikal untuk kode B; (4) ukur kedalaman rata-rata 10 pit terdalam untuk kode C.</p>
@@ -1364,7 +1364,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter kritis desain: p_max adalah kedalaman tunggal terdalam pada area pemeriksaan standar (ASTM G46).</p>
+  <p>Parameter kritis desain: p_max adalah kedalaman tunggal terdalam pada area pemeriksaan standar (ASTM G46, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Format laporan ringkas: cantumkan (a) luas total diperiksa (cm² atau m²), (b) jumlah pit terhitung, (c) p_max, (d) rata-rata 10 pit terdalam, dan (e) sisa ketebalan dinding lokal t_lokal = t_awal − p_max.</p>
@@ -1491,7 +1491,7 @@
   <p>Cek margin desain: pastikan suhu operasi fluida maksimum selalu berada di bawah nilai CPT material (lebih aman lagi di bawah CCT bila terdapat sambungan baut atau gasket).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dalam larutan uji FeCl3 6% (ASTM G48), baja tahan karat 316L memiliki CPT sekitar 15 °C (dan CCT lebih rendah lagi), sedangkan Duplex 2205 berkisar 35–40 °C, dan Super Duplex 2507 melampaui 70 °C. Menaikkan suhu hanya 5 °C melampaui CPT dapat mengubah status pipa dari aman menjadi bocor cepat. Latihan: Mengapa sebuah peralatan dengan sambungan flensa tidak cukup didesain aman hanya berdasarkan nilai CPT materialnya?</p>
+  <p>Contoh: Dalam larutan uji FeCl3 6% (ASTM G48, 2020), baja tahan karat 316L memiliki CPT sekitar 15 °C (dan CCT lebih rendah lagi), sedangkan Duplex 2205 berkisar 35–40 °C, dan Super Duplex 2507 melampaui 70 °C. Menaikkan suhu hanya 5 °C melampaui CPT dapat mengubah status pipa dari aman menjadi bocor cepat. Latihan: Mengapa sebuah peralatan dengan sambungan flensa tidak cukup didesain aman hanya berdasarkan nilai CPT materialnya?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar CPT elektrokimia ASTM G150 secara mendetail.</p>
@@ -1505,7 +1505,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Pengujian Perendaman Ferik Klorida (ASTM G48)</h3></summary>
+  <summary><h3>D. Pengujian Perendaman Ferik Klorida (ASTM G48, 2020)</h3></summary>
 
   <p><strong>Catatan:</strong> Mempelajari prinsip dasar uji laboratorium standar untuk memeringkat ketahanan pitting dan celah baja tahan karat.</p>
 
@@ -1523,7 +1523,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>ASTM G48: Standard Test Methods for Pitting and Crevice Corrosion Resistance of Stainless Steels and Related Alloys by Use of Ferric Chloride Solution (ASTM G48).</p>
+  <p>ASTM G48: Standard Test Methods for Pitting and Crevice Corrosion Resistance of Stainless Steels and Related Alloys by Use of Ferric Chloride Solution (ASTM G48, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur ringkas uji CPT: (1) siapkan kupon bersih berpermukaan standar; (2) rendam dalam FeCl3 6% pada suhu uji awal (misalnya 20 °C) selama 24 jam; (3) periksa secara visual dan timbang; (4) naikkan suhu per 5 °C hingga muncul pitting melebihi 0,025 mm.</p>
@@ -1567,7 +1567,7 @@
   <p>Audit seleksi material: selalu hitung PREN memakai nilai minimum spesifikasi (bukan nominal), periksa keberadaan celah konstruksi, dan minta laporan hasil uji CPT/CCT bila operasi mendekati batas paduan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dua pelat sama-sama memenuhi standar 316L, tetapi pelat pertama memiliki 16,1% Cr dan 2,0% Mo (PREN 22,7) sedangkan pelat kedua memiliki 17,9% Cr dan 2,5% Mo (PREN 26,2). Perbedaan 3,5 poin PREN tersebut sangat menentukan umur pakai pada lingkungan air payau kritis. Latihan: Jelaskan mengapa dua komponen dari material ber-PREN 35 yang identik dapat berbeda drastis ketahanannya jika salah satunya memiliki endapan las tak terpasivasi.</p>
+  <p>Contoh: Dua pelat sama-sama memenuhi standar 316L, tetapi (dengan asumsi konservatif %N = 0%) pelat pertama memiliki 16,1% Cr dan 2,0% Mo (PREN 22,7) sedangkan pelat kedua memiliki 17,9% Cr dan 2,5% Mo (PREN 26,2). Perbedaan 3,5 poin PREN tersebut sangat menentukan umur pakai pada lingkungan air payau kritis. Latihan: Jelaskan mengapa dua komponen dari material ber-PREN 35 yang identik dapat berbeda drastis ketahanannya jika salah satunya memiliki endapan las tak terpasivasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail transformasi fasa paduan super duplex pada temperatur tinggi (cakupan Buku 19).</p>
@@ -1682,7 +1682,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>CCT (Critical Crevice Temperature): suhu terendah di mana korosi celah stabil terinisiasi dalam larutan tertentu (ASTM G48; Revie dan Uhlig, 2008).</p>
+  <p>CCT (Critical Crevice Temperature): suhu terendah di mana korosi celah stabil terinisiasi dalam larutan tertentu (ASTM G48, 2020; Revie dan Uhlig, 2008).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji keputusan desain: jika komponen mengandung celah tak terhindarkan (gasket, baut, tumpukan pelat), gunakan CCT sebagai batas suhu aman atas, bukan CPT.</p>
@@ -1955,7 +1955,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>MCA (Multiple Crevice Assembly): pembentuk celah bergerigi PTFE/keramik dengan 12–20 alur untuk menghasilkan replikasi uji celah yang seragam (ASTM G48).</p>
+  <p>MCA (Multiple Crevice Assembly): pembentuk celah bergerigi PTFE/keramik dengan 12–20 alur untuk menghasilkan replikasi uji celah yang seragam (ASTM G48, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengendalian perakitan lapangan: gunakan kunci torsi terkalibrasi, hindari perbedaan torsi antar baut bersebelahan, dan periksa kerataan bidang kontak sebelum mengencangkan.</p>
@@ -2076,7 +2076,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>ASTM G48 Metode D dan F: uji standar penentuan Critical Crevice Temperature (CCT) dengan MCA dan FeCl3 (ASTM G48).</p>
+  <p>ASTM G48 Metode D dan F: uji standar penentuan Critical Crevice Temperature (CCT) dengan MCA dan FeCl3 (ASTM G48, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah evaluasi: (1) pasang MCA dengan torsi standar; (2) rendam 24 jam pada suhu uji; (3) periksa bawah setiap alur PTFE/keramik memakai mikroskop atau depth gauge; (4) catat serangan jika kedalaman melebihi 0,025 mm.</p>
@@ -2114,7 +2114,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>ASTM G78: Standard Guide for Crevice Corrosion Testing of Iron-Base and Nickel-Base Stainless Alloys in Seawater and Other Chloride-Containing Aqueous Environments (ASTM G78 / rujukan ASTM G48).</p>
+  <p>ASTM G78: Standard Guide for Crevice Corrosion Testing of Iron-Base and Nickel-Base Stainless Alloys in Seawater and Other Chloride-Containing Aqueous Environments (ASTM G78, 2020; ASTM G48, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Perbandingan pilih uji: (1) penyaringan cepat kandidat paduan di lab menjadi ASTM G48; (2) verifikasi perilaku realistis terhadap air laut lokal (termasuk faktor biofilm) menjadi ASTM G78.</p>
@@ -2508,7 +2508,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>ASTM G71: Standard Guide for Conducting and Evaluating Galvanic Corrosion Tests in Electrolytes (ASTM G71).</p>
+  <p>ASTM G71: Standard Guide for Conducting and Evaluating Galvanic Corrosion Tests in Electrolytes (ASTM G71, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur ringkas: (1) ukur potensial bebas masing-masing logam terpisah; (2) hubungkan keduanya lewat ZRA; (3) rekam arah dan besar arus I_gal terhadap waktu; (4) bandingkan laju korosi pasangan terhadap spesimen kontrol terpisah.</p>
@@ -3374,7 +3374,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Rantai bukti inspeksi (failure evidence chain): rekaman visual dan sampel fisik berlabel yang dikumpulkan sebelum proses perbaikan menghapus jejak kerusakan (ASTM G46).</p>
+  <p>Rantai bukti inspeksi (failure evidence chain): rekaman visual dan sampel fisik berlabel yang dikumpulkan sebelum proses perbaikan menghapus jejak kerusakan (ASTM G46, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Daftar periksa foto 4-sudut: (1) konteks posisi relatif terhadap sambungan/tikungan; (2) kondisi asli berendapan; (3) kondisi bersih terukur skala; (4) foto penampang bila komponen dapat dipotong.</p>
@@ -3595,9 +3595,10 @@
 <details>
 <summary><h2>Daftar Pustaka</h2></summary>
 <ul>
-  <li>ASTM International. <em>ASTM G46: Standard Guide for Examination and Evaluation of Pitting Corrosion</em>. West Conshohocken, PA.</li>
-  <li>ASTM International. <em>ASTM G48: Standard Test Methods for Pitting and Crevice Corrosion Resistance of Stainless Steels and Related Alloys by Use of Ferric Chloride Solution</em>. West Conshohocken, PA.</li>
-  <li>ASTM International. <em>ASTM G71: Standard Guide for Conducting and Evaluating Galvanic Corrosion Tests in Electrolytes</em>. West Conshohocken, PA.</li>
+  <li>ASTM International. (2013). <em>ASTM G46-94(2013): Standard Guide for Examination and Evaluation of Pitting Corrosion</em>. West Conshohocken, PA.</li>
+  <li>ASTM International. (2019). <em>ASTM G71-81(2019): Standard Guide for Conducting and Evaluating Galvanic Corrosion Tests in Electrolytes</em>. West Conshohocken, PA.</li>
+  <li>ASTM International. (2020). <em>ASTM G48-11(2020): Standard Test Methods for Pitting and Crevice Corrosion Resistance of Stainless Steels and Related Alloys by Use of Ferric Chloride Solution</em>. West Conshohocken, PA.</li>
+  <li>ASTM International. (2020). <em>ASTM G78-20: Standard Guide for Crevice Corrosion Testing of Iron-Base and Nickel-Base Stainless Alloys in Seawater and Other Chloride-Containing Aqueous Environments</em>. West Conshohocken, PA.</li>
   <li>Fontana, M. G. (1987). <em>Corrosion Engineering</em> (ed. ke-3, International Edition). McGraw-Hill. ISBN 978-0-07-100360-5.</li>
   <li>Jones, D. A. (1996). <em>Principles and Prevention of Corrosion</em> (ed. ke-2). Prentice Hall / Pearson. ISBN 978-0-13-359993-0.</li>
   <li>Revie, R. W., &amp; Uhlig, H. H. (2008). <em>Corrosion and Corrosion Control: An Introduction to Corrosion Science and Engineering</em> (ed. ke-4). John Wiley &amp; Sons. ISBN 978-0-470-27727-0.</li>
