@@ -6,10 +6,10 @@
 
 <h2>Daftar Pustaka Utama</h2>
 <ul>
-<li>('Ogata (2010)', 'Katsuhiko Ogata, <em>Modern Control Engineering</em>, Edisi ke-5, Prentice Hall / Pearson, 2010.')</li>
-<li>('Nise (2019)', 'Norman S. Nise, <em>Control Systems Engineering</em>, Edisi ke-8, Wiley, 2019.')</li>
-<li>('Franklin et al. (2019)', 'Gene F. Franklin, J. David Powell, dan Abbas Emami-Naeini, <em>Feedback Control of Dynamic Systems</em>, Edisi ke-8, Pearson, 2019.')</li>
-<li>('Dorf & Bishop (2022)', 'Richard C. Dorf dan Robert H. Bishop, <em>Modern Control Systems</em>, Edisi ke-14, Pearson, 2022.')</li>
+<li><strong>Ogata (2010)</strong> — Katsuhiko Ogata, <em>Modern Control Engineering</em>, Edisi ke-5, Prentice Hall / Pearson, 2010.</li>
+<li><strong>Nise (2019)</strong> — Norman S. Nise, <em>Control Systems Engineering</em>, Edisi ke-8, Wiley, 2019.</li>
+<li><strong>Franklin et al. (2019)</strong> — Gene F. Franklin, J. David Powell, dan Abbas Emami-Naeini, <em>Feedback Control of Dynamic Systems</em>, Edisi ke-8, Pearson, 2019.</li>
+<li><strong>Dorf & Bishop (2022)</strong> — Richard C. Dorf dan Robert H. Bishop, <em>Modern Control Systems</em>, Edisi ke-14, Pearson, 2022.</li>
 </ul>
 
 <h2>Daftar Bab Buku 72</h2>
@@ -369,7 +369,7 @@
   <h4>Tujuan</h4><p>Menggabungkan seluruh langkah penyelesaian kasus baris nol mulai dari pemfaktoran <code>A(s)</code> hingga klasifikasi lokasi seluruh lima pole.</p>
   <h4>Poin bahasan</h4><p>Ketika polinomial orde lima memunculkan <strong>baris nol</strong> pada <code>s³</code>, persamaan bantu <code>A(s)</code> berorde empat menghasilkan dua pasang akar simetris yang menentukan apakah sistem stabil marginal atau tidak stabil.</p>
   <h4>Definisi &amp; notasi</h4><p>Jumlah total perubahan tanda kolom pertama pasca-turunan <code>dA/ds</code> tetap eksak menghitung banyaknya pole RHP (Ogata, 2010).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Bentuk <code>A(s)</code> berorde genap dari baris <code>s⁴</code>. 2. Hitung <code>dA(s)/ds</code> untuk mengisi ulang baris <code>s³</code>. 3. Selesaikan akar <code>A(s) = 0</code> untuk memisahkan pole sumbu-jω dan pole simetris LHP/RHP.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Uji polinomial <code>s⁵ + s⁴ + 4s³ + 4s² + 3s + 3 = 0</code>: baris <code>s⁴</code> berisi <code>[1, 4, 3]</code> dan baris <code>s³</code> bernilai <code>[0, 0]</code> (baris nol). 2. Bentuk <code>A(s) = s⁴ + 4s² + 3</code>, turunan <code>dA/ds = 4s³ + 8s</code> mengganti baris <code>s³</code> menjadi <code>[4, 8]</code>; kolom pertama <code>[1, 1, 4, 2, 3]</code> tanpa ganti tanda (0 pole RHP). 3. Faktorkan <code>A(s) = (s² + 1)(s² + 3)</code> → empat pole di sumbu-jω (<code>±j1</code>, <code>±j√3</code>) dan satu pole sisa di LHP (<code>s = −1</code>), sehingga sistem stabil marginal.</p>
   <h4>Contoh &amp; latihan</h4><p>Penyelesaian orde tinggi ini menguji ketelitian penuh agar pole simetris di RHP tidak tertutupi oleh pasangan osilasi di sumbu-jω. Latihan: periksa apakah muncul perubahan tanda tambahan setelah baris <code>s³</code> diganti.</p>
   <h4>Batas Cakupan</h4><p>Konsolidasi kasus khusus baris nol.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 5 sebelum pergeseran sumbu Bab 6.</p>
@@ -426,7 +426,7 @@
   <h4>Tujuan</h4><p>Menggabungkan substitusi <code>s = p − σ₀</code> dengan parameter simbolik <code>K</code> di dalam tabel Routh.</p>
   <h4>Poin bahasan</h4><p>Setelah mengekspansi <code>D(p − σ₀, K) = 0</code>, terapkan syarat semua elemen kolom pertama <code>&gt; 0</code> untuk memperoleh rentang <code>K</code> yang <strong>tidak hanya stabil, tetapi juga pasti cepat</strong>.</p>
   <h4>Definisi &amp; notasi</h4><p>Rentang <code>K</code> untuk <code>σ₀ lebih dari 0</code> selalu lebih sempit (atau kosong) dibanding rentang <code>K</code> untuk kestabilan absolut <code>σ₀ = 0</code> (Dorf &amp; Bishop, 2022).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. <code>s³ + 6s² + 8s + K = 0</code>, target <code>σ₀ = 1</code> (<code>t_s(2%) ≤ 4 s</code>). 2. Uji Routh dalam <code>p</code> menghasilkan rentang <code>K</code> lebih ketat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>s³ + 6s² + 8s + K = 0</code>, target <code>σ₀ = 0,5</code> (<code>t_s(2%) ≤ 8 s</code>). 2. Substitusi <code>s = p − 0,5</code> menghasilkan <code>p³ + 4,5p² + 2,75p + (K − 2,625) = 0</code>. 3. Syarat Routh: <code>K &gt; 2,625</code> dan <code>4,5 × 2,75 &gt; K − 2,625</code> (<code>K &lt; 15</code>), sehingga rentang ketat menjadi <strong>2,625 &lt; K &lt; 15</strong> (dibanding rentang absolut <code>0 &lt; K &lt; 48</code>).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika rentang <code>K</code> menjadi kosong pada <code>σ₀</code> yang diminta, itu bukti aljabar bahwa kontroler proporsional murni tidak mampu memenuhinya. Latihan: mengapa menaikkan <code>σ₀</code> selalu mempersempit rentang <code>K</code> yang diizinkan?</p>
   <h4>Batas Cakupan</h4><p>Alat desain batas kecepatan parametrik.</p>
   <h4>Keterkaitan</h4><p>Memotivasi perancangan Root Locus Bab 12.</p>
@@ -470,7 +470,7 @@
   <h4>Tujuan</h4><p>Memeriksa apakah sebuah titik kompleks <code>s_1</code> tertentu benar-benar dilewati oleh kurva Root Locus.</p>
   <h4>Poin bahasan</h4><p>Karena <code>−1</code> memiliki sudut <strong><code>±180°</code> (atau kelipatan ganjil <code>180°</code>)</strong>, suatu titik <code>s_1</code> berada di Root Locus <strong>hanya jika</strong> jumlah sudut vektor dari zero dikurangi jumlah sudut dari pole bernilai kelipatan ganjil <code>180°</code>.</p>
   <h4>Definisi &amp; notasi</h4><p>Rumus: <code>Σ∠ (s_1 + z_i) − Σ∠ (s_1 + p_j) = (2k + 1) · 180°</code>, <code>k = 0, ±1, ...</code> (Ogata, 2010).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Zero di <code>−3</code>, pole di <code>0</code> dan <code>−1</code>. 2. Hitung sudut vektor menuju titik uji <code>s_1</code>. 3. Cek apakah total = <code>±180°</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Zero di <code>−3</code>, pole di <code>0, −1</code>, titik uji <code>s₁ = −2 + j1</code>. 2. Hitung sudut: <code>∠(s₁ + 3) = 45°</code>, <code>∠s₁ = 153,4°</code>, <code>∠(s₁ + 1) = 135°</code>. 3. Total sudut: <code>45° − (153,4° + 135°) = −243,4° ≠ ±180°</code>, sehingga <code>s₁</code> bukan titik Root Locus.</p>
   <h4>Contoh &amp; latihan</h4><p>Kondisi sudut adalah <strong>satu-satunya syarat eksak</strong> penentu apakah sebuah titik desain layak dicapai hanya dengan mengatur gain <code>K</code>. Latihan: uji secara kualitatif apakah titik <code>s = −2</code> pada sumbu riil berada di Root Locus bila ada satu pole di <code>0</code> dan satu di <code>−4</code>.</p>
   <h4>Batas Cakupan</h4><p>Berlaku untuk seluruh <code>K lebih dari 0</code>.</p>
   <h4>Keterkaitan</h4><p>Digunakan untuk menghitung sudut keluar/masuk Bab 10.</p>
@@ -667,7 +667,7 @@
   <h4>Tujuan</h4><p>Menjelaskan bagaimana kondisi sudut menentukan arah awal gerak cabang yang meninggalkan pole kompleks konjugat.</p>
   <h4>Poin bahasan</h4><p>Sebuah titik uji <code>s</code> yang amat dekat dengan pole kompleks <code>p_k</code> merasakan sudut dari seluruh pole dan zero lain seolah diukur langsung dari <code>p_k</code>. Selisih dari <code>±180°</code> memaksa sudut <strong>keberangkatan (<code>θ_d</code>)</strong> tertentu.</p>
   <h4>Definisi &amp; notasi</h4><p>Rumus sudut keberangkatan: <code>θ_d = 180° − Σθ_p + Σθ_z</code> (modulo <code>360°</code>), dihitung dari seluruh pole lain dan zero ke <code>p_k</code> (Ogata, 2010).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Letakkan titik uji <code>s</code> berjarak <code>ε → 0</code> dari <code>p_k</code>. 2. Ukur sudut seluruh vektor menuju <code>p_k</code>. 3. Selesaikan <code>θ_d</code> hingga jumlah total tepat ganjil kali <code>180°</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Contoh pole di <code>0</code> dan pasangan kompleks <code>−1 ± j1</code>; tinjau <code>p₁ = −1 + j1</code>. 2. Sudut dari pole <code>0</code> ke <code>p₁</code> adalah <code>135°</code> dan dari konjugat <code>−1 − j1</code> ke <code>p₁</code> adalah <code>90°</code>. 3. Selesaikan: <code>θ_d = 180° − (135° + 90°) = −45°</code> (setara <code>315°</code>).</p>
   <h4>Contoh &amp; latihan</h4><p>Ketelitian arah awal ini menentukan apakah cabang langsung melengkung ke kiri menuju daerah aman atau menyimpang ke kanan menuju batas tak stabil. Latihan: gambar arah vektor dari pole riil <code>s = −2</code> ke pole kompleks <code>−1 + j2</code>.</p>
   <h4>Batas Cakupan</h4><p>Melengkapi arah awal cabang kompleks.</p>
   <h4>Keterkaitan</h4><p>Memperluas kondisi sudut Bab 7.</p>
@@ -680,7 +680,7 @@
   <h4>Tujuan</h4><p>Menentukan sudut arah akhir saat cabang root locus mendarat di zero kompleks konjugat.</p>
   <h4>Poin bahasan</h4><p>Dengan prinsip simetri yang sama pada titik uji di sekitar zero kompleks <code>z_k</code>, <strong>sudut kedatangan (<code>θ_a</code>)</strong> dirumuskan sebagai kebalikan tanda dari sudut keberangkatan sehingga kurva mendekati <code>z_k</code> dengan kemiringan presisi.</p>
   <h4>Definisi &amp; notasi</h4><p>Rumus sudut kedatangan: <code>θ_a = 180° + Σθ_p − Σθ_z</code> (modulo <code>360°</code>) (Nise, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Untuk zero di <code>−1 + j1</code> dan dua pole di <code>0, −2</code>: <code>θ_p1 = 135°</code>, <code>θ_p2 = 45°</code>, <code>θ_z = 90°</code>. 2. <code>θ_a = 180° + (135° + 45°) − 90° = 270°</code> (masuk lurus dari bawah).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Untuk pasangan zero konjugat di <code>−1 ± j1</code> dan dua pole di <code>0, −2</code>: sudut menuju <code>z₁ = −1 + j1</code> adalah <code>θ_p1 = 135°</code> (dari <code>0</code>), <code>θ_p2 = 45°</code> (dari <code>−2</code>), dan <code>θ_z2 = 90°</code> (dari konjugat <code>−1 − j1</code>). 2. <code>θ_a = 180° + (135° + 45°) − 90° = 270°</code> (masuk lurus dari bawah).</p>
   <h4>Contoh &amp; latihan</h4><p>Sudut kedatangan penting saat memakai kompensator zero kompleks atau <em>notch filter</em> untuk meredam mode resonansi mekanis. Latihan: hitung sudut kedatangan pada zero konjugat <code>−1 − j1</code> memakai simetri sumbu riil.</p>
   <h4>Batas Cakupan</h4><p>Menyempurnakan bentuk cabang dekat zero kompleks.</p>
   <h4>Keterkaitan</h4><p>Berpasangan dengan subbab sudut keberangkatan.</p>
@@ -750,7 +750,7 @@
   <h4>Tujuan</h4><p>Menentukan nilai penguatan <code>K_cr</code> saat dua cabang konjugat tepat menyeberangi batas kestabilan.</p>
   <h4>Poin bahasan</h4><p>Persilangan sumbu imajiner pada root locus bertepatan persis dengan kemunculan <strong>baris nol</strong> pada tabel Routh–Hurwitz. Persamaan bantu baris di atasnya langsung memberi frekuensi osilasi <code>ω_cr</code>.</p>
   <h4>Definisi &amp; notasi</h4><p>Prosedur klasik: bentuk <code>1 + K·G(s)H(s) = 0</code>, susun tabel Routh, cari <code>K_cr lebih dari 0</code> yang membuat baris <code>s¹</code> nol, lalu selesaikan <code>A(s) = 0</code> di baris <code>s²</code> (Ogata, 2010).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. <code>s³ + 6s² + 8s + K = 0</code>. 2. Baris <code>s¹</code>: <code>(48 − K)/6 = 0</code> → <code>K_cr = 48</code>. 3. Baris <code>s²</code>: <code>6s² + 48 = 0</code> → <code>ω_cr = √8 ≈ 2,83 rad/s</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>s³ + 4s² + 5s + K = 0</code>. 2. Baris <code>s¹</code>: <code>(20 − K)/4 = 0</code> → <code>K_cr = 20</code>. 3. Baris <code>s²</code>: <code>4s² + 20 = 0</code> → <code>ω_cr = √5 ≈ 2,24 rad/s</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Nilai <code>K_cr</code> ini setara dengan batas atas osilasi terus-menerus yang kelak dipakai dalam penyetelan empiris Ziegler–Nichols. Latihan: cari <code>K_cr</code> dan <code>ω_cr</code> untuk <code>s³ + 5s² + 4s + K = 0</code>.</p>
   <h4>Batas Cakupan</h4><p>Integrasi langsung metode Routh dan root locus.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan teknik baris nol Bab 5.</p>
@@ -763,7 +763,7 @@
   <h4>Tujuan</h4><p>Menyelesaikan titik potong sumbu imajiner melalui pemisahan bagian riil dan imajiner persamaan karakteristik.</p>
   <h4>Poin bahasan</h4><p>Pada orde tiga hingga empat yang ringkas, substitusi <code>s = jω</code> ke dalam persamaan karakteristik menghasilkan dua persamaan aljabar sederhana: <strong><code>Re = 0</code></strong> dan <strong><code>Im = 0</code></strong>, yang langsung memberi <code>ω_cr</code> dan <code>K_cr</code>.</p>
   <h4>Definisi &amp; notasi</h4><p>Metode substitusi <code>s = jω</code> memberikan nilai eksak yang identik dengan persamaan bantu Routh (Nise, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. <code>(jω)³ + 6(jω)² + 8(jω) + K = 0</code>. 2. Bagian imajiner: <code>−ω³ + 8ω = 0</code> → <code>ω = √8</code>. 3. Bagian riil: <code>−6ω² + K = 0</code> → <code>K = 48</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>(jω)³ + 4(jω)² + 5(jω) + K = 0</code>. 2. Bagian imajiner: <code>−ω³ + 5ω = 0</code> → <code>ω = √5 ≈ 2,24 rad/s</code>. 3. Bagian riil: <code>−4ω² + K = 0</code> → <code>K_cr = 20</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Teknik aljabar ini jauh lebih singkat saat dihitung di atas kertas untuk sistem orde rendah tanpa risiko salah tulis tabel determinan. Latihan: periksa apakah ada lebih dari satu nilai <code>ω_cr lebih dari 0</code> pada sistem orde lima.</p>
   <h4>Batas Cakupan</h4><p>Metode cek silang aljabar ringkas.</p>
   <h4>Keterkaitan</h4><p>Melengkapi verifikasi tabel Routh Bab 5.</p>
@@ -789,7 +789,7 @@
   <h4>Tujuan</h4><p>Memverifikasi hasil <code>K_cr</code> dan <code>ω_cr</code> langsung dari pembacaan kursor <em>grid</em> pada grafik root locus.</p>
   <h4>Poin bahasan</h4><p>Fungsi interaktif seperti <code>rlocus()</code> atau <code>control.root_locus()</code> memudahkan pembacaan titik persilangan sumbu vertikal <code>σ = 0</code> berikut nilai <code>K</code> dan frekuensi <code>ω</code> secara instan.</p>
   <h4>Definisi &amp; notasi</h4><p>Toleransi selisih numerik antara titik baca grafik dan solusi eksak analitis semestinya di bawah <code>0,5%</code> (Dorf &amp; Bishop, 2022).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Perbesar area sekitar <code>σ = 0</code>. 2. Catat titik <code>(0, +j2,83)</code> dan nilai <code>K = 48,0</code>. 3. Cocokkan dengan hasil Routh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Perbesar area sekitar <code>σ = 0</code>. 2. Catat titik <code>(0, +j2,24)</code> dan nilai <code>K = 20,0</code>. 3. Cocokkan dengan hasil Routh.</p>
   <h4>Contoh &amp; latihan</h4><p>Penggunaan ganda (analitis + numerik) adalah kebiasaan kerja profesional untuk mencegah cacat penskalaan sumbu atau salah tanda. Latihan: plot sistem <code>K / [s(s+1)(s+2)(s+4)]</code> lalu catat titik potongnya.</p>
   <h4>Batas Cakupan</h4><p>Validasi grafis–analitis.</p>
   <h4>Keterkaitan</h4><p>Berlanjut ke perancangan penguatan Bab 12.</p>
@@ -960,7 +960,7 @@
   <h4>Tujuan</h4><p>Menemukan koordinat perpotongan antara kurva root locus dan garis spesifikasi (misalnya garis <code>ζ</code>).</p>
   <h4>Poin bahasan</h4><p>Titik desain <strong><code>s_d</code></strong> harus tepat berada pada kurva root locus sehingga memenuhi kondisi sudut <code>∠G(s_d)H(s_d) = ±180°</code>. Titik perpotongan ini dicari secara analitis dengan kondisi sudut atau secara numerik dengan <code>fsolve</code>/kursor.</p>
   <h4>Definisi &amp; notasi</h4><p>Jika <code>s_d</code> diambil sembarangan di luar kurva, tidak ada nilai <code>K</code> riil yang mampu menempatkan pole tertutup tepat di <code>s_d</code> (Ogata, 2010).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan <code>ζ = 0,5</code> → telusuri garis <code>s = r·e^(j120°)</code>. 2. Temukan nilai <code>r</code> saat <code>∠G(s)H(s) = −180°</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Contoh <code>G(s)H(s) = K / [s(s + 2)(s + 6)]</code> pada garis <code>ζ = 0,5</code> (<code>θ = 120°</code>, yaitu <code>s = r·e^(j120°)</code>). 2. Uji numerik sudut menemukan <code>r = 1,5</code> tepat menghasilkan <code>∠(1/[s(s+2)(s+6)]) = −180°</code>. 3. Diperoleh titik desain <code>s_d = −0,75 + j1,299</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Ketelitian mencari <code>s_d</code> menentukan ketepatan <code>%OS</code> aktual dibandingkan nilai rancangan awal. Latihan: periksa apakah titik <code>−1 + j1,73</code> berada di kurva <code>K/[s(s+3)]</code>.</p>
   <h4>Batas Cakupan</h4><p>Tahap penentuan lokasi pole target.</p>
   <h4>Keterkaitan</h4><p>Menggunakan irisan daerah Bab 13.</p>
@@ -973,7 +973,7 @@
   <h4>Tujuan</h4><p>Mengonversi koordinat titik desain <code>s_d</code> menjadi angka penguatan pengatur <code>K</code> menggunakan rasio panjang vektor.</p>
   <h4>Poin bahasan</h4><p>Setelah <code>s_d</code> dipastikan berada di kurva, nilai penguatan eksaknya langsung dihitung dari kondisi magnitudo: <strong><code>K = ∏|s_d − p_i| / ∏|s_d − z_j|</code></strong>.</p>
   <h4>Definisi &amp; notasi</h4><p>Nilai <code>K</code> selalu bernilai positif riil dan sebanding dengan hasil kali jarak dari seluruh pole ke <code>s_d</code> (Nise, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. <code>G(s)H(s) = K / [s(s+4)]</code>, <code>s_d = −2 + j2</code>. 2. Jarak ke <code>0</code>: <code>√8</code>; jarak ke <code>−4</code>: <code>√8</code>. 3. <code>K = √8 × √8 = 8</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Lanjutkan <code>G(s)H(s) = K / [s(s + 2)(s + 6)]</code> pada titik <code>s_d = −0,75 + j1,299</code> dari Bab 14/A. 2. Hitung panjang vektor: <code>|s_d| = 1,500</code>, <code>|s_d + 2| = 1,803</code>, <code>|s_d + 6| = 5,408</code>. 3. <code>K = 1,500 × 1,803 × 5,408 = 14,625</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Perhatikan bahwa rumus magnitudo tidak bergantung pada bentuk sudut asimtot maupun arah gerak cabang, cukup jarak mutlak setiap faktor. Latihan: hitung <code>K</code> jika ditambah zero di <code>s = −6</code>.</p>
   <h4>Batas Cakupan</h4><p>Kalkulasi inti desain penguatan murni.</p>
   <h4>Keterkaitan</h4><p>Berpasangan dengan kondisi magnitudo Bab 7.</p>
@@ -1170,7 +1170,7 @@
   <h4>Tujuan</h4><p>Menganalisis kestabilan kendali posisi motor DC orde tiga ketika induktansi kumparan tidak diabaikan.</p>
   <h4>Poin bahasan</h4><p>Pada model motor DC lengkap, hadirnya induktansi jangkar <code>L_a</code> menaikkan orde sistem lup tertutup menjadi <strong>orde tiga</strong>, sehingga memunculkan batas penguatan kritis <code>K_cr</code> yang tidak terlihat pada model orde dua.</p>
   <h4>Definisi &amp; notasi</h4><p>Persamaan karakteristik berpola <code>s(J·L_a s² + (J·R_a + b·L_a)s + (b·R_a + K_t K_e)) + K·K_t = 0</code> (Ogata, 2010).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Masukkan parameter motor standar. 2. Hitung <code>K_cr</code> memakai tabel Routh. 3. Pilih <code>K</code> pada garis <code>ζ = 0,6</code> di root locus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Parameter motor: <code>J = 0,01 kg·m²</code>, <code>b = 0,1 N·m·s</code>, <code>K_t = K_e = 0,01</code>, <code>R_a = 1 Ω</code>, <code>L_a = 0,5 H</code>. 2. Persamaan karakteristik: <code>0,005s³ + 0,06s² + 0,1001s + 0,01K = 0</code>. 3. Syarat Routh: <code>0,01K_cr = (0,06 × 0,1001)/0,005 = 1,2012</code> → <code>K_cr = 120,12</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Perbedaan ini menjelaskan mengapa pengendali posisi motor DC berdaya tinggi dapat mendengung dan berosilasi ketika penguatan dinaikkan terlalu jauh. Latihan: periksa bagaimana penurunan <code>L_a</code> memperluas rentang stabil <code>K</code>.</p>
   <h4>Batas Cakupan</h4><p>Studi kasus sistem elektromekanis.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Routh Bab 3 dan desain Bab 14.</p>
