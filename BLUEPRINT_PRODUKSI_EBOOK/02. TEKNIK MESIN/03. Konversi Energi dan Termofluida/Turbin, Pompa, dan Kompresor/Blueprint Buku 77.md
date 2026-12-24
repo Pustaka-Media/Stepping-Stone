@@ -865,7 +865,7 @@
   <p>1. Hitung parameter viskositas $B$ menurut metode Hydraulic Institute; 2. Tentukan faktor $C_Q, C_H, C_\eta \le 1$; 3. Hitung titik baru $Q_v = C_Q Q_w$, $H_v = C_H H_w$, $\eta_v = C_\eta \eta_w$, dan daya $P_v$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pompa air ($Q_w=100\ \text{m}^3/\text{jam}$, $H_w=40$ m, $\eta_w=0{,}80$) memompa oli ($\rho=900\ \text{kg/m}^3$) dengan faktor $C_Q=0{,}90$, $C_H=0{,}94$, $C_\eta=0{,}65$. Hitung daya poros baru. <em>Kunci singkat:</em> $Q_v=0{,}025\ \text{m}^3/\text{s}$; $H_v=37{,}6$ m; $\eta_v=0{,}52$; $P_v \approx 15{,}95$ kW.</p>
+  <p>Pompa air ($Q_w=100\ \text{m}^3/\text{jam}$, $H_w=40$ m, $\eta_w=0{,}80$) memompa oli ($\rho=900\ \text{kg/m}^3$) dengan faktor $C_Q=0{,}90$, $C_H=0{,}94$, $C_\eta=0{,}65$. Hitung daya poros baru. <em>Kunci singkat:</em> $Q_v=0{,}025\ \text{m}^3/\text{s}$; $H_v=37{,}6$ m; $\eta_v=0{,}52$; $P_v \approx 15{,}96$ kW.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas fluida non-Newtonian tiksotropik kompleks.</p>
@@ -1764,7 +1764,7 @@
   <p>1. Hitung $h_a$ selain rugi gesek $h_f$; 2. Kurangi $h_a$ dari $NPSH_a$ tersedia; 3. Perkecil $h_a$ dengan memperbesar diameter pipa hisap atau memasang dampener sisi hisap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pipa hisap $L=6$ m, kecepatan $v=1{,}2$ m/s, tripleks ($C=0{,}066$), $n=200$ rpm, air ($K=1{,}4$). Hitung $h_a$. <em>Kunci singkat:</em> $h_a = (6\times 1{,}2\times 200\times 0{,}066)/(1{,}4\times 9{,}81) \approx 0{,}69$ m.</p>
+  <p>Pipa hisap $L=2$ m, kecepatan $v=0{,}6$ m/s, tripleks ($C=0{,}066$), $n=120$ rpm, air ($K=1{,}4$). Hitung $h_a$. <em>Kunci singkat:</em> $h_a = (2\times 0{,}6\times 120\times 0{,}066)/(1{,}4\times 9{,}81) \approx 0{,}69$ m.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perancangan botol peredam akustik multi-ruang.</p>
