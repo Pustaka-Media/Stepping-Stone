@@ -147,7 +147,7 @@
   <p>T_sat: suhu saat zat murni mulai berubah fase pada tekanan P yang diberikan; P_sat: tekanan saat zat murni mulai berubah fase pada suhu T yang diberikan; satuan SI: K atau °C untuk T, kPa atau MPa untuk P.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan prediksi fase awal: jika P diketahui dan T_aktual < T_sat(P), zat berupa cairan terkompresi; jika T_aktual > T_sat(P), zat berupa uap panas lanjut. Sebaliknya, jika T diketahui dan P_aktual > P_sat(T), zat berupa cairan terkompresi (Cengel dkk., 2024).</p>
+  <p>Aturan prediksi fase awal: jika P diketahui dan T_aktual &lt; T_sat(P), zat berupa cairan terkompresi; jika T_aktual &gt; T_sat(P), zat berupa uap panas lanjut. Sebaliknya, jika T diketahui dan P_aktual &gt; P_sat(T), zat berupa cairan terkompresi (Cengel dkk., 2024).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Air pada tekanan atmosfer standar 101,325 kPa memiliki T_sat = 99,97 °C (dibulatkan 100 °C). Pada puncak gunung dengan P = 70 kPa, air mendidih pada T_sat = 89,93 °C sehingga waktu pemasakan lebih lama; pada ketel industri P = 10 MPa, T_sat melonjak hingga 311,00 °C. Latihan: Dengan mengacu data IAPWS-IF97, tentukan apakah air pada 50 °C dan 5 kPa berada pada fase cair atau uap jika P_sat(50 °C) = 12,35 kPa.</p>
@@ -175,9 +175,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Peta alur 4 blok utama BP63: diagram fase (Bab 2–6), tabel uap & diagram energi (Bab 7–12), EOS nyata (Bab 13–15), dan relasi diferensial sifat (Bab 16–18)</li>
+    <li>Peta alur 4 blok utama BP63: diagram fase (Bab 2–6), tabel uap &amp; diagram energi (Bab 7–12), EOS nyata (Bab 13–15), dan relasi diferensial sifat (Bab 16–18)</li>
     <li>Alasan uap air dipilih sebagai fluida acuan utama (ketersediaan data IAPWS-IF97 dan dominasi di pembangkit uap)</li>
-    <li>Pembedaan ruang lingkup dengan BP61 (neraca energi), BP62 (entropi & Carnot), BP64 (gas ideal & politropik), BP65 (nosel/turbin/kompresor)</li>
+    <li>Pembedaan ruang lingkup dengan BP61 (neraca energi), BP62 (entropi &amp; Carnot), BP64 (gas ideal &amp; politropik), BP65 (nosel/turbin/kompresor)</li>
     <li>Daftar pengecualian tegas: tabulasi penuh superheated industri, fluida kriogenik khusus, dan campuran gas</li>
   </ul>
 
@@ -221,7 +221,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Konfigurasi alat piston-silinder tanpa gesekan bermassa tetap pada P = 101,325 kPa</li>
-    <li>Keadaan awal air cair 20 °C (subcooled/compressed liquid): T < T_sat(P) dan P > P_sat(T)</li>
+    <li>Keadaan awal air cair 20 °C (subcooled/compressed liquid): T &lt; T_sat(P) dan P &gt; P_sat(T)</li>
     <li>Kenaikan volume spesifik yang sangat kecil (~4,2%) saat suhu air naik dari 20 °C ke 100 °C</li>
     <li>Transisi ke keadaan cair jenuh (saturated liquid): tepat ketika molekul pertama siap menguap</li>
   </ul>
@@ -268,7 +268,7 @@
   <p>Campuran cair-uap jenuh (saturated liquid-vapor mixture): keadaan dua fase di mana cair dan uap berada dalam kesetimbangan pada (P_sat, T_sat); sifat campuran merupakan rata-rata berbobot massa kedua fase.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji kestabilan suhu: selama P dijaga konstan oleh berat piston, suplai kalor δq > 0 menghasilkan dT = 0 tetapi dv > 0 dan dh > 0 hingga seluruh cairan berubah menjadi uap jenuh (Smith dkk., 2022).</p>
+  <p>Uji kestabilan suhu: selama P dijaga konstan oleh berat piston, suplai kalor δq &gt; 0 menghasilkan dT = 0 tetapi dv &gt; 0 dan dh &gt; 0 hingga seluruh cairan berubah menjadi uap jenuh (Smith dkk., 2022).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat separuh massa air 1 kg pada 100 kPa telah menguap (x = 0,50), suhu tetap 99,61 °C, tetapi volume silinder melonjak dari 0,001043 m³ menjadi 0,8476 m³ (lebih dari 812 kali volume awal cair jenuh). Latihan: Jelaskan secara molekuler mengapa termometer di atas air mendidih pada wadah terbuka tetap membaca sekitar 100 °C meskipun api kompor diperbesar.</p>
@@ -303,10 +303,10 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Uap jenuh (saturated vapor): uap tepat di ambang kondensasi; uap panas lanjut (superheated vapor): uap dengan T > T_sat(P) atau P < P_sat(T); derajat panas lanjut: ΔT_sup = T − T_sat(P).</p>
+  <p>Uap jenuh (saturated vapor): uap tepat di ambang kondensasi; uap panas lanjut (superheated vapor): uap dengan T &gt; T_sat(P) atau P &lt; P_sat(T); derajat panas lanjut: ΔT_sup = T − T_sat(P).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penentuan derajat superheat: (1) baca T_sat pada tekanan operasi P; (2) pastikan T > T_sat; (3) hitung ΔT_sup = T − T_sat (Moran dkk., 2018).</p>
+  <p>Langkah penentuan derajat superheat: (1) baca T_sat pada tekanan operasi P; (2) pastikan T &gt; T_sat; (3) hitung ΔT_sup = T − T_sat (Moran dkk., 2018).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada ketel pembangkit bertekanan P = 1 MPa (T_sat = 179,88 °C), uap yang dipanaskan lebih lanjut hingga T = 300 °C memiliki derajat superheat ΔT_sup = 300 − 179,88 = 120,12 °C. Latihan: Jika uap air berada pada tekanan 0,5 MPa (T_sat = 151,83 °C) dan bersuhu 220 °C, tentukan status fasenya dan hitung derajat panas lanjutnya.</p>
@@ -420,7 +420,7 @@
     <li>Sumbu vertikal temperatur T (skala linear) dan sumbu horizontal volume spesifik v (sering ditampilkan logaritmik)</li>
     <li>Pola naik landai pada daerah cair, mendatar di dalam kubah, lalu menanjak tajam di daerah uap panas lanjut</li>
     <li>Pergeseran garis isobar ke kiri atas saat tekanan operasi ditingkatkan</li>
-    <li>Garis isobar superkritis (P > P_c) yang berbelok mulus tanpa segmen datar</li>
+    <li>Garis isobar superkritis (P &gt; P_c) yang berbelok mulus tanpa segmen datar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -496,14 +496,14 @@
     <li>Garis cair jenuh (saturated liquid line, x = 0) sebagai sisi kiri kubah yang hampir tegak</li>
     <li>Garis uap jenuh (saturated vapor line, x = 1) sebagai sisi kanan kubah yang lebih landai</li>
     <li>Wilayah cair terkompresi (kiri kubah), campuran dua fase (dalam kubah), dan uap panas lanjut (kanan kubah)</li>
-    <li>Pemahaman garis kualitas konstan (0 < x < 1) yang bertemu di titik kritis</li>
+    <li>Pemahaman garis kualitas konstan (0 &lt; x &lt; 1) yang bertemu di titik kritis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>x = 0: garis cair jenuh; x = 1: garis uap jenuh; daerah dua fase: wilayah tertutup di bawah garis x = 0 dan x = 1 pada T < T_c.</p>
+  <p>x = 0: garis cair jenuh; x = 1: garis uap jenuh; daerah dua fase: wilayah tertutup di bawah garis x = 0 dan x = 1 pada T &lt; T_c.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan pembacaan T-v: diberikan (T, v) dengan T < T_c, bandingkan v terhadap v_f(T) dan v_g(T). Jika v < v_f → cair terkompresi; v_f < v < v_g → campuran jenuh; v > v_g → uap panas lanjut (Moran dkk., 2018).</p>
+  <p>Aturan pembacaan T-v: diberikan (T, v) dengan T &lt; T_c, bandingkan v terhadap v_f(T) dan v_g(T). Jika v &lt; v_f → cair terkompresi; v_f &lt; v &lt; v_g → campuran jenuh; v &gt; v_g → uap panas lanjut (Moran dkk., 2018).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada T = 100 °C (v_f = 0,001043 m³/kg, v_g = 1,672 m³/kg), titik dengan v = 0,5 m³/kg jatuh jauh di dalam kubah (daerah campuran), sedangkan titik dengan v = 2,0 m³/kg berada di kanan kubah (uap panas lanjut). Latihan: Kelompokkan tiga titik pada T = 150 °C (v_f = 0,001091 m³/kg, v_g = 0,39248 m³/kg): v₁ = 0,0010 m³/kg, v₂ = 0,25 m³/kg, dan v₃ = 0,45 m³/kg.</p>
@@ -531,20 +531,20 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kriteria daerah superkritis: P > P_c dan T > T_c secara bersamaan</li>
-    <li>Keberadaan daerah 'compressed liquid-like' di P > P_c tetapi T < T_c</li>
+    <li>Kriteria daerah superkritis: P &gt; P_c dan T &gt; T_c secara bersamaan</li>
+    <li>Keberadaan daerah 'compressed liquid-like' di P &gt; P_c tetapi T &lt; T_c</li>
     <li>Variasi tajam sifat kerapatan dan kapasitas panas c_p di sekitar garis pseudo-kritis (Widom line)</li>
     <li>Pemanfaatan air superkritis sebagai fluida kerja siklus daya efisiensi tinggi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fluida superkritis: keadaan zat murni dengan P > P_c dan T > T_c; pada air, berada di atas 22,064 MPa dan 373,946 °C (IAPWS, 2007).</p>
+  <p>Fluida superkritis: keadaan zat murni dengan P &gt; P_c dan T &gt; T_c; pada air, berada di atas 22,064 MPa dan 373,946 °C (IAPWS, 2007).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa keduanya: (1) bandingkan P terhadap 22,064 MPa; (2) bandingkan T terhadap 373,946 °C. Bila hanya P > P_c namun T < T_c, air tetap diklasifikasikan sebagai cairan terkompresi.</p>
+  <p>Periksa keduanya: (1) bandingkan P terhadap 22,064 MPa; (2) bandingkan T terhadap 373,946 °C. Bila hanya P &gt; P_c namun T &lt; T_c, air tetap diklasifikasikan sebagai cairan terkompresi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Air pada P = 25 MPa dan T = 200 °C bukan fluida superkritis karena T < T_c; air baru menjadi fluida superkritis ketika dipanaskan melewati 373,946 °C (misalnya P = 25 MPa, T = 540 °C). Latihan: Tentukan status air pada (a) 30 MPa, 300 °C dan (b) 30 MPa, 450 °C.</p>
+  <p>Contoh: Air pada P = 25 MPa dan T = 200 °C bukan fluida superkritis karena T &lt; T_c; air baru menjadi fluida superkritis ketika dipanaskan melewati 373,946 °C (misalnya P = 25 MPa, T = 540 °C). Latihan: Tentukan status air pada (a) 30 MPa, 300 °C dan (b) 30 MPa, 450 °C.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas ekstraksi fluida superkritis CO₂ pada teknik kimia atau keamanan korosi material pipa superkritis.</p>
@@ -582,7 +582,7 @@
   <p>Langkah analisis tangki kaku saat didinginkan: (1) hitung v₁ = V/m yang bernilai tetap (v₂ = v₁); (2) tarik garis vertikal ke bawah menuju T₂; (3) periksa apakah garis memotong kubah atau keluar menuju cair terkompresi (Borgnakke dan Sonntag, 2022).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tangki kaku 1 m³ berisi 2 kg uap air (v = 0,5 m³/kg > v_c = 0,003106 m³/kg). Ketika didinginkan dari 300 °C menuju 100 °C, titik keadaan bergerak lurus ke bawah menembus garis uap jenuh sehingga terbentuk kondensat di dasar tangki dan tekanan turun drastis. Latihan: Jika tangki kaku justru diisi sangat penuh hingga v = 0,002 m³/kg (< v_c) lalu dipanaskan dalam kubah, ke arah mana permukaan cairan bergerak (naik memenuhi tangki atau turun habis menguap)?</p>
+  <p>Contoh: Tangki kaku 1 m³ berisi 2 kg uap air (v = 0,5 m³/kg &gt; v_c = 0,003106 m³/kg). Ketika didinginkan dari 300 °C menuju 100 °C, titik keadaan bergerak lurus ke bawah menembus garis uap jenuh sehingga terbentuk kondensat di dasar tangki dan tekanan turun drastis. Latihan: Jika tangki kaku justru diisi sangat penuh hingga v = 0,002 m³/kg (&lt; v_c) lalu dipanaskan dalam kubah, ke arah mana permukaan cairan bergerak (naik memenuhi tangki atau turun habis menguap)?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung laju perpindahan kalor transien terhadap waktu untuk proses pendinginan tangki.</p>
@@ -591,7 +591,7 @@
   <p>Menjadi contoh persiapan sebelum studi kasus terpadu tangki pemanas tertutup di Subbab 18B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira pemanasan wadah kaku berisi air selalu menyebabkan seluruh cairan menguap menjadi uap; bila v < v_c, ekspansi cair justru mengisi seluruh tangki hingga tercapai cair jenuh.</p>
+  <p>Mengira pemanasan wadah kaku berisi air selalu menyebabkan seluruh cairan menguap menjadi uap; bila v &lt; v_c, ekspansi cair justru mengisi seluruh tangki hingga tercapai cair jenuh.</p>
 
   </details>
 
@@ -610,7 +610,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menggambar keluarga garis isoterma (T < T_c, T = T_c, dan T > T_c) pada diagram P-v serta membedakan kemiringannya terhadap isobar di diagram T-v.</p>
+  <p>Pembaca mampu menggambar keluarga garis isoterma (T &lt; T_c, T = T_c, dan T &gt; T_c) pada diagram P-v serta membedakan kemiringannya terhadap isobar di diagram T-v.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -621,7 +621,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Isoterma: kurva temperatur konstan pada bidang P-v; gradien isotermal (∂P/∂v)_T < 0 untuk semua keadaan setimbang stabil.</p>
+  <p>Isoterma: kurva temperatur konstan pada bidang P-v; gradien isotermal (∂P/∂v)_T &lt; 0 untuk semua keadaan setimbang stabil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah pembacaan P-v: pada satu isoterma subkritis, tekanan turun tajam saat v sedikit naik di daerah cair, tetap datar di sepanjang v_f ≤ v ≤ v_g, lalu melandai turun mengikuti tren hampir hiperbolik di daerah uap panas lanjut (Cengel dkk., 2024).</p>
@@ -653,7 +653,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Posisi daerah padat dan daerah padat-cair terhadap sumbu v pada zat yang menyusut saat membeku</li>
-    <li>Persilangan posisi untuk air: v_es > v_air sehingga daerah padat berada di sebelah kanan kurva cair jenuh</li>
+    <li>Persilangan posisi untuk air: v_es &gt; v_air sehingga daerah padat berada di sebelah kanan kurva cair jenuh</li>
     <li>Implikasi rekayasa: risiko pecahnya pipa air luar ruang, retaknya blok mesin, dan pelapukan beku-cair</li>
     <li>Kestabilan struktur ikatan hidrogen heksagonal es yang menyisakan ruang kosong</li>
   </ul>
@@ -662,7 +662,7 @@
   <p>v_es ≈ 0,001091 m³/kg dan v_air(0 °C) ≈ 0,001000 m³/kg pada 1 atm; anomali kepadatan maksimum air cair pada ~3,98 °C (ρ ≈ 999,97 kg/m³).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan v_padat dan v_cair: jika v_padat > v_cair (air, bismut), wilayah padat-cair menyisip di kanan daerah cair; jika v_padat < v_cair (CO₂, Fe, Al), wilayah padat berada di kiri daerah cair (Moran dkk., 2018).</p>
+  <p>Bandingkan v_padat dan v_cair: jika v_padat &gt; v_cair (air, bismut), wilayah padat-cair menyisip di kanan daerah cair; jika v_padat &lt; v_cair (CO₂, Fe, Al), wilayah padat berada di kiri daerah cair (Moran dkk., 2018).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Air cair 1 kg dalam pipa baja kaku tertutup pada 4 °C jika membeku menjadi es membutuhkan volume tambahan sekitar 91 cm³; karena pipa tak dapat mengembang bebas, tekanan hidrostatik melonjak tajam hingga dapat mematahkan sambungan pipa. Latihan: Sketsa perbandingan letak daerah padat dan padat-cair pada diagram P-v untuk air dan tembaga.</p>
@@ -692,7 +692,7 @@
   <ul>
     <li>Makna geometris integral w_b = ∫ P dv sebagai luas di bawah kurva P-v</li>
     <li>Perbedaan bentuk luas untuk ekspansi isotermal di dalam kubah (persegi panjang) vs di luar kubah</li>
-    <li>Perubahan tanda kerja batas: w_b > 0 saat v membesar (ekspansi) dan w_b < 0 saat v mengecil (kompresi)</li>
+    <li>Perubahan tanda kerja batas: w_b &gt; 0 saat v membesar (ekspansi) dan w_b &lt; 0 saat v mengecil (kompresi)</li>
     <li>Pentingnya garis isotermal dan isobarik berhimpit di dalam daerah campuran cair-uap</li>
   </ul>
 
@@ -730,7 +730,7 @@
   <ul>
     <li>Perubahan panjang segmen horizontal isoterma: menyusut saat T mendekati T_c</li>
     <li>Karakteristik isoterma kritis (T = T_c = 647,096 K): turunan pertama dan kedua nol di titik kritis</li>
-    <li>Hilangnya cekungan horizontal untuk seluruh isoterma superkritis (T > T_c)</li>
+    <li>Hilangnya cekungan horizontal untuk seluruh isoterma superkritis (T &gt; T_c)</li>
     <li>Kaitannya dengan kegagalan polinomial sederhana dan kebutuhan persamaan kubik</li>
   </ul>
 
@@ -821,7 +821,7 @@
   <p>Diagram fase (phase diagram): peta P-T zat murni; kurva vaporisasi berakhir di titik kritis C, sedangkan tiga kurva bertemu di titik tripel T_t.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pembacaan transisi: tarik garis horizontal (P konstan) dari kiri ke kanan untuk melihat urutan fase saat pemanasan; bila P < P_t (611,657 Pa untuk air), lintasan melewati kurva sublimasi langsung dari padat ke gas tanpa fase cair (Cengel dkk., 2024).</p>
+  <p>Pembacaan transisi: tarik garis horizontal (P konstan) dari kiri ke kanan untuk melihat urutan fase saat pemanasan; bila P &lt; P_t (611,657 Pa untuk air), lintasan melewati kurva sublimasi langsung dari padat ke gas tanpa fase cair (Cengel dkk., 2024).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Es pada tekanan 101,325 kPa jika dipanaskan akan melintasi kurva peleburan di 0 °C menjadi cair, lalu kurva penguapan di 100 °C menjadi uap. Sebaliknya, es kering (CO₂ padat) pada 101,325 kPa berada di bawah tekanan tripel CO₂ (518 kPa) sehingga langsung menyublim pada −78,5 °C. Latihan: Jelaskan urutan fase yang dilalui air jika suhunya dinaikkan perlahan dari −20 °C ke 100 °C pada tekanan tetap 300 Pa.</p>
@@ -887,9 +887,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kemiringan positif dP/dT > 0 untuk hampir semua zat murni yang menyusut saat membeku</li>
-    <li>Kemiringan negatif dP/dT < 0 khusus untuk air (dan beberapa unsur seperti bismut serta galium)</li>
-    <li>Kaitan langsung dengan persamaan Clapeyron: Δh_fus > 0 tetapi Δv_fus = v_cair − v_es < 0</li>
+    <li>Kemiringan positif dP/dT &gt; 0 untuk hampir semua zat murni yang menyusut saat membeku</li>
+    <li>Kemiringan negatif dP/dT &lt; 0 khusus untuk air (dan beberapa unsur seperti bismut serta galium)</li>
+    <li>Kaitan langsung dengan persamaan Clapeyron: Δh_fus &gt; 0 tetapi Δv_fus = v_cair − v_es &lt; 0</li>
     <li>Besaran numerik pergeseran titik lebur es (~−0,0074 °C per atm kenaikan tekanan)</li>
   </ul>
 
@@ -965,18 +965,18 @@
   <ul>
     <li>Prinsip freeze-drying (liofilisasi): pembekuan produk, penurunan tekanan di bawah 611,657 Pa, lalu pemanasan lembut</li>
     <li>Keunggulan mempertahankan struktur pori, aroma, dan kestabilan protein tanpa kerusakan termal</li>
-    <li>Perbandingan evaporasi vakum sedang (misalnya 10 kPa, air mendidih 45,8 °C) vs sublimasi vakum tinggi (< 0,6 kPa)</li>
+    <li>Perbandingan evaporasi vakum sedang (misalnya 10 kPa, air mendidih 45,8 °C) vs sublimasi vakum tinggi (&lt; 0,6 kPa)</li>
     <li>Kebutuhan pompa vakum dan kondensor perangkap es (cold trap) untuk menjaga tekanan parsial uap air</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tekanan vakum operasi freeze-drying: biasanya P < 100 Pa (jauh di bawah P_t air = 611,657 Pa) dengan suhu produk di bawah 0 °C.</p>
+  <p>Tekanan vakum operasi freeze-drying: biasanya P &lt; 100 Pa (jauh di bawah P_t air = 611,657 Pa) dengan suhu produk di bawah 0 °C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Diagram alir proses pada P-T: (1) pendinginan isobarik melintasi kurva fusi (membekukan); (2) penurunan tekanan isotermal hingga P < P_t; (3) pemanasan isobarik melintasi kurva sublimasi menuju daerah uap (Borgnakke dan Sonntag, 2022).</p>
+  <p>Diagram alir proses pada P-T: (1) pendinginan isobarik melintasi kurva fusi (membekukan); (2) penurunan tekanan isotermal hingga P &lt; P_t; (3) pemanasan isobarik melintasi kurva sublimasi menuju daerah uap (Borgnakke dan Sonntag, 2022).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk menyublimkan es pada suhu produk −20 °C, tekanan parsial uap air ruang liofilisasi harus dijaga di bawah P_sat(−20 °C) ≈ 103 Pa. Bila tekanan naik ke 800 Pa (> P_t), es akan mencair terlebih dahulu sehingga merusak struktur produk farmasi. Latihan: Tentukan tiga titik koordinat (P, T) berurutan yang membentuk siklus freeze-drying pada diagram P-T air.</p>
+  <p>Contoh: Untuk menyublimkan es pada suhu produk −20 °C, tekanan parsial uap air ruang liofilisasi harus dijaga di bawah P_sat(−20 °C) ≈ 103 Pa. Bila tekanan naik ke 800 Pa (&gt; P_t), es akan mencair terlebih dahulu sehingga merusak struktur produk farmasi. Latihan: Tentukan tiga titik koordinat (P, T) berurutan yang membentuk siklus freeze-drying pada diagram P-T air.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas laju perpindahan massa difusi uap melalui matriks berpori pangan kering.</p>
@@ -1132,7 +1132,7 @@
   <p>Kontinuitas keadaan fluida: jalur melingkari titik kritis dari cair ke gas melewati daerah superkritis tanpa menembus batas fase diskret.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema jalur tanpa didih: (1) tekan air cair di atas 22,064 MPa pada T < T_c; (2) panaskan isobarik hingga T > 373,946 °C; (3) ekspansikan isotermal hingga tekanan turun di bawah 22,064 MPa (Smith dkk., 2022).</p>
+  <p>Skema jalur tanpa didih: (1) tekan air cair di atas 22,064 MPa pada T &lt; T_c; (2) panaskan isobarik hingga T &gt; 373,946 °C; (3) ekspansikan isotermal hingga tekanan turun di bawah 22,064 MPa (Smith dkk., 2022).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika air cair pada 25 °C dan 1 atm ditekan hingga 25 MPa, dipanaskan hingga 450 °C, lalu diturunkan tekanannya ke 5 MPa pada 450 °C, air telah berubah menjadi uap panas lanjut tanpa pernah membentuk satu pun gelembung uap maupun meniskus. Latihan: Bandingkan jumlah transisi fase yang terjadi antara jalur langsung isobarik 1 atm vs jalur melingkari titik kritis.</p>
@@ -1173,7 +1173,7 @@
   <p>Protokol pra-hitung: (1) identifikasi variabel konstan; (2) tentukan letak titik 1 relatif terhadap x = 0 dan x = 1; (3) tarik lintasan menuju titik 2; (4) gunakan sketsa untuk memverifikasi jenis tabel yang harus dibuka (Moran dkk., 2018).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada soal kompresi uap dari 100 kPa (uap jenuh) ke 500 kPa secara isotermal, sketsa cepat P-v menunjukkan titik 2 berpindah lurus ke kiri melewati garis x = 1 masuk ke daerah campuran (karena P_sat(99,61 °C) = 100 kPa < 500 kPa), sehingga pembaca tidak salah membuka tabel superheated. Latihan: Buat sketsa diagnosa T-v untuk ekspansi uap air dari 1 MPa, 300 °C menuju 0,2 MPa, v₂ = 0,8 m³/kg.</p>
+  <p>Contoh: Pada soal kompresi uap dari 100 kPa (uap jenuh) ke 500 kPa secara isotermal, sketsa cepat P-v menunjukkan titik 2 berpindah lurus ke kiri melewati garis x = 1 masuk ke daerah campuran (karena P_sat(99,61 °C) = 100 kPa &lt; 500 kPa), sehingga pembaca tidak salah membuka tabel superheated. Latihan: Buat sketsa diagnosa T-v untuk ekspansi uap air dari 1 MPa, 300 °C menuju 0,2 MPa, v₂ = 0,8 m³/kg.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur pembacaan tabel secara rinci (disajikan berturut-turut di Bab 7, 9, dan 10).</p>
@@ -1288,13 +1288,13 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kriteria tiga wilayah untuk y ∈ {v, u, h, s}: y < y_f → cair terkompresi; y_f ≤ y ≤ y_g → campuran jenuh; y > y_g → uap panas lanjut.</p>
+  <p>Kriteria tiga wilayah untuk y ∈ {v, u, h, s}: y &lt; y_f → cair terkompresi; y_f ≤ y ≤ y_g → campuran jenuh; y &gt; y_g → uap panas lanjut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur empat langkah: (1) buka tabel jenuh pada T (atau P) diketahui; (2) catat y_f dan y_g; (3) bandingkan y_aktual terhadap [y_f, y_g]; (4) arahkan perhitungan ke Bab 8 (campuran), Bab 9 (superheated), atau Bab 10 (subcooled) (Moran dkk., 2018).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Air pada P = 100 kPa memiliki h = 2.000 kJ/kg. Dari tabel jenuh 100 kPa, h_f = 417,51 kJ/kg dan h_g = 2.675,0 kJ/kg. Karena 417,51 < 2.000 < 2.675,0, fluida berada pada daerah campuran cair-uap jenuh. Latihan: Tentukan daerah fase air untuk (a) P = 1 MPa, v = 0,25 m³/kg (v_f = 0,001127, v_g = 0,19436) dan (b) T = 80 °C, h = 250 kJ/kg (h_f = 335,02, h_g = 2.643,0).</p>
+  <p>Contoh: Air pada P = 100 kPa memiliki h = 2.000 kJ/kg. Dari tabel jenuh 100 kPa, h_f = 417,51 kJ/kg dan h_g = 2.675,0 kJ/kg. Karena 417,51 &lt; 2.000 &lt; 2.675,0, fluida berada pada daerah campuran cair-uap jenuh. Latihan: Tentukan daerah fase air untuk (a) P = 1 MPa, v = 0,25 m³/kg (v_f = 0,001127, v_g = 0,19436) dan (b) T = 80 °C, h = 250 kJ/kg (h_f = 335,02, h_g = 2.643,0).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menangani kasus iteratif terbalik dari pasangan (h, s) secara manual (dijelaskan lewat diagram Mollier di Bab 12).</p>
@@ -1404,8 +1404,8 @@
   <ul>
     <li>Rumus definisi x = m_g / m_total = m_g / (m_f + m_g)</li>
     <li>Nilai batas: x = 0 untuk cair jenuh dan x = 1 untuk uap jenuh kering</li>
-    <li>Rentang sah 0 ≤ x ≤ 1 hanya di dalam kubah kejenuhan (T < T_c)</li>
-    <li>Ketidakabsahan pernyataan x < 0 atau x > 1 sebagai nilai kualitas fisis</li>
+    <li>Rentang sah 0 ≤ x ≤ 1 hanya di dalam kubah kejenuhan (T &lt; T_c)</li>
+    <li>Ketidakabsahan pernyataan x &lt; 0 atau x &gt; 1 sebagai nilai kualitas fisis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1526,10 +1526,10 @@
   <p>Volume tangki konstan: V = V_f + V_g = m_total·v; massa total: m_total = m_f + m_g.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan baku: (1) hitung v = V/m; (2) baca v_f dan v_g pada T atau P diketahui; (3) pastikan v_f < v < v_g; (4) cari x = (v − v_f)/(v_g − v_f); (5) hitung m_g = x·m dan m_f = m − m_g (Borgnakke dan Sonntag, 2022).</p>
+  <p>Urutan baku: (1) hitung v = V/m; (2) baca v_f dan v_g pada T atau P diketahui; (3) pastikan v_f &lt; v &lt; v_g; (4) cari x = (v − v_f)/(v_g − v_f); (5) hitung m_g = x·m dan m_f = m − m_g (Borgnakke dan Sonntag, 2022).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah tangki kaku 2 m³ diisi 5 kg campuran air-uap pada P = 100 kPa. Volume spesifik rata-rata v = 2/5 = 0,40 m³/kg. Karena v_f = 0,001043 < 0,40 < 1,6941 = v_g, maka x = (0,40 − 0,001043)/(1,6941 − 0,001043) = 0,2356. Dengan demikian terdapat m_g = 1,178 kg uap dan m_f = 3,822 kg air cair. Latihan: Ulangi perhitungan massa cair dan uap apabila massa total dalam tangki 2 m³ tersebut ditingkatkan menjadi 10 kg pada 100 kPa.</p>
+  <p>Contoh: Sebuah tangki kaku 2 m³ diisi 5 kg campuran air-uap pada P = 100 kPa. Volume spesifik rata-rata v = 2/5 = 0,40 m³/kg. Karena v_f = 0,001043 &lt; 0,40 &lt; 1,6941 = v_g, maka x = (0,40 − 0,001043)/(1,6941 − 0,001043) = 0,2356. Dengan demikian terdapat m_g = 1,178 kg uap dan m_f = 3,822 kg air cair. Latihan: Ulangi perhitungan massa cair dan uap apabila massa total dalam tangki 2 m³ tersebut ditingkatkan menjadi 10 kg pada 100 kPa.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung laju perpindahan kalor dinding tangki atau tegangan hoop pelat bejana tekan.</p>
@@ -1564,7 +1564,7 @@
   <p>Identitas cek silang: h = u + P·v (kJ/kg dengan P dalam kPa, v dalam m³/kg) dan h_fg = T_sat(K)·s_fg.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Setelah menemukan x, hitung u = u_f + x·u_fg, h = h_f + x·h_fg, dan s = s_f + x·s_fg; lalu uji |h − (u + P·v)| < 0,5 kJ/kg sebagai cek integritas pembulatan (Cengel dkk., 2024).</p>
+  <p>Setelah menemukan x, hitung u = u_f + x·u_fg, h = h_f + x·h_fg, dan s = s_f + x·s_fg; lalu uji |h − (u + P·v)| &lt; 0,5 kJ/kg sebagai cek integritas pembulatan (Cengel dkk., 2024).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Melanjutkan contoh Subbab 8B pada P = 100 kPa dan x = 0,70 (v = 1,1862 m³/kg, u = 1.879,14 kJ/kg, h = 1.997,76 kJ/kg), nilai cek u + P·v = 1.879,14 + 100 × 1,1862 = 1.997,76 kJ/kg, tepat cocok hingga dua desimal. Latihan: Untuk uap basah pada 100 kPa dengan entropi s = 4,90 kJ/(kg·K), cari kualitas x, entalpi h, serta lakukan cek identitas h = u + P·v.</p>
@@ -1599,9 +1599,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kriteria temperatur: T > T_sat pada tekanan P diketahui</li>
-    <li>Kriteria tekanan: P < P_sat pada temperatur T diketahui</li>
-    <li>Kriteria sifat spesifik: v > v_g, u > u_g, h > h_g, atau s > s_g pada P atau T diketahui</li>
+    <li>Kriteria temperatur: T &gt; T_sat pada tekanan P diketahui</li>
+    <li>Kriteria tekanan: P &lt; P_sat pada temperatur T diketahui</li>
+    <li>Kriteria sifat spesifik: v &gt; v_g, u &gt; u_g, h &gt; h_g, atau s &gt; s_g pada P atau T diketahui</li>
     <li>Pencantuman T_sat di samping label tekanan pada setiap blok tabel superheated sebagai alat cek cepat</li>
   </ul>
 
@@ -1612,7 +1612,7 @@
   <p>Uji cepat: setiap kali membuka blok tekanan P di tabel superheated, selalu baca nilai T_sat dalam tanda kurung di header blok; jika T_soal ≤ T_sat, segera tutup tabel superheated dan kembali ke tabel jenuh atau subcooled (Moran dkk., 2018).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada blok P = 1,0 MPa (T_sat = 179,88 °C), baris pertama dimulai dari kondisi jenuh 179,88 °C lalu berlanjut 200 °C, 250 °C, 300 °C, dan seterusnya. Air pada 1,0 MPa dan 250 °C sah berada di tabel ini karena 250 °C > 179,88 °C. Latihan: Tentukan apakah titik (P = 1,0 MPa, T = 160 °C) dan (P = 0,5 MPa, v = 0,50 m³/kg) boleh dicari di tabel superheated.</p>
+  <p>Contoh: Pada blok P = 1,0 MPa (T_sat = 179,88 °C), baris pertama dimulai dari kondisi jenuh 179,88 °C lalu berlanjut 200 °C, 250 °C, 300 °C, dan seterusnya. Air pada 1,0 MPa dan 250 °C sah berada di tabel ini karena 250 °C &gt; 179,88 °C. Latihan: Tentukan apakah titik (P = 1,0 MPa, T = 160 °C) dan (P = 0,5 MPa, v = 0,50 m³/kg) boleh dicari di tabel superheated.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas uap superheated tekanan tinggi di atas batas Region 2 IAPWS-IF97 (100 MPa).</p>
@@ -1682,10 +1682,10 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fraksi posisi linear: f = (x − x₁)/(x₂ − x₁) dengan 0 < f < 1; maka y = y₁ + f·(y₂ − y₁).</p>
+  <p>Fraksi posisi linear: f = (x − x₁)/(x₂ − x₁) dengan 0 &lt; f &lt; 1; maka y = y₁ + f·(y₂ − y₁).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah sistematis: (1) identifikasi dua baris pengapit x₁ < x < x₂; (2) hitung rasio jarak f = (x − x₁)/(x₂ − x₁); (3) terapkan f ke selisih y₂ − y₁; (4) periksa bahwa hasil akhir terletak di antara y₁ dan y₂ (Cengel dkk., 2024).</p>
+  <p>Langkah sistematis: (1) identifikasi dua baris pengapit x₁ &lt; x &lt; x₂; (2) hitung rasio jarak f = (x − x₁)/(x₂ − x₁); (3) terapkan f ke selisih y₂ − y₁; (4) periksa bahwa hasil akhir terletak di antara y₁ dan y₂ (Cengel dkk., 2024).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Mencari volume spesifik uap air pada P = 1,0 MPa dan T = 270 °C di antara T₁ = 250 °C (v₁ = 0,23275 m³/kg) dan T₂ = 300 °C (v₂ = 0,25799 m³/kg). Fraksi f = (270 − 250)/(300 − 250) = 0,40, sehingga v(270 °C) = 0,23275 + 0,40 × (0,25799 − 0,23275) = 0,24285 m³/kg. Latihan: Gunakan data yang sama untuk menentukan taksiran suhu T jika volume spesifik uap pada 1,0 MPa adalah v = 0,2480 m³/kg.</p>
@@ -1697,7 +1697,7 @@
   <p>Diperluas langsung ke kasus dua variabel pada Subbab 9D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Melakukan interpolasi silang pada rentang sangat lebar (misalnya melompati 200 °C) atau lupa memeriksa tanda negatif saat y₂ < y₁.</p>
+  <p>Melakukan interpolasi silang pada rentang sangat lebar (misalnya melompati 200 °C) atau lupa memeriksa tanda negatif saat y₂ &lt; y₁.</p>
 
   </details>
 
@@ -1723,7 +1723,7 @@
   <p>Fraksi ganda: f_T = (T − T₁)/(T₂ − T₁) dan f_P = (P − P₁)/(P₂ − P₁); y(P,T) = (1−f_P)y(P₁,T) + f_P·y(P₂,T).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata rapi dalam tabel 2×2: (1) catat P₁ < P < P₂ dan T₁ < T < T₂; (2) hitung y(P₁, T) dan y(P₂, T); (3) interpolasi di antara keduanya dengan f_P; (4) cek apakah y akhir berada di antara min dan max keempat sudut (Moran dkk., 2018).</p>
+  <p>Tata rapi dalam tabel 2×2: (1) catat P₁ &lt; P &lt; P₂ dan T₁ &lt; T &lt; T₂; (2) hitung y(P₁, T) dan y(P₂, T); (3) interpolasi di antara keduanya dengan f_P; (4) cek apakah y akhir berada di antara min dan max keempat sudut (Moran dkk., 2018).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk mencari sifat pada P = 1,2 MPa dan T = 270 °C (mengapit P₁ = 1,0 MPa dan P₂ = 1,5 MPa, serta T₁ = 250 °C dan T₂ = 300 °C), mula-mula hitung f_T = 0,40 pada masing-masing blok 1,0 MPa dan 1,5 MPa, lalu gabungkan kedua hasil tersebut menggunakan f_P = (1,2 − 1,0)/(1,5 − 1,0) = 0,40. Misalnya jika v(1,0 MPa, 270 °C) = 0,24285 m³/kg dan v(1,5 MPa, 270 °C) = 0,15945 m³/kg, maka v(1,2 MPa, 270 °C) = 0,24285 + 0,40 × (0,15945 − 0,24285) = 0,20949 m³/kg. Latihan: Ulangi verifikasi sifat komutatif dengan menginterpolasi P terlebih dahulu baru T menggunakan contoh ilustrasi tersebut.</p>
@@ -1796,9 +1796,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kriteria tekanan: P > P_sat pada temperatur T diketahui</li>
-    <li>Kriteria temperatur: T < T_sat pada tekanan P diketahui</li>
-    <li>Kriteria sifat spesifik: v < v_f, u < u_f, h < h_f, atau s < s_f</li>
+    <li>Kriteria tekanan: P &gt; P_sat pada temperatur T diketahui</li>
+    <li>Kriteria temperatur: T &lt; T_sat pada tekanan P diketahui</li>
+    <li>Kriteria sifat spesifik: v &lt; v_f, u &lt; u_f, h &lt; h_f, atau s &lt; s_f</li>
     <li>Alasan sebutan ganda: compressed liquid (fokus tekanan tinggi) dan subcooled liquid (fokus suhu rendah)</li>
   </ul>
 
@@ -1806,7 +1806,7 @@
   <p>Cairan terkompresi / subcooled liquid: daerah satu fase di sebelah kiri kurva cair jenuh (x = 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah cek cepat: (1) jika T diketahui, cari P_sat(T) dan pastikan P > P_sat(T); (2) jika P diketahui, cari T_sat(P) dan pastikan T < T_sat(P); (3) hitung ΔT_sub = T_sat(P) − T bila relevan (Cengel dkk., 2024).</p>
+  <p>Langkah cek cepat: (1) jika T diketahui, cari P_sat(T) dan pastikan P &gt; P_sat(T); (2) jika P diketahui, cari T_sat(P) dan pastikan T &lt; T_sat(P); (3) hitung ΔT_sub = T_sat(P) − T bila relevan (Cengel dkk., 2024).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Air pada T = 80 °C dan P = 5 MPa berada jauh di daerah cairan terkompresi karena P_sat(80 °C) = 47,416 kPa ≪ 5.000 kPa. Secara setara, pada P = 5 MPa (T_sat = 263,94 °C), air 80 °C memiliki derajat subcooling 183,94 °C. Latihan: Tentukan apakah air pada (a) 20 °C, 1 atm dan (b) 150 °C, 0,4 MPa (P_sat(150 °C) = 0,4762 MPa) termasuk cairan terkompresi.</p>
@@ -1835,9 +1835,9 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Keterbatasan tabel cetak yang umumnya baru dimulai pada P = 5 MPa, 10 MPa, 15 MPa, 20 MPa, hingga 50 MPa</li>
-    <li>Alasan tekanan rendah (< 5 MPa) jarang dicetak terpisah: perbedaan sifat terhadap cair jenuh sangat tipis</li>
+    <li>Alasan tekanan rendah (&lt; 5 MPa) jarang dicetak terpisah: perbedaan sifat terhadap cair jenuh sangat tipis</li>
     <li>Tren pada T konstan dan P naik: v turun sedikit, u dan s turun tipis, sementara h naik cukup nyata akibat suku Pv</li>
-    <li>Kapan wajib menggunakan interpolasi atau IAPWS-IF97 Region 1 (suhu mendekati kritis atau P > 15 MPa)</li>
+    <li>Kapan wajib menggunakan interpolasi atau IAPWS-IF97 Region 1 (suhu mendekati kritis atau P &gt; 15 MPa)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1875,7 +1875,7 @@
     <li>Tiga pendekatan baku: v ≈ v_f @ T, u ≈ u_f @ T, dan s ≈ s_f @ T</li>
     <li>Mengapa sifat cair bergantung kuat pada temperatur T dan sangat lemah pada tekanan P</li>
     <li>Risiko fatal jika keliru mengambil nilai v_f, u_f, atau s_f pada tekanan P (karena T_sat(P) bisa berbeda ratusan derajat)</li>
-    <li>Validitas baik pada P < 5 MPa dan T jauh di bawah temperatur kritis 373,95 °C</li>
+    <li>Validitas baik pada P &lt; 5 MPa dan T jauh di bawah temperatur kritis 373,95 °C</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1958,7 +1958,7 @@
   <p>Galat relatif persen: ε = |h_aproks − h_ref| / h_ref × 100%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Checklist pilihan: (1) pemanasan isobarik ketel tekanan rendah (< 1 MPa) dengan Δh besar (~2.000 kJ/kg) → h ≈ h_f(T) memadai; (2) analisis pompa atau air bertekanan ≥ 5 MPa → wajib pakai koreksi v·ΔP atau tabel terkompresi/IAPWS-IF97 (IAPWS, 2007).</p>
+  <p>Checklist pilihan: (1) pemanasan isobarik ketel tekanan rendah (&lt; 1 MPa) dengan Δh besar (~2.000 kJ/kg) → h ≈ h_f(T) memadai; (2) analisis pompa atau air bertekanan ≥ 5 MPa → wajib pakai koreksi v·ΔP atau tabel terkompresi/IAPWS-IF97 (IAPWS, 2007).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika air umpan ketel 80 °C masuk pompa dari 0,05 MPa ke 5 MPa, mengabaikan suku +5,10 kJ/kg memang hanya menyebabkan galat 1,5% pada nilai absolut h = 340 kJ/kg, tetapi menghasilkan galat 100% (kerja pompa nol!) pada perhitungan selisih Δh_pompa. Latihan: Mengapa insinyur pembangkit tetap menggunakan tabel/software IAPWS-IF97 untuk suhu air 310 °C pada 15 MPa walau suhu itu masih di bawah T_sat?</p>
@@ -1996,7 +1996,7 @@
     <li>Sumbu vertikal temperatur T (K atau °C) dan sumbu horizontal entropi spesifik s (kJ/(kg·K))</li>
     <li>Garis cair jenuh (x = 0) menanjak landai ke kanan atas, garis uap jenuh (x = 1) menurun ke kanan bawah</li>
     <li>Bentuk kubah relatif simetris dengan puncak di titik kritis (T_c = 647,096 K, s_c ≈ 4,41 kJ/(kg·K))</li>
-    <li>Alasan garis uap jenuh air memiliki kemiringan negatif (dT/ds < 0), disebut fluida basah (wet fluid)</li>
+    <li>Alasan garis uap jenuh air memiliki kemiringan negatif (dT/ds &lt; 0), disebut fluida basah (wet fluid)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2038,7 +2038,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Gradien isobar pada bidang T-s: (∂T/∂s)_P = T / c_p > 0 di daerah berfase tunggal (Moran dkk., 2018).</p>
+  <p>Gradien isobar pada bidang T-s: (∂T/∂s)_P = T / c_p &gt; 0 di daerah berfase tunggal (Moran dkk., 2018).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah sketsa isobar: (1) gambar garis tipis sedikit di sebelah kiri garis x = 0 (hampir berimpit); (2) potong garis x = 0 lalu tarik garis datar ke garis x = 1; (3) lanjutkan melengkung naik ke kanan atas dengan kemiringan positif.</p>
@@ -2129,7 +2129,7 @@
   <p>Mempermudah transisi menuju diagram Mollier h-s (Bab 12) yang juga memetakan proses isentropik sebagai garis vertikal.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menggambar ekspansi adiabatik nyata turbin ke kiri bawah (s₂ < s₁), yang melanggar Hukum II Termodinamika.</p>
+  <p>Menggambar ekspansi adiabatik nyata turbin ke kiri bawah (s₂ &lt; s₁), yang melanggar Hukum II Termodinamika.</p>
 
   </details>
 
@@ -2167,7 +2167,7 @@
   <p>Menjadi penghubung konseptual antara geometri T-s dan diagram energi langsung h-s pada Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap luas di bawah kurva ekspansi adiabatik nyata turbin menyatakan kalor masuk; untuk proses adiabatik tak-reversibel, q = 0 meski ds > 0.</p>
+  <p>Menganggap luas di bawah kurva ekspansi adiabatik nyata turbin menyatakan kalor masuk; untuk proses adiabatik tak-reversibel, q = 0 meski ds &gt; 0.</p>
 
   </details>
 
@@ -2311,7 +2311,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Proses isentalpik: h₂ = h₁ (Δh = 0) dengan P₂ < P₁ dan s₂ > s₁ (akibat gesekan irreversibel).</p>
+  <p>Proses isentalpik: h₂ = h₁ (Δh = 0) dengan P₂ &lt; P₁ dan s₂ &gt; s₁ (akibat gesekan irreversibel).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penentuan kualitas dari kalorimeter throttling: (1) ukur T₂ dan P₂ uap panas lanjut setelah katup; (2) plot titik 2 di bagan h-s untuk membaca h₂; (3) tarik garis horizontal ke kiri hingga memotong isobar pipa utama P₁; (4) baca x₁ langsung pada titik potong (Borgnakke dan Sonntag, 2022).</p>
@@ -2352,7 +2352,7 @@
   <p>Toleransi baca bagan cetak: umumnya Δh ≈ ±5 kJ/kg dan Δs ≈ ±0,02 kJ/(kg·K).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan pilih alat: (1) estimasi lapangan/rapat desain → diagram Mollier; (2) ujian kuliah presisi menengah → tabel uap + interpolasi; (3) simulasi siklus pembangkit & garansi kontrak → pustaka IAPWS-IF97 (Moran dkk., 2018).</p>
+  <p>Aturan pilih alat: (1) estimasi lapangan/rapat desain → diagram Mollier; (2) ujian kuliah presisi menengah → tabel uap + interpolasi; (3) simulasi siklus pembangkit &amp; garansi kontrak → pustaka IAPWS-IF97 (Moran dkk., 2018).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Selisih baca ±10 kJ/kg pada turbin besar 100 MW ber-entalpi jatuh 1.000 kJ/kg setara ketidakpastian 1% daya listrik (~1 MW). Oleh karena itu, desain akhir selalu menggunakan perhitungan digital IAPWS-IF97, sedangkan diagram Mollier dipakai untuk memverifikasi apakah hasil komputer masuk akal secara fisik. Latihan: Sebutkan dua skenario nyata di mana diagram Mollier tidak praktis digunakan.</p>
@@ -2361,7 +2361,7 @@
   <p>Tidak membandingkan merek perangkat lunak komersial simulasi proses (Aspen, EES, dll.).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup blok tabel & diagram energi (Bab 7–12) sebelum beralih ke model persamaan keadaan gas nyata (Bab 13–15).</p>
+  <p>Menutup blok tabel &amp; diagram energi (Bab 7–12) sebelum beralih ke model persamaan keadaan gas nyata (Bab 13–15).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan hasil pembacaan layar/kode perangkat lunak tanpa melakukan cek kewajaran posisi titik pada bagan T-s atau h-s.</p>
@@ -2383,14 +2383,14 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung faktor kompresibilitas Z dari data tabel uap serta menafsirkan makna fisis Z < 1, Z = 1, dan Z > 1.</p>
+  <p>Pembaca mampu menghitung faktor kompresibilitas Z dari data tabel uap serta menafsirkan makna fisis Z &lt; 1, Z = 1, dan Z &gt; 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
     <li>Definisi Z = (P·v)/(R·T) = v_aktual / v_ideal</li>
     <li>Nilai Z = 1 untuk gas ideal; penyimpangan |Z − 1| mengukur besarnya ketidakidealan</li>
-    <li>Penyebab Z < 1 (dominasi gaya tarik antarmolekul pada tekanan menengah) vs Z > 1 (dominasi tolakan volume molekul pada tekanan sangat tinggi)</li>
-    <li>Batas praktis uap air sebagai gas ideal: akurat pada tekanan sangat rendah (< 10 kPa atau jauh di daerah uap panas lanjut)</li>
+    <li>Penyebab Z &lt; 1 (dominasi gaya tarik antarmolekul pada tekanan menengah) vs Z &gt; 1 (dominasi tolakan volume molekul pada tekanan sangat tinggi)</li>
+    <li>Batas praktis uap air sebagai gas ideal: akurat pada tekanan sangat rendah (&lt; 10 kPa atau jauh di daerah uap panas lanjut)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2427,8 +2427,8 @@
   <ul>
     <li>Definisi P_R = P/P_c dan T_R = T/T_c (selalu dengan T dan T_c mutlak dalam kelvin)</li>
     <li>Alasan pemakaian v_R = v_aktual / (R·T_c / P_c) ketimbang v/v_c karena Z_c bervariasi antar zat</li>
-    <li>Aturan praktis tekanan rendah: bila P_R ≪ 1 (misalnya P_R < 0,05), gas hampir selalu berperilaku ideal</li>
-    <li>Aturan praktis suhu tinggi: bila T_R > 2, penyimpangan kecil kecuali pada tekanan sangat ekstrem</li>
+    <li>Aturan praktis tekanan rendah: bila P_R ≪ 1 (misalnya P_R &lt; 0,05), gas hampir selalu berperilaku ideal</li>
+    <li>Aturan praktis suhu tinggi: bila T_R &gt; 2, penyimpangan kecil kecuali pada tekanan sangat ekstrem</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2511,7 +2511,7 @@
   <p>Galat relatif densitas akibat asumsi Z = 1: ε_ρ = |ρ_ideal − ρ_aktual|/ρ_aktual = |Z − 1|.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek ambang: bandingkan v_ideal = RT/P terhadap v_g tabel; bila |Z − 1| > 0,05 (> 5%), ganti model gas ideal dengan tabel uap atau persamaan kubik (Moran dkk., 2018).</p>
+  <p>Cek ambang: bandingkan v_ideal = RT/P terhadap v_g tabel; bila |Z − 1| &gt; 0,05 (&gt; 5%), ganti model gas ideal dengan tabel uap atau persamaan kubik (Moran dkk., 2018).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Tepat pada titik kritis air (T_c = 647,096 K, P_c = 22,064 MPa, v_c = 0,003106 m³/kg), rumus gas ideal memprediksi v_ideal = 0,46152 × 647,096 / 22.064 = 0,01354 m³/kg, lebih dari 4,3 kali lipat lebih besar dari volume nyata (Z_c = 0,2294)! Latihan: Hitung galat relatif pemakaian gas ideal untuk uap air jenuh 100 kPa (v_g = 1,6941 m³/kg, T_sat = 372,76 K).</p>
@@ -2561,7 +2561,7 @@
   <p>Membuka jalan langsung ke penurunan dan pengujian van der Waals pada Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memilih persamaan keadaan yang sangat rumit ketika tekanan sangat rendah (P_R < 0,01) di mana gas ideal sudah akurat di bawah 0,5%.</p>
+  <p>Memilih persamaan keadaan yang sangat rumit ketika tekanan sangat rendah (P_R &lt; 0,01) di mana gas ideal sudah akurat di bawah 0,5%.</p>
 
   </details>
 
@@ -2694,12 +2694,12 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan bagian kurva tak stabil (∂P/∂v > 0), daerah metastabil, dan prinsip kesamaan luas Maxwell untuk menentukan tekanan jenuh.</p>
+  <p>Pembaca mampu menjelaskan bagian kurva tak stabil (∂P/∂v &gt; 0), daerah metastabil, dan prinsip kesamaan luas Maxwell untuk menentukan tekanan jenuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tiga akar real volume (cair, tengah tak stabil, uap) ketika persamaan vdW dipecahkan pada T < T_c dan P tertentu</li>
-    <li>Arti fisik daerah (∂P/∂v)_T > 0 yang mustahil teramati dalam kesetimbangan stabil</li>
+    <li>Tiga akar real volume (cair, tengah tak stabil, uap) ketika persamaan vdW dipecahkan pada T &lt; T_c dan P tertentu</li>
+    <li>Arti fisik daerah (∂P/∂v)_T &gt; 0 yang mustahil teramati dalam kesetimbangan stabil</li>
     <li>Aturan luas sama Maxwell (equal-area construction): garis mendatar P_sat memotong loop sedemikian rupa sehingga luas di bawah dan di atas sama</li>
     <li>Makna fisik cabang metastabil: cairan superpanas (superheated liquid) dan uap superdingin (subcooled vapor)</li>
   </ul>
@@ -2711,7 +2711,7 @@
   <p>Interpretasi grafis: tarik garis datar P = P_sat melintasi gelombang huruf S hingga luas lobus kiri (di bawah garis) persis menyamai luas lobus kanan (di atas garis) (Smith dkk., 2022).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada T = 300 °C (< T_c air), persamaan van der Waals menghasilkan kurva S dengan bagian tengah miring naik yang tidak fisik. Mengganti bagian bergelombang tersebut dengan garis mendatar menggunakan aturan Maxwell merekonstruksi segmen penguapan tekanan tetap seperti pada diagram P-v Bab 4. Latihan: Jelaskan secara intuitif mengapa menaikkan volume suatu fluida dalam tabung tidak mungkin menaikkan tekanannya pada suhu tetap.</p>
+  <p>Contoh: Pada T = 300 °C (&lt; T_c air), persamaan van der Waals menghasilkan kurva S dengan bagian tengah miring naik yang tidak fisik. Mengganti bagian bergelombang tersebut dengan garis mendatar menggunakan aturan Maxwell merekonstruksi segmen penguapan tekanan tetap seperti pada diagram P-v Bab 4. Latihan: Jelaskan secara intuitif mengapa menaikkan volume suatu fluida dalam tabung tidak mungkin menaikkan tekanannya pada suhu tetap.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung integral numerik Maxwell secara manual di dalam subbab ini.</p>
@@ -2936,17 +2936,17 @@
     <li>Transformasi variabel v = ZRT/P mengubah persamaan kubik menjadi polinomial Z³ + c₂Z² + c₁Z + c₀ = 0</li>
     <li>Parameter tak berdimensi: A = aP/(R²T²) dan B = bP/(RT)</li>
     <li>Bentuk kubik SRK: Z³ − Z² + (A − B − B²)Z − AB = 0</li>
-    <li>Aturan memilih akar saat terdapat 3 akar real (T < T_c): Z_terbesar = fase uap, Z_terkecil (> B) = fase cair, Z_tengah = tak stabil (dibuang)</li>
+    <li>Aturan memilih akar saat terdapat 3 akar real (T &lt; T_c): Z_terbesar = fase uap, Z_terkecil (&gt; B) = fase cair, Z_tengah = tak stabil (dibuang)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Koefisien SRK: A = a(T)·P / (R²T²), B = b·P / (RT); untuk daerah satu fase superkritis hanya ada 1 akar real positif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Algoritma komputasi: (1) hitung A dan B pada (P, T) target; (2) pecahkan polinomial kubik derajat 3 secara numerik (Cardano atau Newton–Raphson); (3) saring akar real > B; (4) pilih akar terbesar untuk gas/uap dan akar terkecil untuk cair (IAPWS, 2007).</p>
+  <p>Algoritma komputasi: (1) hitung A dan B pada (P, T) target; (2) pecahkan polinomial kubik derajat 3 secara numerik (Cardano atau Newton–Raphson); (3) saring akar real &gt; B; (4) pilih akar terbesar untuk gas/uap dan akar terkecil untuk cair (IAPWS, 2007).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika suatu perhitungan SRK pada kondisi jenuh menghasilkan tiga akar real Z₁ = 0,031, Z₂ = 0,145, dan Z₃ = 0,884 (semua > B = 0,012), maka Z = 0,884 dipakai untuk volume uap jenuh, Z = 0,031 dipakai untuk volume cair jenuh, dan Z = 0,145 wajib dibuang. Latihan: Mengapa akar Z yang bernilai lebih kecil dari parameter B tidak mungkin mewakili volume fluida nyata?</p>
+  <p>Contoh: Jika suatu perhitungan SRK pada kondisi jenuh menghasilkan tiga akar real Z₁ = 0,031, Z₂ = 0,145, dan Z₃ = 0,884 (semua &gt; B = 0,012), maka Z = 0,884 dipakai untuk volume uap jenuh, Z = 0,031 dipakai untuk volume cair jenuh, dan Z = 0,145 wajib dibuang. Latihan: Mengapa akar Z yang bernilai lebih kecil dari parameter B tidak mungkin mewakili volume fluida nyata?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas skrip kode Python/MATLAB lengkap untuk pemecah akar Cardano.</p>
@@ -2993,7 +2993,7 @@
   <p>Menutup blok persamaan keadaan (Bab 13–15) sebelum melompat ke alat diferensial sifat pada Bab 16–17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan bahwa RK selalu lebih akurat dari SRK untuk semua fluida dan kondisi; pada kurva tekanan uap jenuh (T < T_c), SRK umumnya jauh mengungguli RK.</p>
+  <p>Menyimpulkan bahwa RK selalu lebih akurat dari SRK untuk semua fluida dan kondisi; pada kurva tekanan uap jenuh (T &lt; T_c), SRK umumnya jauh mengungguli RK.</p>
 
   </details>
 
@@ -3131,8 +3131,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Makna ruas kanan (∂v/∂T)_P: apakah zat memuai atau menyusut ketika dipanaskan pada tekanan tetap</li>
-    <li>Zat normal (memuai saat dipanaskan, (∂v/∂T)_P > 0): menaikkan tekanan secara isotermal menurunkan entropi</li>
-    <li>Anomali air cair di antara 0 °C dan 3,98 °C ((∂v/∂T)_P < 0): menaikkan tekanan secara isotermal justru menaikkan entropi!</li>
+    <li>Zat normal (memuai saat dipanaskan, (∂v/∂T)_P &gt; 0): menaikkan tekanan secara isotermal menurunkan entropi</li>
+    <li>Anomali air cair di antara 0 °C dan 3,98 °C ((∂v/∂T)_P &lt; 0): menaikkan tekanan secara isotermal justru menaikkan entropi!</li>
     <li>Kecilnya perubahan entropi air cair saat dikompresi karena (∂v/∂T)_P cairan jauh lebih kecil daripada gas</li>
   </ul>
 
@@ -3140,10 +3140,10 @@
   <p>Maxwell 4: (∂s/∂P)_T = −(∂v/∂T)_P = −β·v, dengan β = (1/v)(∂v/∂T)_P.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Analisis tanda: jika suatu fluida memiliki koefisien ekspansi termal β > 0, maka kompresi isotermal (dP > 0) memaksa ds < 0 (panas dilepas keluar); bila β < 0 (air 0–4 °C), maka kompresi isotermal justru memberi ds > 0 (IAPWS, 2007).</p>
+  <p>Analisis tanda: jika suatu fluida memiliki koefisien ekspansi termal β &gt; 0, maka kompresi isotermal (dP &gt; 0) memaksa ds &lt; 0 (panas dilepas keluar); bila β &lt; 0 (air 0–4 °C), maka kompresi isotermal justru memberi ds &gt; 0 (IAPWS, 2007).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada gas ideal (v = RT/P), (∂v/∂T)_P = R/P sehingga Maxwell 4 menghasilkan (∂s/∂P)_T = −R/P. Ketika gas ditekan secara isotermal dari P₁ ke P₂, integrasinya memberi Δs = −R ln(P₂/P₁) < 0 (entropi turun). Sebaliknya, pada air cair 2 °C, (∂v/∂T)_P < 0 sehingga menekan air 2 °C secara isotermal secara halus menaikkan entropinya. Latihan: Tunjukkan bahwa untuk air tepat pada densitas maksimumnya (3,98 °C), kompresi isotermal menghasilkan perubahan entropi sesaat nol.</p>
+  <p>Contoh: Pada gas ideal (v = RT/P), (∂v/∂T)_P = R/P sehingga Maxwell 4 menghasilkan (∂s/∂P)_T = −R/P. Ketika gas ditekan secara isotermal dari P₁ ke P₂, integrasinya memberi Δs = −R ln(P₂/P₁) &lt; 0 (entropi turun). Sebaliknya, pada air cair 2 °C, (∂v/∂T)_P &lt; 0 sehingga menekan air 2 °C secara isotermal secara halus menaikkan entropinya. Latihan: Tunjukkan bahwa untuk air tepat pada densitas maksimumnya (3,98 °C), kompresi isotermal menghasilkan perubahan entropi sesaat nol.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan perubahan suhu adiabatik efek piezokalorik pada karet atau elastomer.</p>
@@ -3181,7 +3181,7 @@
   <p>Skema penyusunan tabel: (1) ukur kurva P_sat(T) dan v(P, T) di laboratorium; (2) ukur kalor jenis c_p(T) pada tekanan rendah; (3) gunakan hubungan Maxwell untuk menghitung perubahan u, h, s terhadap P atau v; (4) terapkan datum nol di titik tripel (Cengel dkk., 2024).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saat refrigeran baru ramah lingkungan ditemukan di laboratorium, para ilmuwan tidak memerlukan 'entalpimeter' atau 'entropimeter'. Mereka cukup memetakan data P-v-T, tekanan jenuh, dan kapasitas panas, lalu memakai hubungan Maxwell untuk menerbitkan tabel lengkap bagi insinyur refrigerasi. Latihan: Identifikasi dua besaran yang tidak dapat diukur langsung oleh sensor fisik namun wajib tersedia pada tabel uap.</p>
+  <p>Contoh: Saat refrigeran baru ramah lingkungan ditemukan di laboratorium, para ilmuwan tidak memerlukan 'entalpimeter' atau 'entropimeter'. Mereka cukup memetakan data P-v-T, tekanan jenuh (misalnya P_sat = 0,998 MPa pada 180 °C untuk air), dan kapasitas panas c_p(T), lalu memakai hubungan Maxwell untuk menghitung perubahan u, h, dan s terhadap P atau v (seperti Δs_isotermal ≈ −0,00207 kJ/(kg·K) saat air 20 °C ditekan 10 MPa). Latihan: Identifikasi dua besaran yang tidak dapat diukur langsung oleh sensor fisik namun wajib tersedia pada tabel uap.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas koreksi departure functions secara rinci menggunakan EOS Peng–Robinson (ranah termodinamika kimia lanjut).</p>
@@ -3261,10 +3261,10 @@
   <p>Clausius–Clapeyron: d(ln P_sat)/d(1/T) = −h_fg/R; plot ln(P_sat) terhadap 1/T berupa garis lurus bila h_fg konstan (Cengel dkk., 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek validitas cepat: hitung rasio v_f/v_g dan faktor kompresibilitas Z uap jenuh; jika v_f/v_g < 0,01 dan Z > 0,95, Clausius–Clapeyron akurat dengan galat kecil.</p>
+  <p>Cek validitas cepat: hitung rasio v_f/v_g dan faktor kompresibilitas Z uap jenuh; jika v_f/v_g &lt; 0,01 dan Z &gt; 0,95, Clausius–Clapeyron akurat dengan galat kecil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada air 100 kPa, v_f/v_g = 0,001043/1,6941 = 0,0006 (< 0,1%) dan Z ≈ 0,985, sehingga Clausius–Clapeyron sangat akurat. Sebaliknya, pada 10 MPa, v_f/v_g = 0,00145/0,01803 = 0,080 (8%!) dan Z ≈ 0,74, sehingga kedua asumsi penyederhanaan sudah gagal total. Latihan: Mengapa kurva ln(P_sat) vs 1/T air masih terlihat hampir lurus di rentang 20 °C sampai 120 °C?</p>
+  <p>Contoh: Pada air 100 kPa, v_f/v_g = 0,001043/1,6941 = 0,0006 (&lt; 0,1%) dan Z ≈ 0,985, sehingga Clausius–Clapeyron sangat akurat. Sebaliknya, pada 10 MPa, v_f/v_g = 0,00145/0,01803 = 0,080 (8%!) dan Z ≈ 0,74, sehingga kedua asumsi penyederhanaan sudah gagal total. Latihan: Mengapa kurva ln(P_sat) vs 1/T air masih terlihat hampir lurus di rentang 20 °C sampai 120 °C?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas persamaan Antoine tiga parameter maupun persamaan Wagner enam parameter.</p>
@@ -3299,7 +3299,7 @@
   <p>Untuk gas ideal: β = 1/T dan κ_T = 1/P, sehingga c_p − c_v = Tv(1/T²)/(1/P) = Pv/T = R.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah cek fisis: karena T > 0, v > 0, β² ≥ 0, dan κ_T > 0 untuk stabilitas mekanis, maka c_p ≥ c_v selalu berlaku untuk setiap zat murni di alam (Moran dkk., 2018).</p>
+  <p>Langkah cek fisis: karena T &gt; 0, v &gt; 0, β² ≥ 0, dan κ_T &gt; 0 untuk stabilitas mekanis, maka c_p ≥ c_v selalu berlaku untuk setiap zat murni di alam (Moran dkk., 2018).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada air cair 4 °C (tepat pada densitas maksimum), β = 0 sehingga c_p = c_v persis! Pada air cair 20 °C (β ≈ 2,07 × 10⁻⁴ K⁻¹, κ_T ≈ 4,59 × 10⁻¹⁰ Pa⁻¹, v ≈ 0,001002 m³/kg), c_p − c_v = 293,15 × 0,001002 × (2,07 × 10⁻⁴)² / (4,59 × 10⁻¹⁰) ≈ 27,4 J/(kg·K) (~0,65% dari c_p = 4.182 J/(kg·K)). Latihan: Buktikan bahwa untuk padatan/cairan inkompresibel ideal (β = 0), kapasitas panas c_p dan c_v tepat sama.</p>
@@ -3412,12 +3412,12 @@
   <ul>
     <li>Tahap 1: pastikan fluida zat murni dan cek pasangan dua sifat independen (postulat keadaan)</li>
     <li>Tahap 2: buat sketsa diagnosa cepat T-v atau P-v lalu tentukan fase (subcooled, campuran, superheated, superkritis)</li>
-    <li>Tahap 3: pilih alat berdasarkan akurasi dan kondisi (cair < 5 MPa → aproksimasi; desain uap → tabel/IAPWS-IF97; gas nyata tanpa tabel → SRK)</li>
+    <li>Tahap 3: pilih alat berdasarkan akurasi dan kondisi (cair &lt; 5 MPa → aproksimasi; desain uap → tabel/IAPWS-IF97; gas nyata tanpa tabel → SRK)</li>
     <li>Tahap 4: jalankan cek konsistensi akhir (h = u + Pv, 0 ≤ x ≤ 1, batas interpolasi)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Hierarki akurasi: IAPWS-IF97 ≈ Tabel Uap Presisi > Bagan Mollier / EOS Kubik (SRK/RK) > van der Waals > Gas Ideal.</p>
+  <p>Hierarki akurasi: IAPWS-IF97 ≈ Tabel Uap Presisi &gt; Bagan Mollier / EOS Kubik (SRK/RK) &gt; van der Waals &gt; Gas Ideal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan 4 gerbang cek wajib sebelum melaporkan angka sifat akhir ke perhitungan neraca energi BP61/BP65 (Smith dkk., 2022).</p>
@@ -3451,14 +3451,14 @@
     <li>Geometri tangki kaku V = 0,5 m³ berisi m = 2 kg air pada T₁ = 100 °C</li>
     <li>Keadaan 1: hitung v₁ = V/m = 0,25 m³/kg, identifikasi daerah campuran, hitung kualitas x₁ dan tekanan P₁</li>
     <li>Keadaan batas jenuh (x = 1): cari suhu dan tekanan saat tetes air terakhir tepat menguap pada v = 0,25 m³/kg</li>
-    <li>Keadaan 2 (lanjut dipanaskan hingga P₂ = 1,0 MPa): verifikasi status superheated (v₂ = 0,25 > v_g = 0,19436) dan hitung T₂ dengan interpolasi</li>
+    <li>Keadaan 2 (lanjut dipanaskan hingga P₂ = 1,0 MPa): verifikasi status superheated (v₂ = 0,25 &gt; v_g = 0,19436) dan hitung T₂ dengan interpolasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kendala tangki kaku: v₁ = v₂ = V/m = konstan = 0,25 m³/kg (lintasan vertikal pada T-v dan P-v).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan solusi: (1) hitung v = 0,5/2 = 0,25 m³/kg; (2) pada T₁ = 100 °C (v_f = 0,001043, v_g = 1,672), hitung x₁ = (0,25 − 0,001043)/(1,672 − 0,001043) = 0,149; (3) pada P₂ = 1,0 MPa (v_g = 0,19436), karena v₂ = 0,25 > 0,19436, buka tabel superheated 1,0 MPa dan interpolasi suhu di antara 250 °C (v = 0,23275) dan 300 °C (v = 0,25799) (Cengel dkk., 2024).</p>
+  <p>Urutan solusi: (1) hitung v = 0,5/2 = 0,25 m³/kg; (2) pada T₁ = 100 °C (v_f = 0,001043, v_g = 1,672), hitung x₁ = (0,25 − 0,001043)/(1,672 − 0,001043) = 0,149; (3) pada P₂ = 1,0 MPa (v_g = 0,19436), karena v₂ = 0,25 &gt; 0,19436, buka tabel superheated 1,0 MPa dan interpolasi suhu di antara 250 °C (v = 0,23275) dan 300 °C (v = 0,25799) (Cengel dkk., 2024).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dari interpolasi linear di antara 250 °C dan 300 °C pada 1,0 MPa diperoleh T₂ = 250 + [(0,25 − 0,23275)/(0,25799 − 0,23275)] × 50 = 284,17 °C. Seluruh proses terlihat jelas pada diagram T-v sebagai garis vertikal menembus garis x = 1 menuju uap panas lanjut. Latihan: Hitung massa uap dan air cair mula-mula pada T₁ = 100 °C di dalam tangki tersebut.</p>
@@ -3525,7 +3525,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perbandingan efisiensi: tabel cetak statis vs pemanggilan fungsi API (CoolProp, XSteam, IAPWS-IF97)</li>
-    <li>Batas ketidakpastian formulasi IF97 yang sangat kecil di sebagian besar region (< 0,05% pada v, dan < 0,1–0,2% pada c_p di luar zona kritis)</li>
+    <li>Batas ketidakpastian formulasi IF97 yang sangat kecil di sebagian besar region (&lt; 0,05% pada v, dan &lt; 0,1–0,2% pada c_p di luar zona kritis)</li>
     <li>Risiko blind trust terhadap perangkat lunak: salah satuan (bar vs kPa vs MPa) atau keluar dari domain air murni (air payau/garam)</li>
     <li>Kewajiban audit silang minimal satu titik keadaan menggunakan tabel teks standar</li>
   </ul>
@@ -3562,7 +3562,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tiga pilar yang telah dikuasai di BP63: peta fase (T-v, P-v, P-T, T-s, h-s), tabel uap & kualitas x, serta teori gas nyata (Z, vdW, RK, SRK, Maxwell)</li>
+    <li>Tiga pilar yang telah dikuasai di BP63: peta fase (T-v, P-v, P-T, T-s, h-s), tabel uap &amp; kualitas x, serta teori gas nyata (Z, vdW, RK, SRK, Maxwell)</li>
     <li>Jembatan ke BP64 (Gas Ideal dan Proses Politropik): kapan model P_R ≪ 1 membolehkan penyederhanaan Pv = RT dan PV^n = konst</li>
     <li>Jembatan ke BP65 (Aliran Tunak): seluruh data v, u, h, s dari BP63 menjadi bahan bakar perhitungan nosel, diffuser, turbin, dan kompresor</li>
     <li>Kesiapan menuju topik lanjutan seperti fluida kriogenik khusus dan campuran gas non-ideal di luar alokasi saat ini</li>
