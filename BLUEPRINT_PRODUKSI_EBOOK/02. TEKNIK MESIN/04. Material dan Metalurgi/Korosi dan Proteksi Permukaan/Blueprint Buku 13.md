@@ -20,7 +20,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penilaian awal berbasis kehilangan massa kupon, laju korosi dinyatakan dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Di sini W adalah kehilangan massa dalam mg, ρ adalah massa jenis dalam g/cm³, A adalah luas permukaan kupon dalam cm², dan t adalah lama pengujian dalam jam. Prosedur ringkasnya ialah mencatat massa awal, memaparkan kupon selama waktu yang ditentukan, mengukur kehilangan massa, lalu menghitung CR dengan satuan yang konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kupon baja karbon memiliki W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam. Perhitungannya adalah CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun atau 15,2 mpy; jadi, laju korosi kupon tersebut adalah 0,386 mm/tahun.</p>
+  <p>Korosi dapat dikenali sebagai kerusakan material akibat reaksi kimia atau elektrokimia dengan lingkungan. Sebagai contoh, pada reaksi 5,58 g besi dengan oksigen hingga terbentuk Fe<sub>2</sub>O<sub>3</sub>, besi yang bereaksi berjumlah sekitar 0,0999 mol; sesuai stoikiometri, oksigen yang bergabung bermassa sekitar 2,40 g. Contoh ini menunjukkan bahwa korosi melibatkan reaksi antara material dan spesies di lingkungannya, bukan sekadar perubahan bentuk. <strong>Latihan:</strong> Jika 2,79 g Fe bereaksi menurut stoikiometri yang sama, berapa massa oksigen yang bergabung? <em>(Petunjuk/kunci: setengah dari 2,40 g, yaitu sekitar 1,20 g.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas pengertian dan pengukuran awal kerusakan, bukan mekanisme elektrokimia, pemilihan proteksi, pelapisan, atau proses pengelasan.</p>
   <h4>Keterkaitan</h4>
@@ -39,7 +39,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pemetaan awal dilakukan dengan mencatat lokasi komponen, material, kondisi paparan, waktu pengamatan, serta temuan visual. Bila digunakan kupon uji, kehilangan massanya dapat diolah dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>); hasil kupon merupakan data pengujian untuk kondisi paparan yang dicatat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh nyata: pada inspeksi rutin sebuah tangki baja, ditemukan karat permukaan pada bagian yang terpapar cuaca. Jawaban: temuan tersebut perlu dicatat bersama lokasi, kondisi paparan, dan tanggal pemeriksaan; karat menjadi indikasi yang perlu dinilai lebih lanjut, tetapi pengamatan visual saja tidak menetapkan laju korosi numerik.</p>
+  <p>Contoh nyata: pada inspeksi rutin sebuah tangki baja, ditemukan karat permukaan pada bagian yang terpapar cuaca. Jawaban: temuan tersebut perlu dicatat bersama lokasi, kondisi paparan, dan tanggal pemeriksaan; karat menjadi indikasi yang perlu dinilai lebih lanjut, tetapi pengamatan visual saja tidak menetapkan laju korosi numerik. <strong>Latihan:</strong> Pada inspeksi, karat terlihat pada 3 dari 12 titik pemeriksaan tangki; berapa persentase titik yang berkarat? <em>(Petunjuk/kunci: 3 ÷ 12 × 100% = 25%; catat juga lokasi dan kondisi paparan.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini mengenalkan arena dan konteks paparan korosi, bukan merinci rancangan sistem inspeksi industri, metode proteksi, atau pilihan pelapisan.</p>
   <h4>Keterkaitan</h4>
@@ -77,7 +77,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk perkiraan sederhana berdasarkan kehilangan massa, CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Perkiraan umur berdasarkan kelonggaran korosi adalah umur (tahun) = CA (mm) / CR (mm/tahun). Perkiraan ini mengandaikan laju tetap dan tidak menggantikan pemeriksaan kondisi aktual atau penilaian keselamatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila CA = 3,0 mm dan CR = 0,386 mm/tahun, umur perkiraan = 3,0 / 0,386 = 7,77 tahun. Jawaban: hasil hitung sederhana adalah sekitar 7,77 tahun, tetapi angka tersebut bukan jaminan waktu aman karena laju dapat berubah dan kerusakan setempat dapat menyebabkan kegagalan lebih cepat.</p>
+  <p>Contoh: bila CA = 3,0 mm dan CR = 0,386 mm/tahun, umur perkiraan = 3,0 / 0,386 = 7,77 tahun. Jawaban: hasil hitung sederhana adalah sekitar 7,77 tahun, tetapi angka tersebut bukan jaminan waktu aman karena laju dapat berubah dan kerusakan setempat dapat menyebabkan kegagalan lebih cepat. <strong>Latihan:</strong> Jika tebal logam yang boleh terkikis adalah 2,4 mm dan laju korosi seragam 0,3 mm/tahun, berapa umur perkiraan sederhana hingga batas tersebut? <em>(Petunjuk/kunci: 2,4 ÷ 0,3 = 8 tahun; kerusakan setempat dapat menyebabkan kegagalan lebih cepat.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas perbedaan konseptual dan perkiraan sederhana, bukan analisis rinci mekanisme kegagalan, perhitungan kekuatan struktur, atau penentuan interval inspeksi.</p>
   <h4>Keterkaitan</h4>
@@ -96,7 +96,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pertimbangan awal dimulai dengan menetapkan fungsi komponen, mendeskripsikan lingkungan dan kondisi operasinya, mengenali dampak jika terjadi kerusakan, lalu merencanakan cara penilaian dan pemeliharaan yang sesuai. Jika tersedia data kupon, CR dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan tetap mencatat batas penerapan data tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam desain awal tangki baja dengan kelonggaran korosi CA = 3,0 mm, data rujukan menunjukkan CR = 0,386 mm/tahun. Perkiraan sederhana umur berdasarkan kelonggaran itu adalah 3,0 / 0,386 = 7,77 tahun. Jawaban: hasilnya sekitar 7,77 tahun; insinyur perlu memperlakukannya sebagai perkiraan bersyarat dan mempertimbangkan kondisi layanan serta pemeriksaan, bukan sebagai umur pasti.</p>
+  <p>Pertimbangan korosi sejak desain awal dapat mencegah pasangan logam yang mempercepat serangan galvanik. Misalnya, bila luas katoda baja tahan karat yang terhubung secara listrik dengan anoda seng adalah 240 cm² dan luas seng hanya 12 cm², rasio luas katoda terhadap anoda ialah 240/12 = 20:1. Rasio yang tinggi dapat memusatkan arus korosi pada anoda kecil; memperbesar luas seng menjadi 120 cm² menurunkan rasio menjadi 2:1. Pemilihan material, geometri, isolasi listrik, dan rancangan proteksi perlu dievaluasi bersama untuk kondisi layanan aktual. <strong>Latihan:</strong> Jika luas katoda 180 cm² dan luas anoda 60 cm², berapa rasio luas katoda terhadap anoda? <em>(Petunjuk/kunci: 180/60 = 3:1.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menguraikan alasan dan langkah pertimbangan umum dalam desain, bukan menetapkan material untuk aplikasi tertentu atau merinci metode proteksi dan pelapisan.</p>
   <h4>Keterkaitan</h4>
@@ -120,7 +120,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan C<sub>total</sub> = C<sub>langsung</sub> + C<sub>tidak langsung</sub>. Catat durasi penghentian, lalu perkirakan kehilangan produksi dengan mengalikan jumlah unit yang tidak diproduksi dengan margin kontribusi per unit; tambahkan hanya biaya lain yang dapat dibuktikan dan belum tercakup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh ilustratif: perbaikan komponen menelan biaya 12 juta rupiah dan penghentian selama satu sif menyebabkan kehilangan margin produksi sebesar 30 juta rupiah. Jawaban eksplisit: biaya langsung adalah 12 juta rupiah, biaya tidak langsung adalah 30 juta rupiah, dan biaya total kejadian adalah 42 juta rupiah. Angka ini merupakan asumsi latihan, bukan data industri yang diklaim terukur.</p>
+  <p>Contoh ilustratif: perbaikan komponen menelan biaya 12 juta rupiah dan penghentian selama satu sif menyebabkan kehilangan margin produksi sebesar 30 juta rupiah. Jawaban eksplisit: biaya langsung adalah 12 juta rupiah, biaya tidak langsung adalah 30 juta rupiah, dan biaya total kejadian adalah 42 juta rupiah. Angka ini merupakan asumsi latihan, bukan data industri yang diklaim terukur. <strong>Latihan:</strong> Perbaikan menelan biaya 8 juta rupiah dan penghentian produksi menyebabkan kehilangan margin 22 juta rupiah; tentukan biaya langsung, tidak langsung, dan total. <em>(Petunjuk/kunci: langsung 8 juta rupiah, tidak langsung 22 juta rupiah, total 30 juta rupiah.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya mengelompokkan dan memperkirakan dampak ekonomi; tidak membahas detail elektrokimia korosi, proteksi atau pelapisan, maupun pengelasan pemicu sensitasi.</p>
   <h4>Keterkaitan</h4>
@@ -139,7 +139,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Persentase estimasi = (biaya korosi yang dihitung ÷ PDB pada periode yang sama) × 100%. Sebelum menafsirkan hasil, periksa batas sektor, jenis biaya yang dihitung, tahun harga, dan kemungkinan penghitungan ganda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh aritmetika ilustratif: jika PDB suatu negara diasumsikan 1.000 triliun rupiah, rentang 3%–4% setara dengan 30–40 triliun rupiah. Jawaban eksplisit: batas bawah adalah 30 triliun rupiah dan batas atas adalah 40 triliun rupiah. Ini penerapan matematis rentang kajian klasik, bukan estimasi PDB atau biaya korosi aktual suatu negara.</p>
+  <p>Contoh aritmetika ilustratif: jika PDB suatu negara diasumsikan 1.000 triliun rupiah, rentang 3%–4% setara dengan 30–40 triliun rupiah. Jawaban eksplisit: batas bawah adalah 30 triliun rupiah dan batas atas adalah 40 triliun rupiah. Ini penerapan matematis rentang kajian klasik, bukan estimasi PDB atau biaya korosi aktual suatu negara. <strong>Latihan:</strong> Jika PDB suatu negara diasumsikan 800 triliun rupiah, hitung rentang biaya korosi berdasarkan estimasi 3%–4% PDB. <em>(Petunjuk/kunci: 3% × 800 = 24 triliun rupiah dan 4% × 800 = 32 triliun rupiah.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Rentang tersebut tidak digunakan sebagai ramalan biaya nasional saat ini dan tidak menggantikan analisis berdasarkan data sektor, wilayah, serta tahun tertentu.</p>
   <h4>Keterkaitan</h4>
@@ -158,7 +158,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Perkiraan umur sederhana: t = CA ÷ CR. Laju korosi kupon: CR (mm/tahun) = (87,6 × W<sub>mg</sub>) ÷ (ρ × A<sub>cm2</sub> × t<sub>jam</sub>); konversi yang digunakan adalah 1 mpy = 0,0254 mm/tahun. Hitung CR dari data kupon, lalu bagi CA dengan CR untuk memperoleh perkiraan umur sederhana.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t<sub>jam</sub> = 720 jam (30 hari). CR = (87,6 × 500) ÷ (7,87 × 20 × 720) = 0,386 mm/tahun, setara dengan 15,2 mpy. Jika CA = 3,0 mm, umur sederhana = 3,0 ÷ 0,386 = 7,77 tahun. Jawaban eksplisit: hasil hitungnya 7,77 tahun, dengan asumsi laju tetap; angka ini bukan jaminan umur aman aktual.</p>
+  <p>Penipisan dinding yang lebih cepat dari perkiraan dapat memajukan waktu perbaikan atau penggantian dan menambah biaya siklus hidup. Sebagai ilustrasi, pengukuran pada pipa menunjukkan ketebalan turun dari 12,0 mm menjadi 9,6 mm selama 4 tahun; laju penipisan rata-rata teramati ialah (12,0 − 9,6)/4 = 0,60 mm/tahun. Dengan tebal minimum desain 8,4 mm dan asumsi laju tetap, sisa waktu hingga batas tersebut diperkirakan (9,6 − 8,4)/0,60 = 2 tahun. Jika pekerjaan terencana menelan biaya Rp120 juta, sedangkan perbaikan darurat diperkirakan Rp200 juta, selisih potensi biaya adalah Rp80 juta. Penipisan seragam perlu dianalisis dengan metode yang dirujuk pada Bab 5D; proyeksi ini bukan jaminan umur aman dan harus ditinjau melalui inspeksi serta kondisi operasi. <strong>Latihan:</strong> Pada laju teramati yang sama, berapa perkiraan waktu dari 9,6 mm hingga tebal 8,7 mm? <em>(Petunjuk/kunci: (9,6 − 8,7)/0,60 = 1,5 tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan ini menganggap laju korosi tetap dan tidak menggantikan inspeksi, penilaian ketebalan minimum, atau evaluasi teknis atas kondisi aset.</p>
   <h4>Keterkaitan</h4>
@@ -177,7 +177,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan C<sub>pencegahan</sub> dengan pengurangan risiko yang dinilai: penghematan bersih sederhana = biaya kegagalan yang diharapkan sebelum tindakan − biaya kegagalan yang diharapkan setelah tindakan − C<sub>pencegahan</sub>. Nyatakan peluang dan dampak sebagai asumsi, lalu uji hasilnya terhadap rentang skenario yang masuk akal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh ilustratif: peluang kegagalan tahunan diasumsikan turun dari 10% menjadi 3% setelah tindakan, dengan dampak biaya 100 juta rupiah per kejadian; biaya tambahan tindakan adalah 4 juta rupiah per tahun. Biaya kegagalan yang diharapkan turun dari 10 juta menjadi 3 juta rupiah per tahun. Jawaban eksplisit: penghematan bersih yang diperkirakan adalah 10 − 3 − 4 = 3 juta rupiah per tahun. Nilai peluang dan biaya adalah asumsi latihan, bukan angka universal.</p>
+  <p>Contoh ilustratif: peluang kegagalan tahunan diasumsikan turun dari 10% menjadi 3% setelah tindakan, dengan dampak biaya 100 juta rupiah per kejadian; biaya tambahan tindakan adalah 4 juta rupiah per tahun. Biaya kegagalan yang diharapkan turun dari 10 juta menjadi 3 juta rupiah per tahun. Jawaban eksplisit: penghematan bersih yang diperkirakan adalah 10 − 3 − 4 = 3 juta rupiah per tahun. Nilai peluang dan biaya adalah asumsi latihan, bukan angka universal. <strong>Latihan:</strong> Peluang kegagalan turun dari 8% menjadi 2% per tahun setelah tindakan, dengan dampak 50 juta rupiah per kejadian dan biaya tindakan 1 juta rupiah per tahun; berapa penghematan bersih yang diharapkan? <em>(Petunjuk/kunci: penghematan risiko = (8% − 2%) × 50 = 3 juta rupiah; setelah biaya tindakan, penghematan bersih = 2 juta rupiah per tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Perbandingan sederhana ini tidak menetapkan material tertentu dan tidak membahas detail proteksi atau pelapisan; hasil keputusan memerlukan data layanan dan konsekuensi aset yang relevan.</p>
   <h4>Keterkaitan</h4>
@@ -196,7 +196,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan C<sub>siklus hidup</sub> = C<sub>awal</sub> + C<sub>inspeksi</sub> + C<sub>pemeliharaan</sub> + C<sub>penggantian</sub> + C<sub>gangguan</sub> untuk perbandingan nominal sederhana. Samakan periode evaluasi dan, jika diperlukan, diskontokan arus biaya masa depan dengan metode yang dinyatakan secara konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh ilustratif selama 10 tahun: pilihan A berharga awal 80 juta rupiah, memerlukan 20 juta rupiah untuk inspeksi dan pemeliharaan, serta 30 juta rupiah untuk satu penggantian. Pilihan B berharga awal 100 juta rupiah, dengan 15 juta rupiah untuk inspeksi dan pemeliharaan serta tanpa penggantian pada asumsi latihan. Jawaban eksplisit: biaya nominal pilihan A adalah 80 + 20 + 30 = 130 juta rupiah, sedangkan pilihan B adalah 100 + 15 = 115 juta rupiah; pilihan B lebih rendah 15 juta rupiah pada asumsi tersebut. Angka ini tidak mencakup diskonto atau biaya gangguan.</p>
+  <p>Contoh ilustratif selama 10 tahun: pilihan A berharga awal 80 juta rupiah, memerlukan 20 juta rupiah untuk inspeksi dan pemeliharaan, serta 30 juta rupiah untuk satu penggantian. Pilihan B berharga awal 100 juta rupiah, dengan 15 juta rupiah untuk inspeksi dan pemeliharaan serta tanpa penggantian pada asumsi latihan. Jawaban eksplisit: biaya nominal pilihan A adalah 80 + 20 + 30 = 130 juta rupiah, sedangkan pilihan B adalah 100 + 15 = 115 juta rupiah; pilihan B lebih rendah 15 juta rupiah pada asumsi tersebut. Angka ini tidak mencakup diskonto atau biaya gangguan. <strong>Latihan:</strong> Selama periode evaluasi, pilihan C berbiaya awal 70 juta rupiah dan pemeliharaan 25 juta rupiah, sedangkan pilihan D berbiaya awal 85 juta rupiah dan pemeliharaan 8 juta rupiah; mana yang lebih rendah biaya nominalnya? <em>(Petunjuk/kunci: C = 95 juta rupiah; D = 93 juta rupiah, sehingga D lebih rendah 2 juta rupiah.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Contoh tidak menetapkan pilihan material yang sesuai untuk layanan tertentu dan tidak memasukkan diskonto, inflasi, atau risiko yang belum dikuantifikasi.</p>
   <h4>Keterkaitan</h4>
@@ -220,7 +220,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Untuk mengukur, catat massa kupon sebelum dan sesudah paparan, tentukan luas terpapar, massa jenis, dan lama paparan, lalu masukkan nilainya ke rumus. Konversi yang setara ialah 1 mpy = 0,0254 mm/tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kupon baja karbon kehilangan massa 500 mg setelah 720 jam, dengan ρ = 7,87 g/cm³ dan A = 20 cm². CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jawaban: laju korosi kupon adalah 0,386 mm/tahun.</p>
+  <p>Korosi basah berlangsung ketika permukaan logam berinteraksi secara elektrokimia dengan lingkungan berair atau elektrolit; salah satu bagian permukaan mengalami oksidasi, sementara reaksi reduksi berlangsung di bagian lain. Sebagai ilustrasi, arus anodik 1,00 A yang berlangsung selama 10,0 jam memindahkan muatan 36.000 C. Jika seluruh muatan melarutkan besi sebagai Fe<sup>2+</sup> dengan efisiensi arus 100%, hukum Faraday memberikan massa besi terlarut sebesar (36.000 × 55,845)/(2 × 96.485) = 10,42 g. Dalam sistem nyata, efisiensi arus dan reaksi samping dapat mengubah jumlah aktual. <strong>Latihan:</strong> Berapa massa besi yang larut pada kondisi ideal tersebut bila arus 0,50 A dipertahankan selama 10,0 jam? <em>(Petunjuk/kunci: muatannya setengah, sehingga massa Fe sekitar 5,21 g.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas definisi, pengamatan, dan pengukuran kehilangan massa secara umum; tidak membahas detail elektrokimia, proteksi, pelapisan, atau pengelasan.</p>
   <h4>Keterkaitan</h4>
@@ -239,7 +239,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Penilaian awal dilakukan dengan memetakan lokasi dan arah kerusakan, mencatat kondisi aliran serta keberadaan partikel, lalu membandingkan ketebalan pada titik terdampak dengan titik acuan. Tidak ada satu rumus universal dalam subbab ini untuk menghitung erosi dari kecepatan saja.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada inspeksi pipa yang mengalirkan cairan berpartikel, penipisan paling nyata ditemukan di sisi luar belokan dan alurnya searah aliran. Jawaban: pola tersebut konsisten dengan dugaan erosi akibat tumbukan partikel, tetapi perlu dikonfirmasi melalui pemeriksaan kondisi operasi dan permukaan.</p>
+  <p>Contoh: pada inspeksi pipa yang mengalirkan cairan berpartikel, penipisan paling nyata ditemukan di sisi luar belokan dan alurnya searah aliran. Jawaban: pola tersebut konsisten dengan dugaan erosi akibat tumbukan partikel, tetapi perlu dikonfirmasi melalui pemeriksaan kondisi operasi dan permukaan. Contoh numerik: kecepatan fluida meningkat dari 2,0 m/s menjadi 5,0 m/s pada belokan yang membawa partikel padat; kondisi ini dapat meningkatkan potensi tumbukan partikel, tetapi tidak dengan sendirinya menentukan laju penipisan. <strong>Latihan:</strong> Pada sisi mana belokan pipa yang membawa partikel sebaiknya diprioritaskan untuk pemeriksaan jika penipisan diduga akibat erosi? <em>(Petunjuk/kunci: sisi yang menunjukkan penipisan paling nyata, dengan mempertimbangkan arah aliran dan lokasi tumbukan partikel.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini mencakup pengenalan erosi mekanis dan pemeriksaan indikatif; tidak menguraikan perhitungan desain aliran atau tindakan proteksi dan pelapisan.</p>
   <h4>Keterkaitan</h4>
@@ -258,7 +258,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pengamatan umum mencakup pencatatan temperatur dan waktu paparan, inspeksi kerak, serta pengukuran perubahan massa bila metode pengujian memungkinkan. Penimbangan sebelum dan sesudah paparan harus mencatat apakah kerak yang terlepas ikut dikumpulkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: komponen baja yang bekerja pada gas panas menunjukkan kerak gelap setelah paparan, tanpa bukti lingkungan berair selama operasi. Jawaban: kerak tersebut dapat mengindikasikan oksidasi kering suhu tinggi; pemeriksaan komposisi kerak dan riwayat temperatur diperlukan untuk menguatkan penilaian.</p>
+  <p>Contoh: komponen baja yang bekerja pada gas panas menunjukkan kerak gelap setelah paparan, tanpa bukti lingkungan berair selama operasi. Jawaban: kerak tersebut dapat mengindikasikan oksidasi kering suhu tinggi; pemeriksaan komposisi kerak dan riwayat temperatur diperlukan untuk menguatkan penilaian. Contoh numerik: komponen baja terpapar gas panas pada 800 °C selama 100 jam tanpa kontak dengan cairan; kondisi tersebut konsisten dengan kemungkinan oksidasi kering, tetapi identifikasi kerak tetap perlu dikonfirmasi. <strong>Latihan:</strong> Sebutkan dua data yang membantu menguatkan diagnosis oksidasi kering suhu tinggi. <em>(Petunjuk/kunci: komposisi kerak oksida dan riwayat temperatur paparan.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas pengertian oksidasi suhu tinggi dan scale secara umum; tidak membahas rancangan paduan, detail perlindungan permukaan, atau prosedur pengelasan.</p>
   <h4>Keterkaitan</h4>
@@ -277,7 +277,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan peta ketebalan, kondisi permukaan, riwayat aliran, dan sifat lingkungan pada titik terdampak dengan area pembanding. Pisahkan bukti kerusakan mekanis dari bukti paparan korosif sebelum menyimpulkan adanya kontribusi gabungan; laju kupon korosi tidak dengan sendirinya mengukur seluruh kontribusi erosi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada belokan pipa berair yang membawa partikel, ditemukan penipisan terarah dan produk korosi yang tidak merata. Jawaban: erosi–korosi patut dipertimbangkan karena partikel dan aliran dapat mengikis permukaan, sementara lingkungan berair dapat berkontribusi pada korosi; inspeksi dan data operasi dibutuhkan untuk memastikan diagnosis.</p>
+  <p>Contoh: pada belokan pipa berair yang membawa partikel, ditemukan penipisan terarah dan produk korosi yang tidak merata. Jawaban: erosi–korosi patut dipertimbangkan karena partikel dan aliran dapat mengikis permukaan, sementara lingkungan berair dapat berkontribusi pada korosi; inspeksi dan data operasi dibutuhkan untuk memastikan diagnosis. Contoh numerik: pada pipa berair yang membawa partikel, kecepatan aliran terukur 4,0 m/s dan suhu air 60 °C; kedua data ini membantu menggambarkan kondisi operasi, tetapi belum cukup untuk menentukan laju erosi–korosi. <strong>Latihan:</strong> Mengapa produk korosi yang tidak merata pada pipa tersebut belum cukup untuk memastikan adanya erosi–korosi? <em>(Petunjuk/kunci: perlu menghubungkan bukti kerusakan dengan kondisi aliran, keberadaan partikel, lingkungan korosif, dan hasil inspeksi.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas interaksi mekanisme dan cara pemeriksaan indikatif, bukan detail elektrokimia atau pemilihan metode proteksi.</p>
   <h4>Keterkaitan</h4>
@@ -306,7 +306,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan tabel sebagai penyaring awal, lalu catat lokasi dan pola kerusakan, kondisi lingkungan, temperatur, serta kondisi aliran. Untuk kupon korosi, gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>); jangan menafsirkan angka itu sebagai ukuran langsung laju erosi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh lanjutan: bila kelonggaran korosi CA = 3,0 mm dan CR = 0,386 mm/tahun, perkiraan umur berdasarkan pembagian sederhana ialah 3,0 / 0,386 = 7,77 tahun. Jawaban: perkiraan aritmetisnya 7,77 tahun, dengan asumsi laju tetap dan tanpa faktor lain; nilai ini bukan jaminan umur layanan aktual.</p>
+  <p>Ketiga mekanisme korosi yang umum dibedakan melalui pola serangan dan ukuran kerusakannya: korosi seragam menyebar relatif merata, korosi galvanik terlokalisasi pada logam yang lebih anodik dalam pasangan listrik, sedangkan korosi sumuran membentuk rongga kecil yang dalam. Contohnya, bila kedalaman sumur maksimum pada pelat 1,20 mm dan kehilangan ketebalan rata-rata 0,15 mm, faktor pitting yang didefinisikan sebagai kedalaman maksimum dibagi kehilangan rata-rata ialah 1,20/0,15 = 8. Nilai tersebut menunjukkan serangan setempat jauh lebih dalam daripada penipisan rata-rata; laju korosi seragam dibahas dengan rujukan silang ke Bab 5D. <strong>Latihan:</strong> Jika kedalaman sumur maksimum 0,90 mm dan kehilangan ketebalan rata-rata 0,15 mm, berapa faktor pitting? <em>(Petunjuk/kunci: 0,90/0,15 = 6.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Tabel ini menyediakan pembeda kualitatif untuk pengenalan awal, bukan diagnosis final, kriteria penerimaan, atau rekomendasi proteksi.</p>
   <h4>Keterkaitan</h4>
@@ -330,7 +330,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penilaian kuantitatif dengan kupon, hitung laju korosi rata-rata menggunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm²</sub> × t<sub>jam</sub>). Siapkan kupon dengan bahan dan kondisi permukaan yang diketahui, paparkan pada lokasi yang mewakili, catat lama paparan, lalu ukur kehilangan massa dengan prosedur pembersihan dan penimbangan yang konsisten. Catat pula kondisi lokasi, termasuk kelembapan, endapan, dan lama permukaan basah; satu kupon tidak mewakili seluruh variasi mikroklimat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kasus ilustratif: kupon baja karbon kehilangan massa 500 mg setelah 720 jam; ρ = 7,87 g/cm³ dan A = 20 cm². CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, atau sekitar 15,2 mpy. Jawaban: laju korosi rata-rata kupon selama periode uji adalah 0,386 mm/tahun; hasil ini menggambarkan kondisi lokasi dan periode uji, bukan angka universal untuk semua atmosfer pesisir atau industri.</p>
+  <p>Contoh: Pada survei atmosferik, deposisi klorida pada baja di lokasi pedesaan terukur 3 mg/(m²·hari), sedangkan di lokasi pesisir terukur 84 mg/(m²·hari). Perbandingan deposisi pesisir terhadap pedesaan adalah 84 ÷ 3 = 28. Artinya, pasokan klorida di lokasi pesisir pada saat pengukuran tersebut 28 kali lebih tinggi; kondisi ini dapat mempercepat korosi ketika permukaan cukup lama basah. Nilai itu tidak mewakili semua lokasi: atmosfer perkotaan dapat dipengaruhi polutan lalu lintas, sedangkan atmosfer industri dapat mengandung kontaminan proses. <strong>Latihan:</strong> Jika deposisi klorida di lokasi industri 24 mg/(m²·hari) dan di lokasi pedesaan 4 mg/(m²·hari), berapa rasio keduanya? <em>(Petunjuk/kunci: 24 ÷ 4 = 6; deposisi di lokasi industri enam kali lebih tinggi.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas pengaruh lingkungan atmosfer dan cara membandingkan paparan secara umum. Pembahasan tidak mencakup perincian mekanisme elektrokimia, rancangan proteksi atau pelapisan, maupun penetapan batas penerimaan untuk komponen tertentu.</p>
   <h4>Keterkaitan</h4>
@@ -349,7 +349,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus kupon adalah CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm²</sub> × t<sub>jam</sub>), dengan 1 mpy = 0,0254 mm/tahun. Ambil sampel air pada kondisi operasi yang dicatat, ukur parameter relevan sesuai tujuan evaluasi, dan paparkan kupon dengan bahan serta geometri yang diketahui. Catat suhu, aliran, durasi, lokasi, dan perubahan proses; gunakan prosedur pembersihan kupon yang konsisten sebelum penimbangan akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kasus ilustratif air proses: kupon baja karbon memiliki W = 120 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam. CR = (87,6 × 120) / (7,87 × 20 × 720) = 0,093 mm/tahun (sekitar 3,66 mpy). Jawaban: laju korosi rata-rata kupon pada kondisi uji tersebut sekitar 0,093 mm/tahun; nilai ini tidak dapat langsung dianggap sebagai laju untuk semua air proses karena komposisi dan operasi dapat berbeda.</p>
+  <p>Kasus ilustratif air proses: kupon baja karbon memiliki W = 120 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam. CR = (87,6 × 120) / (7,87 × 20 × 720) = 0,093 mm/tahun (sekitar 3,66 mpy). Jawaban: laju korosi rata-rata kupon pada kondisi uji tersebut sekitar 0,093 mm/tahun; nilai ini tidak dapat langsung dianggap sebagai laju untuk semua air proses karena komposisi dan operasi dapat berbeda. <strong>Latihan:</strong> Jika kehilangan massa kupon dalam uji air proses meningkat, apakah hal itu selalu membuktikan bahwa semua air proses memiliki laju korosi lebih tinggi? <em>(Petunjuk/kunci: tidak; hasil berlaku untuk kondisi uji, sedangkan komposisi air dan kondisi operasi dapat berbeda.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membandingkan kategori air dan menjelaskan pengukuran kupon secara umum. Subbab ini tidak menetapkan spesifikasi kimia untuk air tertentu atau memberikan rancangan perlakuan, proteksi, maupun pelapisan.</p>
   <h4>Keterkaitan</h4>
@@ -368,7 +368,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Petakan jalur dan pilih titik sampel yang mencakup perubahan jenis tanah, drainase, kedalaman, dan kondisi permukaan. Catat posisi, kedalaman, waktu, kelembapan, serta metode pengukuran kadar garam. Bila kupon digunakan, tentukan W, ρ, A, dan t dengan satuan konsisten, kemudian hitung CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm²</sub> × t<sub>jam</sub>). Tafsirkan hasil kupon bersama data tanah dan kondisi paparan, bukan sebagai ukuran tunggal untuk keseluruhan jaringan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kasus ilustratif: pada dua titik jalur, sampel tanah menunjukkan kadar air 8% dan 22% menurut metode yang sama; kadar garam terukur masing-masing 0,2% dan 1,1% dengan dasar pelaporan yang sama. Jawaban: titik kedua lebih lembap dan memiliki kadar garam terukur lebih tinggi, sehingga layak diprioritaskan untuk pemeriksaan tambahan; angka tersebut sendiri tidak cukup untuk menetapkan laju korosi atau umur pipa.</p>
+  <p>Kasus ilustratif: pada dua titik jalur, sampel tanah menunjukkan kadar air 8% dan 22% menurut metode yang sama; kadar garam terukur masing-masing 0,2% dan 1,1% dengan dasar pelaporan yang sama. Jawaban: titik kedua lebih lembap dan memiliki kadar garam terukur lebih tinggi, sehingga layak diprioritaskan untuk pemeriksaan tambahan; angka tersebut sendiri tidak cukup untuk menetapkan laju korosi atau umur pipa. <strong>Latihan:</strong> Berdasarkan data kasus, titik tanah mana yang layak diprioritaskan untuk pemeriksaan tambahan, dan apakah data tersebut cukup untuk menetapkan umur pipa? <em>(Petunjuk/kunci: titik dengan kadar air 22% dan kadar garam 1,1%; tidak, data tersebut saja tidak cukup untuk menetapkan umur pipa.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berfokus pada variasi kelembapan dan kadar garam serta pendekatan pencatatan kondisi tanah. Penilaian struktural jaringan, metode proteksi, dan desain atau pemilihan sistem pelapisan berada di luar cakupan.</p>
   <h4>Keterkaitan</h4>
@@ -387,7 +387,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Buat daftar seluruh bahan kimia yang bersentuhan dengan komponen, termasuk rentang konsentrasi, suhu, durasi, serta kemungkinan campuran dan perubahan proses. Ambil sampel dengan prosedur keselamatan dan metode analisis yang sesuai. Jika kupon digunakan untuk pengukuran, hitung CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm²</sub> × t<sub>jam</sub>), lalu laporkan kondisi paparan bersama hasilnya agar perbandingan tidak terlepas dari konteks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kasus ilustratif: suatu kupon terpapar larutan proses pada pH 3,0 dan suhu 40 °C selama 720 jam. Data pH dan suhu saja belum cukup untuk menghitung laju korosi atau menetapkan kesesuaian logam karena jenis zat, konsentrasi, dan kehilangan massa belum diberikan. Jawaban: lengkapi identitas serta konsentrasi bahan kimia dan ukur kehilangan massa kupon; tanpa data itu, kesimpulan laju korosi numerik tidak dapat dibuat.</p>
+  <p>Kasus ilustratif: suatu kupon terpapar larutan proses pada pH 3,0 dan suhu 40 °C selama 720 jam. Data pH dan suhu saja belum cukup untuk menghitung laju korosi atau menetapkan kesesuaian logam karena jenis zat, konsentrasi, dan kehilangan massa belum diberikan. Jawaban: lengkapi identitas serta konsentrasi bahan kimia dan ukur kehilangan massa kupon; tanpa data itu, kesimpulan laju korosi numerik tidak dapat dibuat. <strong>Latihan:</strong> Selain pH dan suhu, data apa yang perlu dilengkapi sebelum kesesuaian logam terhadap larutan proses dapat dinilai? <em>(Petunjuk/kunci: identitas dan konsentrasi bahan kimia serta data kehilangan massa kupon.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas pengenalan kategori lingkungan kimia dan pencatatan kondisi proses. Pembahasan tidak memberikan prosedur penanganan bahan kimia berbahaya, rekomendasi material untuk zat tertentu, atau rincian mekanisme elektrokimia.</p>
   <h4>Keterkaitan</h4>
@@ -406,7 +406,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm²</sub> × t<sub>jam</sub>). Untuk penyaringan awal, susun catatan jenis lingkungan, suhu, waktu basah atau kontak, komposisi yang diketahui, kondisi aliran, hasil pengukuran, dan ketidakpastian. Bila asumsi laju konstan dinilai layak untuk estimasi sederhana, umur berdasarkan kelonggaran korosi dapat dihitung sebagai umur (tahun) = CA (mm) / CR (mm/tahun). Estimasi ini bukan jaminan umur layanan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kasus kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jika CA = 3,0 mm dan laju dianggap konstan, umur sederhana = 3,0 / 0,386 = 7,77 tahun. Jawaban: hasil hitungnya 0,386 mm/tahun dan estimasi sederhana 7,77 tahun; nilai umur tersebut tidak memperhitungkan perubahan lingkungan atau ketidakpastian laju sepanjang masa layanan.</p>
+  <p>Contoh: Dua lokasi calon pemasangan baja memiliki deposisi klorida terukur masing-masing 18 mg/(m²·hari) dan 54 mg/(m²·hari). Rasio nilai lokasi kedua terhadap lokasi pertama adalah 54 ÷ 18 = 3. Dengan data penyaringan ini, lokasi kedua menunjukkan paparan klorida tiga kali lebih tinggi sehingga patut dianggap lebih agresif terhadap baja, terutama bila waktu kebasahan juga panjang. Angka deposisi saja belum menentukan pemilihan logam; pertimbangkan pula suhu, polutan lain, pelapisan, dan kebutuhan inspeksi. <strong>Latihan:</strong> Jika deposisi klorida suatu lokasi 40 mg/(m²·hari), berapa kali nilai itu dibandingkan lokasi pembanding sebesar 10 mg/(m²·hari)? <em>(Petunjuk/kunci: 40 ÷ 10 = 4 kali.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Indikator cepat hanya membantu menyaring informasi lingkungan dan menandai kebutuhan data tambahan. Indikator ini tidak menggantikan kajian desain, evaluasi material untuk kondisi spesifik, atau verifikasi oleh pihak yang berwenang.</p>
   <h4>Keterkaitan</h4>
@@ -430,7 +430,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa permukaan pada area yang cukup luas, catat perubahan dan lokasi pengukuran, lalu bandingkan hasil pengukuran tebal dari waktu ke waktu. Gunakan nilai kehilangan tebal rata-rata untuk mengestimasi CR hanya jika data menunjukkan penipisan yang cukup merata; pemeriksaan setempat tetap diperlukan untuk mencari bagian yang lebih tipis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat memiliki tebal 10,0 mm pada awal pengamatan dan 9,8 mm setahun kemudian, dengan penipisan yang tampak merata. Kehilangan tebalnya 0,2 mm, sehingga laju rata-ratanya 0,2 mm/tahun.</p>
+  <p>Contoh: pelat memiliki tebal 10,0 mm pada awal pengamatan dan 9,8 mm setahun kemudian, dengan penipisan yang tampak merata. Kehilangan tebalnya 0,2 mm, sehingga laju rata-ratanya 0,2 mm/tahun. <strong>Latihan:</strong> Jika tebal pelat turun dari 12,0 mm menjadi 11,7 mm dalam 3 tahun secara merata, berapakah laju penipisan rata-ratanya? <em>(Petunjuk/kunci: (12,0 − 11,7)/3 = 0,1 mm/tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak membahas mekanisme elektrokimia maupun metode perlindungan dan pelapisan. Tampilan yang tampak merata juga tidak membuktikan bahwa seluruh permukaan memiliki tebal yang sama.</p>
   <h4>Keterkaitan</h4>
@@ -449,7 +449,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mengubah mpy menjadi mm/tahun, kalikan nilai mpy dengan 0,0254. Untuk mengubah mm/tahun menjadi mpy, bagi nilai mm/tahun dengan 0,0254 atau kalikan dengan 39,37. Pastikan angka yang dibandingkan menggunakan satuan yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laju 15,2 mpy dikonversi menjadi 15,2 × 0,0254 = 0,38608 mm/tahun, atau sekitar 0,386 mm/tahun. Sebaliknya, 0,386 mm/tahun ÷ 0,0254 ≈ 15,2 mpy.</p>
+  <p>Contoh: Laju korosi seragam sebesar 0,508 mm/tahun setara dengan 0,508 ÷ 0,0254 = 20 mpy, karena 1 mil = 0,0254 mm. Sebaliknya, 20 mpy × 0,0254 = 0,508 mm/tahun. Kedua satuan menyatakan laju penipisan yang sama; untuk metode penentuan laju korosi seragam, lihat Bab 5D. <strong>Latihan:</strong> Konversikan 12 mpy ke mm/tahun. <em>(Petunjuk/kunci: 12 × 0,0254 = 0,3048 mm/tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Konversi ini hanya menyetarakan satuan laju kehilangan tebal dan tidak menilai apakah laju tersebut dapat diterima untuk suatu peralatan.</p>
   <h4>Keterkaitan</h4>
@@ -468,7 +468,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan umur estimasi = CA ÷ CR. Samakan satuan tebal CA dengan satuan laju, periksa apakah laju yang digunakan mewakili kondisi layanan, lalu hitung hasilnya. Estimasi ini tidak memasukkan batas tebal minimum atau perubahan kondisi operasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika CA = 3,0 mm dan CR = 0,386 mm/tahun, umur estimasi = 3,0 ÷ 0,386 = 7,77 tahun. Jawaban eksplisit: umur pakai sederhana yang dihitung adalah sekitar 7,77 tahun, dengan asumsi laju tetap dan seluruh CA tersedia untuk kehilangan tebal.</p>
+  <p>Contoh: Sebuah pelat memiliki kelonggaran korosi yang masih tersedia sebesar 2,4 mm. Jika laju penipisan seragam diasumsikan tetap 0,12 mm/tahun, estimasi umur sederhana berdasarkan kelonggaran tersebut adalah 2,4 ÷ 0,12 = 20 tahun. Perkiraan ini hanya berlaku sebagai penyaringan awal: penilaian teknik perlu memperhitungkan ketidakpastian laju, kondisi operasi, batas tebal minimum, dan inspeksi berkala. <strong>Latihan:</strong> Berapa umur sederhana untuk kelonggaran 1,5 mm pada laju tetap 0,10 mm/tahun? <em>(Petunjuk/kunci: 1,5 ÷ 0,10 = 15 tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Hasil pembagian ini bukan persetujuan untuk terus mengoperasikan peralatan sampai akhir periode. Keputusan nyata perlu mempertimbangkan tebal aktual, tebal minimum yang diizinkan, ketidakpastian pengukuran, dan persyaratan pemeriksaan yang berlaku.</p>
   <h4>Keterkaitan</h4>
@@ -487,7 +487,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus laju korosi kupon terverifikasi: CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Masukkan nilai dengan satuan yang ditetapkan, hitung CR, lalu konversikan ke mpy jika diperlukan dengan membagi nilai mm/tahun dengan 0,0254.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jawaban eksplisit: kehilangan tebal tahunan yang diperkirakan adalah 0,386 mm/tahun, berdasarkan data kupon tersebut.</p>
+  <p>Contoh: Pelat baja dengan luas terpapar 2.500 cm² mengalami penurunan tebal rata-rata 0,008 cm selama empat bulan. Volume logam yang hilang adalah 2.500 × 0,008 = 20 cm³. Dengan massa jenis baja 7,87 g/cm³, kehilangan massanya 20 × 7,87 = 157,4 g. Penurunan tebal tahunan yang diekstrapolasi dari pengukuran tersebut adalah 0,008 × 12 ÷ 4 = 0,024 cm/tahun, atau 0,24 mm/tahun. Ekstrapolasi ini mengasumsikan laju tetap; metode laju korosi seragam dirujuk ke Bab 5D. <strong>Latihan:</strong> Pada luas 1.500 cm², berapa volume logam yang hilang jika penurunan tebal rata-rata 0,006 cm? <em>(Petunjuk/kunci: 1.500 × 0,006 = 9 cm³.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Contoh ini tidak memperhitungkan variasi laju selama waktu paparan, ketidakseragaman kondisi permukaan, maupun ketidakpastian penimbangan dan pengukuran luas. Nilai dari kupon tidak dengan sendirinya menetapkan batas aman operasi.</p>
   <h4>Keterkaitan</h4>
@@ -506,7 +506,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan tebal aktual yang telah diverifikasi dengan tebal minimum yang berlaku, tinjau tren pengukuran dan CR, lalu nilai sisa kelonggaran serta masa layanan yang diperlukan. Jika hasil menunjukkan tebal kurang dari batas, atau data tidak cukup untuk membuktikan kecukupan, hentikan asumsi bahwa komponen dapat ditoleransi dan lakukan evaluasi serta tindakan yang disetujui pihak berwenang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat memiliki tebal aktual 8,0 mm, sedangkan evaluasi teknis yang berlaku menetapkan tebal minimum 7,0 mm. Jawaban eksplisit: selisih tebal sebesar 1,0 mm saja belum cukup untuk menyatakan komponen layak; laju korosi, masa layanan yang dibutuhkan, dan persyaratan pemeriksaan harus ditinjau. Jika pengukuran terverifikasi menunjukkan tebal 6,8 mm, yaitu di bawah batas minimum tersebut, komponen tidak memenuhi batas dan harus ditangani melalui penggantian atau tindakan lain yang disetujui secara teknis.</p>
+  <p>Contoh: pelat memiliki tebal aktual 8,0 mm, sedangkan evaluasi teknis yang berlaku menetapkan tebal minimum 7,0 mm. Jawaban eksplisit: selisih tebal sebesar 1,0 mm saja belum cukup untuk menyatakan komponen layak; laju korosi, masa layanan yang dibutuhkan, dan persyaratan pemeriksaan harus ditinjau. Jika pengukuran terverifikasi menunjukkan tebal 6,8 mm, yaitu di bawah batas minimum tersebut, komponen tidak memenuhi batas dan harus ditangani melalui penggantian atau tindakan lain yang disetujui secara teknis. <strong>Latihan:</strong> Komponen memiliki tebal terukur 7,4 mm dan tebal minimum yang ditetapkan 7,0 mm; apakah selisih ini saja cukup untuk menyatakan komponen layak? <em>(Petunjuk/kunci: Tidak; selisih 0,4 mm harus dinilai bersama laju korosi, masa layanan, dan persyaratan pemeriksaan.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak menetapkan tebal minimum, jadwal pemeriksaan, atau keputusan kelayakan untuk peralatan tertentu. Penilaian tersebut harus mengikuti standar dan persyaratan desain yang relevan serta dilakukan oleh personel yang berwenang.</p>
   <h4>Keterkaitan</h4>
@@ -530,7 +530,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menilai kehilangan massa kupon dalam pengujian korosi umum, laju korosi dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan W sebagai kehilangan massa dalam mg, ρ sebagai massa jenis dalam g/cm³, A sebagai luas permukaan dalam cm², dan t sebagai waktu dalam jam. Hubungan konversinya adalah 1 mpy = 0,0254 mm/tahun. Rumus kupon ini tidak dengan sendirinya memprediksi laju korosi galvanik suatu sambungan; pengujian harus mewakili pasangan logam dan lingkungan yang dikaji.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kupon baja karbon yang diuji selama 720 jam (30 hari) memiliki W = 500 mg, ρ = 7,87 g/cm³, dan A = 20 cm². Perhitungannya adalah CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, atau sekitar 15,2 mpy. Jawaban: laju korosi kupon berdasarkan data tersebut adalah 0,386 mm/tahun; angka ini bukan laju korosi galvanik yang dapat diterapkan langsung pada pasangan logam lain.</p>
+  <p>Pada pasangan baja karbon–tembaga yang terendam dalam air laut, luas permukaan baja yang terbuka adalah 2 cm<sup>2</sup> dan luas tembaga 40 cm<sup>2</sup>. Jika arus galvanik total yang terukur 12 µA, rapat arus anodik rata-rata pada baja ialah 12/2 = 6 µA/cm<sup>2</sup>, sedangkan rapat arus katodik pada tembaga ialah 12/40 = 0,3 µA/cm<sup>2</sup>. Rasio luas katoda terhadap anoda adalah 40/2 = 20, sehingga luas katoda yang besar memasok arus ke anoda baja yang kecil dan dapat memperparah serangan setempat. <strong>Latihan:</strong> Jika luas baja 3 cm<sup>2</sup> dan luas tembaga 30 cm<sup>2</sup>, berapakah rasio luas katoda terhadap anoda? <em>(Petunjuk/kunci: 30/3 = 10.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membatasi pembahasan pada gambaran makro dan pengenalan kondisi pemicu. Penurunan elektrokimia terperinci, pemilihan sistem proteksi, dan rincian pelapisan dibahas di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4>
@@ -549,7 +549,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak diperlukan rumus untuk klasifikasi awal. Prosedurnya adalah mengidentifikasi kedua logam, menentukan apakah ada hubungan listrik dan elektrolit, lalu memeriksa data kompatibilitas atau urutan galvanik yang sesuai dengan lingkungan layanan. Gunakan hasil tersebut sebagai penyaring risiko, bukan sebagai nilai kuantitatif laju korosi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila baja karbon dan tembaga dihubungkan dalam lingkungan lembap yang mengandung garam, pasangan tersebut perlu ditinjau karena tembaga umumnya lebih mulia daripada baja karbon. Jawaban: baja karbon adalah anggota pasangan yang patut dicurigai mengalami percepatan kerusakan; besar lajunya tidak dapat ditentukan hanya dari urutan kemuliaan.</p>
+  <p>Contoh: bila baja karbon dan tembaga dihubungkan dalam lingkungan lembap yang mengandung garam, pasangan tersebut perlu ditinjau karena tembaga umumnya lebih mulia daripada baja karbon. Jawaban: baja karbon adalah anggota pasangan yang patut dicurigai mengalami percepatan kerusakan; besar lajunya tidak dapat ditentukan hanya dari urutan kemuliaan. Contoh numerik hipotetis: jika potensial dua logam diukur terhadap acuan yang sama, yaitu −0,60 V dan +0,20 V, selisih potensialnya 0,80 V; nilai ini tidak dengan sendirinya menentukan laju korosi. <strong>Latihan:</strong> Dalam pasangan baja karbon–tembaga yang terhubung dan lembap, logam mana yang umumnya lebih aktif? <em>(Petunjuk/kunci: Baja karbon; besar laju kerusakannya tetap memerlukan data kondisi sistem.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas konsep relatif logam lebih mulia dan lebih aktif. Penurunan elektrokimia terperinci, termasuk materi khusus Buku 14, tidak dibahas.</p>
   <h4>Keterkaitan</h4>
@@ -568,7 +568,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk pemeriksaan awal, ukur atau perkirakan luas permukaan relevan yang terpapar, lalu bandingkan A<sub>katoda</sub> dengan A<sub>anoda</sub>. Tandai konfigurasi katoda besar–anoda kecil sebagai risiko tinggi untuk ditinjau lebih lanjut. Hindari mengubah rasio luas menjadi angka laju korosi tanpa data pengujian yang sesuai dengan bahan dan lingkungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh hipotetis: permukaan logam katodik yang terpapar seluas 100 cm² terhubung dengan baut aktif yang memiliki luas terpapar 2 cm². A<sub>katoda</sub>/A<sub>anoda</sub> = 100/2 = 50. Jawaban: rasio 50:1 merupakan konfigurasi katoda besar–anoda kecil yang patut diwaspadai; angka tersebut menunjukkan perbandingan luas, bukan faktor pengali laju korosi.</p>
+  <p>Contoh hipotetis: permukaan logam katodik yang terpapar seluas 100 cm² terhubung dengan baut aktif yang memiliki luas terpapar 2 cm². A<sub>katoda</sub>/A<sub>anoda</sub> = 100/2 = 50. Jawaban: rasio 50:1 merupakan konfigurasi katoda besar–anoda kecil yang patut diwaspadai; angka tersebut menunjukkan perbandingan luas, bukan faktor pengali laju korosi. <strong>Latihan:</strong> Jika luas katoda 60 cm<sup>2</sup> dan luas anoda 3 cm<sup>2</sup>, berapakah rasio luas katoda terhadap anoda? <em>(Petunjuk/kunci: 60/3 = 20:1; rasio ini bukan faktor pengali laju korosi.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas pengaruh kualitatif rasio luas pada risiko kerusakan baut dan paku keling. Perhitungan laju korosi galvanik dan rincian perlindungan permukaan tidak termasuk cakupan.</p>
   <h4>Keterkaitan</h4>
@@ -587,7 +587,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan daftar pemeriksaan: identifikasi logam yang bersentuhan, catat apakah sambungan terhubung secara listrik, tentukan apakah keduanya terpapar elektrolit, dan amati apakah luas permukaan logam lebih mulia jauh lebih besar. Dokumentasikan lokasi, kondisi basah-kering, dan tanda kerusakan tanpa menyimpulkan laju korosi hanya dari tampilan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebuah sambungan pipa tembaga–baja berada di area lembap dan kedua bagian bersentuhan langsung. Jawaban: sambungan tersebut layak ditandai untuk pemeriksaan kompatibilitas karena tembaga umumnya lebih mulia daripada baja dan kelembapan dapat menyediakan elektrolit; data ini belum cukup untuk menyatakan laju kerusakan numerik.</p>
+  <p>Contoh: sebuah sambungan pipa tembaga–baja berada di area lembap dan kedua bagian bersentuhan langsung. Jawaban: sambungan tersebut layak ditandai untuk pemeriksaan kompatibilitas karena tembaga umumnya lebih mulia daripada baja dan kelembapan dapat menyediakan elektrolit; data ini belum cukup untuk menyatakan laju kerusakan numerik. Contoh numerik hipotetis: jika area pemeriksaan mencakup 12 sambungan tembaga–baja yang lembap, seluruh 12 sambungan dapat dicatat untuk peninjauan kompatibilitas; jumlah sambungan tidak menentukan laju korosi. <strong>Latihan:</strong> Apa dua kondisi yang membuat sambungan tembaga–baja pada contoh perlu diperiksa? <em>(Petunjuk/kunci: Kontak langsung antara logam tak sejenis dan adanya kelembapan yang dapat menjadi elektrolit.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Contoh lapangan digunakan untuk mengenali dan menyaring risiko, bukan sebagai petunjuk perbaikan atau rancangan detail sistem proteksi dan pelapisan.</p>
   <h4>Keterkaitan</h4>
@@ -606,7 +606,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ikuti urutan pemeriksaan: (1) inventarisasi logam yang bersentuhan; (2) identifikasi pasangan yang berbeda; (3) nilai keberadaan hubungan listrik dan elektrolit; (4) periksa rasio luas permukaan; (5) pertimbangkan pemilihan bahan yang kompatibel atau pencegahan kontak langsung bila sesuai fungsi; dan (6) dokumentasikan titik yang masih memerlukan evaluasi. Langkah ini merupakan penyaringan desain, bukan pengganti kajian teknik rinci.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: rancangan awal memakai baut baja pada pelat tembaga yang akan berada di area lembap. Jawaban: catat pasangan baja–tembaga dan paparan lembap sebagai risiko; tinjau apakah pilihan bahan sambungan dapat dibuat kompatibel atau kontak langsung dapat dihindari tanpa mengganggu fungsi dan keselamatan. Tanpa data lingkungan dan rancangan rinci, laju korosi maupun umur pakai tidak dapat ditentukan.</p>
+  <p>Contoh: rancangan awal memakai baut baja pada pelat tembaga yang akan berada di area lembap. Jawaban: catat pasangan baja–tembaga dan paparan lembap sebagai risiko; tinjau apakah pilihan bahan sambungan dapat dibuat kompatibel atau kontak langsung dapat dihindari tanpa mengganggu fungsi dan keselamatan. Tanpa data lingkungan dan rancangan rinci, laju korosi maupun umur pakai tidak dapat ditentukan. Contoh numerik hipotetis: rancangan memiliki 4 titik kontak langsung antara baut baja dan pelat tembaga; keempat titik perlu ditinjau untuk mencegah kontak tak sejenis yang tidak diperlukan. <strong>Latihan:</strong> Sebutkan satu langkah desain awal untuk mengurangi risiko pada sambungan baja–tembaga di area lembap. <em>(Petunjuk/kunci: Tinjau penggunaan bahan sambungan yang kompatibel atau cegah kontak langsung dengan pemisah yang sesuai, tanpa mengganggu fungsi dan keselamatan.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas penyaringan dan keputusan desain awal untuk menghindari kontak logam tak sejenis. Rincian metode proteksi atau pelapisan, serta materi khusus Buku 20–21, tidak dibahas.</p>
   <h4>Keterkaitan</h4>
@@ -630,7 +630,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk pemetaan risiko, gunakan urutan pemeriksaan: tandai sambungan, catat lebar dan panjang area tertutup bila dapat diukur, identifikasi kemungkinan cairan tertahan, lalu dokumentasikan kondisi endapan dan akses inspeksi. Tidak ada rumus geometri sederhana yang dapat memastikan keamanan celah tanpa data layanan dan pemeriksaan material.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh lapangan ilustratif: inspeksi sambungan pada tangki menemukan endapan basah sepanjang 120 mm di bawah pelat penyangga. Jawaban: area tersebut dicatat sebagai lokasi berpotensi membentuk celah, dibersihkan sesuai prosedur fasilitas, lalu diperiksa permukaannya setelah akses aman diperoleh; panjang 120 mm sendiri tidak cukup untuk menyimpulkan kedalaman kerusakan.</p>
+  <p>Contoh lapangan ilustratif: inspeksi sambungan pada tangki menemukan endapan basah sepanjang 120 mm di bawah pelat penyangga. Jawaban: area tersebut dicatat sebagai lokasi berpotensi membentuk celah, dibersihkan sesuai prosedur fasilitas, lalu diperiksa permukaannya setelah akses aman diperoleh; panjang 120 mm sendiri tidak cukup untuk menyimpulkan kedalaman kerusakan. Contoh numerik: inspeksi mencatat celah basah sepanjang 120 mm pada sambungan dan endapan sepanjang 30 mm di bawahnya; jumlah panjang indikasi yang tercatat adalah 150 mm, tetapi angka itu tidak menentukan kedalaman kerusakan. <strong>Latihan:</strong> Jika dua lokasi celah basah masing-masing memiliki panjang 45 mm dan 35 mm, berapa jumlah panjang indikasi yang tercatat? <em>(Petunjuk/kunci: 45 mm + 35 mm = 80 mm; jumlah panjang tidak menunjukkan kedalaman kerusakan.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas pengenalan geometri dan dokumentasi lokasi; penilaian rinci laju serangan setempat memerlukan pemeriksaan dan data khusus.</p>
   <h4>Keterkaitan</h4>
@@ -649,7 +649,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mengukur kehilangan massa rata-rata kupon, gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan W sebagai kehilangan massa dalam mg, ρ sebagai massa jenis dalam g/cm³, A sebagai luas dalam cm², dan t sebagai waktu dalam jam. Rumus kupon ini memberi laju rata-rata pada kupon dan tidak dengan sendirinya menentukan laju maksimum di dasar celah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kupon baja karbon kehilangan massa 500 mg selama 720 jam; ρ = 7,87 g/cm³ dan A = 20 cm². Perhitungan: CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jawaban: laju rata-rata kupon adalah 0,386 mm/tahun; angka itu bukan ukuran langsung kedalaman serangan lokal di bawah gasket.</p>
+  <p>Di bawah gasket, aliran elektrolit yang terbatas dapat mempertahankan perbedaan kondisi kimia antara celah dan permukaan terbuka, sehingga serangan menjadi lebih terlokalisasi. Sebagai ilustrasi, pengukuran pada pelat menunjukkan kedalaman penetrasi rata-rata 0,12 mm, sedangkan kedalaman sumuran terdalam 1,80 mm. Faktor pitting, yang didefinisikan sebagai kedalaman maksimum dibagi penetrasi rata-rata, adalah 1,80/0,12 = 15. Artinya, kehilangan ketebalan setempat jauh lebih besar daripada yang tersirat dari nilai rata-rata; laju korosi seragam dibahas pada Bab 5D. <strong>Latihan:</strong> Jika kedalaman rata-rata 0,08 mm dan sumuran terdalam 1,20 mm, berapakah faktor pitting? <em>(Petunjuk/kunci: 1,20/0,08 = 15.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menjelaskan hubungan kondisi aliran dengan risiko lingkungan setempat secara kualitatif, tanpa menguraikan rincian elektrokimia.</p>
   <h4>Keterkaitan</h4>
@@ -668,7 +668,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Catat lokasi, kondisi operasi, keberadaan kelembapan atau endapan, dan perubahan dari pemeriksaan sebelumnya. Bila gejala ditemukan, tentukan metode pemeriksaan lanjutan yang sesuai dengan prosedur keselamatan dan akses; jangan menyimpulkan laju atau sisa ketebalan hanya dari warna noda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada inspeksi bulanan, terlihat noda kecokelatan sepanjang 25 mm di tepi gasket, tetapi tidak ada rembesan. Jawaban: catat noda sebagai indikasi yang perlu ditindaklanjuti, bandingkan dengan foto terdahulu, dan jadwalkan pemeriksaan sambungan sesuai prosedur fasilitas; ketiadaan rembesan tidak meniadakan kemungkinan serangan tersembunyi.</p>
+  <p>Pada inspeksi bulanan, terlihat noda kecokelatan sepanjang 25 mm di tepi gasket, tetapi tidak ada rembesan. Jawaban: catat noda sebagai indikasi yang perlu ditindaklanjuti, bandingkan dengan foto terdahulu, dan jadwalkan pemeriksaan sambungan sesuai prosedur fasilitas; ketiadaan rembesan tidak meniadakan kemungkinan serangan tersembunyi. Contoh numerik: panjang noda berubah dari 18 mm menjadi 25 mm dalam satu bulan; pertambahannya 7 mm, tetapi perubahan panjang noda saja tidak mengukur kedalaman serangan. <strong>Latihan:</strong> Jika panjang noda pada foto terdahulu 12 mm dan kini 19 mm, berapa pertambahannya? <em>(Petunjuk/kunci: 19 mm − 12 mm = 7 mm; tindak lanjuti indikasi dan jangan menyimpulkan kedalaman dari panjang noda.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Daftar gejala ini bersifat panduan inspeksi awal dan tidak menggantikan pemeriksaan teknis untuk memastikan kondisi material.</p>
   <h4>Keterkaitan</h4>
@@ -687,7 +687,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Perkiraan umur dari kelonggaran korosi dapat dihitung dengan umur (tahun) = CA (mm) / CR (mm/tahun), apabila CR dianggap konstan dan seluruh kelonggaran tersedia untuk kehilangan material. Hasilnya merupakan estimasi penyaringan dan harus ditinjau bersama data inspeksi serta kondisi operasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dalam skenario ilustratif, sambungan flensa jalur air laut menunjukkan noda di tepi gasket; pada tangki, endapan lembap ditemukan di dekat sambungan tumpang tindih. Jika CA = 3,0 mm dan CR rata-rata terukur = 0,386 mm/tahun, maka umur perkiraan = 3,0 / 0,386 = 7,77 tahun. Jawaban: estimasi matematisnya 7,77 tahun, tetapi nilai tersebut tidak menjamin umur sambungan karena kerusakan lokal di celah dapat berbeda dari laju rata-rata.</p>
+  <p>Pada pemeriksaan ilustratif flensa jalur air laut dan sambungan tumpang tindih tangki, ketebalan dinding terukur di lokasi kritis adalah 8,4 mm, sementara ketebalan minimum desain adalah 6,5 mm. Margin ketebalan yang tersedia ialah 8,4 − 6,5 = 1,9 mm. Jika laju penipisan lokal yang diperkirakan dari tren inspeksi adalah 0,25 mm/tahun dan dianggap konstan, waktu hingga mencapai ketebalan minimum secara aritmetis adalah 1,9/0,25 = 7,6 tahun. Angka tersebut bukan jaminan umur aman; kondisi celah, perubahan laju kerusakan, dan ketidakpastian pengukuran perlu dinilai sebelum menetapkan interval inspeksi atau perbaikan. <strong>Latihan:</strong> Jika ketebalan terukur 7,8 mm, minimum desain 6,3 mm, dan laju penipisan 0,30 mm/tahun, berapa waktu aritmetis hingga minimum desain? <em>(Petunjuk/kunci: (7,8 − 6,3)/0,30 = 5 tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Contoh ini tidak menetapkan batas operasi, kriteria penerimaan, atau jadwal inspeksi untuk peralatan tertentu.</p>
   <h4>Keterkaitan</h4>
@@ -706,7 +706,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan peninjauan desain kualitatif: tandai setiap sambungan dan titik rendah, tanyakan apakah cairan dapat tertahan, pastikan jalur pembuangan tidak terhalang, dan tinjau apakah area dapat dibersihkan serta diperiksa. Validasi rancangan terhadap gambar, kondisi operasi, dan ketentuan teknis fasilitas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah dudukan tangki memiliki bidang datar yang menahan lapisan air selebar 80 mm di dekat sambungan. Jawaban: desain tersebut perlu ditinjau untuk menyediakan pembuangan yang sesuai dan mengurangi area penahan, lalu dikaji kembali dari sisi fungsi struktur dan kemudahan inspeksi; angka 80 mm menandai lebar temuan, bukan ambang aman.</p>
+  <p>Sebuah dudukan tangki memiliki bidang datar yang menahan lapisan air selebar 80 mm di dekat sambungan. Jawaban: desain tersebut perlu ditinjau untuk menyediakan pembuangan yang sesuai dan mengurangi area penahan, lalu dikaji kembali dari sisi fungsi struktur dan kemudahan inspeksi; angka 80 mm menandai lebar temuan, bukan ambang aman. Contoh numerik: jika rancangan ulang mengurangi lebar bidang penahan air dari 80 mm menjadi 20 mm, pengurangannya 60 mm atau 75% dari lebar semula; kelayakan desain tetap perlu dikaji terhadap fungsi struktur, drainase, dan inspeksi. <strong>Latihan:</strong> Jika lebar bidang penahan air berkurang dari 60 mm menjadi 15 mm, berapa persentase pengurangannya? <em>(Petunjuk/kunci: (60 − 15) / 60 × 100% = 75%.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas prinsip desain dan tidak memberikan detail proteksi atau pelapisan maupun spesifikasi sambungan untuk suatu produk tertentu.</p>
   <h4>Keterkaitan</h4>
@@ -730,7 +730,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada satu rumus yang dapat menentukan kedalaman rongga hanya dari diameter bukaan. Prosedur pemeriksaan awal: dokumentasikan kondisi permukaan, tandai lokasi indikasi, bersihkan sesuai prosedur inspeksi yang berlaku tanpa mengubah geometri kerusakan, lalu gunakan metode pemeriksaan lanjutan yang sesuai untuk mengukur kedalaman dan luasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh angka: pada kupon inspeksi, satu indikasi memiliki bukaan berdiameter sekitar 0,8 mm. Setelah pengukuran profil, kedalaman maksimumnya 2,4 mm. Jawaban: rasio kedalaman terhadap diameter bukaan adalah 3; indikasi tersebut memperlihatkan bahwa bukaan kecil tidak membuktikan kerusakan dangkal, sehingga kedalaman harus diukur secara terpisah.</p>
+  <p>Contoh angka: pada kupon inspeksi, satu indikasi memiliki bukaan berdiameter sekitar 0,8 mm. Setelah pengukuran profil, kedalaman maksimumnya 2,4 mm. Jawaban: rasio kedalaman terhadap diameter bukaan adalah 3; indikasi tersebut memperlihatkan bahwa bukaan kecil tidak membuktikan kerusakan dangkal, sehingga kedalaman harus diukur secara terpisah. <strong>Latihan:</strong> Sebuah indikasi memiliki bukaan berdiameter 0,6 mm dan kedalaman 1,8 mm; berapa rasio kedalaman terhadap diameter bukaan? <em>(Petunjuk/kunci: 1,8 / 0,6 = 3; bukaan kecil tidak membuktikan kerusakan dangkal.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak menetapkan kriteria penerimaan komponen dan tidak menguraikan teknik pemeriksaan nondestruktif secara terperinci.</p>
   <h4>Keterkaitan</h4>
@@ -749,7 +749,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jangan menafsirkan laju korosi seragam sebagai prediksi tunggal umur komponen yang mengalami pitting. Catat ketebalan dinding, lokasi dan kedalaman indikasi terdalam, cakupan kerusakan, serta kondisi operasi; bandingkan hasilnya dengan persyaratan penilaian integritas yang berlaku. Rumus laju kehilangan massa kupon CR = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>) menghasilkan laju rata-rata dan tidak menyatakan kedalaman pitting maksimum.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy karena 1 mpy = 0,0254 mm/tahun. Jawaban: angka 0,386 mm/tahun adalah laju kehilangan massa rata-rata kupon, bukan bukti bahwa kedalaman pitting maksimum juga 0,386 mm/tahun. Jika kelonggaran korosi CA = 3,0 mm digunakan bersama asumsi laju seragam tersebut, 3,0 / 0,386 = 7,77 tahun; angka ini bukan estimasi umur yang tervalidasi untuk komponen dengan pitting.</p>
+  <p>Pada pipa bertekanan, ketebalan rata-rata dapat tampak memadai meskipun satu sumuran telah mengurangi dinding secara tajam. Misalkan ketebalan nominal pipa 8,0 mm, kedalaman sumuran maksimum 2,1 mm, dan tebal minimum desain 5,8 mm. Ketebalan sisa pada dasar sumuran ialah 8,0 − 2,1 = 5,9 mm, hanya 0,1 mm di atas minimum desain. Margin kecil ini tidak membuktikan kelayakan operasi: ketidakpastian pengukuran, geometri sumuran, jarak antar cacat, serta tekanan operasi terhadap MAOP harus dievaluasi dengan metode integritas yang sesuai. <strong>Latihan:</strong> Jika ketebalan nominal 9,0 mm, kedalaman sumuran 2,7 mm, dan minimum desain 6,0 mm, berapa margin ketebalan sisa terhadap minimum? <em>(Petunjuk/kunci: (9,0 − 2,7) − 6,0 = 0,3 mm.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak menetapkan batas aman tekanan, kriteria kelayakan operasi, atau umur sisa komponen tertentu.</p>
   <h4>Keterkaitan</h4>
@@ -768,7 +768,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak digunakan ambang konsentrasi universal untuk memprediksi pitting karena ketahanan bergantung pada material dan kondisi paparan. Catat konsentrasi klorida beserta satuannya, temperatur dan durasi paparan, identitas material, serta lokasi indikasi; cocokkan dengan data material dan pedoman teknis yang relevan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kasus: dua lokasi pada instalasi berbahan baja tahan karat menunjukkan hasil analisis media masing-masing 40 mg/L dan 400 mg/L Cl<sup>−</sup>. Jawaban: lokasi dengan 400 mg/L memiliki konsentrasi terukur sepuluh kali lebih tinggi, tetapi hasil itu saja tidak cukup untuk menyimpulkan bahwa pitting pasti terjadi atau untuk menentukan kedalamannya; material, temperatur, riwayat paparan, dan inspeksi kerusakan tetap perlu dinilai.</p>
+  <p>Contoh kasus: dua lokasi pada instalasi berbahan baja tahan karat menunjukkan hasil analisis media masing-masing 40 mg/L dan 400 mg/L Cl<sup>−</sup>. Jawaban: lokasi dengan 400 mg/L memiliki konsentrasi terukur sepuluh kali lebih tinggi, tetapi hasil itu saja tidak cukup untuk menyimpulkan bahwa pitting pasti terjadi atau untuk menentukan kedalamannya; material, temperatur, riwayat paparan, dan inspeksi kerusakan tetap perlu dinilai. <strong>Latihan:</strong> Dua sampel media menunjukkan kadar Cl<sup>−</sup> sebesar 25 mg/L dan 150 mg/L; berapa kali lebih tinggi konsentrasi pada sampel kedua, dan apakah angka itu memastikan pitting? <em>(Petunjuk/kunci: 150 / 25 = 6 kali; tidak, pitting tidak dapat dipastikan dari konsentrasi saja.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak membahas rincian mekanisme elektrokimia, pemilihan sistem proteksi atau pelapisan, maupun pengaruh proses pengelasan.</p>
   <h4>Keterkaitan</h4>
@@ -787,7 +787,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>F<sub>p</sub> = kedalaman maksimum / kedalaman rata-rata. Ukur sejumlah sumuran pada area yang ditetapkan, jelaskan cara memperoleh kedalaman rata-rata, tentukan nilai maksimum pada populasi pengukuran yang sama, lalu hitung rasionya. Jangan membandingkan nilai faktor dari data dengan cakupan pemeriksaan atau metode yang berbeda tanpa penjelasan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh angka: pada area inspeksi yang ditetapkan, kedalaman sumuran yang terukur adalah 0,4 mm, 0,8 mm, 1,2 mm, dan 1,6 mm. Kedalaman rata-rata = (0,4 + 0,8 + 1,2 + 1,6) / 4 = 1,0 mm; kedalaman maksimum = 1,6 mm. Jawaban: F<sub>p</sub> = 1,6 / 1,0 = 1,6, tanpa satuan.</p>
+  <p>Contoh angka: pada area inspeksi yang ditetapkan, kedalaman sumuran yang terukur adalah 0,4 mm, 0,8 mm, 1,2 mm, dan 1,6 mm. Kedalaman rata-rata = (0,4 + 0,8 + 1,2 + 1,6) / 4 = 1,0 mm; kedalaman maksimum = 1,6 mm. Jawaban: F<sub>p</sub> = 1,6 / 1,0 = 1,6, tanpa satuan. <strong>Latihan:</strong> Kedalaman sumuran yang terukur adalah 0,5 mm, 1,0 mm, dan 1,5 mm; hitung faktor pitting F<sub>p</sub>. <em>(Petunjuk/kunci: kedalaman rata-rata = 1,0 mm; kedalaman maksimum = 1,5 mm; F<sub>p</sub> = 1,5 / 1,0 = 1,5, tanpa satuan.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Faktor pitting bukan nilai penerimaan universal, bukan laju korosi, dan tidak dengan sendirinya menetapkan sisa umur atau kelayakan operasi.</p>
   <h4>Keterkaitan</h4>
@@ -806,7 +806,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada rumus yang mengubah pengamatan visual saja menjadi kedalaman sumuran yang pasti. Lakukan pemeriksaan visual dengan pencahayaan dan akses yang memadai, dokumentasikan serta tandai indikasi, dan minta pengukuran lanjutan bila terdapat indikasi mencurigakan atau bila konsekuensi kegagalan menuntut kepastian kedalaman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kasus: saat inspeksi tangki, permukaan seluas 1 m² tampak relatif bersih, tetapi ditemukan tiga titik gelap dengan diameter tampak sekitar 1 mm. Jawaban: hasil visual hanya mencatat tiga indikasi dan ukuran tampaknya; pemeriksa tidak dapat menyimpulkan bahwa kedalamannya 1 mm atau bahwa bagian lain bebas pitting. Indikasi perlu didokumentasikan dan kedalamannya diperiksa dengan metode yang sesuai.</p>
+  <p>Contoh kasus: saat inspeksi tangki, permukaan seluas 1 m² tampak relatif bersih, tetapi ditemukan tiga titik gelap dengan diameter tampak sekitar 1 mm. Jawaban: hasil visual hanya mencatat tiga indikasi dan ukuran tampaknya; pemeriksa tidak dapat menyimpulkan bahwa kedalamannya 1 mm atau bahwa bagian lain bebas pitting. Indikasi perlu didokumentasikan dan kedalamannya diperiksa dengan metode yang sesuai. Contoh numerik: bila pemeriksaan lanjutan mengukur kedalaman indikasi sebesar 2,4 mm, catat nilai itu sebagai hasil pengukuran, bukan sebagai perkiraan dari diameter tampak 1 mm. <strong>Latihan:</strong> Jika ditemukan lima titik gelap berdiameter tampak sekitar 0,8 mm, dapatkah kedalaman pitting disimpulkan dari pemeriksaan visual saja? <em>(Petunjuk/kunci: Tidak; catat jumlah dan ukuran tampak, lalu ukur kedalaman dengan metode yang sesuai.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak memberikan petunjuk rinci pengoperasian alat inspeksi, interval inspeksi wajib, atau kriteria penerimaan komponen.</p>
   <h4>Keterkaitan</h4>
@@ -830,7 +830,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada satu rumus laju yang menggambarkan jalur serangan ini secara lengkap. Prosedur pemeriksaan dasar ialah mendokumentasikan kondisi permukaan, mengambil atau menyiapkan penampang yang representatif, lalu menilai apakah jejak kerusakan mengikuti batas butir atau menembus butir; pemeriksaan laboratorium harus mengikuti metode yang sesuai untuk material dan tujuan evaluasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kupon paduan berukuran 10 mm × 10 mm, pemeriksaan penampang menunjukkan jalur serangan bercabang sepanjang batas butir hingga kedalaman sekitar 0,4 mm, sedangkan bagian tengah butir relatif utuh. Jawaban: pola tersebut konsisten dengan korosi intergranular, tetapi identifikasi mekanisme pemicunya memerlukan pemeriksaan material dan riwayat layan lebih lanjut.</p>
+  <p>Pada kupon paduan berukuran 10 mm × 10 mm, pemeriksaan penampang menunjukkan jalur serangan bercabang sepanjang batas butir hingga kedalaman sekitar 0,4 mm, sedangkan bagian tengah butir relatif utuh. Jawaban: pola tersebut konsisten dengan korosi intergranular, tetapi identifikasi mekanisme pemicunya memerlukan pemeriksaan material dan riwayat layan lebih lanjut. Contoh numerik: jika jalur serangan mencapai kedalaman 0,6 mm pada penampang kupon setebal 8 mm, laporkan kedalaman terukur dan pola serangannya tanpa menyimpulkan penyebab hanya dari angka tersebut. <strong>Latihan:</strong> Jalur serangan mengikuti batas butir hingga kedalaman 0,3 mm, sementara bagian tengah butir relatif utuh; pola apa yang konsisten dengan temuan ini? <em>(Petunjuk/kunci: Korosi intergranular; pemicu memerlukan pemeriksaan dan informasi tambahan.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas pengenalan jalur serangan dan tidak menguraikan pemicu metalurgi spesifik, detail elektrokimia, ataupun metode proteksi dan pelapisan.</p>
   <h4>Keterkaitan</h4>
@@ -849,7 +849,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk kupon dengan satuan yang ditetapkan, laju korosi rata-rata dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Konversi yang digunakan ialah 1 mpy = 0,0254 mm/tahun. Catat massa, luas permukaan terpapar, massa jenis, dan lama paparan; setelah itu periksa apakah serangan merata atau lokal. Nilai CR tidak boleh dipakai sendirian untuk menyimpulkan kekuatan sisa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kupon baja karbon memiliki W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam. CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara dengan sekitar 15,2 mpy. Untuk kelonggaran korosi CA = 3,0 mm, perkiraan umur berdasarkan laju konstan ialah 3,0 / 0,386 = 7,77 tahun. Jawaban: angka tersebut merupakan perkiraan rata-rata; jika pemeriksaan menemukan serangan intergranular lokal, angka itu tidak cukup untuk memastikan komponen aman selama 7,77 tahun.</p>
+  <p>Kehilangan massa total yang kecil tidak selalu berarti kapasitas mekanis tetap memadai, sebab kerusakan lokal dapat memperkecil penampang penahan beban. Sebagai ilustrasi, suatu pelat selebar 100 mm memiliki tebal awal 10 mm dan menahan gaya tarik 120 kN. Tegangan nominal awal adalah 120.000/(100 × 10) = 120 N/mm<sup>2</sup> atau 120 MPa. Jika korosi lokal menyisakan tebal 7,5 mm pada penampang kritis, tegangan pada penampang tersebut menjadi 120.000/(100 × 7,5) = 160 MPa, meningkat 33,3% meskipun bagian lain pelat mungkin masih utuh. Penilaian keselamatan tetap memerlukan pemeriksaan cacat dan pembandingan dengan kriteria desain material. <strong>Latihan:</strong> Untuk gaya 90 kN, lebar penampang 60 mm, dan tebal sisa 5 mm, berapa tegangan nominal pada penampang sisa? <em>(Petunjuk/kunci: 90.000/(60 × 5) = 300 N/mm<sup>2</sup> = 300 MPa.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan ini tidak memprediksi kedalaman serangan lokal atau kekuatan sisa secara langsung dan bukan pengganti evaluasi rekayasa komponen.</p>
   <h4>Keterkaitan</h4>
@@ -868,7 +868,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada rumus atau prosedur proses pengelasan dalam subbab ini. Untuk menjaga cakupan, catat pertanyaan yang menyangkut pemicu sensitisasi akibat panas pengelasan dan rujuk pembahasannya ke Buku 17.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Suatu laporan inspeksi menyebut adanya serangan di batas butir pada komponen yang pernah menjalani pekerjaan pengelasan, tetapi tidak memberikan data yang cukup untuk menetapkan penyebabnya. Jawaban: simpulkan hanya bahwa pola yang dilaporkan perlu ditinjau sebagai kemungkinan serangan intergranular; jangan menetapkan pemicu dari informasi tersebut dan rujuk pembahasan sensitisasi akibat panas pengelasan ke Buku 17.</p>
+  <p>Suatu laporan inspeksi menyebut adanya serangan di batas butir pada komponen yang pernah menjalani pekerjaan pengelasan, tetapi tidak memberikan data yang cukup untuk menetapkan penyebabnya. Jawaban: simpulkan hanya bahwa pola yang dilaporkan perlu ditinjau sebagai kemungkinan serangan intergranular; jangan menetapkan pemicu dari informasi tersebut dan rujuk pembahasan sensitisasi akibat panas pengelasan ke Buku 17. Contoh numerik: pada komponen setebal 6 mm, laporan mencatat serangan batas butir hingga 0,5 mm, tetapi tidak menyertakan bukti untuk menetapkan pemicunya. <strong>Latihan:</strong> Apakah riwayat pengelasan saja cukup untuk memastikan bahwa sensitisasi menyebabkan serangan tersebut? <em>(Petunjuk/kunci: Tidak; nyatakan sebagai kemungkinan serangan intergranular dan rujuk pembahasan sensitisasi akibat panas pengelasan ke Buku 17.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Pemicu sensitisasi akibat panas pengelasan dibahas di Buku 17; subbab ini tidak membahas rincian proses, parameter, atau prosedur pengelasan.</p>
   <h4>Keterkaitan</h4>
@@ -887,7 +887,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membandingkan perubahan komposisi, nyatakan fraksi massa seng sebelum dan sesudah paparan dengan dasar analisis yang sama: Δw<sub>Zn</sub> = w<sub>Zn,awal</sub> − w<sub>Zn,akhir</sub>. Nilai positif menunjukkan penurunan fraksi massa seng, tetapi hasil permukaan perlu ditafsirkan bersama pemeriksaan penampang dan metode analisis komposisi yang sesuai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sampel kuningan menunjukkan fraksi massa seng 30% sebelum paparan dan 18% pada lapisan permukaan yang terpengaruh sesudah paparan. Δw<sub>Zn</sub> = 30% − 18% = 12 poin persentase. Jawaban: hasil tersebut menunjukkan penurunan fraksi massa seng pada lapisan yang dianalisis dan konsisten dengan dezincification; hasil itu sendiri tidak membuktikan bahwa seluruh komponen memiliki komposisi yang sama.</p>
+  <p>Sampel kuningan menunjukkan fraksi massa seng 30% sebelum paparan dan 18% pada lapisan permukaan yang terpengaruh sesudah paparan. Δw<sub>Zn</sub> = 30% − 18% = 12 poin persentase. Jawaban: hasil tersebut menunjukkan penurunan fraksi massa seng pada lapisan yang dianalisis dan konsisten dengan dezincification; hasil itu sendiri tidak membuktikan bahwa seluruh komponen memiliki komposisi yang sama. <strong>Latihan:</strong> Jika fraksi massa seng pada lapisan kuningan turun dari 26% menjadi 19%, berapa penurunannya dan apa interpretasi yang tepat? <em>(Petunjuk/kunci: 7 poin persentase; hasil konsisten dengan dezincification pada lapisan yang dianalisis, tetapi tidak membuktikan komposisi seluruh komponen.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas pengertian, contoh, serta pengenalan perubahan komposisi; rincian elektrokimia dan metode proteksi atau pelapisan tidak dibahas.</p>
   <h4>Keterkaitan</h4>
@@ -906,7 +906,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan urutan pemeriksaan: dokumentasikan lokasi dan bentuk kerusakan; periksa penampang untuk mencari lapisan berpori atau zona terpengaruh; bandingkan komposisi zona tersebut dengan material pembanding menggunakan analisis yang sesuai; lalu nilai bukti retak dan kondisi pembebanan. Jangan menyimpulkan dealloying hanya dari warna atau kerapuhan, dan jangan menyimpulkan retak beban murni hanya dari adanya retakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada sebuah komponen kuningan, retak terlihat berdekatan dengan lapisan permukaan yang berpori. Analisis menunjukkan fraksi massa seng 29% pada bagian pembanding dan 17% pada lapisan tersebut, yaitu penurunan 12 poin persentase. Jawaban: bukti penurunan seng bersama lapisan berpori konsisten dengan dealloying dan membuat penjelasan retak beban murni tidak memadai; evaluasi tetap perlu memeriksa jalur retak dan kondisi pembebanan untuk menilai apakah beban turut berperan.</p>
+  <p>Pada sebuah komponen kuningan, retak terlihat berdekatan dengan lapisan permukaan yang berpori. Analisis menunjukkan fraksi massa seng 29% pada bagian pembanding dan 17% pada lapisan tersebut, yaitu penurunan 12 poin persentase. Jawaban: bukti penurunan seng bersama lapisan berpori konsisten dengan dealloying dan membuat penjelasan retak beban murni tidak memadai; evaluasi tetap perlu memeriksa jalur retak dan kondisi pembebanan untuk menilai apakah beban turut berperan. <strong>Latihan:</strong> Jika bagian pembanding mengandung 31% seng dan lapisan berpori mengandung 20% seng, berapa penurunannya dan apakah temuan itu cukup untuk menyimpulkan beban tidak berperan? <em>(Petunjuk/kunci: 11 poin persentase; temuan konsisten dengan dealloying, tetapi jalur retak dan kondisi pembebanan tetap perlu dievaluasi.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Pemeriksaan ini merupakan kerangka pengenalan, bukan penetapan diagnosis forensik atau penilaian kelayakan komponen; hasil harus ditinjau oleh personel yang kompeten.</p>
   <h4>Keterkaitan</h4>
@@ -930,7 +930,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada satu rumus sederhana yang dapat memastikan SCC hanya dari satu nilai tegangan atau satu hasil pengukuran lingkungan. Prosedur penilaian dimulai dengan mengidentifikasi material dan riwayat kondisinya, mencirikan lingkungan operasi, lalu memetakan tegangan tarik, termasuk tegangan sisa, pada lokasi yang rentan. Ketiga unsur tersebut dinilai sebagai satu kesatuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh angka ilustratif: suatu komponen memiliki tegangan luluh 300 MPa dan tegangan tarik kerja 180 MPa, berada dalam lingkungan yang diketahui dapat memicu SCC bagi material tersebut. Jawaban: karena 180 MPa berada di bawah 300 MPa, kondisi itu tetap tidak menyingkirkan SCC; material rentan, lingkungan pemicu, dan tegangan tarik masih perlu diperiksa bersama.</p>
+  <p>Contoh angka ilustratif: suatu komponen memiliki tegangan luluh 300 MPa dan tegangan tarik kerja 180 MPa, berada dalam lingkungan yang diketahui dapat memicu SCC bagi material tersebut. Jawaban: karena 180 MPa berada di bawah 300 MPa, kondisi itu tetap tidak menyingkirkan SCC; material rentan, lingkungan pemicu, dan tegangan tarik masih perlu diperiksa bersama. <strong>Latihan:</strong> Material rentan berada di lingkungan pemicu SCC dengan tegangan tarik kerja 210 MPa dan tegangan luluh 280 MPa; apakah SCC dapat disingkirkan hanya karena tegangan kerja lebih rendah? <em>(Petunjuk/kunci: Tidak; ketiga syarat—material rentan, lingkungan spesifik, dan tegangan tarik—harus dinilai bersama.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak merinci reaksi elektrokimia, metode proteksi atau pelapisan, maupun pengaruh pengelasan sebagai pemicu sensitasi.</p>
   <h4>Keterkaitan</h4>
@@ -949,7 +949,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk ilustrasi sederhana, tegangan tarik total dapat diperkirakan sebagai σ<sub>total</sub> ≈ σ<sub>kerja</sub> + σ<sub>sisa</sub> bila keduanya searah. Penjumlahan ini bukan pengganti analisis tegangan lokal atau evaluasi retak. Pemeriksaan harus mengidentifikasi lokasi konsentrasi tegangan, riwayat pembebanan, kondisi lingkungan, serta indikasi retak; membandingkan σ<sub>kerja</sub> dengan σ<sub>y</sub> saja tidak cukup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh angka ilustratif: σ<sub>y</sub> = 300 MPa, σ<sub>kerja</sub> = 120 MPa, dan σ<sub>sisa</sub> = 100 MPa searah. Perkiraan σ<sub>total</sub> = 220 MPa, masih di bawah σ<sub>y</sub>. Jawaban: angka tersebut tidak meniadakan risiko SCC apabila material dan lingkungannya rentan, sebab tegangan tarik tetap ada dan tegangan lokal dapat berbeda dari perkiraan rata-rata.</p>
+  <p>Contoh angka ilustratif: σ<sub>y</sub> = 300 MPa, σ<sub>kerja</sub> = 120 MPa, dan σ<sub>sisa</sub> = 100 MPa searah. Perkiraan σ<sub>total</sub> = 220 MPa, masih di bawah σ<sub>y</sub>. Jawaban: angka tersebut tidak meniadakan risiko SCC apabila material dan lingkungannya rentan, sebab tegangan tarik tetap ada dan tegangan lokal dapat berbeda dari perkiraan rata-rata. <strong>Latihan:</strong> Jika σ<sub>kerja</sub> = 90 MPa dan σ<sub>sisa</sub> = 80 MPa searah, berapa σ<sub>total</sub>, dan apakah nilainya di bawah σ<sub>y</sub> = 300 MPa meniadakan risiko SCC? <em>(Petunjuk/kunci: σ<sub>total</sub> = 170 MPa; tidak, tegangan tarik dan kerentanan material-lingkungan tetap dapat memicu SCC.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Contoh penjumlahan tegangan hanya bersifat pengantar; analisis desain dan mekanika retak terperinci berada di luar cakupan subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -968,7 +968,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rentang tegangan siklik dapat dinyatakan sebagai Δσ = σ<sub>maks</sub> − σ<sub>min</sub>. Nilai ini membantu menjelaskan perubahan beban, tetapi tidak dengan sendirinya memprediksi umur komponen dalam lingkungan korosif. Prosedur pembeda mencakup penelusuran riwayat siklus, penilaian apakah tegangan tarik berkelanjutan, pemeriksaan lokasi asal retak, dan pencatatan kondisi lingkungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh angka ilustratif: sebuah komponen mengalami tegangan yang berubah antara 40 MPa dan 160 MPa selama 10<sup>6</sup> siklus dalam lingkungan korosif. Δσ = 160 − 40 = 120 MPa. Jawaban: perubahan tegangan dan jumlah siklus membuat korosi kelelahan patut diperiksa; angka tersebut saja tidak cukup untuk menetapkan bahwa mekanismenya pasti korosi kelelahan atau menghitung umur retak.</p>
+  <p>Contoh angka ilustratif: sebuah komponen mengalami tegangan yang berubah antara 40 MPa dan 160 MPa selama 10<sup>6</sup> siklus dalam lingkungan korosif. Δσ = 160 − 40 = 120 MPa. Jawaban: perubahan tegangan dan jumlah siklus membuat korosi kelelahan patut diperiksa; angka tersebut saja tidak cukup untuk menetapkan bahwa mekanismenya pasti korosi kelelahan atau menghitung umur retak. <strong>Latihan:</strong> Beban berubah antara 30 MPa dan 110 MPa selama 500.000 siklus; berapakah rentang tegangan dan informasi apa yang perlu diperiksa untuk menilai korosi kelelahan? <em>(Petunjuk/kunci: Δσ = 80 MPa; periksa riwayat siklus, lingkungan, material, dan bukti karakteristik retak; angka ini sendiri tidak menetapkan mekanisme atau umur retak.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak memberikan kurva umur lelah, laju perambatan retak, atau prosedur penentuan umur sisa untuk desain.</p>
   <h4>Keterkaitan</h4>
@@ -987,7 +987,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk setiap aset, kumpulkan riwayat operasi dan inspeksi, petakan lokasi indikasi terhadap geometri serta kondisi lingkungan, lalu tentukan apakah bukti lebih sesuai dengan pembebanan statis, siklik, atau gabungan. Pastikan evaluasi dilakukan oleh personel kompeten dan menggunakan kriteria pemeriksaan yang sesuai dengan aset serta tingkat risikonya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan berbasis skenario: pada inspeksi pipa uap ditemukan indikasi retak di lokasi yang mengalami tegangan tarik, tetapi riwayat beban siklik belum tersedia. Jawaban: mekanisme belum dapat dipastikan; kumpulkan riwayat tekanan dan temperatur, karakteristik lingkungan, kondisi material, serta hasil karakterisasi retak sebelum mengklasifikasikannya sebagai SCC atau kelelahan korosi.</p>
+  <p>Latihan berbasis skenario: pada inspeksi pipa uap ditemukan indikasi retak di lokasi yang mengalami tegangan tarik, tetapi riwayat beban siklik belum tersedia. Jawaban: mekanisme belum dapat dipastikan; kumpulkan riwayat tekanan dan temperatur, karakteristik lingkungan, kondisi material, serta hasil karakterisasi retak sebelum mengklasifikasikannya sebagai SCC atau kelelahan korosi. Contoh numerik ilustratif: tekanan pipa tercatat berubah dari 8 MPa menjadi 10 MPa, tetapi data tersebut saja tidak membuktikan mekanisme retak. <strong>Latihan:</strong> Jika ditemukan 3 indikasi retak dan riwayat beban siklik tidak tersedia, dapatkah semuanya langsung diklasifikasikan sebagai kelelahan korosi? <em>(Petunjuk/kunci: Tidak; kumpulkan riwayat tekanan dan temperatur, data lingkungan dan material, serta hasil karakterisasi retak.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak mengidentifikasi insiden historis tertentu tanpa data kasus yang dapat diverifikasi dan tidak menggantikan standar inspeksi untuk masing-masing aset.</p>
   <h4>Keterkaitan</h4>
@@ -1006,7 +1006,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Laju korosi kupon dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>); konversi yang diberikan adalah 1 mpy = 0,0254 mm/tahun. Untuk pemeriksaan terpadu, tinjau hasil kupon bersama material, lingkungan, tegangan, beban siklik, geometri, dan indikasi retak; jangan gunakan CR sebagai pengganti pemeriksaan retak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh hitung kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, atau sekitar 15,2 mpy. Jika kelonggaran korosi CA = 3,0 mm, perkiraan umur berdasarkan laju rata-rata tersebut adalah 3,0 / 0,386 = 7,77 tahun. Jawaban: hasil perhitungan adalah 0,386 mm/tahun dan 7,77 tahun; angka umur ini hanya perkiraan kehilangan ketebalan dan tidak membuktikan bahwa komponen aman dari retak.</p>
+  <p>Pada komponen baja yang menerima tegangan tarik, inspeksi visual saja dapat melewatkan retak akibat korosi tegangan (SCC). Misalkan analisis dan pengukuran menunjukkan tegangan tarik lokal 180 MPa, sedangkan ambang SCC yang ditetapkan untuk pasangan material–lingkungan tersebut adalah 160 MPa. Rasio tegangan terhadap ambang ialah 180/160 = 1,125, atau 112,5%; kondisi ini melampaui ambang sebesar 12,5% sehingga perlu investigasi dan pengendalian lingkungan serta tegangan, meskipun penipisan seragam tampak kecil. Laju korosi seragam dapat ditelaah dengan metode pada Bab 5D, tetapi tidak menggantikan evaluasi SCC. <strong>Latihan:</strong> Jika tegangan lokal 144 MPa dan ambang SCC 180 MPa, berapa persentase ambang yang tercapai? <em>(Petunjuk/kunci: 144/180 × 100% = 80%.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan kupon mengestimasi kehilangan massa rata-rata dan tidak menetapkan lokasi, mekanisme, atau laju perambatan retak. Penilaian keselamatan aset membutuhkan metode inspeksi dan evaluasi yang sesuai dengan kondisi layanan.</p>
   <h4>Keterkaitan</h4>
@@ -1030,7 +1030,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan urutan pemeriksaan konsisten: identifikasi lokasi, dokumentasikan kondisi dan ukuran, catat adanya air atau endapan, lalu bandingkan dengan catatan inspeksi sebelumnya. Pada pemeriksaan kupon kehilangan massa, laju korosi dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan W sebagai kehilangan massa dalam mg, ρ sebagai massa jenis dalam g/cm³, A sebagai luas dalam cm², dan t sebagai waktu paparan dalam jam. Konversi yang setara ialah 1 mpy = 0,0254 mm/tahun; hasil kupon bukan pengganti pengukuran kondisi komponen jembatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam. CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara 15,2 mpy. Jawaban: laju korosi kupon adalah 0,386 mm/tahun; angka ini tidak langsung menyatakan laju kehilangan penampang pada setiap bagian jembatan.</p>
+  <p>Pada sambungan baut jembatan yang basah dan terkontaminasi garam, area kecil logam yang bertindak sebagai anoda dapat terhubung secara listrik dengan area baja lebih luas sebagai katoda. Jika luas anodik efektif 2,5 cm² dan luas katodik 150 cm², rasio luas katoda terhadap anoda adalah 150/2,5 = 60. Rasio besar ini dapat memusatkan pelarutan pada area anodik kecil; karena itu, pemeriksaan perlu mencakup celah di bawah kepala baut, tumpuan bantalan, serta bagian yang menahan genangan, bukan hanya permukaan terbuka. <strong>Latihan:</strong> Berapa rasio katoda terhadap anoda bila luasnya masing-masing 96 cm² dan 3 cm²? <em>(Petunjuk/kunci: 96/3 = 32.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak menetapkan kapasitas beban, kriteria penerimaan komponen, atau metode proteksi dan pelapisan. Keputusan teknis untuk komponen struktur memerlukan pemeriksaan oleh tenaga kompeten dan acuan yang berlaku.</p>
   <h4>Keterkaitan</h4>
@@ -1049,7 +1049,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk perkiraan awal yang sederhana, umur (tahun) = CA (mm) / CR (mm/tahun), dengan CA sebagai kelonggaran korosi yang ditetapkan untuk perhitungan dan CR sebagai laju korosi yang relevan. Rumus ini mengasumsikan laju tetap; kondisi paparan, distribusi kerusakan, dan fungsi struktur dapat membuat hasilnya tidak sesuai untuk keputusan keselamatan. Gunakan inspeksi dan penilaian rekayasa untuk menetapkan kondisi aktual.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan CA = 3,0 mm dan CR = 0,386 mm/tahun, umur perkiraan = 3,0 / 0,386 = 7,77 tahun. Jawaban eksplisit: hasil aritmetika adalah sekitar 7,77 tahun, tetapi angka tersebut hanya perkiraan sederhana dan tidak boleh dipakai sebagai jaminan umur aman jembatan.</p>
+  <p>Pada struktur baja pesisir atau jalan yang terkena semprotan garam, akumulasi klorida di lapisan permukaan dapat meningkat bila pencucian oleh hujan atau pembilasan tidak memadai. Jika laju deposisi terukur 0,16 mg/cm² per hari selama 180 hari, akumulasi sebelum pencucian adalah 0,16 × 180 = 28,8 mg/cm². Bila pembilasan menghilangkan 70% deposit, sisa yang diperkirakan ialah 28,8 × 0,30 = 8,64 mg/cm². Nilai ini membantu membandingkan paparan dan kebutuhan pemeliharaan, tetapi bukan prediksi langsung umur baja; laju korosi seragam dibahas pada Bab 5D. <strong>Latihan:</strong> Jika deposit awal 20 mg/cm² dan pencucian menghilangkan 65%, berapa sisa deposit? <em>(Petunjuk/kunci: 20 × 0,35 = 7 mg/cm².)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak memberi metode pengendalian garam, rancangan sistem proteksi, atau prediksi umur tersertifikasi. Nilai CR pada contoh kupon tidak otomatis mewakili seluruh permukaan struktur.</p>
   <h4>Keterkaitan</h4>
@@ -1068,7 +1068,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada rumus tunggal untuk menyimpulkan penyebab keruntuhan dari tanda korosi. Prosedur keselamatan adalah mencatat temuan, mengamankan area bila ada indikasi bahaya, melaporkan kondisi mendesak kepada pihak berwenang, dan meminta evaluasi oleh insinyur kompeten. Jangan menyimpulkan kapasitas sisa hanya berdasarkan foto atau pengamatan permukaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kasus: dalam inspeksi hipotetis, satu sambungan memiliki celah yang tidak dapat dijangkau alat inspeksi biasa dan ditemukan endapan lembap di dekatnya. Jawaban eksplisit: catat sambungan sebagai area yang memerlukan pemeriksaan lanjutan, dokumentasikan keterbatasan akses, dan eskalasi bila ada deformasi atau kehilangan material yang nyata; jangan menyatakan bahwa sambungan pasti akan gagal atau bahwa korosi telah terbukti sebagai penyebab kerusakan.</p>
+  <p>Contoh kasus: dalam inspeksi hipotetis, satu sambungan memiliki celah yang tidak dapat dijangkau alat inspeksi biasa dan ditemukan endapan lembap di dekatnya. Jawaban eksplisit: catat sambungan sebagai area yang memerlukan pemeriksaan lanjutan, dokumentasikan keterbatasan akses, dan eskalasi bila ada deformasi atau kehilangan material yang nyata; jangan menyatakan bahwa sambungan pasti akan gagal atau bahwa korosi telah terbukti sebagai penyebab kerusakan. Contoh numerik ilustratif: pemeriksaan visual menemukan 2 area dengan endapan lembap di sekitar sambungan yang aksesnya terbatas; temuan itu menandakan kebutuhan pemeriksaan lanjutan, bukan bukti penyebab kerusakan. <strong>Latihan:</strong> Apa tindakan awal yang tepat bila satu dari dua area tersebut juga menunjukkan kehilangan material? <em>(Petunjuk/kunci: Dokumentasikan temuan dan keterbatasan akses, eskalasi untuk pemeriksaan serta evaluasi teknis oleh tenaga kompeten, dan jangan menyimpulkan penyebab tanpa bukti.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini bukan rekonstruksi teknis lengkap penyelidikan Mianus River Bridge dan tidak mengatribusikan keruntuhan tersebut semata-mata kepada korosi. Penentuan penyebab suatu insiden harus bersumber pada laporan penyelidikan yang berwenang.</p>
   <h4>Keterkaitan</h4>
@@ -1087,7 +1087,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi rancangan secara kualitatif: tandai arah aliran air, titik rendah, sambungan yang menerima limpasan, dan komponen yang tidak dapat dijangkau; kemudian dokumentasikan hambatan serta kebutuhan akses aman. Pemeriksaan lapangan harus dilakukan dengan prosedur keselamatan dan tidak boleh meminta pekerja memasuki ruang atau posisi berbahaya tanpa pengendalian yang sesuai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh rancangan hipotetis: inspeksi menemukan 4 titik genangan pada gelagar dan 2 di antaranya berada di atas sambungan yang sulit dijangkau. Jawaban eksplisit: catat keenam titik untuk evaluasi, prioritaskan dua titik yang menggabungkan genangan dan akses terbatas, lalu minta peninjauan drainase dan rencana akses oleh tenaga kompeten; jumlah tersebut bukan ambang kegagalan struktur.</p>
+  <p>Contoh rancangan hipotetis: inspeksi menemukan 4 titik genangan pada gelagar dan 2 di antaranya berada di atas sambungan yang sulit dijangkau. Jawaban eksplisit: catat keenam titik untuk evaluasi, prioritaskan dua titik yang menggabungkan genangan dan akses terbatas, lalu minta peninjauan drainase dan rencana akses oleh tenaga kompeten; jumlah tersebut bukan ambang kegagalan struktur. Contoh hitungan: dari 4 titik genangan, 2 berada di atas sambungan yang sulit dijangkau; berarti 2 titik memerlukan prioritas evaluasi karena menggabungkan genangan dan keterbatasan akses. <strong>Latihan:</strong> Apakah dua titik prioritas tersebut otomatis menunjukkan struktur tidak aman? <em>(Petunjuk/kunci: Tidak; jumlah itu bukan ambang kegagalan. Dokumentasikan, tinjau drainase dan akses inspeksi, lalu lakukan evaluasi oleh tenaga kompeten.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak memberikan ukuran drainase, detail konstruksi, atau rancangan sarana kerja yang dapat diterapkan tanpa perhitungan dan tinjauan standar setempat.</p>
   <h4>Keterkaitan</h4>
@@ -1106,7 +1106,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan kerja: identifikasi komponen, dokumentasikan kondisi dan skala ukuran, tentukan apakah ada bahaya mendesak, tandai keterbatasan pemeriksaan, lalu serahkan data untuk evaluasi teknis. Jika kehilangan massa kupon digunakan sebagai data pendukung, hitung CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>); jelaskan bahwa hasil kupon menggambarkan kondisi uji, bukan otomatis kondisi seluruh komponen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: checklist mencatat satu komponen dengan noda, genangan di dekat sambungan, foto berskala, dan tidak ada catatan ukuran kehilangan penampang. Jawaban eksplisit: data awal belum cukup untuk memutuskan perbaikan atau penggantian; dokumentasikan keterbatasan, minta pengukuran dan evaluasi teknis yang sesuai, serta lakukan eskalasi segera bila inspeksi menemukan indikasi bahaya.</p>
+  <p>Contoh: checklist mencatat satu komponen dengan noda, genangan di dekat sambungan, foto berskala, dan tidak ada catatan ukuran kehilangan penampang. Jawaban eksplisit: data awal belum cukup untuk memutuskan perbaikan atau penggantian; dokumentasikan keterbatasan, minta pengukuran dan evaluasi teknis yang sesuai, serta lakukan eskalasi segera bila inspeksi menemukan indikasi bahaya. Contoh numerik ilustratif: dari 5 komponen yang diperiksa, 1 memiliki noda dan genangan di dekat sambungan, tetapi belum ada pengukuran kehilangan penampang; angka tersebut belum cukup untuk menetapkan kebutuhan penggantian. <strong>Latihan:</strong> Jika pengukuran lanjutan menunjukkan kehilangan penampang 2 mm, apakah komponen otomatis harus diganti? <em>(Petunjuk/kunci: Tidak; nilai itu perlu dibandingkan dengan ketebalan awal, kriteria desain, kondisi operasi, dan hasil evaluasi teknis.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Checklist ini tidak menetapkan ambang penerimaan, kapasitas sisa, metode perbaikan, atau keputusan penggantian. Keputusan akhir harus mempertimbangkan penilaian insinyur kompeten, fungsi struktur, serta ketentuan yang berlaku.</p>
   <h4>Keterkaitan</h4>
@@ -1130,7 +1130,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Laju korosi kupon dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Prosedur ringkasnya ialah menetapkan lingkungan paparan, mencatat massa awal dan akhir kupon dengan metode yang sesuai, menghitung kehilangan massa, lalu memasukkan nilai ke rumus. Kesimpulan dari kupon harus ditafsirkan bersama data kondisi operasi dan inspeksi pipa; satu kupon tidak mewakili semua lokasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam atau 30 hari. Perhitungannya, CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara dengan 15,2 mpy. Jawaban: laju korosi kupon adalah 0,386 mm/tahun; hasil ini merupakan indikasi paparan kupon, bukan pengukuran langsung laju kehilangan ketebalan pada seluruh pipa.</p>
+  <p>Korosi eksternal pada pipa terkubur dan korosi internal oleh air terproduksi atau gas asam perlu dibedakan karena lokasi, kimia lingkungan, dan metode mitigasinya tidak sama. Misalkan pemetaan ketebalan menunjukkan kehilangan 0,36 mm selama 18 bulan pada sisi eksternal dan 0,15 mm selama 18 bulan pada sisi internal. Dengan asumsi laju konstan, laju eksternal adalah 0,36/1,5 = 0,24 mm/tahun, sedangkan laju internal 0,15/1,5 = 0,10 mm/tahun; perbandingannya 2,4:1. Laju seragam dapat dirujuk ke Bab 5D, tetapi hasil ini tidak meniadakan kemungkinan serangan lokal seperti sumuran. <strong>Latihan:</strong> Jika kehilangan internal 0,12 mm dalam 12 bulan, berapa laju tahunannya? <em>(Petunjuk/kunci: 0,12 mm/tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak menguraikan mekanisme elektrokimia secara terperinci, rancangan proteksi atau pelapisan, maupun prosedur perbaikan pipa. Penilaian laju korosi kupon tidak menggantikan pemeriksaan integritas yang direncanakan oleh personel kompeten.</p>
   <h4>Keterkaitan</h4>
@@ -1149,7 +1149,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk perkiraan sederhana dengan laju konstan, L = q × t. Dalam pemeriksaan, bandingkan catatan aliran masuk dan keluar serta tekanan, verifikasi instrumen, amankan area sesuai prosedur fasilitas, dan serahkan pelokalan serta penanganan kebocoran kepada petugas yang berwenang. Jangan mendekati atau mengoperasikan sumber penyalaan di area yang diduga mengandung gas mudah terbakar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kasus ilustratif: jika neraca aliran menunjukkan kehilangan 2,0 liter/jam selama 6 jam dan laju dianggap tetap, perkiraan kehilangan adalah L = 2,0 × 6 = 12 liter. Jawaban: perkiraan kehilangan 12 liter; angka ini bukan pengukuran pencemaran aktual dan perlu diverifikasi melalui pemeriksaan lapangan yang aman.</p>
+  <p>Kasus ilustratif: jika neraca aliran menunjukkan kehilangan 2,0 liter/jam selama 6 jam dan laju dianggap tetap, perkiraan kehilangan adalah L = 2,0 × 6 = 12 liter. Jawaban: perkiraan kehilangan 12 liter; angka ini bukan pengukuran pencemaran aktual dan perlu diverifikasi melalui pemeriksaan lapangan yang aman. <strong>Latihan:</strong> Jika kehilangan aliran tercatat 1,5 liter/jam selama 4 jam, berapa perkiraan kehilangan total dengan laju tetap? <em>(Petunjuk/kunci: 1,5 × 4 = 6 liter.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak memberikan instruksi untuk memasuki area berbahaya, melakukan penggalian, atau memperbaiki pipa. Respons darurat, pengukuran atmosfer, pelaporan, dan pemulihan lingkungan harus mengikuti prosedur resmi serta melibatkan personel berwenang.</p>
   <h4>Keterkaitan</h4>
@@ -1168,7 +1168,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk pembelajaran, susun urutan: kondisi sebelum kejadian, jenis kegagalan, konsekuensi, temuan investigasi, lalu tindakan perbaikan sistem keselamatan. Hindari menyimpulkan penyebab hanya dari satu gejala. Tinjauan integritas memerlukan pemeriksaan catatan desain dan konstruksi, perubahan operasi, hasil inspeksi, serta tindak lanjut temuan berdasarkan peraturan yang berlaku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh historis: insiden San Bruno menewaskan 8 orang. Jika latihan meminta peserta menghitung jumlah korban meninggal per kelompok berisi 4 orang dengan pembagian merata, perhitungannya adalah 8 ÷ 4 = 2. Jawaban: terdapat 2 korban meninggal per kelompok dalam pembagian aritmetis tersebut; angka ini hanya latihan hitung dan tidak mengurangi beratnya dampak kecelakaan.</p>
+  <p>Dalam penilaian integritas pipa transmisi, keputusan keselamatan perlu bertumpu pada ketebalan terukur dan batas desain, bukan pada hitungan jumlah korban. Misalkan ketebalan dinding aktual minimum hasil inspeksi ialah 8,2 mm, tebal minimum desain untuk kondisi operasi yang dinilai 7,5 mm, dan laju kehilangan ketebalan konservatif 0,20 mm/tahun. Margin saat inspeksi adalah 8,2 − 7,5 = 0,7 mm; dengan asumsi laju tetap, waktu hingga mencapai tebal minimum ialah 0,7/0,20 = 3,5 tahun. Ini merupakan estimasi penyaringan, bukan izin operasi otomatis; penilaian juga harus memeriksa cacat lokal, ketidakpastian inspeksi, tekanan operasi terhadap MAOP, dan ketentuan inspeksi ulang. <strong>Latihan:</strong> Bila ketebalan aktual 9,0 mm, minimum desain 8,0 mm, dan laju kehilangan 0,25 mm/tahun, berapa estimasi waktu mencapai minimum? <em>(Petunjuk/kunci: (9,0 − 8,0)/0,25 = 4 tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak merekonstruksi seluruh rangkaian teknis kecelakaan atau menetapkan penyebab untuk kasus lain. Uraian historis bukan pengganti dokumen investigasi resmi maupun ketentuan regulator yang berlaku di lokasi pembaca.</p>
   <h4>Keterkaitan</h4>
@@ -1187,7 +1187,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Perubahan ketebalan dapat ditulis sebagai ΔT = T<sub>acuan</sub> − T<sub>min</sub>, tetapi hasilnya tidak dengan sendirinya menentukan kelayakan operasi. Prosedur pemeriksaan harus mencakup peninjauan riwayat tangki, pemetaan lokasi ukur, pemeriksaan yang sesuai dengan standar dan kondisi akses, pencatatan hasil, serta evaluasi oleh personel kompeten. Pembukaan tangki dan pemeriksaan internal wajib mengikuti pengendalian keselamatan fasilitas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh hitung: sebuah titik dasar tangki memiliki T<sub>acuan</sub> = 10,0 mm dan T<sub>min</sub> = 8,5 mm. Maka ΔT = 10,0 − 8,5 = 1,5 mm. Jawaban: selisih ketebalan pada titik tersebut adalah 1,5 mm; keputusan operasi atau perbaikan tidak dapat ditetapkan dari angka ini saja dan harus mengikuti kriteria yang berlaku.</p>
+  <p>Contoh hitung: sebuah titik dasar tangki memiliki T<sub>acuan</sub> = 10,0 mm dan T<sub>min</sub> = 8,5 mm. Maka ΔT = 10,0 − 8,5 = 1,5 mm. Jawaban: selisih ketebalan pada titik tersebut adalah 1,5 mm; keputusan operasi atau perbaikan tidak dapat ditetapkan dari angka ini saja dan harus mengikuti kriteria yang berlaku. <strong>Latihan:</strong> Jika ketebalan acuan dasar tangki 12,0 mm dan ketebalan minimum terukur 10,8 mm, berapa selisih ketebalannya? <em>(Petunjuk/kunci: 12,0 − 10,8 = 1,2 mm.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak menetapkan batas ketebalan yang dapat diterima untuk semua tangki dan tidak menjelaskan rancangan pelapisan, proteksi, atau perbaikan dasar. Pemeriksaan ruang tertutup dan pekerjaan pada tangki hanya boleh dilakukan dengan izin serta pengendalian keselamatan yang sesuai.</p>
   <h4>Keterkaitan</h4>
@@ -1206,7 +1206,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada rumus perancangan atau prosedur penerapan metode perlindungan dalam subbab ini. Untuk keperluan bab ini, catat lokasi temuan, jenis aset, kondisi lingkungan, hasil inspeksi, tingkat ketidakpastian, dan kebutuhan evaluasi lanjutan; serahkan keputusan teknis kepada pihak kompeten dengan mengacu pada buku khusus serta standar yang berlaku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kasus: inspeksi menemukan indikasi kehilangan ketebalan pada pipa tertanam, tetapi data yang tersedia belum cukup untuk menentukan metode pengendalian. Jawaban: catat temuan dan ketidakpastian, lakukan penilaian integritas oleh personel kompeten, lalu gunakan Buku 20–21 untuk pembahasan rinci proteksi katodik dan coating; jangan menetapkan metode hanya berdasarkan indikasi awal tersebut.</p>
+  <p>Contoh kasus: inspeksi menemukan indikasi kehilangan ketebalan pada pipa tertanam, tetapi data yang tersedia belum cukup untuk menentukan metode pengendalian. Jawaban: catat temuan dan ketidakpastian, lakukan penilaian integritas oleh personel kompeten, lalu gunakan Buku 20–21 untuk pembahasan rinci proteksi katodik dan coating; jangan menetapkan metode hanya berdasarkan indikasi awal tersebut. <strong>Latihan:</strong> Apa langkah yang tepat ketika inspeksi pipa tertanam menemukan indikasi kehilangan ketebalan, tetapi datanya belum cukup untuk memilih metode pengendalian? <em>(Petunjuk/kunci: Catat temuan dan ketidakpastian, lalu minta penilaian integritas oleh personel kompeten.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini secara tegas tidak menguraikan teori, perhitungan, pemilihan, atau langkah pemasangan proteksi katodik dan coating. Pembahasan terperinci mengenai kedua metode tersebut berada di Buku 20–21.</p>
   <h4>Keterkaitan</h4>
@@ -1230,7 +1230,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk kupon kehilangan massa, laju korosi rata-rata dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan W sebagai kehilangan massa dalam mg, ρ sebagai massa jenis dalam g/cm³, A sebagai luas permukaan kupon dalam cm², dan t sebagai lama paparan dalam jam. Catat posisi kupon dan kondisi paparannya agar hasil dari zona berbeda tidak dibandingkan tanpa konteks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh hitung kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam atau 30 hari. CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara dengan 15,2 mpy. Jawaban eksplisit: laju korosi rata-rata kupon pada kondisi paparan tersebut adalah 0,386 mm/tahun; angka ini tidak boleh dianggap mewakili semua zona laut tanpa data paparan masing-masing.</p>
+  <p>Survei ketebalan pada tiga bagian struktur yang sama-sama terpapar laut menunjukkan penipisan selama 6 tahun sebesar 0,18 mm di zona terendam penuh, 0,72 mm di zona pasang surut, dan 0,30 mm di zona atmosfer laut. Laju penipisan rata-ratanya berturut-turut adalah 0,18 ÷ 6 = 0,03 mm/tahun, 0,72 ÷ 6 = 0,12 mm/tahun, dan 0,30 ÷ 6 = 0,05 mm/tahun. Pada data ini, zona pasang surut memiliki laju tertinggi; pembandingan tersebut berlaku untuk lokasi dan periode survei itu, sebab kondisi paparan setempat dapat berbeda. Untuk pembahasan laju korosi seragam, lihat Bab 5D. <strong>Latihan:</strong> Jika penipisan zona terendam penuh 0,24 mm selama 8 tahun, berapa laju rata-ratanya? <em>(Petunjuk/kunci: 0,24 ÷ 8 = 0,03 mm/tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas klasifikasi paparan dan pengamatan umum, bukan perancangan rinci sistem proteksi, pelapisan, atau analisis elektrokimia.</p>
   <h4>Keterkaitan</h4>
@@ -1249,7 +1249,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>) untuk menghitung laju kehilangan massa kupon. Untuk membandingkan splash zone dengan zona lain, gunakan bahan kupon, luas, lama paparan, dan cara evaluasi yang sebanding; dokumentasikan pula posisi dan kondisi paparan. Hasil kupon menunjukkan nilai rata-rata pada kondisi pengujian, bukan prediksi tunggal untuk setiap titik struktur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kasus angka: suatu kupon baja karbon yang terpapar selama 720 jam memiliki W = 500 mg, ρ = 7,87 g/cm³, dan A = 20 cm². Perhitungannya menghasilkan CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun. Jawaban eksplisit: nilai rata-ratanya 0,386 mm/tahun atau 15,2 mpy; hasil tersebut menggambarkan kupon pada kondisi paparannya dan belum membuktikan bahwa semua titik splash zone memiliki laju yang sama.</p>
+  <p>Pada splash zone, pembasahan oleh air laut dan pengeringan berulang dapat mengonsentrasikan garam pada permukaan, sementara percikan dan gelombang memperbarui oksigen serta elektrolit. Sebagai ilustrasi, jika 1,8 L air laut yang tertahan pada permukaan menguap hingga tersisa 0,45 L larutan, dengan asumsi garam seluruhnya tertahan, faktor pemekatan ialah 1,8 ÷ 0,45 = 4; konsentrasi garam menjadi empat kali konsentrasi awal. Siklus pembasahan-pengeringan dan ketersediaan oksigen yang berubah-ubah turut menjelaskan mengapa zona ini sering rentan, tetapi angka pemekatan saja tidak menentukan laju korosi. <strong>Latihan:</strong> Jika 2,0 L larutan menyusut menjadi 0,50 L karena penguapan, berapa faktor pemekatannya? <em>(Petunjuk/kunci: 2,0 ÷ 0,50 = 4 kali.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menjelaskan faktor lingkungan dan interpretasi umum laju korosi tanpa menguraikan detail elektrokimia atau metode proteksi dan pelapisan.</p>
   <h4>Keterkaitan</h4>
@@ -1268,7 +1268,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada satu rumus sederhana yang dapat menyatakan laju korosi celah dari ketebalan biofouling saja. Prosedur pemeriksaan yang wajar mencakup pencatatan lokasi dan luas kerak, pemeriksaan kondisi permukaan setelah kerak dilepas sesuai prosedur kerja yang berlaku, pengukuran kehilangan ketebalan bila diperlukan, serta dokumentasi bentuk dan sebaran kerusakan untuk dibandingkan pada pemeriksaan berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kasus: pada inspeksi sebuah pipa air laut terendam ditemukan kerak setebal sekitar 8 mm pada area sepanjang 0,5 m. Setelah area yang diperiksa dibersihkan dengan prosedur yang sesuai, terlihat cekungan lokal sedalam 1,2 mm pada satu titik. Jawaban eksplisit: temuan tersebut menunjukkan bahwa kerak dapat menutupi kerusakan lokal; ketebalan kerak 8 mm bukan nilai laju korosi dan tidak cukup untuk menghitung laju korosi tanpa data waktu serta pengukuran pembanding.</p>
+  <p>Contoh kasus: pada inspeksi sebuah pipa air laut terendam ditemukan kerak setebal sekitar 8 mm pada area sepanjang 0,5 m. Setelah area yang diperiksa dibersihkan dengan prosedur yang sesuai, terlihat cekungan lokal sedalam 1,2 mm pada satu titik. Jawaban eksplisit: temuan tersebut menunjukkan bahwa kerak dapat menutupi kerusakan lokal; ketebalan kerak 8 mm bukan nilai laju korosi dan tidak cukup untuk menghitung laju korosi tanpa data waktu serta pengukuran pembanding. <strong>Latihan:</strong> Apakah ketebalan kerak 6 mm pada pipa terendam dapat digunakan sendiri untuk menghitung laju korosi? <em>(Petunjuk/kunci: Tidak; diperlukan data waktu dan pengukuran ketebalan pembanding, karena kerak bukan ukuran laju korosi.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas hubungan biofouling, celah, dan pemeriksaan kerusakan; pembahasan tidak mencakup metode kimia atau rancangan sistem pengendalian organisme.</p>
   <h4>Keterkaitan</h4>
@@ -1287,7 +1287,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Penilaian kavitasi dan erosi tidak dapat diringkas dengan rumus laju korosi kupon saja. Catat lokasi kerusakan, pola permukaan, kondisi operasi yang tersedia, dan perubahan dimensi atau massa antarwaktu. Gunakan pemeriksaan yang konsisten untuk membedakan lubang atau pola kerusakan khas aliran dari kehilangan material yang lebih merata, lalu nilai kemungkinan kontribusi korosi secara terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kasus: sebuah baling-baling memiliki kehilangan ketebalan terukur 0,6 mm setelah 12 bulan operasi. Jawaban eksplisit: kehilangan ketebalan rata-rata terukur adalah 0,6 mm dalam 12 bulan, tetapi angka tersebut tidak dapat langsung disebut laju korosi karena kavitasi dan erosi mungkin turut menyumbang; diperlukan pemeriksaan pola kerusakan dan data pembanding untuk menilai penyebabnya.</p>
+  <p>Contoh kasus: sebuah baling-baling memiliki kehilangan ketebalan terukur 0,6 mm setelah 12 bulan operasi. Jawaban eksplisit: kehilangan ketebalan rata-rata terukur adalah 0,6 mm dalam 12 bulan, tetapi angka tersebut tidak dapat langsung disebut laju korosi karena kavitasi dan erosi mungkin turut menyumbang; diperlukan pemeriksaan pola kerusakan dan data pembanding untuk menilai penyebabnya. <strong>Latihan:</strong> Sebuah pompa air laut kehilangan ketebalan 0,9 mm dalam 18 bulan; apakah angka itu sendiri membuktikan laju korosi? <em>(Petunjuk/kunci: Tidak; erosi atau kavitasi dapat berkontribusi, sehingga pola kerusakan dan data pembanding perlu diperiksa.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini memperkenalkan mekanisme kerusakan dan pendekatan pemeriksaan umum, bukan perhitungan rinci dinamika fluida atau desain baling-baling dan pompa.</p>
   <h4>Keterkaitan</h4>
@@ -1306,7 +1306,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung CR dari data kupon menggunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Setelah memperoleh laju yang sesuai untuk kondisi layanan, hitung perkiraan umur dengan umur (tahun) = CA / CR. Periksa konsistensi satuan, nyatakan asumsi laju tetap, dan bandingkan hasil dengan masa layanan yang ditargetkan serta data inspeksi yang tersedia.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk CA = 3,0 mm dan CR = 0,386 mm/tahun, umur perkiraan = 3,0 / 0,386 = 7,77 tahun. Jawaban eksplisit: umur berdasarkan asumsi sederhana tersebut adalah sekitar 7,77 tahun. Nilai ini bukan jaminan masa aman karena laju nyata dapat berubah dan kerusakan lokal atau mekanis dapat mengurangi ketebalan lebih cepat.</p>
+  <p>Dalam pemilihan material maritim, kelonggaran korosi perlu ditetapkan berdasarkan kondisi paparan, inspeksi, dan laju penipisan yang relevan; material dengan ketahanan lebih baik juga dapat dipertimbangkan bila biaya siklus hidup mendukung. Misalnya, suatu komponen memiliki kelonggaran korosi 4,2 mm dan laju penipisan desain 0,28 mm/tahun. Perkiraan waktu untuk menghabiskan kelonggaran itu adalah 4,2 ÷ 0,28 = 15 tahun. Ini merupakan estimasi berdasarkan laju tetap, bukan jaminan umur aman; korosi lokal dan perubahan kondisi operasi perlu dievaluasi tersendiri. <strong>Latihan:</strong> Berapa perkiraan waktu untuk menghabiskan kelonggaran 3,6 mm pada laju 0,24 mm/tahun? <em>(Petunjuk/kunci: 3,6 ÷ 0,24 = 15 tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas prinsip pemilihan material dan perhitungan sederhana kelonggaran korosi; rincian sistem proteksi, pelapisan, dan prosedur pengelasan berada di luar cakupan.</p>
   <h4>Keterkaitan</h4>
@@ -1330,7 +1330,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Subbab ini tidak menetapkan rumus laju korosi khusus untuk perubahan suhu, tekanan, atau kecepatan. Prosedur pengantar: catat nilai dan rentang operasi tiap parameter, tandai perubahan atau penyimpangan terhadap kondisi normal, lalu bandingkan catatan tersebut dengan lokasi dan waktu temuan kerusakan. Jangan menyimpulkan sebab-akibat hanya dari korelasi waktu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh ilustratif: suatu jalur proses beroperasi pada 80 °C dan kecepatan 1,5 m/s; setelah perubahan operasi, catatan menunjukkan 95 °C dan 2,0 m/s. Jawaban: kedua parameter meningkat, sehingga perubahan itu layak ditandai untuk evaluasi bersama data fluida, material, dan inspeksi; angka tersebut saja tidak membuktikan bahwa korosi meningkat.</p>
+  <p>Contoh ilustratif: suatu jalur proses beroperasi pada 80 °C dan kecepatan 1,5 m/s; setelah perubahan operasi, catatan menunjukkan 95 °C dan 2,0 m/s. Jawaban: kedua parameter meningkat, sehingga perubahan itu layak ditandai untuk evaluasi bersama data fluida, material, dan inspeksi; angka tersebut saja tidak membuktikan bahwa korosi meningkat. <strong>Latihan:</strong> Suhu jalur proses naik dari 70 °C menjadi 85 °C, sedangkan kecepatan fluida tetap 1,2 m/s; apakah perubahan suhu itu sendiri membuktikan korosi meningkat? <em>(Petunjuk/kunci: Tidak; evaluasi juga memerlukan data fluida, material, dan hasil inspeksi.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mencakup perhitungan desain peralatan, batas operasi aman, penentuan material, ataupun analisis rinci mekanisme korosi.</p>
   <h4>Keterkaitan</h4>
@@ -1349,7 +1349,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak digunakan rumus universal untuk menetapkan risiko korosi hanya dari lokasi. Tandai sisi masuk, bagian bawah endapan, dan area pembanding pada peta tabung; catat kondisi inspeksi serta ketebalan bila tersedia; lalu bandingkan temuan pada lokasi yang sama dari waktu ke waktu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh ilustratif: inspeksi mencatat 12 tabung dengan indikasi penipisan di sisi masuk dan 3 tabung dengan indikasi pada bagian lain dari 60 tabung yang diperiksa. Jawaban: proporsi tabung berindikasi di sisi masuk adalah 12/60 = 20%, sedangkan di bagian lain 3/60 = 5%; perbedaan ini menjadi petunjuk untuk pemeriksaan lanjutan, bukan bukti tunggal penyebab.</p>
+  <p>Contoh ilustratif: inspeksi mencatat 12 tabung dengan indikasi penipisan di sisi masuk dan 3 tabung dengan indikasi pada bagian lain dari 60 tabung yang diperiksa. Jawaban: proporsi tabung berindikasi di sisi masuk adalah 12/60 = 20%, sedangkan di bagian lain 3/60 = 5%; perbedaan ini menjadi petunjuk untuk pemeriksaan lanjutan, bukan bukti tunggal penyebab. <strong>Latihan:</strong> Dari 80 tabung yang diperiksa, 16 menunjukkan indikasi penipisan di sisi masuk dan 4 di bagian lain; berapa proporsi masing-masing? <em>(Petunjuk/kunci: Sisi masuk 16/80 = 20%; bagian lain 4/80 = 5%. Perbedaan ini menjadi petunjuk pemeriksaan, bukan bukti tunggal penyebab.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak memberikan petunjuk pembongkaran, pembersihan, perbaikan, atau penentuan metode inspeksi khusus.</p>
   <h4>Keterkaitan</h4>
@@ -1368,7 +1368,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk kupon kehilangan massa, CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan W dalam mg, ρ dalam g/cm³, A dalam cm², dan waktu paparan dalam jam. Konversi yang diberikan: 1 mpy = 0,0254 mm/tahun. Perkiraan umur sederhana dari kelonggaran korosi adalah umur = CA / CR; hasilnya bukan pengganti evaluasi kelayakan peralatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). Perhitungan: CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jika CA = 3,0 mm, perkiraan sederhana umurnya adalah 3,0 / 0,386 = 7,77 tahun. Jawaban ini merupakan ilustrasi hitungan berdasarkan asumsi laju tetap, bukan prediksi umur aman tabung.</p>
+  <p>Penipisan dinding tabung mengurangi margin terhadap batas desain dan dapat meningkatkan risiko kebocoran; evaluasi harus memakai ketebalan minimum yang disyaratkan untuk tekanan serta kondisi operasi terkait. Sebagai contoh, pengukuran menunjukkan ketebalan aktual 10,8 mm, sedangkan ketebalan minimum desain 9,2 mm. Margin ketebalannya adalah 10,8 − 9,2 = 1,6 mm. Tabung masih berada 1,6 mm di atas minimum berdasarkan pengukuran tersebut, tetapi kelayakan operasi tetap harus ditentukan melalui evaluasi teknik dan tren inspeksi, bukan angka tunggal. <strong>Latihan:</strong> Jika ketebalan aktual 11,5 mm dan minimum desain 9,7 mm, berapa marginnya? <em>(Petunjuk/kunci: 11,5 − 9,7 = 1,8 mm.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan ilustratif tidak menentukan tekanan yang diizinkan, batas penerimaan, atau kelayakan operasi. Penilaian keselamatan memerlukan data desain, inspeksi yang memadai, dan tinjauan personel kompeten.</p>
   <h4>Keterkaitan</h4>
@@ -1387,7 +1387,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada satu rumus pengantar yang dapat mengubah nilai oksigen terlarut dan pH langsung menjadi laju korosi. Catat waktu pengambilan sampel, titik sampel, satuan, nilai, dan metode pengukuran; bandingkan hasil dengan tren historis serta kriteria operasi yang berlaku pada fasilitas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh ilustratif: pH air umpan tercatat 9,2 pada satu hari dan 8,7 pada hari berikutnya, sementara oksigen terlarut tercatat 0,02 mg/L pada kedua hari. Jawaban: pH turun 0,5 unit dan oksigen terlarut tercatat sama; perubahan pH patut diverifikasi dan ditinjau bersama catatan lain, tetapi data ini saja tidak cukup untuk menyimpulkan perubahan laju korosi.</p>
+  <p>Contoh ilustratif: pH air umpan tercatat 9,2 pada satu hari dan 8,7 pada hari berikutnya, sementara oksigen terlarut tercatat 0,02 mg/L pada kedua hari. Jawaban: pH turun 0,5 unit dan oksigen terlarut tercatat sama; perubahan pH patut diverifikasi dan ditinjau bersama catatan lain, tetapi data ini saja tidak cukup untuk menyimpulkan perubahan laju korosi. <strong>Latihan:</strong> Jika pH air umpan berubah dari 9,1 menjadi 8,9 sementara oksigen terlarut tetap 0,03 mg/L, berapa perubahan pH dan apakah data ini cukup untuk menyimpulkan laju korosi berubah? <em>(Petunjuk/kunci: pH turun 0,2 unit; data tersebut saja tidak cukup untuk menyimpulkan perubahan laju korosi.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak menetapkan target kimia air, dosis bahan kimia, ataupun prosedur pengolahan air umpan.</p>
   <h4>Keterkaitan</h4>
@@ -1406,7 +1406,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada rumus tunggal untuk menentukan sebab percepatan dari catatan operasi. Susun garis waktu; samakan satuan dan titik pengukuran; tandai perubahan operasi, mutu air, dan temuan inspeksi; lalu bandingkan periode yang sepadan. Nyatakan keterbatasan data dan minta penilaian teknis bila diperlukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh ilustratif: laju kehilangan ketebalan terukur pada dua periode sebanding adalah 0,20 mm/tahun dan 0,35 mm/tahun. Selisihnya 0,15 mm/tahun; kenaikan relatifnya adalah (0,35 − 0,20) / 0,20 × 100% = 75%. Jawaban: laju terukur pada periode kedua 75% lebih tinggi; tren tersebut patut ditinjau bersama perubahan operasi dan mutu data, tetapi belum membuktikan penyebabnya.</p>
+  <p>Contoh ilustratif: laju kehilangan ketebalan terukur pada dua periode sebanding adalah 0,20 mm/tahun dan 0,35 mm/tahun. Selisihnya 0,15 mm/tahun; kenaikan relatifnya adalah (0,35 − 0,20) / 0,20 × 100% = 75%. Jawaban: laju terukur pada periode kedua 75% lebih tinggi; tren tersebut patut ditinjau bersama perubahan operasi dan mutu data, tetapi belum membuktikan penyebabnya. <strong>Latihan:</strong> Laju kehilangan ketebalan berubah dari 0,16 menjadi 0,24 mm/tahun pada dua periode sebanding; berapa kenaikan relatifnya? <em>(Petunjuk/kunci: (0,24 − 0,16) / 0,16 × 100% = 50%; tren ini perlu ditinjau bersama riwayat operasi dan mutu data.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak menetapkan sistem dokumentasi wajib, interval inspeksi, atau kriteria penerimaan peralatan.</p>
   <h4>Keterkaitan</h4>
@@ -1428,9 +1428,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Karat adalah kumpulan produk korosi yang tampak pada baja berbasis besi. Laju korosi kupon, CR, dinyatakan dalam mm/tahun; W adalah kehilangan massa dalam mg, ρ adalah massa jenis dalam g/cm³, A adalah luas permukaan dalam cm², dan t adalah waktu paparan dalam jam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kupon dengan kehilangan massa yang telah ditentukan melalui prosedur pemeriksaan yang sesuai, gunakan CR (mm/tahun) = (87,6 × W_mg) / (ρ × A_cm2 × t_jam). Konversinya adalah 1 mpy = 0,0254 mm/tahun. Persamaan ini merangkum kehilangan massa selama periode uji; hasilnya bukan jaminan laju yang sama akan berlaku sepanjang umur komponen.</p>
+  <p>Untuk kupon dengan kehilangan massa yang telah ditentukan melalui prosedur pemeriksaan yang sesuai, gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Konversinya adalah 1 mpy = 0,0254 mm/tahun. Persamaan ini merangkum kehilangan massa selama periode uji; hasilnya bukan jaminan laju yang sama akan berlaku sepanjang umur komponen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). Perhitungan menghasilkan CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, atau sekitar 15,2 mpy. Jika kelonggaran korosi CA = 3,0 mm dan laju tersebut diasumsikan tetap, perkiraan umur berdasarkan kelonggaran adalah 3,0 / 0,386 = 7,77 tahun.</p>
+  <p>Karat baja karbon yang berpori umumnya tidak membentuk penghalang rapat, sehingga air dan oksigen masih dapat mencapai permukaan logam; akibatnya, kehilangan logam dapat berlanjut di bawah lapisan karat. Pada pemeriksaan suatu pelat, kehilangan ketebalan rata-rata terukur 0,24 mm, sedangkan kedalaman sumuran maksimum 1,08 mm. Faktor pitting, yaitu kedalaman sumuran maksimum dibagi kehilangan rata-rata, adalah 1,08 ÷ 0,24 = 4,5. Nilai ini menunjukkan penetrasi lokal jauh lebih dalam daripada kehilangan rata-rata dan perlu ditindaklanjuti dengan penilaian integritas. <strong>Latihan:</strong> Jika kedalaman sumuran maksimum 0,90 mm dan kehilangan rata-rata 0,30 mm, berapa faktor pitting? <em>(Petunjuk/kunci: 0,90 ÷ 0,30 = 3.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak membahas mekanisme elektrokimia, metode proteksi, pelapisan, atau prediksi umur rinci untuk kondisi yang berubah-ubah. Perhitungan umur hanya ilustrasi dengan asumsi laju konstan.</p>
   <h4>Keterkaitan</h4>
@@ -1449,7 +1449,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada satu rumus sederhana yang dapat menentukan ketahanan lapisan pasif untuk semua lingkungan. Untuk perbandingan awal, catat jenis logam, kondisi paparan, keberadaan klorida, kemungkinan celah atau penumpukan endapan, dan bukti kerusakan setempat; lalu cocokkan dengan data material untuk kondisi layanan yang relevan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua komponen, satu dari baja tahan karat dan satu dari aluminium, menunjukkan permukaan yang tampak bersih setelah paparan udara biasa. Jawaban: tampilan tersebut konsisten dengan terbentuknya lapisan oksida tipis pelindung, tetapi tidak membuktikan ketahanan yang sama dalam air asin atau pada celah tertutup; kondisi pemakaian tetap harus diperiksa.</p>
+  <p>Contoh: dua komponen, satu dari baja tahan karat dan satu dari aluminium, menunjukkan permukaan yang tampak bersih setelah paparan udara biasa. Jawaban: tampilan tersebut konsisten dengan terbentuknya lapisan oksida tipis pelindung, tetapi tidak membuktikan ketahanan yang sama dalam air asin atau pada celah tertutup; kondisi pemakaian tetap harus diperiksa. Contoh numerik: dari 10 komponen yang diperiksa setelah paparan udara biasa, 6 berbahan baja tahan karat dan 4 berbahan aluminium; jika semuanya tampak bersih, tampilan itu tetap tidak membuktikan ketahanan yang sama di semua lingkungan. <strong>Latihan:</strong> Apakah permukaan bersih setelah paparan udara cukup untuk memastikan bahwa komponen tahan terhadap air asin dan celah tertutup? <em>(Petunjuk/kunci: Tidak; lapisan oksida pasif dapat melindungi, tetapi kondisi pemakaian dan risiko kerusakan lapisan tetap harus dinilai.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak merinci komposisi lapisan pada skala mikroskopis, mekanisme elektrokimia, perlakuan permukaan, atau metode pelapisan. Ketahanan yang dijelaskan berlaku sebagai gambaran umum, bukan klaim universal.</p>
   <h4>Keterkaitan</h4>
@@ -1468,7 +1468,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak digunakan rumus tunggal untuk menyatakan ketahanan semua jenis tembaga dan paduannya. Prosedur penilaian awal ialah mengidentifikasi mutu paduan, jenis air atau udara yang akan dihadapi, suhu dan lama paparan, serta persyaratan tampilan dan fungsi; kemudian bandingkan dengan data layanan yang sesuai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pipa tembaga untuk air dan komponen tembaga yang terpapar udara terbuka menunjukkan perubahan warna setelah digunakan. Jawaban: perubahan warna saja belum cukup untuk menyimpulkan bahwa komponen gagal; penilaian harus memeriksa kebocoran, kehilangan ketebalan, kondisi air atau udara, serta kesesuaian paduan terhadap fungsi.</p>
+  <p>Contoh: pipa tembaga untuk air dan komponen tembaga yang terpapar udara terbuka menunjukkan perubahan warna setelah digunakan. Jawaban: perubahan warna saja belum cukup untuk menyimpulkan bahwa komponen gagal; penilaian harus memeriksa kebocoran, kehilangan ketebalan, kondisi air atau udara, serta kesesuaian paduan terhadap fungsi. Contoh numerik: pada inspeksi 20 sambungan pipa tembaga, 3 menunjukkan perubahan warna; angka itu sendiri tidak menentukan apakah terjadi kegagalan. <strong>Latihan:</strong> Dari 20 sambungan tersebut, 2 mengalami kebocoran; berapa persentasenya, dan apakah perubahan warna pada sambungan lain cukup untuk menyatakan gagal? <em>(Petunjuk/kunci: Kebocoran terjadi pada 2/20 × 100% = 10%; perubahan warna saja tidak cukup untuk menyatakan kegagalan.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak menetapkan laju korosi numerik bagi setiap paduan tembaga atau setiap mutu air. Pembahasan juga tidak mencakup desain sambungan, metode proteksi, maupun perhitungan elektrokimia.</p>
   <h4>Keterkaitan</h4>
@@ -1487,7 +1487,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada ambang tunggal yang berlaku bagi semua mutu baja tahan karat dan seluruh lingkungan klorida. Penilaian awal harus mencatat mutu material, suhu, kandungan klorida, geometri celah, kemungkinan endapan, akses oksigen, dan waktu paparan, lalu mencocokkan data tersebut dengan panduan pemilihan material yang relevan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: panel baja tahan karat berada dalam lingkungan air asin, dan noda atau kerusakan tampak di bawah endapan pada sambungan sempit. Jawaban: material tidak dapat dianggap kebal hanya karena termasuk baja tahan karat; klorida dan kondisi celah dengan akses oksigen terbatas merupakan faktor yang perlu diperiksa sebelum menentukan kesesuaian material.</p>
+  <p>Contoh: panel baja tahan karat berada dalam lingkungan air asin, dan noda atau kerusakan tampak di bawah endapan pada sambungan sempit. Jawaban: material tidak dapat dianggap kebal hanya karena termasuk baja tahan karat; klorida dan kondisi celah dengan akses oksigen terbatas merupakan faktor yang perlu diperiksa sebelum menentukan kesesuaian material. Contoh numerik: dari 12 sambungan baja tahan karat yang diperiksa di lingkungan klorida, 3 memiliki endapan pada celah; keberadaan endapan merupakan petunjuk untuk pemeriksaan lebih lanjut, bukan bukti tunggal kerusakan. <strong>Latihan:</strong> Berapa persentase sambungan yang memiliki endapan, dan apakah baja tahan karat dapat dianggap kebal terhadap korosi celah? <em>(Petunjuk/kunci: 3/12 × 100% = 25%; tidak, klorida dan akses oksigen yang terbatas dapat meningkatkan risiko korosi celah.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak menguraikan reaksi elektrokimia, teknik mitigasi, pemilihan sistem pelapisan, atau pemicu yang berkaitan dengan pengelasan. Penentuan mutu yang tepat memerlukan data kondisi layanan dan acuan material yang sesuai.</p>
   <h4>Keterkaitan</h4>
@@ -1504,9 +1504,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kinerja adalah kemampuan material memenuhi persyaratan fungsi dan ketahanan dalam kondisi yang ditentukan. Biaya awal adalah biaya pengadaan awal, sedangkan biaya sepanjang pemakaian mempertimbangkan pula masa layanan dan kebutuhan penggantian. CA adalah kelonggaran korosi dalam mm; ρ adalah massa jenis dalam g/cm³.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan laju korosi kupon sebagai salah satu masukan, bukan sebagai satu-satunya dasar desain: CR (mm/tahun) = (87,6 × W_mg) / (ρ × A_cm2 × t_jam). Untuk membandingkan secara awal, tetapkan kondisi lingkungan dan persyaratan fungsi, saring kandidat yang memenuhi, lalu bandingkan biaya awal dan implikasi masa layanan. Umur sederhana dari kelonggaran dapat diperkirakan dengan umur = CA / CR hanya jika asumsi laju konstan dinyatakan secara jelas.</p>
+  <p>Gunakan laju korosi kupon sebagai salah satu masukan, bukan sebagai satu-satunya dasar desain: CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Untuk membandingkan secara awal, tetapkan kondisi lingkungan dan persyaratan fungsi, saring kandidat yang memenuhi, lalu bandingkan biaya awal dan implikasi masa layanan. Umur sederhana dari kelonggaran dapat diperkirakan dengan umur = CA / CR hanya jika asumsi laju konstan dinyatakan secara jelas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebuah kupon baja karbon menunjukkan CR = 0,386 mm/tahun dan rancangan menyediakan CA = 3,0 mm. Jawaban: dengan asumsi laju tetap, umur berdasarkan kelonggaran adalah 3,0 / 0,386 = 7,77 tahun. Angka ini bukan perbandingan biaya lengkap; pemilihan akhir perlu membandingkan kandidat lain pada kondisi yang sama serta memasukkan biaya pengadaan, penggantian, dan konsekuensi layanan.</p>
+  <p>Contoh: untuk membandingkan dua pilihan material selama 20 tahun, anggap biaya awal baja tahan korosi adalah Rp2,4 miliar tanpa penggantian, sedangkan baja karbon berlapis berbiaya awal Rp1,1 miliar dan memerlukan satu penggantian penuh pada tahun ke-10 dengan biaya setara. Dengan mengabaikan inflasi, nilai waktu uang, dan biaya operasi, biaya siklus hidup masing-masing adalah Rp2,4 miliar dan Rp2,2 miliar (Rp1,1 miliar + Rp1,1 miliar). Jadi, pada asumsi tersebut, pilihan baja karbon berlapis lebih rendah Rp0,2 miliar; keputusan akhir tetap perlu mempertimbangkan risiko, inspeksi, dan dampak kegagalan. <strong>Latihan:</strong> Jika biaya awal material X Rp1,8 miliar dan tidak ada penggantian selama 20 tahun, berapa selisih biayanya terhadap pilihan baja karbon berlapis pada contoh? <em>(Petunjuk/kunci: Rp0,4 miliar; pilihan X lebih mahal.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Perbandingan ini bersifat panduan awal, bukan rekomendasi pemilihan mutu atau desain final. Harga material, kondisi operasi, bentuk komponen, ketersediaan, dan persyaratan standar dapat mengubah urutan pilihan.</p>
   <h4>Keterkaitan</h4>
@@ -1530,7 +1530,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada rumus laju korosi yang dapat diturunkan hanya dari tampilan permukaan. Tetapkan titik pemeriksaan yang dapat diidentifikasi ulang, dokumentasikan kondisi dengan metode yang konsisten, catat indikasi dan ukurannya bila memungkinkan, lalu bandingkan hasil dengan catatan terdahulu dan kriteria penerimaan. Eskalasikan temuan yang meragukan kepada personel inspeksi yang kompeten.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada pemeriksaan pipa berdiameter 100 mm, ditemukan bercak kerak sepanjang 40 mm di dekat sambungan. Jawaban: catat lokasi dan ukuran indikasi, ambil foto dengan skala, bandingkan dengan dokumentasi sebelumnya, dan tentukan apakah pengukuran ketebalan atau evaluasi lanjutan diperlukan; bercak tersebut sendiri belum cukup untuk menetapkan laju korosi.</p>
+  <p>Pada pemeriksaan pipa berdiameter 100 mm, ditemukan bercak kerak sepanjang 40 mm di dekat sambungan. Jawaban: catat lokasi dan ukuran indikasi, ambil foto dengan skala, bandingkan dengan dokumentasi sebelumnya, dan tentukan apakah pengukuran ketebalan atau evaluasi lanjutan diperlukan; bercak tersebut sendiri belum cukup untuk menetapkan laju korosi. Contoh numerik: Ketebalan dinding turun dari 6,4 mm menjadi 6,1 mm dalam 6 bulan; kehilangan ketebalan rata-ratanya adalah (6,4 − 6,1)/0,5 = 0,6 mm/tahun. <strong>Latihan:</strong> Jika pada inspeksi berikutnya bercak kerak bertambah panjang dari 40 mm menjadi 55 mm, apa tindakan awal yang tepat? <em>(Petunjuk/kunci: Catat dan foto perubahan dengan skala, bandingkan dengan catatan terdahulu, lalu tentukan kebutuhan pengukuran ketebalan atau evaluasi lanjutan.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas tujuan dan pencatatan pemeriksaan, bukan penetapan interval inspeksi khusus, penilaian kelayakan teknis, atau diagnosis rinci mekanisme kerusakan.</p>
   <h4>Keterkaitan</h4>
@@ -1549,7 +1549,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Catat massa awal dan akhir, hitung kehilangan massa sebagai selisihnya, gunakan luas permukaan dan massa jenis yang sesuai, masukkan waktu paparan, lalu nyatakan hasil beserta satuan. Konversi yang berlaku adalah 1 mpy = 0,0254 mm/tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah kupon mengalami kehilangan massa 120 mg setelah 1.000 jam; massanya jenis 7,87 g/cm³ dan luasnya 25 cm². Jawaban: CR = (87,6 × 120) / (7,87 × 25 × 1.000) ≈ 0,0534 mm/tahun.</p>
+  <p>Sebuah kupon mengalami kehilangan massa 120 mg setelah 1.000 jam; massanya jenis 7,87 g/cm³ dan luasnya 25 cm². Jawaban: CR = (87,6 × 120) / (7,87 × 25 × 1.000) ≈ 0,0534 mm/tahun. <strong>Latihan:</strong> Jika kupon kehilangan massa 60 mg dalam 500 jam, apakah laju korosinya dapat langsung ditetapkan tanpa mengetahui luas kupon dan massa jenis material? <em>(Petunjuk/kunci: Tidak; luas kupon dan massa jenis material juga diperlukan untuk menghitung laju korosi.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan ini menghasilkan laju rata-rata untuk paparan kupon dan tidak dengan sendirinya menetapkan laju korosi maksimum setempat atau kelayakan operasi komponen.</p>
   <h4>Keterkaitan</h4>
@@ -1568,7 +1568,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Substitusi: CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun. Konversi: 0,386 / 0,0254 ≈ 15,2 mpy. Untuk perbandingan aritmetis umur dari kelonggaran, umur = CA / CR.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan data kupon di atas dan CA = 3,0 mm, hasil laju korosi adalah 0,386 mm/tahun atau 15,2 mpy. Jawaban umur aritmetisnya adalah 3,0 / 0,386 = 7,77 tahun; angka ini merupakan perkiraan sederhana dengan asumsi laju tetap, bukan prediksi umur layanan yang pasti.</p>
+  <p>Contoh: kupon baja dengan ketebalan awal terukur 4,00 mm menunjukkan ketebalan 3,94 mm setelah paparan selama 6 bulan. Kehilangan ketebalannya 0,06 mm, sehingga laju penipisan rata-rata berdasarkan pengukuran tersebut adalah 0,06/0,5 = 0,12 mm/tahun. Ini merupakan estimasi rata-rata; laju korosi seragam berdasarkan kehilangan massa kupon dibahas di Bab 5D, sedangkan serangan lokal dapat menghasilkan penetrasi maksimum yang lebih besar. <strong>Latihan:</strong> Jika kehilangan ketebalan 0,08 mm terjadi selama 8 bulan, berapa laju penipisan rata-rata dalam mm/tahun? <em>(Petunjuk/kunci: 8 bulan = 2/3 tahun; 0,08 ÷ 2/3 = 0,12 mm/tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Contoh ini tidak memasukkan perubahan kondisi operasi, variasi laju korosi lokal, ketidakpastian pengukuran, atau kriteria penilaian kelayakan komponen.</p>
   <h4>Keterkaitan</h4>
@@ -1587,7 +1587,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak ada rumus laju korosi tunggal yang berlaku tanpa data pembanding. Verifikasi alat menurut prosedur yang sesuai, siapkan permukaan, aplikasikan koplan, lakukan pengukuran pada titik yang terdokumentasi, dan catat hasil serta kondisi pemeriksaan. Bila tersedia dua hasil yang dapat dibandingkan, laju kehilangan ketebalan rata-rata dapat dihitung sebagai Δt / ΔT, dengan Δt sebagai penurunan ketebalan dalam mm dan ΔT sebagai selang waktu dalam tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketebalan pada titik pipa yang sama tercatat 8,0 mm pada tahun pertama dan 7,8 mm setahun kemudian. Jawaban: penurunan ketebalan adalah 0,2 mm dan laju kehilangan ketebalan rata-rata selama selang tersebut adalah 0,2 mm/tahun, dengan asumsi kedua pengukuran sebanding dan ketidakpastiannya telah dipertimbangkan.</p>
+  <p>Ketebalan pada titik pipa yang sama tercatat 8,0 mm pada tahun pertama dan 7,8 mm setahun kemudian. Jawaban: penurunan ketebalan adalah 0,2 mm dan laju kehilangan ketebalan rata-rata selama selang tersebut adalah 0,2 mm/tahun, dengan asumsi kedua pengukuran sebanding dan ketidakpastiannya telah dipertimbangkan. <strong>Latihan:</strong> Ketebalan pipa turun dari 9,2 mm menjadi 8,9 mm dalam 2 tahun; berapakah laju kehilangan ketebalan rata-ratanya? <em>(Petunjuk/kunci: (9,2 − 8,9)/2 = 0,15 mm/tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Pengantar ini tidak menggantikan prosedur inspeksi UT, kualifikasi personel, evaluasi ketidakpastian, atau penilaian kelayakan komponen berdasarkan ketentuan yang berlaku.</p>
   <h4>Keterkaitan</h4>
@@ -1606,7 +1606,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus kehilangan massa kupon tetap menggunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), tetapi rumus tersebut tidak memperbaiki pemilihan lokasi yang tidak tepat. Tinjau geometri dan kondisi aliran yang diketahui, dokumentasikan posisi pemasangan, dan bandingkan hasil kupon dengan pengamatan atau pengukuran di lokasi relevan lainnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kupon di bagian pipa lurus menunjukkan CR = 0,10 mm/tahun, sedangkan pengukuran ketebalan pada belokan menunjukkan indikasi penipisan yang lebih besar. Jawaban: jangan menyimpulkan bahwa 0,10 mm/tahun mewakili belokan; periksa kesesuaian lokasi kupon, dokumentasikan perbedaan, dan lakukan pemantauan terarah pada titik yang dicurigai.</p>
+  <p>Kupon di bagian pipa lurus menunjukkan CR = 0,10 mm/tahun, sedangkan pengukuran ketebalan pada belokan menunjukkan indikasi penipisan yang lebih besar. Jawaban: jangan menyimpulkan bahwa 0,10 mm/tahun mewakili belokan; periksa kesesuaian lokasi kupon, dokumentasikan perbedaan, dan lakukan pemantauan terarah pada titik yang dicurigai. <strong>Latihan:</strong> Kupon di bagian pipa lurus menunjukkan laju korosi lebih rendah daripada indikasi penipisan di belokan; apakah laju kupon dapat dianggap mewakili belokan? <em>(Petunjuk/kunci: Tidak; dokumentasikan perbedaan dan lakukan pemantauan terarah di belokan.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas keterwakilan lokasi, bukan penentuan rinci mekanisme korosi, desain sistem pemantauan khusus, atau penetapan batas operasi.</p>
   <h4>Keterkaitan</h4>
@@ -1630,7 +1630,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan pemeriksaan geometri berurutan: tentukan orientasi komponen, telusuri jalur aliran gravitasi, tandai titik rendah dan ruang tertutup, lalu pastikan setiap titik rendah memiliki jalur pembuangan yang dapat diakses. Bila perbedaan elevasi sepanjang lintasan adalah Δh dan panjang lintasan adalah L, kemiringan geometris dapat dinyatakan sebagai i = Δh/L. Nilai kemiringan yang dipilih harus mengikuti persyaratan proyek dan kondisi pemasangan; rumus ini tidak menetapkan nilai desain universal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebuah baki sepanjang 2,0 m memiliki beda elevasi 20 mm menuju saluran pembuangan. Kemiringannya adalah i = 20/2000 = 0,01 atau 1%. Jawaban eksplisit: lintasan memiliki kemiringan geometris 1% menuju saluran; pemeriksa tetap perlu memastikan tidak ada bibir atau cekungan lokal yang menahan air.</p>
+  <p>Contoh: sebuah baki sepanjang 2,0 m memiliki beda elevasi 20 mm menuju saluran pembuangan. Kemiringannya adalah i = 20/2000 = 0,01 atau 1%. Jawaban eksplisit: lintasan memiliki kemiringan geometris 1% menuju saluran; pemeriksa tetap perlu memastikan tidak ada bibir atau cekungan lokal yang menahan air. <strong>Latihan:</strong> Sebuah lintasan sepanjang 3,0 m turun 15 mm menuju saluran; berapakah kemiringan geometrisnya dan apa yang perlu diperiksa? <em>(Petunjuk/kunci: 15/3000 = 0,005 atau 0,5%; periksa adanya bibir atau cekungan lokal yang dapat menahan air.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas geometri dan drainase, bukan mekanisme elektrokimia, pemilihan bahan terperinci, atau rancangan sistem pelapisan dan proteksi. Kelayakan kemiringan serta bukaan harus diverifikasi terhadap beban, fungsi, keselamatan, dan ketentuan proyek.</p>
   <h4>Keterkaitan</h4>
@@ -1649,7 +1649,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung v = Q/A untuk setiap kondisi operasi yang relevan, lalu bandingkan hasilnya dengan rentang yang ditentukan melalui data fluida, kandungan padatan, material, geometri, dan pedoman proyek. Tandai lokasi yang mengalami perubahan luas penampang atau arah aliran untuk evaluasi lebih lanjut. Tidak ada satu nilai kecepatan universal yang aman untuk seluruh sistem.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: debit air adalah 0,010 m³/s dan luas penampang pipa 0,0050 m². Kecepatan rata-rata adalah v = 0,010/0,0050 = 2,0 m/s. Jawaban eksplisit: kecepatan rata-rata terhitung 2,0 m/s; angka ini saja belum membuktikan kondisi aman, sehingga harus dibandingkan dengan batas yang sesuai untuk fluida, padatan, material, dan geometri sistem tersebut.</p>
+  <p>Contoh: debit air adalah 0,010 m³/s dan luas penampang pipa 0,0050 m². Kecepatan rata-rata adalah v = 0,010/0,0050 = 2,0 m/s. Jawaban eksplisit: kecepatan rata-rata terhitung 2,0 m/s; angka ini saja belum membuktikan kondisi aman, sehingga harus dibandingkan dengan batas yang sesuai untuk fluida, padatan, material, dan geometri sistem tersebut. <strong>Latihan:</strong> Debit fluida 0,012 m³/s mengalir melalui penampang 0,0040 m²; berapakah kecepatan rata-ratanya dan apakah hasil itu saja cukup untuk menyatakan kondisi aman? <em>(Petunjuk/kunci: v = 0,012/0,0040 = 3,0 m/s; belum cukup, karena perlu dibandingkan dengan batas yang sesuai bagi fluida, padatan, material, dan geometri sistem.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak menetapkan batas kecepatan universal atau merinci pemodelan erosi, pengendapan, maupun proteksi permukaan. Penetapan kriteria operasi memerlukan data dan evaluasi teknik untuk sistem yang bersangkutan.</p>
   <h4>Keterkaitan</h4>
@@ -1668,7 +1668,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun peta titik inspeksi dengan mencatat identitas komponen, lokasi, metode pemeriksaan yang direncanakan, arah pandang atau jangkauan, dan kebutuhan isolasi atau pembongkaran. Uji rancangan akses melalui tinjauan gambar dan pemeriksaan keterjangkauan; tandai permukaan yang tertutup atau tidak dapat dicapai agar dapat dipertimbangkan sebelum desain dibekukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: terdapat 12 titik inspeksi yang ditetapkan pada sebuah rak pipa; 3 titik berada di balik penghalang tetap sehingga tidak dapat dijangkau tanpa pembongkaran. Fraksi titik yang sulit diakses adalah 3/12 = 25%. Jawaban eksplisit: seperempat titik inspeksi memerlukan perubahan akses atau prosedur pembongkaran yang direncanakan; angka ini menunjukkan kebutuhan tinjauan, bukan batas penerimaan universal.</p>
+  <p>Contoh: terdapat 12 titik inspeksi yang ditetapkan pada sebuah rak pipa; 3 titik berada di balik penghalang tetap sehingga tidak dapat dijangkau tanpa pembongkaran. Fraksi titik yang sulit diakses adalah 3/12 = 25%. Jawaban eksplisit: seperempat titik inspeksi memerlukan perubahan akses atau prosedur pembongkaran yang direncanakan; angka ini menunjukkan kebutuhan tinjauan, bukan batas penerimaan universal. <strong>Latihan:</strong> Jika 2 dari 10 titik inspeksi sulit dijangkau, berapa fraksinya dan tindakan apa yang perlu dipertimbangkan? <em>(Petunjuk/kunci: 20%; tinjau akses atau rencanakan prosedur pembongkaran yang aman.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas rancangan akses dan perencanaan pemeriksaan, bukan prosedur inspeksi bersertifikat, kriteria penerimaan, atau teknik perbaikan. Persyaratan keselamatan kerja dan metode pemeriksaan ditetapkan oleh pihak yang berwenang untuk proyek.</p>
   <h4>Keterkaitan</h4>
@@ -1687,7 +1687,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk estimasi sederhana, hitung Δx = CR × t. Jika tebal minimum struktural adalah x<sub>min</sub>, maka tebal awal konseptual setidaknya x<sub>min</sub> + CA, sebelum mempertimbangkan faktor kode, toleransi, beban, dan persyaratan lainnya. Laju kupon dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>)/(ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan W sebagai kehilangan massa dalam mg, ρ sebagai massa jenis dalam g/cm³, A sebagai luas dalam cm², dan t sebagai lama paparan dalam jam. Konversi yang diberikan adalah 1 mpy = 0,0254 mm/tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terverifikasi: kupon baja karbon memiliki W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam. CR = (87,6 × 500)/(7,87 × 20 × 720) = 0,386 mm/tahun, setara 15,2 mpy. Jika CA = 3,0 mm dan laju dianggap tetap, estimasi umur sampai kelonggaran habis adalah 3,0/0,386 = 7,77 tahun. Jawaban eksplisit: laju terhitung 0,386 mm/tahun dan estimasi waktu pemakaian kelonggaran 7,77 tahun; hasil ini bukan jaminan umur aman atau pengganti inspeksi dan perhitungan desain.</p>
+  <p>Contoh: suatu bejana memiliki tebal dinding minimum yang disyaratkan untuk menahan tekanan sebesar 8,0 mm dan kelonggaran korosi desain 1,0 mm. Dengan demikian, tebal minimum pada awal layanan adalah 9,0 mm. Jika pengukuran inspeksi menunjukkan tebal aktual 9,4 mm, sisa ketebalan di atas batas awal layanan adalah 0,4 mm; hasil ini belum dengan sendirinya membuktikan kelayakan operasi dan harus dievaluasi terhadap kode desain, tekanan, serta ketidakpastian pengukuran. Laju korosi seragam dapat ditinjau dengan rujukan silang ke Bab 5D. <strong>Latihan:</strong> Untuk tebal aktual 9,7 mm dan tebal minimum awal layanan 9,0 mm, berapa margin ketebalannya? <em>(Petunjuk/kunci: 9,7 − 9,0 = 0,7 mm.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Estimasi ini mengasumsikan laju konstan dan tidak mencakup variasi lingkungan, serangan lokal, faktor kode, beban, atau penentuan tebal minimum struktural. Pemilihan CA dan tebal desain harus ditetapkan melalui data yang relevan dan verifikasi terhadap standar yang berlaku.</p>
   <h4>Keterkaitan</h4>
@@ -1706,7 +1706,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan urutan penapisan: identifikasi lingkungan dan konsekuensi, periksa upaya drainase serta pengendalian aliran, nilai akses inspeksi dan kelayakan CA, lalu dokumentasikan risiko sisa. Bila risiko belum dapat diterima atau asumsi belum didukung, ajukan kajian khusus dan rujuk pembahasan pelapisan atau proteksi ke Buku 20–21. Tahap ini merupakan alur keputusan, bukan rumus pemilihan sistem.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu komponen memiliki laju korosi estimasi 0,386 mm/tahun dan CA 3,0 mm. Estimasi sederhana menunjukkan 7,77 tahun sampai kelonggaran habis. Jawaban eksplisit: angka tersebut merupakan hasil pembagian CA dengan CR, tetapi tidak cukup untuk menyatakan komponen aman selama 7,77 tahun; data paparan, konsekuensi, akses inspeksi, variasi laju, dan persyaratan proyek perlu ditinjau. Jika risiko sisa belum dapat diterima, kajian pendekatan tambahan dirujuk ke Buku 20–21.</p>
+  <p>Contoh: pada pipa dengan geometri tetap, kebutuhan arus proteksi katodik sebelum pelapisan tambahan diperkirakan 12 A. Setelah sistem pelapisan diterapkan dan dievaluasi, kebutuhan arus turun menjadi 3 A. Penurunan kebutuhan arus adalah (12 − 3)/12 × 100% = 75%. Angka ini menunjukkan manfaat pelapisan terhadap kebutuhan arus pada kondisi pengukuran tersebut, bukan bukti tunggal bahwa perlindungan memadai; kriteria potensial, kontinuitas listrik, kondisi lapisan, dan inspeksi tetap perlu diperiksa. <strong>Latihan:</strong> Jika kebutuhan arus turun dari 10 A menjadi 4 A, berapa persentase penurunannya? <em>(Petunjuk/kunci: (10 − 4)/10 × 100% = 60%.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya menjelaskan kapan diperlukan rujukan lanjutan. Subbab ini tidak menguraikan mekanisme elektrokimia, jenis atau penerapan pelapisan, rancangan proteksi, maupun prosedur pelaksanaannya.</p>
   <h4>Keterkaitan</h4>
@@ -1730,7 +1730,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutkan pekerjaan: (1) uraikan layanan dan batas operasinya; (2) petakan bagian yang terpapar dan geometri kritis; (3) daftar bentuk korosi yang masuk akal; (4) tentukan data yang perlu diukur; (5) bandingkan laju korosi terukur dengan CA dan umur target; (6) catat asumsi serta ketidakpastian. Untuk penapisan serangan seragam, umur pendekatan dapat dihitung dengan umur ≈ CA / CR apabila CR dinyatakan dalam mm/tahun dan CA dalam mm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebuah komponen memiliki CA 2,0 mm dan laju korosi seragam terukur 0,25 mm/tahun. Umur pendekatannya ialah 2,0 / 0,25 = 8 tahun. Jawaban: taksiran awal 8 tahun; hasil ini belum menjamin umur aktual apabila korosi setempat, perubahan operasi, atau ketidakpastian pengukuran belum dinilai.</p>
+  <p>Contoh: sebuah komponen memiliki CA 2,0 mm dan laju korosi seragam terukur 0,25 mm/tahun. Umur pendekatannya ialah 2,0 / 0,25 = 8 tahun. Jawaban: taksiran awal 8 tahun; hasil ini belum menjamin umur aktual apabila korosi setempat, perubahan operasi, atau ketidakpastian pengukuran belum dinilai. <strong>Latihan:</strong> Komponen memiliki CA 1,8 mm dan laju korosi seragam 0,30 mm/tahun; berapa umur pendekatannya? <em>(Petunjuk/kunci: 1,8 / 0,30 = 6 tahun; ini taksiran awal, bukan jaminan umur aktual.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas pengenalan lingkungan dan penapisan awal, bukan perancangan rinci, mekanisme elektrokimia, atau metode perlindungan.</p>
   <h4>Keterkaitan</h4>
@@ -1749,7 +1749,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan urutan pemeriksaan: dokumentasikan lokasi dan pola; catat dimensi serta arah alur atau retak; bandingkan gejala dengan bentuk korosi yang mungkin; lalu minta pemeriksaan lanjutan bila kerusakan tersembunyi atau kedalaman serangan belum diketahui. Jangan menyimpulkan laju korosi dari warna atau bentuk saja.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setelah pembongkaran, ditemukan lubang berdiameter sekitar 2 mm di bawah endapan pada pipa. Jawaban: pitting merupakan dugaan awal yang sesuai dengan lubang kecil, tetapi perlu pengukuran kedalaman dan pemeriksaan lokasi untuk memastikan bahwa itu bukan serangan celah atau kerusakan lain.</p>
+  <p>Contoh: setelah pembongkaran, ditemukan lubang berdiameter sekitar 2 mm di bawah endapan pada pipa. Jawaban: pitting merupakan dugaan awal yang sesuai dengan lubang kecil, tetapi perlu pengukuran kedalaman dan pemeriksaan lokasi untuk memastikan bahwa itu bukan serangan celah atau kerusakan lain. <strong>Latihan:</strong> Bentuk korosi apa yang patut diduga jika terlihat lubang-lubang kecil dan relatif dalam pada permukaan logam? <em>(Petunjuk/kunci: Pitting atau korosi sumuran; kedalaman dan lokasi serangan perlu diperiksa untuk memastikan diagnosis.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Daftar ini merupakan pengenalan bentuk klasik; diagnosis akhir memerlukan bukti inspeksi, riwayat operasi, dan karakterisasi material.</p>
   <h4>Keterkaitan</h4>
@@ -1768,7 +1768,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan tiap risiko dengan mencatat lokasi yang rentan, gejala yang dicari, metode inspeksi yang sesuai, dan konsekuensi bila luput terdeteksi. Untuk penapisan, gunakan laju kehilangan massa untuk perkiraan seragam, tetapi nilai pitting dan celah melalui pemeriksaan setempat serta pengukuran kedalaman; jangan menyamakan kedalaman maksimum dengan CR rata-rata.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh asumsi: inspeksi pipa pesisir menemukan penipisan umum rata-rata 0,20 mm/tahun, sementara satu lubang memiliki kedalaman terukur 1,2 mm setelah dua tahun layanan. Jawaban: laju rata-rata penipisan seragam adalah 0,20 mm/tahun; kedalaman lubang menunjukkan serangan setempat yang perlu dinilai terpisah. Angka ini adalah data ilustratif kasus, bukan nilai baku untuk semua pipa air laut.</p>
+  <p>Contoh asumsi: inspeksi pipa pesisir menemukan penipisan umum rata-rata 0,20 mm/tahun, sementara satu lubang memiliki kedalaman terukur 1,2 mm setelah dua tahun layanan. Jawaban: laju rata-rata penipisan seragam adalah 0,20 mm/tahun; kedalaman lubang menunjukkan serangan setempat yang perlu dinilai terpisah. Angka ini adalah data ilustratif kasus, bukan nilai baku untuk semua pipa air laut. <strong>Latihan:</strong> Dalam tiga tahun, kedalaman sebuah lubang korosi bertambah 0,9 mm; berapa laju pertambahan rata-ratanya? <em>(Petunjuk/kunci: 0,9 / 3 = 0,30 mm/tahun; nilai setempat ini perlu dinilai terpisah dari laju penipisan seragam.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Kasus ini tidak menetapkan material atau sistem perlindungan tertentu dan tidak menguraikan mekanisme elektrokimia; keputusan nyata memerlukan data air, operasi, inspeksi, serta kriteria desain proyek.</p>
   <h4>Keterkaitan</h4>
@@ -1787,7 +1787,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus kupon terverifikasi: CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Konversi: 1 mpy = 0,0254 mm/tahun. Untuk taksiran sederhana umur (tahun) = CA (mm) / CR (mm/tahun). Periksa kesesuaian satuan, substitusi angka, pembulatan, serta asumsi bahwa laju tetap selama periode taksiran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jika CA = 3,0 mm, umur pendekatan = 3,0 / 0,386 = 7,77 tahun. Jawaban: CR sekitar 0,386 mm/tahun dan umur hitung sekitar 7,77 tahun; angka umur bukan jaminan layanan, terutama bila terdapat korosi setempat atau laju berubah.</p>
+  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jika CA = 3,0 mm, umur pendekatan = 3,0 / 0,386 = 7,77 tahun. Jawaban: CR sekitar 0,386 mm/tahun dan umur hitung sekitar 7,77 tahun; angka umur bukan jaminan layanan, terutama bila terdapat korosi setempat atau laju berubah. <strong>Latihan:</strong> Jika CA 2,4 mm dan laju korosi terukur 0,20 mm/tahun, berapa umur pendekatan berdasarkan pembagian sederhana? <em>(Petunjuk/kunci: 2,4 / 0,20 = 12 tahun; hasil ini tidak menjamin umur layanan dan perlu ditinjau terhadap korosi setempat serta perubahan laju.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan ini merupakan perkiraan berdasarkan laju terukur dan CA yang tersedia; tidak menggantikan penilaian ketebalan minimum, ketidakpastian data, atau kriteria penerimaan proyek.</p>
   <h4>Keterkaitan</h4>
@@ -1806,7 +1806,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tandai tiap butir sebagai tersedia, perlu diverifikasi, atau belum tersedia; sertakan sumber data, tanggal, dan penanggung jawab. Hentikan kesimpulan umur pakai jika satuan tidak cocok, kondisi uji tidak mewakili layanan, atau kerusakan setempat belum dinilai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: catatan inspeksi memuat suhu dan CR, tetapi tidak mencatat ketebalan minimum maupun lokasi pitting. Jawaban: status belum siap untuk menyimpulkan umur aman; lengkapi pemetaan lokasi dan pengukuran kedalaman atau ketebalan sebelum kesimpulan lanjutan.</p>
+  <p>Contoh: catatan inspeksi memuat suhu dan CR, tetapi tidak mencatat ketebalan minimum maupun lokasi pitting. Jawaban: status belum siap untuk menyimpulkan umur aman; lengkapi pemetaan lokasi dan pengukuran kedalaman atau ketebalan sebelum kesimpulan lanjutan. <strong>Latihan:</strong> Apakah catatan inspeksi yang hanya memuat suhu dan laju korosi cukup untuk menyimpulkan umur aman jika ketebalan minimum dan lokasi pitting tidak dicatat? <em>(Petunjuk/kunci: Belum cukup; lengkapi data ketebalan minimum dan pemetaan serta kedalaman pitting.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya memberi pemeriksaan kesiapan; rincian elektrokimia ditempatkan pada Buku 14 dan rincian proteksi pada Buku 20–21.</p>
   <h4>Keterkaitan</h4>
@@ -1825,7 +1825,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan konversi 1 mpy = 0,0254 mm/tahun dan 1 mm/tahun ≈ 39,37 mpy. Untuk mengubah mpy ke mm/tahun, kalikan nilai mpy dengan 0,0254; untuk mengubah mm/tahun ke mpy, bagi nilai mm/tahun dengan 0,0254. Pertahankan angka penting yang sesuai dengan mutu data.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: CR sebesar 15,2 mpy dikonversi menjadi 15,2 × 0,0254 = 0,38608 mm/tahun, atau sekitar 0,386 mm/tahun. Jawaban: CR ≈ 0,386 mm/tahun; pembulatan mengikuti ketelitian pengukuran asal.</p>
+  <p>Contoh: laju korosi 8,5 mpy dikonversi dengan faktor 1 mpy = 0,0254 mm/tahun. Hasilnya 8,5 × 0,0254 = 0,2159 mm/tahun, atau sekitar 0,216 mm/tahun setelah pembulatan. Ketelitian hasil akhir sebaiknya tidak melebihi ketelitian data asal. <strong>Latihan:</strong> Konversikan 20 mpy menjadi mm/tahun. <em>(Petunjuk/kunci: 20 × 0,0254 = 0,508 mm/tahun.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Konversi ini menyamakan satuan panjang per waktu, bukan menyamakan metode pengukuran atau memastikan bahwa serangan berlangsung seragam.</p>
   <h4>Keterkaitan</h4>
