@@ -80,7 +80,7 @@
  <h4>Poin bahasan</h4><p>Pendekatan kuasi-1D memadai untuk nosel konvergen-divergen; sudut belok tajam menuntut analisis 2D. (Anderson, 2021)</p>
  <h4>Definisi &amp; notasi</h4><p>Kuasi-1D: A=A(x); 2D: sudut belok aliran theta dan sudut gelombang beta/mu.</p>
  <h4>Rumus &amp; prosedur</h4><p>Gunakan model sesederhana mungkin yang tetap menangkap fisika utama.</p>
- <h4>Contoh &amp; latihan</h4><p>Nosel roket dihitung awal dengan model kuasi-1D (Bab 5-7), sementara sirip atau baji supersonik membutuhkan kejut miring dan ekspansi Prandtl-Meyer 2D (Bab 11-14).</p>
+ <h4>Contoh &amp; latihan</h4><p>Nosel roket dengan perubahan luas ΔA/A=1,69 pada M=2,0 dihitung awal memakai model kuasi-1D (Bab 5-6), sedangkan baji supersonik bersudut belok θ=10° di M=2,0 dihitung memakai kejut miring dan Prandtl-Meyer 2D (Bab 11-14). Latihan: tentukan model yang tepat untuk pipa konstan bergesekan.</p>
  <h4>Batas Cakupan</h4><p>Simulasi 3D penuh viskos dibahas di Buku 12.</p>
  <h4>Keterkaitan</h4><p>Struktur pembacaan buku secara bertahap.</p>
  <h4>Kesalahan umum</h4><p>Memakai rumus kejut normal 1D untuk menganalisis sayap lancip bermiring 10°.</p>
@@ -290,7 +290,7 @@
  <h4>Poin bahasan</h4><p>Membaca satu kolom apa saja langsung mengunci seluruh baris kolom sifat lainnya. (Anderson, 2021)</p>
  <h4>Definisi &amp; notasi</h4><p>Pola kerja: diketahui P/P_0 → baca M → baca T/T_0 dan A/A*.</p>
  <h4>Rumus &amp; prosedur</h4><p>Lakukan interpolasi linier rapi bila angka berada di antara dua baris tabel.</p>
- <h4>Contoh &amp; latihan</h4><p>Bila P/P_0 = 0,200 pada udara 1,4, baca M ≈ 1,707 dan T/T_0 ≈ 0,632. Periksa kembali memakai rumus analitik.</p>
+ <h4>Contoh &amp; latihan</h4><p>Bila P/P_0 = 0,200 pada udara 1,4, baca M ≈ 1,708 dan T/T_0 ≈ 0,631. Periksa kembali memakai rumus analitik.</p>
  <h4>Batas Cakupan</h4><p>Tabel berbeda untuk setiap nilai gamma.</p>
  <h4>Keterkaitan</h4><p>Keterampilan cepat untuk Bab 5 hingga Bab 11.</p>
  <h4>Kesalahan umum</h4><p>Salah memilih kolom P/P_0 dengan P_02/P_01 kejut normal.</p>
@@ -391,7 +391,7 @@
  <h4>Poin bahasan</h4><p>Bentuk kurva tekanan internal nosel bergantung pada posisi P_b terhadap tiga tekanan ambang kritis. (Anderson, 2021)</p>
  <h4>Definisi &amp; notasi</h4><p>Ambang: P_1 (batas subsonik murni), P_2 (kejut normal tepat di ujung exit), P_3 (kondisi desain supersonik sempurna).</p>
  <h4>Rumus &amp; prosedur</h4><p>Hitung P_1, P_2, dan P_3 terlebih dahulu untuk memetakan semua rezim nosel secara pasti.</p>
- <h4>Contoh &amp; latihan</h4><p>Jika P_b berada di antara P_1 dan P_2, sebuah gelombang kejut normal duduk di dalam bagian divergen dan mengembalikan aliran menjadi subsonik menuju exit. Sebutkan rezim di antara P_2 dan P_3.</p>
+ <h4>Contoh &amp; latihan</h4><p>Jika P_b berada di antara P_1 dan P_2, sebuah gelombang kejut normal duduk di dalam bagian divergen dan mengembalikan aliran menjadi subsonik menuju exit. Contoh: untuk A_e/A*=2,0 dan P_0=500 kPa, didapat P_1≈469 kPa (batas subsonik, M_e=0,306), P_2≈248 kPa (kejut tepat di exit dari M_1=2,197), dan P_3≈46,8 kPa (desain ideal supersonik). Latihan: tentukan rezim bila P_b=350 kPa.</p>
  <h4>Batas Cakupan</h4><p>Mengasumsikan aliran bebas separasi lapisan batas pada dinding divergen.</p>
  <h4>Keterkaitan</h4><p>Menjadi peta jalan Bab 11.</p>
  <h4>Kesalahan umum</h4><p>Menganggap nosel C-D otomatis menghasilkan supersonik begitu ada aliran masuk.</p>
@@ -474,7 +474,7 @@
  <h4>Poin bahasan</h4><p>Energi total T_0 tetap konstan; entropi wajib naik sehingga hanya kompresi (M_1 lebih dari 1) yang sah secara fisis. (White &amp; Xue, 2021)</p>
  <h4>Definisi &amp; notasi</h4><p>rho_1 u_1 = rho_2 u_2; P_1 + rho_1 u_1² = P_2 + rho_2 u_2²; h_1 + u_1²/2 = h_2 + u_2²/2.</p>
  <h4>Rumus &amp; prosedur</h4><p>Eliminasi densitas dan kecepatan untuk memperoleh hubungan sifat hanya sebagai fungsi M_1.</p>
- <h4>Contoh &amp; latihan</h4><p>Dari persamaan energi, T_02 tepat sama dengan T_01 meski gas mengalami lonjakan entropi besar. Tuliskan syarat hukum II termodinamika s_2 ≥ s_1.</p>
+ <h4>Contoh &amp; latihan</h4><p>Dari persamaan energi, T_02 tepat sama dengan T_01 meski gas mengalami lonjakan entropi besar. Contoh: pada M_1=2,0 dan T_01=500 K, T_02 tetap 500 K sementara rasio P_02/P_01=0,7209 menghasilkan kenaikan entropi Δs = -R ln(0,7209) = -287×(-0,3273) ≈ 93,9 J/(kg·K) > 0. Latihan: hitung Δs untuk M_1=1,5 (P_02/P_01=0,9298).</p>
  <h4>Batas Cakupan</h4><p>Hanya untuk kejut normal stasioner gas sempurna.</p>
  <h4>Keterkaitan</h4><p>Menurunkan rumus eksplisit Bab 7C.</p>
  <h4>Kesalahan umum</h4><p>Menganggap tekanan stagnasi P_0 ikut konstan seperti T_0.</p>
@@ -736,7 +736,7 @@
  <h4>Poin bahasan</h4><p>Semua sifat P/P*, T/T*, P_0/P_0*, dan T_0/T_0* dibaca langsung dari satu kolom M. (Anderson, 2021)</p>
  <h4>Definisi &amp; notasi</h4><p>Rasio akhir = (sifat_2 / sifat*) / (sifat_1 / sifat*).</p>
  <h4>Rumus &amp; prosedur</h4><p>Langkah: cari T_02, hitung rasio T_02/T_0*, baca M_2, lalu hitung P_2 dan T_2.</p>
- <h4>Contoh &amp; latihan</h4><p>Pada pemanasan udara M_1=0,2 dari T_01=300 K menjadi T_02=600 K, kecepatan gas berlipat lebih dari dua kali lipat dan tekanan statis turun sedikit. Verifikasi memakai rasio T_0/T_0*.</p>
+ <h4>Contoh &amp; latihan</h4><p>Pada pemanasan udara M_1=0,2 dari T_01=300 K menjadi T_02=600 K, kecepatan gas berlipat lebih dari dua kali lipat dan tekanan statis turun sedikit. Contoh: untuk M_1=0,2 (T_01/T_0*=0,1736), pemanasan ke T_02=600 K memberi T_02/T_0*=0,3471 sehingga M_2≈0,295 (≈0,30), dengan P_2/P_1≈0,938 dan T_2/T_1≈1,97. Latihan: hitung M_2 jika T_02=900 K.</p>
  <h4>Batas Cakupan</h4><p>Mengabaikan perubahan komposisi gas akibat pembakaran.</p>
  <h4>Keterkaitan</h4><p>Menutup Bab 10.</p>
  <h4>Kesalahan umum</h4><p>Salah mengira tekanan statis naik saat gas dipanaskan di pipa terbuka.</p>
