@@ -985,7 +985,7 @@
 <h4>Tujuan</h4><p>Memisahkan segmen wicara dari keheningan dan derau latar sebelum transkripsi.</p>
 <h4>Poin bahasan</h4><p>VAD berbasis ambang energi dBFS gagal pada ruangan ramai atau dengung AC konstan. VAD saraf ringan seperti Silero VAD (ukuran sekitar 1–2 MB, latensi kurang dari 1 ms per chunk 30 ms) mengklasifikasikan probabilitas keberadaan suara manusia secara akurat dan cepat di CPU.</p>
 <h4>Definisi &amp; notasi</h4><p>Parameter utama VAD: threshold (baku 0,5), min_speech_duration_ms (250 ms), min_silence_duration_ms (300–500 ms), speech_pad_ms (100–250 ms).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Jalankan VAD pada sinyal 16 kHz mono sebelum Whisper. 2. Gabungkan segmen berdekatan yang terpisah jeda singkat di bawah min_silence_duration_ms. 3. Tambahkan speech_pad_ms di awal dan akhir agar konsonan awal/akhir tidak terpotong (Radford dkk., 2023).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Jalankan VAD pada sinyal 16 kHz mono sebelum Whisper. 2. Gabungkan segmen berdekatan yang terpisah jeda singkat di bawah min_silence_duration_ms. 3. Tambahkan speech_pad_ms di awal dan akhir agar konsonan awal/akhir tidak terpotong (Silero Team, 2021; Radford dkk., 2023).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: rekaman rapat 60 menit yang berisi 22 menit keheningan/jeda mengetik dapat dipangkas menjadi 38 menit wicara aktif, menghemat komputasi GPU sekitar 37% sekaligus menekan halusinasi. Latihan: hitung penghematan waktu proses jika 1 jam audio berdurasi aktif 42 menit diproses pada RTF 0,1.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas arsitektur internal RNN/LSTM pelatihan Silero VAD dari nol.</p>
 <h4>Keterkaitan</h4><p>Meningkatkan ketepatan seleksi segmen bersama no_speech_prob di Bab 14.E.</p>
@@ -1051,7 +1051,7 @@
 <h4>Poin bahasan</h4><p>WER memberi penalti 100% untuk satu kesalahan huruf (misal 'mengimplementasikan' vs 'mengimplementasi'). CER mengukur jarak edit di tingkat karakter sehingga adil untuk bahasa berimbuhan kaya (seperti Indonesia), bahasa tanpa spasi (Mandarin/Jepang), serta evaluasi awal model CTC.</p>
 <h4>Definisi &amp; notasi</h4><p>CER = (S_char + D_char + I_char) / N_char × 100%.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Hapus atau seragamkan spasi berlebih sesuai pedoman tolok ukur. 2. Hitung jarak Levenshtein per karakter. 3. Laporkan pasangan WER dan CER berdampingan agar mudah mendiagnosis apakah galat berupa salah eja kecil atau salah kata penuh (Jurafsky &amp; Martin, 2026).</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: kesalahan tunggal pada kata panjang 14 huruf 'administratif' → 'administrasi' menghasilkan WER kata = 100% (1/1) tetapi CER ≈ 15,4% (2/13). Latihan: hitung WER dan CER antara 'pembelajaran' dan 'pembalajaran'.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: kesalahan tunggal pada kata panjang 13 huruf 'administratif' → 'administrasi' menghasilkan WER kata = 100% (1/1) tetapi CER ≈ 15,4% (2/13). Latihan: hitung WER dan CER antara 'pembelajaran' dan 'pembalajaran'.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas metrik MER (Match Error Rate) atau WIL secara rinci.</p>
 <h4>Keterkaitan</h4><p>Sangat relevan untuk evaluasi fine-tuning karakter wav2vec 2.0 di Bab 12.</p>
 <h4>Kesalahan umum</h4><p>Memakai WER mentah pada transkripsi Mandarin atau Jepang yang tidak dipisahkan spasi sehingga WER menjadi tidak bermakna.</p>
@@ -1139,7 +1139,7 @@
 <h4>Tujuan</h4><p>Menyesuaikan model fondasi Whisper ke jargon domain baru tanpa melatih ulang seluruh parameter.</p>
 <h4>Poin bahasan</h4><p>Untuk domain spesifik (medis, hukum, teknis lokal), fine-tuning penuh Whisper large membutuhkan VRAM besar dan berisiko catastrophic forgetting. Adaptor LoRA (Low-Rank Adaptation) membekukan bobot asli dan hanya melatih matriks berperingkat rendah (kurang dari 2–5% total parameter).</p>
 <h4>Definisi &amp; notasi</h4><p>W' = W + B × A, di mana W berukuran d×d, A berukuran r×d, dan B berukuran d×r (lazim r=8–32).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Bekukan bobot dasar Whisper. 2. Pasang modul LoRA pada proyeksi q_proj dan v_proj di lapisan attention. 3. Latih pada 5–50 jam pasangan audio-teks domain dengan laju belajar 1e-4 hingga 1e-3. 4. Evaluasi baik pada domain baru maupun domain umum (pantau forgetting) (Yu &amp; Deng, 2015).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Bekukan bobot dasar Whisper. 2. Pasang modul LoRA pada proyeksi q_proj dan v_proj di lapisan attention. 3. Latih pada 5–50 jam pasangan audio-teks domain dengan laju belajar 1e-4 hingga 1e-3. 4. Evaluasi baik pada domain baru maupun domain umum (pantau forgetting) (Hu dkk., 2021).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: untuk matriks proyeksi 1.280×1.280 (1.638.400 parameter), LoRA dengan rank r=16 hanya menambahkan (1.280×16) + (16×1.280) = 40.960 parameter (2,5%). Latihan: hitung penghematan jumlah parameter latih untuk rank r=8 pada dimensi 1.024×1.024.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas rincian penurunan matematis dekomposisi matriks singular SVD.</p>
 <h4>Keterkaitan</h4><p>Melengkapi pilihan adaptasi CTC penuh pada Bab 12.</p>
@@ -1180,7 +1180,7 @@
 <h4>Tujuan</h4><p>Memangkas ukuran memori model dan mempercepat komputasi matriks dengan dampak WER minimal.</p>
 <h4>Poin bahasan</h4><p>Kuantisasi mengonversi bobot floating-point 32-bit menjadi presisi lebih rendah (FP16, INT8, atau INT4). Pada runtime seperti CTranslate2 (faster-whisper) dan whisper.cpp, kuantisasi INT8 memangkas kebutuhan VRAM/RAM hingga ~4× lipat dengan kenaikan WER biasanya sangat kecil (kurang dari 0,3%).</p>
 <h4>Definisi &amp; notasi</h4><p>Estimasi memori bobot: FP32 = 4 byte/param, FP16 = 2 byte/param, INT8 = 1 byte/param, INT4 = 0,5 byte/param.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Pada GPU dengan Tensor Core, uji FP16 atau INT8_FLOAT16 terlebih dahulu. 2. Pada CPU, gunakan INT8 (CTranslate2 atau Q5_0/Q8_0 di whisper.cpp). 3. Selalu bandingkan WER pada set uji setelah kuantisasi (Radford dkk., 2023).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Pada GPU dengan Tensor Core, uji FP16 atau INT8_FLOAT16 terlebih dahulu. 2. Pada CPU, gunakan INT8 (CTranslate2 atau Q5_0/Q8_0 di whisper.cpp). 3. Selalu bandingkan WER pada set uji setelah kuantisasi (SYSTRAN, 2023).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Whisper large-v3 (1,55 miliar parameter) memerlukan ~6,2 GB dalam FP32, ~3,1 GB dalam FP16, dan hanya ~1,55 GB dalam INT8 (belum termasuk KV-cache dan aktivasi). Latihan: hitung perkiraan ukuran bobot FP16 dan INT8 untuk Whisper medium (769M parameter).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas teori kalibrasi quantization-aware training (QAT) secara matematis.</p>
 <h4>Keterkaitan</h4><p>Menggunakan metrik RTF dari Bab 16.D untuk memvalidasi keuntungan nyata.</p>
@@ -1192,7 +1192,7 @@
 <h4>Tujuan</h4><p>Memilih mesin eksekusi produksi sesuai platform server GPU, CPU, maupun perangkat edge.</p>
 <h4>Poin bahasan</h4><p>Implementasi referensi PyTorch asli dirancang untuk kejelasan riset, bukan kecepatan produksi. Faster-whisper (berbasis CTranslate2 C++) menawarkan kecepatan 2–4× lebih tinggi dengan memori lebih hemat; ONNX Runtime / Sherpa-ONNX ideal untuk model CTC/Conformer; whisper.cpp sangat portabel di CPU Apple Silicon, Linux, dan ponsel.</p>
 <h4>Definisi &amp; notasi</h4><p>Optimasi utama: operator fusion, KV-cache terkelola, eksekusi C++/CUDA terkompilasi tanpa overhead Python GIL.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan faster-whisper (batching atau compute_type=float16/int8) untuk layanan batch server GPU. 2. Gunakan whisper.cpp dengan akselerasi Metal/AVX2 untuk aplikasi desktop lokal. 3. Hindari menjalankan inferensi PyTorch eager mode mentah untuk trafik tinggi (Radford dkk., 2023).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Gunakan faster-whisper (batching atau compute_type=float16/int8) untuk layanan batch server GPU. 2. Gunakan whisper.cpp dengan akselerasi Metal/AVX2 untuk aplikasi desktop lokal. 3. Hindari menjalankan inferensi PyTorch eager mode mentah untuk trafik tinggi (SYSTRAN, 2023).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: migrasi transkripsi 1 jam audio dari PyTorch Whisper standar ke faster-whisper FP16 pada GPU kelas menengah dapat memangkas waktu dari beberapa menit menjadi puluhan detik sekaligus mengurangi separuh VRAM. Latihan: pilih runtime optimal untuk aplikasi catatan rapat offline Windows/macOS tanpa internet.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas skrip instalasi driver CUDA atau kompilasi silang Android NDK.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan efisiensi infrastruktur untuk aplikasi skala besar Bab 19–20.</p>
@@ -1204,7 +1204,7 @@
 <h4>Tujuan</h4><p>Memaksimalkan utilisasi GPU dan memangkas kedalaman decoder pada trafik batch besar.</p>
 <h4>Poin bahasan</h4><p>GPU mencapai efisiensi puncak saat memproses banyak segmen secara paralel (batched inference). Untuk model seperti Distil-Whisper atau large-v3-turbo, jumlah lapisan decoder dipangkas drastis (misal dari 32 menjadi 2–4 lapis) dengan pengetahuan disuling dari model besar (teacher-student distillation).</p>
 <h4>Definisi &amp; notasi</h4><p>Kecepatan decoder sebanding terbalik dengan jumlah lapis decoder yang dievaluasi berulang per token.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Kelompokkan segmen audio hasil VAD berdasarkan panjang serupa (bucketing) sebelum membentuk batch. 2. Hindari mencampur klip 2 detik dengan klip 29 detik dalam satu batch (memboroskan padding). 3. Uji Distil-Whisper atau large-v3-turbo untuk menggandakan throughput (Radford dkk., 2023).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Kelompokkan segmen audio hasil VAD berdasarkan panjang serupa (bucketing) sebelum membentuk batch. 2. Hindari mencampur klip 2 detik dengan klip 29 detik dalam satu batch (memboroskan padding). 3. Uji Distil-Whisper atau large-v3-turbo untuk menggandakan throughput (Gandhi dkk., 2023; Radford dkk., 2023).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: pemangkasan decoder dari 32 lapis ke 4 lapis pada large-v3-turbo mengurangi komputasi langkah per token secara drastis sambil mempertahankan encoder 32 lapis yang kuat terhadap bising. Latihan: jelaskan mengapa encoder Whisper hanya dijalankan 1× per jendela 30 detik sedangkan decoder dijalankan hingga puluhan/ratusan kali.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas resep loss KL-divergence penuh untuk melatih distilasi dari nol.</p>
 <h4>Keterkaitan</h4><p>Berkaitan dengan desain varian turbo pada Bab 13.D.</p>
@@ -1422,7 +1422,7 @@
 <details open>
 <summary><h2>Daftar Pustaka Utama</h2></summary>
 <ol>
-<li>Jurafsky, D., &amp; Martin, J. H. (2026). Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition with Language Models, 3rd Edition draft (rilis 19 Agustus 2026). Stanford University. https://web.stanford.edu/~jurafsky/slp3/</li>
+<li>Jurafsky, D., &amp; Martin, J. H. (2026). Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition with Language Models, 3rd Edition draft (naskah daring). Stanford University. https://web.stanford.edu/~jurafsky/slp3/</li>
 <li>Radford, A., Kim, J. W., Xu, T., Brockman, G., McLeavey, C., &amp; Sutskever, I. (2023). Robust Speech Recognition via Large-Scale Weak Supervision. Proceedings of the 40th International Conference on Machine Learning (ICML 2023), PMLR 202. https://arxiv.org/abs/2212.04356</li>
 <li>Baevski, A., Zhou, H., Mohamed, A., &amp; Auli, M. (2020). wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations. Advances in Neural Information Processing Systems (NeurIPS 2020). https://arxiv.org/abs/2006.11477</li>
 <li>Graves, A., Fernández, S., Gomez, F., &amp; Schmidhuber, J. (2006). Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks. Proceedings of the 23rd International Conference on Machine Learning (ICML 2006). https://www.cs.toronto.edu/~graves/icml_2006.pdf</li>
@@ -1430,5 +1430,9 @@
 <li>Povey, D., Ghoshal, A., Boulianne, G., Burget, L., Glembek, O., Goel, N., Hannemann, M., Motlicek, P., Qian, Y., Schwarz, P., Silovsky, J., Stemmer, G., &amp; Vesely, K. (2011). The Kaldi Speech Recognition Toolkit. IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU 2011). https://www.danielpovey.com/files/2011_asru_kaldi.pdf</li>
 <li>Yu, D., &amp; Deng, L. (2015). Automatic Speech Recognition: A Deep Learning Approach. Springer-Verlag London. ISBN 978-1-4471-5778-6. https://doi.org/10.1007/978-1-4471-5779-3</li>
 <li>Rabiner, L., &amp; Juang, B.-H. (1993). Fundamentals of Speech Recognition. Prentice Hall.</li>
+<li>Hu, E. J., Shen, Y., Wallis, P., Allen-Zhu, Z., Li, Y., Wang, S., Wang, L., &amp; Chen, W. (2021). LoRA: Low-Rank Adaptation of Large Language Models. arXiv:2106.09685. https://arxiv.org/abs/2106.09685</li>
+<li>Gandhi, S., von Platen, P., &amp; Rush, A. M. (2023). Distil-Whisper: Robust Knowledge Distillation via Large-Scale Pseudo Labelling. arXiv:2311.00430. https://arxiv.org/abs/2311.00430</li>
+<li>Silero Team. (2021). Silero VAD: Pre-trained Enterprise-Grade Voice Activity Detector. GitHub. https://github.com/snakers4/silero-vad</li>
+<li>SYSTRAN. (2023). faster-whisper: Faster Whisper Transcription with CTranslate2. GitHub. https://github.com/SYSTRAN/faster-whisper</li>
 </ol>
 </details>
