@@ -2,3166 +2,2647 @@
 
 <h2>Daftar Bab Buku 23</h2>
 
-<p><strong>Batas Cakupan:</strong> Pembentukan planet (<em>core accretion</em> vs <em>disk instability</em>); migrasi dan resonansi orbit; <em>hot Jupiter</em> dan pembentukan; sistem mirip atau berbeda dari Tata Surya; pasang surut bintang (<em>tidal locking</em>); evolusi jangka panjang sistem; peran sambaran dan dinamika chaos. TIDAK membahas fisika awan molekul secara detail (milik Buku 28 (Astrofisika, Kosmologi, dan Relativitas)), dan tidak membahas pembentukan bintang (milik Buku 01 (Astrofisika, Kosmologi, dan Relativitas)).</p>
+<p><strong>Batas Cakupan:</strong> Pembentukan planet (core accretion vs disk instability); migrasi dan resonansi orbit; hot Jupiter dan pembentukan; sistem mirip atau berbeda dari Tata Surya; pasang surut bintang (tidal locking); evolusi jangka panjang sistem; peran sambaran dan dinamika chaos. TIDAK membahas fisika awan molekul secara detail (milik Buku 28 (Astrofisika, Kosmologi, dan Relativitas)), dan tidak membahas pembentukan bintang (milik Buku 01 (Astrofisika, Kosmologi, dan Relativitas))</p>
 
 <details>
-<summary><h2>Bab 1: Peta Evolusi Sistem Planet dan Batas Cakupan Buku 23</h2></summary>
-
-<p><strong>Catatan:</strong> Bab pembuka ini memetakan kedudukan Buku 23 dalam rumpun Eksoplanet dan Sistem Planet, menetapkan kerangka kronologis dari cakram protoplanetaris menuju arsitektur orbit dewasa, serta menyatukan konvensi satuan SI dan astronomi yang dipakai lintas bab.</p>
-
-  <details>
-  <summary><h3>A. Kedudukan Buku 23 di antara Buku Rumpun Eksoplanet dan Fisika Bintang</h3></summary>
-
-  <p><strong>Catatan:</strong> Menentukan batas peran Buku 23 agar pembaca memahami sambungan ke buku deteksi, atmosfer, dan pembentukan bintang tanpa pengulangan bahasan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan cakupan mekanika pembentukan serta evolusi sistem planet dari topik fisika awan molekul, pembentukan bintang, metode deteksi, dan karakterisasi atmosfer.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Peta seri Eksoplanet dan Sistem Planet (Buku 17–24); pemisahan tegas antara asal-usul dinamik dan observasi transit maupun kecepatan radial; posisi antarmuka terhadap Buku 01 (pembentukan bintang) dan Buku 28 (fisika awan molekul); peran arsitektur orbit sebagai jembatan menuju Buku 22 tentang habitabilitas.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sistem planet didefinisikan sebagai himpunan benda sekunder bermassa sub-bintang (massa $M_p \lesssim 13\,M_J$) yang terikat secara gravitasi pada bintang induk bermassa $M_*$. Evolusi sistem mencakup perubahan massa, komposisi, semi-sumbu mayor $a$, eksentrisitas $e$, dan inklinasi $i$ dari zaman cakram gas hingga usia miliaran tahun.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Susun matriks pemetaan 4 kolom (Topik, Nomor Buku Pemilik, Input yang Dipakai Buku 23, Keluaran yang Diserahkan). Tandai setiap besaran observasional seperti $R_p/R_*$ atau $K$ sebagai masukan eksternal, lalu verifikasi bahwa seluruh derivasi pembentukan, migrasi, pasang surut, dan chaos berada eksklusif di Buku 23.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pemetaan: ketika membahas rantai resonansi TRAPPIST-1, Buku 23 memakai rasio periode dan massa hasil TTV Agol dkk. (2021) [DOI: 10.3847/PSJ/abd022] tanpa menurunkan ulang pemodelan kurva cahaya transit (milik Buku 18 dan Buku 20). Latihan: petakan tiga topik—pembentukan garis salju, spektroskopi CO2 atmosfer, dan instabilitas Merkurius—ke buku pemilik yang tepat beserta satu alasan fisik.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya menetapkan navigasi buku dan antarmuka disiplin. Fisika awan molekul (milik Buku 28), keruntuhan inti protostellar (milik Buku 01), serta algoritma ekstraksi sinyal TESS (milik Buku 24) tidak dibahas di sini.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Berfungsi sebagai titik berangkat bagi seluruh Bab 2–18 dan menyambung langsung ke subbab linimasa evolusi (Bab 1.B). Merujuk ringkasan survei eksoplanet dari Buku 17 sebagai konteks populasi.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh fenomena eksoplanet wajib dijelaskan dari nol di satu buku sehingga mengaburkan batas antara mekanisme deteksi dan fisika dinamika planet.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Linimasa Fisis: Dari Cakram Muda hingga Sistem Planet Dewasa</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyusun urutan fase evolusi planet berdasarkan bukti pengamatan bintang muda dan simulasi pembentukan modern (Armitage 2020; Drazkowska dkk. 2023).</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengurutkan enam rezim evolusi planet beserta rentang waktu karakteristik dan proses fisik dominan pada tiap rezim.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Tahap cakram protoplanetaris kaya gas ($t \approx 0\text{–}10$ Myr); pertumbuhan debu menjadi kerikil dan planetesimal ($<1$ Myr); perakitan inti dan akresi gas raksasa sebelum gas habis ($1\text{–}5$ Myr); fase tumbukan raksasa pasca-cakram ($10\text{–}100$ Myr); penataan ulang dinamik dan ketidakstabilan tipe Nice ($10\text{–}500$ Myr); evolusi sekuler, pasang surut, dan chaos ($0{,}5\text{–}10$ Gyr).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Waktu evolusi $t$ diukur sejak kondensasi inklusi kaya kalsium–aluminium (CAI) pertama pada Tata Surya ($t = 0$, usia $\approx 4{,}567$ Gyr) atau sejak kelas-II T Tauri pada bintang muda. $1\,\mathrm{Myr} = 10^6\,\mathrm{tahun}$ dan $1\,\mathrm{Gyr} = 10^9\,\mathrm{tahun}$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung waktu bebas-jatuh cakram $t_{\mathrm{ff}}$ untuk membandingkan skala keruntuhan dengan umur cakram; 2) Bandingkan laju akresi gas terhadap laju fotoevaporasi $\dot{M}_{\mathrm{gas}} \sim M_{\mathrm{disk}}/\tau_{\mathrm{disk}}$; 3) Tentukan apakah suatu planet raksasa harus menyelesaikan amplop gasnya sebelum $t \approx 3\text{–}10$ Myr berdasarkan fraksi cakram inframerah berlebih pada gugus muda.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: gugus bintang berusia 3 Myr umumnya masih mempertahankan sekitar separuh cakram gasnya, sehingga inti Jupiter harus mencapai massa kritis $\sim 10\,M_\oplus$ dalam jendela tersebut agar sempat mengakresi amplop $\sim 300\,M_\oplus$ (Pollack dkk. 1996). Latihan: tempatkan pembentukan Bulan ($\sim 30\text{–}100$ Myr), <em>Grand Tack</em> ($<5$ Myr), dan migrasi <em>hot Jupiter</em> sekuler ($1\text{–}5$ Gyr) pada sumbu logaritmik waktu.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Penanggalan radioisotop meteorit (misalnya Hf–W atau Pb–Pb) hanya dikutip sebagai patokan kronologis, bukan diturunkan fisika nuklirnya. Detail mikromekanisme setiap fase diserahkan ke Bab 2–17.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Membuka kerangka waktu bagi Bab 2 (cakram gas), Bab 5–8 (akresi), dan Bab 16–17 (evolusi jangka panjang); bergantung pada batas disiplin di Bab 1.A.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan waktu pembentukan planet batuan dengan usia cakram gas, padahal tahap tumbukan raksasa Bumi berlangsung puluhan juta tahun sesudah gas lenyap.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Hirarki Skala Waktu: Orbit, Termal, Viskos, dan Pasang Surut</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan dan membandingkan lima skala waktu dasar agar pembaca terbiasa memilih aproksimasi adiabatik atau sekuler yang sah.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung dan mengurutkan periode orbit, waktu pendinginan Kelvin–Helmholtz, waktu viskos cakram, waktu migrasi, serta waktu sinkronisasi pasang surut untuk satu sistem contoh.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Skala waktu dinamik/Keplerian $\tau_{\mathrm{dyn}} = \Omega_K^{-1}$; skala waktu viskos cakram $\tau_\nu = r^2/\nu$; skala waktu termal amplop planet $\tau_{\mathrm{KH}}$; skala waktu migrasi planet–cakram $\tau_{\mathrm{mig}}$; skala waktu pasang surut $\tau_{\mathrm{tide}}$; pemisahan skala sebagai syarat pendekatan rata-rata sekuler.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\Omega_K = \sqrt{GM_*/r^3}$ adalah frekuensi sudut Keplerian ($\mathrm{rad\,s^{-1}}$); $\nu = \alpha c_s H$ adalah viskositas kinematik ($\mathrm{m^2\,s^{-1}}$); $G = 6{,}67430\times 10^{-11}\,\mathrm{m^3\,kg^{-1}\,s^{-2}}$; $1\,\mathrm{AU} = 1{,}495978707\times 10^{11}\,\mathrm{m}$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan langkah: (1) hitung $\tau_{\mathrm{dyn}} = (r^3/GM_*)^{1/2}$; (2) tentukan $\tau_\nu = r^2/\nu$ dari rasio aspek $H/r$ dan parameter $\alpha$; (3) periksa rasio $\tau_{\mathrm{dyn}}/\tau_\nu \ll 1$ untuk membenarkan asumsi cakram quasi-tunak; (4) bandingkan $\tau_{\mathrm{mig}}$ terhadap umur cakram $\tau_{\mathrm{disk}}$ guna menilai apakah planet bertahan dari jatuh ke bintang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pada $r = 1\,\mathrm{AU}$ di sekitar bintang $1\,M_\odot$ ($H/r = 0{,}05$, $\alpha = 10^{-3}$): $\tau_{\mathrm{dyn}} \approx 0{,}159\,\mathrm{tahun}$, sedangkan $\nu/(\Omega_K r^2) = \alpha (H/r)^2 = 2{,}5\times 10^{-6}$, menghasilkan $\tau_\nu \approx 6{,}4\times 10^4\,\mathrm{tahun}$. Latihan: hitung ulang $\tau_\nu$ di $r = 30\,\mathrm{AU}$ dengan $H/r = 0{,}08$ dan jelaskan mengapa cakram luar berevolusi jauh lebih lambat. Rujukan skala waktu cakram dan dinamika: Armitage (2020), Astrophysics of Planet Formation (Cambridge University Press).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan teori gangguan kanonis penuh atau mekanisme fotoevaporasi EUV/FUV (dibahas pada Bab 2.E).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi bahasa kuantitatif bersama bagi Bab 2 (viskositas), Bab 9–10 (migrasi), Bab 15 (pasang surut), dan Bab 17 (chaos). Memerlukan urutan fase dari Bab 1.B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur satuan tahun dengan detik di dalam persamaan $\Omega_K$, atau memakai nilai $\tau_\nu$ dari satu radius untuk seluruh cakram tanpa memperhitungkan ketergantungan $r$.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Konvensi Satuan SI, Satuan Astronomi, dan Analisis Dimensi Lintas Bab</h3></summary>
-
-  <p><strong>Catatan:</strong> Menstandarkan konversi besaran massa, panjang, energi, dan fluks serta teknik pengecekan dimensi untuk semua penurunan fisika di buku ini.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengonversi konstanta astronomi ($M_\odot$, $M_J$, $M_\oplus$, $\mathrm{AU}$, $\mathrm{pc}$) ke satuan SI dan memverifikasi konsistensi dimensi rumus astrofisika.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Konstanta acuan IAU 2015 ($GM_\odot$, $GM_J$, $GM_\oplus$, $R_\odot$, $R_\oplus$); hubungan massa Jupiter ($317{,}8\,M_\oplus$) dan massa Bumi ($5{,}972\times 10^{24}\,\mathrm{kg}$); penulisan tak-berdimensi seperti $M_p/M_*$, $H/r$, $\tau_S$, dan $Q$ Toomre; teknik analisis dimensi Buckingham-$\Pi$ untuk memperkirakan laju akresi.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi massa: $M_*$ bintang, $M_p$ planet, $M_c$ inti padat, $M_{\mathrm{env}}$ amplop gas; panjang: $a$ semi-sumbu mayor, $r$ jarak radial heliosentrik, $R_p$ jari-jari planet, $R_H$ jari-jari Hill; $1\,\mathrm{AU} = 1{,}496\times 10^{11}\,\mathrm{m}$; $M_\odot = 1{,}9885\times 10^{30}\,\mathrm{kg}$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Nyatakan besaran target dalam kombinasi $G$, $M_*$, $r$, dan $\Sigma$; 2) Tulis eksponen dimensi $[M]$, $[L]$, $[T]$ dan selesaikan sistem linear tiga persamaan; 3) Uji konstanta numerik hasil pengamatan terhadap bentuk tak-berdimensi agar terhindar dari galat orde besar.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: energi ikat gravitasi planet Bumi $|U| \sim (3/5)GM_\oplus^2/R_\oplus \approx 2{,}24\times 10^{32}\,\mathrm{J}$, setara dengan kecepatan lepas $v_{\mathrm{esc}} = \sqrt{2GM_\oplus/R_\oplus} \approx 11{,}19\,\mathrm{km\,s^{-1}}$. Latihan: periksa dimensi rumus jari-jari Hill $R_H = a[M_p/(3M_*)]^{1/3}$ dan hitung nilai $R_H$ Jupiter dalam AU dan $R_\oplus$ (gunakan $a=5{,}204\,\mathrm{AU}$). Rujukan konstanta astronomi: Prša dkk. (2016), AJ 152:41 (IAU 2015 Resolution B3).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Konversi fotometri magnitudo dan sistem koordinat langit ekuatorial tidak dibahas di sini karena tergolong materi Buku 18 dan Buku 19.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Dipakai langsung sebagai tabel acuan di seluruh Bab 2–18 dan mendukung perhitungan skala waktu pada Bab 1.C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai $M_J = 300\,M_\oplus$ secara kasar saat menghitung rasio periode/massa resonansi sensitif atau memperlakukan $\Sigma$ sebagai densitas volume alih-alih rapat massa permukaan ($\mathrm{kg\,m^{-2}}$).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Keterlacakan Sumber Primer, Ketidakpastian Model, dan Data Eksoplanet</h3></summary>
-
-  <p><strong>Catatan:</strong> Menetapkan tata cara membedakan hasil observasi terukur, teori analitik, dan keluaran simulasi numerik beserta ketidakpastiannya.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi keandalan klaim evolusi planet dengan membedakan bukti empiris, asumsi model, dan batas statistik katalog seperti NASA Exoplanet Archive.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Peran jurnal telaah sejawat (<em>ApJ</em>, <em>A&A</em>, <em>MNRAS</em>, <em>AJ</em>, <em>PSJ</em>, <em>Nature</em>, <em>Science</em>, <em>ARAA</em>); katalog publik (NASA Exoplanet Archive, Exoplanet.eu); pembedaan tiga kelas pernyataan: fakta teramati, inferensi model, dan hipotesis bersaing; dokumentasi ketidakpastian parameter ($\sigma$ dan rentang posterior); masalah degenerasi antara migrasi, kehilangan atmosfer, dan kondisi awal.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Metrik kualitas data: galat relatif massa $\sigma_{M_p}/M_p$, galat jari-jari $\sigma_{R_p}/R_p$, serta parameter ketidakpastian model seperti faktor kualitas pasang surut $Q$ yang kerap hanya diketahui hingga satu–dua orde besar ($10^1\text{–}10^6$).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan protokol tiga langkah pada setiap klaim baru: (1) identifikasi sumber primer (penulis, tahun, DOI/arXiv); (2) catat parameter bebas yang tidak teramati langsung (misalnya $\alpha$, $k_2/Q$, atau profil $\Sigma_0$); (3) periksa apakah kesimpulan bertahan bila parameter bebas diubah satu orde besar.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perkiraan umur ketidakstabilan dinamis TRAPPIST-1 bergantung pada massa planet dari Agol dkk. (2021) dan parameter pasang surut $k_2/Q \sim 10^{-3}\text{–}10^{-2}$ (arXiv:2207.05336); karena itu stabilitas $>1\,\mathrm{Gyr}$ dilaporkan sebagai probabilitas, bukan kepastian mutlak. Latihan: klasifikasikan tiga klaim berikut ke observasi/model/hipotesis—lembah radius $1{,}8\,R_\oplus$, <em>Grand Tack</em>, dan waktu Lyapunov 5 Myr Merkurius.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas prosedur analisis statistik Bayesian atau kode MCMC secara mendalam; fokus pada literasi sumber dan pelaporan ketidakpastian fisika planet.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi standar verifikasi bukti untuk seluruh Bab 2–18 dan berpuncak pada evaluasi terbuka di Bab 18.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyebut hasil simulasi numerik dengan satu set kondisi awal sebagai fakta empiris yang tidak terbantahkan tanpa menyebut rentang parameter bebasnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Peta Konflik Model dan Kriteria Verifikasi Fisika</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyediakan kerangka evaluatif lintas bab agar pembaca memahami bagaimana teori bersaing diuji secara kuantitatif.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan protokol uji tiga langkah (konsistensi dimensi, rentang skala waktu, dan kecocokan multi-observabel) saat membandingkan dua hipotesis evolusi planet.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Contoh pasangan model bersaing dalam Buku 23: akresi kerikil vs planetesimal (Bab 5–6), akresi inti vs ketidakstabilan cakram (Bab 7–8), migrasi cakram vs eksentrisitas tinggi (Bab 12), serta instabilitas Nice awal vs terlambat (Bab 16); pentingnya falsifikasi lewat data baru alih-alih penyesuaian parameter bebas.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio prediksi observabel O_1/O_2; derajat kebebasan model N_param; kriteria konsistensi multi-observabel.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan satu observabel pembeda antar-dua model (misalnya korelasi [Fe/H] atau obliquitas λ); 2) Periksa prediksi masing-masing model beserta rentang parameter bebasnya; 3) Catat bukti mana yang dapat menggugurkan salah satu hipotesis.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam perdebatan asal-usul hot Jupiter, pengukuran obliquitas proyeksi λ di sekitar bintang panas (Winn dkk. 2010, ApJL 718:L145) menjadi pembeda tajam antara migrasi cakram tenang dan migrasi eksentrisitas tinggi. Latihan: rancang satu uji falsifikasi sederhana antara model akresi inti dan ketidakstabilan cakram untuk planet raksasa di 100 AU.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan analisis statistik Bayesian/BIC formal; hanya merumuskan disiplin uji fisis yang dipakai konsisten sepanjang Bab 2–18.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 1 sebagai kompas metodologis bagi seluruh buku sebelum memasuki struktur cakram protoplanetaris di Bab 2.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan kemampuan sebuah model mencocokkan satu data tunggal setelah penyetelan banyak parameter bebas sebagai bukti kebenaran fisik mutlak.</p>
-
-  </details>
-
+<summary><h2>Bab 1: Peta Evolusi Sistem Planet dari Cakram ke Stabilitas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan alur waktu evolusi sistem planet sejak kondensasi padat di dalam cakram protoplanet hingga tercapainya arsitektur orbit jangka panjang, tanpa mengulang fisika runtuhnya awan molekul (Buku 28) maupun pembentukan bintang (Buku 01).</p>
+<details>
+<summary><h3>A. Skala Waktu Astrofisika dari Nebula hingga Sistem Dewasa</h3></summary>
+<p><strong>Brief:</strong> Menyusun kronologi orde besaran dari disipasi gas cakram hingga stabilitas gigatahun sistem planet.</p>
+<h4>Tujuan</h4>
+<p>Mampu mengurutkan lima fase utama evolusi sistem planet beserta skala waktunya menggunakan satuan megatahun (Myr) dan gigatahun (Gyr).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Disipasi cakram gas protoplanet berlangsung sekitar 1–10 Myr menurut pengamatan inframerah berlebih bintang muda</li>
+<li>Pertumbuhan inti planet kebumian selesai dalam 10–100 Myr setelah gas menguap</li>
+<li>Migrasi orbital dan penangkapan resonansi terjadi terutama saat gas masih hadir</li>
+<li>Hamburan planet-planet dan evolusi pasang surut dapat berlangsung ratusan Myr hingga beberapa Gyr</li>
+<li>Tata Surya berusia 4,568 Gyr berdasarkan penanggalan isotop Pb-Pb inklusi kaya Ca-Al (CAI)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Definisikan t_disk sebagai umur cakram gas (s atau Myr), t_acc sebagai waktu akresi planet, dan t_dyn = P = 2 pi sqrt(a^3 / (G M_*)) sebagai periode orbit Kepler.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung waktu orbit lokal: P = sqrt(a^3 / M_*) dalam tahun jika a dalam AU dan M_* dalam M_Sun.</li>
+<li>Bandingkan rasio t_disk / P pada jarak 0,1 AU, 1 AU, dan 30 AU untuk melihat berapa kali putaran orbit terjadi sebelum gas habis.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk bintang 1 M_Sun dengan umur cakram t_disk = 3 Myr = 3 x 10^6 tahun: di 1 AU (P = 1 tahun), planet mengalami 3 x 10^6 orbit; di 30 AU (P = 164,3 tahun), hanya sekitar 18.258 orbit. Hal ini menjelaskan mengapa akresi di bagian luar jauh lebih lambat.</p>
+<ul><li>Latihan meniru: Hitung jumlah putaran orbit selama t_disk = 5 Myr untuk protoplanet di a = 5,2 AU mengelilingi bintang 0,8 M_Sun.</li><li>Latihan mengubah: Mengapa umur cakram bintang bermassa rendah (M_* = 0,1 M_Sun) cenderung lebih panjang dibanding bintang masif tipe B?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memetakan garis waktu evolusi planet; proses runtuhnya awan molekul diserahkan ke Buku 28 dan nukleosintesis bintang ke Buku 01.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi kerangka kronologis bagi Bab 2 hingga Bab 18.</p>
+<p><strong>Sumber:</strong> Armitage (2020), Astrophysics of Planet Formation, ed. 2, Cambridge University Press, Bab 1; Williams &amp; Cieza (2011), Annu. Rev. Astron. Astrophys. 49, 67–117.</p>
+</details>
+<details>
+<summary><h3>B. Kondisi Awal: Garis Salju dan Gradien Komposisi Padatan</h3></summary>
+<p><strong>Brief:</strong> Menghubungkan profil temperatur cakram dengan posisi garis kondensasi volatil seperti H2O, CO2, dan CO.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung jarak garis salju air di cakram pasif yang dipanaskan radiasi bintang dan menafsirkan lonjakan kerapatan permukaan padatan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Garis salju air (water ice line) terjadi sekitar T_ice = 150–170 K pada tekanan nebula khas ~10^-4 bar</li>
+<li>Di luar garis salju, es air menambah kerapatan permukaan padatan Sigma_s sebesar faktor ~2 hingga 4 dibanding zona dalam yang kering</li>
+<li>Cakram aktif memiliki pemanasan viskos sehingga garis salju awal lebih jauh dan bergeser masuk saat laju akresi menurun</li>
+<li>Posisi garis salju menentukan batas komposisi planet kebumian berbatu versus inti raksasa gas dan raksasa es</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>T(r) adalah temperatur bidang tengah cakram (K), r_ice adalah jarak garis salju (AU), Sigma_s adalah kerapatan permukaan padatan (kg m^-2 atau g cm^-2), dan L_* adalah luminositas bintang (W atau L_Sun).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Aproksimasi cakram teriradiasi sederhana: T(r) ≈ 280 K (L_*/L_Sun)^(1/4) (r / 1 AU)^(-1/2).</li>
+<li>Selesaikan r_ice = 1 AU x (L_*/L_Sun)^(1/2) x (280 K / T_ice)^2.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk Matahari muda dengan L_* = 1,0 L_Sun dan T_ice = 170 K: r_ice = (280/170)^2 = 2,71 AU, tepat berada di sekitar sabuk asteroid utama modern. Untuk katai merah M_* = 0,2 M_Sun dengan L_* = 0,01 L_Sun: r_ice = 0,1 x 2,71 = 0,27 AU.</p>
+<ul><li>Latihan meniru: Hitung r_ice untuk bintang tipe A dengan L_* = 10 L_Sun jika T_ice = 160 K.</li><li>Latihan mengubah: Bagaimana pemanasan viskos pada laju akresi 10^-7 M_Sun/tahun mengubah posisi r_ice relatif terhadap rumus teriradiasi pasif?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada batas kondensasi planetesimal dan pengaruhnya pada pertumbuhan inti; kimia atmosfer eksoplanet dibahas pada buku atmosfer terpisah.</p>
+<h4>Keterkaitan</h4>
+<p>Memanfaatkan profil cakram dari Bab 2 dan mendasari perbedaan massa inti pada Bab 3 dan Bab 4.</p>
+<p><strong>Sumber:</strong> Hayashi (1981), Prog. Theor. Phys. Suppl. 70, 35–53; Lecar et al. (2006), Astrophys. J. 640, 1115–1118.</p>
+</details>
+<details>
+<summary><h3>C. Klasifikasi Sistem Planet Berdasarkan Energi dan Momentum Sudut</h3></summary>
+<p><strong>Brief:</strong> Membedakan arsitektur sistem planet melalui energi mekanik spesifik, momentum sudut, dan rasio massa bintang-planet.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung energi ikat orbit spesifik dan momentum sudut spesifik sistem dua benda serta membandingkan kekompakan arsitektur.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Energi mekanik spesifik orbit Kepler hanya bergantung pada sumbu semi-mayor a</li>
+<li>Momentum sudut spesifik bergantung pada a dan eksentrisitas e</li>
+<li>Sistem kompak seperti TRAPPIST-1 memiliki energi ikat jauh lebih besar per satuan massa daripada Tata Surya</li>
+<li>Konservasi momentum sudut total membatasi jalur migrasi dan hamburan tanpa adanya torsi eksternal</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>E_spec = -G M_* / (2a) dalam J kg^-1; h_spec = sqrt(G M_* a (1 - e^2)) dalam m^2 s^-1; mu = G M_* adalah parameter gravitasi standar.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung E_spec dan h_spec untuk setiap planet dalam satuan SI.</li>
+<li>Bandingkan h_spec / sqrt(G M_* a) = sqrt(1 - e^2) sebagai indikator penyimpangan dari orbit lingkaran.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Bumi (a = 1,496 x 10^11 m, e = 0,0167) mengorbit Matahari (G M_Sun = 1,327 x 10^20 m^3 s^-2): E_spec = -4,44 x 10^8 J/kg dan h_spec = 4,45 x 10^15 m^2/s. Planet TRAPPIST-1e (M_* = 0,0898 M_Sun, a = 0,02925 AU = 4,376 x 10^9 m): G M_* = 1,192 x 10^19 m^3 s^-2, sehingga E_spec = -1,36 x 10^9 J/kg (tiga kali lebih terikat!).</p>
+<ul><li>Latihan meniru: Hitung E_spec dan h_spec untuk Jupiter (a = 5,204 AU, e = 0,0489).</li><li>Latihan mengubah: Mengapa dua planet yang bertumbukan tak elastis sempurna harus membuang sebagian energi orbital menjadi panas tetapi mempertahankan vektor momentum sudut?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya meninjau besaran mekanika orbital dasar untuk klasifikasi evolusi; tidak mengulang penurunan lengkap hukum Kepler atau pengukuran RV (Buku 19).</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi dasar analisis torsi migrasi (Bab 7) dan defisit momentum sudut AMD (Bab 18).</p>
+<p><strong>Sumber:</strong> Murray &amp; Dermott (1999), Solar System Dynamics, Cambridge University Press, Bab 2; Lissauer (1993), Annu. Rev. Astron. Astrophys. 31, 129–174.</p>
+</details>
+<details>
+<summary><h3>D. Bukti Observasional Arsitektur Populasi dari Kepler, RV, dan Pencitraan</h3></summary>
+<p><strong>Brief:</strong> Menautkan fakta demografis populasi eksoplanet dengan kendala teori pembentukan dan evolusi sistem planet.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyebutkan empat pola populasi utama eksoplanet dan menghubungkannya dengan mekanisme evolusi spesifik.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Keberadaan hot Jupiter (~0,5–1% bintang mirip Matahari) menuntut migrasi atau pembentukan in situ ekstrem</li>
+<li>Kelimpahan super-Bumi dan sub-Neptunus (P &lt; 100 hari) sekitar 30–50% bintang tipe FGK menjadi norma galaksi</li>
+<li>Korelasi planet raksasa–metalitas bintang mendukung model akresi inti</li>
+<li>Pencitraan langsung mendeteksi raksasa gas muda pada orbit 10–100 AU seperti sistem HR 8799</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>eta_p adalah laju kemunculan planet (occurrence rate) per bintang; [Fe/H] adalah indeks metalitas logaritmik relatif terhadap Matahari.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Formulasi empiris korelasi metalitas Fischer-Valenti: eta_J ≈ 0,03 x 10^(2 [Fe/H]).</li>
+<li>Bandingkan laju kemunculan raksasa gas di [Fe/H] = -0,3, 0,0, dan +0,3.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Berdasarkan hukum empiris eta_J = 0,03 x 10^(2[Fe/H]): pada bintang miskin logam [Fe/H] = -0,3, eta_J = 0,03 x 10^(-0,6) ≈ 0,75%; pada [Fe/H] = 0,0, eta_J = 3,0%; pada [Fe/H] = +0,3, eta_J = 0,03 x 10^(0,6) ≈ 11,9% — lonjakan hampir 16 kali lipat.</p>
+<ul><li>Latihan meniru: Hitung perkiraan eta_J untuk bintang dengan [Fe/H] = +0,15 menggunakan rumus Fischer-Valenti.</li><li>Latihan mengubah: Mengapa korelasi metalitas jauh lebih lemah untuk planet kecil (R &lt; 4 R_Earth) dibanding raksasa gas?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memanfaatkan statistik populasi untuk menguji teori evolusi; teknik deteksi transit dan RV telah dibahas pada Buku 17–19.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan data pengamatan langsung ke pembahasan akresi inti (Bab 3–4), hot Jupiter (Bab 11–12), dan arsitektur sistem (Bab 14).</p>
+<p><strong>Sumber:</strong> Fischer &amp; Valenti (2005), Astrophys. J. 622, 1102–1117; Winn &amp; Fabrycky (2015), Annu. Rev. Astron. Astrophys. 53, 409–447.</p>
+</details>
+<details>
+<summary><h3>E. Kriteria Keterbuktian Model: Dari Simulasi N-Benda hingga Data Nyata</h3></summary>
+<p><strong>Brief:</strong> Menetapkan cara membedakan model pembentukan yang dapat diuji secara fisis dari penyesuaian parameter berlebihan.</p>
+<h4>Tujuan</h4>
+<p>Mampu merancang matriks uji komparatif antara prediksi model teoretis dan observasi populasi aktual.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sintesis populasi planet (population synthesis) memetakan kondisi awal cakram ke distribusi massa–periode</li>
+<li>Bias deteksi pengamatan wajib dikoreksi sebelum membandingkan histogram simulasi dengan data Kepler atau RV</li>
+<li>Uji ortogonal meliputi oblikuitas bintang, rasio periode pasangan planet, komposisi inti, dan umur sistem</li>
+<li>Degenerasi model terjadi ketika dua jalur berbeda menghasilkan distribusi massa–jarak serupa</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>f_det(M_p, P) adalah kelengkapan deteksi survei; N_obs = N_true x f_det adalah jumlah deteksi yang diharapkan.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung laju kemunculan terkoreksi bias: eta_true = N_obs / (N_* x f_det).</li>
+<li>Identifikasi minimal dua observabel pembeda independen untuk memutus degenerasi antar model.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Survei mendeteksi 12 hot Jupiter di antara 3.000 bintang target dengan kelengkapan deteksi f_det = 0,40. Laju kemunculan terkoreksi adalah eta_true = 12 / (3.000 x 0,40) = 0,010 = 1,0%. Jika bias diabaikan, pengamat salah menyimpulkan 0,4%.</p>
+<ul><li>Latihan meniru: Jika 18 planet raksasa dingin ditemukan dari 2.000 bintang dengan f_det = 0,15, berapa nilai eta_true?</li><li>Latihan mengubah: Observabel fisik tambahan apa yang mampu membedakan hot Jupiter hasil migrasi cakram dari hasil mekanisme Lidov-Kozai?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Berfokus pada epistemologi uji model evolusi sistem planet, bukan algoritma pemrosesan kurva cahaya TESS (Buku 24).</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan pembaca mengevaluasi setiap perbandingan model pada Bab 6, Bab 11, dan Bab 13.</p>
+<p><strong>Sumber:</strong> Mordasini et al. (2009), Astron. Astrophys. 501, 1139–1160; Zhu &amp; Dong (2021), Annu. Rev. Astron. Astrophys. 59, 291–336.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Struktur dan Evolusi Cakram Protoplanetaris sebagai Tempat Lahir Planet</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membedah lingkungan fisis tempat pembentukan planet berlangsung: profil rapat massa permukaan dan suhu cakram, keseimbangan hidrostatik vertikal, mekanisme transpor momentum sudut, lokasi garis salju kimia, hingga akhir hayat cakram gas.</p>
-
-  <details>
-  <summary><h3>A. Model Minimum Mass Solar Nebula (MMSN) dan Profil Cakram Observasional</h3></summary>
-
-  <p><strong>Catatan:</strong> Memperkenalkan kerangka dasar distribusi massa gas dan debu awal Tata Surya (Weidenschilling 1977; Hayashi 1981) beserta koreksinya oleh survei ALMA.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan profil rapat massa permukaan gas $\Sigma_g(r)$ dan debu $\Sigma_d(r)$ model MMSN serta membandingkannya terhadap profil cakram protoplanetaris teramati.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Konstruksi MMSN dengan menambahkan kembali unsur volatil H/He ke massa planet Tata Surya; hukum pangkat $\Sigma_g(r) = 1700\,(r/\mathrm{AU})^{-3/2}\,\mathrm{g\,cm^{-2}}$; diskontinuitas debu di garis salju air ($\approx 2{,}7\,\mathrm{AU}$); kritik modern dari migrasi planet dan pengamatan ALMA (DSHARP) yang menunjukkan substruktur cincin–celah dan gradien lebih landai ($r^{-1}$).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\Sigma_g(r)$ rapat massa permukaan gas ($\mathrm{kg\,m^{-2}}$ atau $\mathrm{g\,cm^{-2}}$; $1\,\mathrm{g\,cm^{-2}} = 10\,\mathrm{kg\,m^{-2}}$); $\Sigma_d = Z_d\Sigma_g$ dengan fraksi debu awal $Z_d \approx 0{,}01$; radius dalam $r_{\mathrm{in}}$ dan radius luar $r_{\mathrm{out}}$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung massa total cakram via integral $M_{\mathrm{disk}} = \int_{r_{\mathrm{in}}}^{r_{\mathrm{out}}} 2\pi r\,\Sigma_g(r)\,dr$; 2) Terapkan nilai $r_{\mathrm{in}}=0{,}35\,\mathrm{AU}$ dan $r_{\mathrm{out}}=36\,\mathrm{AU}$ pada MMSN Hayashi; 3) Bandingkan massa padat lokal terhadap massa inti planet batuan dan raksasa untuk mengevaluasi kecukupan bahan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $\Sigma_g(r) = 1{,}7\times 10^4\,(r/\mathrm{AU})^{-3/2}\,\mathrm{kg\,m^{-2}}$, massa gas antara $0{,}35$ hingga $36\,\mathrm{AU}$ ialah $M_{\mathrm{disk}} \approx 2{,}5\times 10^{28}\,\mathrm{kg} \approx 0{,}013\,M_\odot$ (sekitar 13 kali massa Jupiter). Latihan: hitung massa padat di cincin $0{,}8\text{–}1{,}2\,\mathrm{AU}$ memakai $\Sigma_d = 71\,(r/\mathrm{AU})^{-3/2}\,\mathrm{kg\,m^{-2}}$ dan bandingkan dengan $M_\oplus$. Rujukan MMSN dan cakram protoplanetaris: Hayashi (1981), Prog. Theor. Phys. Suppl. 70:35; Andrews dkk. (2018), ApJL 869:L41.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas evolusi kimia awan molekul sebelum keruntuhan cakram (milik Buku 28) maupun pemrosesan interferometri ALMA.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyediakan profil latar $\Sigma_g(r)$ dan $\Sigma_d(r)$ bagi Bab 3 (hambatan aerodinamika), Bab 4 (instabilitas streaming), dan Bab 8 (instabilitas cakram). Mengacu pada konvensi satuan Bab 1.D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap MMSN sebagai profil universal yang pasti dimiliki setiap bintang, padahal migrasi planet membuat massa planet saat ini tidak mencerminkan posisi bahan aslinya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Keseimbangan Hidrostatik Vertikal, Suhu Midplane, dan Rasio Aspek H/R</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan struktur vertikal cakram isotermal yang menentukan ketebalan gas, profil tekanan radial, serta efisiensi pendinginan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan distribusi kerapatan vertikal Gaussian $\rho(r,z)$ dan menghitung tinggi skala tekanan $H(r)$ serta rasio aspek $H/r$ dari suhu midplane $T(r)$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Persamaan keseimbangan hidrostatik vertikal $\partial P/\partial z = -\rho g_z$; aproksimasi gravitasi bintang $g_z \approx \Omega_K^2 z$ untuk $z \ll r$; suhu midplane akibat iradiasi bintang ($T_{\mathrm{irr}} \propto r^{-1/2}$) vs pemanasan viskos dalam; profil Gaussian $\rho(z) = \rho_0\exp(-z^2/2H^2)$; sifat cakram <em>flared</em> ($H/r \propto r^{1/4}$).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$c_s = \sqrt{k_B T / (\mu m_p)}$ laju bunyi isotermal ($\mu \approx 2{,}34$ untuk gas H₂–He); $H = c_s/\Omega_K$ tinggi skala gas; $\rho_0 = \Sigma_g/(\sqrt{2\pi}H)$ rapat massa midplane; $k_B = 1{,}380649\times 10^{-23}\,\mathrm{J\,K^{-1}}$; $m_p = 1{,}6726\times 10^{-27}\,\mathrm{kg}$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $T(r)$ dari keseimbangan iradiasi $T_{\mathrm{eff}} \approx 20\,(r/100\,\mathrm{AU})^{-1/2}\,\mathrm{K}$ (untuk $\delta_{\mathrm{irr}}=0{,}1$, $1\,L_\odot$); 2) Hitung $c_s = \sqrt{k_B T/(\mu m_p)}$; 3) Bagi dengan $\Omega_K$ untuk memperoleh $H$ dan rasio aspek $H/r$; 4) Tentukan $\rho_0 = \Sigma_g/(\sqrt{2\pi}H)$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh di $r = 100\,\mathrm{AU}$ ($M_<em>=1\,M_\odot$, $T = 20\,\mathrm{K}$, $\mu = 2{,}34$): $c_s \approx 265\,\mathrm{m\,s^{-1}}$ dan $v_K \approx 2{,}98\times 10^3\,\mathrm{m\,s^{-1}}$, sehingga $H/r = c_s/v_K \approx 0{,}089$. Di $r = 1\,\mathrm{AU}$ dengan $T=280\,\mathrm{K}$, $H/r \approx 0{,}033$. Latihan: buktikan bahwa $T \propto r^{-1/2}$ menghasilkan cakram </em>flared* dengan $H/r \propto r^{1/4}$. Rujukan struktur vertikal cakram teriradiasi: Chiang & Goldreich (1997), ApJ 490:368; Xu dkk. (2024).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi cakram tipis ($H/r \ll 1$) dan gravitasi diri gas diabaikan; efek gravitasi diri cakram masif dipindahkan ke Bab 8.A.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Parameter $H/r$ dan $c_s$ menjadi masukan langsung bagi Bab 3.B (kecepatan henti debu), Bab 8.A (kriteria Toomre $Q$), dan Bab 9.C (torsi migrasi Tipe I). Memakai $\Sigma_g$ dari Bab 2.A.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai $H/r$ konstan di seluruh radius cakram atau melupakan faktor $\sqrt{2\pi}$ saat mengubah $\Sigma_g$ menjadi $\rho_0$.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Viskositas α Shakura–Sunyaev, MRI, dan Zona Mati (Dead Zones)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguraikan bagaimana cakram mengangkut momentum sudut ke luar sehingga gas dapat mengalir ke bintang sekaligus membentuk perangkap tekanan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan mekanisme transpor momentum sudut (viskositas molekuler vs turbulensi $\alpha$ dan angin cakram MHD) serta menjelaskan terbentuknya zona mati akibat ionisasi rendah.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Keterbatasan viskositas molekuler yang terlalu kecil; parametrisasi turbulen $\nu = \alpha c_s H$ (Shakura & Sunyaev 1973); ketidakstabilan magnetorotasi/MRI (Balbus & Hawley 1991; Gammie 1996); zona mati midplane pada $r \approx 1\text{–}10\,\mathrm{AU}$ karena perisai sinar kosmik & sinar-X; peran angin magnetohidrodinamika (MHD disk winds) dalam model modern.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\alpha$ parameter viskositas tak-berdimensi ($10^{-4} \lesssim \alpha \lesssim 10^{-2}$); laju akresi tunak $\dot{M} = 3\pi\nu\Sigma_g$ (jauh dari batas dalam); bilangan Reynolds magnetik $Rm = c_s H / \eta_O$ dengan resistivitas Ohmik $\eta_O$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\nu = \alpha c_s H$ untuk nilai $\alpha$ terpilih; 2) Tentukan laju akresi tunak $\dot{M} = 3\pi\nu\Sigma_g$; 3) Evaluasi waktu hidup lokal $\tau_\nu = r^2/(3\nu)$; 4) Identifikasi batas tepi dalam zona mati ($T \approx 1000\,\mathrm{K}$) di mana ionisasi termal logam alkali memicu kembali MRI.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh di $r = 1\,\mathrm{AU}$ dengan $\Sigma_g = 1{,}7\times 10^4\,\mathrm{kg\,m^{-2}}$, $H/r = 0{,}04$, $v_K = 29{,}8\,\mathrm{km\,s^{-1}}$, dan $\alpha = 10^{-3}$: $\nu = \alpha (H/r)^2 r v_K \approx 7{,}1\times 10^9\,\mathrm{m^2\,s^{-1}}$, sehingga $\dot{M} = 3\pi\nu\Sigma_g \approx 1{,}1\times 10^{15}\,\mathrm{kg\,s^{-1}} \approx 1{,}8\times 10^{-8}\,M_\odot\,\mathrm{yr^{-1}}$. Latihan: hitung perubahan $\dot{M}$ bila $\alpha$ turun ke $10^{-4}$ di dalam zona mati dan jelaskan penumpukan gas di tepinya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Derivasi penuh persamaan induksi MHD non-ideal tiga dimensi berada di luar cakupan buku ini; yang dipakai adalah hasil ambang ionisasi untuk struktur cakram.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menentukan lokasi tekanan maksimum yang menjebak debu (Bab 3.E) serta kondisi viskositas yang mengendalikan pembukaan celah planet (Bab 10.A). Bergantung pada $H/r$ Bab 2.B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap $\alpha$ adalah konstanta fisika universal di seluruh cakram, padahal nilai efektifnya berubah drastis antara lapisan atas terionisasi dan midplane zona mati.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Garis Salju (Snow Lines) Air, CO₂, dan CO serta Implikasi Komposisi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghubungkan profil suhu cakram dengan transisi fase senyawa volatil utama yang menentukan anggaran padat dan rasio C/O planet.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung posisi radial garis salju air dan memprediksi perubahan rasio unsur karbon-terhadap-oksigen (C/O) pada gas dan padat di kedua sisi garis salju.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Suhu sublimasi $T_{\mathrm{sub}}$: H₂O ($\approx 150\text{–}170\,\mathrm{K}$), CO₂ ($\approx 47\text{–}70\,\mathrm{K}$), dan CO ($\approx 20\text{–}25\,\mathrm{K}$); lonjakan kerapatan permukaan padat di luar garis salju air; evolusi migrasi garis salju ke dalam saat cakram mendingin; dampak pada rasio C/O atmosfer planet raksasa (Öberg dkk. 2011) dan pemisahan isotop/komposisi planet batuan vs raksasa.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$r_{\mathrm{snow}}$ radius garis salju (AU); tekanan uap jenuh Clausius–Clapeyron $P_{\mathrm{sat}}(T)$; rasio elemental gas $(\mathrm{C/O})_{\mathrm{gas}}$ dibandingkan nilai surya $(\mathrm{C/O})_\odot \approx 0{,}55$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ambil profil suhu $T(r) = T_0 (r/\mathrm{AU})^{-q}$; 2) Selesaikan $T(r_{\mathrm{snow}}) = T_{\mathrm{sub}}$ sehingga $r_{\mathrm{snow}} = (T_0/T_{\mathrm{sub}})^{1/q}\,\mathrm{AU}$; 3) Periksa bagaimana perpindahan garis salju mengubah lokasi kondensasi es; 4) Gunakan neraca massa C dan O untuk memperkirakan perubahan C/O gas ketika H₂O membeku.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $T(r) = 280\,(r/\mathrm{AU})^{-1/2}\,\mathrm{K}$ dan $T_{\mathrm{sub,H_2O}} = 170\,\mathrm{K}$, diperoleh $r_{\mathrm{snow}} = (280/170)^2 \approx 2{,}71\,\mathrm{AU}$—konsisten dengan batas asteroid kering vs kaya air. Untuk CO ($T_{\mathrm{sub}} = 25\,\mathrm{K}$) di cakram luar dingin $T(r)=200(r/\mathrm{AU})^{-1/2}$, garis salju CO berada di $r \approx 64\,\mathrm{AU}$. Latihan: hitung pergeseran $r_{\mathrm{snow,H_2O}}$ bila $T_0$ turun menjadi $200\,\mathrm{K}$ saat laju akresi viskos melemah.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Spektroskopi inframerah JWST untuk mengukur C/O eksosfer dibahas di Buku 21; subbab ini hanya memberikan kondisi awal kondensasi cakram.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi prasyarat untuk memahami dikotomi pertumbuhan planet di dalam vs di luar garis salju (Bab 6.E dan Bab 7.B). Memakai profil suhu Bab 2.B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap garis salju air selalu tetap di $2{,}7\,\mathrm{AU}$ sepanjang umur cakram atau berlaku sama untuk bintang katai M yang jauh lebih redup.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Disipasi Cakram: Akresi Viskos, Fotoevaporasi, dan Cakram Transisi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis bagaimana cakram gas lenyap dalam beberapa juta tahun sehingga mengunci jendela waktu pembentukan raksasa gas dan awal migrasi bebas-gas.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung waktu hidup cakram akibat kombinasi akresi viskos dan fotoevaporasi serta menafsirkan terbentuknya rongga dalam pada cakram transisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Profil penurunan laju akresi $\dot{M}(t)$ seiring waktu; fotoevaporasi termal akibat radiasi UV/sinar-X bintang induk (EUV/FUV/X-ray); radius gravitasi $r_g = GM_<em>/c_s^2$; mekanisme pembukaan celah </em>two-timescale clearing* saat $\dot{M}_{\mathrm{acc}} \approx \dot{M}_{\mathrm{wind}}$; fotoevaporasi eksternal oleh bintang OB di gugus padat; implikasi terhadap statistik fraksi cakram terhadap umur gugus.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$r_g$ radius gravitasi fotoevaporasi; $\dot{M}_{\mathrm{wind}}$ laju kehilangan massa angin ($M_\odot\,\mathrm{yr^{-1}}$); $\tau_{\mathrm{disk}}$ waktu hidup rata-rata cakram ($\approx 2\text{–}5\,\mathrm{Myr}$); fraksi cakram $f_{\mathrm{disk}}(t) \approx \exp(-t/\tau_{\mathrm{disk}})$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $r_g = GM_*/c_s^2$ untuk gas terionisasi EUV ($T \approx 10^4\,\mathrm{K}$, $c_s \approx 10\,\mathrm{km\,s^{-1}}$); 2) Evaluasi laju kehilangan massa efektif $\dot{M}_{\mathrm{wind}}$; 3) Tentukan saat $\dot{M}_{\mathrm{acc}}(t) < \dot{M}_{\mathrm{wind}}$ untuk menemukan waktu pembukaan rongga transisi; 4) Bandingkan $\tau_{\mathrm{disk}}$ dengan waktu pembentukan inti planet.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk bintang $1\,M_\odot$ dengan gas terionisasi EUV ($c_s = 10\,\mathrm{km\,s^{-1}}$): $r_g = GM_\odot/c_s^2 \approx 1{,}33\times 10^{12}\,\mathrm{m} \approx 8{,}9\,\mathrm{AU}$. Dengan massa cakram awal $0{,}02\,M_\odot$ dan $\dot{M}_{\mathrm{wind}} \sim 10^{-9}\,M_\odot\,\mathrm{yr^{-1}}$, cakram bagian dalam cepat dikosongkan begitu $\dot{M}_{\mathrm{acc}}$ turun di bawah $10^{-9}\,M_\odot\,\mathrm{yr^{-1}}$. Latihan: hitung $r_g$ untuk bintang katai M bermassa $0{,}1\,M_\odot$ dan interpretasikan implikasinya. Rujukan fotoevaporasi dan disipasi cakram: Alexander dkk. (2014), Protostars and Planets VI, Univ. Arizona Press.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rincian transfer radiasi UV di atmosfer atas cakram dan kimia fotodisosiasi tidak diturunkan di sini; cukup hasil ambang $\dot{M}_{\mathrm{wind}}$ dan $r_g$.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan lingkungan gas pada Bab 2 dan menetapkan batas waktu akhir bagi akresi gas (Bab 7.C) serta migrasi cakram (Bab 9–10).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira cakram menghilang secara seragam dan lambat di seluruh radius; kenyataannya pelepasan gas terjadi cepat (~0,1–0,5 Myr) setelah fase pembersihan fotoevaporasi terpicu.</p>
-
-  </details>
-
+<summary><h2>Bab 2: Struktur dan Skala Waktu Cakram Protoplanet</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merumuskan sifat fisis cakram gas dan debu protoplanet sebagai arena pembentukan serta migrasi planet, termasuk profil kerapatan, tekanan, aliran radial debu, dan disipasi gas.</p>
+<details>
+<summary><h3>A. Model Nebula Surya Bermassa Minimum (MMSN) dan Profil Kerapatan</h3></summary>
+<p><strong>Brief:</strong> Menurunkan perkiraan massa minimum cakram protoplanet dari massa planet Tata Surya yang direkonstruksi dengan komposisi surya.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung kerapatan permukaan gas dan padatan pada jarak radial tertentu menggunakan model MMSN Hayashi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>MMSN mengasumsikan planet terbentuk di tempat asalnya tanpa migrasi besar</li>
+<li>Penambahan kembali H dan He untuk mengembalikan rasio komposisi surya (gas:debu ~100:1) menaikkan massa total ke ~0,01–0,02 M_Sun</li>
+<li>Profil kerapatan mengikuti hukum pangkat Sigma_g(r) = 1700 (r/1 AU)^(-3/2) g cm^-2</li>
+<li>Di luar garis salju (2,7 AU), koefisien padatan Sigma_s melonjak dari 7,1 menjadi 30 g cm^-2</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Sigma_g(r) adalah kerapatan permukaan gas (g cm^-2 atau kg m^-2); Sigma_s(r) adalah kerapatan permukaan padatan; M_disk = integral 2 pi r Sigma_g(r) dr.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Integralkan profil hukum pangkat Sigma_g(r) = Sigma_0 (r/r_0)^(-p) dari r_in hingga r_out.</li>
+<li>Untuk p = 3/2, M_disk = 4 pi Sigma_0 r_0^(3/2) (sqrt(r_out) - sqrt(r_in)).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Hitung massa gas MMSN antara r_in = 0,4 AU dan r_out = 30 AU dengan Sigma_0 = 1700 g cm^-2 = 1,7 x 10^4 kg m^-2 di r_0 = 1 AU = 1,496 x 10^11 m: M_disk = 4 pi (1,7 x 10^4) (1,496 x 10^11)^2 (sqrt(30) - sqrt(0,4)) = 2,32 x 10^28 kg ≈ 0,0116 M_Sun.</p>
+<ul><li>Latihan meniru: Hitung massa padatan MMSN total antara 0,4 AU dan 2,7 AU jika Sigma_s,0 = 7,1 g cm^-2 (p = 3/2).</li><li>Latihan mengubah: Mengapa sistem planet kompak yang ditemukan Kepler sering memerlukan kerapatan padatan 3–10 kali lipat MMSN (model MMEN)?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memodelkan cakram sebagai kondisi awal planet; proses akresi bintang pusat dibahas pada Buku 01.</p>
+<h4>Keterkaitan</h4>
+<p>Profil Sigma_g(r) ini menjadi input langsung untuk perhitungan torsi migrasi Tipe I (Bab 7) dan laju pertumbuhan planetesimal (Bab 3).</p>
+<p><strong>Sumber:</strong> Hayashi (1981), Prog. Theor. Phys. Suppl. 70, 35–53; Chiang &amp; Laughlin (2013), Mon. Not. R. Astron. Soc. 431, 3444–3455.</p>
+</details>
+<details>
+<summary><h3>B. Keseimbangan Hidrostatik Vertikal dan Rasio Aspek Cakram</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana gravitasi vertikal bintang diseimbangkan oleh gradien tekanan gas untuk menentukan ketebalan cakram.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung skala tinggi gas H dan rasio aspek H/r dari temperatur lokal cakram protoplanet.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Komponen vertikal gravitasi bintang g_z = Omega_K^2 z menarik gas ke bidang tengah</li>
+<li>Untuk cakram isotermal vertikal, profil kerapatan membentuk fungsi Gaussian rho(z) = rho_0 exp(-z^2 / (2 H^2))</li>
+<li>Rasio aspek H/r biasanya berkisar 0,03–0,10 dan membesar perlahan terhadap radius (flaring disk)</li>
+<li>Nilai H/r menentukan kekuatan torsi migrasi serta ambang pembukaan celah planet raksasa</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>H = c_s / Omega_K adalah skala tinggi tekanan (m); c_s = sqrt(k_B T / (mu m_H)) adalah kelajuan bunyi isotermal (m s^-1); mu ≈ 2,34 untuk gas H2-He; m_H = 1,673 x 10^-27 kg.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung kelajuan bunyi c_s dari temperatur lokal T.</li>
+<li>Hitung rasio aspek h = H/r = c_s / v_K, dengan v_K = sqrt(G M_* / r).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Di r = 1 AU mengelilingi Matahari (v_K = 29,78 km/s) dengan T = 280 K dan mu = 2,34: c_s = sqrt(1,381 x 10^-23 x 280 / (2,34 x 1,673 x 10^-27)) = 994 m/s. Maka H/r = 994 / 29.780 = 0,0334 (H ≈ 0,0334 AU ≈ 5,0 x 10^9 m).</p>
+<ul><li>Latihan meniru: Hitung c_s dan H/r di r = 5 AU jika T = 125 K (v_K = 13,32 km/s).</li><li>Latihan mengubah: Bagaimana efek flaring (H/r ~ r^(2/7)) mengubah fraksi radiasi bintang yang ditangkap oleh cakram luar?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Mengabaikan gravitasi diri vertikal cakram (valid saat parameter Toomre Q_T &gt;&gt; 1).</p>
+<h4>Keterkaitan</h4>
+<p>Rasio aspek h = H/r muncul kembali di kriteria pembukaan celah (Bab 8) dan batas Q_T pada Bab 5.</p>
+<p><strong>Sumber:</strong> Armitage (2020), Astrophysics of Planet Formation, ed. 2, Bab 2; Chiang &amp; Goldreich (1997), Astrophys. J. 490, 368–376.</p>
+</details>
+<details>
+<summary><h3>C. Viskositas Turbulen Alpha dan Evolusi Cakram Gas</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan pengangkutan momentum sudut keluar dalam cakram melalui viskositas efektif Shakura–Sunyaev.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung koefisien viskositas turbulen dan skala waktu evolusi viskos cakram gas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Viskositas molekuler gas terlalu kecil jutaan kali lipat untuk menjelaskan disipasi cakram dalam beberapa Myr</li>
+<li>Parameterisasi Shakura–Sunyaev menuliskan nu = alpha c_s H dengan alpha ~ 10^-4 hingga 10^-2</li>
+<li>Instabilitas magnetorotasional (MRI) mendorong turbulensi di daerah terionisasi, sedangkan dead zone memiliki alpha rendah</li>
+<li>Gas mengalir perlahan masuk ke bintang sementara momentum sudut dibawa keluar oleh sebagian kecil massa</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>nu = alpha c_s H adalah viskositas kinematik (m^2 s^-1); t_visc ≈ r^2 / nu adalah skala waktu difusi viskos (s).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung nu = alpha h^2 r v_K dengan h = H/r.</li>
+<li>Hitung skala waktu viskos t_visc = r^2 / nu = (alpha h^2 Omega_K)^(-1).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Di r = 10 AU (P = 31,6 tahun, Omega_K = 6,30 x 10^-9 s^-1), h = 0,05, dan alpha = 10^-3: t_visc = 1 / (10^-3 x 0,0025 x 6,30 x 10^-9) = 6,35 x 10^13 s ≈ 2,01 Myr. Bandingkan dengan skala waktu cakram teramati (~3 Myr).</p>
+<ul><li>Latihan meniru: Hitung t_visc pada r = 30 AU jika h = 0,06 dan alpha = 5 x 10^-4 mengelilingi bintang 1 M_Sun.</li><li>Latihan mengubah: Apa akibat penurunan alpha menjadi 10^-5 terhadap laju migrasi Tipe II sebuah Jupiter di 5 AU?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak membahas penurunan persamaan MHD penuh untuk MRI; hanya menggunakan parameterisasi alpha yang dipakai model evolusi planet.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi parameter kunci dalam laju migrasi Tipe II (Bab 8) dan pembukaan celah gas.</p>
+<p><strong>Sumber:</strong> Shakura &amp; Sunyaev (1973), Astron. Astrophys. 24, 337–355; Balbus &amp; Hawley (1991), Astrophys. J. 376, 214–233.</p>
+</details>
+<details>
+<summary><h3>D. Hambatan Aerodinamika, Bilangan Stokes, dan Drift Radial</h3></summary>
+<p><strong>Brief:</strong> Menganalisis mengapa partikel seukuran kerikil (mm–cm) hingga meter mengalami hanyutan radial cepat menuju bintang.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung kelajuan drift radial debu dan memahami penghalang meter (meter-size barrier).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Gas didukung sebagian oleh gradien tekanan negatif sehingga mengorbit sedikit lebih lambat dari kelajuan Kepler murni (sub-Keplerian)</li>
+<li>Partikel padat tidak merasakan tekanan gas sehingga bergerak lebih cepat dan mengalami angin depan (headwind)</li>
+<li>Kehilangan momentum sudut menarik partikel masuk paling cepat ketika bilangan Stokes St = 1</li>
+<li>Pada St ~ 1 di 1 AU (benda ~1 m), waktu drift hanya ~100 tahun sehingga menyulitkan pertumbuhan bertahap</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>eta = -(1/2) h^2 (d ln P / d ln r) adalah deviasi fraksional kelajuan gas sub-Keplerian; St = t_stop Omega_K adalah bilangan Stokes; v_drift = -2 eta v_K St / (1 + St^2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Tentukan faktor deviasi gas eta dari h dan gradien tekanan.</li>
+<li>Hitung laju drift radial maksimum saat St = 1: |v_drift,max| = eta v_K.</li>
+<li>Perkirakan skala waktu drift t_drift = r / |v_drift|.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Di r = 1 AU (v_K = 29.780 m/s) dengan h = 0,033 dan d ln P / d ln r = -2,75: eta = 0,5 x (0,033)^2 x 2,75 = 1,50 x 10^-3. Angin depan eta v_K = 44,6 m/s. Untuk St = 1, t_drift = 1,496 x 10^11 / 44,6 = 3,35 x 10^9 s ≈ 106 tahun!</p>
+<ul><li>Latihan meniru: Hitung laju drift radial v_drift untuk kerikil dengan St = 0,05 pada kondisi cakram yang sama di 1 AU.</li><li>Latihan mengubah: Mengapa jebakan tekanan (pressure bump) di tepi celah planet menghentikan drift radial dan menumpuk debu?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji gerak aerodinamika satu partikel; mekanisme agregasi kolektif dijelaskan pada Bab 3 dan Bab 4.</p>
+<h4>Keterkaitan</h4>
+<p>Mendasari alasan diperlukannya streaming instability dan kecepatan tinggi akresi kerikil (Bab 4).</p>
+<p><strong>Sumber:</strong> Weidenschilling (1977), Mon. Not. R. Astron. Soc. 180, 57–70; Birnstiel et al. (2012), Astron. Astrophys. 539, A148.</p>
+</details>
+<details>
+<summary><h3>E. Disipasi Cakram: Fotoevaporasi dan Angin Cakram MHD</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mekanisme pembersihan gas cakram yang menghentikan pembentukan raksasa gas dan migrasi berbasis cakram.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan efek fotoevaporasi internal oleh radiasi bintang induk dengan fotoevaporasi eksternal oleh bintang OB tetangga.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Fotoevaporasi memanaskan lapisan atas cakram oleh foton UV/sinar-X hingga melampaui kecepatan lepas lokal</li>
+<li>Jari-jari gravitasi r_g = G M_* / c_s^2 menandai batas tempat gas mulai terlepas bebas</li>
+<li>Fotoevaporasi internal membuka celah di ~1–10 AU yang memutus suplai gas ke cakram dalam (two-timescale clearing)</li>
+<li>Setelah cakram dalam menguras diri, gas yang tersisa lenyap cepat dalam ~10^5 tahun</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>r_g = G M_* / c_s,ion^2 adalah jari-jari gravitasi (m); c_s,ion ≈ 10 km s^-1 untuk gas hidrogen terionisasi (T ≈ 10^4 K).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung r_g untuk radiasi EUV (c_s,ion = 10 km/s) dan FUV (c_s,FUV ≈ 3 km/s).</li>
+<li>Bandingkan r_g dengan laju akresi viskos M_dot terhadap laju kehilangan massa fotoevaporasi M_dot_pe.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk bintang bermassa 1 M_Sun dengan gas terionisasi EUV (c_s = 10^4 m/s): r_g = 1,327 x 10^20 / 10^8 = 1,327 x 10^12 m ≈ 8,87 AU. Untuk gas FUV hangat (c_s = 3 x 10^3 m/s): r_g ≈ 98,6 AU.</p>
+<ul><li>Latihan meniru: Hitung r_g EUV untuk bintang bermassa 0,5 M_Sun.</li><li>Latihan mengubah: Mengapa fotoevaporasi yang terjadi saat raksasa gas sedang bermigrasi dapat 'membekukan' posisi orbit akhirnya (parking mechanism)?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Meninjau penguapan gas cakram protoplanet, bukan fotoevaporasi atmosfer planet dewasa yang dibahas di Bab 14.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup jendela waktu untuk akresi gas raksasa (Bab 3–5) dan migrasi cakram (Bab 7–8).</p>
+<p><strong>Sumber:</strong> Alexander et al. (2014), Protostars and Planets VI, 475–496; Owen et al. (2012), Mon. Not. R. Astron. Soc. 422, 1880–1901.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Pertumbuhan Debu, Hambatan Aerodinamika, dan Rintangan Meter</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menguraikan perjalanan partikel padat dari butir debu sub-mikrometer menuju kerikil sentimeter, termasuk gaya hambat gas yang memicu hanyutan radial cepat serta batas tumbukan yang menghalangi pertumbuhan langsung ke skala kilometer.</p>
-
-  <details>
-  <summary><h3>A. Koagulasi Debu Mikrometer ke Milimeter dan Dinamika Tumbukan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan pertumbuhan awal butir debu melalui gerak Brown, turbulensi, dan pengendapan vertikal sebelum efek aerodinamika mendominasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kecepatan relatif tumbukan debu akibat gerak Brown dan pengendapan serta menilai apakah tumbukan berujung pada penggumpalan (<em>sticking</em>) atau pemadatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Sumber kecepatan relatif $\Delta v$: gerak Brown, pengendapan vertikal ($z$), hanyutan radial, dan turbulensi eddy; peran gaya van der Waals pada butir mikrometer–silikat dan es air; fraktal agregat berpori vs pemadatan; kecepatan ambang fragmentasi $v_{\mathrm{frag}}$ ($\approx 1\,\mathrm{m\,s^{-1}}$ silikat vs lebih tinggi pada es—dengan catatan revisi eksperimen suhu rendah terbaru).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$s$ jari-jari butir (m), $\rho_s$ rapat massa material padat ($\approx 1000\text{–}3000\,\mathrm{kg\,m^{-3}}$), $\Delta v$ kecepatan relatif tumbukan ($\mathrm{m\,s^{-1}}$), $D_f$ dimensi fraktal agregat, $E_{\mathrm{surf}}$ energi permukaan spesifik.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung kecepatan termal Brown $v_{\mathrm{Br}} = \sqrt{8k_B T/(\pi m)}$; 2) Bandingkan energi kinetik tumbukan $\frac{1}{2}\mu_m \Delta v^2$ terhadap energi lekat permukaan; 3) Periksa apakah pertumbuhan berlangsung dalam mode <em>hit-and-stick</em> (menjaga porositas) atau pemadatan elastis-plastis.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua butir silikat $s = 1\,\mu\mathrm{m}$ ($\rho_s = 2500\,\mathrm{kg\,m^{-3}}$, $m \approx 1{,}05\times 10^{-14}\,\mathrm{kg}$) pada $T = 150\,\mathrm{K}$ memiliki $v_{\mathrm{Br}} \approx 6{,}3\times 10^{-4}\,\mathrm{m\,s^{-1}}$, jauh di bawah ambang fragmentasi sehingga mudah menempel. Latihan: hitung $v_{\mathrm{Br}}$ jika ukuran naik menjadi $s = 1\,\mathrm{mm}$ dan jelaskan mengapa gerak Brown tidak lagi mendorong pertumbuhan. Rujukan koagulasi debu: Blum & Wurm (2008), ARAA 46:21; Musiolik & Wurm (2019), ApJ 873:58.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pengukuran indeks polarisasi dan hamburan cahaya cakram muda untuk menguji ukuran debu hanya disinggung sebagai pembanding; fisika optiknya berada di luar cakupan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghasilkan ukuran awal partikel ($s \sim \mathrm{mm\text{–}cm}$) bagi analisis bilangan Stokes di Bab 3.B. Bergantung pada suhu dan kerapatan Bab 2.B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh butir es pasti 10 kali lebih lengket daripada silikat di segala suhu; eksperimen laboratorium pada suhu $<150\,\mathrm{K}$ menunjukkan daya lekat es juga menurun tajam.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bilangan Stokes, Rezim Epstein–Stokes, dan Waktu Henti Aerodinamika</h3></summary>
-
-  <p><strong>Catatan:</strong> Memformalkan kopling aerodinamika antara partikel padat dan gas cakram melalui waktu henti $t_{\mathrm{stop}}$ dan bilangan Stokes tak-berdimensi $\tau_S$.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih hukum hambatan Epstein atau Stokes dengan memeriksa perbandingan ukuran butir $s$ terhadap jalan bebas rata-rata gas $\lambda_{\mathrm{mfp}}$ lalu menghitung $\tau_S$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jalan bebas rata-rata gas $\lambda_{\mathrm{mfp}} = \mu m_p/(\rho_g \sigma_{\mathrm{mol}})$; rezim Epstein ($s < \frac{9}{4}\lambda_{\mathrm{mfp}}$) vs rezim Stokes ($s > \frac{9}{4}\lambda_{\mathrm{mfp}}$); definisi waktu henti $t_{\mathrm{stop}} = m v_{\mathrm{rel}}/|F_{\mathrm{drag}}|$; bilangan Stokes $\tau_S = \Omega_K t_{\mathrm{stop}}$; perilaku partikel terkopling erat ($\tau_S \ll 1$), kritis ($\tau_S \sim 1$), dan terlepas ($\tau_S \gg 1$).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\sigma_{\mathrm{mol}} \approx 2\times 10^{-19}\,\mathrm{m^2}$ penampang tumbukan molekul H₂; dalam rezim Epstein di midplane: $\tau_S = \frac{\pi}{2}\frac{\rho_s s}{\Sigma_g}$; waktu henti $t_{\mathrm{stop}}$ bersatuan detik.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\rho_0$ dan $\lambda_{\mathrm{mfp}}$ di lokasi $r$; 2) Uji syarat $s < \frac{9}{4}\lambda_{\mathrm{mfp}}$ untuk menentukan rezim Epstein; 3) Hitung $\tau_S = \frac{\pi}{2}\rho_s s/\Sigma_g$ (Epstein) atau $\tau_S = \frac{2\rho_s s^2\Omega_K}{9\rho_g c_s \lambda_{\mathrm{mfp}}}$ (Stokes); 4) Klasifikasikan respons partikel terhadap turbulensi dan hanyutan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh di $r = 1\,\mathrm{AU}$ ($\Sigma_g = 1{,}7\times 10^4\,\mathrm{kg\,m^{-2}}$, $\rho_s = 2000\,\mathrm{kg\,m^{-3}}$, $\lambda_{\mathrm{mfp}} \approx 1\,\mathrm{cm}$): untuk kerikil $s = 1\,\mathrm{cm}$ (batas Epstein), $\tau_S \approx \frac{\pi}{2}\frac{2000\times 0{,}01}{1{,}7\times 10^4} \approx 1{,}8\times 10^{-3}$. Untuk benda $s = 1\,\mathrm{m}$ di $r = 5\,\mathrm{AU}$ di mana $\lambda_{\mathrm{mfp}}$ membesar, $\tau_S$ mendekati 1. Latihan: cari jari-jari butir $s$ yang memberikan $\tau_S = 0{,}1$ pada $r = 10\,\mathrm{AU}$ dengan $\Sigma_g = 500\,\mathrm{kg\,m^{-2}}$. Rujukan hambatan aerodinamika Epstein–Stokes: Weidenschilling (1977), MNRAS 180:57; Armitage (2020).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rezim aliran turbulen Reynolds tinggi ($Re_p > 1$) yang melibatkan drag kuadratik tidak dibahas rinci; dibatasi pada rezim Epstein dan Stokes linear untuk kerikil.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Bilangan Stokes $\tau_S$ dipakai langsung di Bab 3.C (hanyutan radial), Bab 4.B (ambang <em>streaming instability</em>), dan Bab 6.A (efisiensi akresi kerikil).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus Epstein untuk bongkahan berukuran meter di cakram dalam yang padat tanpa memeriksa perbandingan $s$ dengan $\lambda_{\mathrm{mfp}}$.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Hanyutan Radial Cepat (Radial Drift Barrier) dan Gradien Tekanan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan mekanisme <em>headwind</em> gas sub-Keplerian yang menyebabkan benda berukuran sentimeter hingga meter jatuh ke bintang dalam skala ratusan tahun.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung fraksi perlambatan gas $\eta$, kecepatan hanyutan radial $v_r(\tau_S)$, dan waktu hidup hanyutan $t_{\mathrm{drift}}$ untuk membuktikan munculnya rintangan meter.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Keseimbangan gaya radial gas dengan gradien tekanan negatif $\partial P/\partial r < 0$; kecepatan gas sub-Keplerian $v_g = (1-\eta)v_K$; penurunan Weidenschilling (1977) untuk kecepatan hanyutan $v_r$; puncak hanyutan pada $\tau_S = 1$ dengan $|v_r|_{\max} = \eta v_K$; paradoks rintangan meter ($t_{\mathrm{drift}} \sim 10^2\text{–}10^3$ tahun di 1 AU).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\eta = -\frac{1}{2}\left(\frac{H}{r}\right)^2\frac{d\ln P}{d\ln r}$ parameter gradien tekanan tak-berdimensi; $v_r = -\frac{2\eta v_K}{\tau_S + \tau_S^{-1}}$; $t_{\mathrm{drift}} = r/|v_r|$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung kemiringan tekanan $p_\mathrm{slope} = d\ln P/d\ln r$ dari $\Sigma_g \propto r^{-s}$ dan $T \propto r^{-q}$; 2) Hitung $\eta = -\frac{1}{2}(H/r)^2 p_\mathrm{slope}$; 3) Masukkan $\tau_S$ ke rumus $v_r$; 4) Hitung $t_{\mathrm{drift}} = r/|v_r|$ dan bandingkan dengan skala waktu pertumbuhan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh di $r = 1\,\mathrm{AU}$ dengan $H/r = 0{,}05$, $p_{\mathrm{slope}} = -3{,}25$, dan $v_K = 29{,}78\,\mathrm{km\,s^{-1}}$: diperoleh $\eta = 4{,}06\times 10^{-3}$ dan $\eta v_K \approx 121\,\mathrm{m\,s^{-1}}$. Untuk $\tau_S = 1$, $v_r = -121\,\mathrm{m\,s^{-1}}$ sehingga $t_{\mathrm{drift}} \approx 39\,\mathrm{tahun}$! Latihan: hitung $v_r$ dan $t_{\mathrm{drift}}$ untuk kerikil $\tau_S = 10^{-2}$ di $r = 1\,\mathrm{AU}$ dan bandingkan dengan umur cakram $3\,\mathrm{Myr}$. Rujukan hanyutan radial: Weidenschilling (1977), MNRAS 180:57.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku untuk partikel terisolasi atau rasio debu-gas midplane rendah ($\rho_d/\rho_g \ll 1$); efek umpan balik balik-reaksi debu terhadap gas dibahas di Bab 4.A.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi motivasi utama perlunya mekanisme lompatan ukuran seperti perangkap debu (Bab 3.E) dan ketidakstabilan streaming (Bab 4). Memakai $\tau_S$ dari Bab 3.B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan tanda negatif pada $d\ln P/d\ln r$ atau mengira $\tau_S = 0$ (debu sangat kecil) mengalami hanyutan paling cepat; justru debu sangat kecil ikut terbawa arus gas.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Rintangan Pantulan (Bouncing) dan Fragmentasi Tumbukan</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengidentifikasi batas kecepatan tumbukan yang menghentikan koagulasi langsung pada skala milimeter–sentimeter sebelum rintangan hanyutan tercapai.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kecepatan relatif turbulen $\Delta v_{\mathrm{turb}}$ dan membandingkannya dengan kecepatan fragmentasi $v_{\mathrm{frag}}$ untuk menentukan ukuran maksimum butir $s_{\mathrm{frag}}$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Skala kecepatan turbulen Ormel & Cuzzi (2007) $\Delta v_{\mathrm{turb}} \approx \sqrt{3\alpha\tau_S}\,c_s$; definisi batas fragmentasi ($s_{\mathrm{frag}}$) dan batas hanyutan ($s_{\mathrm{drift}}$); peran <em>bouncing barrier</em> pada agregat kompak (Zsom dkk. 2010); distribusi ukuran keseimbangan koagulasi–fragmentasi MRN ($n(s) \propto s^{-3{,}5}$).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\tau_{S,\mathrm{frag}} \approx \frac{1}{3\alpha}\left(\frac{v_{\mathrm{frag}}}{c_s}\right)^2$; $v_{\mathrm{frag}}$ kecepatan ambang pecah ($\mathrm{m\,s^{-1}}$); $\alpha$ parameter turbulensi gas.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $c_s$ dan pilih nilai $\alpha$ serta $v_{\mathrm{frag}}$; 2) Tentukan $\tau_{S,\mathrm{frag}}$ dari persamaan keseimbangan turbulen; 3) Konversi ke jari-jari $s_{\mathrm{frag}}$ menggunakan rumus Epstein Bab 3.B; 4) Bandingkan $s_{\mathrm{frag}}$ dengan $s_{\mathrm{drift}}$ untuk menentukan rezim pembatas lokal.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh di $r = 1\,\mathrm{AU}$ ($c_s = 1000\,\mathrm{m\,s^{-1}}$, $\alpha = 10^{-3}$, $v_{\mathrm{frag}} = 1\,\mathrm{m\,s^{-1}}$ untuk silikat): $\tau_{S,\mathrm{frag}} \approx \frac{1}{3\times 10^{-3}}(10^{-3})^2 = 3{,}3\times 10^{-4}$, menghasilkan $s_{\mathrm{frag}}$ skala milimeter. Bila $\alpha$ turun ke $10^{-4}$, $s_{\mathrm{frag}}$ naik sepuluh kali lipat. Latihan: hitung $\tau_{S,\mathrm{frag}}$ pada $r = 5\,\mathrm{AU}$ untuk $c_s = 500\,\mathrm{m\,s^{-1}}$ dan $v_{\mathrm{frag}} = 10\,\mathrm{m\,s^{-1}}$. Rujukan batas fragmentasi dan pantulan: Ormel & Cuzzi (2007), A&A 466:413; Zsom dkk. (2010), A&A 513:A57.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas evolusi kimiawi permukaan es atau mikrofisika kisi kristal saat tumbukan; berfokus pada ukuran maksimum kerikil yang tersedia bagi proses planetesimal.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menentukan rentang $\tau_S$ kerikil yang benar-benar ada di cakram untuk Bab 4 (instabilitas streaming) dan Bab 6 (akresi kerikil). Bergantung pada Bab 3.B dan 3.C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan peran $\alpha$ dalam membatasi ukuran kerikil; pada zona mati ber-turbulensi rendah, partikel dapat tumbuh jauh lebih besar sebelum pecah.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Tekanan Maksimum (Pressure Bumps) dan Perangkap Debu</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana fitur struktur lokal cakram membalik arah gradien tekanan sehingga menghentikan hanyutan radial dan menumpuk kerikil.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan secara matematis bahwa di lokasi tekanan maksimum ($\partial P/\partial r = 0$) kecepatan hanyutan debu berubah tanda dan menuju nol, sehingga menciptakan perangkap debu.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Mekanisme pembalikan $v_r$ saat $d\ln P/d\ln r$ berubah dari negatif ke positif; penyebab fisis <em>pressure bump</em>: tepi luar zona mati, garis salju, tepi celah planet raksasa, dan pusaran (<em>vortex</em>) siklonik–antisiklonik; bukti cincin terang pada citra interferometri ALMA DSHARP (Andrews dkk. 2018); pengaruh lebar cincin terhadap ketahanan penumpukan debu.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Profil tekanan lokal Gaussian $P(r) = P_0\exp[-(r-r_0)^2/(2w^2)]$; lebar cincin $w$ (biasanya $w \gtrsim H$ agar stabil terhadap ketidakstabilan Rayleigh); rasio kontras densitas gas $A = P_{\max}/P_{\mathrm{bg}}$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Turunkan $d\ln P/d\ln r$ untuk profil Gaussian di sekitar $r_0$; 2) Evaluasi tanda $v_r$ untuk $r < r_0$ (hanyutan ke luar) dan $r > r_0$ (hanyutan ke dalam); 3) Periksa kriteria stabilitas Rayleigh untuk mencegah pusaran terpecah; 4) Estimasikan waktu akumulasi debu hingga $\rho_d/\rho_g \sim 1$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di sekitar $r_0 = 50\,\mathrm{AU}$ dengan lebar $w = 3\,\mathrm{AU}$, pada $r = 47\,\mathrm{AU}$ turunan $d\ln P/d\ln r = -(r-r_0)r/w^2 = +15{,}7 > 0$ sehingga partikel didorong ke luar menuju $50\,\mathrm{AU}$. Di $r = 53\,\mathrm{AU}$, turunan bernilai negatif sehingga partikel terdorong ke dalam. Latihan: hitung rasio $w/H$ minimum agar <em>pressure bump</em> di $r=10\,\mathrm{AU}$ ($H/r=0{,}05$) stabil secara hidrodinamik. Rujukan perangkap debu dan cincin ALMA: Pinilla dkk. (2012), A&A 538:A114; Andrews dkk. (2018), ApJL 869:L41.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Model transfer radiasi untuk merekonstruksi opasitas debu dari citra milimeter ALMA tidak diturunkan di sini; cukup implikasi dinamik penumpukannya.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan langsung ke Bab 4 (pembentukan planetesimal di lokasi penumpukan) dan terhubung ke efek celah planet di Bab 10.A. Menyelesaikan paradoks Bab 3.C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira perangkap debu menghentikan seluruh partikel secara sama rata; debu mikrometer ($	au_S \ll 10^{-3}$) tetap lolos terbawa difusi turbulen dan aliran gas.</p>
-
-  </details>
-
+<summary><h2>Bab 3: Akresi Inti Klasik: Planetesimal, Pertumbuhan Runaway, dan Oligarkis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme klasik pembentukan planet dari debu hingga planet raksasa melalui tumbukan planetesimal dan penangkapan selubung gas (core accretion).</p>
+<details>
+<summary><h3>A. Dari Debu ke Planetesimal: Streaming Instability</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana partikel padat melewati penghalang meter melalui konsentrasi kolektif dan keruntuhan gravitasi langsung.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan syarat rasio massa padat-ke-gas lokal untuk memicu streaming instability dan membentuk planetesimal 10–100 km.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Ketika kerapatan volume debu mendekati kerapatan gas (epsilon = rho_p / rho_g &gt;= 1), debu menyeret gas balik (back-reaction)</li>
+<li>Umpan balik ini memperlambat drift lokal sehingga kerikil berkerumun menjadi filamen rapat</li>
+<li>Jika kerapatan filamen melampaui batas Roche lokal, gugus kerikil runtuh secara gravitasi menjadi planetesimal berukuran 10–100 km</li>
+<li>Mekanisme ini melompati penghalang fragmentasi dan drift radial pada ukuran meter</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>epsilon = rho_p / rho_g adalah rasio kerapatan debu terhadap gas di bidang tengah; Z = Sigma_p / Sigma_g adalah metalitas lokal cakram.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Evaluasi ambang kestabilan: biasanya memerlukan Z &gt;= 0,02–0,04 untuk St ~ 0,01–0,1.</li>
+<li>Periksa apakah massa gugus melampaui kerapatan Roche rho_R = 9 M_* / (4 pi r^3).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Hitung kerapatan Roche di r = 1 AU mengelilingi Matahari: rho_R = 9 x 1,989 x 10^30 / (4 pi x (1,496 x 10^11)^3) = 4,25 x 10^-4 kg m^-3. Jika kerapatan gas bidang tengah rho_g ~ 10^-6 kg m^-3, gugus kerikil harus memampat sekitar 400 kali lipat untuk runtuh langsung.</p>
+<ul><li>Latihan meniru: Hitung rho_R di r = 30 AU (sabuk Kuiper purba) dan bandingkan dengan 1 AU.</li><li>Latihan mengubah: Mengapa streaming instability sangat peka terhadap tingkat turbulensi alpha cakram?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya menjelaskan transisi kerikil ke planetesimal awal; evolusi tumbukan raksasa antar embrio dibahas pada Bab 17.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan drift radial (Bab 2) dengan ketersediaan benih planetesimal untuk pertumbuhan runaway.</p>
+<p><strong>Sumber:</strong> Youdin &amp; Goodman (2005), Astrophys. J. 620, 459–469; Johansen et al. (2015), Sci. Adv. 1, e1500109.</p>
+</details>
+<details>
+<summary><h3>B. Fokus Gravitasi dan Pertumbuhan Runaway</h3></summary>
+<p><strong>Brief:</strong> Menurunkan faktor fokus gravitasi dan menunjukkan bagaimana planetesimal terbesar tumbuh paling cepat secara eksponensial.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung penampang tumbukan efektif dengan fokus gravitasi dan membandingkan laju pertumbuhan relatif d ln M / dt.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Gravitasi benda masif membelokkan lintasan planetesimal terdekat sehingga memperbesar penampang efektif tumbukan</li>
+<li>Selama dispersi kecepatan relatif v_rel lebih kecil dari kecepatan lepas permukaan v_esc, fokus gravitasi mendominasi</li>
+<li>Pada rezim ini, dM/dt sebanding dengan R^4 (bukan R^2), sehingga d ln M / dt sebanding dengan M^(1/3)</li>
+<li>Akibatnya massa terbesar melesat meninggalkan populasi sekitarnya (pertumbuhan runaway)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>F_g = 1 + (v_esc / v_rel)^2 adalah faktor fokus gravitasi; dM/dt = pi R^2 (1 + v_esc^2 / v_rel^2) rho_s v_rel; v_esc = sqrt(2 G M / R).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung kecepatan lepas v_esc dari massa dan jari-jari embrio.</li>
+<li>Tentukan faktor fokus gravitasi F_g dan laju pertumbuhan massa dM/dt.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Planetesimal berjari-jari R = 500 km dan kerapatan rho = 3.000 kg m^-3 memiliki massa M = 1,57 x 10^21 kg dan v_esc = sqrt(2 x 6,674 x 10^-11 x 1,57 x 10^21 / 5 x 10^5) = 648 m/s. Jika v_rel = 100 m/s, maka F_g = 1 + (648/100)^2 = 43,0 — penampang tumbukan meningkat 43 kali lipat!</p>
+<ul><li>Latihan meniru: Hitung F_g jika v_rel meningkat menjadi 500 m/s pada planetesimal yang sama.</li><li>Latihan mengubah: Apa yang terjadi pada fokus gravitasi ketika embrio mulai mengaduk kecepatan planetesimal kecil di sekitarnya?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Mengasumsikan v_rel konstan; umpan balik pengadukan dinamis (dynamical stirring) memicu rezim oligarkis di subbab berikutnya.</p>
+<h4>Keterkaitan</h4>
+<p>Memanfaatkan planetesimal dari Subbab A dan dilanjutkan oleh pertumbuhan oligarkis di Subbab C.</p>
+<p><strong>Sumber:</strong> Greenberg et al. (1978), Icarus 35, 1–26; Kokubo &amp; Ida (1996), Icarus 123, 180–191.</p>
+</details>
+<details>
+<summary><h3>C. Pertumbuhan Oligarkis dan Massa Isolasi Planetesimal</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan peralihan menuju beberapa embrio dominan yang tumbuh bersama sampai menguras zona makan masing-masing.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung jari-jari Hill dan massa isolasi planetesimal di cakram padat.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Ketika embrio tumbuh cukup besar, gravitasinya memanaskan kecepatan acak planetesimal di sekitarnya (v_rel naik sebanding dengan v_esc)</li>
+<li>Fokus gravitasi melemah sehingga pertumbuhan embrio terbesar melambat dan embrio lain ikut menyusul secara seragam</li>
+<li>Setiap embrio menguasai pita makan selebar beberapa jari-jari Hill (Delta a ≈ 10 R_H)</li>
+<li>Pertumbuhan berhenti sementara pada massa isolasi ketika semua planetesimal di pita makan telah tersapu</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>R_H = a (M_p / (3 M_*))^(1/3) adalah jari-jari Hill (m); M_iso = (2 pi a Delta a Sigma_s)^(3/2) / (3 M_*)^(1/2) adalah massa isolasi planetesimal.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung jari-jari Hill R_H untuk massa percobaan M_p.</li>
+<li>Dengan Delta a = 10 R_H, hitung M_iso = (20 pi a^2 Sigma_s)^(3/2) / sqrt(3 M_*).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Di r = 1 AU dalam MMSN (Sigma_s = 7,1 g cm^-2 = 71 kg m^-2, M_* = 1,989 x 10^30 kg): 20 pi a^2 Sigma_s = 9,98 x 10^25 kg. Maka M_iso = (9,98 x 10^25)^(3/2) / sqrt(5,967 x 10^30) = 4,08 x 10^23 kg ≈ 0,068 M_Earth (sekitar 64% massa Mars).</p>
+<ul><li>Latihan meniru: Hitung M_iso di r = 5,2 AU di luar garis salju dengan Sigma_s = 30 g cm^-2 (300 kg m^-2) / 5,2^(3/2) ≈ 25,3 kg m^-2.</li><li>Latihan mengubah: Mengapa pembentukan Bumi (1 M_Earth) di 1 AU membutuhkan fase tumbukan raksasa antar puluhan embrio bermassa Mars setelah gas hilang?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya berlaku pada akresi planetesimal lokal tanpa suplai kerikil radial dari cakram luar.</p>
+<h4>Keterkaitan</h4>
+<p>Membandingkan keterbatasan massa isolasi planetesimal terhadap akresi kerikil (Bab 4) dan tumbukan raksasa (Bab 17).</p>
+<p><strong>Sumber:</strong> Kokubo &amp; Ida (1998), Icarus 131, 171–178; Goldreich et al. (2004), Annu. Rev. Astron. Astrophys. 42, 549–601.</p>
+</details>
+<details>
+<summary><h3>D. Massa Inti Kritis dan Tiga Fase Pollack et al. (1996)</h3></summary>
+<p><strong>Brief:</strong> Menguraikan urutan tiga fase pertumbuhan planet raksasa gas dari inti padat hingga akresi gas tak terkendali.</p>
+<h4>Tujuan</h4>
+<p>Mampu mengidentifikasi fase 1, fase 2, dan fase 3 pada model Pollack serta kondisi massa inti kritis (~10 M_Earth).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Fase 1 didominasi akresi padatan cepat hingga massa isolasi inti tercapai</li>
+<li>Fase 2 berlangsung paling lama (beberapa Myr): inti menangkap gas perlahan dalam keseimbangan hidrostatik karena panas akresi menghambat kontraksi</li>
+<li>Ketika massa selubung gas mendekati massa inti (M_env ≈ M_core ≈ 10 M_Earth), gravitasi diri gas memicu kontraksi Kelvin-Helmholtz tak terkendali (Fase 3)</li>
+<li>Di Fase 3, planet menyedot gas eksponensial hingga celah cakram terbuka atau gas habis</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>M_core adalah massa inti padat; M_env adalah massa selubung gas; t_KH adalah skala waktu pendinginan Kelvin-Helmholtz selubung.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Kriteria transisi Fase 2 ke Fase 3: M_env ≈ M_core (atau M_total ≈ 2 M_core).</li>
+<li>Periksa syarat pembentukan raksasa: t_1 + t_2 + t_3 &lt; t_disk.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dalam simulasi klasik Pollack et al. (1996) untuk Jupiter di 5,2 AU dengan Sigma_s = 10 g cm^-2, waktu Fase 1 hanya ~0,5 Myr, Fase 2 memakan waktu ~6 Myr, dan Fase 3 hanya ~0,1 Myr. Waktu total ~6,6 Myr hampir melebihi umur cakram khas (3–5 Myr), memicu kebutuhan percepatan lewat akresi kerikil.</p>
+<ul><li>Latihan meniru: Jika opasitas butir debu dalam atmosfer muda turun 10 kali lipat, bagaimana dampaknya terhadap lama Fase 2?</li><li>Latihan mengubah: Mengapa Saturnus (95 M_Earth) memiliki fraksi massa unsur berat jauh lebih besar daripada Jupiter (318 M_Earth)?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memodelkan transisi hidrodinamik 1D standar; variasi tiga dimensi aliran gas melewati celah dibahas pada Bab 8.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi pembanding utama saat membahas akresi kerikil (Bab 4) dan ketidakstabilan cakram (Bab 5).</p>
+<p><strong>Sumber:</strong> Pollack et al. (1996), Icarus 124, 62–85; Mizuno (1980), Prog. Theor. Phys. 64, 544–557.</p>
+</details>
+<details>
+<summary><h3>E. Keterbatasan Akresi Planetesimal pada Jarak Jauh</h3></summary>
+<p><strong>Brief:</strong> Menghitung mengapa pembentukan inti 10 M_Earth di 10–30 AU terlalu lambat dalam kerangka planetesimal klasik.</p>
+<h4>Tujuan</h4>
+<p>Mampu mengevaluasi skala waktu akresi planetesimal terhadap radius orbital a untuk menjelaskan kesulitan pembentukan Uranus dan Neptunus.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Laju akresi planetesimal sebanding dengan Sigma_s Omega_K, yang menurun tajam seiring naiknya jarak a</li>
+<li>Untuk Sigma_s ~ a^(-3/2) dan Omega_K ~ a^(-3/2), laju pertumbuhan dasar jatuh seperti a^(-3)</li>
+<li>Di 30 AU, waktu pembentukan inti 10 M_Earth melampaui umur cakram gas 10 Myr hingga orde ratusan Myr</li>
+<li>Kendala ini menjadi motivasi utama lahirnya mekanisme akresi kerikil serta migrasi dari zona dalam</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>t_acc ~ M_core / (dM/dt) proporsional terhadap a^3 (dengan faktor fokus gravitasi moderat).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung rasio waktu akresi relatif t_acc(r) / t_acc(5 AU) ≈ (r / 5 AU)^3 untuk profil MMSN.</li>
+<li>Bandingkan dengan umur rata-rata cakram protoplanet t_disk ≈ 3–5 Myr.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Jika pembentukan inti 10 M_Earth di 5 AU memakan waktu 3 Myr dengan planetesimal klasik, maka di 15 AU (rasio 3x) waktu melonjak menjadi 3 x 3^3 = 81 Myr — jauh melampaui umur cakram gas. Ini menjelaskan mengapa Neptunus sulit terbentuk di tempatnya sekarang.</p>
+<ul><li>Latihan meniru: Hitung estimasi rasio t_acc(10 AU) / t_acc(5 AU) dengan hukum skala sederhana tersebut.</li><li>Latihan mengubah: Bagaimana migrasi keluar raksasa es atau akresi kerikil membantu memecahkan masalah skala waktu di 20–30 AU?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Merupakan evaluasi batas model klasik sebelum masuk ke perbaikan akresi kerikil pada bab selanjutnya.</p>
+<h4>Keterkaitan</h4>
+<p>Menjembatani Bab 3 langsung ke Bab 4 (Akresi Kerikil) dan Bab 5 (Ketidakstabilan Cakram).</p>
+<p><strong>Sumber:</strong> Levison et al. (2010), Astron. J. 139, 1297–1304; Ida &amp; Lin (2004), Astrophys. J. 604, 388–413.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Pembentukan Planetesimal melalui Ketidakstabilan Streaming dan Gravitasi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas lompatan fisik dari kerikil milimeter–sentimeter menjadi planetesimal berukuran puluhan hingga ratusan kilometer melalui umpan balik hidrodinamik debu–gas dan keruntuhan gravitasi lokal (Simon dkk. 2022; Drazkowska dkk. 2023).</p>
-
-  <details>
-  <summary><h3>A. Mekanisme Ketidakstabilan Streaming (Youdin & Goodman 2005)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan umpan balik dua arah antara debu dan gas yang secara spontan mengelompokkan kerikil menjadi filamen padat.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan siklus umpan balik gaya hambat antara kerikil dan gas serta membedakannya dari hanyutan satu arah pada Bab 3.C.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Gaya reaksi balik (<em>back-reaction</em>) partikel ke gas saat $\rho_d/\rho_g \sim 1$; perlambatan lokal <em>headwind</em> di dalam gumpalan padat; bagaimana partikel di belakang gumpalan yang melaju lebih cepat menyusul dan memperkuat gumpalan; pembentukan filamen aksisimetrik berskala $\sim 0{,}1\,H$ (Simon dkk. 2016).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\epsilon = \rho_d/\rho_g$ rasio rapat massa volume debu-terhadap-gas di midplane; $Z = \Sigma_d/\Sigma_g$ metalisitas kolom lokal; bilangan gelombang gangguan radial $K_x = k_x \eta r$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tulis persamaan momentum dua-fluida (gas dan debu) termasuk suku kopling $\pm \epsilon (\mathbf{v}_g - \mathbf{v}_d)/t_{\mathrm{stop}}$; 2) Analisis batas $\epsilon \ll 1$ (hanyutan klasik) vs $\epsilon \sim 1$ (gas ikut terseret kecepatan Keplerian); 3) Identifikasi laju tumbuh instabilitas linier $s(\tau_S, \epsilon, K_x) > 0$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kualitatif-kuantitatif: saat $\epsilon$ naik dari $0{,}01$ ke $1{,}0$ di dalam filamen, kecepatan hanyutan efektif berkurang sekitar setengahnya menjadi $v_r \propto 1/(1+\epsilon)^2$, memberi waktu bagi kerikil luar yang masih bergerak cepat untuk menabrak dan menebalkan filamen. Latihan: bandingkan waktu tumbuh instabilitas untuk $\tau_S = 0{,}1$ ($\sim$ beberapa periode orbit) dengan waktu hanyutan global.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Derivasi matriks eigen linier penuh 6×6 untuk mode Youdin–Goodman tidak dijabarkan langkah demi langkah; fokus pada mekanisme fisis dan syarat ambang.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan prasyarat kolektif untuk Bab 4.B (ambang metalisitas) dan Bab 4.C (keruntuhan gravitasi). Melanjutkan dinamika aerodinamika Bab 3.B–3.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap ketidakstabilan streaming adalah ketidakstabilan gravitasi; sebenarnya fase awalnya murni hidrodinamik (memicu pengumpulan padat tanpa gravitasi diri).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Ambang Metalisitas Z dan Rasio Debu–Gas Midplane</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyajikan kurva ambang berbentuk U sebagai fungsi bilangan Stokes dan pengaruh turbulensi latar terhadap pembentukan planetesimal.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan apakah suatu daerah cakram memenuhi syarat memicu ketidakstabilan streaming berdasarkan nilai $\tau_S$, $Z$, dan parameter turbulensi $\alpha_z$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kurva ambang U-shape Carrera dkk. (2015), Yang dkk. (2017), dan Li & Youdin (2021) dengan minimum di $\tau_S \simeq 0{,}1$; pengaruh pengendapan vertikal untuk menentukan ketebalan lapisan debu $H_d/H = \sqrt{\alpha_z/(\alpha_z + \tau_S)}$; kriteria midplane dengan turbulensi $\rho_d/\rho_g > 1$ (Gole dkk. 2020; Lim dkk. 2024a).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$H_d$ tinggi skala lapisan debu (m); $\alpha_z$ parameter difusi turbulen vertikal; $Z_{\mathrm{crit}}(\tau_S)$ metalisitas ambang ($\approx 0{,}015\text{–}0{,}02$ pada $\tau_S \approx 0{,}1$ untuk cakram tenang).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung rasio ketebalan $H_d/H = \sqrt{\alpha_z/(\alpha_z + \tau_S)}$; 2) Tentukan $\epsilon_0 = \rho_d/\rho_g = Z(H/H_d)$; 3) Periksa apakah $\epsilon_0 \ge 1$ atau $Z \ge Z_{\mathrm{crit}}(\tau_S)$; 4) Jika tidak terpenuhi, identifikasi mekanisme pengayaan lokal seperti fotoevaporasi gas atau perangkap debu.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika $Z = 0{,}01$ (nilai surya), $\tau_S = 0{,}05$, dan $\alpha_z = 10^{-4}$, maka $H_d/H = \sqrt{10^{-4}/(0{,}0501)} \approx 0{,}0447$, menghasilkan $\epsilon_0 = 0{,}01 / 0{,}0447 \approx 0{,}22 < 1$ (belum memicu keruntuhan cepat). Jika pengayaan di garis salju menaikkan $Z$ menjadi $0{,}05$, maka $\epsilon_0 \approx 1{,}12 > 1$. Latihan: hitung $Z$ minimum yang diperlukan agar $\epsilon_0 = 1$ untuk $\tau_S = 0{,}1$ dan $\alpha_z = 10^{-3}$.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Kurva ambang merupakan hasil simulasi <em>shearing box</em> 2D/3D dengan asumsi satu ukuran kerikil; distribusi polidispersi hanya dibahas sebagai catatan koreksi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengunci wilayah cakram mana yang siap masuk tahap keruntuhan gravitasi (Bab 4.C). Menggunakan nilai $\tau_S$ dari Bab 3.D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan metalisitas bintang $[\mathrm{Fe/H}]$ langsung dengan metalisitas midplane lokal $Z$ tanpa menghitung efek pengendapan vertikal dan hanyutan radial.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Keruntuhan Gravitasi Lokal Awan Kerikil</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis kondisi ketika kepadatan filamen debu melampaui kerapatan Roche sehingga gaya gravitasi diri mengatasi gaya pasang surut bintang.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kerapatan Roche $\rho_{\mathrm{Roche}}$ dan memprediksi massa awan yang runtuh langsung menjadi planetesimal berukuran puluhan hingga ratusan kilometer.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kriteria keruntuhan Roche $\rho_d \gtrsim \rho_{\mathrm{Roche}} = \frac{9\Omega_K^2}{4\pi G}$; perbandingan energi kinetik dispersi vs energi potensial awan kerikil; skala waktu keruntuhan cepat ($t_{\mathrm{coll}} \sim \Omega_K^{-1}$); pembentukan pasangan biner planetesimal (seperti Arrokoth) akibat kekekalan momentum sudut awan yang berputar (Nesvorný dkk. 2019).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\rho_{\mathrm{Roche}} = \frac{9M_*}{4\pi r^3}$ kerapatan ambang pasang surut bintang ($\mathrm{kg\,m^{-3}}$); $M_{\mathrm{clump}}$ massa awan kerikil; $R_{\mathrm{Hill,clump}}$ jari-jari Hill awan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\rho_{\mathrm{Roche}}$ di radius $r$; 2) Bandingkan terhadap rapat massa gas midplane $\rho_0$ untuk mencari rasio pengayaan kritis $\epsilon_{\mathrm{crit}} = \rho_{\mathrm{Roche}}/\rho_0$; 3) Hitung massa planetesimal hasil $M_{\mathrm{pl}} \sim \frac{4\pi}{3} \rho_{\mathrm{Roche}} R_{\mathrm{clump}}^3$ dengan mengasumsikan efisiensi konversi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh di $r = 1\,\mathrm{AU}$ ($M_* = 1\,M_\odot$): $\rho_{\mathrm{Roche}} = \frac{9(1{,}9885\times 10^{30})}{4\pi(1{,}496\times 10^{11})^3} \approx 4{,}25\times 10^{-4}\,\mathrm{kg\,m^{-3}}$. Karena $\rho_0$ cakram MMSN di $1\,\mathrm{AU}$ sekitar $1{,}4\times 10^{-6}\,\mathrm{kg\,m^{-3}}$, diperlukan pengayaan $\epsilon \approx 300$ di dalam filamen. Latihan: hitung $\rho_{\mathrm{Roche}}$ di sabuk Kuiper ($r = 30\,\mathrm{AU}$) dan jelaskan mengapa keruntuhan di sana memiliki fraksi biner tinggi. Rujukan keruntuhan gravitasi awan kerikil: Nesvorný dkk. (2019), Nature Astronomy 3:808.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rincian tumbukan mikroskopis antar-kerikil di dalam awan yang memadat selama keruntuhan tidak dimodelkan; fokus pada syarat makroskopis dan massa hasil.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghasilkan populasi planetesimal awal bagi distribusi ukuran (Bab 4.D) serta bahan baku akresi planet batuan (Bab 5). Bergantung pada Bab 4.B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira $\rho_d/\rho_g = 1$ otomatis memicu keruntuhan gravitasi; nilai 1 hanyalah syarat umpan balik hidrodinamik kuat, sedangkan keruntuhan gravitasi menuntut $\rho_d > \rho_{\mathrm{Roche}}$.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Distribusi Ukuran Awal Planetesimal dan Implikasi Sabuk Asteroid</h3></summary>
-
-  <p><strong>Catatan:</strong> Membandingkan distribusi ukuran <em>top-heavy</em> hasil simulasi ketidakstabilan streaming terhadap pengamatan sabuk asteroid dan sabuk Kuiper.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menafsirkan fungsi massa diferensial planetesimal dan menjelaskan mengapa populasi awal didominasi benda berdiameter $\sim 100\,\mathrm{km}$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Fungsi massa pangkat terpotong secara eksponensial ($dN/dM \propto M^{-p}\exp[-(M/M_0)^q]$) dengan $p \approx 1{,}6$ (Simon dkk. 2016; Schäfer dkk. 2017); ketiadaan dominasi benda 1 km dibandingkan model koagulasi bertahap; kecocokan puncak ukuran ~100 km pada sabuk asteroid purba (Morbidelli dkk. 2009) dan objek trans-Neptunus dingin.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$p$ indeks kemiringan diferensial massa; $D_{\mathrm{char}}$ diameter karakteristik planetesimal (km); $M_G$ massa karakteristik gravitasi awan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ubah distribusi massa diferensial ke distribusi ukuran $dN/dD$ memakai $M \propto D^3$; 2) Periksa bahwa untuk $p < 2$, sebagian besar massa total terkonsentrasi pada benda terbesar di dekat $M_0$ (<em>top-heavy</em>); 3) Uji kecocokan kemiringan terhadap histogram diameter asteroid di atas 100 km.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $dN/dM \propto M^{-1{,}6}$ dan $M \propto D^3$, diperoleh $dN/dD \propto D^{-2{,}8}$. Untuk benda besar, massa total dalam rentang logaritmik $M^2 dN/dM \propto M^{+0{,}4}$ meningkat ke arah benda terbesar hingga pemotongan eksponensial. Latihan: hitung perbandingan massa total benda 100 km vs benda 10 km jika kemiringannya $p = 1{,}6$.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Evolusi tabrakan fragmentasi sabuk asteroid selama 4,5 Gyr (keluarga asteroid) hanya disinggung sebagai penyaring observasi, bukan dimodelkan penuh.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memberikan kondisi awal massa planetesimal bagi laju akresi di Bab 5.A dan 5.B. Berlanjut dari hasil keruntuhan Bab 4.C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh sabuk asteroid saat ini adalah planetesimal utuh yang tidak pernah bertabrakan; benda $<50\,\mathrm{km}$ sebagian besar merupakan fragmen tabrakan sekunder.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ketidakstabilan Gravitasi Sekuler dan Pembentukan Planetesimal Masif</h3></summary>
-
-  <p><strong>Catatan:</strong> Membahas jalur alternatif untuk kerikil berukuran sangat kecil ($\tau_S < 10^{-3}$) yang sulit dipicu oleh ketidakstabilan streaming standar.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan mekanisme ketidakstabilan gravitasi sekuler (SGI) dari ketidakstabilan streaming dan menentukan syarat timbulnya cincin debu rapat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Konsep SGI (Youdin 2011; Takahashi & Inutsuka 2014) yang memanfaatkan friksi gas untuk meredam gaya stabilisasi Coriolis sehingga cincin debu dapat runtuh perlahan; jangkauan $\tau_S$ yang menguntungkan ($10^{-4}\text{–}10^{-2}$); kecenderungan menghasilkan planetesimal berdiameter lebih besar ($>100\text{–}1000\,\mathrm{km}$); hubungan dengan struktur cincin cakram DSHARP.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$Q_d = \frac{c_d \Omega_K}{\pi G \Sigma_d}$ parameter Toomre komponen debu; $\alpha_r$ parameter difusi turbulen radial; syarat SGI memerlukan $Q_d$ moderat dan $\tau_S \ll 1$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung parameter $Q_d$ komponen debu menggunakan dispersi kecepatan efektif $c_d = \sqrt{\alpha_r} c_s$; 2) Bandingkan waktu tumbuh SGI ($\sim 10^4\text{–}10^5$ tahun) terhadap waktu hanyutan radial; 3) Evaluasi apakah massa cincin cukup untuk membentuk embrio planet langsung.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di $r = 30\,\mathrm{AU}$ dengan $\Sigma_d = 5\,\mathrm{kg\,m^{-2}}$, $c_s = 400\,\mathrm{m\,s^{-1}}$, dan $\alpha_r = 10^{-4}$, diperoleh $c_d = 4\,\mathrm{m\,s^{-1}}$ sehingga $Q_d$ dapat turun mendekati ambang SGI tanpa perlu $Q_g \approx 1$ untuk gas. Latihan: sebutkan dua perbedaan utama antara SI dan SGI dari segi bilangan Stokes target dan skala waktu tumbuh.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Model numerik tiga dimensi SGI yang menyertakan turbulensi MRI penuh masih aktif diteliti sehingga hanya batas analitik dasar yang disajikan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 4 tentang pembentukan planetesimal dan menyiapkan transisi ke dua jalur pertumbuhan planet berikutnya: akresi planetesimal (Bab 5) dan akresi kerikil (Bab 6).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan SGI dengan fragmentasi gravitasi cakram gas (Bab 8); pada SGI hanya komponen debu yang runtuh sementara gas tetap stabil secara gravitasi.</p>
-
-  </details>
-
+<summary><h2>Bab 4: Akresi Kerikil (Pebble Accretion) dan Massa Isolasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan terobosan akresi kerikil berbantuan hambatan gas yang mempercepat pembentukan inti raksasa gas hingga dua orde besaran, serta batas penghentian alirannya.</p>
+<details>
+<summary><h3>A. Mekanisme Penangkapan Kerikil Berbantuan Hambatan Gas</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana partikel berukuran mm–cm yang dihambat gas dapat ditangkap dari seluruh jari-jari Hill embrio.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan penampang efektif akresi kerikil dengan akresi planetesimal balistik murni.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Ketika kerikil memasuki lingkungan gravitasi embrio, gaya hambat gas menguras energi kinetiknya secara cepat</li>
+<li>Jika waktu henti gas sebanding dengan waktu melintasi daerah tangkap, kerikil kehilangan lintasan hiperboliknya dan memutar jatuh ke inti</li>
+<li>Jari-jari tangkap efektif meningkat dari jari-jari fisik berfokus gravitasi menuju fraksi besar jari-jari Hill</li>
+<li>Hasilnya laju pertumbuhan massa inti di luar garis salju naik 100 hingga 1.000 kali lebih cepat daripada akresi planetesimal</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>R_acc = (St / 0,1)^(1/3) R_H untuk rezim Hill (St &lt;= 1); R_H = a (M_p / (3 M_*))^(1/3) adalah jari-jari Hill.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Periksa apakah kerikil berada di rezim Bondi atau rezim Hill berdasarkan massa embrio.</li>
+<li>Hitung jari-jari tangkap R_acc dan bandingkan terhadap jari-jari geometris inti R_core.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk inti bermassa 1 M_Earth di r = 5 AU (M_* = 1 M_Sun): R_H = 5 x (3 x 10^-6 / 3)^(1/3) = 0,05 AU = 7,48 x 10^9 m. Jika St = 0,1, R_acc ≈ R_H = 7,48 x 10^9 m — lebih dari 1.000 kali jari-jari fisik Bumi (6,37 x 10^6 m)!</p>
+<ul><li>Latihan meniru: Hitung R_acc untuk inti 5 M_Earth di r = 10 AU jika kerikil memiliki St = 0,05.</li><li>Latihan mengubah: Mengapa kerikil yang terlalu kecil (St &lt;&lt; 10^-3) justru tersapu mengikuti aliran gas dan gagal menabrak inti?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji penangkapan kerikil pada embrio tunggal; gangguan aliran oleh multi-embrio tidak dimodelkan di sini.</p>
+<h4>Keterkaitan</h4>
+<p>Mengatasi hambatan skala waktu di Bab 3E menggunakan fisika bilangan Stokes dari Bab 2D.</p>
+<p><strong>Sumber:</strong> Ormel &amp; Klahr (2010), Astron. Astrophys. 520, A43; Lambrechts &amp; Johansen (2012), Astron. Astrophys. 544, A32.</p>
+</details>
+<details>
+<summary><h3>B. Rezim Akresi 2D versus 3D dan Laju Pertumbuhan</h3></summary>
+<p><strong>Brief:</strong> Membandingkan efisiensi akresi kerikil ketika jari-jari tangkap lebih besar atau lebih kecil dari skala tinggi lapisan kerikil.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung skala tinggi lapisan kerikil H_peb dan menentukan apakah embrio mengakrasi dalam geometri 2D atau 3D.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Turbulensi gas mengaduk kerikil hingga ketinggian vertikal H_peb = H sqrt(alpha / (alpha + St))</li>
+<li>Jika R_acc &lt; H_peb (embrio masih kecil), akresi bersifat 3D sehingga sebagian besar kerikil lewat di atas atau bawah embrio</li>
+<li>Jika R_acc &gt; H_peb (embrio besar), akresi menjadi 2D sehingga seluruh fluks kerikil yang melewati pita tangkap dapat disedot</li>
+<li>Peralihan dari 3D ke 2D memicu lonjakan pesat massa inti raksasa gas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>H_peb = H sqrt(alpha / (alpha + St)) adalah skala tinggi kerikil; dM/dt_2D = 2 R_acc Sigma_peb Omega_K R_acc (pada rezim Hill).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung H_peb dari H, alpha, dan St.</li>
+<li>Bandingkan R_acc terhadap H_peb untuk memilih rumus 2D atau 3D.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Di r = 5 AU (H/r = 0,05, H = 0,25 AU), dengan turbulensi lemah alpha = 10^-4 dan kerikil St = 0,05: H_peb = 0,25 x sqrt(10^-4 / 0,0501) = 0,0112 AU. Untuk inti 1 M_Earth (R_acc ≈ 0,04 AU &gt; H_peb), inti sudah berada penuh di rezim akresi 2D yang sangat efisien!</p>
+<ul><li>Latihan meniru: Hitung H_peb jika turbulensi meningkat kuat ke alpha = 10^-2 pada St = 0,05 dan H = 0,25 AU.</li><li>Latihan mengubah: Bagaimana penurunan St dari 0,1 menjadi 0,01 memengaruhi ketebalan lapisan debu dan laju pertumbuhan awal embrio?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Mengasumsikan turbulensi isotropik konstan; efek sedimentasi non-linier tidak diturunkan penuh.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi dasar geometri bagi perhitungan massa isolasi kerikil di Subbab C.</p>
+<p><strong>Sumber:</strong> Johansen &amp; Lambrechts (2017), Annu. Rev. Earth Planet. Sci. 45, 359–387; Liu &amp; Ormel (2018), Astron. Astrophys. 615, A138.</p>
+</details>
+<details>
+<summary><h3>C. Massa Isolasi Kerikil (Pebble Isolation Mass)</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan batas massa tempat planet mulai mengukir benjolan tekanan di tepi luar orbitnya yang membendung aliran kerikil.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung massa isolasi kerikil M_peb,iso dari rasio aspek cakram H/r dan menjelaskan efeknya pada pendinginan selubung gas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Planet yang cukup masif mengganggu kerapatan gas dan membentuk puncak tekanan positif sedikit di luar orbitnya</li>
+<li>Di puncak tekanan itu, gas tidak lagi sub-Keplerian sehingga kerikil berhenti hanyut masuk</li>
+<li>Terputusnya pasokan kerikil memadamkan panas akresi padatan dan langsung mempercepat kontraksi gas Kelvin-Helmholtz menuju raksasa gas</li>
+<li>Massa isolasi sangat sensitif terhadap ketebalan cakram: M_peb,iso sebanding dengan (H/r)^3</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>M_peb,iso ≈ 25 M_Earth (M_*/M_Sun) ((H/r) / 0,05)^3 (Bitsch et al. 2018; Lambrechts et al. 2014).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung M_peb,iso dari M_* dan rasio aspek lokal h = H/r.</li>
+<li>Bandingkan nilai M_peb,iso di 1 AU (cakram tipis) versus 10 AU (cakram tebal).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Di r = 1 AU dengan h = 0,033 dan M_* = 1 M_Sun: M_peb,iso = 25 x (0,033 / 0,05)^3 = 7,2 M_Earth (cukup besar untuk super-Bumi, namun sulit segera memicu gas raksasa). Di r = 5 AU dengan h = 0,05: M_peb,iso = 25 M_Earth, ideal memicu pembentukan Jupiter.</p>
+<ul><li>Latihan meniru: Hitung M_peb,iso untuk bintang katai merah M_* = 0,2 M_Sun pada jarak dengan h = 0,04.</li><li>Latihan mengubah: Mengapa koreksi viskositas alpha rendah dapat menurunkan massa isolasi kerikil hingga 50%?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memodelkan satu planet dominan; rantai multi-planet dapat saling memblokir fluks kerikil secara berurutan.</p>
+<h4>Keterkaitan</h4>
+<p>Menjelaskan dikotomi super-Bumi dalam vs gas raksasa luar di Bab 14 serta awal Fase 3 di Bab 3D.</p>
+<p><strong>Sumber:</strong> Lambrechts et al. (2014), Astron. Astrophys. 572, A35; Bitsch et al. (2018), Astron. Astrophys. 612, A30.</p>
+</details>
+<details>
+<summary><h3>D. Efek Fluks Kerikil terhadap Rasio Arsitektur Dalam dan Luar</h3></summary>
+<p><strong>Brief:</strong> Menganalisis bagaimana pemblokiran kerikil oleh raksasa gas luar melaparkan pembentukan planet kebumian di bagian dalam.</p>
+<h4>Tujuan</h4>
+<p>Mampu memperkirakan faktor penurunan fluks kerikil ke cakram dalam akibat filter Jupiter atau planet masif di luar garis salju.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dalam cakram protoplanet, total massa kerikil yang melintasi 1 AU selama 3 Myr dapat mencapai puluhan hingga ratusan M_Earth</li>
+<li>Jika tidak ada penghalang, bagian dalam membentuk sistem super-Bumi kompak seperti yang mendominasi data Kepler</li>
+<li>Pertumbuhan cepat Jupiter mencapai massa isolasi di luar garis salju memotong pasokan air dan padatan ke 1 AU</li>
+<li>Hal ini diyakini menjadi salah satu kunci mengapa Tata Surya memiliki planet kebumian kecil dan kering</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>M_flux = integral M_dot_peb dt adalah massa total kerikil yang melintas; f_filter adalah fraksi kerikil yang lolos melewati planet luar.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung massa kerikil yang terakumulasi: M_in = f_filter x M_flux.</li>
+<li>Evaluasi apakah Jupiter yang mencapai M_peb,iso pada t = 1 Myr menyisakan cukup massa bagi super-Bumi dalam.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Jika laju fluks kerikil awal adalah 100 M_Earth/Myr selama 3 Myr (total 300 M_Earth), dan Jupiter memotong 95% fluks setelah t = 0,5 Myr: cakram dalam hanya menerima 50 + (0,05 x 250) = 62,5 M_Earth total sebelum efisiensinya disaring lagi menjadi planet bermassa ~2 M_Earth.</p>
+<ul><li>Latihan meniru: Hitung total kerikil yang sampai ke dalam jika Jupiter baru memutus aliran 90% pada t = 1,5 Myr.</li><li>Latihan mengubah: Mengapa korelasi keberadaan super-Bumi dalam dengan Jupiter dingin luar menjadi topik riset observasional aktif?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Berfokus pada penghubung fluks padatan ke Tata Surya; detail migrasi Grand Tack dibahas pada Bab 13.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi jembatan penting menuju Bab 13 dan Bab 14 tentang keunikan Tata Surya.</p>
+<p><strong>Sumber:</strong> Kruijer et al. (2017), Proc. Natl. Acad. Sci. 114, 6712–6716; Morbidelli et al. (2016), Icarus 267, 368–376.</p>
+</details>
+<details>
+<summary><h3>E. Keterbatasan Akresi Kerikil dan Peran Kolaboratif Planetesimal</h3></summary>
+<p><strong>Brief:</strong> Menilai kritik terhadap akresi kerikil murni termasuk pembentukan benih awal, turbulensi, dan komposisi isotop.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan tiga kondisi di mana akresi kerikil membutuhkan bantuan planetesimal atau tumbukan antar-embrio.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Akresi kerikil sangat efisien hanya setelah benih mencapai ukuran ~100–1.000 km (massa ~10^-3 M_Earth)</li>
+<li>Pemanasan viskos atau aliran gas tiga dimensi dapat memicu daur ulang entropi atmosfer yang menghambat pendinginan</li>
+<li>Fragmentasi kerikil di zona dalam yang terlalu cepat dapat menurunkan St sehingga efisiensi tangkap merosot</li>
+<li>Model hibrida menggabungkan streaming instability untuk benih, akresi kerikil untuk pertumbuhan cepat, dan tumbukan raksasa untuk penyelesaian akhir</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>R_seed adalah ukuran benih minimum agar transisi ke akresi kerikil berjalan; t_cool adalah waktu pendinginan atmosfer planet.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan waktu pertumbuhan dari 1 km ke 100 km (planetesimal) versus 100 km ke 10 M_Earth (kerikil).</li>
+<li>Identifikasi apakah rasio St lokal mendukung penangkapan atau justru pengikisan.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Studi model hibrida di sekitar katai M menunjukkan bahwa embrio bermassa Bulan (0,01 M_Earth) tumbuh pesat lewat akresi kerikil, lalu saling bertumbukan melampaui massa isolasi tunggal untuk menghasilkan planet raksasa seperti GJ 3512 b di cakram sangat masif.</p>
+<ul><li>Latihan meniru: Jika sebuah planetesimal hanya berukuran 5 km, apakah akresi kerikil atau tumbukan planetesimal yang lebih dominan pada fase awalnya?</li><li>Latihan mengubah: Bagaimana bukti rasio isotop meteorit karbonase vs non-karbonase membatasi lamanya pemisahan reservoir kerikil oleh proto-Jupiter?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memetakan batas fisik akresi kerikil; perbandingan formal dengan ketidakstabilan cakram dirangkum pada Bab 6.</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan pembahasan alternatif ekstrem pada Bab 5 (Disk Instability).</p>
+<p><strong>Sumber:</strong> Liu et al. (2023), Astron. Astrophys. 677, A10; Ormel et al. (2015), Mon. Not. R. Astron. Soc. 446, 1026–1039.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Akresi Planetesimal dan Pertumbuhan Planet Batuan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme klasik pertumbuhan dari planetesimal menjadi embrio dan planet kebumian (Safronov 1969; Lissauer 1993; Armitage 2020), termasuk transisi dari pertumbuhan pelarian ke oligarkis dan fase tumbukan raksasa pasca-cakram.</p>
-
-  <details>
-  <summary><h3>A. Pemfokusan Gravitasi dan Penampang Tumbukan Efektif</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan bagaimana tarikan gravitasi protoplanet memperbesar peluang tangkapan planetesimal melewati radius geometrisnya.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan dan menghitung faktor pemfokusan gravitasi $F_g = 1 + v_{\mathrm{esc}}^2/\sigma^2$ serta laju pertumbuhan massa $dM/dt$ dari persamaan Safronov.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kekekalan energi dan momentum sudut dalam lintasan hiperbolik dua benda; parameter dampak kritis $b_{\max}$; definisi faktor pemfokusan gravitasi $F_g$; ketergantungan kuat terhadap dispersi kecepatan acak $\sigma$ (eksitasi vs redaman gas).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$R$ radius fisik protoplanet (m); $v_{\mathrm{esc}} = \sqrt{2GM/R}$ kecepatan lepas permukaan; $\sigma$ dispersi kecepatan relatif planetesimal ($\mathrm{m\,s^{-1}}$); $\Sigma_p$ rapat massa permukaan planetesimal; $dM/dt = \frac{3}{2}\Sigma_p \Omega_K \pi R^2 (1 + v_{\mathrm{esc}}^2/\sigma^2)$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $v_{\mathrm{esc}}$ protoplanet; 2) Tentukan $\sigma \approx e v_K$ dari eksentrisitas rata-rata planetesimal; 3) Hitung $F_g = 1 + (v_{\mathrm{esc}}/\sigma)^2$; 4) Substitusikan ke persamaan laju pertumbuhan $dM/dt$ dan integrasikan untuk memperkirakan waktu penggandaan massa.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk embrio bermassa Mars ($M = 0{,}107\,M_\oplus$, $R = 3390\,\mathrm{km}$, $v_{\mathrm{esc}} = 5{,}03\,\mathrm{km\,s^{-1}}$) di $r = 1\,\mathrm{AU}$ ($v_K = 29{,}8\,\mathrm{km\,s^{-1}}$): bila planetesimal memiliki $e = 0{,}01$, maka $\sigma \approx 298\,\mathrm{m\,s^{-1}}$ sehingga $F_g = 1 + (5030/298)^2 \approx 286$. Latihan: hitung penurunan $F_g$ bila gangguan gravitasi menaikkan $e$ menjadi $0{,}05$. Rujukan laju akresi planetesimal: Lissauer (1993), ARAA 31:129; Safronov (1969).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pendekatan dua-benda mengabaikan gaya pasang surut bintang (masalah tiga-benda penuh berlaku saat $\sigma$ sangat kecil di bawah kecepatan Hill).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar persamaan diferensial pertumbuhan untuk Bab 5.B (pelarian) dan Bab 5.C (oligarkis). Menggunakan kondisi awal massa planetesimal Bab 4.D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap $dM/dt$ selalu naik drastis terhadap massa; begitu protoplanet memanaskan $\sigma$ populasi sekitarnya, efek $F_g$ justru melemah.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pertumbuhan Pelarian (Runaway Growth)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis fase awal ketika dispersi kecepatan $\sigma$ ditentukan oleh planetesimal kecil sehingga benda terbesar tumbuh jauh lebih cepat daripada yang lain.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan secara analitik bahwa ketika $\sigma$ bebas dari $M$, waktu penggandaan massa $M/\dot{M} \propto M^{-1/3}$ sehingga terjadi pemisahan ukuran ekstrem.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Batas kecepatan rendah vs tinggi saat $F_g \gg 1$; eksponen pertumbuhan $dM/dt \propto R^2 v_{\mathrm{esc}}^2 \propto M^{4/3}$; kondisi yang diperlukan agar pertumbuhan pelarian bertahan (redaman aerodinamika dan tumbukan inelastis antar-planetesimal); terbentuknya sedikit embrio besar di lautan planetesimal kecil.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\tau_{\mathrm{grow}} = M/\dot{M}$ skala waktu pertumbuhan; rasio kecepatan acak relatif terhadap kecepatan lepas $\Theta = v_{\mathrm{esc}}^2/(2\sigma^2)$ (parameter Safronov).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ekspresikan $R = [3M/(4\pi\rho_p)]^{1/3}$; 2) Substitusikan $v_{\mathrm{esc}}^2 \propto M/R \propto M^{2/3}$ ke dalam $dM/dt \propto R^2 v_{\mathrm{esc}}^2$; 3) Tunjukkan $dM/dt \propto M^{4/3}$; 4) Hitung rasio laju tumbuh dua benda $M_1/M_2$ dari $(\dot{M}_1/M_1)/(\dot{M}_2/M_2) = (M_1/M_2)^{1/3}$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam kerumunan planetesimal dingin dengan $\sigma$ tetap, embrio bermassa $1000\times$ massa planetesimal biasa tumbuh relatif $10\times$ lebih cepat dalam penggandaan massanya ($	au_{\mathrm{grow},1} = 0{,}1\tau_{\mathrm{grow},2}$). Latihan: selesaikan persamaan diferensial $dM/dt = k M^{4/3}$ untuk menunjukkan munculnya divergensi matematis pada waktu hingga (<em>finite-time singularity</em>). Rujukan pertumbuhan pelarian: Wetherill & Stewart (1989), Icarus 77:330; Kokubo & Ida (1996), Icarus 123:180.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pertumbuhan pelarian berhenti secara fisik begitu embrio mulai mendominasi eksitasi kecepatan $\sigma$ (pengalihan ke Bab 5.C).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Merupakan fase peralihan antara planetesimal Bab 4.D dan embrio oligarkis Bab 5.C. Mengandalkan rumus $F_g$ dari Bab 5.A.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira singularitas matematis $dM/dt \propto M^{4/3}$ berlangsung terus sampai terbentuk planet penuh; gangguan gravitasi embrio menghentikan fase ini jauh lebih awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertumbuhan Oligarkis dan Massa Isolasi (Isolation Mass)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana embrio terkuat memanaskan orbit planetesimal di sekitarnya dan memperlambat dirinya sendiri hingga menyisakan beberapa lusin embrio bermassa setara.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung massa isolasi $M_{\mathrm{iso}}$ pada suatu zona makan selebar $\Delta a \approx b R_H$ dan menentukan kapan pertumbuhan lokal terhenti.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pemanasan gravitasi oleh embrio (Kokubo & Ida 1998): $\sigma \approx v_H \propto M^{1/3}$; perubahan eksponen ke $dM/dt \propto M^{2/3}$ dan $\tau_{\mathrm{grow}} \propto M^{1/3}$ (embrio lebih besar melambat); konsep zona makan (<em>feeding zone</em>) selebar $\Delta a \approx 10 R_H$; massa isolasi di zona planet kebumian vs di luar garis salju.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$R_H = a[M/(3M_<em>)]^{1/3}$ jari-jari Hill; $b$ faktor lebar zona makan ($\approx 8\text{–}10$); $M_{\mathrm{iso}} = \frac{(2\pi b \Sigma_p a^2)^{3/2}}{(3M_</em>)^{1/2}}$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tetapkan $b = 10$ dan ambil $\Sigma_p(a)$ dari model MMSN; 2) Substitusikan $M_{\mathrm{iso}} = 2\pi a (b R_H) \Sigma_p$; 3) Selesaikan untuk $M_{\mathrm{iso}}$; 4) Bandingkan nilai $M_{\mathrm{iso}}$ di $1\,\mathrm{AU}$ ($\sim 0{,}07\text{–}0{,}1\,M_\oplus$) dengan massa Bumi untuk menunjukkan perlunya fase tumbukan raksasa.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh di $r = 1\,\mathrm{AU}$ dengan $\Sigma_p = 71\,\mathrm{kg\,m^{-2}}$ ($7{,}1\,\mathrm{g\,cm^{-2}}$) dan $b = 10$: diperoleh $M_{\mathrm{iso}} \approx 0{,}07\,M_\oplus$ (sekitar 0,6 kali massa Mars). Di $r = 5\,\mathrm{AU}$ di luar garis salju dengan $\Sigma_p$ meningkat $4\times$ lipat, $M_{\mathrm{iso}}$ melonjak ke beberapa massa Bumi—cukup untuk memicu akresi gas! Latihan: hitung $M_{\mathrm{iso}}$ di $r = 0{,}7\,\mathrm{AU}$ (Venus) pada profil MMSN.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Diasumsikan tidak ada aliran masuk kerikil maupun planetesimal baru dari luar zona makan (<em>closed local reservoir</em>).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan mengapa planet batuan memerlukan tumbukan raksasa (Bab 5.D) dan mengapa raksasa gas memerlukan inti cepat (Bab 6 dan Bab 7). Melanjutkan Bab 5.B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap massa isolasi planetesimal sama dengan massa isolasi kerikil (<em>pebble isolation mass</em>, Bab 6.C); mekanisme fisik keduanya berbeda sama sekali.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Tahap Tumbukan Raksasa Pasca-Cakram dan Pembentukan Bulan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguraikan fase akhir perakitan planet kebumian selama 10–100 Myr setelah gas cakram lenyap dan dinamika stabilisasi bergeser ke tumbukan antar-embrio.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan kriteria penggabungan vs tumbukan <em>hit-and-run</em> serta menghitung energi kinetik spesifik tumbukan raksasa tipe Theia–Proto-Bumi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Hilangnya redaman gas membuat eksentrisitas embrio naik dan orbit saling bersilangan (Chambers & Wetherill 1998); tipe tumbukan: penggabungan sempurna, akresi parsial, <em>hit-and-run</em>, dan disrupsi katastropik (Asphaug 2010; Leinhardt & Stewart 2012); hipotesis tumbukan raksasa pembentuk Bulan (<em>Giant Impact</em>); pengiriman air dari embrio luar kaya volatil (<em>late veneer</em>).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$Q_R$ energi kinetik spesifik tumbukan ($\mathrm{J\,kg^{-1}}$); $Q_{RD}^*$ ambang disrupsi katastropik saat separuh massa terbesar lepas; parameter dampak $b = \sin\theta$ ($\theta$ sudut tumbukan).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung energi tumbukan $Q_R = \frac{1}{2}\mu_m v_{\mathrm{imp}}^2 / (M_1 + M_2)$ dengan $v_{\mathrm{imp}}^2 = v_{\mathrm{esc}}^2 + v_\infty^2$; 2) Bandingkan terhadap energi ikat gravitasi target; 3) Evaluasi sudut tumbukan untuk menentukan apakah terbentuk cakram puing pembentuk satelit.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk tumbukan Proto-Bumi ($0{,}9\,M_\oplus$) dan Theia ($0{,}1\,M_\oplus$) dengan $v_{\mathrm{imp}} \approx v_{\mathrm{esc}} \approx 11\,\mathrm{km\,s^{-1}}$: $Q_R \approx \frac{1}{2}\frac{0{,}09}{1}(1{,}1\times 10^4)^2 \approx 5{,}4\times 10^6\,\mathrm{J\,kg^{-1}}$, cukup untuk melelehkan sebagian besar mantel dan membentuk lautan magma. Latihan: bandingkan $Q_R$ tumbukan kepala-lawan ($b=0$) vs menyerempet ($b=0{,}7$) terhadap retensi mantel silikat.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rincian hidrodinamika SPH (Smoothed Particle Hydrodynamics) pemisahan isotop O–W–Cr Bulan–Bumi berada di luar lingkup mekanika orbital buku ini.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi jalur perakitan planet kebumian (Bab 5) dan memberi landasan pada waktu pemanasan internal (Bab 5.E) serta konteks masalah Mars kecil (Bab 16.A).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira setiap tumbukan antar-embrio pasti menggabungkan seluruh massa kedua benda; sekitar separuh tumbukan berkecepatan tinggi bersifat <em>hit-and-run</em>.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pemanasan Akresi, Peluruhan Radioaktif, dan Diferensiasi Inti–Mantel</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghubungkan proses pertumbuhan massa dan tumbukan raksasa dengan sejarah termal awal serta pembentukan struktur berlapis planet batuan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kenaikan suhu rata-rata planet akibat energi gravitasi akresi dan membandingkannya dengan kontribusi isotop berumur pendek $^{26}\mathrm{Al}$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Energi ikat gravitasi $U = -\frac{3}{5}GM^2/R$ sebagai sumber pemanasan akresi; estimasi kenaikan suhu $\Delta T \approx \frac{3GM}{5 c_p R}$; pemanasan isotop radioaktif berumur pendek ($^{26}\mathrm{Al}$, $t_{1/2} \approx 0{,}717\,\mathrm{Myr}$, $^{60}\mathrm{Fe}$) yang menentukan diferensiasi planetesimal awal; pemisahan besi–silikat menuju inti logam dan pelepasan gas pembentuk atmosfer primer/sekunder.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$c_p$ kapasitas kalor spesifik batuan silikat ($\approx 1000\,\mathrm{J\,kg^{-1}\,K^{-1}}$); $t_{1/2}$ waktu paruh isotop; $f_{\mathrm{heat}}$ fraksi energi tumbukan yang terperangkap di interior planet.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $|U|/M = \frac{3}{5}GM/R$; 2) Bagi dengan $c_p$ untuk memperoleh kenaikan suhu adiabatik maksimum; 3) Kalikan dengan $f_{\mathrm{heat}}$ ($\approx 0{,}2\text{–}0{,}5$ akibat kehilangan radiasi permukaan); 4) Bandingkan $\Delta T$ terhadap suhu <em>solidus</em> silikat ($\sim 1500\,\mathrm{K}$) guna menilai terbentuknya lautan magma.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk Bumi ($M=5{,}97\times 10^{24}\,\mathrm{kg}$, $R=6371\,\mathrm{km}$, $c_p=1000\,\mathrm{J\,kg^{-1}\,K^{-1}}$): $|U|/M \approx 3{,}75\times 10^7\,\mathrm{J\,kg^{-1}}$, sehingga $\Delta T_{\max} \approx 37{,}500\,\mathrm{K}$! Bahkan jika hanya $10\%$ energi tersimpan, $\Delta T \approx 3750\,\mathrm{K}$—jauh melampaui titik leleh batuan. Latihan: hitung $\Delta T_{\max}$ untuk planetesimal Vesta ($R = 263\,\mathrm{km}$, $\rho = 3456\,\mathrm{kg\,m^{-3}}$) dan jelaskan mengapa Vesta tetap terdiferensiasi. Rujukan pemanasan radioaktif dan diferensiasi: Hevey & Sanders (2006), Meteorit. Planet. Sci. 41:95.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Dinamika konveksi mantel jangka panjang, tektonik lempeng, dan dinamo magnetik planet dewasa bukan cakupan utama subbab ini (terkait Buku 22 untuk habitabilitas).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 5 tentang planet batuan dan menjadi kontras terhadap percepatan pembentukan inti planet raksasa pada Bab 6. Mengaitkan langsung energi tumbukan Bab 5.D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh energi kinetik tumbukan tersimpan seluruhnya sebagai panas di inti planet; sebagian besar dipancarkan kembali ke ruang angkasa selama akresi lambat.</p>
-
-  </details>
-
+<summary><h2>Bab 5: Ketidakstabilan Cakram (Disk Instability) dan Pembentukan Raksasa Jauh</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah jalur pembentukan planet raksasa gas langsung melalui keruntuhan gravitasi cakram gas muda yang masif dan dingin.</p>
+<details>
+<summary><h3>A. Parameter Toomre Q dan Kriteria Ketidakstabilan Gravitasi</h3></summary>
+<p><strong>Brief:</strong> Menurunkan syarat kestabilan cakram berotasi terhadap gangguan aksisimetrik melalui persaingan tekanan, rotasi, dan gravitasi diri.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung parameter Toomre Q_T dan menilai apakah suatu cakram protoplanet rentan mengalami fragmentasi gravitasi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tekanan termal gas menstabilkan gangguan skala pendek</li>
+<li>Rotasi diferensial (gaya Coriolis/frekuensi episiklik) menstabilkan gangguan skala panjang</li>
+<li>Gravitasi diri cakram mendestabilisasi gangguan skala menengah jika kerapatan permukaan terlalu tinggi</li>
+<li>Cakram stabil secara aksisimetrik jika Q_T &gt; 1; lengan spiral kuat mulai muncul sekitar Q_T ~ 1,5–1,7</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Q_T = (c_s kappa) / (pi G Sigma_g), dengan kappa ≈ Omega_K untuk cakram Keplerian; G = 6,674 x 10^-11 m^3 kg^-1 s^-2.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung kelajuan bunyi c_s dan frekuensi Kepler Omega_K di jarak r.</li>
+<li>Evaluasi Q_T dan periksa ambang ketidakstabilan Q_T &lt;= 1,5.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Di r = 50 AU mengelilingi bintang 1 M_Sun (Omega_K = 5,63 x 10^-10 s^-1), T = 20 K (c_s = 266 m/s), dan cakram masif dengan Sigma_g = 20 g cm^-2 = 200 kg m^-2: Q_T = (266 x 5,63 x 10^-10) / (pi x 6,674 x 10^-11 x 200) = 3,57 (masih stabil). Agar Q_T = 1,5 diperlukan Sigma_g = 476 kg m^-2 ≈ 47,6 g cm^-2!</p>
+<ul><li>Latihan meniru: Hitung Q_T di r = 70 AU jika T = 15 K dan Sigma_g = 30 g cm^-2 mengelilingi bintang 1 M_Sun.</li><li>Latihan mengubah: Mengapa bagian dalam cakram (r &lt; 20 AU) hampir mustahil mencapai Q_T &lt; 1,5 dibanding bagian luar?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Mengasumsikan cakram tipis berotasi Keplerian tanpa medan magnet kuat.</p>
+<h4>Keterkaitan</h4>
+<p>Memanfaatkan kelajuan bunyi dan skala tinggi dari Bab 2B sebagai syarat mutlak bagi kriteria pendinginan Gammie di Subbab B.</p>
+<p><strong>Sumber:</strong> Toomre (1964), Astrophys. J. 139, 1217–1238; Boss (1997), Science 276, 1836–1839.</p>
+</details>
+<details>
+<summary><h3>B. Kriteria Pendinginan Gammie untuk Fragmentasi Sejati</h3></summary>
+<p><strong>Brief:</strong> Menunjukkan bahwa ketidakstabilan Toomre saja tidak cukup: cakram wajib mendingin cepat agar gumpalan gas tidak hancur oleh panas kompresi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung parameter pendinginan tak berdimensi beta = t_cool Omega_K dan membedakan gravitoturbulensi dari fragmentasi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kompresi lengan spiral memanaskan gas sehingga menaikkan kembali nilai Q_T menuju kestabilan</li>
+<li>Jika waktu pendinginan lambat (t_cool &gt;&gt; Omega_K^-1), cakram bertahan dalam keadaan kuasi-stabil gravitoturbulensi</li>
+<li>Jika gas mendingin cepat (beta = t_cool Omega_K &lt;= 3), gumpalan meruntuh tak terbalikkan menjadi protoplanet raksasa</li>
+<li>Laju pendinginan yang sangat cepat umumnya hanya tercapai di bagian luar cakram yang lebih optik tipis (r &gt; 30–50 AU)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>beta = t_cool Omega_K adalah parameter pendinginan Gammie; t_cool = E_int / Q_rad adalah waktu pendinginan radiatif lokal.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung waktu orbit lokal Omega_K^-1.</li>
+<li>Bandingkan t_cool terhadap ambang fragmentasi beta_crit ≈ 3 (bisa bervariasi 3–10 tergantung simulasi 3D).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Di r = 50 AU (P = 353,6 tahun, Omega_K^-1 = 56,3 tahun): agar memenuhi beta &lt;= 3, cakram harus membuang panas dalam t_cool &lt;= 169 tahun. Di r = 5 AU (P = 11,2 tahun, Omega_K^-1 = 1,78 tahun), diperlukan t_cool &lt;= 5,3 tahun — sangat sulit karena opasitas gas padat tinggi di 5 AU!</p>
+<ul><li>Latihan meniru: Hitung batas maksimum t_cool (dalam tahun) di r = 100 AU untuk bintang 1 M_Sun jika beta_crit = 3.</li><li>Latihan mengubah: Mengapa hasil simulasi fragmentasi peka terhadap ketelitian transfer radiasi dan batas resolusi numerik?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada syarat termodinamika fragmentasi cakram luar; evolusi struktur dalam gumpalan dibahas pada Subbab C.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi kriteria mekanis Toomre Q_T pada Subbab A.</p>
+<p><strong>Sumber:</strong> Gammie (2001), Astrophys. J. 553, 174–183; Kratter &amp; Lodato (2016), Annu. Rev. Astron. Astrophys. 54, 271–311.</p>
+</details>
+<details>
+<summary><h3>C. Massa Fragmen Jeans dan Tidal Downsizing</h3></summary>
+<p><strong>Brief:</strong> Menghitung massa awal fragmen gas yang runtuh serta kemungkinan penyusutan massa menjadi planet kebumian atau raksasa es.</p>
+<h4>Tujuan</h4>
+<p>Mampu memperkirakan massa awal fragmen dan menjelaskan hipotesis tidal downsizing Nayakshin.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Fragmen awal dari disk instability biasanya memiliki massa 1–10 M_Jup (sering kali mendekati batas katai cokelat ~13 M_Jup)</li>
+<li>Panjang gelombang paling tidak stabil adalah sekitar lambda_T ≈ 2 c_s^2 / (G Sigma_g)</li>
+<li>Dalam hipotesis tidal downsizing, gumpalan raksasa yang bermigrasi masuk mengalami pengendapan debu di pusat membentuk inti padat</li>
+<li>Jika selubung gas luar terkupas gaya pasang surut bintang saat mendekat, inti padat dapat tertinggal sebagai planet kecil atau raksasa es</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>M_frag ≈ pi Sigma_g (lambda_T / 2)^2 = pi c_s^4 / (G^2 Sigma_g) adalah skala massa fragmen cakram; 1 M_Jup = 1,898 x 10^27 kg.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung M_frag menggunakan c_s dan Sigma_g saat Q_T = 1,5.</li>
+<li>Konversi massa fragmen ke satuan M_Jup untuk menilai apakah hasilnya planet gas atau katai cokelat.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Saat Q_T = 1,5 di r = 50 AU dengan c_s = 266 m/s dan Sigma_g = 476 kg m^-2: M_frag = pi (266)^4 / ((6,674 x 10^-11)^2 x 476) = 7,42 x 10^27 kg ≈ 3,9 M_Jup (langsung berada di rentang raksasa gas super-Jupiter).</p>
+<ul><li>Latihan meniru: Hitung M_frag jika temperatur meningkat ke T = 35 K (c_s ≈ 352 m/s) dengan Sigma_g = 630 kg m^-2.</li><li>Latihan mengubah: Mengapa fragmen hasil disk instability memiliki rasio massa logam/komposisi yang berbeda dari produk akresi inti klasik?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak mengulas dinamika evolusi bintang katai cokelat di luar batas fusi deuterium.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan ukuran massa awal dengan contoh sistem observasi di Subbab D.</p>
+<p><strong>Sumber:</strong> Nayakshin (2010), Mon. Not. R. Astron. Soc. 408, L36–L40; Boley et al. (2010), Icarus 207, 509–516.</p>
+</details>
+<details>
+<summary><h3>D. Kandidat Nyata: Sistem HR 8799, AB Aurigae b, dan GJ 3512 b</h3></summary>
+<p><strong>Brief:</strong> Menganalisis bukti observasional sistem planet raksasa berorbit lebar yang menantang batas jangkauan akresi inti.</p>
+<h4>Tujuan</h4>
+<p>Mampu mengevaluasi keunggulan dan kelemahan disk instability pada sistem HR 8799 dan GJ 3512 b.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>HR 8799 memiliki empat raksasa gas (5–10 M_Jup) di jarak 15–70 AU mengelilingi bintang muda tipe A</li>
+<li>Pembentukan planet di 70 AU dalam waktu &lt; 30 Myr sulit dicapai akresi inti planetesimal klasik</li>
+<li>GJ 3512 b adalah raksasa gas ~0,46 M_Jup di sekitar katai merah sangat ringan (0,12 M_Sun), melanggar ekspektasi kelangkaan massa cakram akresi inti</li>
+<li>Struktur spiral asimetris pada pencitraan ALMA menjadi petunjuk tak langsung fase ketidakstabilan gravitasi cakram muda</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio massa q = M_p / M_* digunakan untuk membandingkan kelayakan disk instability versus akresi inti.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung rasio massa q = M_p / M_* dan periode orbit perkiraan masing-masing kandidat.</li>
+<li>Cocokkan posisi orbital kandidat terhadap batas pendinginan r &gt; 30 AU.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Sistem GJ 3512 b (M_p = 0,46 M_Jup = 8,73 x 10^26 kg, M_* = 0,123 M_Sun = 2,45 x 10^29 kg) memiliki rasio massa q = 3,56 x 10^-3 (hampir 4 kali rasio Jupiter-Matahari!). Cakram protoplanet bermassa cukup besar untuk fragmentasi menjelaskan keberadaan planet ini secara alami.</p>
+<ul><li>Latihan meniru: Hitung rasio massa q untuk HR 8799 b (M_p = 5 M_Jup, M_* = 1,5 M_Sun).</li><li>Latihan mengubah: Mengapa rasio C/O atmosfer planet pencitraan langsung dapat dipakai menguji asal pembentukan disk instability vs akresi inti?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada interpretasi asal-usul evolusi; prosedur teknis reduksi citra coronagraphy berada di luar cakupan buku ini.</p>
+<h4>Keterkaitan</h4>
+<p>Memberi data empiris nyata bagi perbandingan model komprehensif pada Bab 6.</p>
+<p><strong>Sumber:</strong> Morales et al. (2019), Science 365, 1441–1445; Marois et al. (2008), Science 322, 1348–1352.</p>
+</details>
+<details>
+<summary><h3>E. Komposisi Kimia, Pendinginan Awal, dan Batas Cakram Fragmentasi</h3></summary>
+<p><strong>Brief:</strong> Memeriksa apakah planet hasil disk instability mempertahankan komposisi bintang induk atau mengalami pengayaan logam.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan jejak komposisi 'hot start' disk instability dari 'cold start' akresi inti saat planet masih muda.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Runtuhnya gumpalan gas langsung menghasilkan struktur awal panas dengan entropi tinggi (model hot start)</li>
+<li>Planet muda hot start tampak jauh lebih terang pada inframerah dibanding model akresi inti cold start pada umur yang sama</li>
+<li>Komposisi awal fragmen menyamai rasio logam bintang induk (Z_p ≈ Z_*), kecuali terjadi pengendapan debu atau polusi planetesimal susulan</li>
+<li>Seiring umur melampaui ratusan Myr, perbedaan luminositas antara hot start dan cold start memudar</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>S_init adalah entropi spesifik awal planet (k_B baryon^-1); Z_p / Z_* adalah faktor pengayaan logam relatif terhadap bintang.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan luminositas relatif planet muda (10–30 Myr) untuk massa sama antara kurva evolusi hot start dan cold start.</li>
+<li>Evaluasi pengayaan logam Jupiter (~3–5 Z_Sun) terhadap prediksi Z_p / Z_* ≈ 1 dari disk instability murni.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Pada umur 10 Myr, raksasa gas 5 M_Jup dalam skenario hot start memiliki luminositas sekitar ~10^-4 L_Sun, sedangkan skenario cold start bisa 10–100 kali lebih redup. Pengukuran luminositas dinamis dengan Gaia + pencitraan langsung dapat menyaring skenario awal ini.</p>
+<ul><li>Latihan meniru: Jika sebuah planet berumur 20 Myr diukur bermassa 4 M_Jup dengan pengayaan logam Z_p / Z_* = 4, model mana yang lebih didukung?</li><li>Latihan mengubah: Bagaimana akresi planetesimal susulan setelah fragmentasi dapat mengaburkan tanda pengayaan logam murni?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak menurunkan tabel opasitas atmosfer inframerah lengkap; fokus pada pembeda asal pembentukan.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup Bab 5 dan menyiapkan tabel sintesis perbandingan pada Bab 6.</p>
+<p><strong>Sumber:</strong> Helled et al. (2014), Protostars and Planets VI, 643–665; Marley et al. (2007), Astrophys. J. 655, 541–549.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Akresi Kerikil (Pebble Accretion) dan Percepatan Pembentukan Inti</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membedah paradigma modern akresi kerikil (Ormel & Klahr 2010; Lambrechts & Johansen 2012) yang menjelaskan bagaimana inti planet raksasa dapat tumbuh 10–1000 kali lebih cepat daripada akresi planetesimal klasik sebelum gas cakram lenyap.</p>
-
-  <details>
-  <summary><h3>A. Geometri Tangkapan Aerodinamika: Rezim Bondi vs Rezim Hill</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana hambatan gas menghilangkan kelebihan energi kinetik kerikil yang melintasi bola Hill sehingga memperluas penampang tangkapan secara dramatis.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan syarat fisik antara rezim Bondi (diatur angin gas) dan rezim Hill (diatur <em>shear</em> Keplerian) serta menghitung radius tangkapan efektif $R_{\mathrm{acc}}$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Syarat penangkapan: waktu henti $t_{\mathrm{stop}}$ sebanding atau lebih pendek daripada waktu lintasan melintasi radius tangkapan ($t_{\mathrm{enc}}$); definisi radius Bondi $R_B = GM/(\Delta v)^2$; definisi radius Hill $R_H = a[M/(3M_<em>)]^{1/3}$; massa transisi Bondi-ke-Hill $M_{B\to H} \approx (\eta^3 / \tau_S) M_</em>$.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\Delta v \approx \eta v_K$ kecepatan relatif sub-Keplerian gas; $R_{\mathrm{acc}}$ radius tangkapan kerikil; dalam rezim Hill untuk $10^{-3} \le \tau_S \le 1$: $R_{\mathrm{acc}} \approx (\tau_S/0{,}1)^{1/3} R_H$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $R_H$ dan $R_B$ dari massa protoplanet $M$ dan $\eta$; 2) Bandingkan $t_{\mathrm{stop}}$ terhadap $t_{\mathrm{enc}} = R_H/(\Omega_K R_H) = \Omega_K^{-1}$; 3) Tentukan rezim aktif (Bondi untuk $M$ kecil, Hill untuk $M$ lebih besar); 4) Hitung rasio $R_{\mathrm{acc}}/R$ sebagai pengali penampang terhadap akresi balistik.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh di $r = 5\,\mathrm{AU}$ ($\tau_S = 0{,}1$, $M = 1\,M_\oplus$): $R_H \approx 0{,}0144\,\mathrm{AU} \approx 2{,}15\times 10^6\,\mathrm{km}$, sehingga dalam rezim Hill $R_{\mathrm{acc}} \approx R_H$—lebih dari $300\times$ radius fisik Bumi! Bandingkan dengan akresi balistik yang hanya bertumpu pada $R$ dan $F_g$. Latihan: hitung massa transisi $M_{B\to H}$ di $r = 5\,\mathrm{AU}$ bila $\eta = 3\times 10^{-3}$ dan $\tau_S = 0{,}1$. Rujukan rezim tangkapan Bondi–Hill: Ormel & Klahr (2010), A&A 520:A43; Lambrechts & Johansen (2012), A&A 544:A32.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku hanya selama cakram gas masih ada; begitu gas lenyap, akresi kerikil berhenti seketika karena tidak ada mekanisme disipasi energi aerodinamika.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi bagi perhitungan efisiensi (Bab 6.B) dan massa isolasi kerikil (Bab 6.C). Memakai bilangan Stokes $\tau_S$ dari Bab 3.B dan parameter $\eta$ dari Bab 3.C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyangka semua kerikil yang masuk ke dalam bola Hill pasti terakresi; jika $\tau_S \gg 1$ (terlalu besar) atau $\tau_S \ll 10^{-3}$ (terlalu terikat arus gas), kerikil justru lolos.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Efisiensi Akresi Kerikil 2D vs 3D dan Fluks Kerikil Radial</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan fraksi fluks kerikil radial $\dot{M}_{\mathrm{peb}}$ yang berhasil ditangkap oleh satu protoplanet dalam cakram tebal (3D) maupun tipis (2D).</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung laju akresi kerikil $\dot{M}_{\mathrm{PA}}$ dan efisiensi $\varepsilon_{\mathrm{PA}} = \dot{M}_{\mathrm{PA}}/\dot{M}_{\mathrm{peb}}$ pada rezim 2D dan 3D.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kondisi 3D (lapisan kerikil lebih tebal dari $R_{\mathrm{acc}}$, yaitu $H_p > R_{\mathrm{acc}}$) vs kondisi 2D ($H_p < R_{\mathrm{acc}}$); bentuk sederhana 3D: $\dot{M}_{\mathrm{PA,3D}} \approx \pi R_{\mathrm{acc}}^2 \rho_p v_{\mathrm{rel}}$; bentuk 2D: $\dot{M}_{\mathrm{PA,2D}} \approx 2 R_{\mathrm{acc}} \Sigma_p v_{\mathrm{rel}}$; fluks radial $\dot{M}_{\mathrm{peb}} = 2\pi r |v_r| \Sigma_p$; ketergantungan efisiensi pada $\alpha_z$.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$H_p$ tinggi skala lapisan kerikil (m); $\dot{M}_{\mathrm{peb}}$ laju aliran kerikil melewati orbit planet ($M_\oplus\,\mathrm{yr^{-1}}$); $\varepsilon_{\mathrm{PA}}$ efisiensi tangkapan tak-berdimensi ($0 \le \varepsilon_{\mathrm{PA}} \le 1$).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $H_p/H = \sqrt{\alpha_z/(\alpha_z + \tau_S)}$; 2) Bandingkan $H_p$ terhadap $R_{\mathrm{acc}}$ untuk memilih rumus 2D atau 3D; 3) Hitung $\dot{M}_{\mathrm{PA}}$ dan bagi dengan $\dot{M}_{\mathrm{peb}}$; 4) Evaluasi apakah efisiensi cukup tinggi untuk menumbuhkan inti $10\,M_\oplus$ dalam $<1\,\mathrm{Myr}$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk protoplanet $M = 1\,M_\oplus$ di $r = 5\,\mathrm{AU}$ ($	au_S = 0{,}1$, $H/r = 0{,}05$, $\alpha_z = 10^{-4}$): $H_p/r = 0{,}05\times 0{,}0316 \approx 0{,}0016$, sedangkan $R_{\mathrm{acc}}/r \approx 0{,}0029 > H_p/r$, sehingga berlaku rezim 2D yang sangat efisien ($arepsilon_{\mathrm{PA}} \sim 10\text{–}30\%$). Jika $\dot{M}_{\mathrm{peb}} = 10^{-4}\,M_\oplus\,\mathrm{yr^{-1}}$, inti tumbuh pada laju $\sim 10^{-5}\,M_\oplus\,\mathrm{yr^{-1}}$. Latihan: hitung bagaimana kenaikan $\alpha_z$ ke $10^{-2}$ menggeser akresi ke rezim 3D yang kurang efisien. Rujukan efisiensi akresi kerikil 2D/3D: Ormel & Liu (2018), A&A 615:A178.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi kerikil monolitik (satu nilai $\tau_S$); pengaruh fragmentasi dan distribusi ukuran diselesaikan lewat integrasi spektrum di simulasi lanjutan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengkuantifikasi laju tumbuh inti yang nanti dibandingkan terhadap batas massa isolasi (Bab 6.C) dan akresi planetesimal (Bab 6.D).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan efisiensi 2D saat lapisan kerikil tebal ($H_p \gg R_{\mathrm{acc}}$), yang melebih-lebihkan laju tumbuh inti hingga satu orde besar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Massa Isolasi Kerikil (Pebble Isolation Mass)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana gravitasi planet yang tumbuh memodulasi profil tekanan gas lokal hingga membentuk <em>pressure bump</em> sendiri yang memutus pasokan kerikil.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung massa isolasi kerikil $M_{\mathrm{iso,peb}}$ dari rasio aspek cakram $H/r$ dan menjelaskan perannya dalam memicu awal pendinginan amplop gas.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pembentukan alur celah dangkal di sekitar orbit planet (Lambrechts dkk. 2014; Bitsch dkk. 2018); kembalinya gradien tekanan positif di luar orbit planet yang menjebak kerikil; rumus pendekatan $M_{\mathrm{iso,peb}} \approx 20\,(H/r / 0{,}05)^3\,M_\oplus$ (untuk $M_*=1\,M_\odot$); koreksi viskositas $\alpha$ dan difusi turbulen yang memungkinkan sedikit kerikil bocor.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$M_{\mathrm{iso,peb}}$ massa isolasi kerikil ($M_\oplus$); ketergantungan kubik pada $H/r$ serta linear pada $M_*$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung rasio aspek cakram lokal $H/r$; 2) Evaluasi $M_{\mathrm{iso,peb}} \approx 20\left(\frac{H/r}{0{,}05}\right)^3\left(\frac{M_*}{M_\odot}\right) M_\oplus$ (atau koreksi Bitsch dkk. 2018 dengan faktor $\alpha$); 3) Bandingkan terhadap massa inti kritis $\sim 10\,M_\oplus$ untuk menilai apakah planet berhenti menjadi super-Bumi atau lanjut menjadi raksasa gas.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di $r = 1\,\mathrm{AU}$ dengan $H/r = 0{,}035$, $M_{\mathrm{iso,peb}} \approx 20(0{,}7)^3 \approx 6{,}9\,M_\oplus$—menjelaskan kelimpahan super-Bumi/sub-Neptunus dekat bintang! Di $r = 5\,\mathrm{AU}$ dengan $H/r = 0{,}05$, $M_{\mathrm{iso,peb}} \approx 20\,M_\oplus$, sangat cocok untuk memicu fase akresi gas Jupiter. Latihan: hitung $M_{\mathrm{iso,peb}}$ di sekitar bintang katai M ($M_* = 0{,}1\,M_\odot$, $H/r = 0{,}05$) dan kaitkan dengan ukuran planet TRAPPIST-1.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memperhitungkan pertumbuhan lanjutan akibat tumbukan dengan planetesimal besar atau sesama embrio pasca-isolasi kerikil.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pemicu kritis transisi dari pertumbuhan padat menuju fase kontrak amplop gas pada Bab 7.B. Memakai mekanisme perangkap tekanan dari Bab 3.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan massa isolasi kerikil ($\propto (H/r)^3 M_<em>$) dengan massa isolasi planetesimal ($\propto (\Sigma_p r^2)^{3/2} M_</em>^{-1/2}$).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan Laju Akresi Kerikil vs Akresi Planetesimal</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyusun perbandingan kuantitatif kedua jalur pertumbuhan dalam skenario pembentukan inti raksasa gas, super-Bumi, dan planet kebumian.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan skala waktu pembentukan inti $10\,M_\oplus$ di $5\,\mathrm{AU}$ melalui akresi kerikil vs akresi planetesimal beserta kelebihan dan kelemahan masing-masing.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Perbedaan pasokan bahan: lokal terbatas (planetesimal) vs terisi ulang secara radial (kerikil); sensitivitas terhadap ukuran tubuh dan turbulensi cakram; hambatan <em>internal heating</em> dari akresi kerikil cepat vs stabilitas inti padat; model hibrida (akresi kerikil untuk pertumbuhan cepat + planetesimal untuk pengayaan unsur berat akhir pada Jupiter).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio skala waktu $\tau_{\mathrm{PA}}/\tau_{\mathrm{PlA}}$; massa total kerikil yang dibutuhkan $M_{\mathrm{peb,tot}} = M_{\mathrm{core}}/\varepsilon_{\mathrm{PA}}$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\tau_{\mathrm{PlA}}$ di $5\,\mathrm{AU}$ untuk inti $10\,M_\oplus$ dengan $\Sigma_p$ MMSN; 2) Hitung $\tau_{\mathrm{PA}}$ untuk $\dot{M}_{\mathrm{peb}} = 10^{-4}\,M_\oplus\,\mathrm{yr^{-1}}$ dan $\varepsilon_{\mathrm{PA}} = 0{,}1$; 3) Susun tabel perbandingan 4 metrik (pasokan, skala waktu, efisiensi, sensitivitas terhadap $\alpha$).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $\dot{M}_{\mathrm{peb}} = 10^{-4}\,M_\oplus\,\mathrm{yr^{-1}}$ dan $\varepsilon_{\mathrm{PA}} = 0{,}1$, inti $10\,M_\oplus$ tercapai dalam $\sim 1\,\mathrm{Myr}$ melalui akresi kerikil (dengan total fluks lewat $100\,M_\oplus$ kerikil). Dalam akresi planetesimal murni di $5\,\mathrm{AU}$ tanpa peningkatan $\Sigma_p$ masif, waktu tumbuh dapat melampaui umur cakram gas ($>5\,\mathrm{Myr}$). Latihan: jelaskan mengapa efisiensi kecil ($\varepsilon_{\mathrm{PA}} = 0{,}05$) menuntut cakram luar sangat masif di awal. Rujukan perbandingan kerikil vs planetesimal: Drazkowska dkk. (2023), Protostars and Planets VII (arXiv:2203.09759).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memilih satu mekanisme secara dogmatis; perbandingan berfokus pada syarat parameter tempat masing-masing mekanisme unggul.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 5 (planetesimal) dan Bab 6 (kerikil) sebelum memasuki sintesis akresi inti di Bab 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira akresi kerikil bekerja tanpa pasokan awal; kerikil memerlukan benih planetesimal bermassa $\gtrsim 10^{-3}\text{–}10^{-2}\,M_\oplus$ (hasil Bab 4) agar gaya tangkapan aktif.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Jejak Isotop Meteorit dan Dikotomi Karbon–Nonkarbon Tata Surya</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan bukti kosmokimia meteorit (NC–CC) sebagai pengujian observasional paling tajam terhadap model akresi kerikil dan pembentukan awal Jupiter.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan bagaimana dikotomi isotop meteorit non-karbon (NC) dan karbon (CC) membatasi waktu pencapaian massa isolasi kerikil oleh inti Jupiter.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pemisahan kelompok isotop meteorit (Mo, W, Ti, Cr, Ni) menjadi dua waduk terpisah: dalam/kering (NC) dan luar/kaya air (CC) (Kruijer dkk. 2017); skenario penghalang kerikil oleh inti proto-Jupiter saat mencapai $M_{\mathrm{iso,peb}} \approx 20\,M_\oplus$ dalam $\sim 1\,\mathrm{Myr}$; perdebatan apakah penghalang itu mutlak oleh Jupiter atau oleh substruktur <em>pressure bump</em> cakram.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Anomali isotop $\varepsilon^{i}X$ (bagian per $10^4$ terhadap standar terestrial); selang waktu pemisahan $\Delta t_{\mathrm{sep}}$ sejak CAI ($\approx 0{,}5\text{–}1\,\mathrm{Myr}$ hingga $3\text{–}4\,\mathrm{Myr}$).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Baca nilai selisih anomali isotop antara meteorit besi NC dan CC; 2) Kaitkan umur model diferensiasi Hf–W tiap kelompok dengan rentang waktu isolasi waduk; 3) Uji konsistensi waktu isolasi terhadap syarat tercapainya $M_{\mathrm{iso,peb}}$ di Bab 6.C sebelum $t = 1\,\mathrm{Myr}$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: meteorit besi tipe NC dan CC keduanya terdiferensiasi dalam $\sim 1\text{–}3\,\mathrm{Myr}$ pasca-CAI tetapi mempertahankan tanda isotop Mo dan W yang berbeda hingga $\sim 4\,\mathrm{Myr}$. Ini menyiratkan kedua waduk tetap terpisah saat planetesimal berakresi—konsisten dengan terhentinya fluks kerikil CC ke bagian dalam oleh proto-Jupiter (Kruijer dkk. 2017). Latihan: sebutkan satu hipotesis alternatif selain inti Jupiter yang dapat menghasilkan pemisahan NC–CC.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Teknik spektrometri massa laboratorium dan penurunan kronometri peluruhan Hf–W tidak dibahas rinci; dipakai semata sebagai batasan kronologis pembentukan planet.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 6 dengan verifikasi empiris Tata Surya dan mengantar pembaca langsung ke pembentukan amplop gas raksasa pada Bab 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan pemisahan isotop NC–CC pasti membuktikan tidak pernah ada migrasi planet; justru model <em>Grand Tack</em> (Bab 16) memperlihatkan pencampuran terbatas pasca-cakram.</p>
-
-  </details>
-
+<summary><h2>Bab 6: Perbandingan Model Akresi Inti vs Ketidakstabilan Cakram</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mensintesis bukti empiris, skala waktu, batas fisik, dan uji pembeda antara dua paradigma besar pembentukan planet raksasa.</p>
+<details>
+<summary><h3>A. Matriks Uji Skala Waktu, Massa Cakram, dan Jarak Orbital</h3></summary>
+<p><strong>Brief:</strong> Menyusun kriteria kuantitatif mengenai domain tempat masing-masing model bekerja paling optimal.</p>
+<h4>Tujuan</h4>
+<p>Mampu menentukan model pembentukan paling mungkin berdasarkan jarak a, massa planet M_p, dan rasio massa cakram M_disk / M_*.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Akresi inti paling efisien di r = 1–15 AU saat M_disk / M_* ~ 0,01–0,05</li>
+<li>Ketidakstabilan cakram menuntut cakram masif (M_disk / M_* &gt;= 0,10) dan pendinginan cepat di r &gt; 30 AU</li>
+<li>Kedua jalur tidak saling meniadakan; satu bintang masif secara prinsip dapat memiliki raksasa akresi inti di dalam dan fragmen cakram di luar</li>
+<li>Cakram kelas 0/I yang lebih masif menjadi jendela waktu utama beroperasinya disk instability</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio M_disk / M_* menentukan kestabilan global; aproksimasi Q_T ~ (H/r) / (M_disk / M_*).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Gunakan taksiran cepat Q_T ~ (H/r) / (M_disk / M_*).</li>
+<li>Periksa apakah M_disk / M_* &gt;= H/r (syarat keruntuhan gravitasi global).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk cakram protoplanet dengan H/r = 0,08: jika M_disk = 0,02 M_* maka Q_T ~ 4,0 (hanya akresi inti yang mungkin); jika M_disk = 0,12 M_* maka Q_T ~ 0,67 (sangat rentan fragmentasi gravitasi!).</p>
+<ul><li>Latihan meniru: Hitung taksiran Q_T global untuk cakram dengan H/r = 0,06 dan M_disk / M_* = 0,03.</li><li>Latihan mengubah: Mengapa probabilitas menemukan M_disk / M_* &gt; 0,10 menurun tajam seiring bertambahnya usia sistem dari 0,5 Myr ke 3 Myr?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Menggunakan estimasi global skala orde besaran; tidak menggantikan simulasi hidrodinamika 3D lengkap.</p>
+<h4>Keterkaitan</h4>
+<p>Menyatukan hasil Bab 3, Bab 4, dan Bab 5 ke dalam satu kerangka keputusan.</p>
+<p><strong>Sumber:</strong> Helled et al. (2014), Protostars and Planets VI, 643–665; Armitage (2020), Astrophysics of Planet Formation, ed. 2, Bab 5.</p>
+</details>
+<details>
+<summary><h3>B. Jejak Metalitas Bintang dan Struktur Inti Jupiter</h3></summary>
+<p><strong>Brief:</strong> Menguji prediksi kedua model terhadap tren metalitas bintang dan data gravitasi misi Juno pada Jupiter.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan mengapa data pengayaan logam dan inti kabur (fuzzy core) Jupiter sangat membatasi disk instability murni.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Korelasi kuat antara frekuensi Jupiter dan [Fe/H] bintang (Fischer &amp; Valenti 2005) secara langsung memvalidasi pembentukan dari padatan</li>
+<li>Disk instability murni memprediksi ketergantungan lemah atau bahkan berlawanan pada metalitas karena debu meningkatkan opasitas dan memperlambat pendinginan</li>
+<li>Misi Juno mengungkap bahwa Jupiter memiliki inti berat terencerkan (fuzzy core) bermassa total ~10–25 M_Earth dengan total unsur berat ~25–45 M_Earth</li>
+<li>Pengayaan logam atmosfer Jupiter ~3 kali nilai Matahari sulit dicapai tanpa akresi padatan substansial</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>M_Z adalah massa total unsur berat (Z &gt; 2) dalam planet raksasa; M_Z / M_p adalah fraksi massa logam planet.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan fraksi massa logam planet (M_Z / M_p) dengan metalitas bintang induk Z_* ≈ 0,014.</li>
+<li>Hitung faktor pengayaan f_Z = (M_Z / M_p) / Z_*.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Jupiter (M_p = 317,8 M_Earth) memiliki perkiraan massa unsur berat total M_Z ≈ 30 M_Earth (dari model gravitasi Juno): fraksi logam = 30 / 317,8 = 0,0944. Dibanding Z_Sun = 0,0142, Jupiter mengalami pengayaan logam f_Z ≈ 6,6 kali lipat.</p>
+<ul><li>Latihan meniru: Hitung f_Z untuk Saturnus (M_p = 95,2 M_Earth) jika massa unsur beratnya diperkirakan M_Z ≈ 25 M_Earth.</li><li>Latihan mengubah: Mengapa korelasi massa logam-bintang (M_Z ~ M_p^0,45) ditemukan kuat bahkan di antara eksoplanet raksasa hangat?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak mengulas model persamaan keadaan hidrogen metalik internal; hanya meninjau implikasi asal-usul pembentukan.</p>
+<h4>Keterkaitan</h4>
+<p>Membangun keterkaitan antara fisika interior Tata Surya dan statistik populasi dari Bab 1D.</p>
+<p><strong>Sumber:</strong> Wahl et al. (2017), Geophys. Res. Lett. 44, 4649–4659; Thorngren et al. (2016), Astrophys. J. 831, 64.</p>
+</details>
+<details>
+<summary><h3>C. Uji Rasio C/O dan Tanda Kimia Atmosfer Eksoplanet</h3></summary>
+<p><strong>Brief:</strong> Menggunakan rasio karbon terhadap oksigen (C/O) sebagai penanda lokasi relatif pembentukan terhadap garis salju CO, CO2, dan H2O.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan bagaimana pergeseran rasio C/O atmosfer terhadap bintang induk mencerminkan migrasi dan akresi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Di luar garis salju air, uap H2O membeku sehingga gas sisa menjadi lebih miskin oksigen (rasio C/O gas meningkat)</li>
+<li>Di luar garis salju CO2 dan CO, spesies karbon juga membeku sehingga mengembalikan C/O padatan mendekati nilai surya</li>
+<li>Raksasa gas hasil disk instability awal mewarisi C/O bintang induk secara langsung</li>
+<li>Pengamatan spektroskopi JWST memungkinkan pengujian perbedaan C/O untuk membedakan lokasi lahir dan jumlah akresi planetesimal</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio C/O = n_C / n_O dalam bilangan atom; (C/O)_Sun ≈ 0,55–0,59.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan (C/O)_planet terhadap (C/O)_star.</li>
+<li>Periksa apakah pengayaan oksigen disertai pengayaan logam total (jejak akresi planetesimal kaya es air).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Jika gas cakram di antara garis salju H2O (2,7 AU) dan CO2 (10 AU) kehilangan 50% oksigennya menjadi es tanpa kehilangan karbon, maka C/O gas melonjak dari 0,55 menjadi 0,55 / 0,50 = 1,10 (atmosfer kaya karbon jika hanya mengakrasi gas!).</p>
+<ul><li>Latihan meniru: Jika 30% oksigen terikat di es silikat dan air di dalam garis salju CO, berapa rasio C/O gas sisa dari nilai awal 0,55?</li><li>Latihan mengubah: Mengapa migrasi planet melewati beberapa garis salju mengaburkan interpretasi tunggal rasio C/O?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memakai kimia kondensasi garis salju untuk diagnostik evolusi; tidak mengulas transfer radiasi spektroskopi JWST.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi dasar interpretasi lokasi pembentukan hot Jupiter di Bab 11.</p>
+<p><strong>Sumber:</strong> Öberg et al. (2011), Astrophys. J. Lett. 743, L16; Mollière et al. (2022), Astron. Astrophys. 664, A198.</p>
+</details>
+<details>
+<summary><h3>D. Perbedaan Distribusi Eksentrisitas dan Rasio Massa Populasi</h3></summary>
+<p><strong>Brief:</strong> Membandingkan sebaran eksentrisitas dan rasio massa pasangan planet terhadap prediksi simulasi kedua model.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan mengapa raksasa bermassa di atas ~4 M_Jup menunjukkan ciri populasi berbeda dibandingkan raksasa di bawah ~4 M_Jup.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Survei radial velocity menemukan bahwa raksasa gas bermassa &lt; 4 M_Jup berkorelasi kuat dengan metalitas bintang tinggi</li>
+<li>Objek bermassa &gt; 4–10 M_Jup (super-Jupiter dan katai cokelat) kurang bergantung pada metalitas dan cenderung memiliki eksentrisitas lebih tinggi</li>
+<li>Peralihan statistik di sekitar 4–10 M_Jup sering ditafsirkan sebagai batas tumpang tindih antara dominasi akresi inti dan disk instability/fragmentasi biner</li>
+<li>Populasi bermassa rendah cenderung berada pada sistem multi-planet kompak yang teratur</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>M_trans ≈ 4–10 M_Jup adalah kisaran massa transisi statistik populasi raksasa gas.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Evaluasi distribusi [Fe/H] rata-rata dua subpopulasi: M_p &lt; 4 M_Jup vs M_p &gt; 4 M_Jup.</li>
+<li>Uji perbedaan distribusi eksentrisitas menggunakan ambang pemisah massa.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Studi Santos et al. (2017) dan Schlaufman (2018) menemukan bahwa bintang induk objek 4–10 M_Jup memiliki rata-rata [Fe/H] mendekati nol (mirip bintang lapangan), kontras dengan bintang induk raksasa 0,5–4 M_Jup yang rata-rata kaya logam ([Fe/H] ≈ +0,15 hingga +0,25).</p>
+<ul><li>Latihan meniru: Jika sebuah kandidat bermassa 8 M_Jup mengorbit bintang miskin logam [Fe/H] = -0,45 pada orbit eksentrik e = 0,65, jalur pembentukan mana yang patut diprioritaskan?</li><li>Latihan mengubah: Bagaimana interaksi gravitasi antar dua raksasa gas pasca-akresi inti juga mampu menghasilkan eksentrisitas tinggi?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Analisis statistik deskriptif populasi; metode pengujian hipotesis Kolmogorov-Smirnov berada di luar fokus bab.</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan dasar pemikiran untuk hamburan planet-planet di Bab 12 dan Bab 18.</p>
+<p><strong>Sumber:</strong> Schlaufman (2018), Astrophys. J. 853, 37; Santos et al. (2017), Astron. Astrophys. 603, A30.</p>
+</details>
+<details>
+<summary><h3>E. Sintesis Konklusif: Dominasi Akresi Inti dan Ceruk Disk Instability</h3></summary>
+<p><strong>Brief:</strong> Merangkum kesepakatan ilmiah terkini mengenai porsi kontribusi kedua model di galaksi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyusun ringkasan komparatif lima sumbu (mekanisme, skala waktu, metalitas, jarak, bukti utama) antara kedua model.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mayoritas planet raksasa pada orbit &lt; 10 AU (termasuk Jupiter dan Saturnus) sangat kuat didukung oleh jalur akresi inti (terutama dibantu akresi kerikil)</li>
+<li>Disk instability memegang ceruk fisik penting pada raksasa muda berjarak &gt; 30 AU, sistem bermassa rasio tinggi q &gt; 10^-3 di bintang ringan, dan fase cakram awal masif</li>
+<li>Tantangan utama akresi inti adalah kecepatan migrasi Tipe I yang berisiko menenggelamkan inti ke bintang sebelum dewasa</li>
+<li>Tantangan utama disk instability adalah memastikan laju pendinginan radiatif realistis di simulasi 3D dan menjelaskan pengayaan logam</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Skala perbandingan terpadu: t_form, M_disk/M_*, f_Z, r_typ, dan eta_occ.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Gunakan tabel keputusan 5 kriteria untuk mengklasifikasikan setiap sistem planet raksasa baru.</li>
+<li>Nyatakan ketidakpastian bila bukti berada di zona tumpang tindih 10–30 AU.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Evaluasi komparatif dua sistem: (1) Kepler-167 e (0,32 M_Jup, a = 1,9 AU, [Fe/H] ≈ 0) jelas cocok dengan akresi inti; (2) AB Aurigae b (kandidat ~9 M_Jup, a ≈ 93 AU, cakram spiral masif muda) jauh lebih konsisten dengan disk instability.</p>
+<ul><li>Latihan meniru: Terapkan 5 kriteria keputusan tersebut pada sistem Saturnus (0,30 M_Jup, a = 9,5 AU, f_Z ~ 18).</li><li>Latihan mengubah: Instrumen pengamatan masa depan apa yang paling berpotensi mengukur kelimpahan raksasa dingin di 20–50 AU guna menutup ketidakpastian model?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Menutup blok pembentukan planet sebelum masuk ke dinamika perpindahan orbit (migrasi dan resonansi).</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi fondasi sebelum Bab 7 (Migrasi Planet Tipe I).</p>
+<p><strong>Sumber:</strong> D'Angelo et al. (2010), Exoplanets, Univ. of Arizona Press, 319–346; Kratter &amp; Lodato (2016), Annu. Rev. Astron. Astrophys. 54, 271–311.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Model Akresi Inti (Core Accretion) untuk Raksasa Gas dan Es</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menguraikan model standar pembentukan planet raksasa gas dan es melalui perakitan inti padat yang diikuti penangkapan amplop gas secara hidrostatik hingga akresi pelarian (Pollack dkk. 1996; Ida & Lin 2004; Emsenhuber dkk. 2021).</p>
-
-  <details>
-  <summary><h3>A. Tiga Fase Klasik Pollack dkk. (1996)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjabarkan evolusi massa inti $M_c$ dan massa amplop gas $M_{\mathrm{env}}$ selama pembentukan Jupiter dalam tiga tahapan berurutan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan laju pertumbuhan inti dan gas pada Fase 1 (dominasi padat), Fase 2 (penantian kontraksi amplop), dan Fase 3 (akresi gas pelarian).</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Fase 1: pertumbuhan cepat inti padat hingga mendekati massa isolasi dengan amplop tipis; Fase 2: pertumbuhan sangat lambat ($M_c \approx M_{\mathrm{env}}$ lambat naik) yang menjadi leher botol waktu total; Fase 3: akresi gas eksponensial ketika $M_{\mathrm{env}} \gtrsim M_c$; peran opasitas debu $\kappa$ dalam mengendalikan durasi Fase 2.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$M_c$ massa inti padat ($M_\oplus$), $M_{\mathrm{env}}$ massa amplop gas H/He ($M_\oplus$), $M_{\mathrm{cross}}$ massa persilangan saat $M_{\mathrm{env}} = M_c$, $\kappa$ opasitas Rosseland amplop ($\mathrm{m^2\,kg^{-1}}$).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Petakan kurva $M_c(t)$, $M_{\mathrm{env}}(t)$, dan $M_p(t)$ pada grafik waktu linear 0–10 Myr; 2) Identifikasi waktu berakhirnya Fase 1 saat laju akresi padat turun di bawah batas konstan; 3) Hitung waktu durasi Fase 2 dari skala pendinginan Kelvin–Helmholtz; 4) Verifikasi titik persilangan $M_{\mathrm{env}} = M_c$ sebagai pemicu Fase 3.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh klasik Pollack dkk. (1996) untuk Jupiter di $5{,}2\,\mathrm{AU}$: Fase 1 berlangsung $\sim 0{,}5\,\mathrm{Myr}$, Fase 2 memakan $\sim 6\text{–}7\,\mathrm{Myr}$ (karena opasitas debu tinggi), dan Fase 3 berlangsung sangat cepat ($<0{,}1\,\mathrm{Myr}$). Ketika opasitas debu dikurangi 10× (akibat pertumbuhan butir), durasi Fase 2 turun ke $\sim 1\text{–}2\,\mathrm{Myr}$. Latihan: jelaskan mengapa Uranus dan Neptunus berhenti pada keadaan antara Fase 1 dan Fase 2.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Persamaan struktur bintang 1D lengkap (Henney–Kippenhahn) untuk interior amplop gas tidak diselesaikan secara numerik di sini; cukup hubungan skala fisisnya.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi kerangka utama bagi Bab 7.B (massa inti kritis) dan Bab 7.C (akresi gas pelarian). Menerima massa inti awal dari Bab 5 dan Bab 6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap begitu inti padat mencapai $10\,M_\oplus$, gas langsung jatuh seketika; sebenarnya kontraksi termal amplop pada Fase 2 sering memakan waktu lebih lama daripada perakitan inti itu sendiri.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Massa Inti Kritis dan Ketidakstabilan Amplop Hidrostatik</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan secara analitik mengapa amplop gas tidak dapat lagi bertahan dalam keseimbangan hidrostatik ketika massa inti melampaui ambang kritis $M_{c,\mathrm{crit}}$.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menggunakan skala waktu pendinginan Kelvin–Helmholtz dan keseimbangan radiatif untuk memperkirakan ketergantungan $M_{c,\mathrm{crit}}$ terhadap laju akresi padat $\dot{M}_c$ dan opasitas $\kappa$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Energi gravitasi dari planetesimal yang menabrak inti menghangatkan amplop dan menahannya dari keruntuhan (Mizuno 1980; Stevenson 1982); syarat kritis saat $M_{\mathrm{env}} \sim M_c$; penskalaan analitik Stevenson: $M_{c,\mathrm{crit}} \propto (\kappa \dot{M}_c)^{1/4}$; perbandingan nilai $M_{c,\mathrm{crit}} \approx 5\text{–}20\,M_\oplus$ pada kondisi cakram berbeda.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\tau_{\mathrm{KH}} \approx \frac{GM_p^2}{R_p L}$ skala waktu Kelvin–Helmholtz (detik); $L = GM_c\dot{M}_c/R_c$ luminositas akresi padat (W); $\kappa$ opasitas debu efektif.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung luminositas akresi $L = GM_c\dot{M}_c/R_c$ dari laju tumbuh inti; 2) Evaluasi ketergantungan $M_{c,\mathrm{crit}} \approx 10\,M_\oplus (\dot{M}_c / 10^{-6}\,M_\oplus\,\mathrm{yr^{-1}})^{1/4} (\kappa / 0{,}1\,\mathrm{m^2\,kg^{-1}})^{1/4}$; 3) Periksa bagaimana penghentian $\dot{M}_c$ (setelah isolasi kerikil) menurunkan $M_{c,\mathrm{crit}}$ dan memicu pendinginan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila inti $10\,M_\oplus$ mengalami penghentian akresi kerikil sehingga $\dot{M}_c$ turun 100×, maka faktor $(\dot{M}_c)^{1/4}$ turun sebesar $100^{1/4} \approx 3{,}16\times$—membuat amplop langsung kehilangan dukungan termal dan berkontraksi menuju Fase 3. Latihan: hitung perubahan relatif $M_{c,\mathrm{crit}}$ jika opasitas debu berkurang dari $1\,\mathrm{cm^2\,g^{-1}}$ ke $0{,}01\,\mathrm{cm^2\,g^{-1}}$.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Model Stevenson mengabaikan pencampuran logam berat (pengayaan $Z_{\mathrm{env}}$) yang meningkatkan berat molekul rata-rata $\mu$ dan turut memperkecil $M_{c,\mathrm{crit}}$.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan secara langsung mekanisme yang membuka jalan bagi Bab 7.C (akresi gas pelarian). Menghubungkan konsep massa isolasi kerikil Bab 6.C ke fisika amplop gas.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap $M_{c,\mathrm{crit}}$ selalu tepat $10\,M_\oplus$ di setiap bintang dan radius; nilainya berubah dari $\sim 2\,M_\oplus$ hingga $>20\,M_\oplus$ tergantung $\kappa$ dan $\dot{M}_c$.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Akresi Gas Pelarian (Runaway Gas Accretion) dan Batas Pendinginan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis fase pertumbuhan cepat amplop gas saat gravitasi diri gas mendominasi dan pasokan gas ditentukan baik oleh pendinginan maupun oleh suplai cakram.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung laju kontraksi amplop gas pada Fase 3 dan membedakan rezim terbatas-pendinginan (<em>cooling-limited</em>) dari terbatas-pasokan cakram (<em>disk-limited</em>).</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Saat $M_{\mathrm{env}} > M_c$, tambahan gas meningkatkan gravitasi lebih cepat daripada tekanan termal; rumus skala waktu kontraksi Ikoma dkk. (2000): $\tau_{\mathrm{KH}} \approx 10^8\,\mathrm{yr}\,(M_p/M_\oplus)^{-2{,}5}(\kappa/0{,}1\,\mathrm{m^2\,kg^{-1}})$; transisi dari rezim terbatas-pendinginan menuju rezim terbatas-aliran hidrodinamik cakram (Lubow dkk. 1999).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\dot{M}_{\mathrm{KH}} = M_p/\tau_{\mathrm{KH}}$ laju akresi gas maksimum akibat pendinginan; $\dot{M}_{\mathrm{disk}}$ laju suplai gas lokal cakram menuju bola Hill planet.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\tau_{\mathrm{KH}}$ dan $\dot{M}_{\mathrm{KH}}$ pada $M_p = 20\,M_\oplus$ dan $M_p = 100\,M_\oplus$; 2) Bandingkan terhadap laju akresi viskos cakram $\dot{M}_{\mathrm{disk}} = 3\pi\nu\Sigma_g$; 3) Ambil laju efektif $\dot{M}_g = \min(\dot{M}_{\mathrm{KH}}, \dot{M}_{\mathrm{disk}})$ untuk melacak pertumbuhan akhir.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk $\kappa = 0{,}1\,\mathrm{m^2\,kg^{-1}}$: pada $M_p = 10\,M_\oplus$, $\tau_{\mathrm{KH}} \approx 3{,}2\times 10^5\,\mathrm{yr}$; ketika $M_p$ mencapai $100\,M_\oplus$, $\tau_{\mathrm{KH}} \approx 10^3\,\mathrm{yr}$ sehingga $\dot{M}_{\mathrm{KH}} \sim 0{,}1\,M_\oplus\,\mathrm{yr^{-1}}$—jauh melebihi suplai cakram yang hanya $\sim 10^{-5}\,M_\oplus\,\mathrm{yr^{-1}}$. Latihan: tentukan massa saat laju pendinginan melampaui suplai cakram $\dot{M}_{\mathrm{disk}} = 10^{-4}\,M_\oplus\,\mathrm{yr^{-1}}$. Rujukan akresi gas pelarian: Ikoma dkk. (2000), ApJ 537:1013; Lubow dkk. (1999), ApJ 526:1001.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan struktur cakram sirkumplanetaris (CPD) tempat satelit Galileo terbentuk; hanya dampak pembatasan fluks gas ke planet induk.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghasilkan planet raksasa gas bermassa besar yang kemudian membuka celah (Bab 10.A) dan mengalami pembatasan aliran pasang surut (Bab 7.D).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira akresi gas pelarian berhenti hanya karena planet mencapai massa kritis tertentu; biasanya ia berhenti akibat pembukaan celah mendalam atau hilangnya cakram gas global.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Aliran Pasang Surut Melintasi Celah dan Massa Akhir Raksasa Gas</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan mengapa planet seukuran Jupiter masih dapat mengakresi gas meski sudah membuka celah annular lebar di dalam cakram protoplanetaris.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan konsep aliran pasang surut (<em>gap-crossing tidal streams</em>) dan mengevaluasi mengapa massa akhir Jupiter tidak tumbuh menjadi katai coklat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Simulasi hidrodinamik Lubow, Seibert & Artymowicz (1999) dan Kley (1999) yang membuktikan celah tidak kedap; aliran gas meridional masuk dari lapisan atas cakram menuju kutub planet (Tanigawa dkk. 2012); faktor pengurang massa akhir: disipasi cakram gas global ($\tau_{\mathrm{disk}}$) dan umpan balik radiasi/pemanasan lokal.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$f_{\mathrm{gap}}$ efisiensi penetrasi gas melintasi celah; rasio massa akhir terhadap massa celah $M_p/M_{\mathrm{gap}}$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung waktu pengosongan gas sisa di luar celah dibanding $\tau_{\mathrm{disk}}$; 2) Modelkan laju akresi pasca-celah sebagai $\dot{M}_p = f_{\mathrm{gap}} \dot{M}_{\mathrm{disk}}$ dengan $f_{\mathrm{gap}} \sim 0{,}1\text{–}0{,}5$; 3) Integrasikan selama sisa umur cakram $\Delta t$ untuk memperkirakan massa akhir $M_{p,\mathrm{final}}$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila planet bermassa $0{,}5\,M_J$ membuka celah saat sisa umur cakram $1\,\mathrm{Myr}$ dan $\dot{M}_{\mathrm{disk}} = 10^{-8}\,M_\odot\,\mathrm{yr^{-1}}$, maka tanpa celah ia akan menambah $\approx 10\,M_J$; dengan redaman celah $f_{\mathrm{gap}} = 0{,}1$, tambahan massanya hanya $\approx 1\,M_J$ sehingga massa akhir $1{,}5\,M_J$. Latihan: jelaskan bagaimana pengamatan garis emisi H$\alpha$ pada PDS 70 b dan c menguji keberadaan aliran gas menembus celah.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembentukan sistem satelit di cakram sirkumplanetaris tidak dibahas terperinci; fokus pada anggaran massa planet raksasa.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan langsung antara akresi gas akhir (Bab 7.C) dan hidrodinamika celah planet pada Migrasi Tipe II (Bab 10.A–10.C).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap celah planet sebagai dinding kedap sempurna yang langsung menghentikan seluruh akresi gas begitu planet mencapai $1\,M_J$.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Korelasi Metalisitas Bintang–Raksasa Gas sebagai Bukti Akresi Inti</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguji prediksi statistik model akresi inti terhadap populasi eksoplanet sekitar bintang FGK dengan berbagai kelimpahan unsur berat $[\mathrm{Fe/H}]$.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung perubahan probabilitas keberadaan raksasa gas menurut hukum kuadratik Fischer & Valenti (2005) dan menafsirkannya dalam kerangka akresi inti.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Hubungan empiris Fischer & Valenti (2005): $P(\mathrm{HJ/GJ}) \propto 10^{2[\mathrm{Fe/H}]}$; mengapa bintang kaya logam mempercepat pembentukan inti padat melampaui $M_{c,\mathrm{crit}}$ sebelum gas habis; kontras terhadap planet kecil ($R_p < 4\,R_\oplus$) yang jauh lebih lemah ketergantungannya pada $[\mathrm{Fe/H}]$ (Buchhave dkk. 2012).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$[\mathrm{Fe/H}] = \log_{10}[(\mathrm{Fe/H})_*/(\mathrm{Fe/H})_\odot]$ metalisitas logaritmik bintang (dex); $P_{\mathrm{giant}}$ fraksi bintang induk yang memiliki planet raksasa.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Evaluasi rasio probabilitas $P_2/P_1 = 10^{2([\mathrm{Fe/H}]_2 - [\mathrm{Fe/H}]_1)}$; 2) Kaitkan $Z \propto 10^{[\mathrm{Fe/H}]}$ dengan ketersediaan bahan padat $\Sigma_d$; 3) Uji apakah model alternatif ketidakstabilan cakram (Bab 8) juga memprediksi korelasi sekuat ini.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $P_0 \approx 0{,}03$ pada $[\mathrm{Fe/H}] = 0$ (nilai surya), bintang kaya logam $[\mathrm{Fe/H}] = +0{,}3$ (dua kali lebih kaya logam) memiliki peluang raksasa gas sekitar $0{,}03 \times 10^{0{,}6} \approx 0{,}12$ ($4\times$ lipat), sedangkan pada $[\mathrm{Fe/H}] = -0{,}3$ peluangnya turun menjadi $\approx 0{,}0075$. Latihan: jelaskan mengapa planet super-Bumi tetap sering ditemukan di sekitar bintang miskin logam.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Analisis seleksi bias survei kecepatan radial dan transit tidak diturunkan di sini (milik Buku 18 dan Buku 19).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan evaluatif menuju alternatif ketidakstabilan cakram (Bab 8) dan pemodelan populasi sintetis (Bab 18.B).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan korelasi metalisitas raksasa gas dengan raksasa es atau super-Bumi; ketergantungan kuat terutama berlaku pada planet raksasa gas masif.</p>
-
-  </details>
-
+<summary><h2>Bab 7: Migrasi Planet Tipe I: Torsi Lindblad dan Korotasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menganalisis pertukaran momentum sudut antara planet bermassa rendah dan cakram gas protoplanet tanpa membuka celah kerapatan.</p>
+<details>
+<summary><h3>A. Pembangkitan Gelombang Kerapatan Spiral di Resonansi Lindblad</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana gravitasi planet mengeksitasi gelombang spiral di dalam dan di luar orbitnya pada lokasi resonansi Lindblad.</p>
+<h4>Tujuan</h4>
+<p>Mampu menentukan lokasi resonansi Lindblad dalam dan luar untuk indeks azimut m serta menjelaskan arah torsi diferensial.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Resonansi Lindblad terjadi saat frekuensi gangguan planet dalam kerangka gas berputar menyamai frekuensi episiklik lokal kappa</li>
+<li>Gas di dalam orbit planet bergerak lebih cepat sehingga menarik planet maju (torsi positif)</li>
+<li>Gas di luar orbit planet bergerak lebih lambat sehingga menarik planet mundur (torsi negatif)</li>
+<li>Karena radius luar lebih dekat akibat gradien tekanan dan perbedaan jarak resonansi, torsi Lindblad luar biasanya lebih kuat dan mendorong migrasi masuk</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Omega_p adalah frekuensi sudut orbit planet; kondisi resonansi Lindblad: m (Omega(r) - Omega_p) = +- kappa(r).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Untuk cakram Keplerian (kappa = Omega), selesaikan lokasi resonansi Lindblad: r_LR / r_p = (1 +- 1/m)^(2/3).</li>
+<li>Hitung jumlah posisi resonansi untuk m = 2, 3, 5.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk mode m = 2 di sekitar planet pada r_p = 1,0 AU: resonansi Lindblad dalam berada di r_ILR = (1 - 1/2)^(2/3) = 0,630 AU, sedangkan resonansi Lindblad luar di r_OLR = (1 + 1/2)^(2/3) = 1,310 AU. Asimetri posisi inilah yang memicu torsi neto negatif.</p>
+<ul><li>Latihan meniru: Hitung r_ILR dan r_OLR untuk mode m = 4 jika r_p = 5,0 AU.</li><li>Latihan mengubah: Mengapa torsi gelombang menumpuk hingga puncaknya di dekat m ~ r/H (cutoff tekanan) alih-alih terus membesar sampai m tak terhingga?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya meninjau teori linier gelombang Lindblad; saturasi non-linier dibahas pada Subbab C.</p>
+<h4>Keterkaitan</h4>
+<p>Memanfaatkan profil gas cakram Bab 2 untuk memulai rangkaian migrasi di Bab 7–10.</p>
+<p><strong>Sumber:</strong> Goldreich &amp; Tremaine (1980), Astrophys. J. 241, 425–441; Ward (1997), Icarus 126, 261–281.</p>
+</details>
+<details>
+<summary><h3>B. Skala Waktu Migrasi Tipe I dan Paradoks Ketahanan Inti</h3></summary>
+<p><strong>Brief:</strong> Menurunkan rumus skala waktu migrasi Tipe I dan menyoroti konflik klasik antara kecepatan migrasi dengan umur cakram gas.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung skala waktu migrasi Tipe I tau_I dari massa planet, kerapatan cakram, dan rasio aspek H/r.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dalam cakram isotermal sederhana, torsi total sebanding dengan (M_p/M_*)^2 Sigma_g r^4 Omega_K^2 (H/r)^(-2)</li>
+<li>Laju migrasi Tipe I berbanding lurus dengan massa planet M_p sehingga inti 10 M_Earth bermigrasi jauh lebih cepat dari embrio kecil</li>
+<li>Di 1–5 AU dalam MMSN, waktu migrasi Tipe I sebuah inti 5–10 M_Earth hanya ~10^4–10^5 tahun — jauh lebih singkat dari umur cakram ~3 Myr</li>
+<li>Ketimpangan skala waktu ini dikenal sebagai masalah migrasi Tipe I (Type I migration problem)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>tau_I = -a / (da/dt) = (M_*/M_p) (M_*/(Sigma_g a^2)) (H/r)^2 / (c_mig Omega_K), dengan koefisien numerik c_mig ≈ 2,7 + 1,1 p (Tanaka et al. 2002) untuk p = -d ln Sigma / d ln r.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung faktor massa (M_*/M_p) dan faktor cakram M_*/(Sigma_g a^2).</li>
+<li>Kalikan dengan (H/r)^2 dan bagi dengan c_mig Omega_K untuk memperoleh tau_I.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Inti 10 M_Earth (M_*/M_p = 3,33 x 10^4) di a = 1 AU dalam MMSN (Sigma_g = 1,7 x 10^4 kg m^-2, Sigma_g a^2 = 3,80 x 10^26 kg, sehingga M_*/(Sigma_g a^2) = 5.230), h = 0,033, p = 1,5 (c_mig = 4,35), Omega_K = 1,99 x 10^-7 s^-1: tau_I = 3,33 x 10^4 x 5.230 x 1,09 x 10^-3 / (4,35 x 1,99 x 10^-7) = 2,19 x 10^11 s ≈ 6.950 tahun! (Sangat cepat!).</p>
+<ul><li>Latihan meniru: Hitung tau_I untuk inti 1 M_Earth di a = 5 AU dengan h = 0,05, Sigma_g = 150 g cm^-2, dan p = 1,0.</li><li>Latihan mengubah: Bagaimana penurunan kerapatan gas menjelang akhir umur cakram memperlambat laju migrasi Tipe I?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Berlaku pada cakram isotermal lokal tanpa efek entropi atau torsi termal; koreksi non-isotermal dibahas di Subbab C.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi alasan utama mengapa torsi korotasi dan perangkap planet (Subbab C &amp; E) sangat diperlukan.</p>
+<p><strong>Sumber:</strong> Tanaka et al. (2002), Astrophys. J. 565, 1257–1274; Kley &amp; Nelson (2012), Annu. Rev. Astron. Astrophys. 50, 211–249.</p>
+</details>
+<details>
+<summary><h3>C. Torsi Korotasi, Orbit Tapal Kuda, dan Efek Non-Isotermal</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana pertukaran gas di orbit tapal kuda (horseshoe region) dapat memperlambat atau bahkan membalik arah migrasi.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan torsi korotasi barotropik dan entropi serta kondisi saturasi akibat viskositas rendah.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Gas di dekat radius orbit planet melakukan putaran U (horseshoe turns) yang menukar momentum sudut dengan planet</li>
+<li>Jika gradien vortensitas (vorticity / Sigma_g) atau gradien entropi cakram cukup curam dan negatif, torsi korotasi bernilai positif</li>
+<li>Pada cakram non-isotermal, torsi korotasi positif mampu mengalahkan torsi Lindblad negatif dan mendorong migrasi keluar sementara</li>
+<li>Viskositas dan difusi termal diperlukan agar wilayah tapal kuda tidak mengalami saturasi (pencampuran rata)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Setengah lebar wilayah tapal kuda: x_s ≈ 1,1 a sqrt(q / h), dengan q = M_p / M_* dan h = H/r; kondisi tak tersaturasi menuntut t_visc,hs ~ t_lib.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung setengah lebar wilayah tapal kuda x_s.</li>
+<li>Evaluasi tanda gradien entropi s ~ T Sigma_g^(1 - gamma) untuk menentukan arah torsi entropi.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk planet 5 M_Earth (q = 1,5 x 10^-5) di a = 2 AU dengan h = 0,04: x_s = 1,1 x 2 x sqrt(1,5 x 10^-5 / 0,04) = 0,0426 AU (≈ 2,13% radius orbit). Bandingkan dengan skala tinggi gas H = 0,08 AU (x_s &lt; H, sehingga tetap di rezim Tipe I).</p>
+<ul><li>Latihan meniru: Hitung x_s untuk planet 15 M_Earth di a = 5 AU dengan h = 0,05.</li><li>Latihan mengubah: Mengapa planet di bagian cakram dengan alpha sangat rendah (dead zone) lebih cepat mengalami saturasi torsi korotasi?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji mekanisme fisika torsi korotasi tanpa menurunkan persamaan fluida 3D Paardekooper secara lengkap.</p>
+<h4>Keterkaitan</h4>
+<p>Memperluas model isotermal Subbab B dan menjelaskan lahirnya migration traps pada Subbab E.</p>
+<p><strong>Sumber:</strong> Paardekooper et al. (2011), Mon. Not. R. Astron. Soc. 410, 293–303; Masset (2001), Astrophys. J. 558, 453–462.</p>
+</details>
+<details>
+<summary><h3>D. Peredaman Eksentrisitas dan Inklinasi oleh Gas Cakram</h3></summary>
+<p><strong>Brief:</strong> Menganalisis mengapa orbit planet kecil cenderung tetap hampir lingkaran dan koplanar selama berada dalam cakram gas.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung skala waktu peredaman eksentrisitas t_e dan membandingkannya dengan skala waktu migrasi t_m.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Interaksi gravitasi planet–gas tidak hanya mengubah sumbu semi-mayor a tetapi juga meredam eksentrisitas e dan inklinasi i</li>
+<li>Skala waktu peredaman eksentrisitas lebih cepat sekitar faktor h^(-2) ~ 100–400 kali daripada migrasi Tipe I</li>
+<li>Akibatnya, selama cakram gas masih hadir, orbit planet Tipe I cepat menjadi hampir lingkaran (e &lt;&lt; h)</li>
+<li>Pengecualian terjadi jika dua planet terkunci dalam resonansi gerak rata-rata yang terus memompa eksentrisitas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>t_e ≈ (h^2) tau_I / 0,78 (Tanaka &amp; Ward 2004); valid selama e &lt; h.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung rasio t_e / tau_I ≈ 1,28 h^2.</li>
+<li>Periksa apakah koreksi eksentrisitas besar (e &gt; h) diperlukan dengan rumus Cresswell &amp; Nelson (2008).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Di lokasi dengan h = 0,05 dan waktu migrasi tau_I = 100.000 tahun, waktu peredaman eksentrisitas hanyalah t_e ≈ 1,28 x (0,05)^2 x 100.000 = 320 tahun! Itulah sebabnya sistem planet yang tumbuh di dalam cakram gas berawal sangat koplanar dan lingkaran.</p>
+<ul><li>Latihan meniru: Hitung t_e jika tau_I = 250.000 tahun dan h = 0,04.</li><li>Latihan mengubah: Bagaimana keseimbangan antara pemompaan eksentrisitas resonansi dan peredaman gas menentukan e_eq akhir pada sistem TRAPPIST-1?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya berlaku untuk planet terbenam di cakram gas; peredaman pasang surut bintang setelah gas hilang dibahas pada Bab 16.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi parameter wajib dalam analisis penangkapan resonansi pada Bab 9 dan Bab 10.</p>
+<p><strong>Sumber:</strong> Tanaka &amp; Ward (2004), Astrophys. J. 602, 388–395; Cresswell &amp; Nelson (2008), Astron. Astrophys. 482, 677–690.</p>
+</details>
+<details>
+<summary><h3>E. Perangkap Migrasi (Migration Traps) dan Tepi Dalam Cakram</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan zona konvergensi tempat torsi total bernilai nol sehingga menyelamatkan embrio dari jatuh ke bintang.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan bagaimana perubahan profil opasitas atau rongga magnetosferik menciptakan lokasi parkir planet.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Perangkap migrasi (zero-torque radius) terbentuk ketika daerah migrasi keluar bertemu daerah migrasi masuk</li>
+<li>Perubahan gradien kerapatan dan temperatur di garis salju air serta transisi viskositas (dead zone) sering menjadi lokasi perangkap</li>
+<li>Tepi dalam cakram yang dipotong oleh medan magnet bintang (magnetospheric cavity) menghentikan migrasi masuk seluruh rantai planet</li>
+<li>Fenomena ini membantu menjelaskan tumpukan sistem multi-planet kompak di periode orbit 5–20 hari</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Syarat perangkap stabil: Gamma_total(r_trap) = 0 dan d(Gamma_total) / dr &lt; 0.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Periksa tanda torsi di dalam dan di luar r_trap (positif di dalam, negatif di luar).</li>
+<li>Hitung radius pemotongan magnetosferik secara kualitatif atau dari periode rotasi bintang.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Jika tepi dalam cakram berada di sekitar orbit korotasi bintang muda dengan periode rotasi P_rot = 4 hari mengelilingi bintang 1 M_Sun, maka radius perangkap adalah a_trap = (4 / 365,25)^(2/3) = 0,0493 AU — tepat di kisaran periode orbit planet dalam Kepler!</p>
+<ul><li>Latihan meniru: Hitung a_trap untuk bintang katai M bermassa 0,1 M_Sun dengan P_rot = 3 hari.</li><li>Latihan mengubah: Mengapa satu planet raksasa yang berhasil parkir di tepi dalam dapat ikut menahan seluruh planet luar dalam rantai resonansi?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak mengulas dinamika MHD penuh corong akresi magnetosferik; fokus pada akibat parkir orbit planet.</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan pembahasan penguncian rantai resonansi pada Bab 9–10.</p>
+<p><strong>Sumber:</strong> Masset et al. (2006), Astrophys. J. Lett. 642, L478–L481; Hasegawa &amp; Pudritz (2011), Mon. Not. R. Astron. Soc. 417, 1236–1252.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Ketidakstabilan Cakram (Disk Instability) dan Fragmentasi Gravitasi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengulas jalur cepat pembentukan planet raksasa atau katai coklat melalui keruntuhan gravitasi langsung pada cakram protoplanetaris muda yang masif dan dingin (Boss 1997; Gammie 2001; Kratter & Lodato 2016; Xu dkk. 2024).</p>
-
-  <details>
-  <summary><h3>A. Kriteria Toomre Q untuk Ketidakstabilan Gravitasi Aksisimetrik</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan kondisi keseimbangan antara gravitasi diri cakram, tekanan gas, dan rotasi diferensial yang dinyatakan oleh parameter Toomre $Q$.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung nilai $Q$ pada cakram Keplerian dan menentukan wilayah cakram yang rentan terhadap pembentukan lengan spiral gravitasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Analisis dispersi gelombang kerapatan linier (Toomre 1964): $\omega^2 = c_s^2 k^2 - 2\pi G \Sigma_g |k| + \kappa^2$; substitusi frekuensi episiklik Keplerian $\kappa = \Omega_K$; definisi $Q = c_s \Omega_K / (\pi G \Sigma_g)$; syarat tidak stabil aksisimetrik ($Q < 1$) dan munculnya lengan spiral non-aksisimetrik ($Q \approx 1\text{–}1{,}5$); estimasi massa cakram minimum $M_{\mathrm{disk}}/M_* \gtrsim H/r$.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$Q$ parameter stabilitas Toomre (tak-berdimensi); $\kappa$ frekuensi episiklik ($\mathrm{rad\,s^{-1}}$; $\kappa = \Omega_K$ pada cakram Keplerian); $k_{\mathrm{crit}} = \pi G \Sigma_g / c_s^2$ bilangan gelombang paling tidak stabil.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Cari minimum $\omega^2(k)$ terhadap $|k|$ sehingga $k_{\min} = \pi G \Sigma_g / c_s^2$; 2) Substitusikan balik ke $\omega^2$ dan tetapkan syarat $\omega^2 < 0$ untuk menurunkan $Q < 1$; 3) Tunjukkan ekuivalensi orde-besar $Q \sim \frac{H}{r}\frac{M_<em>}{\pi r^2 \Sigma_g} \sim \frac{H}{r}\frac{M_</em>}{M_{\mathrm{disk}}}$; 4) Evaluasi $Q(r)$ pada cakram dingin luar.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh di $r = 100\,\mathrm{AU}$ ($M_* = 1\,M_\odot$, $T = 20\,\mathrm{K}$, $c_s = 265\,\mathrm{m\,s^{-1}}$, $\Omega_K = 1{,}99\times 10^{-10}\,\mathrm{s^{-1}}$): agar $Q = 1$, diperlukan $\Sigma_g = c_s\Omega_K/(\pi G) \approx 252\,\mathrm{kg\,m^{-2}}$ ($25{,}2\,\mathrm{g\,cm^{-2}}$). Massa cakram di dalam 100 AU setara $\sim 0{,}08\text{–}0{,}1\,M_\odot$. Latihan: hitung $Q$ di $r = 5\,\mathrm{AU}$ untuk MMSN ($\Sigma_g = 1{,}4\times 10^3\,\mathrm{kg\,m^{-2}}$, $c_s = 600\,\mathrm{m\,s^{-1}}$) dan simpulkan stabilitasnya. Rujukan kriteria Toomre Q: Toomre (1964), ApJ 139:1217.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rumus $Q$ standar mengasumsikan cakram tipis 2D dan medan magnet lemah; koreksi ketebalan cakram menaikkan ambang ke sekitar $Q \approx 0{,}6\text{–}0{,}7$ untuk keruntuhan ketat.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi syarat perlu pertama bagi fragmentasi cakram, sebelum diuji dengan syarat pendinginan radiatif di Bab 8.B. Memakai $c_s$ dan $H/r$ dari Bab 2.B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira $Q < 1$ saja sudah pasti memecah cakram menjadi planet; tanpa pendinginan cukup cepat, pemanasan kejut spiral mengembalikan $Q$ ke keadaan stabil gravito-turbulen.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kriteria Pendinginan Gammie dan Rezim Gravito-Turbulen</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan syarat termodinamika kedua untuk fragmentasi: laju pendinginan radiatif harus melampaui pemanasan disipasi spiral.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung parameter pendinginan tak-berdimensi $\beta_{\mathrm{cool}} = t_{\mathrm{cool}}\Omega_K$ dan menjelaskan mengapa cakram bagian dalam sulit terfragmentasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Equilibrium gravito-turbulen saat pemanasan oleh kejutan spiral diimbangi pendinginan (Gammie 2001); syarat fragmentasi klasik $\beta_{\mathrm{cool}} \lesssim 3$ (dan revisi numerik modern $3\text{–}10$); ketergantungan kuat $t_{\mathrm{cool}} \propto \Sigma_g^2 \kappa / T^3$ pada daerah optik tebal; mengapa fragmentasi umumnya hanya mungkin di cakram luar ($r \gtrsim 30\text{–}100\,\mathrm{AU}$).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$t_{\mathrm{cool}} = u / \dot{u}_{\mathrm{cool}}$ waktu pendinginan lokal (s); $\beta_{\mathrm{cool}} = t_{\mathrm{cool}} \Omega_K$; $\alpha_{\mathrm{GI}} = \frac{4}{9\gamma(\gamma-1)\beta_{\mathrm{cool}}}$ viskositas efektif gravito-turbulen.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung waktu pendinginan optik tebal $t_{\mathrm{cool}} \sim \frac{\Sigma_g c_s^2}{2\sigma_{\mathrm{SB}} T_{\mathrm{eff}}^4} \tau_R$ dengan kedalaman optik Rosseland $\tau_R$; 2) Kalikan dengan $\Omega_K$ untuk mendapatkan $\beta_{\mathrm{cool}}$; 3) Bandingkan terhadap ambang $\beta_{\mathrm{crit}} \approx 3\text{–}10$; 4) Jika $\beta_{\mathrm{cool}} > \beta_{\mathrm{crit}}$, simpulkan cakram stabil dalam mode gravito-turbulen.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $\gamma = 5/3$ dan $\beta_{\mathrm{cool}} = 3$, tegangan Reynolds gravito-turbulen setara $\alpha_{\mathrm{GI}} = \frac{4}{9(5/3)(2/3)(3)} = 0{,}13$—jauh lebih besar dari turbulensi MRI biasa. Jika $\beta_{\mathrm{cool}} = 30$, maka $\alpha_{\mathrm{GI}} = 0{,}013$ sehingga cakram mengangkut massa ke bintang tanpa terpecah. Latihan: jelaskan secara fisik mengapa peningkatan suhu/opasitas di $r < 20\,\mathrm{AU}$ menaikkan $t_{\mathrm{cool}}$ dan mencegah fragmentasi. Rujukan pendinginan Gammie: Gammie (2001), ApJ 553:174.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perdebatan numerik tentang konvergensi resolusi simulasi SPH/grid pada batas $\beta_{\mathrm{crit}}$ secara mendalam.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi kriteria Toomre Bab 8.A dan menyiapkan estimasi massa fragmen pada Bab 8.C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyebut cakram gravito-turbulen yang memiliki lengan spiral megah sebagai cakram yang sedang gagal membentuk planet; justru gravitasi diri tersebut dapat mempercepat akresi bintang.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Massa Fragmen Awal dan Ketidakpastian Radiatif</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan estimasi massa awal gumpalan gas hasil fragmentasi gravitasi beserta rentang ketidakpastian hasil simulasi hidrodinamika radiatif 3D mutakhir.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung massa fragmen awal $M_{\mathrm{frag}}$ pada jarak jauh ($r \sim 100\,\mathrm{AU}$) dan menafsirkan sensitivitasnya terhadap faktor tak-berdimensi $A_{\mathrm{frag}}$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Rumus penskalaan $M_{\mathrm{frag}} = A_{\mathrm{frag}} M_<em> (H/R)^3$ untuk cakram dengan $Q \approx 1$; estimasi nilai $A_{\mathrm{frag}}$ dari literatur ($A_{\mathrm{frag}} \lesssim 1$ pada Boley dkk. 2010 hingga $A_{\mathrm{frag}} > 10$ pada Kratter dkk. 2010 dan rata-rata $\langle A_{\mathrm{frag}} \rangle = 40$ pada simulasi 3D Xu dkk. 2024); estimasi $M_{\mathrm{frag}} \approx 10\,M_J (A_{\mathrm{frag}}/40)(R/100\,\mathrm{AU})^{3/4}$; potensi ejeksi menghasilkan </em>free-floating planets*.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$M_{\mathrm{frag}}$ massa awal gumpalan runtuh ($M_J$); $R_2 = R/(100\,\mathrm{AU})$; $A_{\mathrm{frag}}$ faktor skala tak-berdimensi; $T_{\mathrm{eff}} \approx 20\,\mathrm{K}\,R_2^{-1/2}$ untuk cakram teriradiasi $1\,L_\odot$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung rasio aspek cakram $H/R$ pada $Q \approx 1$ dari $T_{\mathrm{eff}}(R)$; 2) Masukkan ke rumus $M_{\mathrm{frag}} = A_{\mathrm{frag}} M_* (H/R)^3$; 3) Bandingkan estimasi dengan rumus Xu dkk. (2024) $M_{\mathrm{frag}} \approx 10\,M_J (A_{\mathrm{frag}}/40) R_2^{3/4}$; 4) Nyatakan rentang ketidakpastian faktor $\sim 2$ di sekitar nilai rata-rata.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $R = 100\,\mathrm{AU}$ ($R_2 = 1$) di sekitar bintang $1\,M_\odot$ dengan $A_{\mathrm{frag}} = 40$, diperoleh $M_{\mathrm{frag}} \approx 10\,M_J$ (dekat batas planet raksasa dan katai coklat). Jika $R = 50\,\mathrm{AU}$ ($R_2 = 0{,}5$), $M_{\mathrm{frag}} \approx 10(0{,}5)^{3/4} \approx 5{,}9\,M_J$. Latihan: hitung $M_{\mathrm{frag}}$ pada $R = 200\,\mathrm{AU}$ dan jelaskan mengapa fragmentasi cakram sulit menghasilkan planet bermassa Bumi langsung.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Proses lanjutan seperti penyusutan fragmen akibat disosiasi H₂ (keruntuhan kedua) dan kehilangan amplop akibat pasang surut (<em>tidal downsizing</em>) hanya disinggung di konteks evolusi pasca-fragmentasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memperkuat evaluasi komparatif terhadap akresi inti di Bab 8.E dan menyambung ke asal-usul <em>free-floating planets</em> di Bab 13.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap fragmentasi cakram hanya pernah menghasilkan planet 1 $M_J$ tanpa memperhitungkan bahwa fragmen kerap berakresi cepat hingga menjadi katai coklat atau bintang pendamping bermassa rendah.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pengaruh MHD dan Keruntuhan Komponen Debu di Cakram Gravitasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengevaluasi perkembangan simulasi terbaru mengenai peran medan magnet ideal serta pengumpulan debu di dalam lengan spiral cakram gravito-turbulen.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mengapa penyertaan MHD dapat menurunkan massa fragmen dan bagaimana lengan spiral memicu keruntuhan debu bermassa sub-Jupiter.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Temuan simulasi MHD ideal Deng dkk. (2020, 2021) dan Kubli dkk. (2023) yang menghasilkan fragmen bermassa rata-rata sekitar massa Neptunus (lebih kecil dari hidrodinamika murni); mekanisme penangkapan debu oleh lengan spiral gravitasi; estimasi massa inti debu runtuh murni $M_{\mathrm{dust}} \sim (10^{-3}\text{–}10^{-2})M_J$ (Longarini dkk. 2023a).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$M_{\mathrm{dust}}$ massa inti debu hasil keruntuhan komponen padat; $\beta_{\mathrm{mag}} = P_{\mathrm{gas}}/P_{\mathrm{mag}}$ parameter plasma; $M_J$ massa Jeans gas lokal.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bandingkan energi tekanan magnetik terhadap energi gravitasi diri saat filamen memadat; 2) Evaluasi fraksi massa padat terhadap massa gas lokal ($Z \sim 0{,}01$); 3) Gunakan rasio $M_{\mathrm{dust}}/M_J \sim 10^{-3}\text{–}10^{-2}$ untuk mengestimasi skala massa embrio padat yang lahir di lengan spiral.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila massa Jeans gas lokal $M_J \sim 10\,M_J$ (skala Jupiter di 100 AU), maka keruntuhan komponen debu di dalam lengan spiral dapat melahirkan inti padat $M_{\mathrm{dust}} \sim 0{,}01\text{–}0{,}1\,M_J \approx 3\text{–}30\,M_\oplus$. Latihan: jelaskan mengapa temuan Deng dkk. (2021) mempersempit jarak perbedaan antara prediksi komposisi inti pada <em>disk instability</em> dan <em>core accretion</em>.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Hasil simulasi MHD non-ideal (dengan resistivitas ambipolar dan Hall) masih berada pada tahap pengembangan riset sehingga kesimpulan disajikan dengan rentang ketidakpastian.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 8 (ketidakstabilan cakram) kembali ke konsep perangkap debu Bab 3.E dan memperkaya perbandingan Bab 8.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan perbedaan antara hidrodinamika murni dan MHD saat membandingkan hasil simulasi massa fragmen antar-makalah.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis Perbandingan: Akresi Inti vs Ketidakstabilan Cakram</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyusun kriteria diagnostik observasional untuk membedakan populasi planet hasil akresi inti dari hasil fragmentasi cakram gravitasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi satu sistem eksoplanet nyata (seperti HR 8799 atau Jupiter) menggunakan lima indikator pembeda: jarak orbit, massa, komposisi logam, korelasi metalisitas bintang, dan usia.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Skala waktu pembentukan (Myr pada CA vs $\sim 10^3$ yr pada DI); distribusi jarak orbit (dominan $<10\text{–}20\,\mathrm{AU}$ pada CA vs $>30\,\mathrm{AU}$ pada DI); pengayaan unsur berat (inti jelas & super-solar pada CA vs mendekati komposisi bintang pada DI tanpa <em>tidal downsizing</em>); korelasi metalisitas bintang; konsensus modern bahwa CA dominan di populasi umum sementara DI berperan pada raksasa jauh masif & biner bermassa rendah.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Indikator diagnostik: $[\mathrm{Fe/H}]_<em>$, rasio $M_p/M_</em>$, fraksi unsur berat planet $Z_p/Z_*$, dan semi-sumbu mayor $a$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bangun tabel uji 5 baris untuk satu planet target: beri skor kecocokan (Tinggi/Sedang/Rendah) terhadap CA dan DI pada tiap indikator, lalu tarik kesimpulan bersyarat dengan menyebut ketidakpastian migrasi pasca-pembentukan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sistem HR 8799 memiliki empat planet bermassa $\sim 5\text{–}10\,M_J$ pada jarak proyeksi $\sim 15\text{–}70\,\mathrm{AU}$ di sekitar bintang muda (~30–40 Myr). Posisi jauh dan massa besar mendukung DI (atau CA diikuti hamburan/migrasi jauh), sementara rasio C/O atmosfer membantu menguji asal-usulnya. Latihan: uji planet Jupiter ($1\,M_J$, $5{,}2\,\mathrm{AU}$, $Z_p/Z_* \approx 3\text{–}4$) terhadap kedua model dan jelaskan mengapa CA lebih kuat. Rujukan perbandingan CA vs DI: Kratter & Lodato (2016), ARAA 54:271; Helled dkk. (2014), Protostars and Planets VI.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Analisis pencitraan langsung (<em>direct imaging</em>) untuk mendeteksi planet jauh seperti HR 8799 dibahas pada Buku 20.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup bagian pembentukan planet (Bab 2–8) dan membuka bagian evolusi orbit serta interaksi dinamik (Bab 9–17).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memperlakukan CA dan DI sebagai dua teori yang saling meniadakan total; keduanya dapat beroperasi di rezim jarak, massa cakram, dan umur sistem yang berbeda.</p>
-
-  </details>
-
+<summary><h2>Bab 8: Pembukaan Celah, Migrasi Tipe II, dan Tipe III</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menelaah transisi planet bermassa besar ketika torsi gravitasi mampu mengukir celah pada cakram gas serta memicu mode migrasi viskos dan cepat.</p>
+<details>
+<summary><h3>A. Kriteria Termal dan Viskos Pembukaan Celah (Crida et al. 2006)</h3></summary>
+<p><strong>Brief:</strong> Menurunkan syarat kapan sebuah planet cukup masif untuk mendorong gas menjauh dan membentuk celah (gap) melingkar.</p>
+<h4>Tujuan</h4>
+<p>Mampu mengevaluasi kriteria gabungan Crida et al. (2006) untuk memprediksi apakah planet membuka celah dalam cakram.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pembukaan celah menuntut dua syarat: (1) jari-jari Hill melebihi skala tinggi gas (kriteria termal), dan (2) torsi gravitasi mengalahkan difusi viskos gas (kriteria viskos)</li>
+<li>Kriteria termal sederhana berbunyi q &gt;= 3 h^3</li>
+<li>Kriteria gabungan Crida et al. (2006) memasukkan bilangan Reynolds cakram dan viskositas alpha</li>
+<li>Pembukaan celah menekan laju akresi gas planet dan mengubah mode migrasi dari Tipe I ke Tipe II</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Parameter Crida: P_Crida = (3/4) (H / R_H) + (50 / (q Re)) &lt;= 1, dengan q = M_p/M_*, Re = r^2 Omega_K / nu = (alpha h^2)^(-1).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung rasio H / R_H = h (3 / q)^(1/3).</li>
+<li>Hitung bilangan Reynolds Re = (alpha h^2)^(-1).</li>
+<li>Evaluasi P_Crida; celah dalam (kerapatan &lt;= 10%) terbentuk bila P_Crida &lt;= 1.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Jupiter (q = 9,54 x 10^-4) pada h = 0,05 dan alpha = 10^-3: H/R_H = 0,05 x (3 / 9,54 x 10^-4)^(1/3) = 0,733. Bilangan Re = 1 / (10^-3 x 0,0025) = 4,0 x 10^5. Maka P_Crida = 0,75(0,733) + 50 / (9,54 x 10^-4 x 4 x 10^5) = 0,550 + 0,131 = 0,681 &lt;= 1 -&gt; Jupiter membuka celah dalam!</p>
+<ul><li>Latihan meniru: Uji P_Crida untuk Neptunus (q = 5,15 x 10^-5) pada h = 0,05 dan alpha = 10^-3.</li><li>Latihan mengubah: Mengapa pada cakram sangat viskos (alpha = 10^-2) Jupiter membutuhkan massa lebih besar untuk membuka celah dalam?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memprediksi pembentukan celah kerapatan rata-rata; ketidakstabilan Rossby vortex di tepi celah tidak dirinci.</p>
+<h4>Keterkaitan</h4>
+<p>Memanfaatkan skala tinggi h dan alpha dari Bab 2 dan menentukan kapan planet beralih dari Bab 7 ke Migrasi Tipe II.</p>
+<p><strong>Sumber:</strong> Crida et al. (2006), Icarus 181, 587–604; Lin &amp; Papaloizou (1986), Astrophys. J. 309, 846–857.</p>
+</details>
+<details>
+<summary><h3>B. Migrasi Tipe II Klasik dan Revisi Modern Aliran Melintasi Celah</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan penguncian gerak planet raksasa pada evolusi viskos cakram serta pembaruan bahwa gas tetap dapat menyeberangi celah.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung skala waktu migrasi Tipe II klasik dan membandingkannya dengan koreksi aliran gas modern (Dürmann &amp; Kley).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dalam gambaran klasik, celah kedap gas mengunci planet pada aliran viskos cakram sehingga tau_II = t_visc = r^2 / nu</li>
+<li>Jika massa planet jauh melampaui massa cakram lokal (M_p &gt; pi r^2 Sigma_g), inersia planet memperlambat migrasi sebesar faktor (1 + M_p / (pi r^2 Sigma_g))</li>
+<li>Simulasi hidrodinamika modern menunjukkan celah tidak sepenuhnya kedap; gas tetap mengalir melintasi celah</li>
+<li>Akibatnya, laju migrasi Tipe II modern tidak lagi murni sama dengan kecepatan viskos gas dan bergantung pada massa planet serta kedalaman celah</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>tau_II,klasik = (2/3) r^2 / nu; koreksi inersia: tau_II ≈ tau_II,klasik x (1 + M_p / (pi Sigma_g r^2)).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung waktu viskos lokal tau_II,klasik = 2 / (3 alpha h^2 Omega_K).</li>
+<li>Evaluasi rasio massa planet terhadap massa cakram lokal B = (4 pi Sigma_g r^2) / M_p.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Jupiter (1,898 x 10^27 kg) di 5,2 AU dengan h = 0,05, alpha = 10^-3, dan Sigma_g = 150 g cm^-2 = 1.500 kg m^-2: pi Sigma_g r^2 = 2,85 x 10^27 kg. Waktu viskos klasik tau_II = 2 / (3 x 10^-3 x 0,0025 x 1,68 x 10^-8) = 1,59 x 10^13 s ≈ 0,50 Myr. Dengan koreksi inersia (1 + 1,90/2,85) = 1,67, waktu menjadi ≈ 0,84 Myr.</p>
+<ul><li>Latihan meniru: Hitung tau_II terkoreksi inersia jika Sigma_g turun menjadi 50 g cm^-2 pada r = 5,2 AU.</li><li>Latihan mengubah: Mengapa simulasi Dürmann & Kley (2015) menantang asumsi 'tidak ada gas menyeberangi celah'?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memodelkan satu raksasa gas; interaksi pasangan Jupiter-Saturnus yang membalik migrasi dibahas pada Bab 13.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi mekanisme utama migrasi cakram pada pembentukan hot Jupiter (Bab 11).</p>
+<p><strong>Sumber:</strong> Dürmann &amp; Kley (2015), Astron. Astrophys. 574, A52; Kanagawa et al. (2018), Astrophys. J. 861, 140.</p>
+</details>
+<details>
+<summary><h3>C. Migrasi Tipe III (Runaway Migration) di Cakram Masif</h3></summary>
+<p><strong>Brief:</strong> Menganalisis mode migrasi sangat cepat akibat torsi korotasi dinamis dari gas yang mengalir melintasi orbit planet bermassa menengah.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan perbedaan mekanisme Tipe III dengan Tipe I dan Tipe II serta syarat defisit massa ko-orbital.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Migrasi Tipe III terjadi terutama pada planet bermassa Saturnus yang membentuk celah parsial dalam cakram masif</li>
+<li>Ketika planet mulai bergerak cepat masuk atau keluar, aliran gas melintasi orbit menjadi asimetris dan menghasilkan torsi korotasi positif terhadap arah gerak</li>
+<li>Umpan balik positif ini dapat mempercepat perpindahan orbit dalam skala puluhan hingga ratusan periode orbit saja</li>
+<li>Syarat utama Tipe III adalah defisit massa ko-orbital delta_m mendekati massa planet</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>delta_m = 4 pi r x_s Sigma_g - M_s adalah defisit massa ko-orbital; parameter runaway: delta_m &gt;= M_p + M_s.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Periksa apakah cakram cukup masif sehingga 4 pi r x_s Sigma_g mendekati M_p.</li>
+<li>Catatan arah: migrasi Tipe III dapat bergerak masuk atau keluar tergantung gangguan arah awal.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Planet bermassa Saturnus (M_p = 5,68 x 10^26 kg) di r = 5 AU dalam cakram sangat masif (Sigma_g = 1.000 g cm^-2 = 10^4 kg m^-2) dengan x_s ≈ 0,5 AU = 7,48 x 10^10 m: massa pita ko-orbital = 4 pi (7,48 x 10^11) (7,48 x 10^10) (10^4) = 7,03 x 10^27 kg (12 kali massa Saturnus!). Celah parsial di cakram muda seperti ini sangat rawan memicu Tipe III.</p>
+<ul><li>Latihan meniru: Hitung ulang massa pita ko-orbital bila Sigma_g turun ke nilai MMSN di 5 AU (150 g cm^-2).</li><li>Latihan mengubah: Mengapa migrasi Tipe III jauh lebih langka pada tahap akhir disipasi cakram gas?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memaparkan syarat fisis ambang runaway tanpa integrasi hidrodinamika 2D/3D penuh.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi taksonomi migrasi cakram sebelum beralih ke dinamika gravitasi antar-planet (Bab 9).</p>
+<p><strong>Sumber:</strong> Masset &amp; Papaloizou (2003), Astrophys. J. 588, 494–508; Kley &amp; Nelson (2012), Annu. Rev. Astron. Astrophys. 50, 211–249.</p>
+</details>
+<details>
+<summary><h3>D. Celah Ganda, Migrasi Bersama, dan Pembalikan Arah Torsi</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana pasangan planet raksasa yang berbagi celah bersama (common gap) dapat menghentikan atau membalik migrasi masuk.</p>
+<h4>Tujuan</h4>
+<p>Mampu menerapkan prinsip Masset-Snellgrove untuk menjelaskan mengapa pasangan Jupiter–Saturnus dapat bermigrasi keluar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Ketika planet luar bermassa lebih kecil (seperti Saturnus) mengejar planet dalam masif (Jupiter), keduanya terkunci dalam resonansi 3:2 atau 2:1</li>
+<li>Jika celah kedua planet bergabung, gas dari luar lebih mudah mengisi ulang celah Saturnus sementara gas di dalam Jupiter terkuras</li>
+<li>Ketidakseimbangan torsi neto menyebabkan pasangan tersebut berhenti bermigrasi masuk dan justru bergerak keluar secara serempak</li>
+<li>Mekanisme ini menjadi fondasi model Grand Tack bagi Tata Surya</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio massa M_luar / M_dalam (misalnya M_Saturnus / M_Jupiter ≈ 0,30) adalah faktor kunci pembalikan torsi bersama.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Periksa apakah jarak antar orbit memenuhi tumpang tindih celah bersama.</li>
+<li>Bandingkan besar torsi Lindblad luar pada planet luar terhadap torsi Lindblad dalam pada planet dalam.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dalam konfigurasi Jupiter–Saturnus (M_Sat / M_Jup = 95,2 / 317,8 = 0,300) yang terkunci dalam resonansi 3:2: ketika Jupiter berada di 1,5 AU, Saturnus berada di a_S = 1,5 x (3/2)^(2/3) = 1,965 AU. Pemisahan hanya 0,465 AU menyebabkan celah keduanya menyatu dan memicu pembalikan arah migrasi.</p>
+<ul><li>Latihan meniru: Hitung posisi orbit Saturnus bila keduanya terkunci di resonansi 2:1 saat Jupiter berada di 1,5 AU.</li><li>Latihan mengubah: Mengapa mekanisme pembalikan torsi gagal bila planet luar sama masif atau lebih masif daripada planet dalam?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Prinsip mekanis umum saja; kronologi dampak pada Mars dan sabuk asteroid dibahas khusus pada Bab 13.</p>
+<h4>Keterkaitan</h4>
+<p>Jembatan langsung dari dinamika celah gas ke model Grand Tack Tata Surya (Bab 13).</p>
+<p><strong>Sumber:</strong> Masset &amp; Snellgrove (2001), Mon. Not. R. Astron. Soc. 320, L55–L59; Pierens &amp; Nelson (2008), Astron. Astrophys. 482, 333–340.</p>
+</details>
+<details>
+<summary><h3>E. Observasi Cincin dan Celah ALMA sebagai Bukti Pembentukan Planet</h3></summary>
+<p><strong>Brief:</strong> Menghubungkan struktur cincin dan celah sub-milimeter pada citra ALMA (misalnya DSHARP) dengan prediksi interaksi planet–cakram.</p>
+<h4>Tujuan</h4>
+<p>Mampu memperkirakan massa planet kandidat dari lebar celah debu yang diamati pada cakram protoplanet muda.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Survei ALMA resolusi tinggi mengungkap cincin konsentris, celah gelap, dan lengan spiral di puluhan cakram muda (mis. HL Tau, HD 163296)</li>
+<li>Lebar celah debu berkaitan erat dengan jari-jari Hill planet penyebabnya (biasanya Delta_gap ≈ 4–7 R_H)</li>
+<li>Sebagian celah juga bisa berasal dari batas kondensasi es (garis salju) atau ketidakstabilan MHD sehingga memerlukan konfirmasi kinematika gas CO</li>
+<li>Deviasi kecepatan gas Keplerian (velocity kink) di sekitar planet memberikan bukti independen yang kuat</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Taksiran massa planet dari lebar celah: M_p ≈ 3 M_* (Delta_gap / (C a_p))^3 dengan C ≈ 4,5–7.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Ukur radius lokasi celah a_p dan lebar celah Delta_gap.</li>
+<li>Hitung rasio massa q = 3 (Delta_gap / (C a_p))^3 dan konversikan ke massa M_Jup.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Celah gelap pada cakram muda mengelilingi bintang 1 M_Sun teramati di a_p = 50 AU dengan lebar Delta_gap = 10 AU (Delta_gap / a_p = 0,20). Dengan konstanta C = 5,5: q = 3 x (0,20 / 5,5)^3 = 1,44 x 10^-4 -&gt; M_p ≈ 0,15 M_Jup (setengah massa Saturnus).</p>
+<ul><li>Latihan meniru: Hitung perkiraan massa planet untuk celah selebar 14 AU pada jarak 70 AU di sekitar bintang 1,5 M_Sun (pakai C = 5,5).</li><li>Latihan mengubah: Mengapa celah pada debu berukuran milimeter tampak jauh lebih tajam dan dalam dibanding celah pada kerapatan gas total?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Berfokus pada inferensi massa planet dari geometri celah; interferometri radio ALMA tidak dibahas teknis.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup blok migrasi cakram dan mengaitkannya ke pengamatan modern sebelum masuk ke resonansi orbit (Bab 9).</p>
+<p><strong>Sumber:</strong> Andrews et al. (2018), Astrophys. J. Lett. 869, L41; Pinte et al. (2018), Astrophys. J. Lett. 860, L13.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Interaksi Planet–Cakram dan Migrasi Tipe I</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme pertukaran momentum sudut linier antara planet bermassa rendah (yang tidak membuka celah) dengan cakram gas melalui resonansi Lindblad dan korotasi (Goldreich & Tremaine 1980; Tanaka dkk. 2002; Kley & Nelson 2012).</p>
-
-  <details>
-  <summary><h3>A. Resonansi Lindblad Dalam/Luar dan Gelombang Kerapatan Spiral</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana gangguan gravitasi planet meluncurkan gelombang kerapatan spiral di cakram yang mengangkut momentum sudut.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung posisi radial resonansi Lindblad dalam (ILR) dan luar (OLR) untuk bilangan gelombang azimutal $m$ pada cakram Keplerian.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kondisi resonansi Lindblad: $\kappa = \pm m(\Omega - \Omega_p)$; posisi radial pada cakram Keplerian $r_L = (1 \pm 1/m)^{2/3} r_p$; tanda torsi: resonansi luar menarik planet ke belakang (torsi negatif) sedangkan resonansi dalam mendorong planet ke depan (torsi positif); asimetri jarak dan <em>pressure cutoff</em> (Ward 1986, 1997) yang membuat torsi Lindblad total umumnya negatif (migrasi ke dalam).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$m$ bilangan gelombang azimutal ($m = 1, 2, 3, \dots$); $\Omega_p$ kecepatan sudut orbit planet; $r_{\mathrm{ILR}}$ dan $r_{\mathrm{OLR}}$ radius resonansi dalam dan luar; $\Gamma_L$ torsi Lindblad total ($\mathrm{N\,m}$).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Gunakan $\Omega(r) = \Omega_p (r/r_p)^{-3/2}$; 2) Substitusikan $\kappa = \Omega$ ke $m(\Omega - \Omega_p) = \pm \Omega$; 3) Selesaikan untuk $r_{\mathrm{ILR}}/r_p = [(m-1)/m]^{2/3}$ dan $r_{\mathrm{OLR}}/r_p = [(m+1)/m]^{2/3}$; 4) Periksa bahwa untuk $m$ besar, jarak $\Delta r$ sedikit lebih dekat ke planet di sisi luar.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk $m = 2$ (pola dua lengan spiral) di sekitar planet pada $r_p = 1\,\mathrm{AU}$: $r_{\mathrm{ILR}} = (1/2)^{2/3} \approx 0{,}630\,\mathrm{AU}$ dan $r_{\mathrm{OLR}} = (3/2)^{2/3} \approx 1{,}310\,\mathrm{AU}$. Untuk $m = 10$: $r_{\mathrm{ILR}} = 0{,}932\,\mathrm{AU}$ dan $r_{\mathrm{OLR}} = 1{,}066\,\mathrm{AU}$. Latihan: hitung $r_{\mathrm{ILR}}$ dan $r_{\mathrm{OLR}}$ untuk $m = 3$ serta buktikan bahwa jarak $(r_{\mathrm{OLR}}-r_p) < (r_p - r_{\mathrm{ILR}})$ untuk seluruh $m \ge 2$.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pendekatan linier sah selama massa planet cukup kecil untuk tidak memicu gelombang kejut langsung di dekat orbitnya ($M_p/M_* \ll (H/r)^3$).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi komponen pertama torsi total Tipe I yang diselesaikan bersama torsi korotasi di Bab 9.B dan 9.C. Memakai $H/r$ dari Bab 2.B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira resonansi Lindblad hanya ada untuk $m = 1$ dan $2$; torsi total merupakan penjumlahan seluruh komponen $m$ hingga batas <em>torque cutoff</em> di $m \sim r/H$.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Torsi Korotasi (Horseshoe Drag) dan Efek Saturasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis interaksi gas di wilayah ko-orbital planet yang bertukar momentum sudut melalui lintasan tapal kuda (<em>horseshoe orbits</em>).</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan arah torsi korotasi berdasarkan gradien vortensitas dan entropi cakram serta kondisi fisika yang mencegah saturasinya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Mekanisme lintasan tapal kuda saat elemen gas bergerak dari luar ke dalam orbit planet (dan sebaliknya); komponen barotropik (bergantung gradien vortensitas $\Sigma_g/B$) dan komponen entropi (bergantung gradien $P/\Sigma_g^\gamma$); fenomena saturasi torsi korotasi ketika viskositas/difusi termal tidak cukup cepat mereset gradien di wilayah <em>horseshoe</em>; setengah-lebar wilayah tapal kuda $x_s \approx 1{,}1 r_p \sqrt{q / (H/r)}$.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$q = M_p/M_*$ rasio massa planet–bintang; $x_s$ setengah-lebar zona tapal kuda (m); $\tau_{\mathrm{lib}} = 8\pi r_p / (3\Omega_p x_s)$ waktu librasi gas; $\tau_{\mathrm{visc,hs}} = x_s^2 / \nu$ waktu difusi viskos melintasi zona.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $x_s \approx 1{,}1 r_p \sqrt{q/(H/r)}$; 2) Hitung waktu librasi $\tau_{\mathrm{lib}}$ dan waktu difusi viskos $\tau_{\mathrm{visc,hs}}$; 3) Bandingkan rasio $\tau_{\mathrm{visc,hs}}/\tau_{\mathrm{lib}}$: jika $\sim 1$, torsi korotasi tetap tak-tersaturasi dan sangat efektif; jika $\gg 1$, torsi jenuh menuju nol.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk planet $5\,M_\oplus$ ($q = 1{,}5\times 10^{-5}$) di $r_p = 1\,\mathrm{AU}$ dengan $H/r = 0{,}05$: $x_s/r_p \approx 1{,}1\sqrt{3\times 10^{-4}} \approx 0{,}019\,\mathrm{AU}$. Agar gradien entropi dan vortensitas tidak habis (jenuh), cakram memerlukan viskositas dan difusi termal sedang ($\alpha \sim 10^{-3}$). Latihan: hitung bagaimana kenaikan massa planet menjadi $20\,M_\oplus$ memperlebar $x_s$ dan mempercepat saturasi. Rujukan torsi korotasi dan saturasi: Paardekooper dkk. (2010, MNRAS 401:1950; 2011, MNRAS 410:293).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rumus non-linier <em>horseshoe drag</em> penuh Paardekooper dkk. (2010, 2011) disederhanakan pada kriteria gradien dan waktu saturasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menentukan apakah migrasi Tipe I dapat diperlambat atau bahkan dibalik ke luar pada perangkap migrasi (Bab 9.D). Melengkapi torsi Lindblad Bab 9.A.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan saturasi torsi korotasi sehingga mengira migrasi ke luar akibat gradien entropi berlaku selamanya tanpa bergantung pada viskositas $\alpha$.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Rumusan Torsi Total Tanaka dkk. (2002) dan Skala Waktu Migrasi Tipe I</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggabungkan torsi Lindblad dan korotasi untuk menurunkan kecepatan migrasi radial $\dot{a}$ serta membuktikan krisis migrasi Tipe I cepat.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung torsi total $\Gamma_0$ dan waktu migrasi $\tau_{\mathrm{I}} = a/|\dot{a}|$ untuk planet bermassa Bumi dan super-Bumi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Normalisasi torsi $\Gamma_0 = (q/(H/r))^2 \Sigma_g r_p^4 \Omega_p^2$; rumus cakram isotermal 3D Tanaka dkk. (2002): $\Gamma_{\mathrm{tot}} = -(1{,}364 + 0{,}541\,s)\Gamma_0$ untuk $\Sigma_g \propto r^{-s}$; kaitan torsi dengan laju perubahan semi-sumbu mayor $\dot{a} = 2\Gamma_{\mathrm{tot}}/(M_p \Omega_p a)$; betapa cepatnya $\tau_{\mathrm{I}} \sim 10^5$ tahun di $1\,\mathrm{AU}$ dibanding umur cakram $3\,\mathrm{Myr}$.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\Gamma_0$ skala torsi referensi ($\mathrm{N\,m}$); $s = -d\ln\Sigma_g/d\ln r$ eksponen profil rapat massa permukaan; $\tau_{\mathrm{I}} = a/|\dot{a}|$ waktu hidup migrasi Tipe I.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\Gamma_0 = (q/(H/r))^2 \Sigma_g r_p^4 \Omega_p^2$; 2) Hitung $\Gamma_{\mathrm{tot}}$ dengan memilih $s$ cakram (misalnya $s=1{,}5$ untuk MMSN); 3) Gunakan $\tau_{\mathrm{I}} = \frac{M_p \Omega_p a^2}{2|\Gamma_{\mathrm{tot}}|}$; 4) Periksa bahwa $\tau_{\mathrm{I}} \propto M_p^{-1} (H/r)^2 \Sigma_g^{-1}$ (planet lebih besar bermigrasi lebih cepat dalam Tipe I!).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk inti $5\,M_\oplus$ ($q = 1{,}5\times 10^{-5}$) di $r_p = 5\,\mathrm{AU}$ pada MMSN ($\Sigma_g = 1520\,\mathrm{kg\,m^{-2}}$, $H/r = 0{,}05$, $s = 1{,}5$): faktor torsi $-(1{,}364+0{,}8115) = -2{,}18$, menghasilkan waktu migrasi ke dalam $\tau_{\mathrm{I}} \sim 1{,}5\times 10^5\,\mathrm{tahun}$—lebih singkat dari waktu pembentukan inti! Latihan: hitung bagaimana penurunan $H/r$ ke $0{,}035$ mempercepat migrasi Tipe I. Rujukan torsi total Tipe I: Tanaka dkk. (2002), ApJ 565:1257.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku pada cakram isotermal 3D mulus tanpa efek radiatif atau <em>pressure bump</em>; modifikasi non-isotermal dibahas pada Bab 9.D.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan krisis teoretis yang menuntut mekanisme penahan migrasi (Bab 9.D) sekaligus menjelaskan terbentuknya sistem <em>compact multis</em> (Bab 11 dan 14).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira planet bermassa kecil selalu bermigrasi lebih cepat daripada planet bermassa lebih besar; di dalam rezim Tipe I, laju migrasi justru sebanding dengan massa planet ($|\dot{a}| \propto M_p$).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perangkap Migrasi Akibat Gradien Entropi dan Opasitas</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan mekanisme fisik yang menyelamatkan embrio planet dan inti raksasa gas dari jatuh ke bintang induk selama fase Tipe I.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi lokasi radius torsi nol (<em>zero-torque trap</em>) di dekat garis salju dan transisi opasitas tempat migrasi ke dalam dan ke luar bertemu.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Efek gradien suhu curam dan entropi negatif pada cakram radiatif non-isotermal (Paardekooper & Mellema 2006; Lyra dkk. 2010); perangkap di garis salju air di mana opasitas turun tajam; perangkap di tepi dalam zona mati akibat perubahan profil $\Sigma_g$; konsep <em>migration trap</em> konvergen yang memudahkan perakitan planet dan penangkapan resonansi.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\xi = -d\ln T/d\ln r$ eksponen suhu lokal; radius torsi nol $r_{\mathrm{trap}}$ yang memenuhi $\Gamma_{\mathrm{tot}}(r_{\mathrm{trap}}) = 0$ dan $d\Gamma_{\mathrm{tot}}/dr < 0$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Periksa tanda $d\Gamma_{\mathrm{tot}}/dr$ di sekitar $r_{\mathrm{trap}}$; 2) Jika untuk $r < r_{\mathrm{trap}}$ torsi positif (ke luar) dan untuk $r > r_{\mathrm{trap}}$ torsi negatif (ke dalam), maka $r_{\mathrm{trap}}$ adalah titik stabil (perangkap konvergen); 3) Amati pergerakan $r_{\mathrm{trap}}(t)$ ke dalam saat cakram mendingin.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di sekitar garis salju air ($r \approx 2{,}7\text{–}3\,\mathrm{AU}$), perubahan opasitas es-ke-silikat menciptakan lengkungan suhu lokal curam ($\xi > 1$), memunculkan torsi korotasi entropi positif yang cukup kuat untuk menahan inti $5\text{–}15\,M_\oplus$ agar tidak jatuh ke bintang (Bitsch dkk. 2015). Latihan: jelaskan perbedaan antara perangkap konvergen ($d\Gamma/dr < 0$) dan titik keseimbangan tidak stabil ($d\Gamma/dr > 0$).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Simulasi hidrodinamik radiatif 3D penuh dengan umpan balik <em>heating torque</em> dari akresi panas planet (Benítez-Llambay dkk. 2015) hanya disinggung sebagai faktor penguat tambahan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan struktur cakram Bab 2.D (garis salju) dengan keberlangsungan hidup inti raksasa gas (Bab 7) dan penumpukan planet di tepi dalam cakram (Bab 11.E).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap perangkap migrasi bersifat statis selama jutaan tahun; seiring pendinginan dan penipisan cakram, lokasi $r_{\mathrm{trap}}$ ikut bergeser perlahan ke dalam.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Redaman Eksentrisitas dan Inklinasi pada Migrasi Tipe I</h3></summary>
-
-  <p><strong>Catatan:</strong> Membahas bagaimana interaksi gelombang pasang surut planet–cakram tidak hanya mengubah semi-sumbu mayor $a$, tetapi juga meredam eksentrisitas $e$ dan inklinasi $i$.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung skala waktu redaman eksentrisitas $\tau_e$ dan inklinasi $\tau_i$ serta membandingkannya terhadap waktu migrasi $\tau_a$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Hubungan dasar Tanaka & Ward (2004): redaman $e$ dan $i$ terjadi jauh lebih cepat daripada migrasi $a$ dengan rasio $\tau_e \sim \tau_i \sim (H/r)^2 \tau_a$; akibat fisisnya: orbit planet tetap hampir melingkar ($e \ll H/r$) dan koplanar selama fase cakram gas; batas keabsahan ketika $e > H/r$ (rezim supersonik saat redaman melambat sebagai $e^{-3}$).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\tau_e = -e/\dot{e}$ waktu redaman eksentrisitas; $\tau_i = -i/\dot{i}$ waktu redaman inklinasi; $K_e = \tau_a/\tau_e \sim (H/r)^{-2}$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\tau_a$ dari Bab 9.C; 2) Kalikan dengan $(H/r)^2$ untuk memperkirakan orde besar $\tau_e$ dan $\tau_i$; 3) Uji syarat $e < H/r$ sebelum menerapkan rumus linear; 4) Bandingkan $\tau_e$ terhadap waktu antar-tumbukan untuk melihat apakah cakram menjaga orbit tetap tenang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk $H/r = 0{,}05$: faktor $(H/r)^2 = 2{,}5\times 10^{-3}$, sehingga jika waktu migrasi $\tau_a = 10^5\,\mathrm{tahun}$, waktu redaman eksentrisitas hanya $\tau_e \sim 250\,\mathrm{tahun}$! Itu sebabnya sistem multi-planet muda yang terbentuk di dalam cakram cenderung koplanar dan melingkar. Latihan: hitung $\tau_e$ pada $H/r = 0{,}08$ dan jelaskan mengapa planet ber-eksentrisitas $e = 0{,}2$ membutuhkan waktu lebih lama untuk direndam. Rujukan redaman e dan i: Tanaka & Ward (2004), ApJ 602:388.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Kasus planet masif di dalam celah yang kadang justru mengalami eksitasi eksentrisitas oleh resonansi Lindblad eksentrik berada pada Bab 10.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi prasyarat bagi penangkapan ke dalam rantai resonansi yang mulus (Bab 11.B) dan menjelaskan kerataan sistem <em>compact multis</em> Kepler (Bab 14.A).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan migrasi cakram selalu memicu eksentrisitas tinggi seperti hamburan planet; sebaliknya, cakram gas adalah peredam kuat bagi $e$ dan $i$ pada planet bermassa rendah.</p>
-
-  </details>
-
+<summary><h2>Bab 9: Resonansi Gerak Rata-Rata (Mean Motion Resonance)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan kondisi geometris, sudut resonan, serta kriteria penangkapan adiabatik ketika migrasi konvergen membawa dua planet mendekati rasio periode bilangan bulat sederhana.</p>
+<details>
+<summary><h3>A. Komensurabilitas Periode dan Sudut Resonan</h3></summary>
+<p><strong>Brief:</strong> Merumuskan syarat resonansi gerak rata-rata (MMR) orde pertama dan mendefinisikan sudut resonan yang mengalami librasi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung sumbu semi-mayor komensurabel dan menulis sudut resonan untuk MMR (p+1):p.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dua planet berada dalam resonansi (p+q):p bila rasio periode P_2 / P_1 mendekati rasio bilangan bulat (p+q)/p</li>
+<li>Nilai q adalah orde resonansi; resonansi orde pertama (q = 1) seperti 2:1, 3:2, dan 4:3 paling kuat secara gravitasi</li>
+<li>Sudut resonan phi = (p+1) lambda_2 - p lambda_1 - varpi_1 (atau - varpi_2) mengukur posisi relatif konjungsi terhadap perihelion</li>
+<li>Jika planet terkunci di MMR, phi berosilasi terbatas (librasi) di sekitar nilai tetap, bukan berputar penuh 0–360° (sirkulasi)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>lambda_i = M_i + varpi_i adalah bujur rata-rata; varpi_i adalah bujur perihelion; deviasi jarak dari resonansi Delta = (P_2/P_1) / ((p+1)/p) - 1.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung rasio jarak sumbu semi-mayor a_2 / a_1 = ((p+1)/p)^(2/3).</li>
+<li>Hitung parameter jarak resonansi Delta dan uji kriteria praktis 0 &lt; Delta &lt; 0,03.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Pasangan planet berperiode P_1 = 4,00 hari dan P_2 = 6,06 hari berada dekat MMR 3:2 (rasio eksak 1,500): P_2/P_1 = 1,515, sehingga Delta = (1,515 / 1,500) - 1 = +0,010 (sedikit di luar resonansi eksak, khas sistem Kepler!). Rasio jarak sumbu semi-mayornya adalah (1,500)^(2/3) = 1,310.</p>
+<ul><li>Latihan meniru: Hitung rasio a_2/a_1 eksak dan nilai Delta untuk sistem dengan P_1 = 10,0 hari dan P_2 = 20,4 hari terhadap MMR 2:1.</li><li>Latihan mengubah: Mengapa konjungsi antara dua planet dalam MMR 3:2 atau 2:1 selalu terjadi menjauhi titik paling rentan tabrakan jika sudut resonannya terlibrasi baik?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji sudut resonan planar orde pertama; resonansi inklinasi orde kedua dibahas pada konteks khusus.</p>
+<h4>Keterkaitan</h4>
+<p>Memanfaatkan mekanisme migrasi konvergen Bab 7–8 sebagai penggerak masuknya planet ke MMR.</p>
+<p><strong>Sumber:</strong> Murray &amp; Dermott (1999), Solar System Dynamics, Bab 8; Malhotra (1998), ASP Conf. Ser. 149, 37–63.</p>
+</details>
+<details>
+<summary><h3>B. Syarat Penangkapan Resonansi: Migrasi Konvergen dan Adiabatik</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan kapan dua planet yang bermigrasi saling mendekat berhasil terkunci di MMR alih-alih melewatinya begitu saja.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyebutkan dua syarat utama penangkapan MMR (arah konvergen dan laju lambat/adiabatik) dan menghitung ambang laju kritis.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Penangkapan resonansi hanya mungkin terjadi saat rasio periode P_2 / P_1 mengecil (migrasi konvergen: da_2/a_2 - da_1/a_1 &lt; 0)</li>
+<li>Migrasi divergen (saling menjauh) tidak dapat mengunci planet ke dalam MMR stabil</li>
+<li>Jika laju migrasi terlalu cepat, planet melompati lebar zona librasi sebelum menyelesaikan satu osilasi resonan (non-adiabatik)</li>
+<li>Batas kecepatan migrasi kritis bergantung kuat pada massa planet: planet lebih masif lebih mudah ditangkap</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Laju kritis adiabatik: |tau_mig| &gt; tau_lib ~ P_1 (M_*/M_p)^(2/3).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung waktu migrasi relatif tau_rel = |1/tau_1 - 1/tau_2|^(-1).</li>
+<li>Bandingkan tau_rel terhadap skala waktu librasi resonansi tau_lib.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Planet dalam bermassa 10 M_Earth (M_*/M_p = 3,33 x 10^4) pada P_1 = 0,1 tahun: (M_*/M_p)^(2/3) ≈ 1.036, sehingga tau_lib ~ 104 tahun. Jika waktu migrasi relatif hanya 50 tahun (&lt; 104 tahun), planet akan menerobos melewati MMR 2:1 tanpa tertangkap!</p>
+<ul><li>Latihan meniru: Hitung perkiraan skala waktu librasi kritis tau_lib untuk planet bermassa 1 M_Jupiter di P_1 = 1 tahun.</li><li>Latihan mengubah: Bagaimana turbulensi stokastik dalam cakram gas dapat mengganggu penangkapan adiabatik dan mendorong sistem ke luar resonansi?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Mengasumsikan pendekatan pendulum Hamiltonian 1 derajat kebebasan; interaksi tiga benda serentak dibahas di Bab 10.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi dasar teoretis bagi struktur rantai resonansi pada Bab 10.</p>
+<p><strong>Sumber:</strong> Quillen (2006), Mon. Not. R. Astron. Soc. 365, 1367–1382; Goldreich &amp; Schlichting (2014), Astron. J. 147, 32.</p>
+</details>
+<details>
+<summary><h3>C. Pemompaan Eksentrisitas dan Kesetimbangan dalam Cakram Gas</h3></summary>
+<p><strong>Brief:</strong> Menurunkan eksentrisitas kesetimbangan ketika eksitasi gravitasi MMR dilawan oleh peredaman gas cakram.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung eksentrisitas kesetimbangan e_eq dari rasio waktu peredaman t_e dan waktu migrasi t_m.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Setelah terkunci dalam MMR, kelanjutan migrasi konvergen menyuntikkan energi ke dalam eksentrisitas orbit</li>
+<li>Tanpa peredaman gas, eksentrisitas akan terus tumbuh tak terbatas hingga orbit saling memotong dan sistem hancur</li>
+<li>Di dalam cakram gas, keseimbangan tercapai ketika laju pemompaan MMR persis sama dengan laju peredaman t_e</li>
+<li>Hasilnya, planet mempertahankan nilai eksentrisitas kecil stabil e_eq ~ sqrt(t_e / t_m)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Aproksimasi kesetimbangan MMR orde pertama: e_eq ≈ sqrt(t_e / (2 (p+1) t_m)) (Goldreich &amp; Schlichting 2014).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Gunakan rasio t_e / t_m dari Bab 7D (sekitar 1,28 h^2).</li>
+<li>Hitung e_eq dan periksa apakah e_eq tetap di bawah ambang e_crit ketidakstabilan resonan.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk MMR 3:2 (p = 2) dengan rasio peredaman cakram t_e / t_m = 0,0025: e_eq ≈ sqrt(0,0025 / (2 x 3)) = sqrt(4,17 x 10^-4) = 0,0204. Nilai kecil ~0,02 ini sangat konsisten dengan pengamatan eksentrisitas rendah sistem resonansi kompak.</p>
+<ul><li>Latihan meniru: Hitung e_eq untuk MMR 2:1 (p = 1) jika t_e / t_m = 0,004.</li><li>Latihan mengubah: Mengapa setelah gas cakram menguap, beberapa pasangan MMR tetap menunjukkan jarak rasio periode sedikit lebih lebar dari eksak (Delta ≈ 0,01–0,03)?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Berlaku pada rezim e &lt;&lt; h di mana rumus Tanaka &amp; Ward masih akurat.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan peredaman gas Bab 7D dengan kondisi stabilitas rantai planet di Bab 10.</p>
+<p><strong>Sumber:</strong> Goldreich &amp; Schlichting (2014), Astron. J. 147, 32; Xu &amp; Lai (2017), Mon. Not. R. Astron. Soc. 468, 3223–3238.</p>
+</details>
+<details>
+<summary><h3>D. Overstability Resonansi dan Mekanisme Keluar dari MMR</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa hanya sebagian kecil (&lt; 15%) pasangan planet Kepler berada dekat MMR meskipun migrasi konvergen sangat umum.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan konsep overstability resonansi Goldreich–Schlichting dan proses pemutusan rantai resonansi (breaking the chains).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Walaupun planet mudah tertangkap di MMR selama fase cakram gas, banyak pasangan planet Kepler tampak tidak berada tepat di MMR</li>
+<li>Mekanisme overstability terjadi saat rasio M_p / M_* kecil dan peredaman eksentrisitas membuat amplitudo librasi membesar hingga planet keluar dari MMR</li>
+<li>Selain itu, pasca-hilangnya gas cakram, ketidakstabilan dinamis jangka panjang dapat merusak rantai resonansi awal</li>
+<li>Model 'breaking the chains' menjelaskan bahwa sistem Kepler lahir resonan namun &gt; 85% kemudian mengalami fase tumbukan/hamburan</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Overstability muncul bila rasio massa q terlalu kecil dibanding faktor (t_e / t_m)^(3/2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan distribusi rasio periode P_2/P_1 populasi Kepler: puncak tepat sedikit di luar 3:2 dan 2:1, bukan tepat di atas garis eksak.</li>
+<li>Evaluasi dua jalur keluar resonansi: overstability saat gas ada vs instabilitas dinamis setelah gas habis.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dalam histogram Kepler, terdapat lonjakan jumlah pasangan planet di rasio periode P_2/P_1 ≈ 1,52 (just wide of 3:2) dan P_2/P_1 ≈ 2,03 (just wide of 2:1) serta lembah kosong di rasio 1,48 dan 1,97 — tanda khas tolakan pasangan (resonant repulsion) oleh disipasi pasang surut maupun peredaman gas!</p>
+<ul><li>Latihan meniru: Sebuah pasangan planet memiliki P_1 = 5,00 hari dan P_2 = 7,62 hari. Berapakah Delta terhadap MMR 3:2 dan apakah ia termasuk 'just wide'?</li><li>Latihan mengubah: Mengapa sistem muda (&lt; 100 Myr) terbukti memiliki proporsi rantai resonansi jauh lebih tinggi daripada sistem tua (&gt; 1 Gyr)?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak menurunkan ekspansi gangguan tingkat tinggi untuk analisis kestabilan Lyapunov di sekitar separatrix.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi penjelasan langsung untuk hubungan sistem resonan (Bab 10) dan sistem non-resonan Kepler (Bab 14).</p>
+<p><strong>Sumber:</strong> Izidoro et al. (2017), Mon. Not. R. Astron. Soc. 470, 1750–1770; Lithwick &amp; Wu (2012), Astrophys. J. Lett. 756, L11.</p>
+</details>
+<details>
+<summary><h3>E. Contoh Klasik Tata Surya: Resonansi Laplace Satelit Galilea</h3></summary>
+<p><strong>Brief:</strong> Menerapkan teori sudut resonan tiga benda pada sistem Io–Europa–Ganimede sebagai laboratorium alam paling presisi.</p>
+<h4>Tujuan</h4>
+<p>Mampu memverifikasi relasi sudut resonansi Laplace 1:2:4 pada satelit Galilea Jupiter dan hubungannya dengan pemanasan pasang surut Io.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Periode orbit Io (1,769 hari), Europa (3,551 hari), dan Ganimede (7,155 hari) membentuk rantai resonansi ganda 1:2:4</li>
+<li>Tiga benda tersebut memenuhi relasi sudut Laplace phi_L = lambda_I - 3 lambda_E + 2 lambda_G ≈ 180°</li>
+<li>Konsekuensi geometrisnya, ketiga satelit tidak pernah dapat sejajar (konjungsi triple) di sisi Jupiter yang sama</li>
+<li>Resonansi ini menjaga eksentrisitas Io tetap bernilai e ≈ 0,0041 meskipun terus diredam pasang surut Jupiter, memicu vulkanisme aktif</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Sudut Laplace: phi_L = lambda_I - 3 lambda_E + 2 lambda_G = 180° +- 0,066°; frekuensi gerak rata-rata: n_I - 3 n_E + 2 n_G = 0.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung gerak rata-rata n = 360° / P untuk Io, Europa, dan Ganimede.</li>
+<li>Verifikasi kombinasi linier n_I - 3 n_E + 2 n_G mendekati nol.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dengan P_I = 1,769138 hari (n_I = 203,489°/hr), P_E = 3,551181 hari (n_E = 101,375°/hr), P_G = 7,154553 hari (n_G = 50,318°/hr): n_I - 3 n_E + 2 n_G = 203,489 - 304,125 + 100,636 = 0,000°/hari — presisi resonansi luar biasa!</p>
+<ul><li>Latihan meniru: Verifikasi bahwa Io dan Europa berada sedikit di luar MMR 2:1 eksak (hitung Delta).</li><li>Latihan mengubah: Mengapa tanpa dorongan resonansi dari Europa dan Ganimede, eksentrisitas Io akan lenyap dalam &lt; 100 Myr dan mematikan aktivitas gunung apinya?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memakai sistem Galilea sebagai model fisika resonansi tiga benda; tidak membahas geologi interior satelit es.</p>
+<h4>Keterkaitan</h4>
+<p>Mempersiapkan pemahaman resonansi tiga benda Laplace untuk diterapkan pada Kepler-223 dan TRAPPIST-1 di Bab 10.</p>
+<p><strong>Sumber:</strong> Peale et al. (1979), Science 203, 892–894; Yoder (1979), Nature 279, 767–770.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Pembukaan Celah, Migrasi Tipe II, dan Migrasi Tipe III</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membedah transisi ke rezim non-linier ketika planet raksasa memukul mundur gas cakram dan membuka celah annular, termasuk migrasi Tipe II yang terikat evolusi viskos, migrasi lari Tipe III, serta migrasi keluar berpasangan (Lin & Papaloizou 1986; Crida dkk. 2006; Kley & Nelson 2012).</p>
-
-  <details>
-  <summary><h3>A. Kriteria Pembukaan Celah Crida dkk. (2006) dan Keseimbangan Viskos</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan kondisi ketika torsi pasang surut planet melampaui difusi viskos dan tekanan cakram sehingga terbentuk celah rapat massa rendah.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria celah Crida dkk. (2006) menggunakan nilai $q$, $H/r$, dan $\alpha$ untuk menentukan apakah sebuah planet berada pada Tipe I atau Tipe II.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Keseimbangan tiga gaya: torsi gravitasi planet (membuka celah) melawan tekanan termal dan difusi viskos (menutup celah); syarat termal $R_H \gtrsim H$ atau $q \gtrsim 3(H/r)^3$; syarat viskos $q \gtrsim 40/Re$ dengan $Re = r_p^2\Omega_p/\nu$; gabungan kriteria Crida dkk. (2006): $\frac{3}{4}\frac{H}{R_H} + \frac{50}{q Re} \le 1$.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$P_{\mathrm{gap}} = \frac{3}{4}\frac{H}{R_H} + \frac{50}{q Re}$ parameter celah Crida; $Re = [\alpha(H/r)^2]^{-1}$ bilangan Reynolds cakram; ambang celah dalam ketika $\Sigma_{\mathrm{gap}}/\Sigma_0 \le 0{,}1$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $R_H/r_p = (q/3)^{1/3}$; 2) Hitung $Re = [\alpha(H/r)^2]^{-1}$; 3) Masukkan ke rumus $P_{\mathrm{gap}}$; 4) Periksa apakah $P_{\mathrm{gap}} \le 1$ (celah terbuka dalam) atau $> 1$ (celah parsial/Tipe I).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk Jupiter ($q = 9{,}55\times 10^{-4}$) di $r_p = 5{,}2\,\mathrm{AU}$ ($H/r = 0{,}05$, $\alpha = 10^{-3}$): diperoleh $R_H/r_p = 0{,}0683$ dan $Re = 4\times 10^5$. Maka $P_{\mathrm{gap}} = \frac{3}{4}\frac{0{,}05}{0{,}0683} + \frac{50}{(9{,}55\times 10^{-4})(4\times 10^5)} = 0{,}549 + 0{,}131 = 0{,}680 \le 1$ (Jupiter membuka celah dalam!). Latihan: hitung $P_{\mathrm{gap}}$ untuk planet bermassa Saturnus ($q = 2{,}86\times 10^{-4}$) di cakram yang sama.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Celah parsial dangkal pada planet sub-Neptunus ($\Sigma_{\mathrm{gap}}/\Sigma_0 \approx 0{,}5\text{–}0{,}9$) relevan untuk massa isolasi kerikil (Bab 6.C), namun bukan celah Tipe II penuh.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menentukan batas peralihan dari Tipe I (Bab 9) menuju Tipe II (Bab 10.B) dan berkaitan dengan struktur cincin ALMA.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Hanya memakai kriteria termal $R_H > H$ tanpa memperhitungkan viskositas $\alpha$; pada cakram sangat viskos ($\alpha = 10^{-2}$), planet seukuran Saturnus mungkin gagal membuka celah dalam.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Laju Migrasi Tipe II dan Keterikatan Evolusi Viskos Cakram</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis bagaimana planet di dalam celah bergerak ke dalam seiring aliran akresi viskos gas serta kasus inersia ketika massa planet jauh melebihi massa cakram lokal.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung waktu migrasi Tipe II dalam batas cakram dominan ($M_p \ll M_{\mathrm{disk,loc}}$) dan batas inersia planet ($M_p \gg M_{\mathrm{disk,loc}}$).</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kecepatan radial gas dalam cakram tunak $v_{r,\mathrm{gas}} = -\frac{3\nu}{2r}$; skala waktu migrasi viskos $\tau_{\mathrm{II,visc}} = \frac{2r^2}{3\nu}$; perlambatan inersia ketika massa planet melebihi massa gas lokal ($M_{\mathrm{loc}} = 4\pi r^2 \Sigma_g$) menurut faktor $B/(1+B)$ atau $M_{\mathrm{loc}}/(M_{\mathrm{loc}}+M_p)$ (Syer & Clarke 1995; Ivanov dkk. 1999).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\tau_{\mathrm{II}} \approx \tau_\nu \max\left(1, \frac{M_p}{4\pi r^2 \Sigma_g}\right)$ waktu migrasi Tipe II; $\nu = \alpha (H/r)^2 r^2 \Omega_K$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\tau_\nu = \frac{2r^2}{3\nu}$ dari parameter $\alpha$ dan $H/r$; 2) Hitung massa cakram lokal $M_{\mathrm{loc}} = 4\pi r^2 \Sigma_g$; 3) Evaluasi rasio $M_p/M_{\mathrm{loc}}$; 4) Terapkan faktor perlambatan inersia bila rasio $> 1$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk Jupiter ($M_p = 1\,M_J$) di $r = 5{,}2\,\mathrm{AU}$ dengan $H/r = 0{,}05$, $\alpha = 10^{-3}$, $\Sigma_g = 1520\,\mathrm{kg\,m^{-2}}$: $\tau_\nu \approx 5{,}0\times 10^5\,\mathrm{tahun}$. Massa gas lokal $M_{\mathrm{loc}} = 4\pi(5{,}2\,\mathrm{AU})^2(1520) \approx 1{,}16\times 10^{28}\,\mathrm{kg} \approx 6{,}1\,M_J > M_p$, sehingga Jupiter ikut mengalir mendekati laju viskos. Latihan: hitung perlambatan $\tau_{\mathrm{II}}$ ketika $\Sigma_g$ turun $10\times$ menjelang akhir hidup cakram. Rujukan migrasi Tipe II inersia: Syer & Clarke (1995), MNRAS 277:758.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Revisi modern (Duffell dkk. 2014; Kanagawa dkk. 2018) menunjukkan laju Tipe II tidak selalu terkunci persis pada $v_{r,\mathrm{gas}}$ melainkan bergantung pada kedalaman celah $\Sigma_{\mathrm{gap}}$.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan jalur migrasi cakram bagi <em>hot Jupiter</em> (Bab 12.B) dan memberi latar bagi migrasi keluar berpasangan (Bab 10.E).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap migrasi Tipe II selalu lebih lambat dari segala kondisi Tipe I; pada akhir cakram ketika $\Sigma_g$ tipis, Tipe II pun melambat drastis akibat inersia planet.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Revisi Modern Migrasi Tipe II: Permeabilitas Celah dan Skala Kanagawa</h3></summary>
-
-  <p><strong>Catatan:</strong> Memperbarui pemahaman klasik Tipe II dengan hasil simulasi hidrodinamika modern yang menunjukkan adanya aliran gas menembus celah.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan prediksi klasik <em>locked-to-disk</em> dengan rumus skala Kanagawa dkk. (2018) yang menghubungkan laju migrasi Tipe II ke rapat massa di dasar celah $\Sigma_{\mathrm{gap}}$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Bukti simulasi bahwa gas tetap menyeberangi celah sehingga torsi tidak terkunci kaku pada $\dot{M}_{\mathrm{disk}}$ (Duffell dkk. 2014; Dürmann & Kley 2015); parametrisasi kedalaman celah $\Sigma_{\mathrm{gap}}/\Sigma_0 = (1 + 0{,}04 K)^{-1}$ dengan $K = q^2 (H/r)^{-5} \alpha^{-1}$; kesatuan fisika Tipe I dan Tipe II melalui densitas efektif di sekitar orbit planet.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$K = q^2 (H/r)^{-5} \alpha^{-1}$ parameter kedalaman celah Kanagawa; $\Sigma_{\mathrm{gap}}$ kerapatan permukaan gas di dalam celah.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung parameter $K$ dari $q$, $H/r$, dan $\alpha$; 2) Hitung $\Sigma_{\mathrm{gap}}/\Sigma_0 = 1/(1 + 0{,}04 K)$; 3) Substitusikan $\Sigma_{\mathrm{gap}}$ ke skala torsi Tipe I untuk mendapatkan laju migrasi efektif.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk Jupiter di $5{,}2\,\mathrm{AU}$ ($q = 9{,}55\times 10^{-4}$, $H/r = 0{,}05$, $\alpha = 10^{-3}$): $K = (9{,}55\times 10^{-4})^2 (0{,}05)^{-5} (10^3) \approx 2918$. Maka $\Sigma_{\mathrm{gap}}/\Sigma_0 = 1/(1 + 116{,}7) \approx 0{,}0085$, menunjukkan celah sangat dalam (~1% densitas latar). Latihan: hitung perubahan $\Sigma_{\mathrm{gap}}/\Sigma_0$ jika $\alpha$ naik menjadi $10^{-2}$. Rujukan skala kedalaman celah: Kanagawa dkk. (2018), ApJ 861:140; Duffell dkk. (2014), ApJL 792:L10.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku untuk cakram isotermal 2D tunak dengan satu planet; interaksi dua planet dalam celah bersama dibahas pada Bab 10.E.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyempurnakan model klasik Bab 10.B dan konsisten dengan aliran gas lintas celah pada Bab 7.D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira rumus Kanagawa dan model <em>locked-to-disk</em> memberi angka berbeda seratus kali lipat pada semua cakram; untuk banyak kasus Jupiter, keduanya masih berada dalam orde besar yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mekanisme Migrasi Lari (Runaway) Tipe III</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengulas rezim migrasi sangat cepat akibat asimetri aliran gas yang melintasi daerah ko-orbital pada cakram bermassa tinggi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan umpan balik positif pada migrasi Tipe III serta syarat defisit massa ko-orbital yang memicunya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Definisi migrasi Tipe III (Masset & Papaloizou 2003): terjadi pada planet bermassa menengah (sekitar Saturnus) yang baru membuka celah parsial di cakram masif; konsep defisit massa ko-orbital $\delta m$; umpan balik positif saat planet bergerak ke dalam (gas di depan mengalir keluar membawa momentum sudut positif ke luar sehingga mendorong planet makin cepat ke dalam); waktu migrasi ekstrem $\sim 10^2\text{–}10^3$ orbit.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\delta m = 4\pi r_p x_s (\Sigma_{\mathrm{unpert}} - \Sigma_{\mathrm{gap}})$ defisit massa ko-orbital (kg); syarat <em>runaway</em> saat $\delta m \gtrsim M_p$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Periksa apakah planet membuka celah parsial (tidak terlalu dangkal, tidak terlalu dalam); 2) Hitung defisit massa $\delta m$ dari lebar tapal kuda $x_s$ dan kedalaman celah; 3) Bandingkan $\delta m$ terhadap massa planet $M_p$; 4) Jika $\delta m / M_p \to 1$, migrasi dapat memasuki rezim lari ke dalam maupun ke luar.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di cakram muda yang masif ($\Sigma_g$ sekitar $3\text{–}5\times$ MMSN), planet bermassa Saturnus ($0{,}3\,M_J$) yang memiliki celah parsial selebar $x_s \approx 0{,}07 r_p$ di $r_p = 5\,\mathrm{AU}$ dapat mencapai $\delta m \sim M_p$, sehingga berpotensi bergeser beberapa AU hanya dalam beberapa ribu tahun. Latihan: jelaskan mengapa arah migrasi Tipe III sangat peka terhadap kondisi awal kecepatan radial planet.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Sensitivitas tinggi terhadap radiasi dan viskositas lokal membuat Tipe III tetap memiliki ketidakpastian besar dalam <em>population synthesis</em>.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan mekanisme transpor cepat alternatif di antara Tipe I (Bab 9) dan Tipe II (Bab 10.B) serta relevan untuk skenario awal pembentukan <em>hot Jupiter</em>.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap Tipe III selalu mengarah ke dalam menuju bintang; dengan gangguan awal ke luar, umpan balik ko-orbital yang sama dapat meluncurkan migrasi cepat ke luar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Migrasi Balik (Outward Migration) Pasangan Planet Raksasa</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana dua planet raksasa yang terkunci dalam resonansi gerak rata-rata dalam satu celah bersama dapat membalik arah migrasi menuju luar.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mekanisme Masset & Snellgrove (2001) pada pasangan Jupiter–Saturnus dan perannya mencegah raksasa gas jatuh ke bintang.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Prasyarat: planet luar bermassa lebih kecil ($M_2 < M_1$, misalnya Saturnus vs Jupiter) bermigrasi lebih cepat ke dalam hingga terkunci dalam resonansi 3:2 atau 2:1 dengan planet dalam; penggabungan celah bersama (<em>common gap</em>) membuat torsi Lindblad luar pada planet luar melemah dibandingkan torsi Lindblad dalam pada planet dalam; hasil: torsi total positif sehingga pasangan bergerak keluar bersama.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio massa kritis pasangan $M_{\mathrm{out}}/M_{\mathrm{in}} < 1$ (umumnya $\approx 0{,}25\text{–}0{,}5$); rasio periode resonansi 3:2 ($a_2/a_1 \approx 1{,}31$) atau 2:1 ($a_2/a_1 \approx 1{,}59$).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung rasio $M_2/M_1$ pasangan planet raksasa; 2) Periksa bahwa planet luar lebih cepat bermigrasi (Tipe I/parsial) dibanding planet dalam (Tipe II); 3) Verifikasi penguncian resonansi orde pertama (3:2 atau 2:1); 4) Evaluasi tanda torsi gabungan setelah celah menyatu.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh klasik Tata Surya: Jupiter ($M_1 = 1\,M_J$) dan Saturnus ($M_2 = 0{,}299\,M_J$) memiliki rasio $M_2/M_1 \approx 0{,}30$. Dalam skenario <em>Grand Tack</em> (Walsh dkk. 2011), Jupiter berhenti bermigrasi ke dalam di $\approx 1{,}5\,\mathrm{AU}$ begitu Saturnus terkunci di resonansi 3:2, lalu keduanya bergerak balik ke luar hingga gas cakram habis. Latihan: jelaskan mengapa mekanisme ini sulit menghasilkan migrasi keluar jika kedua planet bermassa sama ($M_2 = M_1$).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rincian konsekuensi dinamik migrasi keluar ini terhadap sabuk asteroid dan massa Mars dibahas penuh pada Bab 16.A–16.B.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan langsung dari hidrodinamika celah (Bab 10) ke resonansi gerak rata-rata (Bab 11) dan sejarah <em>Grand Tack</em> Tata Surya (Bab 16).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap resonansi 3:2 antara Jupiter dan Saturnus saat ini masih terkunci aktif; resonansi tersebut dipecahkan kemudian saat ketidakstabilan <em>Nice Model</em> berlangsung.</p>
-
-  </details>
-
+<summary><h2>Bab 10: Rantai Resonansi Multiplanet: Kepler-223 dan TRAPPIST-1</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah contoh eksoplanet paling ikonik yang mengawetkan arsitektur rantai resonansi dari era cakram protoplanet hingga hari ini.</p>
+<details>
+<summary><h3>A. Kepler-223: Rantai Empat Planet Berasio 8:6:4:3</h3></summary>
+<p><strong>Brief:</strong> Menganalisis sistem Kepler-223 sebagai bukti tak terbantahkan migrasi cakram konvergen pada masa awal pembentukan planet.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung kombinasi sudut Laplace tiga benda pada sistem Kepler-223 dan memverifikasi kestabilan rantai.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kepler-223 terdiri atas empat sub-Neptunus dengan periode 7,38; 9,85; 14,79; dan 19,73 hari</li>
+<li>Rasio periode pasangan bertetangga berturut-turut adalah 4:3, 3:2, dan 4:3 sehingga seluruh sistem membentuk rantai 8:6:4:3</li>
+<li>Pengamatan Transit Timing Variations (TTV) memastikan sudut resonansi tiga benda mengalami librasi stabil</li>
+<li>Peluang empat planet kebetulan berada pada rantai ini melalui pembentukan in situ tanpa migrasi sangat kecil (&lt; 10^-5)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua sudut Laplace tiga benda utama: phi_1 = 3 lambda_b - 4 lambda_c + lambda_d dan phi_2 = lambda_c - 3 lambda_d + 2 lambda_e (atau bentuk kombinasi ekuivalen Mills et al. 2016).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung rasio periode P_c/P_b, P_d/P_c, dan P_e/P_d.</li>
+<li>Bandingkan masing-masing rasio terhadap 4/3 = 1,3333 dan 3/2 = 1,5000.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Periode Kepler-223: P_b = 7,3845 hr, P_c = 9,8456 hr, P_d = 14,7887 hr, P_e = 19,7257 hr. Rasio P_c/P_b = 1,3333 (tepat 4:3), P_d/P_c = 1,5021 (dekat 3:2), P_e/P_d = 1,3338 (tepat 4:3). Rasio total P_e/P_b = 2,6712 ≈ 8/3 = 2,6667!</p>
+<ul><li>Latihan meniru: Hitung deviasi Delta dari masing-masing pasangan bertetangga Kepler-223 terhadap resonansi eksaknya.</li><li>Latihan mengubah: Mengapa keutuhan rantai 8:6:4:3 menyiratkan tidak pernah terjadi tumbukan raksasa besar setelah disipasi cakram gas?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada dinamika resonansi Kepler-223; tidak membahas algoritma inversi TTV secara numerik.</p>
+<h4>Keterkaitan</h4>
+<p>Memperluas konsep Laplace Io–Europa–Ganimede (Bab 9E) ke sistem eksoplanet.</p>
+<p><strong>Sumber:</strong> Mills et al. (2016), Nature 533, 509–512; Fabrycky et al. (2014), Astrophys. J. 790, 146.</p>
+</details>
+<details>
+<summary><h3>B. TRAPPIST-1: Tujuh Planet Kebumian dalam Rantai Resonansi Terpanjang</h3></summary>
+<p><strong>Brief:</strong> Menelaah sistem tujuh planet seukuran Bumi mengelilingi katai ultra-dingin TRAPPIST-1 sebagai puncak arsitektur rantai resonansi.</p>
+<h4>Tujuan</h4>
+<p>Mampu memetakan rasio periode tujuh planet TRAPPIST-1 dan menguji hubungan resonansi tiga benda bertetangga.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>TRAPPIST-1 (M_* = 0,0898 M_Sun) menaungi tujuh planet berbatu (b hingga h) pada jarak 0,011–0,062 AU</li>
+<li>Rasio periode pasangan berturut-turut: 8:5, 5:3, 3:2, 3:2, 4:3, dan 3:2 (dengan resonansi orde kedua 8:5 dan 5:3 di bagian dalam)</li>
+<li>Massa dan kerapatan tinggi mengindikasikan komposisi berbatu dengan kemungkinan fraksi air hingga beberapa persen</li>
+<li>Rantai ini mengisyaratkan pembentukan planet di luar garis salju lalu bermigrasi masuk serentak menuju tepi dalam cakram</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kombinasi tiga benda: p lambda_i - (p+q) lambda_j + q lambda_k = 180° (Luger et al. 2017).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung rasio periode P_(i+1) / P_i untuk semua enam pasangan bertetangga TRAPPIST-1.</li>
+<li>Uji relasi gerak rata-rata tiga benda pada pasangan TRAPPIST-1 d–e–f (3:2 dan 3:2).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk trio TRAPPIST-1 e (P_e = 6,1010 hr), f (P_f = 9,2075 hr), dan g (P_g = 12,3524 hr): rasio P_f/P_e = 1,5092 (3:2), P_g/P_f = 1,3416 (4:3). Periksa frekuensi kombinasi tiga benda n_e - 3 n_f + 2 n_g (Luger et al. 2017): n_e = 59,007°/hr, n_f = 39,099°/hr, n_g = 29,144°/hr -&gt; 59,007 - 3(39,099) + 2(29,144) = -0,002°/hr ≈ 0 (menunjukkan penguncian resonansi tiga benda Laplace e–f–g yang sangat presisi!).</p>
+<ul><li>Latihan meniru: Hitung rasio periode pasangan dalam b (1,5109 hr) – c (2,4219 hr) dan bandingkan terhadap 8/5 = 1,600.</li><li>Latihan mengubah: Mengapa dua pasangan paling dalam (b-c dan c-d) memiliki resonansi orde kedua (8:5 dan 5:3) alih-alih orde pertama seperti planet luar?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji dinamika rantai resonansi; potensi kelayakhunian atmosfer TRAPPIST-1 tidak dibahas rinci.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi studi kasus utama untuk memahami migrasi terkoordinasi dan penguncian pasang surut (Bab 15).</p>
+<p><strong>Sumber:</strong> Gillon et al. (2017), Nature 542, 456–460; Luger et al. (2017), Nature Astronomy 1, 0129.</p>
+</details>
+<details>
+<summary><h3>C. Sistem HD 110067 dan TOI-178: Keanekaragaman Rantai Murni</h3></summary>
+<p><strong>Brief:</strong> Membandingkan dua penemuan penting era TESS/CHEOPS yang menunjukkan rantai resonansi enam planet yang masih utuh.</p>
+<h4>Tujuan</h4>
+<p>Mampu membandingkan pola densitas dan rasio periode HD 110067 serta TOI-178 terhadap prediksi migrasi cakram.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>HD 110067 memiliki enam sub-Neptunus pada rantai 3:2, 3:2, 3:2, 4:3, 4:3 mengelilingi bintang tipe K terang</li>
+<li>TOI-178 memiliki enam planet dalam rantai 2:4:6:9:12 (pasangan 18:9:6:4:3) dengan lompatan kerapatan yang mengejutkan</li>
+<li>Keberadaan sistem murni seperti HD 110067 menunjukkan sekitar ~1% bintang terang mempertahankan rantai resonansi sejak lahir</li>
+<li>Komposisi bervariasi pada TOI-178 menguji model transportasi material kering dan kaya air selama migrasi</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio rantai HD 110067: P_g / P_b = (3/2)^3 x (4/3)^2.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung rasio periode total dari planet terdalam ke terluar untuk rantai HD 110067.</li>
+<li>Bandingkan dengan nilai periode teramati (P_b = 9,11 hari, P_g = 54,77 hari).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Pada HD 110067, hasil kali rantai ideal adalah (3/2)^3 x (4/3)^2 = (27/8) x (16/9) = 6,000. Secara observasional, P_g / P_b = 54,770 / 9,114 = 6,009 (kesalahan hanya 0,15%!). Artinya planet terluar mengitari bintang tepat 1 kali untuk setiap 6 kali putaran planet terdalam.</p>
+<ul><li>Latihan meniru: Hitung rasio total P_f / P_b pada rantai 2:4:6:9:12 (seperti TOI-178).</li><li>Latihan mengubah: Mengapa lompatan densitas tinggi–rendah yang tidak monoton pada TOI-178 menjadi tantangan bagi teori akresi kerikil sederhana?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya membandingkan struktur dinamis rantai resonansi; metode analisis kurva cahaya CHEOPS tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Mengonfirmasi bahwa rantai TRAPPIST-1 bukan kejadian tunggal ekstrem, melainkan jalur evolusi nyata di galaksi.</p>
+<p><strong>Sumber:</strong> Luque et al. (2023), Nature 623, 932–937; Leleu et al. (2021), Astron. Astrophys. 649, A26.</p>
+</details>
+<details>
+<summary><h3>D. Simulasi Pembentukan Rantai: Migrasi Terurut dan Penghentian Tepi Dalam</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan prosedur numerik dan dinamika fisik terbentuknya rantai resonansi saat gas cakram masih ada.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyusun langkah algoritma simulasi pembentukan rantai resonansi dari kondisi awal non-resonan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Planet paling dalam bermigrasi masuk hingga menabrak tepi rongga dalam cakram gas dan berhenti</li>
+<li>Planet kedua mengejar dari luar, terkunci di MMR orde pertama (biasanya 3:2 atau 4:3), lalu ikut berhenti</li>
+<li>Proses berulang berjenjang hingga seluruh planet berbaris rapi seperti gerbong kereta api</li>
+<li>Setelah gas cakram hilang, sistem berada pada kondisi rapuh (marginally stable) yang sangat peka terhadap gangguan eksternal</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Syarat penangkapan berjenjang: kecepatan migrasi planet luar lebih cepat atau sama agar konvergensi selalu terjadi (a_dot_(i+1)/a_(i+1) &lt; a_dot_i/a_i).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Rumuskan langkah simulasi N-benda dengan gaya disipasi tambahan: a_dot_mig = -a / t_m dan damping e_dot = -e / t_e.</li>
+<li>Uji apakah seluruh sudut resonansi tiga benda terperangkap setelah t &gt; t_disk.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dalam simulasi pembentukan TRAPPIST-1 oleh Tamayo et al. (2017), planet d–h bergerak konvergen menuju planet b–c di tepi dalam dalam skala ~0,5 Myr. Lebih dari 90% simulasi yang menyertakan disipasi gas lambat berhasil menghasilkan rantai yang stabil selama &gt; 50 Myr!</p>
+<ul><li>Latihan meniru: Jika planet pertama terkunci di tepi dalam pada a_1 = 0,02 AU dan tiga planet berikut mengunci pada 3:2, 3:2, dan 4:3, hitung jarak a_2, a_3, dan a_4.</li><li>Latihan mengubah: Apa yang terjadi pada rantai resonansi jika ada planet raksasa eksternal yang terus mengganggu dari jarak 5 AU?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak mengulas kode sumber integrator symplectic spesifik seperti REBOUND; fokus pada fisika proses pembentukan.</p>
+<h4>Keterkaitan</h4>
+<p>Menerapkan mekanisme migrasi Tipe I (Bab 7) dan perangkap tepi dalam (Bab 7E).</p>
+<p><strong>Sumber:</strong> Tamayo et al. (2017), Astrophys. J. Lett. 840, L19; Ormel et al. (2017), Astron. Astrophys. 604, A1.</p>
+</details>
+<details>
+<summary><h3>E. Kerentanan Rantai Resonansi Pasca-Disipasi Gas</h3></summary>
+<p><strong>Brief:</strong> Mengevaluasi bagaimana gangguan sekecil apa pun — termasuk tumbukan planetesimal, bintang lewat, atau disipasi pasang surut — dapat memutus rantai resonansi.</p>
+<h4>Tujuan</h4>
+<p>Mampu memperkirakan faktor pemicu ketidakstabilan rantai resonansi pada skala ratusan Myr hingga Gyr.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Saat cakram gas lenyap, peredaman eksentrisitas menghilang sehingga librasi kecil bisa menumpuk menjadi kekacauan (chaos)</li>
+<li>Pemanasan pasang surut di planet bagian dalam menyebabkan pelebaran rasio periode sedikit ke luar (resonant repulsion)</li>
+<li>Bintang melintas dekat (stellar flyby) dalam gugus bintang muda mampu mematahkan rantai planet luar</li>
+<li>Jika satu sambungan terputus, seluruh rantai dapat runtuh dalam ledakan hamburan dan tumbukan berantai</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Skala waktu pelebaran pasang surut: Delta(t) ~ (t / tau_tide)^(2/3).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung kenaikan Delta setelah t = 1 Gyr dibanding t = 10 Myr menurut hukum skala t^(2/3).</li>
+<li>Identifikasi pemicu utama gangguan rantai: internal (pasang surut/chaos) vs eksternal (flyby/raksasa jauh).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Jika sebuah pasangan planet mengalami pergeseran resonansi akibat pasang surut sebesar Delta = 0,002 pada t = 10 Myr, maka menurut hukum t^(2/3), pada t = 1 Gyr (100 kali lebih tua) pergeserannya membesar menjadi 0,002 x 100^(2/3) ≈ 0,043 — cukup untuk melepaskan planet dari kunci MMR eksak!</p>
+<ul><li>Latihan meniru: Hitung perkiraan Delta pada t = 4 Gyr bila Delta = 0,001 pada t = 10 Myr.</li><li>Latihan mengubah: Mengapa sistem rantai resonansi TRAPPIST-1 masih bertahan utuh meski berumur ~7,6 Gyr?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji pelepasan rantai resonansi; teori lengkap pasang surut dibahas di Bab 15–16.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi penutup blok resonansi dan pengantar sempurna menuju anomali hot Jupiter di Bab 11.</p>
+<p><strong>Sumber:</strong> Batygin &amp; Morbidelli (2013), Astron. J. 145, 1; Izidoro et al. (2021), Astron. Astrophys. 650, A152.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Resonansi Gerak Rata-Rata (Mean-Motion Resonance) dan Rantai Resonansi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengulas fisika penguncian orbit pada rasio periode bilangan bulat sederhana akibat migrasi konvergen di cakram gas, rantai resonansi multi-benda, penyimpangan akibat pasang surut, dan studi kasus TRAPPIST-1 (Murray & Dermott 1999; Luger dkk. 2017; Agol dkk. 2021).</p>
-
-  <details>
-  <summary><h3>A. Sudut Resonansi Orde Pertama dan Orde Tinggi</h3></summary>
-
-  <p><strong>Catatan:</strong> Memformalkan kombinasi sudut orbital (bujur rata-rata dan bujur perihelion) yang berosilasi (<em>libration</em>) di sekitar nilai tetap saat dua planet berada dalam resonansi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menuliskan sudut resonansi $\phi_1, \phi_2$ untuk resonansi $p+q:p$ dan membedakan gerak <em>libration</em> dari <em>circulation</em>.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Definisi resonansi gerak rata-rata (MMR): $n_1/n_2 \approx (p+q)/p$ dengan $n = 2\pi/P$; orde resonansi $q$ (orde pertama: 2:1, 3:2, 4:3; orde kedua: 3:1, 5:3); aturan d'Alembert bahwa jumlah koefisien sudut harus nol; sudut resonansi orde pertama: $\phi_1 = (p+1)\lambda_2 - p\lambda_1 - \varpi_1$ dan $\phi_2 = (p+1)\lambda_2 - p\lambda_1 - \varpi_2$; arti fisis <em>libration</em> (konjungsi selalu terjadi di dekat titik orbit yang sama).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\lambda = M + \varpi$ bujur rata-rata (<em>mean longitude</em>); $\varpi = \Omega + \omega$ bujur perihelion/periastron; $n_i = 2\pi/P_i$ gerak rata-rata; $q$ orde resonansi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan pasangan bilangan bulat $(p, q)$ dari rasio periode $P_2/P_1 \approx (p+q)/p$; 2) Bangun sudut resonansi dengan koefisien $(p+q)\lambda_2 - p\lambda_1 - q\varpi_i$; 3) Uji aturan d'Alembert: $(p+q) - p - q = 0$; 4) Plot $\phi(t)$: bila berosilasi terbatas di sekitar $0^\circ$ atau $180^\circ$, pasangan terkonfirmasi dalam resonansi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk pasangan dalam resonansi 3:2 ($p = 2, q = 1$): $P_2/P_1 = 1{,}50$ dan rasio semi-sumbu mayor $a_2/a_1 = (1{,}5)^{2/3} \approx 1{,}310$. Sudut resonansinya adalah $\phi_1 = 3\lambda_2 - 2\lambda_1 - \varpi_1$ dan $\phi_2 = 3\lambda_2 - 2\lambda_1 - \varpi_2$. Latihan: tuliskan sudut resonansi untuk pasangan 8:5 ($p=5, q=3$) seperti TRAPPIST-1 b dan c, lalu periksa jumlah koefisiennya. Rujukan sudut resonansi gerak rata-rata: Murray & Dermott (1999), Solar System Dynamics (CUP).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Penurunan ekspansi fungsi gangguan (<em>disturbing function</em>) dalam koefisien Laplace $b_s^{(j)}(\alpha)$ penuh tidak dijabarkan; hanya bentuk sudut kritis dan interpretasi geometrinya.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi bahasa formal bagi Bab 11.B (penangkapan resonansi), Bab 11.C (resonansi Laplace), dan studi kasus TRAPPIST-1 (Bab 11.E).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap dua planet dengan rasio periode mendekati $1{,}50$ pasti berada dalam resonansi; tanpa <em>libration</em> sudut resonansi $\phi$, kedekatan rasio periode hanyalah kebetulan kinematik.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme Penangkapan Resonansi Akibat Migrasi Konvergen</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis syarat adiabatik yang memungkinkan dua planet yang saling mendekat di dalam cakram gas terkunci secara permanen dalam resonansi gerak rata-rata.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyatakan dua syarat utama penangkapan resonansi (migrasi konvergen dan cukup lambat/adiabatik) serta menghitung batas keseimbangan eksentrisitas.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Syarat konvergensi: laju perubahan relatif $\dot{a}_2/a_2 - \dot{a}_1/a_1 < 0$ (planet luar menyusul planet dalam atau planet dalam tertahan di tepi dalam cakram); syarat adiabatik: waktu melintasi lebar resonansi $\tau_{\mathrm{cross}}$ harus lebih besar daripada periode librasi $\tau_{\mathrm{lib}}$; pompaan eksentrisitas di dalam resonansi yang diimbangi redaman gas $\tau_e$ menghasilkan eksentrisitas keseimbangan $e_{\mathrm{eq}} \sim \sqrt{\tau_e / \tau_a}$.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\tau_{\mathrm{lib}}$ periode osilasi sudut resonansi; $\tau_a$ skala waktu migrasi relatif; $e_{\mathrm{eq}}$ eksentrisitas keseimbangan dalam resonansi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Periksa tanda migrasi relatif untuk memastikan pendekatan konvergen; 2) Bandingkan $\tau_a$ terhadap $\tau_{\mathrm{lib}}$ (jika $\tau_a$ terlalu singkat, planet melompati resonansi); 3) Gunakan perkiraan orde-besar $e_{\mathrm{eq}} \sim \sqrt{\tau_e/\tau_a}$ (Goldreich & Schlichting 2014) untuk mengevaluasi eksentrisitas akhir yang tersimpan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam cakram gas dengan $\tau_e/\tau_a \sim (H/r)^2$ dan $H/r = 0{,}05$, eksentrisitas keseimbangan di dalam resonansi bernilai $e_{\mathrm{eq}} \sim 0{,}05$—cukup kecil untuk menjaga sistem tetap stabil saat gas habis. Latihan: jelaskan mengapa dua planet yang bermigrasi divergen ($\dot{a}_2/a_2 > \dot{a}_1/a_1$) tidak akan pernah tertangkap secara stabil ke dalam resonansi.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Peningkatan eksentrisitas berlebihan (<em>overstability</em>) pada planet bermassa rendah dapat memecahkan kembali resonansi (Goldreich & Schlichting 2014), namun batas kritisnya dibahas ringkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan langsung mekanisme redaman gas Bab 9.E ke terbentuknya rantai resonansi multi-planet Bab 11.C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira migrasi ke dalam seragam oleh semua planet otomatis menjamin penangkapan resonansi; kunci sebenarnya adalah perbedaan laju migrasi sehingga terjadi konvergensi.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Resonansi Laplace dan Rantai Resonansi Multi-Benda</h3></summary>
-
-  <p><strong>Catatan:</strong> Memperluas konsep resonansi dua-benda ke sistem tiga atau lebih planet yang saling terkait melalui sudut resonansi tiga-benda.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan sudut resonansi tiga-benda (tipe Laplace) dari kombinasi dua resonansi dua-benda yang bersebelahan dan mengidentifikasi sistem contohnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Resonansi Laplace klasik pada satelit Galileo (Io:Europa:Ganymede = 4:2:1) dengan sudut $\phi_L = \lambda_1 - 3\lambda_2 + 2\lambda_3 \approx 180^\circ$; generalisasi rantai tiga-benda $p\lambda_1 - (p+q)\lambda_2 + q\lambda_3$; sistem eksoplanet rantai resonansi terkenal: Kepler-223 (3:4:6:8), TOI-178, dan TRAPPIST-1; stabilitas tambahan akibat menghindari konjungsi rangkap tiga.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\phi_{3b} = p\lambda_1 - (p+q)\lambda_2 + q\lambda_3$ sudut resonansi tiga-benda bebas-$arpi$; sifat bebas dari bujur perihelion menjadikannya sangat kokoh terhadap presesi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ambil dua sudut resonansi dua-benda yang berbagi planet tengah (planet 2); 2) Eliminasi $\varpi_2$ dengan mengurangkan atau menjumlahkan keduanya; 3) Verifikasi jumlah koefisien $\lambda$ sama dengan nol; 4) Cek hubungan gerak rata-rata $p n_1 - (p+q) n_2 + q n_3 \approx 0$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk rantai dua pasangan 3:2 berurutan (seperti TRAPPIST-1 e–f–g): pasangan dalam $3n_2 - 2n_1 = \dot{\varpi}_2$ dan pasangan luar $3n_3 - 2n_2 = \dot{\varpi}_2$. Mengeliminasi $\dot{\varpi}_2$ menghasilkan $2n_1 - 5n_2 + 3n_3 \approx 0$ dengan sudut tiga-benda $\phi_{3b} = 2\lambda_1 - 5\lambda_2 + 3\lambda_3$ (periksa: $2 - 5 + 3 = 0$). Latihan: turunkan hubungan frekuensi Laplace untuk pasangan 2:1 dan 2:1 berurutan. Rujukan resonansi Laplace dan rantai multi-benda: Luger dkk. (2017), Nature Astronomy 1:0129; Mills dkk. (2016), Nature 533:509.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas amplitudo maupun analisis periodogram sinyal TTV (<em>Transit Timing Variations</em>) yang merupakan cakupan Buku 20.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan analisis penyimpangan resonansi (Bab 11.D) serta studi kasus lengkap TRAPPIST-1 (Bab 11.E).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira rantai resonansi hanya membutuhkan setiap pasangan berada dekat rasio bulat tanpa memeriksa osilasi sudut tiga-benda $\phi_{3b}$.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penyimpangan dari Resonansi Eksak Akibat Disipasi Pasang Surut</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan pengamatan Kepler yang menunjukkan penumpukan planet sedikit di luar (<em>wide of</em>) rasio periode bulat seperti 3:2 atau 2:1.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung parameter jarak dari resonansi $\Delta$ dan menjelaskan bagaimana disipasi pasang surut mendorong planet sedikit menjauh ke sisi luar resonansi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Distribusi rasio periode Kepler (Fabrycky dkk. 2014): puncak sedikit di atas $1{,}50$ (mis. $1{,}51\text{–}1{,}53$) dan $2{,}00$ (mis. $2{,}02\text{–}2{,}05$); mekanisme <em>resonant repulsion</em> oleh pasang surut bintang (Lithwick & Wu 2012; Batygin & Morbidelli 2013); peran disipasi cakram gas akhir yang meninggalkan sedikit celah; pelepasan resonansi setelah gas lenyap akibat instabilitas.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\Delta = \frac{P_2/P_1}{(p+q)/p} - 1$ parameter penyimpangan fraksional dari resonansi eksak (umumnya $\Delta \sim 10^{-3}\text{–}10^{-2}$ di dekat bintang).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung rasio periode teramati $P_2/P_1$; 2) Bagi dengan rasio resonansi terdekat $(p+q)/p$ lalu kurangi 1; 3) Jika $\Delta > 0$ kecil ($0{,}005\text{–}0{,}03$), cocokkan dengan model <em>resonant repulsion</em> pasang surut selama usia sistem; 4) Bandingkan dengan mekanisme pemecahan rantai pasca-cakram (Izidoro dkk. 2017).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk pasangan dengan $P_1 = 4{,}00\,\mathrm{hari}$ dan $P_2 = 6{,}12\,\mathrm{hari}$ di dekat resonansi 3:2: $\Delta = \frac{6{,}12/4{,}00}{1{,}50} - 1 = 0{,}02$ ($+2\%$ di luar resonansi eksak). Latihan: hitung $\Delta$ untuk pasangan $P_1 = 10{,}0\,\mathrm{hari}$ dan $P_2 = 20{,}4\,\mathrm{hari}$ terhadap resonansi 2:1 dan tafsirkan arah pergeserannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rincian rumus fisika disipasi pasang surut ($k_2/Q$) disajikan terpisah pada Bab 15.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan resonansi Bab 11 dengan fisika pasang surut Bab 15 dan arsitektur statistik Kepler pada Bab 14.A.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap penyimpangan $+1\text{–}2\%$ di luar rasio bulat membuktikan pasangan tersebut gagal masuk resonansi; justru <em>resonant repulsion</em> membuktikan mereka tetap terikat secara sekuler.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Studi Kasus Rantai Resonansi TRAPPIST-1</h3></summary>
-
-  <p><strong>Catatan:</strong> Menerapkan seluruh konsep resonansi Bab 11 pada rantai tujuh planet terpanjang yang diketahui saat ini.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi rasio periode pasangan berdekatan TRAPPIST-1, menjelaskan peran migrasi konvergen dan pasang surut bintang, serta menilai batas kestabilan jangka panjangnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Profil sistem TRAPPIST-1: bintang katai ultra-dingin $M_* \approx 0{,}09\,M_\odot$, tujuh planet seukuran Bumi dalam $0{,}07\,\mathrm{AU}$ dengan periode $1{,}5\text{–}19\,\mathrm{hari}$ (Gillon dkk. 2017; Agol dkk. 2021); rasio periode berdekatan dari dalam ke luar: 8:5, 5:3, 3:2, 3:2, 4:3, dan 3:2 (Luger dkk. 2017); asal-usul lewat migrasi konvergen + akresi kerikil (Ormel dkk. 2017; Tamayo dkk. 2017); eksentrisitas kecil ($e \lesssim 0{,}01$) dan batasan $k_2/Q \sim 10^{-3}\text{–}10^{-2}$ (arXiv:2207.05336); stabilitas $>1\,\mathrm{Gyr}$ yang bergantung pada ketidakpastian massa.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Daftar planet: TRAPPIST-1 b, c, d, e, f, g, h; rasio orde pertama (3:2, 4:3) di lima planet luar vs orde tinggi (8:5 orde ketiga, 5:3 orde kedua) di pasangan dalam.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung rasio $P_{j+1}/P_j$ dan parameter $\Delta$ untuk setiap pasangan planet bersebelahan; 2) Identifikasi sudut resonansi tiga-benda yang aktif ber-librasi; 3) Evaluasi bagaimana migrasi keluar pasang surut planet dalam (b–c) membantu menstabilkan rantai dari ketidakstabilan cepat.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh verifikasi pasangan b–c–d–e–f–g–h (Agol dkk. 2021): $P_b \approx 1{,}511$, $P_c \approx 2{,}422$ ($P_c/P_b = 1{,}603 \approx 8:5$), $P_d \approx 4{,}050$ ($P_d/P_c = 1{,}672 \approx 5:3$), $P_e \approx 6{,}101$ ($1{,}506 \approx 3:2$), $P_f \approx 9{,}208$ ($1{,}509 \approx 3:2$), $P_g \approx 12{,}353$ ($1{,}342 \approx 4:3$), $P_h \approx 18{,}768\,\mathrm{hari}$ ($1{,}519 \approx 3:2$). Latihan: hitung $\Delta$ untuk pasangan e–f dan g–h, lalu jelaskan mengapa lima planet luar memiliki $\Delta$ positif kecil.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Aspek habitabilitas zona layak huni TRAPPIST-1 d–g dan spektroskopi atmosfer JWST bukan cakupan Buku 23 (milik Buku 21 dan Buku 22).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 11 sebagai aplikasi puncak resonansi dan membuka jembatan ke analisis asal-usul <em>hot Jupiter</em> pada Bab 12 serta kestabilan numerik Bab 18.A.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyatakan seluruh 7 planet TRAPPIST-1 dijamin stabil tanpa batas sepanjang usia alam semesta; ketidakpastian massa TTV masih menyisakan ruang ketidakstabilan pada skala $>1\,\mathrm{Gyr}$ (Brasser dkk. 2019; Agol dkk. 2021).</p>
-
-  </details>
-
+<summary><h2>Bab 11: Asal-Usul Hot Jupiter: Migrasi Cakram vs Pembentukan In Situ</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah teka-teki planet raksasa gas berperiode sangat pendek (P &lt; 10 hari) dan menguji dua jalur pembentukan tanpa eksentrisitas awal yang tinggi.</p>
+<details>
+<summary><h3>A. Definisi, Demografi, dan Anomali Populasi Hot Jupiter</h3></summary>
+<p><strong>Brief:</strong> Memetakan karakteristik fisik, kelangkaan relatif, dan fakta pendamping planet dari populasi hot Jupiter.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyebutkan empat ciri statistik utama hot Jupiter yang wajib dijelaskan oleh setiap teori pembentukannya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Hot Jupiter didefinisikan sebagai raksasa gas (M_p &gt;= 0,25–0,3 M_Jup) dengan periode orbit P &lt; 10 hari (a &lt; 0,1 AU)</li>
+<li>Laju kemunculannya sekitar ~0,5–1% bintang tipe FGK di survei RV dan bahkan sedikit lebih rendah (~0,4%) di survei transit Kepler</li>
+<li>Sebagian besar hot Jupiter bersifat 'kesepian' (lonely): jarang sekali memiliki teman super-Bumi kompak di orbit dekat</li>
+<li>Berkorelasi luar biasa kuat dengan metalitas bintang tinggi (lebih curam dibanding Jupiter dingin)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Batas definisi operasional: M_p &gt; 0,25 M_Jup (atau R_p &gt; 6–8 R_Earth) dan P &lt; 10 hari.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung jarak sumbu semi-mayor a untuk hot Jupiter berperiode P = 3,5 hari mengelilingi bintang 1 M_Sun.</li>
+<li>Hitung temperatur kesetimbangan T_eq (albedo A_B = 0) dari jarak tersebut.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk 51 Pegasi b (P = 4,2308 hari, M_* = 1,12 M_Sun): a = (1,12 x (4,2308 / 365,25)^2)^(1/3) = 0,0531 AU = 7,94 x 10^9 m. Dengan luminositas L_* = 1,36 L_Sun, temperatur kesetimbangan T_eq = 278 K x (1,36)^(1/4) / sqrt(0,0531) ≈ 1.300 K!</p>
+<ul><li>Latihan meniru: Hitung a dan T_eq untuk hot Jupiter berperiode P = 1,5 hari mengelilingi bintang 1,0 M_Sun (L_* = 1,0 L_Sun).</li><li>Latihan mengubah: Mengapa ketiadaan teman planet kecil di dekat sebagian besar hot Jupiter menjadi bukti kuat bahwa raksasa itu menghancurkan atau melemparnya?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mendefinisikan fenomena dan pola populasi; deteksi spektroskopi bintang 51 Pegasi b dibahas di Buku 19.</p>
+<h4>Keterkaitan</h4>
+<p>Mempersiapkan panggung pengujian tiga teori besar asal-usul hot Jupiter pada Bab 11–12.</p>
+<p><strong>Sumber:</strong> Dawson &amp; Johnson (2018), Annu. Rev. Astron. Astrophys. 56, 175–221; Wright et al. (2012), Astrophys. J. 753, 160.</p>
+</details>
+<details>
+<summary><h3>B. Jalur Migrasi Cakram Tipe II ke Orbit Sangat Dekat</h3></summary>
+<p><strong>Brief:</strong> Mengevaluasi keberhasilan dan kelemahan skenario pembentukan hot Jupiter di luar garis salju lalu bermigrasi masuk melalui cakram gas.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan mengapa migrasi cakram memprediksi oblikuitas bintang rendah dan adanya pendamping planet resonan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Raksasa gas terbentuk dengan nyaman di luar garis salju (3–5 AU), tempat pasokan inti es dan gas melimpah</li>
+<li>Torsi viskos Tipe II menyeret planet masuk hingga terhenti oleh rongga magnetosferik dalam cakram (0,03–0,07 AU)</li>
+<li>Skala waktu migrasi singkat (~0,5–1 Myr) cocok dengan umur cakram gas</li>
+<li>Prediksi kunci: orbit akhir hampir lingkaran (e ≈ 0), selaras dengan khatulistiwa bintang (oblikuitas rendah), dan berpotensi membawa teman planet dalam MMR</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jari-jari pemotongan magnetosferik: r_mag ≈ (mu_*^4 / (2 G M_* M_dot^2))^(1/7) (secara tipikal ~3–10 R_*).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Evaluasi kesesuaian prediksi migrasi cakram terhadap tiga fakta observasional: (1) e ≈ 0, (2) oblikuitas lambda, (3) pendamping planet.</li>
+<li>Identifikasi fakta mana yang sulit dijelaskan oleh migrasi cakram murni (misalnya orbit retrograde).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Kasus WASP-47 b (hot Jupiter berperiode 4,16 hari) memiliki dua teman planet kecil super-Bumi dekat (WASP-47 e pada 0,79 hari dan WASP-47 d pada 9,03 hari) serta satu raksasa luar! Arsitektur padat ini sangat sulit dihasilkan oleh hamburan ganas, dan justru sangat mendukung migrasi cakram lembut pada sebagian hot Jupiter.</p>
+<ul><li>Latihan meniru: Jika sebuah hot Jupiter mengorbit bintang 1 M_Sun dengan R_* = 1 R_Sun (0,00465 AU) di jarak 8 R_*, berapa periode orbitnya dalam hari?</li><li>Latihan mengubah: Mengapa migrasi cakram Tipe II murni menghadapi masalah 'tumpukan berlebihan' (terlalu banyak planet jatuh ke bintang) tanpa mekanisme parkir yang tepat?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada jalur migrasi cakram; mekanisme pemiringan orbit ekstrem dibahas di Bab 12.</p>
+<h4>Keterkaitan</h4>
+<p>Menggunakan langsung hasil migrasi Tipe II (Bab 8B) dan tepi dalam cakram (Bab 7E).</p>
+<p><strong>Sumber:</strong> Lin et al. (1996), Nature 380, 606–607; Becker et al. (2015), Astrophys. J. Lett. 812, L18.</p>
+</details>
+<details>
+<summary><h3>C. Hipotesis Pembentukan In Situ dan Kendala Akresi Padatan</h3></summary>
+<p><strong>Brief:</strong> Mengkaji kemungkinan apakah hot Jupiter langsung terbentuk di orbit 0,05 AU tanpa perlu berpindah jarak jauh.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung massa inti kritis yang dibutuhkan di 0,05 AU dan mengevaluasi kendala temperatur tinggi di dekat bintang.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Batygin, Bodenheimer &amp; Laughlin (2016) mengusulkan bahwa jika super-Bumi masif (~10–15 M_Earth) berkumpul di 0,05 AU saat gas masih ada, ia dapat memicu akresi gas tak terkendali di tempat</li>
+<li>Di dekat bintang, waktu orbit sangat pendek sehingga laju pertumbuhan awal berlangsung cepat</li>
+<li>Kendala utama: temperatur cakram lokal (&gt; 1.000 K) mendidihkan debu silikat dan memperbesar skala tinggi gas panas</li>
+<li>Selain itu, pembentukan in situ tidak mampu menjelaskan sendiri hot Jupiter berorbit miring tajam atau retrograde</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Temperatur kesetimbangan nebula di 0,05 AU jauh melebihi titik sublimasi air (170 K) dan bahkan mendekati titik kondensasi besi/silikat (~1.200–1.500 K).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung massa isolasi planetesimal atau kerikil di a = 0,05 AU dan bandingkan dengan 10–15 M_Earth.</li>
+<li>Uji apakah laju pendinginan atmosfer cukup cepat saat gas sekitar bertemperatur 1.000 K.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dalam cakram dengan T = 1.000 K di a = 0,05 AU (v_K = 133 km/s), kelajuan bunyi c_s = 1.880 m/s sehingga rasio aspek h = c_s / v_K = 0,0141. Walaupun cakram tipis, ketiadaan es membuat kerapatan padatan lokal harus ~50 kali lipat MMSN agar cukup membentuk inti 15 M_Earth di tempat.</p>
+<ul><li>Latihan meniru: Hitung v_K dan rasio aspek h di a = 0,05 AU bila T = 1.500 K (c_s = 2.300 m/s).</li><li>Latihan mengubah: Mengapa rasio massa air dan C/O di atmosfer hot Jupiter menjadi uji krusial untuk membedakan pembentukan in situ vs luar garis salju?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji batas fisik in situ; tidak mengulas detail transfer radiasi dalam selubung planet panas.</p>
+<h4>Keterkaitan</h4>
+<p>Memanfaatkan profil temperatur cakram Bab 2B dan konsep massa inti kritis Bab 3D.</p>
+<p><strong>Sumber:</strong> Batygin et al. (2016), Astrophys. J. 829, 114; Boley et al. (2016), Astrophys. J. Lett. 817, L17.</p>
+</details>
+<details>
+<summary><h3>D. Anomali Jari-Jari (Radius Inflation) Hot Jupiter</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa banyak hot Jupiter memiliki jari-jari 1,2–2,0 R_Jup — jauh lebih besar dari model pendinginan adiabatik standar.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyebutkan tiga mekanisme pemanasan internal utama yang diduga memicu inflasi jari-jari hot Jupiter.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Planet raksasa dingin bermassa 1 M_Jup seharusnya menyusut mendekati ~1,0 R_Jup dalam ratusan Myr</li>
+<li>Di atas fluks iradiasi F_inc &gt; 2 x 10^5 W m^-2 (T_eq &gt; 1.000 K), jari-jari hot Jupiter membengkak tajam</li>
+<li>Kandidat mekanisme utama: disipasi ohmik (medan magnet memotong angin ionosfer), adveksi panas ke dalam, dan pemanasan pasang surut</li>
+<li>Kurva inflasi terhadap fluks bintang menjadi indikator penting apakah planet memanas kembali (reinflation) saat bintang menua</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Fluks iradiasi: F_inc = L_* / (4 pi a^2) dalam W m^-2; ambang empiris inflasi ≈ 2 x 10^5 W m^-2 (2 x 10^8 erg s^-1 cm^-2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung fluks iradiasi F_inc untuk hot Jupiter pada jarak a (dalam AU).</li>
+<li>Bandingkan F_inc terhadap ambang inflasi 2 x 10^5 W m^-2.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Planet WASP-12 b (a = 0,0234 AU, L_* = 1,7 L_Sun = 6,51 x 10^26 W) menerima fluks F_inc = 6,51 x 10^26 / (4 pi x (3,50 x 10^9)^2) = 4,23 x 10^6 W m^-2 — lebih dari 20 kali ambang inflasi! Tidak heran jari-jarinya membengkak hingga ~1,9 R_Jup.</p>
+<ul><li>Latihan meniru: Hitung F_inc untuk hot Jupiter di a = 0,05 AU mengelilingi bintang 1,0 L_Sun (3,828 x 10^26 W).</li><li>Latihan mengubah: Mengapa planet raksasa hangat (warm Jupiter, F_inc &lt; 2 x 10^5 W m^-2) hampir tidak pernah menunjukkan anomali inflasi besar?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada keterkaitan inflasi dengan sejarah migrasi dan pemanasan pasang surut, bukan sirkulasi atmosfer GCM 3D.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi jembatan menuju pembahasan disipasi energi pasang surut di Bab 15–16.</p>
+<p><strong>Sumber:</strong> Batygin &amp; Stevenson (2010), Astrophys. J. Lett. 714, L238–L243; Thorngren &amp; Fortney (2018), Astron. J. 155, 214.</p>
+</details>
+<details>
+<summary><h3>E. Hilangnya Teman Planet Dekat dan Uji Pendamping Luar</h3></summary>
+<p><strong>Brief:</strong> Menguji keberadaan pendamping planet kecil di orbit dekat serta raksasa gas dingin di orbit jauh pada sistem hot Jupiter.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan implikasi tingginya frekuensi raksasa dingin pendamping di luar orbit hot Jupiter.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Survei Kepler membuktikan bahwa hampir seluruh hot Jupiter tidak memiliki teman planet transiting kecil dengan periode &lt; 30 hari</li>
+<li>Sebaliknya, survei RV jangka panjang menemukan ~50–70% hot Jupiter memiliki saudara raksasa gas dingin pada jarak 1–10 AU</li>
+<li>Raksasa luar masif tersebut dapat menjadi pemicu gangguan gravitasi (hamburan atau Lidov-Kozai) yang melemparkan hot Jupiter ke orbit dekat</li>
+<li>Pengecualian langka seperti WASP-47 dan Kepler-730 membuktikan minoritas hot Jupiter masih mampu bermigrasi tenang melalui cakram</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio fraksi pendamping luar (eta_comp,out) vs pendamping dalam (eta_comp,in) menjadi diagnostik jalur pembentukan.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan ekspektasi pendamping dalam untuk migrasi cakram vs migrasi eksentrisitas tinggi.</li>
+<li>Evaluasi implikasi statistik ketika sebuah hot Jupiter ditemukan tanpa teman dalam tetapi ditemani raksasa eksentrik di 5 AU.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Studi Knutson et al. (2014) dan Bryan et al. (2016) menemukan fraksi pendamping raksasa luar (1–20 AU) sekitar ~50% di sistem hot Jupiter, jauh lebih tinggi dibanding frekuensi raksasa dingin pada bintang biasa (~10%). Pola ini memperkuat peran dinamika multi-raksasa dalam melahirkan hot Jupiter.</p>
+<ul><li>Latihan meniru: Jika dari 100 hot Jupiter hanya 2 yang memiliki teman super-Bumi dekat, sementara 55 punya raksasa dingin jauh, jalur mana yang mendominasi?</li><li>Latihan mengubah: Mengapa migrasi eksentrisitas tinggi menyapu bersih seluruh planet kebumian di zona dalam antara 0,1 dan 1 AU?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengulas implikasi evolusioner arsitektur sistem; rincian hamburan eksentrisitas tinggi dibahas di Bab 12.</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan analisis lengkap mekanisme dinamis ganas di Bab 12.</p>
+<p><strong>Sumber:</strong> Knutson et al. (2014), Astrophys. J. 785, 126; Huang et al. (2016), Astrophys. J. 825, 98.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Asal-Usul Hot Jupiter: Migrasi In-Situ, Cakram, dan Eksentrisitas Tinggi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengulas secara kritis tiga jalur utama pembentukan raksasa gas berperiode sangat pendek ($P < 10\,\mathrm{hari}$, $a < 0{,}1\,\mathrm{AU}$): pembentukan <em>in-situ</em>, migrasi cakram, dan migrasi pasang surut eksentrisitas tinggi (Dawson & Johnson 2018).</p>
-
-  <details>
-  <summary><h3>A. Hipotesis Pembentukan In-Situ dan Tantangan Fisika Cakram Dalam</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengevaluasi apakah raksasa gas dekat bintang dapat langsung merakit inti dan menangkap amplop gas di tempat mereka diamati saat ini.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan kebutuhan rapat massa padat $\Sigma_d$ dan suhu gas di $a = 0{,}05\,\mathrm{AU}$ terhadap batas model cakram protoplanetaris standar.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Proposal Batygin dkk. (2016) dan Boley dkk. (2016) mengenai perakitan inti super-Bumi in-situ di $a < 0{,}1\,\mathrm{AU}$; keuntungan: menjelaskan adanya <em>warm Jupiter</em> dan pendamping dekat pada sebagian sistem; tantangan berat: suhu tinggi menghambat pendinginan amplop gas, rendahnya massa padat lokal (menuntut pengayaan $\gg 10\times$ MMSN), serta risiko migrasi Tipe I sebelum gas terakresi.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Hot Jupiter</em>: planet raksasa gas dengan $M_p \gtrsim 0{,}25\text{–}0{,}3\,M_J$ dan $P < 10\,\mathrm{hari}$ ($a \lesssim 0{,}1\,\mathrm{AU}$); suhu kesetimbangan $T_{\mathrm{eq}} \gtrsim 1000\,\mathrm{K}$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung massa padat total yang tersedia dalam cincin $0{,}04\text{–}0{,}06\,\mathrm{AU}$ pada profil MMSN; 2) Bandingkan terhadap massa inti minimal $\sim 10\,M_\oplus$; 3) Periksa apakah gas bersuhu $>1000\,\mathrm{K}$ memiliki laju pendinginan cukup untuk memasuki akresi pelarian dalam $<3\,\mathrm{Myr}$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $\Sigma_d = 71\,(r/\mathrm{AU})^{-3/2}\,\mathrm{kg\,m^{-2}}$, massa padat antara $0{,}04$ dan $0{,}06\,\mathrm{AU}$ hanya sekitar $0{,}016\,M_\oplus$—lebih dari 600× terlalu kecil untuk membangun inti $10\,M_\oplus$ tanpa hanyutan masuk besar-besaran! Latihan: sebutkan satu bukti pengamatan (misalnya keberadaan pendamping <em>super-Earth</em> koplanar pada WASP-47) yang memperkuat kemungkinan asal <em>in-situ</em> atau migrasi cakram tenang.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas proses penguapan atmosfer atau inflasi jari-jari <em>hot Jupiter</em> akibat pemanasan ohm/pasang surut (hanya disinggung terkait dinamika).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi hipotesis pertama dari tiga jalur di Bab 12, berlawanan dengan migrasi cakram (Bab 12.B) dan migrasi eksentrisitas tinggi (Bab 12.C).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menolak kemungkinan <em>in-situ</em> secara absolut untuk semua raksasa gas dekat; sistem seperti WASP-47 tetap memaksa ruang bagi kombinasi mekanisme tenang.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Migrasi Cakram Tipe II dan Prediksi Keselarasan Spin–Orbit</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguraikan hipotesis klasik bahwa <em>hot Jupiter</em> lahir di luar garis salju lalu berpindah ke dalam melalui interaksi viskos dengan cakram protoplanetaris.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memprediksi distribusi eksentrisitas, obliquitas bintang, dan pendamping orbit yang dihasilkan oleh migrasi cakram mulus.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pembentukan inti di $a \approx 3\text{–}10\,\mathrm{AU}$ tempat es melimpah, diikuti migrasi Tipe II (Lin dkk. 1996); mekanisme penghentian di tepi dalam cakram (rongga magnetosfer bintang di $r \sim 0{,}03\text{–}0{,}05\,\mathrm{AU}$); prediksi: orbit melingkar ($e \approx 0$), sumbu orbit selaras dengan rotasi bintang ($\lambda \approx 0^\circ$), serta peluang keberadaan planet kecil koplanar di dekatnya.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$r_{\mathrm{mag}}$ radius pemotongan magnetosfer bintang; $\lambda$ sudut obliquitas bintang proyeksi-langit (<em>sky-projected spin–orbit angle</em>).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Cek apakah waktu migrasi Tipe II lebih pendek dari umur cakram ($\tau_{\mathrm{II}} < \tau_{\mathrm{disk}}$); 2) Evaluasi mekanisme rem magnetosfer di $P \approx 3\text{–}5\,\mathrm{hari}$; 3) Bandingkan prediksi $\lambda \approx 0^\circ$ dengan statistik <em>hot Jupiter</em> di sekitar bintang panas vs bintang dingin.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bagi bintang tipe G (seperti Matahari) yang memiliki selubung konvektif, sebagian besar <em>hot Jupiter</em> teramati memiliki $|\lambda| < 20^\circ$ dan $e < 0{,}05$—sesuai dengan migrasi cakram tenang (atau penyelarasan pasang surut ulang!). Latihan: jelaskan mengapa migrasi cakram murni tidak dengan mudah menjelaskan <em>hot Jupiter</em> yang mengorbit secara <em>retrograde</em> ($\lambda \approx 180^\circ$).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Mekanisme kemiringan primordial cakram akibat bintang biner (Batygin 2012) dicatat sebagai cara memperoleh obliquitas tinggi dari migrasi cakram tanpa hamburan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memakai hasil mekanika Tipe II dari Bab 10.B–10.C dan menjadi pembanding utama bagi jalur eksentrisitas tinggi (Bab 12.C).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap keselarasan spin–orbit pada <em>hot Jupiter</em> di sekitar bintang dingin membuktikan mereka pasti bermigrasi lewat cakram; pasang surut bintang dingin dapat meluruskan ulang orbit miring!</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Migrasi Pasang Surut Eksentrisitas Tinggi (High-Eccentricity Tidal Migration)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan jalur dua tahap: eksitasi eksentrisitas ekstrem ($e \gtrsim 0{,}9$) dari planet di luar garis salju, lalu sirkularisasi dan penyusutan orbit oleh disipasi pasang surut di perihelion.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung jarak perihelion $r_p = a(1-e)$ serta semi-sumbu mayor akhir $a_{\mathrm{final}} \approx 2 r_p$ akibat kekekalan momentum sudut selama sirkularisasi pasang surut.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Tiga pemicu eksitasi $e$ tinggi: hamburan planet–planet, osilasi Kozai–Lidov (Bab 13), dan <em>secular chaos</em>; syarat perihelion sangat dekat ($r_p \lesssim 0{,}05\,\mathrm{AU}$) agar disipasi pasang surut kuat; kekekalan momentum sudut spesifik $h = \sqrt{GM_<em> a(1-e^2)}$ menghasilkan $a_{\mathrm{final}} = a_0(1-e_0^2) \approx 2 r_{p,0}$; penjelasan alami </em>hot Jupiter* terisolasi dan miring.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$r_p = a(1-e)$ jarak periastron; $a_{\mathrm{final}} = a_0(1-e_0^2)$ semi-sumbu mayor setelah sirkularisasi ($e \to 0$); syarat batas <em>Roche limit</em> agar planet tidak terkoyak pasang surut ($r_p \gtrsim 2 R_p (M_*/M_p)^{1/3}$).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung jarak periastron awal $r_{p,0} = a_0(1-e_0)$; 2) Uji batas disrupsi pasang surut $r_{\mathrm{Roche}} = 2{,}7 R_p (M_*/M_p)^{1/3}$; 3) Jika $r_{p,0} > r_{\mathrm{Roche}}$, hitung $a_{\mathrm{final}} = a_0(1-e_0^2)$; 4) Konversi $a_{\mathrm{final}}$ ke periode akhir memakai Hukum III Kepler.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: raksasa gas di $a_0 = 5\,\mathrm{AU}$ yang terdorong hingga $e_0 = 0{,}995$ memiliki periastron $r_{p,0} = 5(0{,}005) = 0{,}025\,\mathrm{AU}$ ($\approx 5{,}4\,R_\odot$). Setelah disipasi pasang surut menyirkularisasi orbit sambil menjaga momentum sudut, ia mendarat di $a_{\mathrm{final}} = 5(1 - 0{,}995^2) \approx 0{,}05\,\mathrm{AU}$ (periode $\approx 4{,}1\,\mathrm{hari}$). Latihan: hitung $a_{\mathrm{final}}$ bila $a_0 = 3\,\mathrm{AU}$ dan $e_0 = 0{,}99$, lalu periksa apakah melanggar batas Roche untuk Jupiter. Rujukan migrasi eksentrisitas tinggi: Dawson & Johnson (2018), ARAA 56:175.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Derivasi dinamika <em>secular chaos</em> multi-benda tidak diturunkan penuh di sini; pemicu Kozai–Lidov dan hamburan diuraikan di Bab 13.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan langsung antara eksitasi eksentrisitas (Bab 13) dan fisika sirkularisasi pasang surut (Bab 15.D).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira planet berhenti di $a_{\mathrm{final}} = r_{p,0}$; karena momentum sudut kekal ($a(1-e^2) = \mathrm{konst}$), jarak akhir sirkularisasi adalah dua kali lipat jarak periastron awal ($2r_{p,0}$).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Distribusi Obliquitas Bintang dan Efek Rossiter–McLaughlin</h3></summary>
-
-  <p><strong>Catatan:</strong> Memanfaatkan pengukuran sudut spin–orbit $\lambda$ melalui efek Rossiter–McLaughlin untuk menguji hipotesis asal-usul <em>hot Jupiter</em>.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menafsirkan perbedaan distribusi obliquitas <em>hot Jupiter</em> di sekitar bintang dingin ($T_{\mathrm{eff}} < 6100\,\mathrm{K}$) vs bintang panas ($T_{\mathrm{eff}} > 6100\,\mathrm{K}$).</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Prinsip anomali kecepatan radial Rossiter–McLaughlin saat planet melintasi piringan bintang berputar; batas Kraft ($T_{\mathrm{eff}} \approx 6100\text{–}6250\,\mathrm{K}$, batas zona konvektif tebal vs tipis) (Winn dkk. 2010; Albrecht dkk. 2012); bintang dingin mayoritas selaras sedangkan bintang panas memiliki sebaran obliquitas luas termasuk kutub dan <em>retrograde</em>; interpretasi penyejajaran ulang pasang surut.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\lambda$ obliquitas proyeksi-langit; $\psi$ obliquitas 3D sejati; batas Kraft $T_{\mathrm{eff}} \approx 6100\,\mathrm{K}$; $v\sin i_*$ kecepatan rotasi proyeksi bintang.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Baca nilai $T_{\mathrm{eff}}$ bintang induk dan bandingkan dengan batas Kraft; 2) Evaluasi nilai terukur $\lambda$ (dan $\psi$ bila inklinasi rotasi bintang diketahui); 3) Bandingkan waktu pelurusan pasang surut $\tau_{\mathrm{align}}$ terhadap usia bintang untuk memisahkan keselarasan primordial vs pasca-kedatangan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <em>hot Jupiter</em> WASP-17 b memiliki orbit <em>retrograde</em> ($\lambda \approx -148^\circ$) di sekitar bintang tipe F panas ($T_{\mathrm{eff}} > 6500\,\mathrm{K}$). Karena selubung konvektif tipis melemahkan disipasi pasang surut, kemiringan tinggi tersebut awet dan menjadi petunjuk kuat migrasi eksentrisitas tinggi. Latihan: jelaskan mengapa bintang panas di atas batas Kraft justru menjadi laboratorium terbaik untuk menguji jalur pembentukan awal <em>hot Jupiter</em>.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pemodelan teknis kurva kecepatan radial Rossiter–McLaughlin termasuk efek <em>limb darkening</em> dan <em>convective blueshift</em> merupakan materi Buku 19.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memberikan bukti observasional kunci bagi diskusi jalur <em>hot Jupiter</em> Bab 12.B–12.C dan Bab 12.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan obliquitas proyeksi 2D ($\lambda$) dengan sudut 3D sejati ($\psi$); bintang yang menghadap kutub ke Bumi bisa tampak selaras di $\lambda$ padahal miring di $\psi$.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Dikotomi Usia–Frekuensi: Kedatangan Awal vs Kedatangan Lambat</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyajikan temuan mutakhir mengenai distribusi usia bintang <em>hot Jupiter</em> yang mendukung lebih dari satu jalur pembentukan sekaligus.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan kontribusi saluran <em>Early</em> ($<0{,}5\,\mathrm{Gyr}$) dan saluran <em>Late</em> (hingga beberapa Gyr lewat <em>secular chaos</em>) terhadap populasi <em>hot Jupiter</em> teramati.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Bukti hubungan patah usia–frekuensi <em>hot Jupiter</em> menggunakan metode kinematik usia bintang; pemisahan populasi kedatangan awal (<em>in-situ</em>, migrasi cakram, hamburan, dan Kozai–Lidov ber-skala $<1\,\mathrm{Gyr}$) dengan populasi kedatangan lambat (~38% porsi dari <em>secular chaos</em> pada skala miliaran tahun); dukungan distribusi obliquitas $\lambda \sim 10^\circ\text{–}90^\circ$ pada sampel <em>late-arrived</em> (Chen dkk. 2025/2026).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Fraksi kemunculan $F_{\mathrm{HJ}}(t)$ sebagai fungsi usia bintang; kriteria <em>late-arrived</em>: waktu evolusi pasang surut $\tau_{\mathrm{tide}} < t_{\mathrm{age}}$ dengan kepercayaan $>2\sigma$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bandingkan usia bintang $t_{\mathrm{age}}$ terhadap skala waktu peluruhan/sirkularisasi pasang surut $\tau_{\mathrm{tide}}$; 2) Identifikasi <em>hot Jupiter</em> yang seharusnya sudah hancur/tersirkularisasi seandainya tiba sejak lahir; 3) Evaluasi pola obliquitas kelompok <em>late-arrived</em> terhadap prediksi <em>secular chaos</em> vs <em>disk migration</em>.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam sampel <em>hot Jupiter</em> terbaru, sekitar $54$ sistem teridentifikasi sebagai <em>late-arrived</em> dengan waktu evolusi pasang surut lebih pendek dari usia bintang induknya; distribusi obliquitas proyeksinya sebagian besar berada pada $10^\circ\text{–}90^\circ$, konsisten dengan <em>secular chaos</em> dibandingkan migrasi cakram mulus. Latihan: sebutkan dua alasan mengapa mekanisme Kozai–Lidov bintang-planet tidak mampu menjadi satu-satunya sumber populasi <em>late-arrived</em>.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Estimasi kinematik usia bintang (dari dispersi kecepatan Galaksi) memiliki ketidakpastian statistik lebih besar daripada asteroseismologi, sehingga kesimpulan disajikan secara populasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 12 dan mengantar pembaca menuju fisika pemicu eksentrisitas tinggi pada Bab 13 (Kozai–Lidov dan hamburan planet–planet).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Berusaha memaksakan satu mekanisme tunggal untuk menjelaskan seluruh <em>hot Jupiter</em>; data usia–frekuensi dan obliquitas modern mengisyaratkan multi-saluran pembentukan.</p>
-
-  </details>
-
+<summary><h2>Bab 12: Migrasi Eksentrisitas Tinggi, Mekanisme Lidov–Kozai, dan Oblikuitas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyelidiki jalur dinamis kekerasan pasca-cakram yang melemparkan planet raksasa ke orbit sangat lonjong sebelum dipadatkan pasang surut bintang.</p>
+<details>
+<summary><h3>A. Hamburan Planet–Planet (Planet–Planet Scattering)</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana tiga atau lebih raksasa gas yang terlalu berdekatan mengalami instabilitas gravitasi, ejeksi, dan pelemparan orbit lonjong.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung jarak kritis kestabilan Hill untuk pasangan raksasa dan menafsirkan distribusi eksentrisitas hasil hamburan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Setelah gas cakram lenyap, peredaman hilang sehingga sistem raksasa rapat menjadi tidak stabil secara gravitasi</li>
+<li>Pertemuan dekat berulang saling menukar energi hingga biasanya satu planet terlempar keluar (rogue planet)</li>
+<li>Planet yang tersisa memperoleh orbit sangat eksentrik (sering mencapai e &gt; 0,7–0,9)</li>
+<li>Jika titik perihelionnya jatuh sangat dekat dengan bintang (q_peri &lt; 0,05 AU), pasang surut bintang mulai menyerap energi dan membulatkan orbit menjadi hot Jupiter</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kriteria stabilitas Hill dua planet (Gladman 1993): Delta a = a_2 - a_1 &gt; 2 sqrt(3) R_H,mut, dengan R_H,mut = ((a_1+a_2)/2) ((M_1+M_2)/(3 M_*))^(1/3).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung jari-jari Hill bersama R_H,mut untuk dua Jupiter.</li>
+<li>Uji apakah jarak awal Delta a melampaui batas kestabilan 2 sqrt(3) ≈ 3,46 R_H,mut.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dua planet bermassa 1 M_Jup masing-masing di a_1 = 5,0 AU dan a_2 = 6,5 AU (rata-rata 5,75 AU) mengelilingi bintang 1 M_Sun: R_H,mut = 5,75 x (2 x 9,54 x 10^-4 / 3)^(1/3) = 0,494 AU. Batas stabil 3,46 R_H,mut = 1,71 AU. Karena Delta a = 1,50 AU &lt; 1,71 AU, sistem tidak stabil dan akan mengalami hamburan!</p>
+<ul><li>Latihan meniru: Uji kestabilan Hill bagi dua planet 0,5 M_Jup di a_1 = 4,0 AU dan a_2 = 5,5 AU mengelilingi bintang 1 M_Sun.</li><li>Latihan mengubah: Mengapa simulasi hamburan dua planet raksasa sangat akurat mereproduksi distribusi eksentrisitas rata-rata eksoplanet raksasa dingin (e ~ 0,3)?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji ambang awal hamburan; evolusi jangka panjang AMD dibahas mendalam pada Bab 18.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi mekanisme utama pelemparan awal sebelum sirkularisasi pasang surut (Bab 16).</p>
+<p><strong>Sumber:</strong> Rasio &amp; Ford (1996), Science 274, 954–956; Chatterjee et al. (2008), Astrophys. J. 686, 580–602.</p>
+</details>
+<details>
+<summary><h3>B. Siklus Lidov–Kozai dari Pendamping Biner atau Raksasa Luar</h3></summary>
+<p><strong>Brief:</strong> Menurunkan konservasi komponen vertikal momentum sudut dalam mekanisme Lidov–Kozai yang menukar inklinasi dan eksentrisitas.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung eksentrisitas maksimum siklus Lidov–Kozai dari inklinasi awal i_0 yang melampaui sudut kritis 39,2°.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sebuah pendamping masif (bintang biner atau raksasa luar) dengan inklinasi besar terhadap orbit planet memicu pertukaran periodik antara i dan e</li>
+<li>Nilai kuadrat akar momentum sudut tegak lurus tetap lestari: sqrt(1 - e^2) cos i = konstan (aproksimasi kuadrupol)</li>
+<li>Jika inklinasi awal melampaui sudut kritis i_crit = arccos(sqrt(3/5)) ≈ 39,2°, eksentrisitas dapat membumbung tinggi saat inklinasi turun</li>
+<li>Mencapai e_max memungkinkan perihelion q_peri = a (1 - e_max) menyentuh wilayah pasang surut bintang</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>e_max = sqrt(1 - (5/3) cos^2 i_0) untuk i_0 antara 39,2° dan 140,8°; skala waktu Kozai: tau_K ≈ (P_out^2 / P_in) ((M_* + M_out) / M_out) (1 - e_out^2)^(3/2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Periksa apakah i_0 &gt; 39,2° (atau &lt; 140,8° jika retrograde).</li>
+<li>Hitung e_max dan jarak perihelion minimum q_peri = a (1 - e_max).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Jupiter di a = 5 AU mengorbit bintang 1 M_Sun dengan pendamping biner miring i_0 = 80°: cos(80°) = 0,1736, cos^2 = 0,0301. Maka e_max = sqrt(1 - 1,667 x 0,0301) = 0,975! Jarak perihelionnya jatuh menjadi q_peri = 5 x (1 - 0,975) = 0,125 AU — cukup dekat untuk gangguan pasang surut.</p>
+<ul><li>Latihan meniru: Hitung e_max untuk planet berinklinasi awal i_0 = 60° terhadap bintang biner pendamping.</li><li>Latihan mengubah: Mengapa koreksi presesi relativitas umum Einstein mampu menekan atau mematikan siklus Lidov–Kozai jika planet terlalu dekat dengan bintang?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Menggunakan aproksimasi kuadrupol standar; koreksi oktupol eksentrik yang dapat membalik arah orbit (flip) disinggung singkat pada Subbab C.</p>
+<h4>Keterkaitan</h4>
+<p>Memanfaatkan konservasi momentum sudut Bab 1C untuk menjelaskan orbit sangat miring di Subbab D.</p>
+<p><strong>Sumber:</strong> Lidov (1962), Planet. Space Sci. 9, 719–759; Kozai (1962), Astron. J. 67, 591–598; Naoz (2016), Annu. Rev. Astron. Astrophys. 54, 441–489.</p>
+</details>
+<details>
+<summary><h3>C. Pembalikan Orbit dan Kekacauan Sekuler (Secular Chaos)</h3></summary>
+<p><strong>Brief:</strong> Memperluas dinamika ke interaksi oktupol dan difusi momentum sudut antar beberapa raksasa gas.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan mekanisme oktupol Lidov–Kozai dengan secular chaos sebagai penghasil orbit retrograde.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pada sistem hierarkis dengan orbit pendamping luar yang eksentrik (e_out &gt; 0), suku potensial oktupol menjadi penting</li>
+<li>Suku oktupol membolehkan orbit planet membalik dari prograde (&lt; 90°) menjadi retrograde (&gt; 90°) melewati e ≈ 1</li>
+<li>Alternatifnya, pada sistem dengan &gt;= 3 raksasa tanpa biner luar, secular chaos menyalurkan defisit momentum sudut menuju planet terdalam secara perlahan</li>
+<li>Proses ini menjelaskan mengapa banyak hot Jupiter bermassa besar mengorbit terbalik terhadap arah rotasi bintang</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Parameter kekuatan oktupol: epsilon_oct = (a_in / a_out) (e_out / (1 - e_out^2)).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung epsilon_oct dari jarak sumbu semi-mayor dan eksentrisitas pendamping luar.</li>
+<li>Evaluasi apakah epsilon_oct &gt; 0,01 (ambang terjadinya pembalikan arah orbit signifikan).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Planet di a_in = 5 AU yang diganggu bintang biner pada a_out = 100 AU dengan eksentrisitas e_out = 0,5: epsilon_oct = (5/100) x (0,5 / 0,75) = 0,0333 (&gt; 0,01), artinya gangguan oktupol kuat dan mampu membalikkan arah inklinasi orbit planet hingga retrograde!</p>
+<ul><li>Latihan meniru: Hitung epsilon_oct untuk a_in = 4 AU, a_out = 200 AU, dan e_out = 0,2.</li><li>Latihan mengubah: Mengapa secular chaos membutuhkan waktu puluhan hingga ratusan Myr sehingga tidak serta-merta menghasilkan hot Jupiter pada bintang sangat muda?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memetakan mekanisme dinamis kualitatif dan parameter ambang oktupol tanpa menurunkan Hamiltonian rata-rata tingkat tinggi.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi dasar pemahaman data oblikuitas bintang pada Subbab D.</p>
+<p><strong>Sumber:</strong> Naoz et al. (2011), Nature 473, 187–189; Wu &amp; Lithwick (2011), Astrophys. J. 735, 109.</p>
+</details>
+<details>
+<summary><h3>D. Efek Rossiter–McLaughlin dan Pengukuran Oblikuitas Bintang</h3></summary>
+<p><strong>Brief:</strong> Menghubungkan data pengamatan sudut miring sumbu spin bintang–orbit planet (oblikuitas) dengan sejarah migrasi hot Jupiter.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan perbedaan distribusi oblikuitas hot Jupiter di sekitar bintang dingin (T_eff &lt; 6.250 K) versus bintang panas (T_eff &gt; 6.250 K).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Saat planet melintasi piringan bintang berputar, ia menutup bagian yang bergerak mendekat lalu menjauh sehingga memunculkan anomali RV (efek Rossiter–McLaughlin)</li>
+<li>Bentuk kurva RV anomali mengukur sudut proyeksi oblikuitas lambda antara spin bintang dan normal orbit planet</li>
+<li>Pengamatan menemukan hot Jupiter di sekitar bintang panas (&gt; 6.250 K, batas Kraft) sangat sering miring tajam atau retrograde</li>
+<li>Hot Jupiter di sekitar bintang dingin (&lt; 6.250 K) umumnya selaras (lambda ≈ 0°) karena selubung konvektif tebal cepat meredam kemiringan lewat pasang surut</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>T_eff,Kraft ≈ 6.250 K menandai transisi bintang dengan selubung konvektif dalam (&lt; 6.250 K) ke selubung radiatif tipis (&gt; 6.250 K).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Evaluasi nilai lambda: |lambda| &lt; 20° (selaras/aligned), 20°–100° (miring/misaligned), &gt; 100° (retrograde).</li>
+<li>Korelasikan nilai lambda terhadap temperatur efektif bintang induk T_eff.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Sistem WASP-17 b mengorbit bintang tipe F panas (T_eff ≈ 6.550 K) dengan oblikuitas proyeksi lambda ≈ -148° (retrograde hampir penuh!). Sebaliknya, HD 189733 b mengorbit bintang tipe K dingin (T_eff ≈ 5.050 K) dengan lambda ≈ -0,5° (selaras). Kontras ini menjadi bukti kunci interaksi migrasi tinggi eksentrisitas dan peredaman pasang surut bintang!</p>
+<ul><li>Latihan meniru: Jika sebuah hot Jupiter baru ditemukan mengorbit bintang T_eff = 5.400 K dengan lambda = 5°, apakah hal itu otomatis membuktikan migrasi cakram?</li><li>Latihan mengubah: Mengapa bintang berotasi cepat di atas batas Kraft cenderung memiliki laju peredaman pasang surut jauh lebih lambat?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada interpretasi evolusi dari oblikuitas; pemodelan garis spektral RV berada di cakupan Buku 19.</p>
+<h4>Keterkaitan</h4>
+<p>Menguji prediksi migrasi cakram (Bab 11B) dan menyiapkan pembahasan pasang surut bintang (Bab 15).</p>
+<p><strong>Sumber:</strong> Winn et al. (2010), Astrophys. J. Lett. 718, L145–L149; Albrecht et al. (2022), Publ. Astron. Soc. Pac. 134, 082001.</p>
+</details>
+<details>
+<summary><h3>E. Evaluasi Kuantitatif: Porsi Jalur Pembentukan Hot Jupiter</h3></summary>
+<p><strong>Brief:</strong> Merangkum hasil survei modern mengenai kontribusi relatif ketiga mekanisme pembentuk hot Jupiter.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyusun bukti yang mendukung dominasi migrasi eksentrisitas tinggi sekaligus mencatat ceruk penting migrasi cakram.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Petrovich (2015) mencatat bahwa Lidov–Kozai biner saja tidak cukup menghasilkan semua hot Jupiter karena kurang memprediksi Jupiter ber-eksentrisitas menengah (super-eccentric)</li>
+<li>Hamburan planet–planet dan secular chaos bekerja baik tanpa perlu bintang biner, mengisi celah tersebut</li>
+<li>Kehadiran sistem WASP-47 b menegaskan bahwa migrasi cakram tetap menyumbang sebagian kecil (diperkirakan ~10–20%)</li>
+<li>Kesepakatan terkini (Dawson &amp; Johnson 2018) menyatakan migrasi eksentrisitas tinggi menjelaskan mayoritas hot Jupiter, dengan kontribusi komplementer dari migrasi cakram</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio populasi super-eccentric Jupiter terhadap hot Jupiter menjadi uji ketat bagi jalur migrasi eksentrisitas tinggi.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan ketiga jalur (cakram, in situ, high-e) berdasarkan 4 observabel: oblikuitas, pendamping dalam, pendamping luar, dan umur bintang.</li>
+<li>Tentukan batas berlakunya tiap jalur.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dalam simulasi Dawson & Johnson (2018), waktu tiba hot Jupiter sangat membedakan jalur: migrasi cakram sudah selesai saat umur bintang &lt; 10 Myr, sementara migrasi eksentrisitas tinggi terus memproduksi hot Jupiter baru hingga umur 100 Myr – 1 Gyr. Pengamatan frekuensi hot Jupiter pada gugus muda menjadi uji masa depan penentu.</p>
+<ul><li>Latihan meniru: Jika laju kemunculan hot Jupiter pada bintang berumur 30 Myr terbukti jauh lebih rendah dibanding bintang berumur 3 Gyr, jalur mana yang terkonfirmasi?</li><li>Latihan mengubah: Bagaimana kombinasi data Gaia dan TESS membantu memetakan hubungan antara frekuensi hot Jupiter dengan keberadaan pendamping bintang biner lebar?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Menutup blok hot Jupiter; pembahasan perbandingan Tata Surya dimulai pada Bab 13.</p>
+<h4>Keterkaitan</h4>
+<p>Menjembatani blok planet raksasa eksoplanet menuju sejarah Tata Surya pada Bab 13.</p>
+<p><strong>Sumber:</strong> Dawson &amp; Johnson (2018), Annu. Rev. Astron. Astrophys. 56, 175–221; Petrovich (2015), Astrophys. J. 799, 27.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Osilasi Kozai–Lidov dan Hamburan Planet–Planet</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengulas dua mekanisme dinamik kuat yang mengguncang orbit planet menjadi eksentrisitas dan inklinasi ekstrem: osilasi sekuler Kozai–Lidov dengan pendamping jauh serta hamburan gravitasi langsung antar-planet (Kozai 1962; Lidov 1962; Rasio & Ford 1996; Naoz 2016).</p>
-
-  <details>
-  <summary><h3>A. Konstanta Kozai–Lidov dan Sudut Inklinasi Kritis 39,2°</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan kekekalan komponen momentum sudut vertikal pada masalah tiga benda hierarkis dan syarat memicu osilasi pertukaran e–i.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan sudut kritis $i_{\mathrm{crit}} = \arccos(\sqrt{3/5}) \approx 39{,}2^\circ$ serta menghitung eksentrisitas maksimum $e_{\max}$ dari inklinasi awal $i_0$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Konfigurasi hierarkis ($a_1 \ll a_2$): bintang induk $M_0$, planet $M_1$, dan pengganggu jauh $M_2$; pendekatan kuadrupol sekuler; kekekalan $L_z \propto \sqrt{1-e^2}\cos i$; syarat eksitasi $39{,}2^\circ < i_0 < 140{,}8^\circ$; rumus $e_{\max} = \sqrt{1 - \frac{5}{3}\cos^2 i_0}$.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$i_0$ inklinasi awal mutual; $i_{\mathrm{crit}} = 39{,}23^\circ$ (dan $140{,}77^\circ$); $\Theta_{\mathrm{KL}} = (1-e^2)\cos^2 i$ konstanta Kozai–Lidov kuadrupol.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Verifikasi $a_1/a_2 \ll 1$; 2) Periksa $39{,}2^\circ < i_0 < 140{,}8^\circ$; 3) Hitung $e_{\max} = \sqrt{1 - \frac{5}{3}\cos^2 i_0}$ untuk $e_0 \approx 0$; 4) Cari inklinasi saat $e = e_{\max}$ dari kekekalan $\sqrt{1-e^2}\cos i = \cos i_0$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jupiter dingin di $a_1 = 5\,\mathrm{AU}$ dengan biner miring $i_0 = 70^\circ$ memiliki $e_{\max} = \sqrt{1 - \frac{5}{3}(0{,}3420)^2} \approx 0{,}897$, menurunkan periastron ke $r_p = 0{,}515\,\mathrm{AU}$. Latihan: hitung $i_0$ minimum agar $e_{\max} = 0{,}99$.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Aproksimasi kuadrupol mengasumsikan $M_1$ bermassa uji dan $e_2 = 0$; efek oktupol (Naoz 2016) hanya dicatat ringkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pemicu utama migrasi eksentrisitas tinggi (Bab 12.C) dan diuji terhadap presesi relativistik di Bab 13.C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira setiap bintang biner pasti memicu osilasi Kozai–Lidov; bila $i_0 < 39{,}2^\circ$, eksitasi ekstrem tidak terjadi.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Skala Waktu Osilasi Kozai–Lidov</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung periode siklus pertukaran eksentrisitas–inklinasi agar pembaca dapat menilai apakah osilasi selesai dalam umur bintang induk.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung skala waktu Kozai–Lidov $\tau_{\mathrm{KL}}$ dari periode orbit $P_1, P_2$, eksentrisitas luar $e_2$, dan rasio massa.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Rumus Kiseleva dkk. (1998): $\tau_{\mathrm{KL}} \approx \frac{2P_2^2}{3\pi P_1}\frac{M_0+M_1+M_2}{M_2}(1-e_2^2)^{3/2}$; ketergantungan tajam $\tau_{\mathrm{KL}} \propto a_2^3$; perbandingan dengan usia bintang dan siklus KL $<1\,\mathrm{Gyr}$.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$P_1, P_2$ periode planet dalam dan pengganggu luar; $e_2$ eksentrisitas luar; $\tau_{\mathrm{KL}}$ skala waktu satu siklus osilasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $P_1, P_2$ via Hukum III Kepler; 2) Masukkan rasio massa dan faktor $(1-e_2^2)^{3/2}$; 3) Bandingkan $\tau_{\mathrm{KL}}$ terhadap usia bintang $t_{\mathrm{age}}$ dan waktu presesi kompetitif (Bab 13.C).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $M_0 = M_2 = 1\,M_\odot$, $a_1 = 5\,\mathrm{AU}$ ($P_1 = 11{,}2\,\mathrm{yr}$), $a_2 = 500\,\mathrm{AU}$ ($P_2 = 7906\,\mathrm{yr}$, $e_2 = 0{,}5$): $\tau_{\mathrm{KL}} \approx 1{,}5\,\mathrm{Myr}$. Latihan: hitung ulang bila $a_2 = 2000\,\mathrm{AU}$.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pendekatan kuadrupol orde-pertama tanpa memasukkan disipasi pasang surut selama siklus berlangsung.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan geometri sudut Bab 13.A ke ambang pemadaman presesi Bab 13.C dan statistik <em>hot Jupiter</em> Bab 12.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan faktor $(1-e_2^2)^{3/2}$; pendamping luar eksentrik mempercepat siklus secara drastis.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Presesi Relativistik dan Pemadaman Osilasi Kozai–Lidov</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana presesi periastron cepat dari relativitas umum dapat merusak koherensi resonansi Kozai–Lidov.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan laju presesi GR $\dot{\varpi}_{\mathrm{GR}}$ terhadap $\dot{\varpi}_{\mathrm{KL}}$ untuk menentukan kondisi pemadaman (<em>quenching</em>).</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika presesi tambahan (GR, tonjolan pasang surut, atau planet ekstra) lebih cepat dari siklus KL, torsi pengganggu saling meniadakan; rumus $\dot{\varpi}_{\mathrm{GR}} = \frac{3GM_0 n_1}{a_1 c^2 (1-e_1^2)}$; syarat aktif $\tau_{\mathrm{KL}} \lesssim \tau_{\mathrm{GR}}$.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$c = 2{,}99792458\times 10^8\,\mathrm{m\,s^{-1}}$; $\tau_{\mathrm{GR}} = 2\pi / \dot{\varpi}_{\mathrm{GR}}$ periode presesi relativistik penuh.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\dot{\varpi}_{\mathrm{GR}}$ pada $a_1, e_1$; 2) Ubah ke $\tau_{\mathrm{GR}} = 2\pi/\dot{\varpi}_{\mathrm{GR}}$; 3) Bandingkan dengan $\tau_{\mathrm{KL}}$ dari Bab 13.B.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh untuk Jupiter di $a_1 = 5\,\mathrm{AU}$ ($e_1=0$): $\tau_{\mathrm{GR}} \sim 2{,}9\times 10^8\,\mathrm{yr} \gg \tau_{\mathrm{KL}}$ (KL aktif). Di $a_1 = 0{,}05\,\mathrm{AU}$, $\tau_{\mathrm{GR}} \sim 2{,}9\times 10^3\,\mathrm{yr}$ (KL padam). Latihan: hitung $\tau_{\mathrm{GR}}$ Merkurius ($a=0{,}387\,\mathrm{AU}$, $e=0{,}2056$) dan cocokkan dengan $43''$/abad. Rujukan pemadaman presesi relativistik: Naoz (2016), ARAA 54:441.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Hanya efek GR orde 1PN yang dihitung; kontribusi pasang surut dibahas analog pada Bab 15.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan berhentinya osilasi KL di fase akhir sirkularisasi <em>hot Jupiter</em> (Bab 12.C).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap presesi GR selalu tak relevan pada dinamika eksoplanet; untuk planet dekat bintang, GR justru mendominasi.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Dinamika Hamburan Planet–Planet (Planet–Planet Scattering)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis ketidakstabilan orbit pada sistem rapat berisi dua atau lebih planet raksasa setelah gas cakram lenyap.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memprediksi hasil statistik hamburan kuat antar-raksasa gas (ejeksi vs penggabungan) memakai bilangan Safronov $\Theta$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Ketidakstabilan bila jarak pisah $<2\sqrt{3}\,R_{H,\mathrm{mut}}$ (Gladman 1993); hamburan berulang (Rasio & Ford 1996; Chatterjee dkk. 2008; Jurić & Tremaine 2008); korelasi massa–eksentrisitas; parameter Safronov $\Theta = (v_{\mathrm{esc}}/v_{\mathrm{orb}})^2$.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$R_{H,\mathrm{mut}} = \frac{a_1+a_2}{2}\left(\frac{M_1+M_2}{3M_<em>}\right)^{1/3}$; $\Theta = \frac{M_p/R_p}{M_</em>/a}$ rasio kuadrat kecepatan lepas terhadap kecepatan orbit.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\Delta = (a_2 - a_1)/R_{H,\mathrm{mut}}$; 2) Jika $\Delta < 3{,}46$, sistem rentan hamburan; 3) Evaluasi $\Theta$: $\Theta > 1$ didominasi ejeksi, $\Theta < 1$ didominasi tumbukan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Jupiter di $5{,}2\,\mathrm{AU}$ ($v_{\mathrm{esc}}=59{,}5$, $v_{\mathrm{orb}}=13{,}1\,\mathrm{km\,s^{-1}}$): $\Theta \approx 20{,}6 \gg 1$ (ejeksi dominan). Bumi di $1\,\mathrm{AU}$: $\Theta \approx 0{,}14 < 1$ (penggabungan dominan). Latihan: hitung $\Theta$ untuk <em>hot Jupiter</em> di $a = 0{,}05\,\mathrm{AU}$. Rujukan hamburan planet–planet: Rasio & Ford (1996), Science 274:954; Chatterjee dkk. (2008), ApJ 686:580.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Hasil hamburan bersifat kaotik sehingga hanya dapat dirangkum sebagai distribusi probabilistik dari ensemble simulasi N-benda.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi sumber alternatif eksitasi eksentrisitas bagi Bab 12.C dan asal-usul planet bebas Bab 13.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira dua raksasa gas ber-eksentrisitas tinggi lebih sering bertabrakan daripada saling melontarkan keluar sistem.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pembentukan Planet Bebas (Free-Floating Planets) Lewat Ejeksi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghubungkan hamburan gravitasi dan fragmentasi cakram ke populasi planet pengembara yang lepas dari bintang induknya.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung energi dan $\Delta v$ lepas heliosentrik serta perubahan orbit planet yang tersisa pasca-ejeksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Syarat energi lepas $E_{\mathrm{orb}} = -GM_* M_p/(2a) \ge 0$; perbandingan jalur hamburan planet–planet, fragmentasi cakram gravitasi (Xu dkk. 2024), dan gangguan bintang di gugus padat; relevansi terhadap survei mikrolensing (Sumi dkk. 2011; Mróz dkk. 2017).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$v_{\mathrm{esc},*} = \sqrt{2}\,v_K$ kecepatan lepas bintang; $E_{\mathrm{ej}} = \frac{1}{2}M_p v_K^2$ energi lepas minimum.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\Delta v = (\sqrt{2}-1)v_K$ di orbit awal $a$; 2) Gunakan kekekalan energi dua planet $E_1+E_2 = E_{\mathrm{rem}}$ untuk mencari $a_{\mathrm{rem}}$ planet yang bertahan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Jupiter di $5{,}2\,\mathrm{AU}$ ($v_K = 13{,}06\,\mathrm{km\,s^{-1}}$): butuh $\Delta v \approx 5{,}41\,\mathrm{km\,s^{-1}}$. Bila dua planet $1\,M_J$ di $5\,\mathrm{AU}$ saling berinteraksi hingga satu terlempar, yang tersisa menyusut ke $a_{\mathrm{rem}} \approx 2{,}5\,\mathrm{AU}$. Latihan: hitung $a_{\mathrm{rem}}$ jika keduanya mulai dari $4$ dan $6\,\mathrm{AU}$. Rujukan planet bebas hasil ejeksi: Sumi dkk. (2011), Nature 473:349; Mróz dkk. (2017), Nature 548:183.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Teknik deteksi mikrolensing planet bebas (misi Roman) berada di Buku 20.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 13 dan mengaitkan hasil hamburan (Bab 13.D) serta fragmentasi (Bab 8.C) menuju arsitektur populasi Bab 14.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh <em>free-floating planets</em> lahir langsung seperti bintang bermassa sangat rendah; sebagian besar berpotensi berasal dari ejeksi sistem planet.</p>
-
-  </details>
-
+<summary><h2>Bab 13: Arsitektur Tata Surya: Model Grand Tack dan Model Nice</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan fisika migrasi dan hamburan pada rumah kita sendiri untuk menjelaskan anomali massa Mars, sabuk asteroid campuran, dan arsitektur planet luar.</p>
+<details>
+<summary><h3>A. Masalah Massa Mars Kecil dan Disk Padatan Terpotong</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa model akresi klasik selalu memprediksi Mars berukuran 0,5–1,0 M_Earth — lima hingga sepuluh kali terlalu besar.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyebutkan bukti bahwa planet kebumian Tata Surya terbentuk dari pita padatan sempit yang terpotong di sekitar 1 AU.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dalam nebula MMSN mulus, pertumbuhan planet kebumian di 1,5 AU menghasilkan planet bermassa ~0,5–1,0 M_Earth</li>
+<li>Massa aktual Mars hanyalah 0,107 M_Earth — sembilan kali lebih ringan dari Bumi</li>
+<li>Hansen (2009) menunjukkan bahwa seluruh massa, jarak, dan waktu pembentukan Merkurius–Mars cocok sangat baik bila piringan embrio awal terpotong tajam di r ≈ 1 AU</li>
+<li>Pemotongan tepi luar ini menuntut adanya gangguan masif eksternal selama fase akhir cakram gas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio massa Mars terhadap Bumi: M_Mars / M_Earth = 0,642 / 5,972 = 0,107.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan massa planet kebumian aktual (0,055; 0,815; 1,000; 0,107 M_Earth) terhadap profil pertumbuhan MMSN monoton.</li>
+<li>Uji konsekuensi pemotongan kerapatan permukaan padatan Sigma_s = 0 untuk r &gt; 1,0 AU.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Total massa empat planet kebumian Tata Surya adalah 0,055 + 0,815 + 1,000 + 0,107 = 1,977 M_Earth. Dalam simulasi Hansen (2009), menempatkan seluruh massa 2 M_Earth itu dalam annulus sempit 0,7–1,0 AU secara konsisten melahirkan dua planet besar (~0,8–1,0 M_Earth) di tengah dan dua planet kecil (~0,1 M_Earth) yang terlempar ke tepi (Merkurius dan Mars).</p>
+<ul><li>Latihan meniru: Berapa persentase massa planet kebumian Tata Surya yang terkandung di Bumi dan Venus saja?</li><li>Latihan mengubah: Mengapa zona di luar 1 AU yang kosong dari embrio masif juga membantu menjelaskan rendahnya massa total sabuk asteroid utama (&lt; 5 x 10^-4 M_Earth)?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memaparkan masalah massa Mars; skenario alternatif pengosongan kerikil disinggung pada Subbab B.</p>
+<h4>Keterkaitan</h4>
+<p>Memanfaatkan mekanisme pembalikan torsi celah ganda dari Bab 8D.</p>
+<p><strong>Sumber:</strong> Hansen (2009), Astrophys. J. 703, 1131–1140; Raymond et al. (2009), Icarus 203, 644–662.</p>
+</details>
+<details>
+<summary><h3>B. Model Grand Tack: Pergerakan Masuk dan Keluar Jupiter–Saturnus</h3></summary>
+<p><strong>Brief:</strong> Menguraikan bagaimana perjalanan Jupiter ke 1,5 AU lalu berbalik arah memotong piringan planet kebumian dan mengaduk sabuk asteroid.</p>
+<h4>Tujuan</h4>
+<p>Mampu merunut urutan empat tahap Grand Tack dan menjelaskan perbedaan asteroid tipe-S (kering) vs tipe-C (kaya air).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Jupiter terbentuk di ~3,5 AU lalu bermigrasi masuk Tipe II hingga mencapai titik balik (tack) di ~1,5 AU</li>
+<li>Saturnus tumbuh menyusul, bermigrasi cepat, terkunci di resonansi 3:2 bersama Jupiter, dan memicu pembalikan torsi bersama (Masset–Snellgrove)</li>
+<li>Keduanya bergerak keluar secara serempak hingga berhenti dekat konfigurasi kompak ~5,4 AU dan ~7 AU saat gas cakram habis</li>
+<li>Sapuan ganda ini memangkas material di 1–1,5 AU (melahirkan Mars kecil) serta menyisipkan asteroid tipe-S kering (dalam) dan tipe-C basah (luar) ke sabuk utama</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Titik balik Jupiter: a_tack ≈ 1,5 AU; jarak Saturnus saat resonansi 3:2: a_S = 1,5 x (3/2)^(2/3) = 1,965 AU.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Telusuri pergeseran radius Jupiter dari 3,5 AU -&gt; 1,5 AU -&gt; 5,4 AU.</li>
+<li>Evaluasi konsekuensi pengisian ulang sabuk asteroid oleh material dari dalam 3 AU dan luar 5 AU.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Ketika Jupiter menyapu masuk ke 1,5 AU, ia menyeret dan menghamburkan planetesimal berbatu kering dari 1–3 AU. Saat berbalik keluar melewati 3–7 AU, ia menghamburkan planetesimal karbonase kaya es air kembali ke dalam menuju sabuk asteroid modern (2,1–3,3 AU), menjelaskan gradien S-type di tepi dalam dan C-type di tepi luar.</p>
+<ul><li>Latihan meniru: Jika titik balik Jupiter ternyata berhenti di 2,5 AU bukan 1,5 AU, bagaimana perkiraan massa Mars yang terbentuk?</li><li>Latihan mengubah: Kritik apa yang diajukan terhadap Grand Tack terkait sensitivitas rasio massa dan viskositas cakram?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak merinci simulasi pengiriman air H/D ke samudra Bumi; fokus pada dinamika orbital dan komposisi sabuk asteroid.</p>
+<h4>Keterkaitan</h4>
+<p>Menerapkan langsung teori celah ganda Bab 8D ke sejarah awal Tata Surya.</p>
+<p><strong>Sumber:</strong> Walsh et al. (2011), Nature 475, 206–209; Raymond &amp; Morbidelli (2014), IAU Symp. 310, 194–203.</p>
+</details>
+<details>
+<summary><h3>C. Model Nice: Instabilitas Raksasa Luar dan Resonansi 2:1</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana empat raksasa gas dan es berawal dalam konfigurasi kompak lalu mengalami instabilitas global.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan hubungan antara migrasi berbasis planetesimal, penyeberangan resonansi 2:1 Jupiter–Saturnus, dan hamburan Sabuk Kuiper.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Setelah gas cakram hilang, planet-planet luar (Jupiter hingga Neptunus) berada dalam konfigurasi jauh lebih rapat (5,5–17 AU) yang dikelilingi sabuk planetesimal es masif (~20–35 M_Earth)</li>
+<li>Hamburan planetesimal es mendorong migrasi divergen: Jupiter sedikit masuk sementara Saturnus, Uranus, dan Neptunus bermigrasi keluar</li>
+<li>Saat Jupiter dan Saturnus melintasi resonansi 2:1 (P_S / P_J = 2,0), eksentrisitas keduanya melonjak tiba-tiba dan mengguncang seluruh planet luar</li>
+<li>Neptunus terlempar ke luar menyapu bersih sabuk planetesimal menjadi Sabuk Kuiper modern dan mengukir struktur resonansi Pluto (3:2)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kondisi resonansi 2:1: a_S / a_J = 2^(2/3) = 1,587; kondisi modern: a_S / a_J = 9,537 / 5,204 = 1,833 (sudah lewat resonansi!).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan rasio jarak modern Jupiter–Saturnus terhadap rasio 2:1.</li>
+<li>Hitung rasio periode modern Saturnus–Jupiter: P_S / P_J = 29,457 / 11,862 = 2,483.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dalam simulasi Tsiganis et al. (2005), Jupiter bergerak dari ~5,45 AU menjadi 5,20 AU (-0,25 AU), sedangkan Saturnus terdorong dari ~8,18 AU menjadi 9,54 AU (+1,36 AU). Perubahan momentum sudut besar Jupiter (-Delta a kecil) mengimbangi pergeseran besar planet lebih ringan di luar.</p>
+<ul><li>Latihan meniru: Hitung rasio periode P_S / P_J pada kondisi awal kompak a_J = 5,45 AU, a_S = 8,18 AU (bandingkan terhadap 3:2!).</li><li>Latihan mengubah: Mengapa versi modern 'Jumping-Jupiter' dari Model Nice diperlukan untuk mencegah kerusakan orbit planet kebumian di Tata Surya dalam?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada dinamika instabilitas planet luar; mekanisme geologi kawah Bulan dibahas singkat di Subbab D.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi kelanjutan alami setelah fase gas Grand Tack selesai.</p>
+<p><strong>Sumber:</strong> Tsiganis et al. (2005), Nature 435, 459–461; Gomes et al. (2005), Nature 435, 466–469.</p>
+</details>
+<details>
+<summary><h3>D. Late Heavy Bombardment (LHB) dan Revisi Kronologi Modern</h3></summary>
+<p><strong>Brief:</strong> Menilai hubungan antara instabilitas Model Nice dengan catatan umur kawah tumbukan Bulan serta perdebatan waktu terjadinya.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan hipotesis lonjakan tajam LHB (~3,9 Gyr lalu) dari skenario instabilitas dini dengan ekor tumbukan meluruh.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Penanggalan sampel Apollo memunculkan pengelompokan umur kawah besar di sekitar 3,8–4,0 Gyr lalu yang dulu disebut Late Heavy Bombardment (LHB)</li>
+<li>Model Nice klasik menunda instabilitas ~600–700 Myr agar bertepatan dengan puncak LHB tersebut</li>
+<li>Kajian modern menunjukkan efek bias pengambilan sampel cekungan Imbrium di Bulan mungkin mengaburkan kawah yang lebih tua</li>
+<li>Simulasi terbaru mendukung instabilitas planet luar terjadi jauh lebih awal (&lt; 100 Myr setelah Tata Surya lahir) diikuti peluruhan fluks tumbukan bertahap</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>t_inst adalah waktu terjadinya instabilitas planet luar sejak pembentukan CAI (4,568 Gyr lalu).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan kronologi klasik (t_inst ≈ 650 Myr) terhadap kronologi dini (t_inst &lt; 100 Myr).</li>
+<li>Identifikasi bukti independen seperti keutuhan sistem biner lebar di Sabuk Kuiper (Patroclus–Menoetius).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Keberadaan pasangan asteroid Trojan Jupiter biner longgar seperti Patroclus dan Menoetius membatasi waktu penangkapan mereka: semakin lama menunggu di dalam sabuk padat pra-instabilitas, semakin besar peluang pasangan biner ini hancur oleh tabrakan. Hasil simulasi Nesvorný et al. (2018) menyukai t_inst &lt; 100 Myr agar biner itu selamat!</p>
+<ul><li>Latihan meniru: Jika Tata Surya lahir 4,568 Gyr lalu, pada usia absolut berapakah (Gyr lalu) instabilitas dini terjadi jika t_inst = 60 Myr?</li><li>Latihan mengubah: Mengapa sampel dari kawah sisi jauh Bulan (misalnya misi Chang'e-6 di Cekungan Kutub Selatan–Aitken) penting untuk menguji LHB?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Menyajikan perdebatan kronologi dinamis, bukan teknik penanggalan radiometrik geokimia 40Ar/39Ar.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan stabilitas Tata Surya dengan peran sambaran raksasa di Bab 17.</p>
+<p><strong>Sumber:</strong> Morbidelli et al. (2018), Icarus 305, 262–276; Nesvorný et al. (2018), Nature Astronomy 2, 878–882.</p>
+</details>
+<details>
+<summary><h3>E. Hipotesis Planet Kelima yang Terlempar dan Batas Tata Surya Luar</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan model Nice modern yang menyertakan satu raksasa es ekstra (Planet Kelima) untuk melindungi orbit Jupiter dan planet dalam.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan bagaimana ejeksi satu raksasa es ekstra oleh Jupiter menghasilkan lonjakan 'Jumping-Jupiter' yang menyelamatkan Tata Surya dalam.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dalam model empat planet asli, perlintasan resonansi 2:1 lambat merusak orbit Mars dan Merkurius karena menyapu resonansi sekuler nu_5 dan nu_6</li>
+<li>Nesvorný (2011) mengusulkan Tata Surya lahir dengan 5 raksasa (Jupiter, Saturnus, dan 3 raksasa es)</li>
+<li>Pertemuan dekat dengan Jupiter melontarkan satu raksasa es keluar ke ruang antarbintang sementara orbit Jupiter melompat cepat masuk</li>
+<li>Lompatan diskrit ini melintasi resonansi berbahaya secara instan sehingga planet kebumian tetap stabil dan eksentrisitas Jupiter sesuai nilai aktual</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio keberhasilan simulasi menghasilkan arsitektur Tata Surya modern meningkat drastis dari &lt; 1% (4 planet) menjadi ~10–15% (5 planet awal).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Evaluasi perubahan energi orbital Jupiter ketika melontarkan massa m_ej = 15 M_Earth ke tak hingga.</li>
+<li>Hitung Delta a_J / a_J ≈ - m_ej / M_Jup (taksiran orde besaran).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Bila Jupiter (317,8 M_Earth) di a_J = 5,4 AU melontarkan raksasa es bermassa m_ej = 15 M_Earth dari orbit 5,4 AU menuju kecepatan lepas v_inf ≈ 0: energi yang hilang sekitar setengah energi ikat planet yang terlempar, sehingga Delta a_J / a_J ≈ -15 / 318 = -0,047, yaitu Delta a_J ≈ -0,25 AU — tepat menyamai lompatan 5,45 AU -&gt; 5,20 AU!</p>
+<ul><li>Latihan meniru: Hitung perkiraan Delta a_J jika massa raksasa es yang terlempar adalah 10 M_Earth dari jarak awal 5,5 AU.</li><li>Latihan mengubah: Mengapa planet yang terlempar keluar dari jutaan sistem seperti ini berkontribusi pada populasi free-floating planets (rogue planets) di Bima Sakti?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji hipotesis ejeksi planet kelima; tidak membahas spekulasi Planet Sembilan modern secara panjang.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi pembanding langsung sebelum mengevaluasi apakah Tata Surya unik atau umum di Bab 14.</p>
+<p><strong>Sumber:</strong> Nesvorný (2011), Astrophys. J. Lett. 742, L22; Batygin et al. (2012), Astrophys. J. 744, L3.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Arsitektur Sistem Multi-Planet: Perbandingan dengan Tata Surya</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membandingkan statistik populasi sistem multi-planet Kepler (Fulton dkk. 2017; Weiss dkk. 2018; Zhu & Dong 2021) terhadap struktur Tata Surya yang terbagi jelas antara planet batuan dalam dan raksasa gas luar.</p>
-
-  <details>
-  <summary><h3>A. Fenomena Peas in a Pod pada Sistem Multi-Planet Kepler</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengulas korelasi ukuran dan keteraturan jarak orbit antar-planet bersebelahan di dalam satu sistem kompak Kepler.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyatakan dua temuan utama California–Kepler Survey V (Weiss dkk. 2018) serta menguji rasio ukuran planet luar terhadap planet dalam.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Temuan Weiss dkk. (2018, <em>AJ</em> 155:48): planet tetangga cenderung mirip ukuran dan teratur jarak periodenya ($P_{j+1}/P_j < 4$, banyak pada $1{,}2\text{–}2$); planet luar lebih besar pada $65\% \pm 0{,}4\%$ pasangan; tren serupa pada massa (Millholland dkk. 2017).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\sigma_R$ dispersi radius intra-sistem; rasio periode $\mathcal{P} = P_{j+1}/P_j$; korelasi Pearson $R_{j+1}$ vs $R_j$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Susun pasangan berurutan $(j, j+1)$ dengan $P_{j+1}/P_j < 4$; 2) Hitung $R_{j+1}/R_j$ dan sebarannya di sekitar 1; 3) Evaluasi rasio jarak antar-pasangan $\mathcal{P}_{j+1}/\mathcal{P}_j$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Kepler-11: lima planet dalam memiliki periode $10{,}3\text{–}46{,}7\,\mathrm{hari}$ dengan jari-jari $1{,}8\text{–}4{,}2\,R_\oplus$ dan rasio periode kompak ($1{,}26\text{–}1{,}46$), kontras dengan Bumi–Jupiter ($P_J/P_\oplus = 11{,}86$). Latihan: hitung $R_{j+1}/R_j$ dan $P_{j+1}/P_j$ untuk Merkurius–Venus–Bumi–Mars.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Diskusi bias deteksi transit (Zhu 2019 vs Weiss & Petigura 2020) dirangkum terpisah pada Bab 14.E.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Membuka perbandingan arsitektur sistem Bab 14 dan berhubungan erat dengan rantai resonansi Bab 11.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap pola <em>peas in a pod</em> berlaku untuk semua jenis bintang dan planet raksasa; paling kuat muncul pada <em>compact multis</em> sub-Neptunus dan super-Bumi.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Lembah Radius (Radius Valley) dan Evolusi Kehilangan Atmosfer</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan distribusi bimodal ukuran planet di bawah $4\,R_\oplus$ yang menyingkap transisi antara super-Bumi berbatu dan sub-Neptunus beramplop gas.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan lokasi lembah radius Fulton dkk. (2017) di sekitar $1{,}5\text{–}2{,}0\,R_\oplus$ dan membandingkan fotoevaporasi vs <em>core-powered mass loss</em>.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Celah bimodal pada $R_p \approx 1{,}8\,R_\oplus$ (Fulton dkk. 2017); fotoevaporasi sinar-X/EUV bintang pada 100 Myr pertama (Owen & Wu 2017); <em>core-powered mass loss</em> dari pendinginan inti (Ginzburg dkk. 2018); pergeseran lembah terhadap periode dan massa bintang (Ho dkk. 2024).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$R_{\mathrm{valley}} \approx 1{,}8\,R_\oplus$ untuk bintang FGK; $f_{\mathrm{env}} = M_{\mathrm{env}}/M_p$ fraksi massa amplop H/He.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bandingkan energi penyinaran XUV terintegrasi terhadap energi ikat amplop H/He; 2) Periksa kemiringan lembah pada bidang $(P, R_p)$; 3) Uji densitas rata-rata planet untuk memisahkan inti kering vs kaya air.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: inti batuan $4\,M_\oplus$ ($R_c \approx 1{,}5\,R_\oplus$) dengan amplop H/He hanya $1\text{–}2\%$ massa membengkak ke $\approx 2{,}3\,R_\oplus$. Kehilangan amplop tipis ini menggesernya menyeberangi lembah ke puncak super-Bumi. Latihan: kaitkan fotoevaporasi dengan temuan bahwa planet luar pada <em>peas in a pod</em> cenderung lebih besar.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Spektroskopi transmisi garis He I atau Ly-$\alpha$ untuk atmosfer yang menguap dibahas di Buku 21.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan evolusi radius pasca-cakram yang membentuk ulang populasi <em>compact multis</em> Bab 14.A.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira lembah radius berarti tidak ada planet bermassa antara super-Bumi dan sub-Neptunus; lompatan terjadi karena jari-jari sangat peka terhadap sedikit gas H/He.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Jarak Orbit dalam Satuan Radius Hill Mutual dan Stabilitas Kompak</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengkuantifikasi kerapatan susunan orbit planet pada sistem Kepler agar tetap bertahan selama miliaran tahun.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung separasi $\Delta = (a_{j+1}-a_j)/R_{H,\mathrm{mut}}$ dan membandingkannya terhadap ambang stabilitas empiris $\Delta \gtrsim 10$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Distribusi jarak Kepler (Pu & Wu 2015; Weiss dkk. 2018): puncak di $\Delta \approx 15\text{–}25$, jarang di bawah $\Delta \approx 10$; hukum eksponensial $\log_{10} t_{\mathrm{inst}} \approx b\Delta + c$; gagasan <em>dynamical packing</em>.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\Delta = (a_{j+1}-a_j)/R_{H,\mathrm{mut}}$; $R_{H,\mathrm{mut}} = \frac{a_j+a_{j+1}}{2}\left(\frac{M_j+M_{j+1}}{3M_*}\right)^{1/3}$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $R_{H,\mathrm{mut}}$ tiap pasangan; 2) Bagi $(a_{j+1}-a_j)$ dengan $R_{H,\mathrm{mut}}$; 3) Bandingkan $\Delta$ terhadap ambang $\sim 10$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Venus–Bumi ($a_V = 0{,}723$, $a_E = 1{,}000\,\mathrm{AU}$): $R_{H,\mathrm{mut}} \approx 0{,}0105\,\mathrm{AU}$, sehingga $\Delta \approx 26{,}4$. Bandingkan dengan TRAPPIST-1 e–f ($\Delta \approx 10$) yang terlindung kunci resonansi. Latihan: hitung $\Delta$ untuk Bumi–Mars ($a_M = 1{,}524\,\mathrm{AU}$, $M_M = 0{,}107\,M_\oplus$).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Waktu instabilitas eksak juga dipengaruhi sebaran eksentrisitas dan kedekatan ke resonansi gerak rata-rata (Bab 17.A).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan kepadatan sistem Kepler (Bab 14.A) dengan kriteria stabilitas Bab 17.A.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap jarak AU yang sama berarti kepadatan dinamik sama; stabilitas ditentukan oleh rasio terhadap $R_{H,\mathrm{mut}}$.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mengapa Tata Surya Berbeda: Ketiadaan Super-Bumi dan Peran Jupiter</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis posisi Tata Surya sebagai sistem yang relatif tidak biasa dibandingkan mayoritas bintang FGK di Galaksi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan ketiadaan super-Bumi di dalam orbit Merkurius dan peran penghalang Jupiter dibandingkan statistik populasi Kepler.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Statistik Petigura dkk. (2018): $\sim 90$ planet per 100 bintang ($1\text{–}4\,R_\oplus$, $P < 1\,\mathrm{yr}$) vs hanya $\sim 7$ raksasa gas ($8\text{–}32\,R_\oplus$); kekosongan di dalam $0{,}387\,\mathrm{AU}$; hipotesis penghalang Jupiter (Izidoro dkk. 2015; Kruijer dkk. 2017) yang menghambat fluks kerikil dan migrasi super-Bumi.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Fraksi kemunculan (<em>occurrence rate</em>) $f_{\mathrm{occ}}$; <em>cold Jupiter</em>: raksasa gas pada $a \gtrsim 1\text{–}5\,\mathrm{AU}$ dengan $e$ rendah.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bandingkan massa dan periode planet terdalam Tata Surya terhadap <em>compact multis</em> tipikal; 2) Evaluasi korelasi keberadaan <em>cold Jupiter</em> dengan kelimpahan super-Bumi dalam (Zhu & Wu 2018; Bryan dkk. 2019).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: konfigurasi Tata Surya tanpa super-Bumi dalam dan dengan dua raksasa gas dingin di $5{,}2$ dan $9{,}5\,\mathrm{AU}$ diperkirakan hanya muncul pada $<10\text{–}15\%$ bintang tipe Matahari. Latihan: jelaskan bagaimana Jupiter awal menghambat pertumbuhan super-Bumi lewat isolasi kerikil.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Implikasi keunikan Tata Surya terhadap habitabilitas Bumi dibahas penuh pada Buku 22.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pengantar langsung ke sejarah <em>Grand Tack</em> dan <em>Nice Model</em> di Bab 16.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap Tata Surya sebagai arsitektur planet standar di alam semesta; sistem <em>compact multis</em> jauh lebih umum di sekitar bintang FGK.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Bias Observasi vs Keragaman Arsitektur Intrinsik</h3></summary>
-
-  <p><strong>Catatan:</strong> Melatih pembaca memisahkan pola populasi sejati dari seleksi instrumen transit dan kecepatan radial.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung probabilitas transit geometris $P_{\mathrm{tr}} \approx R_*/a$ dan mengidentifikasi tiga bias seleksi survei eksoplanet.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Bias probabilitas transit geometris; penurunan kelengkapan Kepler untuk $P > 100\,\mathrm{hari}$; bias inklinasi mutual; koreksi memakai <em>forward modeling</em> populasi sintetis (He dkk. 2019).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$P_{\mathrm{tr}} = (R_<em> + R_p)/a$; </em>gap complexity* $C$ (ukuran ketidakteraturan jarak orbit logaritmik, Gilbert & Fabrycky 2020).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $P_{\mathrm{tr}}$ di $0{,}05\,\mathrm{AU}$ vs $1{,}0\,\mathrm{AU}$ untuk $1\,R_\odot$; 2) Hitung bobot koreksi $1/P_{\mathrm{tr}}$; 3) Periksa ketahanan korelasi <em>peas in a pod</em> pasca-koreksi bias.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk bintang $1\,R_\odot$, $P_{\mathrm{tr}}$ di $0{,}05\,\mathrm{AU}$ adalah $9{,}3\%$ sedangkan di $1\,\mathrm{AU}$ hanya $0{,}465\%$ ($20\times$ lebih kecil). Latihan: hitung $P_{\mathrm{tr}}$ Jupiter di $5{,}2\,\mathrm{AU}$ dan tafsirkan mengapa survei transit jarang melihat analog Jupiter. Rujukan forward modeling bias transit: He dkk. (2019), MNRAS 490:4575; Gilbert & Fabrycky (2020), AJ 159:281.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rincian algoritma <em>completeness</em> dan <em>pipeline</em> Kepler/TESS dibahas di Buku 18 dan Buku 24.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 14 dengan kehati-hatian metodologis sebelum masuk ke fisika pasang surut (Bab 15).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menafsirkan histogram mentah katalog transit sebagai distribusi intrinsik populasi planet tanpa koreksi $1/P_{\mathrm{tr}}$.</p>
-
-  </details>
-
+<summary><h2>Bab 14: Perbandingan Tata Surya dengan Sistem Eksoplanet: Peas in a Pod dan Radius Valley</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menempatkan Tata Surya dalam konteks ribuan sistem eksoplanet modern untuk menilai pola kesamaan, perbedaan mencolok, dan mekanisme pembentukannya.</p>
+<details>
+<summary><h3>A. Fenomena 'Peas in a Pod' pada Sistem Multi-Planet Kepler</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan keteraturan menakjubkan dalam ukuran, massa, dan jarak orbital pada sistem multi-planet kompak yang ditemukan Kepler.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyebutkan tiga korelasi kuantitatif utama pola 'peas in a pod' Weiss et al. (2018).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Planet-planet bertetangga dalam satu sistem Kepler cenderung memiliki jari-jari hampir sama (korelasi R_(i+1) vs R_i kuat)</li>
+<li>Jarak antar orbit pasangan bertetangga dalam satu sistem cenderung seragam (rasio periode P_(i+1)/P_i mirip satu sama lain)</li>
+<li>Planet luar cenderung sedikit lebih besar dibanding planet dalam secara berurutan (ordered in size)</li>
+<li>Pola ini berbeda tajam dengan Tata Surya yang melompat dari 1 R_Earth ke 11 R_Earth (Jupiter) dengan spasi tidak seragam</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio jari-jari bertetangga: R_(i+1) / R_i ≈ 1,0–1,4; jarak dalam satuan jari-jari Hill bersama: Delta_a / R_H,mut ≈ 10–30.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung rasio ukuran dan rasio periode untuk pasangan planet sistem kompak seperti Kepler-11.</li>
+<li>Bandingkan keragaman ukuran tersebut terhadap pasangan Bumi–Mars–Jupiter di Tata Surya.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dalam sistem Kepler-11 (lima planet dalam): periode berturut-turut 10,3; 13,0; 22,7; 32,0; 46,7 hari menghasilkan rasio 1,26; 1,75; 1,41; 1,46 (semuanya kompak &lt; 2) dan jari-jari 1,80; 2,87; 3,12; 4,19; 2,49 R_Earth. Bandingkan dengan Tata Surya: rasio jari-jari Jupiter/Mars = 11,2 / 0,53 = 21,1!</p>
+<ul><li>Latihan meniru: Hitung rasio periode antar planet kebumian Tata Surya (Venus/Merkurius, Bumi/Venus, Mars/Bumi) dan bandingkan dengan Kepler-11.</li><li>Latihan mengubah: Bagaimana uji bias seleksi memastikan pola 'peas in a pod' adalah sinyal astrofisika asli, bukan efek instrumen Kepler?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya membandingkan struktur arsitektur populasi; bukan analisis regresi statistik lanjutan.</p>
+<h4>Keterkaitan</h4>
+<p>Kontras langsung terhadap struktur Tata Surya di Bab 13.</p>
+<p><strong>Sumber:</strong> Weiss et al. (2018), Astron. J. 155, 48; Millholland et al. (2017), Astrophys. J. Lett. 849, L33.</p>
+</details>
+<details>
+<summary><h3>B. Lembah Jari-Jari (Radius Valley / Fulton Gap) pada 1,5–2,0 R_Earth</h3></summary>
+<p><strong>Brief:</strong> Menguraikan penemuan distribusi bimodal jari-jari planet kecil yang memisahkan super-Bumi berbatu dari sub-Neptunus berselubung gas.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan lokasi radius valley dan dua mekanisme utama penyebabnya: fotoevaporasi vs core-powered mass loss.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Survei California-Kepler (Fulton et al. 2017) menemukan defisit tajam planet di kisaran jari-jari 1,5–2,0 R_Earth</li>
+<li>Puncak pertama (~1,3 R_Earth) didominasi inti berbatu tanpa selubung tebal (super-Bumi)</li>
+<li>Puncak kedua (~2,4 R_Earth) mewakili inti berbatu dengan selubung atmosfer H/He sekitar 1–5% massa total (sub-Neptunus)</li>
+<li>Dua proses fisik mengupas selubung gas pada planet yang terlalu dekat dengan bintang: fotoevaporasi sinar-X/EUV (Owen &amp; Wu) dan kehilangan massa berbasis panas inti (Ginzburg et al.)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Lokasi lembah bergeser terhadap periode orbit: R_valley ∝ P^(-0,09) hingga P^(-0,11) (makin dekat bintang, makin besar inti maksimum yang terkelupas).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung posisi R_valley untuk planet pada P = 5 hari versus P = 50 hari memakai R_valley ≈ 1,8 R_Earth (P / 10 hari)^(-0,10).</li>
+<li>Identifikasi perbedaan skala waktu kedua mekanisme: fotoevaporasi ~100 Myr vs core-powered mass loss ~1 Gyr.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Berdasarkan skala empiris R_valley ≈ 1,8 (P / 10 hari)^(-0,10) R_Earth: di periode dekat P = 3 hari, lembah berada di 2,03 R_Earth (hampir seluruh selubung terkelupas). Di P = 50 hari, lembah turun ke 1,53 R_Earth karena radiasi bintang lebih lemah.</p>
+<ul><li>Latihan meniru: Hitung perkiraan R_valley pada P = 20 hari dan tentukan klasifikasi planet berjari-jari 1,2 R_Earth dan 2,6 R_Earth di periode itu.</li><li>Latihan mengubah: Mengapa ketergantungan posisi lembah terhadap massa bintang dan umur sistem digunakan untuk membedakan fotoevaporasi dari core-powered mass loss?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada evolusi kehilangan selubung gas populasi; tidak menurunkan persamaan hidrodinamik aliran angin termal 1D.</p>
+<h4>Keterkaitan</h4>
+<p>Menjelaskan mengapa planet kecil dekat bintang sangat berbeda dari planet kebumian Tata Surya.</p>
+<p><strong>Sumber:</strong> Fulton et al. (2017), Astron. J. 154, 109; Owen &amp; Wu (2017), Astrophys. J. 847, 29; Ginzburg et al. (2018), Mon. Not. R. Astron. Soc. 476, 759–765.</p>
+</details>
+<details>
+<summary><h3>C. Seberapa Unik Tata Surya? Ketiadaan Super-Bumi Dalam</h3></summary>
+<p><strong>Brief:</strong> Mengevaluasi mengapa Tata Surya tidak memiliki planet di dalam orbit Merkurius (a &lt; 0,39 AU) maupun super-Bumi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyebutkan tiga ciri utama yang menjadikan Tata Surya relatif langka dibanding populasi bintang tipe G lainnya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sekitar 30–50% bintang mirip Matahari memiliki super-Bumi atau sub-Neptunus berperiode &lt; 100 hari; Tata Surya sama sekali tidak memilikinya</li>
+<li>Hanya ~10% bintang tipe G memiliki raksasa dingin mirip Jupiter di jarak 3–7 AU dengan eksentrisitas sangat rendah (e &lt; 0,05)</li>
+<li>Kombinasi ketiadaan super-Bumi dalam sekaligus keberadaan Jupiter dingin lingkaran menjadikan arsitektur Tata Surya diperkirakan &lt; 1–5% populasi</li>
+<li>Filter kerikil oleh Jupiter atau kehancuran super-Bumi purba oleh migrasi Grand Tack merupakan hipotesis utama kekosongan zona dalam</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Probabilitas gabungan (kasar): P(no super-Earth &amp; cold circular Jupiter) ~ P(no SE) x P(cold Jup) x f_circ.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Evaluasi angka kemunculan terpisah: ketiadaan super-Bumi (~50%), keberadaan raksasa luar (~10%), dan eksentrisitas rendah (~30%).</li>
+<li>Perkirakan fraksi bintang mirip Tata Surya secara kasar.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Jika ~50% bintang tipe G bebas super-Bumi kompak, ~10% punya raksasa gas di 2–10 AU, dan hanya ~30% dari raksasa tersebut yang bereksentrisitas rendah (e &lt; 0,1): fraksi kasarnya hanya 0,50 x 0,10 x 0,30 = 0,015 = 1,5% (sekitar 1 dari 67 bintang!).</p>
+<ul><li>Latihan meniru: Jika korelasi positif Jupiter dingin dengan super-Bumi menurunkan faktor independen menjadi 0,35, berapa fraksi akhirnya?</li><li>Latihan mengubah: Mengapa bias seleksi pengamatan (sulitnya mendeteksi analog Bumi di 1 AU dan Saturnus di 10 AU) masih menyisakan ketidakpastian besar dalam klaim keunikan Tata Surya?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya membandingkan parameter orbital &amp; massa; tidak membahas implikasi antropik atau kelayakhunian.</p>
+<h4>Keterkaitan</h4>
+<p>Mengaitkan langsung Bab 4D (filter kerikil) dan Bab 13 (Grand Tack) terhadap statistik Kepler.</p>
+<p><strong>Sumber:</strong> Zhu &amp; Wu (2018), Astron. J. 156, 92; Raymond et al. (2020), Planetary Astrobiology, Univ. of Arizona Press, 287–324.</p>
+</details>
+<details>
+<summary><h3>D. Planet Sirkumbiner dan Sistem Bintang Biner</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana keberadaan bintang kedua membentuk ulang arsitektur orbit, zona stabilitas, dan lokasi pembentukan planet.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan orbit tipe-S (satelit/mengelilingi satu bintang) dengan orbit tipe-P (sirkumbiner) serta batas stabilitas kritisnya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Hampir setengah bintang mirip Matahari berada dalam sistem biner atau multipel</li>
+<li>Orbit tipe-S stabil hanya di dalam jarak kritis a_p &lt; a_crit,S (sekitar &lt; 0,25–0,35 a_bin tergantung eksentrisitas biner)</li>
+<li>Orbit tipe-P (sirkumbiner, seperti Kepler-16 b) stabil hanya di luar radius kritis a_p &gt; a_crit,P (biasanya &gt; 2–4 a_bin)</li>
+<li>Tepi rongga bagian dalam yang diukir oleh biner bertindak sebagai perangkap migrasi alami tempat banyak planet sirkumbiner ditemukan menumpuk</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Taksiran kasar Holman &amp; Wiegert (1999) untuk biner lingkaran bermassa sama (mu = 0,5, e_bin = 0): a_crit,S ≈ 0,27 a_bin; a_crit,P ≈ 2,39 a_bin.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung batas stabil dalam (tipe-S) dan luar (tipe-P) untuk biner bermassa sama dengan pemisahan a_bin.</li>
+<li>Verifikasi apakah orbit Kepler-16 b (a_p = 0,705 AU, a_bin = 0,224 AU) memenuhi syarat kestabilan tipe-P.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Sistem Kepler-16 memiliki a_bin = 0,224 AU (e_bin = 0,159, mu = 0,227). Batas stabil kritis luar berada di a_crit,P ≈ 0,646 AU. Planet Kepler-16 b mengorbit di a_p = 0,705 AU — hanya ~9% di luar jurang ketidakstabilan dinamis!</p>
+<ul><li>Latihan meniru: Untuk biner bermassa sama lingkaran dengan a_bin = 1,0 AU, hitung jarak maksimum orbit tipe-S dan jarak minimum orbit tipe-P.</li><li>Latihan mengubah: Mengapa pembentukan planetesimal tepat di tepi rongga sirkumbiner sulit karena kecepatan tumbukan yang diaduk tinggi oleh gravitasi biner?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji batas stabilitas orbital dasar; presesi bidang orbit planet sirkumbiner tidak dirinci.</p>
+<h4>Keterkaitan</h4>
+<p>Memperluas keragaman arsitektur sistem di luar bintang tunggal.</p>
+<p><strong>Sumber:</strong> Holman &amp; Wiegert (1999), Astron. J. 117, 621–628; Doyle et al. (2011), Science 333, 1602–1606.</p>
+</details>
+<details>
+<summary><h3>E. Dikotomi Bintang Katai M versus Bintang Tipe FGK</h3></summary>
+<p><strong>Brief:</strong> Membandingkan bagaimana massa bintang induk mengatur massa cakram, populasi raksasa gas, dan jumlah planet kebumian.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan mengapa bintang katai merah (M_* &lt; 0,5 M_Sun) kaya akan planet kebumian kompak tetapi sangat miskin raksasa gas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Massa cakram protoplanet cenderung berbanding lurus atau sedikit lebih curam terhadap massa bintang induk (M_disk ~ M_*^(1–1,5))</li>
+<li>Di sekitar katai M, total padatan biasanya cukup untuk mencetak 3–7 planet seukuran Bumi (seperti TRAPPIST-1), tetapi jarang menembus massa inti kritis Jupiter</li>
+<li>Akibatnya, laju kemunculan raksasa gas pada katai M (&lt; 1%) jauh lebih rendah dibanding bintang FGK (~10%)</li>
+<li>Sebaliknya, kelimpahan planet kebumian kecil di sekitar katai M mencapai 2–3 planet per bintang</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Hukum skala kasar massa cakram: M_disk ≈ 0,01–0,03 M_*; rasio massa padat M_solid ≈ 0,01 M_disk.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung total massa padatan yang tersedia untuk katai M bermassa 0,1 M_Sun versus bintang G 1,0 M_Sun.</li>
+<li>Bandingkan total padatan tersebut terhadap massa inti kritis raksasa gas (~10 M_Earth).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dengan M_disk = 0,02 M_* dan rasio padat:gas = 0,01: bintang tipe G (1,0 M_Sun = 333.000 M_Earth) memiliki ~66,6 M_Earth padatan (mudah mencetak inti Jupiter + Saturnus). Katai M (0,1 M_Sun = 33.300 M_Earth) hanya memiliki ~6,7 M_Earth padatan — pas untuk beberapa planet berbatu seperti TRAPPIST-1!</p>
+<ul><li>Latihan meniru: Hitung total massa padatan yang tersedia untuk bintang bermassa 0,4 M_Sun dengan asumsi yang sama.</li><li>Latihan mengubah: Mengapa planet di zona laik huni katai M hampir selalu terkunci pasang surut (Bab 15)?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Menutup blok perbandingan arsitektur sistem sebelum masuk ke evolusi rotasi dan pasang surut bintang di Bab 15.</p>
+<h4>Keterkaitan</h4>
+<p>Mendasari urgensi studi penguncian pasang surut katai M di Bab 15.</p>
+<p><strong>Sumber:</strong> Mulders et al. (2015), Astrophys. J. 814, 130; Dressing &amp; Charbonneau (2015), Astrophys. J. 807, 45.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Fisika Pasang Surut Bintang–Planet dan Penguncian Pasang Surut (Tidal Locking)</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menurunkan mekanisme disipasi energi mekanik melalui tonjolan pasang surut pada planet dekat bintang yang mengatur sinkronisasi rotasi, sirkularisasi orbit, pemanasan internal, hingga peluruhan orbit (Goldreich & Soter 1966; Hut 1981).</p>
-
-  <details>
-  <summary><h3>A. Potensial Pasang Surut dan Bilangan Love k₂</h3></summary>
-
-  <p><strong>Catatan:</strong> Memformalkan perbedaan tarikan gravitasi bintang di sisi dekat dan jauh planet serta respons deformasi elastis–fluida interior.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan percepatan pasang surut diferensial ($\propto r^{-3}$) dan menjelaskan arti fisik bilangan Love $k_2$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Ekspansi multipol kuadrupol $U_{\mathrm{tide}} \propto (GM_*/r)(R_p/r)^2 P_2(\cos\theta)$; pembentukan dua tonjolan pasang surut; bilangan Love derajat-2 ($k_2 = 1{,}5$ bola homogen, $\approx 0{,}3$ untuk Bumi dan $\approx 0{,}38$ untuk Jupiter).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$k_2$ bilangan Love potensial kuadrupol; $P_2(\cos\theta) = \frac{1}{2}(3\cos^2\theta - 1)$; $\Delta g_{\mathrm{tide}} \approx 2GM_* R_p / r^3$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung selisih gravitasi bintang pada $(r-R_p)$ dan $r$; 2) Lakukan ekspansi Taylor orde pertama; 3) Hitung tinggi tonjolan setimbang $h_{\mathrm{eq}} \approx (1+k_2)\frac{M_*}{M_p}\left(\frac{R_p}{r}\right)^3 R_p$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh planet ukuran Bumi di $r = 0{,}02\,\mathrm{AU}$ sekitar katai M ($0{,}1\,M_\odot$): rasio $\frac{M_*}{M_p}(R_p/r)^3 \approx 3{,}2\times 10^{-4}$ ($4000\times$ pasang surut Bulan di Bumi!). Latihan: bandingkan amplitudo gaya pasang surut bintang pada Merkurius vs TRAPPIST-1 b. Rujukan potensial pasang surut dan bilangan Love: Murray & Dermott (1999), Solar System Dynamics.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pengukuran $k_2$ lewat kurva fase elipsoidal dan presesi apsidal dibahas singkat saja.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar fisik parameter disipasi $k_2/Q$ (Bab 15.B) serta skala waktu Bab 15.C–15.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira gaya pasang surut meluruh sebagai $r^{-2}$; karena diferensial, ia meluruh sebagai $r^{-3}$ dan torsinya sebagai $r^{-6}$.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Faktor Kualitas Pasang Surut Q dan Model Lag Fase/Waktu</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana gesekan internal membuat tonjolan pasang surut tertinggal atau mendahului garis hubung bintang–planet sehingga memicu torsi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mendefinisikan faktor kualitas $Q$, lag fase $\delta$, dan parameter $Q' = \frac{3Q}{2k_2}$ beserta rentang nilainya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Definisi disipasi $Q^{-1} = \frac{1}{2\pi E_0}\oint (-dE/dt)dt$; model <em>constant phase lag</em> (CPL) vs <em>constant time lag</em> (CTL); nilai tipikal: batuan $Q \approx 10\text{–}100$, raksasa gas $Q \approx 10^4\text{–}10^6$, bintang konvektif $Q_*' \approx 10^5\text{–}10^7$.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$Q$ faktor kualitas pasang surut (kecil = disipasi kuat); $Q' = \frac{3Q}{2k_2}$; $\tau_L$ waktu tunda (<em>time lag</em>).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pilih kelas planet untuk menentukan rentang $k_2$ dan $Q$; 2) Hitung $Q' = \frac{3Q}{2k_2}$; 3) Laporkan skala waktu sebagai rentang ketidakpastian 1–2 orde besar.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Jupiter ($k_2 \approx 0{,}38, Q \approx 10^5$): $Q' \approx 3{,}9\times 10^5$. Untuk TRAPPIST-1 b–e: $k_2/Q \sim 10^{-3}\text{–}10^{-2}$ ($Q' \approx 150\text{–}1500$, arXiv:2207.05336). Latihan: bandingkan $Q'$ planet batuan kering ($k_2=0{,}3, Q=100$) vs raksasa gas ($k_2=0{,}5, Q=10^6$). Rujukan faktor kualitas Q: Goldreich & Soter (1966), Icarus 5:375; arXiv:2207.05336.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Mikrofisika disipasi gelombang inersia dan <em>dynamical tides</em> berada di luar cakupan bab ini.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menentukan rentang ketidakpastian bagi seluruh Bab 15.C–15.E dan Bab 11.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memperlakukan $Q$ sebagai konstanta tetap sepanjang evolusi planet tanpa memperhitungkan perubahan suhu mantel atau samudra.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Skala Waktu Sinkronisasi Rotasi (Tidal Locking)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan skala waktu pengereman rotasi planet oleh pasang surut bintang hingga tercapai keadaan sinkron 1:1 atau resonansi spin–orbit 3:2.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung waktu sinkronisasi rotasi $\tau_{\mathrm{syn}}$ dan menjelaskan penguncian pasang surut planet di zona layak huni katai M.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Rumus Goldreich & Soter (1966): $\tau_{\mathrm{syn}} \approx \frac{4}{9}\frac{Q' C \omega_{p,0}}{G M_*^2 R_p^5} a^6$ dengan $C = \mathcal{C} M_p R_p^2$; ketergantungan tajam $a^6$; resonansi spin–orbit 3:2 Merkurius pada orbit eksentrik (Hut 1981).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\omega_{p,0}$ kecepatan sudut rotasi awal ($\mathrm{rad\,s^{-1}}$); $\mathcal{C} \approx 0{,}33\text{–}0{,}4$ faktor momen inersia ternormalisasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\omega_{p,0} = 2\pi/P_{\mathrm{rot},0}$; 2) Hitung $C = \mathcal{C} M_p R_p^2$; 3) Evaluasi $\tau_{\mathrm{syn}}$ dalam satuan SI; 4) Bandingkan terhadap usia bintang $t_{\mathrm{age}}$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh planet Bumi-ukuran di $a = 0{,}05\,\mathrm{AU}$ sekitar katai M ($0{,}1\,M_\odot, Q'=500, P_{\mathrm{rot},0}=24\,\mathrm{jam}$): $\tau_{\mathrm{syn}}$ hanya ribuan–ratusan ribu tahun, jauh di bawah usia bintang. Latihan: hitung pengali $\tau_{\mathrm{syn}}$ bila jarak orbit digandakan ($2^6 = 64\times$).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Sirkulasi atmosfer dan iklim planet <em>tidally locked</em> dibahas terpisah di Buku 22.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan potensial Bab 15.A–15.B dengan sirkularisasi orbit (Bab 15.D).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap penguncian pasang surut selalu berupa rotasi 1:1 tepat; pada orbit eksentrik seperti Merkurius, keseimbangan terjadi pada 3:2.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sirkularisasi Orbit dan Pemanasan Pasang Surut Internal</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan pembulatan orbit oleh pasang surut sekaligus konversi energi orbit menjadi panas internal planet.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung waktu sirkularisasi $\tau_e$ ($\propto a^{13/2}$) dan daya pemanasan pasang surut $\dot{E}_{\mathrm{tide}}$.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Rumus $\tau_e = \frac{4}{63}\frac{Q_p' M_p}{M_<em>}\left(\frac{a}{R_p}\right)^5\frac{1}{n}$; mengapa $\tau_e \gg \tau_{\mathrm{syn}}$; rumus pemanasan Peale dkk. (1979): $\dot{E}_{\mathrm{tide}} = \frac{21}{2}\frac{k_2}{Q}\frac{GM_</em>^2 R_p^5 n}{a^6}e^2$; analogi Io dan <em>super-Io</em>.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\tau_e$ waktu sirkularisasi (s); $\dot{E}_{\mathrm{tide}}$ daya panas internal (W); $F_{\mathrm{tide}} = \dot{E}_{\mathrm{tide}}/(4\pi R_p^2)$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $n = \sqrt{GM_*/a^3}$; 2) Hitung $\tau_e$ dan bandingkan terhadap usia bintang; 3) Hitung $\dot{E}_{\mathrm{tide}}$ jika $e > 0$ dipertahankan oleh resonansi tetangga; 4) Bandingkan $F_{\mathrm{tide}}$ terhadap geotermal Bumi ($\approx 0{,}09\,\mathrm{W\,m^{-2}}$).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh <em>hot Jupiter</em> ($1\,M_J, 1{,}2\,R_J, Q_p'=10^5$) di $a=0{,}05\,\mathrm{AU}$: $\tau_e \sim 10^8\,\mathrm{yr}$, menjelaskan mengapa mayoritas <em>hot Jupiter</em> tua memiliki $e \approx 0$. Latihan: hitung rasio $\tau_e$ di $0{,}05\,\mathrm{AU}$ vs $0{,}2\,\mathrm{AU}$ dengan hukum $a^{13/2}$. Rujukan sirkularisasi dan pemanasan pasang surut: Peale dkk. (1979), Science 203:892; Goldreich & Soter (1966).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Model reologi viskoelastik Maxwell untuk variasi $k_2/Q$ terhadap pencairan mantel tidak diturunkan rinci.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi sirkularisasi <em>hot Jupiter</em> (Bab 12.C) dan pemanasan rantai resonansi (Bab 11.E).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan waktu sirkularisasi orbit dengan waktu penguncian rotasi; rotasi terkunci jauh lebih cepat daripada pembulatan orbit.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Peluruhan Orbit dan Penelanan Planet oleh Bintang Induk</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis efek pasang surut yang dibangkitkan planet di tubuh bintang induk sehingga menyedot momentum sudut orbit menuju penelanan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung skala waktu peluruhan orbit $P/|\dot{P}|$ akibat disipasi bintang $Q_*'$ dan menafsirkan kasus WASP-12 b.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Syarat peluruhan ke dalam: $P_{\mathrm{orb}} < P_{\mathrm{rot},<em>}$; rumus $\tau_a \propto \frac{Q_</em>' M_<em>}{M_p}(a/R_</em>)^5 n^{-1}$; bukti observasi WASP-12 b ($P \approx 1{,}091\,\mathrm{hari}$, $\dot{P} \approx -29\,\mathrm{ms\,yr^{-1}}$, Yee dkk. 2020).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$Q_*'$ faktor kualitas pasang surut bintang ($10^5\text{–}10^7$); $dP/dt$ laju penyusutan periode.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Verifikasi $P_{\mathrm{orb}} < P_{\mathrm{rot},<em>}$; 2) Hitung waktu peluruhan tersisa $\tau_{\mathrm{decay}} = \frac{2}{13}\tau_a$; 3) Bandingkan dengan pengukuran </em>transit timing* jangka panjang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh WASP-12 b ($P = 1{,}091\,\mathrm{hari}$, $\dot{P} = -29\,\mathrm{ms\,yr^{-1}}$): $P/|\dot{P}| \approx 3{,}25\,\mathrm{Myr}$. Latihan: hitung batas bawah $Q_*'$ yang konsisten dengan laju peluruhan tersebut.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Penelanan akibat ekspansi bintang menuju fase raksasa merah hanya dicatat sebagai batas akhir umur sistem.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15 dan terhubung ke analisis usia–frekuensi <em>hot Jupiter</em> Bab 12.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira pasang surut di dalam planet cukup menjatuhkan planet ke bintang; setelah sirkularisasi dan penguncian rotasi, disipasi di bintang ($Q_*'$) yang mengendalikan peluruhan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menurunkan gaya diferensial pasang surut, faktor disipasi internal Q dan bilangan Love k2, serta skala waktu penguncian rotasi planet terhadap bintang induknya.</p>
+<details>
+<summary><h3>A. Gaya Pasang Surut Diferensial dan Pembentukan Tonjolan (Tidal Bulge)</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa gaya gravitasi yang tidak seragam di seluruh diameter planet meregangkan bentuk planet dan menghasilkan torsi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung perbedaan percepatan gravitasi pasang surut antara sisi siang dan sisi malam planet.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sisi planet yang menghadap bintang ditarik lebih kuat daripada pusat massa planet, sedangkan sisi berlawanan ditarik lebih lemah</li>
+<li>Selisih percepatan diferensial (gaya pasang surut) jatuh dengan sangat cepat sebagai pangkat tiga jarak: 1 / a^3</li>
+<li>Material padat dan laut di dalam planet merespons dengan membentuk dua tonjolan pasang surut simetris</li>
+<li>Gesekan internal menyebabkan tonjolan tertinggal atau mendahului garis hubung bintang–planet sebesar sudut lag delta</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Percepatan pasang surut di permukaan planet: a_tide ≈ 2 G M_* R_p / a^3 (dalam m s^-2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung a_tide untuk planet berjari-jari R_p pada jarak a dari bintang M_*.</li>
+<li>Bandingkan nilai a_tide terhadap gravitasi permukaan planet g_p = G M_p / R_p^2.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Planet Proxima Centauri b (M_* = 0,122 M_Sun = 2,43 x 10^29 kg, a = 0,0485 AU = 7,26 x 10^9 m, R_p ≈ 1,1 R_Earth = 7,0 x 10^6 m): a_tide = 2 x 6,674 x 10^-11 x 2,43 x 10^29 x 7,0 x 10^6 / (7,26 x 10^9)^3 = 5,93 x 10^-4 m s^-2. Bandingkan dengan pasang surut Matahari di Bumi (~5 x 10^-7 m s^-2) — 1.200 kali lebih kuat!</p>
+<ul><li>Latihan meniru: Hitung a_tide Matahari pada Bumi (a = 1,496 x 10^11 m, R_Earth = 6,371 x 10^6 m).</li><li>Latihan mengubah: Mengapa torsi pasang surut total jatuh sebagai a^(-6), bukan a^(-3)?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memodelkan deformasi kuadrupol (l = 2); komponen harmonik derajat lebih tinggi diabaikan.</p>
+<h4>Keterkaitan</h4>
+<p>Mempersiapkan parameterisasi disipasi sudut lag pada Subbab B dan skala waktu di Subbab C.</p>
+<p><strong>Sumber:</strong> Murray &amp; Dermott (1999), Solar System Dynamics, Bab 4; Goldreich &amp; Soter (1966), Icarus 5, 375–389.</p>
+</details>
+<details>
+<summary><h3>B. Bilangan Love k2 dan Faktor Kualitas Pasang Surut Q</h3></summary>
+<p><strong>Brief:</strong> Mendefinisikan parameter fisis yang merangkum elastisitas internal dan efisiensi pembuangan energi gesekan di dalam planet.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung faktor disipasi termodifikasi Q' = 3 Q / (2 k2) dan membandingkan nilai planet berbatu vs raksasa gas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Bilangan Love k2 mengukur seberapa mudah planet terdeformasi oleh gaya pasang surut (k2 = 0 benda tegar sempurna; k2 = 1,5 bola fluida homogen)</li>
+<li>Faktor kualitas Q adalah ukuran kebalikan dari fraksi energi pasang surut yang terbuang sebagai panas dalam satu siklus (Q^-1 ≈ sin 2 delta)</li>
+<li>Planet berbatu memiliki disipasi besar sehingga Q kecil (Bumi Q ≈ 12 akibat laut dangkal; Mars/Venus Q ~ 40–100)</li>
+<li>Planet raksasa gas memiliki disipasi lemah sehingga Q sangat besar (Jupiter Q ~ 10^4–10^5)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Faktor disipasi termodifikasi: Q'_p = (3 / (2 k_2)) Q_p (Goldreich &amp; Soter 1966; Murray &amp; Dermott 1999).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Tentukan k2 (Bumi ≈ 0,30; Jupiter ≈ 0,38–0,50) dan Q_p berdasarkan tipe planet.</li>
+<li>Hitung Q'_p untuk digunakan dalam rumus skala waktu sinkronisasi dan sirkularisasi.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk Bumi modern (Q ≈ 12 dari data laser bulan, k2 ≈ 0,30): Q'_Earth = 1,5 x 12 / 0,30 = 60. Untuk planet berbatu kering seperti Merkurius atau Mars (Q ≈ 100, k2 ≈ 0,25): Q' = 1,5 x 100 / 0,25 = 600. Untuk Jupiter (Q ≈ 10^5, k2 ≈ 0,38): Q'_Jup ≈ 3,9 x 10^5.</p>
+<ul><li>Latihan meniru: Hitung Q'_p untuk planet super-Bumi samudra yang diduga memiliki Q = 50 dan k2 = 0,30.</li><li>Latihan mengubah: Mengapa dua pertiga energi disipasi pasang surut Bumi terjadi di selat dan laut dangkal, bukan di mantel batuan padat?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memakai model Constant Phase Lag (CPL) standar; model viskoelastik Maxwell dibahas sekilas sebagai batasan.</p>
+<h4>Keterkaitan</h4>
+<p>Parameter Q'_p langsung masuk ke persamaan kunci di Subbab C dan Bab 16.</p>
+<p><strong>Sumber:</strong> Goldreich &amp; Soter (1966), Icarus 5, 375–389; Barnes (2017), Celest. Mech. Dyn. Astron. 129, 509–536.</p>
+</details>
+<details>
+<summary><h3>C. Skala Waktu Penguncian Pasang Surut (Tidal Locking Timescale)</h3></summary>
+<p><strong>Brief:</strong> Menurunkan dan menghitung waktu yang diperlukan gaya pasang surut untuk memperlambat rotasi awal planet hingga menyamai periode orbitnya.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung tau_sync dalam tahun dan mengklasifikasikan apakah sebuah eksoplanet sudah terkunci pasang surut atau belum.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Torsi pasang surut terus memperlambat rotasi planet jika periode rotasi awal lebih cepat dari periode orbitnya</li>
+<li>Skala waktu sinkronisasi sangat peka terhadap jarak orbit: sebanding dengan a^6</li>
+<li>Ketergantungan a^6 membuat planet di zona laik huni katai M (a ~ 0,02–0,1 AU) terkunci dalam jutaan tahun</li>
+<li>Bumi di 1 AU mengelilingi Matahari memiliki waktu penguncian ribuan kali lebih lama dari umur alam semesta</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>tau_sync ≈ (4 / 9) (alpha_I Q'_p) (M_p / M_*) (a / R_p)^6 (omega_0 - omega_f) / (n^2 a^3 / (G M_*)), disederhanakan: tau_sync ≈ (alpha_I Q'_p / (G M_*^2)) (M_p a^6 / R_p^3) |omega_0 - omega_f| (bentuk ekuivalen Murray &amp; Dermott 1999: C = alpha_I M_p R_p^2, alpha_I ≈ 1/3).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Gunakan faktor momen inersia alpha_I = 0,33 (Bumi) atau 0,40 (bola homogen).</li>
+<li>Hitung |omega_0 - omega_f| dari periode rotasi awal (mis. P_0 = 12–24 jam).</li>
+<li>Evaluasi tau_sync dan bandingkan terhadap usia bintang induk (t_age ~ 1–10 Gyr).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Hitung rasio skala waktu sinkronisasi antara Bumi (a = 1 AU) dan analog Bumi di 0,05 AU (sekitar katai M bermassa 0,2 M_Sun) dengan parameter internal sama: tau_sync ~ a^6 / M_*^2. Rasio = (0,05 / 1)^6 / (0,2 / 1)^2 = (1,56 x 10^-8) / 0,04 = 3,9 x 10^-7! Jika Bumi butuh ~10^13 tahun untuk terkunci oleh Matahari, planet di 0,05 AU hanya butuh ~3,9 Myr!</p>
+<ul><li>Latihan meniru: Dengan skala tau_sync ∝ a^6 / M_*^2, berapa faktor perbedaan waktu penguncian antara TRAPPIST-1e (a = 0,029 AU, M_* = 0,09 M_Sun) dan Bumi?</li><li>Latihan mengubah: Mengapa ketidakpastian faktor Q'_p sebesar dua orde besaran membuat batas penguncian planet zona laik huni katai K bersifat kabur?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Mengasumsikan orbit hampir lingkaran (e ≈ 0) dan tanpa pengereman torsi atmosfer termal.</p>
+<h4>Keterkaitan</h4>
+<p>Memanfaatkan nilai Q'_p dari Subbab B dan mendasari diskusi sirkularisasi di Bab 16.</p>
+<p><strong>Sumber:</strong> Murray &amp; Dermott (1999), Solar System Dynamics, Bab 5; Kasting et al. (1993), Icarus 101, 108–128.</p>
+</details>
+<details>
+<summary><h3>D. Torsi Pasang Surut Atmosfer dan Pencegah Penguncian Venus</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana pemanasan matahari pada atmosfer tebal mampu menghasilkan torsi termal yang melawan penguncian pasang surut bintang.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan mengapa Venus yang begitu dekat dengan Matahari memiliki rotasi mundur lambat alih-alih sinkron 1:1.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemanasan radiasi bintang pada sisi siang atmosfer menciptakan dua tonjolan tekanan termal atmosfer</li>
+<li>Berbeda dari pasang surut gravitasi yang tertinggal, pasang surut termal atmosfer mendahului garis hubung bintang–planet</li>
+<li>Akibatnya, torsi atmosfer bekerja mempercepat rotasi dan melawan torsi gravitasi yang memperlambatnya</li>
+<li>Keseimbangan kedua torsi ini dapat mencegah penguncian sinkron sempurna bahkan pada planet zona laik huni bertekanan &gt; 1 bar</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Torsi total: Gamma_tot = Gamma_grav(mantel) + Gamma_atm(termal).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Identifikasi kondisi dominansi: atmosfer tebal (&gt; 1 bar) dengan absorpsi gelombang pendek kuat memperbesar Gamma_atm.</li>
+<li>Evaluasi keadaan rotasi seimbang saat Gamma_grav + Gamma_atm = 0.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Venus memiliki tekanan atmosfer permukaan ~92 bar dan berada di 0,723 AU. Waktu penguncian pasang surut gravitasinya hanya ~10^8 tahun, namun simulasi Leconte et al. (2015) membuktikan bahwa pasang surut termal atmosfer cukup kuat untuk mencegah sinkronisasi dan menstabilkan rotasi retrograde lambat (-243 hari).</p>
+<ul><li>Latihan meniru: Apakah planet berbatu tanpa atmosfer (seperti Merkurius) atau bertekanan 0,01 bar dapat terhindar dari penguncian pasang surut lewat mekanisme termal?</li><li>Latihan mengubah: Mengapa hasil ini membuka peluang adanya siklus siang-malam pada sebagian super-Bumi di zona laik huni katai K dan M?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya menyajikan prinsip torsi termal; pemodelan sirkulasi atmosfer global 3D tidak dirinci.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi koreksi penting terhadap prediksi penguncian murni di Subbab C.</p>
+<p><strong>Sumber:</strong> Leconte et al. (2015), Science 347, 632–635; Gold &amp; Soter (1969), Icarus 11, 356–366.</p>
+</details>
+<details>
+<summary><h3>E. Dampak Rotasi Sinkron terhadap Iklim dan Migrasi Bintang–Planet</h3></summary>
+<p><strong>Brief:</strong> Menghubungkan status penguncian pasang surut dengan distribusi suhu ekstrem sisi siang–malam serta peluruhan orbit jangka panjang.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyebutkan tiga konsekuensi fisik utama rotasi sinkron pada planet berperiode pendek.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pada rotasi sinkron 1:1 (e ≈ 0), satu belahan planet mengalami siang abadi dan belahan lain mengalami malam abadi</li>
+<li>Gradien suhu besar memicu angin jet khatulistiwa kencang yang membawa panas ke sisi malam dan mencegah pembekuan atmosfer (atmospheric collapse)</li>
+<li>Di sisi bintang, hot Jupiter menarik tonjolan pasang surut pada bintang; bila rotasi bintang lebih lambat dari orbit planet, torsi menarik planet jatuh perlahan (tidal decay)</li>
+<li>Peluruhan orbit pasang surut telah terukur langsung pada hot Jupiter ekstrem seperti WASP-12 b</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Laju perubahan periode orbit terukur WASP-12 b: dP/dt ≈ -29 ms tahun^-1 (Yee et al. 2020).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung perkiraan umur sisa orbit WASP-12 b: tau_decay ~ P / |dP/dt| (taksiran orde besaran linier; laju aktual makin cepat saat mendekat).</li>
+<li>Identifikasi perbedaan arah transfer momentum sudut bila P_rot,* &lt; P_orb versus P_rot,* &gt; P_orb.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: WASP-12 b memiliki periode P = 1,09142 hari = 9,43 x 10^4 s dan laju penyusutan dP/dt ≈ -0,029 s/tahun. Taksiran skala waktu peluruhan adalah tau_decay ≈ 9,43 x 10^4 / 0,029 ≈ 3,25 Myr (secara dinamis non-linier bahkan lebih singkat lagi — planet ini sedang menuju kematian!).</p>
+<ul><li>Latihan meniru: Jika sebuah hot Jupiter memiliki P = 1,5 hari dan dP/dt = -5 ms/tahun, hitung skala waktu P / |dP/dt|.</li><li>Latihan mengubah: Mengapa peluruhan orbit tidak terjadi secepat itu pada sistem planet dengan bintang berputar lebih cepat dari orbit planet?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Berfokus pada dinamika pasang surut dan peluruhan orbit; rincian klimatologi GCM planet sinkron berada di luar cakupan.</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan analisis evolusi eksentrisitas dan resonansi spin-orbit pada Bab 16.</p>
+<p><strong>Sumber:</strong> Yee et al. (2020), Astrophys. J. Lett. 888, L5; Wordsworth (2015), Astrophys. J. 806, 180.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Evolusi Jangka Panjang Sistem Tata Surya: Model Grand Tack dan Nice</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengulas dua skenario rekonstruksi sejarah dinamik Tata Surya: Grand Tack dalam 5 Myr pertama saat cakram gas masih ada (Walsh dkk. 2011) dan ketidakstabilan Nice Model setelah cakram gas lenyap (Tsiganis dkk. 2005; Gomes dkk. 2005).</p>
-
-  <details>
-  <summary><h3>A. Masalah Mars Kecil dan Hipotesis Grand Tack (Walsh dkk. 2011)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan mengapa simulasi klasik gagal mereproduksi massa Mars serta bagaimana migrasi balik Jupiter menyelesaikannya.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan kronologi migrasi inward-then-outward Jupiter–Saturnus dalam 5 Myr pertama dan pemotongan cakram planetesimal di 1 AU.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Simulasi klasik menghasilkan Mars 5–10× terlalu besar; skenario Grand Tack: Jupiter bermigrasi masuk ke ~1,5 AU, Saturnus terkunci di resonansi 3:2 (Masset & Snellgrove 2001), membalik arah ke luar hingga ~5,4 AU; pemotongan rapat massa padat di luar 1 AU membatasi Mars ke 0,107 M_⊕.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tepi pemotongan r_trunc ≈ 1 AU; titik balik a_tack ≈ 1,5 AU; waktu t < 5 Myr selama cakram gas ada.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Urutkan 4 tahap migrasi; 2) Bandingkan massa padat cincin 0,7–1,0 AU vs 1,0–1,5 AU; 3) Evaluasi penghentian pertumbuhan Mars.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: memotong cakram di luar 1 AU memusatkan embrio Bumi–Venus sementara Mars berhenti di 0,11 M_⊕. Latihan: jelaskan peran rasio massa M_S/M_J ≈ 0,30 terhadap pembalikan arah migrasi.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Alternatif tanpa Grand Tack (depleted annulus, Raymond & Izidoro 2017) diringkas pada Bab 16.E.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan mekanisme migrasi balik Bab 10.E ke sejarah Tata Surya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencampuradukkan Grand Tack (<5 Myr, ada gas) dengan Nice Model (pasca-cakram gas).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Implikasi Grand Tack pada Sabuk Asteroid dan Pengiriman Air Bumi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghubungkan lintasan dua arah Jupiter–Saturnus dengan komposisi campuran sabuk asteroid serta asal-usul air lautan Bumi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan pencampuran planetesimal tipe-S (kering) dan tipe-C (kaya air) di sabuk asteroid dan kontribusinya pada air Bumi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pengosongan dan penanaman ulang sabuk asteroid (tipe-S dalam, tipe-C luar); pengiriman air lewat hamburan tipe-C (O'Brien dkk. 2014); kesesuaian rasio D/H lautan Bumi dengan kondrit berkarbon.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Massa sabuk asteroid modern ≈ 5×10⁻⁴ M_⊕ (terkuras >99,9%); fraksi air Bumi ~10⁻³ M_⊕.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung rasio massa sabuk asteroid modern terhadap MMSN di 2–3,5 AU; 2) Cocokkan rasio D/H air Bumi terhadap kondrit karbon vs komet.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan kadar air kondrit C sebesar 5–10%, menabrakkan 0,01–0,02 M_⊕ material tipe-C cukup memasok seluruh air Bumi (~10⁻³ M_⊕). Latihan: sebutkan satu kritik terhadap penanaman ulang skala besar sabuk asteroid.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Mineralogi meteorit dan kimia analitik D/H tidak dijabarkan mendalam.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 16.A dan terhubung ke dikotomi isotop NC–CC Bab 6.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh air Bumi berasal dari komet awan Oort; mayoritas komet memiliki D/H jauh lebih tinggi dari air laut.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Konfigurasi Awal dan Ketidakstabilan Nice Model (Tsiganis dkk. 2005)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguraikan ketidakstabilan dinamis Tata Surya luar akibat interaksi planet raksasa dengan cakram planetesimal es purba.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan rantai sebab-akibat Nice Model dari migrasi divergen, penyeberangan resonansi 2:1 Jupiter–Saturnus, hingga hamburan Uranus–Neptunus.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Konfigurasi kompak awal (5,5–17 AU) + cakram planetesimal ~35 M_⊕; migrasi Jupiter ke dalam dan Saturnus/Uranus/Neptunus ke luar; penyeberangan resonansi 2:1 Jupiter–Saturnus (Nice II, Levison dkk. 2011); kemungkinan planet es kelima yang terlempar (Nesvorný 2011).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio periode modern P_S/P_J = 29,46/11,86 ≈ 2,48 > 2; pertukaran momentum sudut planet–planetesimal.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tunjukkan P_S/P_J telah melewati 2:1; 2) Petakan arah migrasi tiap planet akibat hamburan ke dalam vs keluar; 3) Telusuri eksitasi eksentrisitas Uranus–Neptunus.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: planetesimal yang dilempar keluar oleh Jupiter menggeser Jupiter sedikit ke dalam, sementara Saturnus–Neptunus bergeser keluar hingga menembus 2:1. Latihan: jelaskan mengapa versi modern menyertakan skenario planet es kelima.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Perdebatan waktu pemicu (awal <100 Myr vs terlambat ~500 Myr) dibahas di Bab 16.E.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan hamburan Bab 13.D dan resonansi Bab 11 ke Tata Surya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira Uranus dan Neptunus terbentuk langsung di jarak 19 dan 30 AU saat ini.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penataan Ulang Planet Luar, Sabuk Kuiper, dan Satelit Tak Beraturan</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengevaluasi keberhasilan Nice Model mereproduksi arsitektur unik Tata Surya luar.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengaitkan ketidakstabilan Nice Model dengan populasi Trojan Jupiter, satelit tak beraturan, dan struktur Sabuk Kuiper.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Penangkapan Trojan L4/L5 (Morbidelli dkk. 2005); satelit tak beraturan raksasa gas; resonant sweeping Neptunus membentuk Plutino 3:2 serta populasi dingin/panas Sabuk Kuiper (Malhotra 1995; Levison dkk. 2008).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Plutino: objek resonansi 3:2 dengan Neptunus (a ≈ 39,4 AU); titik Lagrange L4/L5 (±60°).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung semi-sumbu mayor resonansi 3:2 Neptunus a = 30,07(1,5)^(2/3); 2) Periksa kecocokan dengan orbit Pluto (39,48 AU).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: resonansi 3:2 Neptunus jatuh tepat di 39,40 AU, tempat Pluto dan ratusan Plutino terkunci akibat migrasi keluar Neptunus. Latihan: hitung lokasi resonansi 2:1 (Twotino) di luar Neptunus.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Geologi kriovulkanik Pluto/Triton tidak dibahas di sini.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan dinamika Bab 16.C dengan pengamatan empiris Tata Surya luar.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap Sabuk Kuiper adalah populasi sisa statis yang tidak pernah berpindah tempat.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pengujian Kritis dan Perdebatan Kronologi Late Heavy Bombardment</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyajikan evaluasi kritis modern mengenai waktu ketidakstabilan Nice Model dan alternatif Grand Tack.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan argumen ketidakstabilan awal (<100 Myr) vs terlambat (~500–700 Myr / LHB) berdasarkan kawah Bulan dan kelangsungan planet dalam.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Versi awal Gomes dkk. (2005) mengaitkan Nice dengan LHB ~3,9 Gyr lalu; tinjauan ulang modern (Morbidelli dkk. 2018; Nesvorný dkk. 2018; Mojzsis dkk. 2019) lebih mendukung ketidakstabilan awal (<100 Myr); kritik Grand Tack (Raymond & Morbidelli 2014).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>LHB (Late Heavy Bombardment): hipotesis lonjakan tumbukan ~3,9 Gyr lalu; accretion tail: peluruhan monotonik sisa akresi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bandingkan profil laju kawah lonjakan LHB vs peluruhan eksponensial; 2) Evaluasi peluang selamat Merkurius–Mars untuk instabilitas awal vs terlambat.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ketidakstabilan awal (t ≤ 100 Myr) menjaga orbit planet batuan lebih alami sembari tetap mereproduksi struktur planet luar. Latihan: sebutkan dua bukti pendukung instabilitas awal dibanding LHB terlambat.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Detail penanggalan ⁴⁰Ar/³⁹Ar sampel Apollo dibahas sebatas implikasi kronologisnya.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16 dan membuka Bab 17 tentang dinamika chaos jangka panjang.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyajikan LHB 3,9 Gyr lalu sebagai konsensus mutlak tanpa mencatat pergeseran literatur ke instabilitas awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan Tata Surya dengan Sistem Raksasa Gas Ekstrasurya</h3></summary>
-
-  <p><strong>Catatan:</strong> Menempatkan hasil penataan ulang Grand Tack dan Nice Model dalam konteks keragaman sistem raksasa gas yang teramati di sekitar bintang lain.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan arsitektur Jupiter–Saturnus–Uranus–Neptunus terhadap sistem raksasa gas eksentrik dan rantai resonansi seperti HR 8799.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Eksentrisitas rendah Jupiter (e=0,049) dan Saturnus (e=0,057) dibandingkan median eksentrisitas raksasa gas eksoplanet (e ~ 0,2–0,3); perbedaan sejarah hamburan ringan Nice Model vs hamburan katastropik antar-Jupiter (Bab 13.D); perbandingan skala jarak dengan sistem empat raksasa HR 8799 (Marois dkk. 2008, Science 322:1348).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Median eksentrisitas raksasa dingin e_med; rasio periode stabil Jupiter–Saturnus P_S/P_J ≈ 2,48.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bandingkan nilai e Jupiter dan Saturnus terhadap distribusi e populasi kecepatan radial (Buku 19); 2) Hitung rasio periode antar-planet bersebelahan pada HR 8799 (mendekati rantai 8:4:2:1); 3) Nilai peran planetesimal es dalam meredam eksentrisitas pasca-instabilitas Tata Surya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: berbeda dari banyak sistem eksoplanet raksasa yang terlempar ke eksentrisitas tinggi e > 0,4, keberadaan sabuk planetesimal es ~35 M_⊕ di luar orbit Neptunus meredam kembali eksentrisitas Jupiter–Neptunus pasca-instabilitas (Tsiganis dkk. 2005, Nature 435:459). Latihan: jelaskan mengapa Tata Surya tetap memiliki planet batuan dalam yang utuh dibanding sistem yang mengalami hamburan Jupiter besar.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rincian deteksi pencitraan langsung HR 8799 berada di Buku 20; perbandingan di sini berfokus pada dinamika arsitektur.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16 dengan jembatan perspektif komparatif menuju studi chaos Bab 17 dan arsitektur global Bab 14.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap sejarah kekerasan Nice Model setara dengan hamburan katastropik yang melontarkan raksasa gas ke orbit sangat eksentrik; di Tata Surya, dinamika tetap teredam dengan baik.</p>
-
-  </details>
-
+<summary><h2>Bab 16: Sirkularisasi Orbit, Resonansi Spin–Orbit, dan Pemanasan Pasang Surut</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melengkapi teori pasang surut dengan menganalisis pembulatan orbit lonjong, penguncian supersinkron pada orbit eksentrik, dan produksi panas internal.</p>
+<details>
+<summary><h3>A. Skala Waktu Sirkularisasi Orbit (tau_circ)</h3></summary>
+<p><strong>Brief:</strong> Menurunkan dan membandingkan waktu pembulatan eksentrisitas orbit dengan waktu penguncian rotasi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung tau_circ menggunakan persamaan Goldreich–Soter dan menjelaskan mengapa tau_circ &gt;&gt; tau_sync.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Energi yang tersimpan dalam gerak orbit jutaan kali lebih besar daripada energi rotasi spin planet</li>
+<li>Akibatnya, penguncian rotasi (tau_sync) terjadi jauh lebih cepat (biasanya 10^3–10^4 kali lebih cepat) daripada sirkularisasi orbit (tau_circ)</li>
+<li>Sirkularisasi sangat sensitif terhadap jarak: tau_circ sebanding dengan a^(13/2)</li>
+<li>Banyak eksoplanet seperti Proxima b bisa jadi sudah terkunci secara rotasi namun masih menyimpan sedikit eksentrisitas sisa</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>tau_circ = -e / (de/dt) ≈ (4 / 63) (Q'_p / n) (M_p / M_*) (a / R_p)^5 (Goldreich &amp; Soter 1966; Jackson et al. 2008).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung gerak rata-rata n = 2 pi / P (rad s^-1).</li>
+<li>Evaluasi tau_circ dan bandingkan dengan usia bintang induk.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Perbandingan skala jarak tau_circ ~ a^(13/2) berarti memindahkan planet dari 0,10 AU ke 0,05 AU (setengah jarak) memangkas waktu sirkularisasi sebesar 2^(6,5) = 90,5 kali lipat! Inilah sebabnya hampir seluruh hot Jupiter (a &lt; 0,05 AU) berorbit lingkaran sempurna (e ≈ 0), sementara warm Jupiter (a &gt; 0,1 AU) masih banyak bereksentrisitas tinggi.</p>
+<ul><li>Latihan meniru: Hitung faktor perubahan tau_circ bila jarak a meningkat dari 0,04 AU menjadi 0,12 AU (faktor 3x).</li><li>Latihan mengubah: Mengapa sirkularisasi orbit sangat bergantung pada nilai Q'_p planet, bukan Q'_* bintang, kecuali untuk planet sangat masif?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Berlaku pada limit eksentrisitas kecil e &lt;&lt; 1; untuk e &gt; 0,5 diperlukan integrasi penuh persamaan Hut (1981).</p>
+<h4>Keterkaitan</h4>
+<p>Menjelaskan akhir dari jalur migrasi eksentrisitas tinggi Bab 12.</p>
+<p><strong>Sumber:</strong> Goldreich &amp; Soter (1966), Icarus 5, 375–389; Jackson et al. (2008), Astrophys. J. 678, 1396–1406.</p>
+</details>
+<details>
+<summary><h3>B. Rotasi Supersinkron dan Resonansi Spin–Orbit 3:2 Merkurius</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa planet di orbit eksentrik tidak terkunci 1:1 melainkan berputar lebih cepat atau terjebak di resonansi spin–orbit.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung rasio rotasi kesetimbangan pseudo-sinkron untuk eksentrisitas e menurut Hut (1981).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pada orbit eksentrik, kelajuan sudut orbit planet paling tinggi saat melewati perihelion, tempat torsi pasang surut paling kuat (~ r^-6)</li>
+<li>Akibatnya, planet cenderung berputar lebih cepat daripada gerak rata-ratanya (rotasi supersinkron atau pseudo-sinkron)</li>
+<li>Jika planet memiliki ketidaksimetrisan massa permanen (momen inersia triaksial B - A &gt; 0), ia dapat terjebak permanen dalam resonansi spin–orbit setengah bilangan bulat seperti 3:2</li>
+<li>Merkurius (e = 0,206) berputar tepat 3 kali setiap 2 kali mengitari Matahari (P_rot = 58,65 hari, P_orb = 87,97 hari)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kecepatan rotasi pseudo-sinkron Hut (1981): omega_ps / n = (1 + (15/2) e^2 + (45/8) e^4 + (5/16) e^6) / ((1 + 3 e^2 + (3/8) e^4) (1 - e^2)^(3/2)).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Masukkan nilai eksentrisitas e ke dalam rumus Hut (1981).</li>
+<li>Bandingkan omega_ps / n terhadap nilai resonansi terdekat (1,0; 1,5; 2,0).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk Merkurius dengan e = 0,2056: pembilang = 1 + 0,317 + 0,010 = 1,327; penyebut = (1 + 0,127) x (0,9577)^(1,5) = 1,056. Rasio omega_ps / n = 1,257 (jauh di atas 1,0!). Ditambah asimetri triaksialnya, Merkurius tertangkap rapi pada resonansi 3:2 (1,500).</p>
+<ul><li>Latihan meniru: Hitung omega_ps / n untuk eksoplanet ber-eksentrisitas e = 0,35.</li><li>Latihan mengubah: Mengapa planet seperti Proxima b yang memiliki e ~ 0,1 dapat tetap berputar 3:2 alih-alih 1:1?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji gerak rotasi pada bidang orbit (oblikuitas spin = 0).</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi pembahasan penguncian sinkron Bab 15C.</p>
+<p><strong>Sumber:</strong> Hut (1981), Astron. Astrophys. 99, 126–135; Goldreich &amp; Peale (1966), Astron. J. 71, 425–438.</p>
+</details>
+<details>
+<summary><h3>C. Pemanasan Pasang Surut (Tidal Heating) dan Studi Eksoplanet Ekstrem</h3></summary>
+<p><strong>Brief:</strong> Menghitung laju disipasi panas internal akibat kompresi berulang selama orbit eksentrik dan mengaitkannya ke aktivitas vulkanik.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung daya pemanasan pasang surut dE/dt dan fluks panas permukaan F_tide dalam W m^-2.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Selama planet mengitari orbit eksentrik pada rotasi sinkron, besar dan arah tonjolan pasang surut terus berubah</li>
+<li>Gesekan internal mengubah energi orbital menjadi panas di mantel dan inti planet</li>
+<li>Pada Io, pemanasan ini menghasilkan fluks panas permukaan ~2,5 W m^-2 yang memicu ratusan gunung api aktif</li>
+<li>Pada eksoplanet berbatu dekat bintang seperti LP 791-18 d atau TRAPPIST-1 b–e, pemanasan pasang surut dapat melelehkan mantel atau memicu efek rumah kaca tak terkendali (tidal Venus)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Daya pemanasan pasang surut (Peale et al. 1979): dE/dt = (21/2) (G M_*^2 R_p^5 n e^2) / (Q'_p a^6) (dalam Watt); fluks permukaan: F_tide = (dE/dt) / (4 pi R_p^2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung dE/dt dalam Watt dari M_*, R_p, n, e, Q'_p, dan a.</li>
+<li>Bagi dengan luas permukaan 4 pi R_p^2 untuk mendapatkan F_tide dalam W m^-2.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk Io (M_Jup = 1,898 x 10^27 kg, R_Io = 1,822 x 10^6 m, a = 4,217 x 10^8 m, n = 4,11 x 10^-5 s^-1, e = 0,0041, Q'_Io ≈ 100): dE/dt ≈ 6,23 x 10^13 W. Luas permukaan Io = 4,17 x 10^13 m^2, sehingga F_tide ≈ 1,49 W m^-2 (dibanding fluks panas internal Bumi hanya ~0,09 W m^-2; observasi aliran panas Io ~2,4 W m^-2 konsisten dengan Q'_Io ≈ 62 pada rezim disipasi mantel lebih tinggi).</p>
+<ul><li>Latihan meniru: Bagaimana perubahan fluks panas permukaan F_tide jika eksentrisitas sebuah eksoplanet berlipat dua dari e = 0,01 ke e = 0,02?</li><li>Latihan mengubah: Mengapa pemanasan pasang surut pada hot Jupiter eksentrik dapat membantu menjelaskan anomali inflasi jari-jarinya (Bab 11D)?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya memakai aproksimasi e kecil; pemanasan akibat oblikuitas spin tidak diturunkan.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan resonansi Laplace (Bab 9E) dan inflasi jari-jari (Bab 11D) ke fisika kuantitatif.</p>
+<p><strong>Sumber:</strong> Peale et al. (1979), Science 203, 892–894; Barnes et al. (2013), Astrobiology 13, 225–250.</p>
+</details>
+<details>
+<summary><h3>D. Evolusi Pasang Surut dalam Sistem Multi-Planet: Mempertahankan Eksentrisitas</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan paradoks mengapa planet dalam dapat terus memanas selama miliaran tahun meskipun waktu sirkularisasinya sangat singkat.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan bagaimana kopling sekuler atau resonansi gerak rata-rata terus memompa eksentrisitas yang sedang diredam pasang surut.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tanpa gangguan planet luar, pasang surut akan membunuh eksentrisitas planet dalam dalam hitungan Myr lalu memadamkan pemanasan</li>
+<li>Kehadiran planet luar memicu transfer momentum sudut sekuler atau resonansi yang menjaga e &gt; 0 secara kontinu</li>
+<li>Proses gabungan ini terus menyedot energi orbital seluruh sistem menuju bintang sehingga pasangan planet perlahan melebar keluar dari resonansi (resonant repulsion)</li>
+<li>Akibatnya, beberapa sistem kompak berubah bentuk selama miliaran tahun</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Energi total hilang oleh disipasi: dE_tot / dt = - (dE/dt)_tide &lt; 0 sementara momentum sudut total L_tot tetap lestari.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Terapkan prinsip konservasi L_tot untuk menyimpulkan mengapa orbit planet dalam menyusut saat membuang energi.</li>
+<li>Identifikasi perbedaan antara sistem terisolasi (e -&gt; 0) dan sistem berpasangan (e_eq &gt; 0).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Studi Barnes et al. (2013) menunjukkan bahwa planet CoRoT-7 b jika diganggu oleh CoRoT-7 c dapat mempertahankan eksentrisitas kecil e ~ 0,001–0,01 yang cukup menghasilkan fluks panas pasang surut jauh di atas ambang pemanasan Io — berpotensi menciptakan planet 'Super-Io' ber-laut magma!</p>
+<ul><li>Latihan meniru: Jika sebuah planet dalam kehilangan energi pasang surut namun tidak memiliki teman luar, bagaimana nasib jangka panjang F_tide-nya?</li><li>Latihan mengubah: Bagaimana pelebaran resonansi pasang surut berkontribusi pada puncak rasio periode 'just wide' di data Kepler (Bab 9D)?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak merinci formulasi matriks perturbasi sekuler Laplace-Lagrange lengkap.</p>
+<h4>Keterkaitan</h4>
+<p>Menjembatani Bab 16 ke analisis stabilitas jangka panjang dan AMD di Bab 18.</p>
+<p><strong>Sumber:</strong> Lithwick &amp; Wu (2012), Astrophys. J. Lett. 756, L11; Barnes et al. (2010), Astrophys. J. 709, 95–107.</p>
+</details>
+<details>
+<summary><h3>E. Kompleksitas Disipasi Nyata: Lautan, Mantel Viskoelastik, dan Ketidakpastian Q</h3></summary>
+<p><strong>Brief:</strong> Meninjau secara kritis keterbatasan model klasik Q konstan untuk aplikasi astrobiologi dan evolusi jangka panjang eksoplanet.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyebutkan tiga faktor geologis yang menyebabkan nilai Q dan k2 suatu planet berubah drastis sepanjang sejarahnya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Model Q konstan (CPL) mengasumsikan gesekan tidak bergantung pada frekuensi pasang surut, padahal sifat viskoelastik batuan sangat peka terhadap frekuensi</li>
+<li>Mencairnya mantel akibat pemanasan pasang surut menurunkan viskositas dan menaikkan nilai Q secara drastis (umpan balik termal)</li>
+<li>Posisi benua dan kedalaman samudra memodifikasi resonansi gelombang pasang surut laut hingga faktor 10</li>
+<li>Pengukuran Q aktual planet luar dari transit timing atau pergeseran apsidal merupakan batas depan pengamatan modern</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Umumnya rentang ketidakpastian Q planet kebumian mencapai Q ≈ 10–1.000 (dua orde besaran).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Sertakan propagasi rentang Q (mis. Q = 12, 100, 1.000) saat menghitung tau_sync dan tau_circ.</li>
+<li>Nyatakan asumsi model (CPL vs CTL/Maxwell) secara eksplisit dalam setiap klaim evolusi.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk Proxima Centauri b, jika memakai Q_p = 12 (mirip Bumi ber-laut dangkal) waktu sirkularisasi sekitar ~0,1 Gyr; namun bila planet itu kering dengan Q_p = 500 waktu membengkak menjadi ~4,2 Gyr (sebanding dengan usia bintang!). Jadi klaim status orbit harus selalu menyertakan rentang Q.</p>
+<ul><li>Latihan meniru: Hitung rentang tau_circ untuk sebuah super-Bumi jika diketahui pada Q = 100 waktunya 0,5 Gyr, untuk ketidakpastian Q dari 20 sampai 500.</li><li>Latihan mengubah: Mengapa pelaporan ketidakpastian Q penting agar kesimpulan astrofisika tidak melebih-lebihkan ketepatan model?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Menutup blok pasang surut; fokus beralih ke tumbukan katastrofik pada Bab 17.</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan pembahasan tumbukan raksasa yang mengatur spin dan oblikuitas awal planet pada Bab 17.</p>
+<p><strong>Sumber:</strong> Efroimsky &amp; Makarov (2013), Astrophys. J. 764, 26; Makarov et al. (2012), Astrophys. J. 761, 83.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Dinamika Chaos, Resonansi Sekuler, dan Stabilitas Jangka Panjang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengulas sifat kaotik sistem multi-planet dalam skala jutaan–miliaran tahun: waktu Lyapunov, resonansi g1 − g5, defisit momentum sudut (AMD), dan integrasi ensemble Tata Surya (Laskar 1989, 1997; Laskar & Gastineau 2009).</p>
-
-  <details>
-  <summary><h3>A. Kriteria Stabilitas Hill dan Batas Stabilitas Lagrange</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedakan Hill stability (bebas silang orbit) dari Lagrange stability (stabil jangka panjang tanpa ejeksi).</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung batas stabilitas Gladman (1993) untuk dua planet koplanar melingkar.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Ambang Gladman (1993): Δa/a₁ > 2,40(μ₁ + μ₂)^(1/3); batas 2√3 R_H untuk dua planet; untuk ≥3 planet tidak ada bukti analitik mutlak sehingga wajib memakai simulasi numerik.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>μᵢ = Mᵢ/M*; Δ_crit = 2√3 ≈ 3,464 satuan radius Hill mutual.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung μ₁ + μ₂; 2) Evaluasi 2,40(μ₁+μ₂)^(1/3); 3) Bandingkan terhadap (a₂−a₁)/a₁ aktual.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Venus–Bumi (μ₁+μ₂ ≈ 5,45×10⁻⁶): batas kritis 0,0422 vs aktual 0,383 (>9× aman). Latihan: hitung batas Gladman untuk dua planet 1 M_J. Rujukan batas stabilitas Hill: Gladman (1993), Icarus 106:247.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku ketat hanya pada masalah tiga benda (bintang + 2 planet).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan stabilitas kompak Kepler (Bab 14.C) ke chaos multi-benda (Bab 17.B).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira lolos Hill stability per pasangan otomatis menjamin stabilitas 5 Gyr bagi sistem 4+ planet.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Waktu Lyapunov ~5 Juta Tahun dan Batas Prediktabilitas</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan makna fisik eksponen Lyapunov positif pada Tata Surya bagian dalam.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung horizon prediktabilitas t_pred = τ_L ln(δ_max/δ₀) menggunakan τ_L ≈ 5 Myr.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Penemuan Laskar (1989): empat planet dalam bersifat kaotik dengan τ_L ≈ 5 Myr; galat 15 m tumbuh menjadi 1 AU dalam ~115 Myr; beda chaos mikroskopis vs instabilitas makroskopis.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>τ_L waktu Lyapunov; λ_L = 1/τ_L eksponen Lyapunov maksimum; t_pred horizon prediktabilitas.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tetapkan δ₀ dan δ_max ≈ 1 AU; 2) Hitung τ_L ln(δ_max/δ₀); 3) Evaluasi pertambahan waktu saat δ₀ diperkecil 10× (+11,5 Myr).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan τ_L = 5 Myr, δ₀ = 15 m, δ_max = 1,5×10¹¹ m diperoleh t_pred ≈ 115 Myr. Latihan: hitung t_pred jika δ₀ = 0,15 m. Rujukan waktu Lyapunov Tata Surya: Laskar (1989), Nature 338:237.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Chaos fase tidak langsung berarti planet terlempar keluar dalam 5 Myr.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Membuka kebutuhan mekanisme resonansi sekuler (Bab 17.C) dan statistik ensemble (Bab 17.E).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan waktu Lyapunov 5 Myr dengan umur hidup Tata Surya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Teori Sekuler dan Resonansi g₁ − g₅ Merkurius–Jupiter</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguraikan bagaimana presesi lambat orbit saling bertumpang tindih dan memompa eksentrisitas Merkurius.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan frekuensi eigen g₁ (Merkurius) dan g₅ (Jupiter) serta efek stabilisasi tak terduga dari presesi relativitas umum.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Teori Laplace–Lagrange; frekuensi g₁ ≈ 5,5″/yr dan g₅ ≈ 4,25″/yr; resonansi g₁ − g₅ mentransfer AMD ke Merkurius (Laskar 2008; Batygin dkk. 2015); koreksi GR +0,43″/yr (43″/abad) menjauhkan g₁ dari g₅ dan menstabilkan sistem.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>gᵢ frekuensi presesi apsidal eigen (″/yr); sᵢ frekuensi presesi nodal.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bandingkan g₁ klasik terhadap g₅; 2) Tambahkan koreksi GR +0,43″/yr; 3) Evaluasi penurunan probabilitas aktivasi resonansi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tanpa GR, Merkurius jauh lebih dekat ke g₁ = g₅ sehingga peluang instabilitas dalam 5 Gyr melonjak drastis; GR menurunkannya ke ~1%. Latihan: bedakan resonansi sekuler dari MMR (Bab 11).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Derivasi matriks eigen 8×8 penuh di luar cakupan buku ini.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan mekanisme kebocoran AMD (Bab 17.D) dalam eksperimen Laskar & Gastineau (Bab 17.E).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap presesi GR 43″/abad tak berdampak pada evolusi jangka panjang Tata Surya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Defisit Momentum Sudut (Angular Momentum Deficit, AMD)</h3></summary>
-
-  <p><strong>Catatan:</strong> Memperkenalkan ukuran global cadangan eksitasi dinamik pada sistem multi-planet.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung C_AMD dan menilai syarat AMD-stability.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Definisi Laskar (1997): C_AMD = Σ Λ_k(1 − √(1−e_k²)cos i_k) dengan Λ_k = M_k√(GM* a_k); kriteria AMD-stability (Laskar & Petit 2017).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Λ_k momentum sudut sirkular; aproksimasi kecil ½ Λ_k(e_k² + i_k²).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung Λ_k tiap planet; 2) Jumlahkan C_k untuk C_AMD total; 3) Bandingkan dengan ambang persilangan orbit pasangan bersebelahan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: karena Λ_k ∝ M_k, planet luar menyimpan cadangan AMD jauh melampaui Merkurius; sedikit kebocoran cukup mendorong e_Merc > 0,7. Latihan: bandingkan ½ Λ_k e_k² Merkurius vs Jupiter (e_J = 0,0489). Rujukan AMD: Laskar (1997), A&A 317:L75; Laskar & Petit (2017), A&A 605:A72.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup perubahan drastis a_k oleh resonansi gerak rata-rata kuat.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan stabilitas sistem Kepler (Bab 14.C) ke eksperimen Tata Surya (Bab 17.E).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap eksentrisitas kecil pada planet raksasa tidak menyimpan AMD besar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Eksperimen Numerik Jangka Panjang Laskar & Gastineau (2009)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyajikan hasil simulasi ensemble ribuan solusi evolusi Tata Surya selama 5 Gyr ke depan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menafsirkan distribusi probabilitas ketidakstabilan Merkurius dan arti dynamical half-life ~40 Gyr.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>2.501 integrasi langsung Laskar & Gastineau (2009, Nature 459:817): ~99% stabil, ~1% mengalami e_Merc > 0,7 (tabrakan Venus/Matahari); konfirmasi 10.560 solusi sekuler Gauss modern (arXiv:2205.04170) dengan waktu paruh dinamik ~40 Gyr.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ambang instabilitas: e_Merc > 0,7; dynamical half-life t_{1/2} ≈ 40 Gyr.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung aphelion Merkurius r_ap = a(1+e) saat e=0,7 dan 0,87; 2) Bandingkan terhadap orbit Venus (0,723 AU); 3) Hitung estimasi eksponensial 1 − 2^(−5/40).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada e=0,87, aphelion Merkurius mencapai 0,724 AU dan langsung memotong orbit Venus. Latihan: hitung e eksak agar r_ap = 0,723 AU.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di atas 5 Gyr, ekspansi raksasa merah Matahari mengubah parameter sistem secara total.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 17 dan membuka perangkat simulasi N-benda di Bab 18.A.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyatakan Bumi pasti bertabrakan dalam beberapa Gyr; peluang instabilitas sistem hanya ~1% dan tabrakan Bumi jauh lebih kecil.</p>
-
-  </details>
-
+<summary><h2>Bab 17: Sambaran Raksasa (Giant Impacts) dan Pembentukan Bulan, Merkurius, serta Uranus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan fase akhir pembentukan planet kebumian ketika tumbukan berenergi sangat tinggi antar embrio merombak struktur internal, kemiringan sumbu, dan melahirkan satelit besar.</p>
+<details>
+<summary><h3>A. Energi Spesifik Tumbukan dan Rezim Akresi vs Erosi</h3></summary>
+<p><strong>Brief:</strong> Membedakan hasil akhir sambaran raksasa — penggabungan sempurna, hit-and-run, hingga pengupasan mantel — berdasarkan energi kinetik dan parameter tumbukan.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung rasio kecepatan tumbukan terhadap kecepatan lepas bersama v_imp / v_esc dan memetakan rezim tumbukan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pada fase pasca-gas, eksentrisitas embrio naik hingga saling bertumbukan dengan kecepatan v_imp &gt;= v_esc</li>
+<li>Tumbukan hampir berhadapan (sudut kecil) pada v_imp ~ v_esc biasanya menggabungkan kedua benda (merger)</li>
+<li>Tumbukan menyerempet (grazing, sudut &gt; 30–45°) pada kecepatan sedikit di atas v_esc sering menghasilkan pantulan hit-and-run yang mengubah rasio inti-mantel</li>
+<li>Tumbukan sangat cepat (v_imp &gt; 2–3 v_esc) dapat menghancurkan dan menguapkan sebagian mantel batuan ke ruang angkasa (erosi/super-catastrophic)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kecepatan lepas bersama: v_esc = sqrt(2 G (M_1 + M_2) / (R_1 + R_2)); parameter tumbukan tak berdimensi: b = sin(theta_imp).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung v_esc untuk pasangan benda bermassa M_1, M_2 dan jari-jari R_1, R_2.</li>
+<li>Evaluasi rasio v_imp / v_esc dan sudut tumbukan b untuk mengklasifikasikan rezim hasil (merger, hit-and-run, atau erosi).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Proto-Bumi (0,9 M_Earth, R_1 = 6.200 km) dan penumbuk Theia (0,1 M_Earth, R_2 = 3.400 km): v_esc = sqrt(2 x 6,674 x 10^-11 x 5,97 x 10^24 / 9,6 x 10^6) = 9.110 m/s ≈ 9,1 km/s. Pada simulasi kanonis Canup & Asphaug (2001), tumbukan terjadi sangat dekat dengan v_imp ≈ 1,0–1,1 v_esc (~9–10 km/s) dengan sudut miring b ≈ 0,7.</p>
+<ul><li>Latihan meniru: Hitung v_esc untuk tumbukan antara dua embrio identik bermassa 0,5 M_Earth dengan jari-jari 5.000 km masing-masing.</li><li>Latihan mengubah: Mengapa tumbukan 'hit-and-run' pada kecepatan sedang merupakan mekanisme penting yang memperlambat pertumbuhan total planet kebumian?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji klasifikasi kinematika dan skala energi; hidrodinamika partikel licin (SPH) tidak diturunkan teknis.</p>
+<h4>Keterkaitan</h4>
+<p>Memanfaatkan akhir pertumbuhan oligarkis Bab 3C sebagai prasyarat datangnya fase sambaran raksasa.</p>
+<p><strong>Sumber:</strong> Asphaug (2010), Chemie der Erde 70, 199–219; Leinhardt &amp; Stewart (2012), Astrophys. J. 745, 79.</p>
+</details>
+<details>
+<summary><h3>B. Hipotesis Tumbukan Raksasa Pembentuk Bulan (Canup &amp; Asphaug 2001)</h3></summary>
+<p><strong>Brief:</strong> Menelaah model kanonis tabrakan Theia dengan proto-Bumi serta revisi modern terkait kemiripan isotop oksigen dan titanium.</p>
+<h4>Tujuan</h4>
+<p>Mampu menyebutkan tiga keberhasilan utama model kanonis dan dua anomali isotop yang mendorong model synestia/tumbukan berenergi tinggi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Model kanonis Canup &amp; Asphaug (2001) melibatkan penumbuk seukuran Mars (Theia, ~0,1 M_Earth) menabrak proto-Bumi yang sudah 90% terbentuk</li>
+<li>Tumbukan menyerempet melontarkan puing mantel silikat kaya energi ke orbit yang mengembun menjadi Bulan dalam hitungan bulan–tahun</li>
+<li>Model ini menjelaskan momentum sudut sistem Bumi–Bulan (hari awal ~5 jam) dan inti besi Bulan yang sangat kecil</li>
+<li>Anomali utama: rasio isotop oksigen (delta 17O) dan titanium (50Ti/47Ti) Bulan hampir identik dengan Bumi, mendorong revisi seperti pencampuran dalam struktur uap silikat (synestia)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Momentum sudut sistem Bumi–Bulan saat ini: L_EM ≈ 3,5 x 10^34 kg m^2 s^-1; fraksi massa Bulan M_Moon / M_Earth = 0,0123.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan fraksi massa inti besi Bumi (~32%) vs Bulan (&lt; 2–4%).</li>
+<li>Evaluasi kendala kesamaan isotop (delta 17O &lt; 5 ppm) terhadap fraksi material Theia dalam cakram puing.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Model kanonis klasik menghasilkan cakram proto-Bulan yang sekitar 70–80% berasal dari mantel Theia. Jika Theia memiliki isotop oksigen berbeda seperti Mars (~300 ppm), Bulan seharusnya tampak sangat berbeda dari Bumi. Model synestia (Lock & Stewart 2017) meluruhkan perbedaan ini dengan memanaskan seluruh Bumi–Theia menjadi uap berputar sehingga bercampur sempurna.</p>
+<ul><li>Latihan meniru: Jika sebuah planet berbatu memiliki rasio inti besi sangat kecil pada satelitnya dibanding planet induk, proses pembentukan satelit mana yang paling mungkin?</li><li>Latihan mengubah: Mengapa simulasi numerik terbaru (2023) menyelidiki kemungkinan sisa mantel Theia masih bertahan sebagai dua anomali kecepatan geser rendah (LLVP) di dasar mantel Bumi?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Berfokus pada dinamika tumbukan dan kendala isotop utama; tidak mengulas detail petrologi mineral lunar.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi studi kasus paling terukur dari mekanisme tumbukan raksasa di Tata Surya.</p>
+<p><strong>Sumber:</strong> Canup &amp; Asphaug (2001), Nature 412, 708–712; Lock et al. (2018), J. Geophys. Res. Planets 123, 910–951.</p>
+</details>
+<details>
+<summary><h3>C. Asal-Usul Inti Raksasa Merkurius dan Pengupasan Mantel</h3></summary>
+<p><strong>Brief:</strong> Menganalisis bagaimana tumbukan kecepatan tinggi dapat menjelaskan inti besi Merkurius yang mendominasi ~70% massanya.</p>
+<h4>Tujuan</h4>
+<p>Mampu membandingkan skenario pengupasan mantel oleh satu tumbukan dahsyat versus rangkaian tumbukan hit-and-run.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Merkurius memiliki kerapatan rata-rata tak terkompresi tertinggi di antara planet kebumian (5,3 g cm^-3), dengan jari-jari inti ~85% jari-jari planet</li>
+<li>Fraksi massa inti besi Merkurius mencapai ~70%, dua kali lipat dari Bumi (~32%)</li>
+<li>Hipotesis utama: proto-Merkurius purba bermassa ~2 kali lebih besar kehilangan sebagian besar mantel silikatnya akibat tumbukan raksasa berkecepatan tinggi (v_imp ~ 20–30 km/s)</li>
+<li>Alternatif hit-and-run (Asphaug &amp; Reufer 2014) menjelaskan Merkurius sebagai penumbuk yang menyerempet proto-Venus/Bumi lalu terkelupas mantelnya</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio jari-jari inti terhadap planet: R_core / R_Mercury ≈ 0,83–0,85; fraksi massa inti ≈ 0,68–0,70.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung fraksi volume inti (R_core / R_p)^3 untuk Merkurius (0,84) vs Bumi (0,55).</li>
+<li>Hubungkan nilai fraksi massa inti tinggi dengan kebutuhan pembuangan lapisan mantel luar.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Fraksi volume inti Bumi adalah (0,546)^3 = 16,3%, sedangkan fraksi volume inti Merkurius adalah (0,84)^3 = 59,3% — hampir 3,6 kali lebih besar! Ini adalah jejak fisik paling mencolok dari erosi mantel katastrofik atau kondensasi bergradien kuat di Tata Surya dalam.</p>
+<ul><li>Latihan meniru: Hitung perkiraan massa awal proto-Merkurius jika rasio massa inti:mantel awalnya sama dengan Bumi (32% inti) dan seluruh inti besinya saat ini (0,0385 M_Earth) tersisa utuh.</li><li>Latihan mengubah: Mengapa misi MESSENGER yang menemukan kelimpahan unsur volatil (kalium, sulfur) cukup tinggi di permukaan Merkurius menantang skenario penguapan mantel ekstrem?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji hipotesis tumbukan pembentuk inti raksasa; dinamika medan magnet inti Merkurius tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Menerapkan rezim tumbukan erosif dan hit-and-run dari Subbab A.</p>
+<p><strong>Sumber:</strong> Benz et al. (2007), Space Sci. Rev. 132, 189–202; Asphaug &amp; Reufer (2014), Nature Geoscience 7, 564–568.</p>
+</details>
+<details>
+<summary><h3>D. Oblikuitas Ekstrem Uranus dan Rotasi Retrograde Planet</h3></summary>
+<p><strong>Brief:</strong> Mengevaluasi peran sambaran raksasa dalam memiringkan sumbu rotasi Uranus sebesar 97,8° dan membentuk cincin serta satelitnya.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung impuls momentum sudut spin minimum yang diperlukan untuk memiringkan sumbu planet raksasa es.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Uranus berotasi menyamping dengan kemiringan sumbu (oblikuitas) 97,8° terhadap bidang orbitnya</li>
+<li>Tumbukan satu atau dua objek bermassa 1–3 M_Earth saat Uranus muda mampu membalik vektor momentum sudut spinnya</li>
+<li>Berbeda dari model tumbukan tunggal, skenario multi-tumbukan menjelaskan mengapa satelit utama Uranus tetap mengorbit rapi di bidang khatulistiwa miringnya</li>
+<li>Alternatif dinamis melibatkan resonansi sekuler spin–orbit dengan cakram protoplanet atau satelit masif yang bermigrasi keluar</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Momentum sudut spin planet: L_spin = alpha_I M_p R_p^2 omega; impuls tumbukan: Delta L ~ m_imp v_imp b R_p.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung momentum sudut spin Uranus aktual (M_U = 8,68 x 10^25 kg, R_U = 2,536 x 10^7 m, alpha_I ≈ 0,23, P_rot = 17,24 jam).</li>
+<li>Bandingkan terhadap momentum sudut tumbukan objek 1 M_Earth pada v_imp = 20 km/s dan b R_U ≈ 2 x 10^7 m.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: L_spin Uranus = 0,23 x 8,68 x 10^25 x (2,536 x 10^7)^2 x (2 pi / 62.064) = 1,30 x 10^36 kg m^2 s^-1. Tumbukan objek 2 M_Earth (1,19 x 10^25 kg) pada v_imp = 20.000 m/s dan lengan torsi 2 x 10^7 m menyumbang Delta L = 4,76 x 10^36 kg m^2 s^-1 — lebih dari cukup untuk memiringkan sumbu Uranus!</p>
+<ul><li>Latihan meniru: Hitung rasio Delta L / L_spin jika penumbuk hanya bermassa 0,5 M_Earth pada kondisi kecepatan dan lengan torsi sama.</li><li>Latihan mengubah: Mengapa simulasi Kegerreis et al. (2018) menemukan tumbukan menyerempet 2 M_Earth juga mampu merusak distribusi panas internal Uranus dan menjelaskan rendahnya fluks panas alaminya?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengulas momentum sudut tumbukan raksasa; evolusi jangka panjang magnetosfer miring Uranus berada di luar fokus.</p>
+<h4>Keterkaitan</h4>
+<p>Memperluas cakupan sambaran raksasa dari planet berbatu ke raksasa es.</p>
+<p><strong>Sumber:</strong> Kegerreis et al. (2018), Astrophys. J. 861, 52; Morbidelli et al. (2012), Icarus 219, 737–740.</p>
+</details>
+<details>
+<summary><h3>E. Bukti Langsung Sambaran Raksasa pada Eksoplanet Muda</h3></summary>
+<p><strong>Brief:</strong> Mengkaji deteksi inframerah berlebih dari awan debu silikat hangat (debris disk) sebagai saksi mata sambaran raksasa di bintang lain.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan mengapa sistem tua seperti BD+20°307 (&gt; 1 Gyr) dengan debu silikat panas menjadi bukti sambaran antar planet dewasa.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tumbukan raksasa antar planet berbatu menyuntikkan jutaan ton debu silikat panas berukuran mikrometer ke sekitar bintang</li>
+<li>Radiasi bintang segera meniup debu kecil keluar dalam ribuan tahun sehingga keberadaan debu hangat menandakan tabrakan yang sangat baru</li>
+<li>Sistem BD+20°307 (bintang biner berusia &gt; 1 Gyr) memancarkan radiasi inframerah tengah luar biasa besar dari debu silikat di ~1 AU</li>
+<li>Pada era modern, teleskop JWST dan survei inframerah menemukan variasi kecerahan debu real-time (seperti pada ASASSN-21qj) yang konsisten dengan pasca-tabrakan dua raksasa es</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Taksiran fraksi luminositas inframerah debu: f_IR = L_IR / L_* (untuk BD+20°307: f_IR ≈ 0,04 = 4%, luar biasa tinggi!).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan f_IR sistem tabrakan baru (~10^-2) terhadap f_IR sabuk asteroid Tata Surya (~10^-7).</li>
+<li>Hitung rasio waktu pembersihan debu (t_blowout ~ 10^3 yr) terhadap umur bintang (t_age ~ 10^9 yr).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Sistem BD+20°307 memiliki f_IR ≈ 4 x 10^-2 — sekitar 400.000 kali lebih berdebu daripada Tata Surya modern! Karena bintangnya sudah berumur &gt; 1 Gyr, debu itu tidak mungkin sisa cakram protoplanet purba melainkan akibat tabrakan besar dua benda bermassa planet yang baru terjadi dalam &lt; 10^5 tahun terakhir.</p>
+<ul><li>Latihan meniru: Jika sebuah bintang mirip Matahari tiba-tiba menampakkan f_IR = 10^-3 pada umur 500 Myr, apakah itu cakram protoplanet purba atau debris disk sekunder akibat tumbukan?</li><li>Latihan mengubah: Mengapa deteksi cahaya redup berkedip diikuti pencerahan inframerah (seperti pada bintang ASASSN-21qj) dianggap bukti terbaik tabrakan dua planet raksasa es?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada interpretasi astrofisika debu pasca-tumbukan; teknik pengurangan citra interferometri tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi bukti empiris mutakhir sebelum menutup buku dengan analisis stabilitas jangka panjang di Bab 18.</p>
+<p><strong>Sumber:</strong> Song et al. (2005), Nature 436, 363–365; Kenworthy et al. (2023), Nature 622, 251–254.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Integrasi Model, Simulasi N-Benda, dan Pertanyaan Terbuka Evolusi Planet</h2></summary>
-
-<p><strong>Catatan:</strong> Bab penutup ini merangkum perangkat komputasi standar (symplectic integrators dan population synthesis), peta ketidakpastian parameter, kaitan ke pengamatan JWST/Gaia/PLATO, serta daftar pustaka primer terkurasi Buku 23.</p>
-
-  <details>
-  <summary><h3>A. Integrator Simplektik Wisdom–Holman dan Perangkat REBOUND/WHFast</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan keunggulan integrator simplektik dalam menjaga galat energi tanpa secular drift selama miliaran orbit.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih langkah waktu Δt ≤ P_min/20 dan membedakan peran WHFast vs hybrid integrator.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pemisahan Hamiltonian H = H_Kepler + H_int (Wisdom & Holman 1991); REBOUND & WHFast (Rein & Liu 2012; Rein & Tamayo 2015); REBOUNDx untuk GR dan pasang surut (Tamayo dkk. 2020); beralih ke IAS15/MERCURIUS saat close encounter.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Δt langkah waktu integrasi; P_min periode orbit terdalam; ΔE/E₀ galat energi relatif.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tetapkan Δt ≤ P_min/20; 2) Pantau osilasi ΔE/E₀ agar tanpa drift; 3) Aktifkan koreksi GR/pasang surut untuk a < 0,1 AU.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh TRAPPIST-1 (P_b = 1,511 hari): gunakan Δt ≈ 0,05 hari (P_b/30). Latihan: jelaskan mengapa WHFast murni gagal saat terjadi hamburan dekat.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tutorial instalasi Python dan paralelisasi GPU berada di luar cakupan buku teori ini.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mendukung seluruh simulasi numerik yang dikutip pada Bab 11.E, 13.D, dan 17.E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai langkah waktu terlalu besar (Δt > P_min/10) yang dapat menimbulkan resonansi numerik palsu.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pemodelan Populasi Sintetis (Population Synthesis)</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengulas penggabungan seluruh fisika pembentukan dan evolusi ke dalam simulasi statistik untuk diuji terhadap katalog eksoplanet.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memetakan alur population synthesis (Ida–Lin / model Bern) dan mengenali degenerasi parameter.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Alur Ida & Lin (2004), Alibert dkk. (2005), Mordasini (2014), Emsenhuber dkk. (2021): sampel awal cakram → akresi + amplop + migrasi + fotoevaporasi → filter bias observasi → uji diagram M_p–a dan M_p–R_p.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Input stokastik: M_disk, [Fe/H], α, τ_disk; keluaran: distribusi populasi terfilter bias.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hubungkan modul Bab 2 → 6 → 7 → 9–10 → 15; 2) Identifikasi titik cabang keputusan; 3) Terapkan koreksi probabilitas deteksi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model Bern mereproduksi tren peas in a pod dan korelasi metalisitas, namun masih peka terhadap kalibrasi migrasi Tipe I. Latihan: sebutkan dua parameter yang saling degenerate pada prediksi jumlah hot Jupiter.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Kode sumber Bern Model tidak dibedah per baris.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyintesiskan seluruh rantai fisika Buku 23 terhadap data populasi Bab 14.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap kecocokan satu diagram M_p–a membuktikan seluruh asumsi mikrofisika tunggal sudah benar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Peta Ketidakpastian Fisika Utama Lintas Rezim</h3></summary>
-
-  <p><strong>Catatan:</strong> Menginventarisasi parameter bebas dengan ketidakpastian terbesar dalam teori pembentukan dan evolusi planet.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi sensitivitas kesimpulan evolusi terhadap variasi satu orde besar pada α, Q, κ, dan v_frag.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Viskositas α (10⁻⁴–10⁻²) dan angin MHD; faktor pasang surut Q_p, Q*' (1–2 orde besar); opasitas amplop κ; ambang fragmentasi es suhu rendah v_frag dan A_frag.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rentang sensitivitas parameter dan dampak arah pergeseran prediksi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pilih satu kesimpulan evolusi; 2) Variasikan parameter bebas satu orde besar; 3) Nilai apakah kesimpulan berubah kualitatif atau kuantitatif.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mengubah Q*' dari 10⁵ ke 10⁷ menggeser umur hidup hot Jupiter dari ~100 Myr ke ~10 Gyr. Latihan: telusuri dampak penurunan α ke 10⁻⁴ pada Bab 3.D, 4.B, dan 10.A. Rujukan ketidakpastian model pembentukan: Drazkowska dkk. (2023), PPVII; Armitage (2020).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Memetakan ketidakpastian secara transparan, bukan menghilangkannya secara spekulatif.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan prinsip Bab 1.E ke prioritas pengamatan misi baru (Bab 18.D).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyajikan satu angka prediksi tunggal tanpa rentang ketidakpastian parameter bebas.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menghubungkan Jejak Evolusi dengan Pengamatan JWST, Gaia, dan PLATO</h3></summary>
-
-  <p><strong>Catatan:</strong> Memetakan misi pengamatan generasi baru yang membantu memecahkan degenerasi model pembentukan dan migrasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memasangkan ALMA, JWST, Gaia, dan PLATO ke hipotesis spesifik di Buku 23.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>ALMA (cincin debu & perangkap tekanan Bab 3.E); JWST (C/O & metalisitas atmosfer terhadap garis salju Bab 2.D); Gaia DR4 (sensus cold Jupiter & biner miring Bab 13–14); PLATO (usia bintang presisi ~10% untuk evolusi pasang surut Bab 12.E & 15).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Matriks instrumen–observabel–hipotesis; presisi usia asteroseismologi PLATO.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pilih satu ketidakpastian dari Bab 18.C; 2) Tentukan observabel paling pembeda; 3) Pasangkan dengan instrumen sesuai resolusi dan biasnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: rasio C/O atmosfer oleh JWST menguji lokasi lahir relatif terhadap garis salju, sementara Gaia mencari biner miring pemicu Kozai–Lidov. Latihan: rancang kombinasi dua instrumen untuk menguji asal-usul sub-Neptunus. Rujukan misi JWST/Gaia/PLATO: Rauer dkk. (2014), Exp. Astron. 38:249.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rincian optik instrumen dan reduksi spektrum berada di Buku 20–21.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan kembali Buku 23 ke buku tetangga observasi (Buku 18–22).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira satu nilai rasio C/O sudah cukup memastikan lokasi lahir planet tanpa memodelkan evolusi kimia cakram.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis Buku 23 dan Daftar Pustaka Primer Terkurasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyimpulkan benang merah evolusi dari nebula ke resonansi serta menyajikan daftar pustaka primer terverifikasi untuk seluruh 18 bab.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merangkum rantai sebab-akibat utuh pembentukan–evolusi sistem planet dan menelusuri sumber primer setiap bab.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Rantai utuh: cakram (Bab 2) → debu & perangkap (Bab 3) → planetesimal (Bab 4) → akresi batuan & kerikil (Bab 5–6) → CA vs DI (Bab 7–8) → migrasi & resonansi (Bab 9–11) → hot Jupiter, KL & hamburan (Bab 12–13) → arsitektur Kepler (Bab 14) → pasang surut (Bab 15) → Grand Tack, Nice, chaos & N-benda (Bab 16–18).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Daftar pustaka terkurasi memuat penulis, tahun, jurnal/penerbit, serta DOI/arXiv hanya bagi sumber yang benar-benar dirujuk.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Verifikasi keterlacakan tiap sitasi di Bab 1–18; 2) Pastikan tidak ada sumber fiktif; 3) Jadikan panduan rujukan penulisan naskah penuh.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Rujukan utama terverifikasi: Pollack dkk. (1996, Icarus 124:62); Tanaka dkk. (2002, ApJ 565:1257); Tsiganis dkk. (2005, Nature 435:459); Crida dkk. (2006, Icarus 181:587); Laskar & Gastineau (2009, Nature 459:817); Walsh dkk. (2011, Nature 475:206); Kley & Nelson (2012, ARAA 50:211); Fulton dkk. (2017, AJ 154:109); Weiss dkk. (2018, AJ 155:48); Dawson & Johnson (2018, ARAA 56:175); Agol dkk. (2021, PSJ 2:1); Armitage (2020, CUP); arXiv:2205.04170; arXiv:2207.05336; arXiv:2412.11064; arXiv:2601.03820. Latihan: telusuri evolusi satu konsep dari makalah klasik ke tinjauan pasca-2020.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada literatur fisika dinamik dan pembentukan planet yang relevan langsung dengan Buku 23.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Buku 23 dan menjembatani ke studi kasus integrasi TESS–publikasi di Buku 24.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencantumkan daftar pustaka yang tidak pernah dirujuk di dalam Brief subbab mana pun.</p>
-
-  </details>
-
+<summary><h2>Bab 18: Dinamika Chaos, Defisit Momentum Sudut (AMD), dan Evolusi Jangka Panjang</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini memadukan mekanika Hamiltonian, kriteria kestabilan analitik modern, komputasi integrator simplektik, dan masa depan Tata Surya hingga fase raksasa merah.</p>
+<details>
+<summary><h3>A. Zona Tumpang Tindih Resonansi Chirikov dan Chaos Deterministik</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan secara fisis bagaimana dua resonansi yang berdekatan saling bertumpang tindih dan memicu gerak orbit tak terprediksi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung lebar zona tumpang tindih resonansi Wisdom (1980) untuk menguji munculnya chaos pada pasangan planet.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dalam dinamika Hamiltonian, ketidakstabilan skala besar muncul saat dua resonansi gerak rata-rata terdekat saling tumpang tindih (kriteria Chirikov)</li>
+<li>Wisdom (1980) menurunkan jarak pemisahan kritis Delta a_overlap untuk planet kecil di dekat planet raksasa</li>
+<li>Di dalam zona tumpang tindih ini, orbit menyimpang secara eksponensial (waktu Lyapunov terbatas) dan mengalami jalan acak</li>
+<li>Mekanisme ini menjelaskan celah-celah kosong (Kirkwood gaps) di sabuk asteroid akibat resonansi 3:1 dan 2:1 Jupiter</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kriteria tumpang tindih Wisdom (1980): Delta a_overlap / a ≈ 1,3 (M_p / M_*)^(2/7) (sering disebut hukum 2/7).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung pemisahan fraksional kritis Delta a_overlap / a untuk massa planet q = M_p / M_*.</li>
+<li>Bandingkan jarak orbit sebenarnya Delta a / a terhadap ambang 1,3 q^(2/7).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk Jupiter (q = 9,54 x 10^-4) di a = 5,204 AU: q^(2/7) = (9,54 x 10^-4)^0,2857 = 0,1368. Maka Delta a_overlap / a = 1,3 x 0,1368 = 0,178 -&gt; lebar zona chaos ≈ 0,93 AU di masing-masing sisi orbit Jupiter (mengosongkan sabuk di antara ~4,3 dan ~6,1 AU).</p>
+<ul><li>Latihan meniru: Hitung Delta a_overlap / a untuk planet bermassa Neptunus (q = 5,15 x 10^-5).</li><li>Latihan mengubah: Mengapa hukum pangkat 2/7 Wisdom berbeda dari batas stabilitas Hill Gladman yang berpangkat 1/3?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya berlaku pada masalah tiga benda terbatas lingkaran (CR3BP) untuk massa kecil; sistem padat multi-planet dibahas lewat AMD di Subbab C.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi fondasi konseptual dari eksponen Lyapunov pada Subbab B.</p>
+<p><strong>Sumber:</strong> Wisdom (1980), Astron. J. 85, 1122–1133; Chirikov (1979), Phys. Rep. 52, 263–379.</p>
 </details>
+<details>
+<summary><h3>B. Eksponen Lyapunov dan Kekacauan Tata Surya (Laskar 1989)</h3></summary>
+<p><strong>Brief:</strong> Menghitung skala divergensi lintasan orbit di Tata Surya dan menafsirkan mengapa posisi Bumi tidak dapat diprediksi pasti setelah ~60 Myr.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung faktor pertumbuhan ketidakpastian posisi orbit dari waktu Lyapunov tau_L ≈ 5 Myr.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dalam sistem chaotik, kesalahan kondisi awal sekecil Delta_0 tumbuh secara eksponensial sebagai Delta(t) = Delta_0 exp(t / tau_L)</li>
+<li>Laskar (1989) membuktikan secara numerik bahwa Tata Surya secara keseluruhan bersifat chaotik dengan waktu Lyapunov tau_L ≈ 5 Myr</li>
+<li>Setiap 50 Myr, ketidakpastian posisi planet membesar sebesar e^10 ≈ 22.000 kali lipat</li>
+<li>Akibatnya, kesalahan awal 15 m pada posisi Bumi membuat kita tidak mungkin menentukan di sisi mana Bumi berada setelah ~100 Myr — walau Tata Surya tetap stabil secara statistik</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Divergensi lintasan: Delta(t) = Delta_0 exp(t / tau_L); waktu Lyapunov Tata Surya dalam: tau_L ≈ 5 Myr.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung waktu t agar kesalahan posisi awal Delta_0 membengkak hingga ukuran orbit 1 AU (~1,5 x 10^11 m).</li>
+<li>Gunakan rumus t = tau_L ln(Delta_final / Delta_0).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Bila kesalahan posisi awal Bumi saat ini diketahui hingga Delta_0 = 15 m, waktu agar ketidakpastian mencapai ukuran 1 AU (1,5 x 10^11 m) adalah t = 5 Myr x ln(1,5 x 10^11 / 15) = 5 Myr x ln(10^10) = 5 x 23,03 ≈ 115 Myr! Setelah itu posisi fase orbit Bumi bersifat probabilistik semata.</p>
+<ul><li>Latihan meniru: Berapa waktu yang dibutuhkan agar kesalahan awal 1 mm membesar menjadi 1 km jika tau_L = 5 Myr?</li><li>Latihan mengubah: Mengapa sifat chaotik dengan tau_L = 5 Myr tidak otomatis berarti Bumi akan terlempar dari Matahari dalam 100 Myr?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya membahas konsep eksponen Lyapunov terukur; tidak merinci formulasi matematika ruang tangen Hamiltonian.</p>
+<h4>Keterkaitan</h4>
+<p>Membedakan chaos fase orbit (Laskar) dari instabilitas tumbukan fisik (Subbab C).</p>
+<p><strong>Sumber:</strong> Laskar (1989), Nature 338, 237–238; Sussman &amp; Wisdom (1992), Science 257, 56–62.</p>
+</details>
+<details>
+<summary><h3>C. Defisit Momentum Sudut (AMD) dan Klasifikasi Stabilitas Laskar &amp; Petit (2017)</h3></summary>
+<p><strong>Brief:</strong> Memperkenalkan besaran konservasi global AMD sebagai pengukur 'suhu orbital' untuk menilai apakah planet-planet sanggup bertabrakan.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung AMD untuk sistem dua planet dan menentukan apakah sistem termasuk AMD-stable.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Defisit Momentum Sudut (AMD) adalah selisih antara momentum sudut sistem lingkaran koplanar ideal dengan momentum sudut aktual sistem yang eksentrik dan miring</li>
+<li>Jika total AMD sistem terlalu kecil untuk memungkinkan dua orbit saling memotong bahkan bila seluruh AMD dipusatkan pada satu pasangan saja, sistem itu AMD-stable</li>
+<li>Secara analogi termodinamika, tumbukan tak elastis menurunkan AMD (pendinginan orbital) sehingga membuat sisa sistem makin stabil</li>
+<li>Laskar &amp; Petit (2017) menerapkan uji analitik cepat ini pada 131 sistem multi-planet eksoplanet dan menemukan banyak sistem compacts bersifat AMD-stable</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>C = sum_k Lambda_k (1 - sqrt(1 - e_k^2) cos i_k), dengan Lambda_k = m_k sqrt(G M_* a_k); untuk e, i kecil: C ≈ (1/2) sum_k Lambda_k (e_k^2 + i_k^2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung Lambda_k untuk masing-masing planet dan total AMD C.</li>
+<li>Bandingkan total C terhadap ambang C_crit perpotongan orbit pasangan planet terdekat.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk Bumi (Lambda_E = 1,0 M_Earth sqrt(1 AU) = 1,0 unit) dengan e = 0,0167 dan i ≈ 0: C_E ≈ 0,5 x (0,0167)^2 = 1,40 x 10^-4 unit. Sementara Merkurius (m = 0,055 M_Earth, a = 0,387 AU, e = 0,206) punya Lambda_M = 0,0342 dan C_M ≈ 0,5 x 0,0342 x (0,206)^2 = 7,26 x 10^-4 unit — Merkurius menyimpan lebih dari 5 kali AMD Bumi!</p>
+<ul><li>Latihan meniru: Hitung kontribusi AMD (dalam unit M_Earth AU^(1/2)) bagi Mars (m = 0,107 M_Earth, a = 1,524 AU, e = 0,0934, i = 0).</li><li>Latihan mengubah: Mengapa satu planet raksasa luar yang sedikit eksentrik (seperti Jupiter) menyimpan AMD jauh lebih besar daripada seluruh planet kebumian digabungkan?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya berlaku untuk sistem non-resonan; pasangan dalam MMR stabil (seperti Neptunus–Pluto) dapat menghindari tabrakan meski AMD melebihi ambang.</p>
+<h4>Keterkaitan</h4>
+<p>Mengaitkan langsung definisi momentum sudut Bab 1C ke stabilitas populasi global.</p>
+<p><strong>Sumber:</strong> Laskar &amp; Petit (2017), Astron. Astrophys. 605, A72; Laskar (2000), Phys. Rev. Lett. 84, 3240–3243.</p>
+</details>
+<details>
+<summary><h3>D. Integrator Simplektik Wisdom–Holman dan Komputasi Jangka Panjang</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa simulasi orbit miliaran tahun wajib memakai algoritma simplektik yang menjaga geometri Hamiltonian dan bebas hanyutan energi.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan integrator standar (Runge-Kutta) dengan integrator simplektik (Wisdom–Holman) dan syarat pemilihan langkah waktu dt.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Integrator standar seperti Runge-Kutta orde 4 mengakumulasi galat energi sekuler sehingga orbit planet merayap keluar atau jatuh secara artifisial</li>
+<li>Integrator simplektik memisahkan Hamiltonian menjadi bagian Kepler (H_Kep) yang dapat diselesaikan eksak dan gangguan planet kecil (H_int)</li>
+<li>Metode Wisdom–Holman (drift-kick-drift) menjaga galat energi hanya berosilasi terbatas tanpa hanyutan linier dalam miliaran orbit</li>
+<li>Langkah waktu dt umumnya harus &lt;= 1/20 periode orbit planet terdalam agar konvergensi tetap terjaga</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pemisahan Hamiltonian: H = H_Kep + epsilon H_int; syarat langkah waktu: dt &lt;= P_min / 20.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Tentukan periode planet terdalam P_min.</li>
+<li>Hitung langkah waktu dt maksimum dan jumlah total langkah N_steps = T_sim / dt.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk mensimulasikan Tata Surya dalam (planet terdalam Merkurius, P_min = 87,97 hari) selama 100 Myr dengan dt = 4 hari (≈ P_min / 22): jumlah langkah total adalah N_steps = (10^8 x 365,25) / 4 = 9,13 x 10^9 langkah! Efisiensi peta simplektik memungkinkan simulasi ini selesai di komputer modern.</p>
+<ul><li>Latihan meniru: Hitung dt maksimum dan N_steps untuk mensimulasikan TRAPPIST-1 (P_min = 1,51 hari) selama 1 Myr.</li><li>Latihan mengubah: Mengapa saat dua planet mengalami pertemuan sangat dekat (close encounter), integrator simplektik murni wajib beralih ke mode adaptif seperti MERCURY/REBOUND IAS15?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji konsep numerik integrator evolusi planet; kode implementasi C/Python tidak disalin di sini.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi alat komputasi di balik hasil simulasi Bab 12, 13, dan 18.</p>
+<p><strong>Sumber:</strong> Wisdom &amp; Holman (1991), Astron. J. 102, 1528–1538; Rein &amp; Tamayo (2015), Mon. Not. R. Astron. Soc. 452, 376–388.</p>
+</details>
+<details>
+<summary><h3>E. Probabilitas Instabilitas Tata Surya dalam 5 Gyr Berikutnya</h3></summary>
+<p><strong>Brief:</strong> Menelaah hasil simulasi ensembel ribuan klon Tata Surya oleh Laskar &amp; Gastineau (2009) terkait masa depan orbit Merkurius dan Bumi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan mekanisme resonansi sekuler g_1 - g_5 yang dapat melempar eksentrisitas Merkurius ke nilai ekstrem.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pada simulasi 2.501 klon Tata Surya selama 5 Gyr ke depan (dengan selisih awal posisi Merkurius &lt; 1 mm), ~99% tetap stabil sepenuhnya</li>
+<li>Sekitar ~1% simulasi menunjukkan eksentrisitas Merkurius melonjak liar melampaui e &gt; 0,6 akibat resonansi sekuler g_1 ≈ g_5 dengan perihelion Jupiter</li>
+<li>Sebagian kecil kasus (~0,04% atau 1 dari 2.501) berujung pada tabrakan langsung Merkurius, Venus, atau Mars dengan Bumi sebelum Matahari meninggalkan deret utama</li>
+<li>Efek presesi relativitas umum (GR) terbukti krusial menstabilkan Merkurius: tanpa GR, probabilitas instabilitas melonjak ke ~60%!</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Resonansi sekuler berbahaya: g_1 ≈ g_5 (laju presesi apsidal Merkurius ≈ Jupiter, sekitar ~5,5"/tahun vs ~4,25"/tahun).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Bandingkan frekuensi presesi Merkurius (dengan dan tanpa suku koreksi GR +0,43"/tahun) terhadap frekuensi Jupiter g_5 = 4,257"/tahun.</li>
+<li>Evaluasi bagaimana GR menjauhkan Merkurius dari jebakan resonansi.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Presesi perihelion Merkurius akibat gangguan planet klasik adalah ~5,31"/tahun, ditambah efek relativitas umum Einstein sebesar +0,43"/tahun menjadi ~5,74"/tahun. Tambahan kecil 0,43"/tahun itu menjauhkan Merkurius dari g_5 Jupiter (4,26"/tahun) dan menyelamatkan Tata Surya dalam dari kehancuran!</p>
+<ul><li>Latihan meniru: Jika sebuah bintang eksoplanet memiliki planet kebumian berorbit rapat di a = 0,05 AU, apakah efek presesi relativitas umumnya lebih besar atau lebih kecil dibanding Merkurius (0,387 AU)?</li><li>Latihan mengubah: Mengapa hasil 1% kemungkinan instabilitas membuktikan bahwa keberadaan kita bergantung pada kondisi awal Tata Surya yang sangat presisi?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Hanya mengulas dinamika gravitasi selama sisa deret utama; fase raksasa merah dibahas pada Subbab F.</p>
+<h4>Keterkaitan</h4>
+<p>Mengaitkan langsung teori relativitas umum ke stabilitas praktis sistem planet.</p>
+<p><strong>Sumber:</strong> Laskar &amp; Gastineau (2009), Nature 459, 817–819; Abbot et al. (2021), Astrophys. J. 923, 250.</p>
+</details>
+<details>
+<summary><h3>F. Evolusi Pasca-Deret Utama: Kehilangan Massa Bintang dan Nasib Sistem Planet</h3></summary>
+<p><strong>Brief:</strong> Menganalisis bagaimana pembengkakan bintang menjadi raksasa merah dan kehilangan massa menuju katai putih merombak jarak orbit serta stabilitas akhir.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung perluasan adiabatik sumbu semi-mayor a_f saat bintang kehilangan massa hingga tahap katai putih.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Saat bintang 1 M_Sun berevolusi menjadi raksasa merah dan nebula planet, ia kehilangan ~45–50% massanya menjadi angin bintang</li>
+<li>Jika kehilangan massa berlangsung lambat (adiabatik, t_loss &gt;&gt; P_orb), besaran a M_* tetap lestari sehingga orbit planet luar mengembang proporsional: a_f = a_i (M_i / M_f)</li>
+<li>Planet dalam seperti Merkurius dan Venus hampir pasti tertelan selubung raksasa merah, sementara Bumi berada tepat di ambang batas tertelan akibat gesekan pasang surut bintang</li>
+<li>Ekspansi orbit mengubah rasio kestabilan Hill sehingga sistem tua dapat mengalami instabilitas baru, melemparkan asteroid/planet ke dekat katai putih (white dwarf pollution)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Ekspansi adiabatik orbit: a_f = a_i (M_*,i / M_*,f); periode akhir: P_f = P_i (M_*,i / M_*,f)^2.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Hitung sumbu semi-mayor akhir a_f dan periode akhir P_f untuk Jupiter dan Bumi jika Matahari turun dari 1,0 M_Sun menjadi katai putih 0,54 M_Sun.</li>
+<li>Periksa apakah perluasan orbit meningkatkan atau menurunkan rasio pemisahan dalam satuan jari-jari Hill (Delta a / R_H ∝ M_*^(1/3)).</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Bila Matahari kehilangan massa dari 1,0 M_Sun menjadi katai putih 0,54 M_Sun secara adiabatik: orbit Jupiter (5,20 AU) mengembang menjadi a_f = 5,20 x (1,0 / 0,54) = 9,63 AU dan periodenya memanjang menjadi P_f = 11,86 x (1,0 / 0,54)^2 = 40,7 tahun! Karena rasio kestabilan Hill melemah seiring turunnya M_*, beberapa pasangan planet bisa tiba-tiba menjadi tidak stabil di era katai putih.</p>
+<ul><li>Latihan meniru: Hitung sumbu semi-mayor akhir Saturnus (a_i = 9,54 AU) dan Neptunus (a_i = 30,07 AU) saat Matahari menjadi katai putih 0,54 M_Sun.</li><li>Latihan mengubah: Mengapa deteksi spektrum unsur berat (Fe, Mg, Si) pada ~25–50% atmosfer katai putih menjadi bukti nyata kehancuran dan penelanan planetesimal pasca-deret utama?</li></ul>
+<h4>Batas Cakupan</h4>
+<p>Menutup seluruh rangkaian evolusi sistem planet sejak nebula protoplanet hingga akhir masa bintang induk.</p>
+<h4>Keterkaitan</h4>
+<p>Sintesis puncak yang mengakhiri perjalanan Blueprint Buku 23 secara tuntas.</p>
+<p><strong>Sumber:</strong> Veras (2016), R. Soc. Open Sci. 3, 150571; Jura (2003), Astrophys. J. Lett. 584, L91–L94.</p>
+</details>
+</details>
+
