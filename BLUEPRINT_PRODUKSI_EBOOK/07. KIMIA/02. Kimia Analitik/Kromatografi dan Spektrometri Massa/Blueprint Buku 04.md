@@ -1795,7 +1795,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tambahkan standar internal peptida sintetis berlabel berat (AQUA peptide) sedini mungkin dalam alur preparasi untuk mengompensasi variasi efisiensi digesti dan efek matriks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika suatu protein bermassa $60\,\mathrm{kDa}$ diukur melalui peptida triptik bermassa $1200\,\mathrm{Da}$ ($0{,}0012\,\mathrm{mg/mmol}$), konsentrasi molar $10\,\mathrm{nM}$ peptida setara secara stoikiometrik $1:1$ dengan $10\,\mathrm{nM}$ ($600\,\mathrm{ng/mL}$) protein utuh. Latihan: hitung konsentrasi massa protein ($\mathrm{ng/mL}$) bila terukur $2{,}5\,\mathrm{nM}$ peptida penanda untuk protein ber-BM $40\,\mathrm{kDa}$.</p>
+  <p>Jika suatu protein bermassa $60\,\mathrm{kDa}$ diukur melalui peptida triptik bermassa $1200\,\mathrm{Da}$ ($1200\,\mathrm{mg/mmol}$ atau $1{,}2\,\mathrm{ng/pmol}$), konsentrasi molar $10\,\mathrm{nM}$ peptida setara secara stoikiometrik $1:1$ dengan $10\,\mathrm{nM}$ ($600\,\mathrm{ng/mL}$) protein utuh. Latihan: hitung konsentrasi massa protein ($\mathrm{ng/mL}$) bila terukur $2{,}5\,\mathrm{nM}$ peptida penanda untuk protein ber-BM $40\,\mathrm{kDa}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Mencakup jembatan kuantifikasi peptida MRM pada QqQ; proteomik penemuan shotgun dibahas pada Buku 03. Sumber: Niessen (2006), Liquid Chromatography-Mass Spectrometry, Ed. 3.</p>
   <h4>Keterkaitan</h4>
@@ -2037,7 +2037,7 @@
   <h4>Poin bahasan</h4>
   <p>SST dijalankan sebelum setiap batch sampel menggunakan larutan standar acuan bersih (mis. campuran reserpin atau analit uji representatif). Parameter yang dipantau meliputi tinggi/luas puncak absolut, rasio $S/N$, kesimetrisan bentuk puncak (tailing factor), stabilitas $t_R$, dan tekanan pompa LC.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ambang peringatan lazim: penurunan sinyal $>30	ext{–}50\%$ dari baseline historis, pergeseran $t_R > 0{,}1\,\mathrm{min}$, atau kenaikan $\%CV > 5\%$ pada 3–5 injeksi ulangan SST.</p>
+  <p>Ambang peringatan lazim: penurunan sinyal $>30\text{–}50\%$ dari baseline historis, pergeseran $t_R > 0{,}1\,\mathrm{min}$, atau kenaikan $\%CV > 5\%$ pada 3–5 injeksi ulangan SST.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Simpan riwayat SST dalam peta kendali (control chart) agar penurunan bertahap akibat kontaminasi sumber ion terdeteksi sebelum batch sampel pasien gagal.</p>
   <h4>Contoh &amp; latihan</h4>
