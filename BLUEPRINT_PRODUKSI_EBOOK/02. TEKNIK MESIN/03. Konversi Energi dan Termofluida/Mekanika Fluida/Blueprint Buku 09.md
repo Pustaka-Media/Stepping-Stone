@@ -500,7 +500,7 @@
   <h4>Poin bahasan</h4><p>Profil turbulen jauh lebih penuh dekat dinding dibanding parabola laminar. (White &amp; Xue, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>u / U_inf ≈ (y / delta)^(1/7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan profil ini ke integral ketebalan untuk memperoleh delta_star/delta = 1/8 dan theta/delta = 7/72.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada jarak hanya y = 0,1·delta dari dinding, kecepatan turbulen sudah mencapai 0,72 U_inf, jauh lebih cepat daripada laminar Blasius (~0,33). Hitung u/U pada y = 0,5·delta.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada jarak hanya y = 0,1·delta dari dinding, kecepatan turbulen sudah mencapai 0,72 U_inf, jauh lebih cepat daripada laminar Blasius (~0,17 pada eta=0,5). Hitung u/U pada y = 0,5·delta.</p>
   <h4>Batas Cakupan</h4><p>Tidak valid tepat di dinding karena turunan gradiennya tak hingga.</p>
   <h4>Keterkaitan</h4><p>Dasar penurunan korelasi Bab 7E.</p>
   <h4>Kesalahan umum</h4><p>Memakai turunan profil pangkat 1/7 di y=0 untuk menghitung tegangan geser dinding.</p>
@@ -526,7 +526,7 @@
   <h4>Poin bahasan</h4><p>Lapisan batas turbulen menebal kira-kira sebanding x^0,8 dibanding x^0,5 laminar. (White &amp; Xue, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Turbulen: delta ∝ x^(4/5); Laminar: delta ∝ x^(1/2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rencanakan kelonggaran dinding pada nosel atau saluran udara panjang agar kedua lapisan batas tidak cepat menyatu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Di akhir pelat 3 m udara 10 m/s (Re=2e6), delta turbulen mencapai ~5,4 cm sementara proyeksi laminar hanya 1,1 cm. Hitung rasio keduanya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di akhir pelat 3 m udara 10 m/s (Re=2e6), delta turbulen mencapai ~6,0 cm sementara proyeksi laminar hanya 1,1 cm. Hitung rasio keduanya.</p>
   <h4>Batas Cakupan</h4><p>Berubah bila ada gradien tekanan kuat.</p>
   <h4>Keterkaitan</h4><p>Penutup Bab 7 sebelum bahasan separasi Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan ketebalan lapisan batas tetap tipis beberapa milimeter pada struktur kapal sepanjang 100 meter.</p>
@@ -1016,7 +1016,7 @@
   <h4>Poin bahasan</h4><p>Susunan berselang-seling menaikkan turbulensi dan perpindahan kalor namun juga menaikkan jatuh tekanan. (White &amp; Xue, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>ΔP_bank ≈ N_L · f_bar · (0,5 · rho · V_max²).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan kecepatan maksimum di celah tersempit antar pipa V_max saat mengevaluasi drag bank pipa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Memadatkan jarak sumbu pipa menaikkan V_max dan menggandakan daya kipas pendingin. Jelaskan kompromi termal vs drag.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk 6 baris pipa berselang-seling dengan f_bar=0,25 dan V_max=8 m/s di udara (rho=1,225 kg/m³), ΔP_bank = 6×0,25×(0,5×1,225×64) ≈ 58,8 Pa. Hitung ulang jika V_max naik ke 10 m/s.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan koefisien perpindahan kalor konveksi dibahas pada rumpun Perpindahan Kalor.</p>
   <h4>Keterkaitan</h4><p>Memberikan jembatan ke bidang termofluida lain.</p>
   <h4>Kesalahan umum</h4><p>Memakai kecepatan aliran bebas sebelum pipa masuk tanpa koreksi penyempitan celah.</p>
@@ -1060,7 +1060,7 @@
   <h4>Poin bahasan</h4><p>Kawat tipis melintang di sekitar 5% hingga 10% panjang memaksa aliran cepat menempel di kondisi subkritis. (White &amp; Xue, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Ukuran kawat dipilih cukup besar untuk memicu transisi (Re_k ~ 300-600) namun tidak menciptakan separasi sendiri.</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi perubahan distribusi tekanan belakang setelah pemasangan trip wire.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada model skala kecil terowongan angin, trip wire membantu meniru lokasi transisi yang sama dengan pesawat asli ber-Re jauh lebih tinggi. Hitung tinggi trip wire bila nu=1,5e-5 dan U=15 m/s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada udara U=15 m/s (nu=1,5e-5 m²/s) dan target Re_k=400, diameter kawat trip wire k ≈ 400×1,5e-5/15 = 0,40 mm. Hitung diameter kawat bila U=30 m/s.</p>
   <h4>Batas Cakupan</h4><p>Hanya cocok pada aplikasi tertentu yang dibatasi separasi laminar.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 6C dan uji model Bab 16A.</p>
   <h4>Kesalahan umum</h4><p>Memasang strip terlalu belakang setelah aliran laminar sudah terlanjur lepas.</p>
@@ -1309,7 +1309,7 @@
   <h4>Poin bahasan</h4><p>Tambahkan faktor margin 20% atas drag ideal untuk memperhitungkan sambungan, baut, dan debu lapangan. (White &amp; Xue, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>F_desain = 1,2 × (F_fairing + F_tiang).</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun tabel rangkuman seluruh komponen gaya agar mudah ditinjau ulang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Misal F_tiang = 2×(382,8×0,04×0,15×1,2) = 5,5 N, maka F_total = 5,5 + 5,5 = 11,0 N, dan dengan margin 20% menjadi 13,2 N (daya 330 W). Jelaskan keuntungan membungkus kedua tiang ke dalam fairing tipis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk dua tiang penyangga setinggi H_tiang = 0,15 m (D=0,04 m, C_D=1,2), F_tiang = 2×(382,8×0,04×0,15×1,2) = 5,5 N, maka F_total = 5,5 + 5,5 = 11,0 N, dan dengan margin 20% menjadi 13,2 N (daya 330 W). Jelaskan keuntungan membungkus kedua tiang ke dalam fairing tipis.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup analisis kelelahan bahan akibat siklus beban.</p>
   <h4>Keterkaitan</h4><p>Menyatukan Bab 13D dan Bab 14A.</p>
   <h4>Kesalahan umum</h4><p>Melaporkan angka daya teoretis bersih tanpa margin faktor keselamatan.</p>
@@ -1333,7 +1333,7 @@
 <summary><h2>Daftar Pustaka</h2></summary>
 <p><strong>Catatan:</strong> Seluruh sumber di bawah telah diverifikasi keberadaannya dan dirujuk langsung pada subbab terkait.</p>
 <ul>
-  <li>Schlichting, H., &amp; Gersten, K. (2017). &lt;em&gt;Boundary-Layer Theory&lt;/em&gt; (9th ed.). Springer. ISBN 978-3-662-52917-1.</li>
-  <li>White, F. M., &amp; Xue, H. (2021). &lt;em&gt;Fluid Mechanics&lt;/em&gt; (9th ed.). McGraw-Hill Education. ISBN 978-1-260-25831-8.</li>
+  <li>Schlichting, H., &amp; Gersten, K. (2017). <em>Boundary-Layer Theory</em> (9th ed.). Springer. ISBN 978-3-662-52917-1.</li>
+  <li>White, F. M., &amp; Xue, H. (2021). <em>Fluid Mechanics</em> (9th ed.). McGraw-Hill Education. ISBN 978-1-260-25831-8.</li>
 </ul>
 </details>
